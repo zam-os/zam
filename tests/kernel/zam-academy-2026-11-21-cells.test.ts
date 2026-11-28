@@ -23,9 +23,9 @@ const cells = [
     "gymnasium",
     6,
     "franzoesisch",
-    "2026.11.2",
-    74,
-    222,
+    "2026.11.3",
+    28,
+    84,
   ],
   ["nt-gymnasium-7", "gymnasium", 7, "nt_gym", "2026.11.2", 12, 36],
   [

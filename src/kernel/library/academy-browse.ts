@@ -211,12 +211,47 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
       from: 5,
     },
     {
+      id: "englisch-2fs",
+      name: "Englisch (2. Fremdsprache)",
+      bereich: "sprachen",
+      glyph: "EN²",
+      hue: 20,
+      from: 6,
+      to: 9,
+    },
+    {
       id: "franzoesisch",
       name: "Französisch",
       bereich: "sprachen",
       glyph: "FR",
       hue: 322,
       from: 5,
+    },
+    {
+      id: "franzoesisch-2fs",
+      name: "Französisch (2. Fremdsprache)",
+      bereich: "sprachen",
+      glyph: "FR²",
+      hue: 310,
+      from: 6,
+      to: 9,
+    },
+    {
+      id: "latein",
+      name: "Latein",
+      bereich: "sprachen",
+      glyph: "LA",
+      hue: 48,
+      from: 5,
+    },
+    {
+      id: "latein-2fs",
+      name: "Latein (2. Fremdsprache)",
+      bereich: "sprachen",
+      glyph: "LA²",
+      hue: 58,
+      from: 6,
+      to: 8,
     },
     {
       id: "mathematik",
@@ -323,6 +358,7 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
 const SUBJECT_ALIASES: Record<string, string> = {
   it: "informatik",
   bwr: "wirtschaft",
+  wib: "wirtschaft",
   "bwl-rechnungswesen": "wirtschaft",
   "wirtschaft-und-recht": "wirtschaft",
   "wirtschaft-recht": "wirtschaft",
@@ -414,6 +450,14 @@ function inferFromTile(
     if (firstPart && knownSubjects.has(firstPart)) {
       fach = firstPart;
     }
+  }
+
+  // Latin packages share the curriculum subject across both language paths.
+  if (
+    /^latein-gymnasium-\d{1,2}-l2$/.test(app) &&
+    knownSubjects.has("latein-2fs")
+  ) {
+    fach = "latein-2fs";
   }
 
   return {

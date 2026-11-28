@@ -400,9 +400,14 @@ describe("Bundled learning cells (Phase 1)", () => {
       });
       const cellIds = cells.map((cell) => cell.id);
       expect(cellIds).toContain("de-by:gymnasium-8-optik");
-      expect(cellIds.every((id) => id.startsWith("de-by:gymnasium-8-"))).toBe(
-        true,
-      );
+      expect(cellIds).toContain("zam-academy:physik-gymnasium-8");
+      expect(
+        cellIds.every(
+          (id) =>
+            id.startsWith("de-by:gymnasium-8-") ||
+            id === "zam-academy:physik-gymnasium-8",
+        ),
+      ).toBe(true);
     });
 
     it("ignores a provider it does not publish for", () => {

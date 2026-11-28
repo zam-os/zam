@@ -21,7 +21,7 @@ export interface BundledTile extends KvtTile {
 }
 
 // --- begin bundled-tile-imports ---
-// --- Fixture Imports (240 tiles) ---
+// --- Fixture Imports (272 tiles) ---
 import tile1Raw from "../../../tests/fixtures/curriculum/de-by-bos-10-optik-kvt.json" with {
   type: "json",
 };
@@ -439,6 +439,9 @@ import tile149Raw from "../../../tests/fixtures/curriculum/zam-academy-bwr-reals
 import tile148Raw from "../../../tests/fixtures/curriculum/zam-academy-bwr-realschule-10-kvt.json" with {
   type: "json",
 };
+import tile241Raw from "../../../tests/fixtures/curriculum/zam-academy-chemie-gymnasium-8-kvt.json" with {
+  type: "json",
+};
 import tile151Raw from "../../../tests/fixtures/curriculum/zam-academy-chemie-realschule-8-kvt.json" with {
   type: "json",
 };
@@ -461,6 +464,9 @@ import tile219Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-g
   type: "json",
 };
 import tile236Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile242Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-gymnasium-8-kvt.json" with {
   type: "json",
 };
 import tile155Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-mittelschule-5-kvt.json" with {
@@ -493,16 +499,31 @@ import tile162Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-r
 import tile159Raw from "../../../tests/fixtures/curriculum/zam-academy-deutsch-realschule-10-kvt.json" with {
   type: "json",
 };
+import tile243Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-2fs-gymnasium-6-kvt.json" with {
+  type: "json",
+};
+import tile244Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-2fs-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile245Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-2fs-gymnasium-8-kvt.json" with {
+  type: "json",
+};
 import tile211Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-gymnasium-5-kvt.json" with {
   type: "json",
 };
 import tile215Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-gymnasium-6-kvt.json" with {
   type: "json",
 };
+import tile246Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-gymnasium-7-kvt.json" with {
+  type: "json",
+};
 import tile212Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-mittelschule-5-kvt.json" with {
   type: "json",
 };
 import tile226Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-mittelschule-6-kvt.json" with {
+  type: "json",
+};
+import tile247Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-mittelschule-7-kvt.json" with {
   type: "json",
 };
 import tile164Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-realschule-5-kvt.json" with {
@@ -523,10 +544,25 @@ import tile166Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-
 import tile163Raw from "../../../tests/fixtures/curriculum/zam-academy-englisch-realschule-10-kvt.json" with {
   type: "json",
 };
+import tile248Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-2fs-gymnasium-6-kvt.json" with {
+  type: "json",
+};
+import tile249Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-2fs-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile250Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-2fs-gymnasium-8-kvt.json" with {
+  type: "json",
+};
 import tile167Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-gymnasium-5-kvt.json" with {
   type: "json",
 };
 import tile234Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-gymnasium-6-kvt.json" with {
+  type: "json",
+};
+import tile251Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile272Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-gymnasium-8-kvt.json" with {
   type: "json",
 };
 import tile238Raw from "../../../tests/fixtures/curriculum/zam-academy-franzoesisch-realschule-7-kvt.json" with {
@@ -547,10 +583,16 @@ import tile171Raw from "../../../tests/fixtures/curriculum/zam-academy-geographi
 import tile239Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-gymnasium-7-kvt.json" with {
   type: "json",
 };
+import tile267Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-gymnasium-10-kvt.json" with {
+  type: "json",
+};
 import tile172Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-realschule-5-kvt.json" with {
   type: "json",
 };
 import tile216Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-realschule-6-kvt.json" with {
+  type: "json",
+};
+import tile252Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-realschule-7-kvt.json" with {
   type: "json",
 };
 import tile173Raw from "../../../tests/fixtures/curriculum/zam-academy-geographie-realschule-8-kvt.json" with {
@@ -560,6 +602,12 @@ import tile174Raw from "../../../tests/fixtures/curriculum/zam-academy-geographi
   type: "json",
 };
 import tile217Raw from "../../../tests/fixtures/curriculum/zam-academy-geschichte-gymnasium-6-kvt.json" with {
+  type: "json",
+};
+import tile268Raw from "../../../tests/fixtures/curriculum/zam-academy-geschichte-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile253Raw from "../../../tests/fixtures/curriculum/zam-academy-geschichte-gymnasium-8-kvt.json" with {
   type: "json",
 };
 import tile218Raw from "../../../tests/fixtures/curriculum/zam-academy-geschichte-realschule-6-kvt.json" with {
@@ -580,6 +628,9 @@ import tile175Raw from "../../../tests/fixtures/curriculum/zam-academy-geschicht
 import tile178Raw from "../../../tests/fixtures/curriculum/zam-academy-gpg-mittelschule-5-kvt.json" with {
   type: "json",
 };
+import tile254Raw from "../../../tests/fixtures/curriculum/zam-academy-gpg-mittelschule-8-kvt.json" with {
+  type: "json",
+};
 import tile179Raw from "../../../tests/fixtures/curriculum/zam-academy-hsu-grundschule-4-kvt.json" with {
   type: "json",
 };
@@ -589,10 +640,34 @@ import tile213Raw from "../../../tests/fixtures/curriculum/zam-academy-informati
 import tile227Raw from "../../../tests/fixtures/curriculum/zam-academy-informatik-mittelschule-6-kvt.json" with {
   type: "json",
 };
+import tile255Raw from "../../../tests/fixtures/curriculum/zam-academy-informatik-mittelschule-7-kvt.json" with {
+  type: "json",
+};
 import tile181Raw from "../../../tests/fixtures/curriculum/zam-academy-informatik-realschule-8-kvt.json" with {
   type: "json",
 };
 import tile180Raw from "../../../tests/fixtures/curriculum/zam-academy-informatik-realschule-10-kvt.json" with {
+  type: "json",
+};
+import tile256Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-5-kvt.json" with {
+  type: "json",
+};
+import tile257Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-6-kvt.json" with {
+  type: "json",
+};
+import tile258Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-6-l2-kvt.json" with {
+  type: "json",
+};
+import tile259Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-7-l1-kvt.json" with {
+  type: "json",
+};
+import tile269Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-7-l2-kvt.json" with {
+  type: "json",
+};
+import tile270Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-8-l1-kvt.json" with {
+  type: "json",
+};
+import tile260Raw from "../../../tests/fixtures/curriculum/zam-academy-latein-gymnasium-8-l2-kvt.json" with {
   type: "json",
 };
 import tile182Raw from "../../../tests/fixtures/curriculum/zam-academy-mathematik-grundschule-4-kvt.json" with {
@@ -605,6 +680,9 @@ import tile187Raw from "../../../tests/fixtures/curriculum/zam-academy-mathemati
   type: "json",
 };
 import tile188Raw from "../../../tests/fixtures/curriculum/zam-academy-mathematik-gymnasium-7-kvt.json" with {
+  type: "json",
+};
+import tile271Raw from "../../../tests/fixtures/curriculum/zam-academy-mathematik-gymnasium-8-kvt.json" with {
   type: "json",
 };
 import tile183Raw from "../../../tests/fixtures/curriculum/zam-academy-mathematik-gymnasium-11-kvt.json" with {
@@ -667,6 +745,9 @@ import tile228Raw from "../../../tests/fixtures/curriculum/zam-academy-nt-mittel
 import tile229Raw from "../../../tests/fixtures/curriculum/zam-academy-physik-gymnasium-7-kvt.json" with {
   type: "json",
 };
+import tile261Raw from "../../../tests/fixtures/curriculum/zam-academy-physik-gymnasium-8-kvt.json" with {
+  type: "json",
+};
 import tile202Raw from "../../../tests/fixtures/curriculum/zam-academy-physik-gymnasium-11-kvt.json" with {
   type: "json",
 };
@@ -682,6 +763,9 @@ import tile205Raw from "../../../tests/fixtures/curriculum/zam-academy-physik-re
 import tile203Raw from "../../../tests/fixtures/curriculum/zam-academy-physik-realschule-10-kvt.json" with {
   type: "json",
 };
+import tile262Raw from "../../../tests/fixtures/curriculum/zam-academy-politik-gymnasium-8-kvt.json" with {
+  type: "json",
+};
 import tile230Raw from "../../../tests/fixtures/curriculum/zam-academy-politik-mittelschule-6-kvt.json" with {
   type: "json",
 };
@@ -695,6 +779,18 @@ import tile207Raw from "../../../tests/fixtures/curriculum/zam-academy-sql-kvt.j
   type: "json",
 };
 import tile208Raw from "../../../tests/fixtures/curriculum/zam-academy-uml-kvt.json" with {
+  type: "json",
+};
+import tile263Raw from "../../../tests/fixtures/curriculum/zam-academy-wirtschaft-mittelschule-7-kvt.json" with {
+  type: "json",
+};
+import tile264Raw from "../../../tests/fixtures/curriculum/zam-academy-wirtschaft-mittelschule-8-kvt.json" with {
+  type: "json",
+};
+import tile265Raw from "../../../tests/fixtures/curriculum/zam-academy-wirtschaft-recht-gymnasium-8-kvt.json" with {
+  type: "json",
+};
+import tile266Raw from "../../../tests/fixtures/curriculum/zam-academy-wirtschaft-recht-realschule-8-kvt.json" with {
   type: "json",
 };
 import tile209Raw from "../../../tests/fixtures/curriculum/zam-academy-wirtschaft-recht-realschule-9-kvt.json" with {
@@ -1278,6 +1374,70 @@ export const BUNDLED_TILES: Record<string, BundledTile> = {
     tile239Raw as unknown as BundledTile,
   [(tile240Raw as unknown as BundledTile).tile_id]:
     tile240Raw as unknown as BundledTile,
+  [(tile241Raw as unknown as BundledTile).tile_id]:
+    tile241Raw as unknown as BundledTile,
+  [(tile242Raw as unknown as BundledTile).tile_id]:
+    tile242Raw as unknown as BundledTile,
+  [(tile243Raw as unknown as BundledTile).tile_id]:
+    tile243Raw as unknown as BundledTile,
+  [(tile244Raw as unknown as BundledTile).tile_id]:
+    tile244Raw as unknown as BundledTile,
+  [(tile245Raw as unknown as BundledTile).tile_id]:
+    tile245Raw as unknown as BundledTile,
+  [(tile246Raw as unknown as BundledTile).tile_id]:
+    tile246Raw as unknown as BundledTile,
+  [(tile247Raw as unknown as BundledTile).tile_id]:
+    tile247Raw as unknown as BundledTile,
+  [(tile248Raw as unknown as BundledTile).tile_id]:
+    tile248Raw as unknown as BundledTile,
+  [(tile249Raw as unknown as BundledTile).tile_id]:
+    tile249Raw as unknown as BundledTile,
+  [(tile250Raw as unknown as BundledTile).tile_id]:
+    tile250Raw as unknown as BundledTile,
+  [(tile251Raw as unknown as BundledTile).tile_id]:
+    tile251Raw as unknown as BundledTile,
+  [(tile252Raw as unknown as BundledTile).tile_id]:
+    tile252Raw as unknown as BundledTile,
+  [(tile253Raw as unknown as BundledTile).tile_id]:
+    tile253Raw as unknown as BundledTile,
+  [(tile254Raw as unknown as BundledTile).tile_id]:
+    tile254Raw as unknown as BundledTile,
+  [(tile255Raw as unknown as BundledTile).tile_id]:
+    tile255Raw as unknown as BundledTile,
+  [(tile256Raw as unknown as BundledTile).tile_id]:
+    tile256Raw as unknown as BundledTile,
+  [(tile257Raw as unknown as BundledTile).tile_id]:
+    tile257Raw as unknown as BundledTile,
+  [(tile258Raw as unknown as BundledTile).tile_id]:
+    tile258Raw as unknown as BundledTile,
+  [(tile259Raw as unknown as BundledTile).tile_id]:
+    tile259Raw as unknown as BundledTile,
+  [(tile260Raw as unknown as BundledTile).tile_id]:
+    tile260Raw as unknown as BundledTile,
+  [(tile261Raw as unknown as BundledTile).tile_id]:
+    tile261Raw as unknown as BundledTile,
+  [(tile262Raw as unknown as BundledTile).tile_id]:
+    tile262Raw as unknown as BundledTile,
+  [(tile263Raw as unknown as BundledTile).tile_id]:
+    tile263Raw as unknown as BundledTile,
+  [(tile264Raw as unknown as BundledTile).tile_id]:
+    tile264Raw as unknown as BundledTile,
+  [(tile265Raw as unknown as BundledTile).tile_id]:
+    tile265Raw as unknown as BundledTile,
+  [(tile266Raw as unknown as BundledTile).tile_id]:
+    tile266Raw as unknown as BundledTile,
+  [(tile267Raw as unknown as BundledTile).tile_id]:
+    tile267Raw as unknown as BundledTile,
+  [(tile268Raw as unknown as BundledTile).tile_id]:
+    tile268Raw as unknown as BundledTile,
+  [(tile269Raw as unknown as BundledTile).tile_id]:
+    tile269Raw as unknown as BundledTile,
+  [(tile270Raw as unknown as BundledTile).tile_id]:
+    tile270Raw as unknown as BundledTile,
+  [(tile271Raw as unknown as BundledTile).tile_id]:
+    tile271Raw as unknown as BundledTile,
+  [(tile272Raw as unknown as BundledTile).tile_id]:
+    tile272Raw as unknown as BundledTile,
 };
 // --- end bundled-tile-map ---
 

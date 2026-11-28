@@ -874,8 +874,16 @@ const SCHOOL_TYPE_NAMES: Readonly<Record<string, string>> = {
   wirtschaftsschule: "Wirtschaftsschule",
 };
 
+const SCHOOL_SUBJECT_NAMES: Readonly<Record<string, string>> = {
+  wib: "Wirtschaft und Beruf",
+  "englisch-2fs": "Englisch (2. Fremdsprache)",
+  "franzoesisch-2fs": "Französisch (2. Fremdsprache)",
+};
+
 /** A subject's name: the Weltwissen seed's, else its key made readable. */
 export function subjectName(subject: string): string {
+  const schoolName = SCHOOL_SUBJECT_NAMES[subject];
+  if (typeof schoolName === "string") return schoolName;
   const key = hueKeyForDomain(subject);
   for (const bereich of WELTWISSEN_SEED) {
     for (const s of bereich.subjects) if (s.key === key) return s.name;

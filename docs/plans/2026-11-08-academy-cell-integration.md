@@ -9,7 +9,7 @@ Academy authors follow is `AGENTS.md` in `zam-os/zam-academy`.
 
 ## Where it stands
 
-ZAM 0.68.0 bundles 99 Academy cells and 127 active `de-by:` school cells.
+ZAM 0.70.0 bundles 131 Academy cells and 127 active `de-by:` school cells.
 There are 96 legacy school-cell snapshots. The Academy catalog dropped the
 preview flag, so the bundle no longer marks the nine former previews.
 
@@ -81,6 +81,10 @@ cell by itself.
   99 Academy cells. All six mappings are approved and transfer 17 matching
   practice-item histories via `replaces` while all source `de-by:` school cells
   stay bundled for existing learners.
+- [x] Bundle 32 new Academy cells and update French 6 Gymnasium in 0.70.0.
+  French 6 keeps the same practice-item IDs across its two language paths.
+  The new cells declare 33 approved replacements and four individually
+  approved retirements. All source school cells remain bundled.
 - [ ] Physik 10/11 Gymnasium (`physik-gymnasium-11`, `keine Stilllegung` decided) and Biologie 11 Gymnasium (`biologie-gymnasium-11` is `einfuehrungsklasse` under `isb-bayern-einfuehrungsklasse`): their 5 + 2 `de-by:` cells deliberately stay bundled and active.
 - [x] Sync the withdrawn preview flags. The Academy now records teacher
   acceptance through its package versions.
