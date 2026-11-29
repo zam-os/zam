@@ -1,0 +1,3576 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:franzoesisch-gymnasium-8",
+	"version": "2026.11.1",
+	"title": "Französisch 8 Gymnasium (1. Fremdsprache)",
+	"description": "French as the first foreign language in Bavarian Gymnasium Grade 8, with visual workshops and linked recall cards.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/franzoesisch/1fs",
+			"label": "ISB · Französisch 8 (1. Fremdsprache), Gymnasium",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.dfjw.org/programme-aus-und-fortbildungen/brigitte-sauzay-programm",
+			"label": "DFJW · Brigitte-Sauzay-Programm",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.dfjw.org/programme-aus-und-fortbildungen/voltaire-programm",
+			"label": "DFJW · Voltaire-Programm",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de",
+			"label": "Europäische Union · Europäisches Parlament (Strasbourg)",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.grandest.fr/",
+			"label": "Région Grand Est · Offizielle Website",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.quebec.ca/de/gouvernement/ministeres-organismes/relations-internationales/representations/vertretung-regierung-quebec-munchen/aufgaben-mandate",
+			"label": "Gouvernement du Québec · Vertretung in München",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.quebec.ca/gouvernement/portrait-quebec/geographie-territoire",
+			"label": "Gouvernement du Québec · Géographie du territoire",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://fetedelamusique.culture.gouv.fr/",
+			"label": "Ministère de la Culture · Fête de la musique",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.letour.fr/fr",
+			"label": "Tour de France · Site officiel",
+			"checked": "2026-11-28"
+		},
+		{
+			"uri": "https://www.rolandgarros.com/fr-fr/",
+			"label": "Roland-Garros · Le site officiel",
+			"checked": "2026-11-28"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8HY10TWS7Q9M6EWGJR722YA",
+			"atom_uri": "urn:zam:atom:01M8HY10TWS7Q9M6EWGJR722YA",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-voyage",
+			"title": "En route !",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-voyage",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-horen",
+					"topic_title": "Reisegespräche und Durchsagen trotz Hintergrundgeräuschen global und im Detail verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Reisegespräche und Durchsagen trotz Hintergrundgeräuschen global und im Detail verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Reisegespräche und Durchsagen trotz Hintergrundgeräuschen global und im Detail verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Reisegespräche und Durchsagen trotz Hintergrundgeräuschen global und im Detail verstehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10W5V6MDMJS8XPYTK6V0",
+					"slug": "f8-1-voyage-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet « au lieu de » in einer Bahnhofsdurchsage?",
+					"concept": "statt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"statt",
+							"neben"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-voyage"
+				},
+				{
+					"id": "01M8HY10W6CE5VBFS03QXMCRHH",
+					"slug": "f8-1-voyage-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übersetze in den Kontext einer Durchsage: « Le TGV a un retard d’environ quinze minutes. »",
+					"concept": "Der TGV hat etwa fünfzehn Minuten Verspätung.",
+					"sample_solution": "Der TGV hat etwa fünfzehn Minuten Verspätung.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-voyage"
+				},
+				{
+					"id": "01M8HY10W7B1MS6ERJP7NM9Q43",
+					"slug": "f8-1-voyage-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie kündigt eine Durchsage das Reiseziel eines Zuges an (Beispiel Strasbourg)?",
+					"concept": "Le TGV à destination de Strasbourg …",
+					"sample_solution": "Le TGV à destination de Strasbourg …",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-voyage"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10TXQC7S1VFRHCA0KK60",
+			"atom_uri": "urn:zam:atom:01M8HY10TXQC7S1VFRHCA0KK60",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-podcast",
+			"title": "Le podcast des jeunes",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-podcast",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-horen",
+					"topic_title": "Kurze Podcasts und Interviews in weitgehend natürlichem Tempo global und selektiv verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Kurze Podcasts und Interviews in weitgehend natürlichem Tempo global und selektiv verstehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10W830755EVVDFJJ923T",
+					"slug": "f8-1-podcast-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Funktion haben Füllwörter wie « euh » oder « ben » im Podcast?",
+					"concept": "Sie überbrücken Denkpausen und tragen keine Sachinformation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie überbrücken Denkpausen und tragen keine Sachinformation.",
+							"Sie leiten immer das Ende des Interviews ein."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-podcast"
+				},
+				{
+					"id": "01M8HY10W9F0KFNW8BQE33DHC5",
+					"slug": "f8-1-podcast-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie hilft dir die Frage des Moderators beim selektiven Zuhören?",
+					"concept": "Sie kündigt vorab an, welches Detail in der Antwort folgt (z. B. depuis quand → Zeitspanne).",
+					"sample_solution": "Sie kündigt vorab an, welches Detail in der Antwort folgt (z. B. depuis quand → Zeitspanne).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-podcast"
+				},
+				{
+					"id": "01M8HY10WAK4WW9Q62SEXNPTBX",
+					"slug": "f8-1-podcast-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie sagst du, dass du etwas schon seit drei Jahren machst (jouer au hand)?",
+					"concept": "Je joue au hand depuis trois ans.",
+					"sample_solution": "Je joue au hand depuis trois ans.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-podcast"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10TY4MYXY06C21KA7278",
+			"atom_uri": "urn:zam:atom:01M8HY10TY4MYXY06C21KA7278",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-echange",
+			"title": "Sauzay et Voltaire",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-echange",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-lesen",
+					"topic_title": "Texte über Schüleraustauschprogramme verstehen und längere Gespräche sinngemäß dolmetschen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprachmittlung",
+					"topic_title": "Texte über Schüleraustauschprogramme verstehen und längere Gespräche sinngemäß dolmetschen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Texte über Schüleraustauschprogramme verstehen und längere Gespräche sinngemäß dolmetschen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Texte über Schüleraustauschprogramme verstehen und längere Gespräche sinngemäß dolmetschen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Texte über Schüleraustauschprogramme verstehen und längere Gespräche sinngemäß dolmetschen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WBWGFKTF367RXCEXCG",
+					"slug": "f8-1-echange-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie lange dauert ein Einzel-Austausch beim Brigitte-Sauzay-Programm?",
+					"concept": "drei Monate in Frankreich und drei Monate in Deutschland",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"drei Monate in Frankreich und drei Monate in Deutschland",
+							"sechs Monate pro Land"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-echange"
+				},
+				{
+					"id": "01M8HY10WCGD2WBMCE1APV4SRZ",
+					"slug": "f8-1-echange-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Zeitspanne umfasst das Voltaire-Programm pro Gastland?",
+					"concept": "Sechs Monate im Gastland und sechs Monate im eigenen Land (8. bis 10. Klasse).",
+					"sample_solution": "Sechs Monate im Gastland und sechs Monate im eigenen Land (8. bis 10. Klasse).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-echange"
+				},
+				{
+					"id": "01M8HY10WDCPXXAJ5PKJKJDVHT",
+					"slug": "f8-1-echange-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie leitest du beim Dolmetschen einer Ja/Nein-Frage die indirekte Wiedergabe ein (Beispiel: meine Mutter fragt, ob)?",
+					"concept": "Ma mère demande si … (Aussagen dagegen mit que).",
+					"sample_solution": "Ma mère demande si … (Aussagen dagegen mit que).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-echange"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10TZFGQT0D5TDA3CW70M",
+			"atom_uri": "urn:zam:atom:01M8HY10TZFGQT0D5TDA3CW70M",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-invitation",
+			"title": "Invité à dix-neuf heures trente",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-invitation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Kulturspezifische Verhaltensweisen bei Einladungen einordnen und Missverständnisse vermeiden",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Kulturspezifische Verhaltensweisen bei Einladungen einordnen und Missverständnisse vermeiden",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Kulturspezifische Verhaltensweisen bei Einladungen einordnen und Missverständnisse vermeiden",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WEB349XCYA785Z53SF",
+					"slug": "f8-1-invitation-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet « le quart d’heure de politesse » bei einer privaten Essenseinladung in Frankreich?",
+					"concept": "etwa 10 bis 15 Minuten nach der genannten Uhrzeit eintreffen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"etwa 10 bis 15 Minuten nach der genannten Uhrzeit eintreffen",
+							"immer exakt 15 Minuten vor der Zeit klingeln"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-invitation"
+				},
+				{
+					"id": "01M8HY10WF8XPB4YDEXQ44CEE3",
+					"slug": "f8-1-invitation-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum klingelt man bei einer privaten Einladung um 19:30 Uhr nicht schon um 19:00 Uhr?",
+					"concept": "Weil die Gastgeber oft noch bei den Vorbereitungen sind.",
+					"sample_solution": "Weil die Gastgeber oft noch bei den Vorbereitungen sind.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-invitation"
+				},
+				{
+					"id": "01M8HY10WG6H7KYSZEN2S7PQR2",
+					"slug": "f8-1-invitation-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie entschuldigst du dich höflich für eine echte Verspätung?",
+					"concept": "Désolé(e) pour le retard ! / Excusez-moi pour le retard !",
+					"sample_solution": "Désolé(e) pour le retard ! / Excusez-moi pour le retard !",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-invitation"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V0JFCRG5ZPWVQQ1RRH",
+			"atom_uri": "urn:zam:atom:01M8HY10V0JFCRG5ZPWVQQ1RRH",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-conflits",
+			"title": "Régler un conflit",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-conflits",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Konflikte im Freundeskreis, in der Schule oder in der Familie mit Ich-Botschaften und Empathie besprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Konflikte im Freundeskreis, in der Schule oder in der Familie mit Ich-Botschaften und Empathie besprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Konflikte im Freundeskreis, in der Schule oder in der Familie mit Ich-Botschaften und Empathie besprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Konflikte im Freundeskreis, in der Schule oder in der Familie mit Ich-Botschaften und Empathie besprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Konflikte im Freundeskreis, in der Schule oder in der Familie mit Ich-Botschaften und Empathie besprechen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WHKZTRW2P1NV0CH6DM",
+					"slug": "f8-1-conflits-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Formulierung beruhigt ein Konfliktgespräch als Ich-Botschaft?",
+					"concept": "Je suis déçu(e) parce que …",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Je suis déçu(e) parce que …",
+							"Tu ne fais jamais rien !"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-conflits"
+				},
+				{
+					"id": "01M8HY10WJQSRVZ5RKPKBNSXZK",
+					"slug": "f8-1-conflits-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie drückst du im Streitgespräch Verständnis für das Gegenüber aus?",
+					"concept": "Je comprends ton point de vue (mais …).",
+					"sample_solution": "Je comprends ton point de vue (mais …).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-conflits"
+				},
+				{
+					"id": "01M8HY10WK0K1BMXSZG9F0XHW2",
+					"slug": "f8-1-conflits-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie schlägst du auf Französisch eine gemeinsame Lösung im Konflikt vor?",
+					"concept": "On peut trouver un compromis. / Qu’est-ce que tu proposes ?",
+					"sample_solution": "On peut trouver un compromis. / Qu’est-ce que tu proposes ?",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-conflits"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V1B41J0T930CYQMGC4",
+			"atom_uri": "urn:zam:atom:01M8HY10V1B41J0T930CYQMGC4",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-inversion",
+			"title": "Viens-tu avec nous ?",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-inversion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Inversionsfragen mit Pronomen als Subjekt bilden und den Bindestrich samt -t- einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Inversionsfragen mit Pronomen als Subjekt bilden und den Bindestrich samt -t- einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Inversionsfragen mit Pronomen als Subjekt bilden und den Bindestrich samt -t- einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Inversionsfragen mit Pronomen als Subjekt bilden und den Bindestrich samt -t- einsetzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WM1E4CW4C8T7980MPH",
+					"slug": "f8-1-inversion-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wann schiebst du bei der Inversionsfrage zwischen Verb und Pronomen ein -t- ein?",
+					"concept": "wenn das Verb auf einen Vokal (-e/-a) endet und il, elle oder on folgt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"wenn das Verb auf einen Vokal (-e/-a) endet und il, elle oder on folgt",
+							"bei jeder Frage mit tu oder vous"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-inversion"
+				},
+				{
+					"id": "01M8HY10WNZ3KSRDTDKQHJA31T",
+					"slug": "f8-1-inversion-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Bilde die Inversionsfrage zu « Est-ce qu’il a un frère ? ».",
+					"concept": "A-t-il un frère ?",
+					"sample_solution": "A-t-il un frère ?",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-inversion"
+				},
+				{
+					"id": "01M8HY10WPR24NC74N6ZXV41PE",
+					"slug": "f8-1-inversion-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Bilde die Inversionsfrage zu « Est-ce que vous partez demain ? ».",
+					"concept": "Partez-vous demain ?",
+					"sample_solution": "Partez-vous demain ?",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-inversion"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V2ZKA8MMBRR7FJPTZV",
+			"atom_uri": "urn:zam:atom:01M8HY10V2ZKA8MMBRR7FJPTZV",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-lequel",
+			"title": "Lequel préfères-tu ?",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-lequel",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Das Fragepronomen lequel in allen vier Formen passend zu Geschlecht und Zahl anwenden",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Das Fragepronomen lequel in allen vier Formen passend zu Geschlecht und Zahl anwenden",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WQ0NPYT1BWZCKE6ZJ8",
+					"slug": "f8-1-lequel-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Form von lequel ersetzt « quelle veste » (feminin Singular)?",
+					"concept": "laquelle",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"laquelle",
+							"lequel"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-lequel"
+				},
+				{
+					"id": "01M8HY10WR6P4PHY7ZHEGD45HK",
+					"slug": "f8-1-lequel-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie lauten die Formen von lequel nach Geschlecht und Zahl (maskulin/feminin, Singular/Plural)?",
+					"concept": "lequel (m. Sg.), laquelle (f. Sg.), lesquels (m. Pl.), lesquelles (f. Pl.)",
+					"sample_solution": "lequel (m. Sg.), laquelle (f. Sg.), lesquels (m. Pl.), lesquelles (f. Pl.)",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-lequel"
+				},
+				{
+					"id": "01M8HY10WSTZT2HEV6QZA9VB5X",
+					"slug": "f8-1-lequel-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ersetze das Nomen durch ein Fragepronomen: « Tu préfères quelles chaussures ? »",
+					"concept": "Lesquelles préfères-tu ?",
+					"sample_solution": "Lesquelles préfères-tu ?",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-lequel"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V3Y6TJAEGMQGP289D8",
+			"atom_uri": "urn:zam:atom:01M8HY10V3Y6TJAEGMQGP289D8",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-mode",
+			"title": "Mon style, mes goûts",
+			"domain": "franzoesisch/klasse-8/f1/echange",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mode",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-echange",
+					"topic_title": "Échanger, dialoguer, résoudre"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Individuellen Wortschatz zu Jugend, Mode und Schule aufbauen und Alltagssituationen beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Individuellen Wortschatz zu Jugend, Mode und Schule aufbauen und Alltagssituationen beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Individuellen Wortschatz zu Jugend, Mode und Schule aufbauen und Alltagssituationen beschreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WT1C4S5N08XS406111",
+					"slug": "f8-1-mode-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Mit welcher Präposition nennst du bei Kleidung das Material (z. B. aus Wolle)?",
+					"concept": "en (en laine, en coton)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"en (en laine, en coton)",
+							"sur (sur laine)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mode"
+				},
+				{
+					"id": "01M8HY10WVM897D5KBDSFFHCP7",
+					"slug": "f8-1-mode-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie beschreibst du ein gestreiftes oder kariertes Hemd auf Französisch?",
+					"concept": "une chemise à rayures (gestreift) / une chemise à carreaux (kariert)",
+					"sample_solution": "une chemise à rayures (gestreift) / une chemise à carreaux (kariert)",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mode"
+				},
+				{
+					"id": "01M8HY10WWYE5HGPVBSAMQ9BWM",
+					"slug": "f8-1-mode-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum lohnt es sich, eigenen Wortschatz (Mode, Jugend, Schule) in Wortfeldern zu sammeln?",
+					"concept": "Man verknüpft Nomen direkt mit Artikeln, passenden Adjektiven und ganzen Beispielsätzen.",
+					"sample_solution": "Man verknüpft Nomen direkt mit Artikeln, passenden Adjektiven und ganzen Beispielsätzen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mode"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V47EP5H2W88EH5YX8S",
+			"atom_uri": "urn:zam:atom:01M8HY10V47EP5H2W88EH5YX8S",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-pays",
+			"title": "En France, au Canada",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pays",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Ländernamen mit der richtigen Präposition (en, au, aux / de, du, des) bei Ort und Herkunft verbinden",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10WX5KQ2RR14G633NQPS",
+					"slug": "f8-1-pays-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Präposition steht für „in / nach“ vor femininen Ländern wie la France oder Ländern mit Vokal am Anfang?",
+					"concept": "en (en France, en Iran)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"en (en France, en Iran)",
+							"au (au France, au Iran)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pays"
+				},
+				{
+					"id": "01M8HY10WY4G67TAR2YMG8RAZE",
+					"slug": "f8-1-pays-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum heißt es « au Mexique » und nicht « en Mexique »?",
+					"concept": "Weil le Mexique trotz der Endung -e maskulin ist (daher auch: du Mexique).",
+					"sample_solution": "Weil le Mexique trotz der Endung -e maskulin ist (daher auch: du Mexique).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pays"
+				},
+				{
+					"id": "01M8HY10WZRRA0AXB7FC46TWHX",
+					"slug": "f8-1-pays-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie drückst du bei « les États-Unis » den Ort („in“) und die Herkunft („aus“) aus?",
+					"concept": "Ort: aux États-Unis · Herkunft: des États-Unis",
+					"sample_solution": "Ort: aux États-Unis · Herkunft: des États-Unis",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pays"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V5E12Y3XRNJPG5XQMS",
+			"atom_uri": "urn:zam:atom:01M8HY10V5E12Y3XRNJPG5XQMS",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-adverbes",
+			"title": "Lentement, mais sûrement",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-adverbes",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Adverbien auf -ment bilden und sie von Adjektiven sowie von englischen Formen auf -ly abgrenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Adverbien auf -ment bilden und sie von Adjektiven sowie von englischen Formen auf -ly abgrenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10X0KCYSMMWTBM95W4DV",
+					"slug": "f8-1-adverbes-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie bildest du regelmäßig das französische Adverb aus einem Adjektiv auf Konsonant (z. B. lent)?",
+					"concept": "feminine Form + -ment (lent → lente → lentement)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"feminine Form + -ment (lent → lente → lentement)",
+							"maskuline Form + -ly (lent → lently)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-adverbes"
+				},
+				{
+					"id": "01M8HY10X1940RZ21WEP272KTB",
+					"slug": "f8-1-adverbes-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann hängst du -ment direkt an die maskuline Form des Adjektivs an (mit Beispiel)?",
+					"concept": "Wenn das maskuline Adjektiv bereits auf einen Vokal (-e, -i, -é, -u) endet, z. B. vrai → vraiment, poli → poliment, facile → facilement.",
+					"sample_solution": "Wenn das maskuline Adjektiv bereits auf einen Vokal (-e, -i, -é, -u) endet, z. B. vrai → vraiment, poli → poliment, facile → facilement.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-adverbes"
+				},
+				{
+					"id": "01M8HY10X288JE35Y12JCJN0CA",
+					"slug": "f8-1-adverbes-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie lauten die unregelmäßigen Adverbien zu « bon » und « mauvais »?",
+					"concept": "bon → bien · mauvais → mal",
+					"sample_solution": "bon → bien · mauvais → mal",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-adverbes"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V6F3XR7J7JTKJPYQ0C",
+			"atom_uri": "urn:zam:atom:01M8HY10V6F3XR7J7JTKJPYQ0C",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-emment",
+			"title": "Évidemment !",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emment",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10V5E12Y3XRNJPG5XQMS",
+					"type": "soft",
+					"rationale": "Adverbien auf -emment/-amment bauen auf der regulären Adverbbildung auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Adverbien auf -emment, -amment und -ément sicher schreiben und von der Grundform ableiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Adverbien auf -emment, -amment und -ément sicher schreiben und von der Grundform ableiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10X39XZWQX0C3D68QBYC",
+					"slug": "f8-1-emment-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie wird aus dem Adjektiv « évident » (auf -ent) das passende Adverb?",
+					"concept": "évidemment",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"évidemment",
+							"évidamment"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emment"
+				},
+				{
+					"id": "01M8HY10X4GHG9J8JHANE7SDNV",
+					"slug": "f8-1-emment-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie unterscheidet sich die Bildung von Adverbien auf -emment und -amment, und wie klingen beide?",
+					"concept": "Adjektive auf -ent bilden -emment (évident → évidemment), Adjektive auf -ant bilden -amment (courant → couramment); beide spricht man gleich aus: [amɑ̃].",
+					"sample_solution": "Adjektive auf -ent bilden -emment (évident → évidemment), Adjektive auf -ant bilden -amment (courant → couramment); beide spricht man gleich aus: [amɑ̃].",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emment"
+				},
+				{
+					"id": "01M8HY10X5D75X4Z32FVAGR11S",
+					"slug": "f8-1-emment-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie bildest du das Adverb zu « précis » und « énorme »?",
+					"concept": "Mit é vor -ment: précisément, énormément.",
+					"sample_solution": "Mit é vor -ment: précisément, énormément.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emment"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V7FB504Y1QARDDFXHT",
+			"atom_uri": "urn:zam:atom:01M8HY10V7FB504Y1QARDDFXHT",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-plus-vite",
+			"title": "Plus vite, mieux, le mieux",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-vite",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10V5E12Y3XRNJPG5XQMS",
+					"type": "soft",
+					"rationale": "Die Steigerung setzt bekannte Adverbformen voraus."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Adverbien im Komparativ und Superlativ steigern, auch unregelmäßig (mieux / le mieux)",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Adverbien im Komparativ und Superlativ steigern, auch unregelmäßig (mieux / le mieux)",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Adverbien im Komparativ und Superlativ steigern, auch unregelmäßig (mieux / le mieux)",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10X6N6MNB3YSEE15YF61",
+					"slug": "f8-1-plus-vite-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welcher Artikel steht beim Superlativ eines Adverbs auch dann, wenn eine weibliche Person gemeint ist (z. B. Clara läuft am schnellsten)?",
+					"concept": "le (Clara court le plus vite.)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"le (Clara court le plus vite.)",
+							"la (Clara court la plus vite.)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-vite"
+				},
+				{
+					"id": "01M8HY10X71QVZH2G63EKW3TX1",
+					"slug": "f8-1-plus-vite-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie steigerst du das Adverb « bien » im Komparativ und im Superlativ?",
+					"concept": "bien → mieux (besser) → le mieux (am besten)",
+					"sample_solution": "bien → mieux (besser) → le mieux (am besten)",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-vite"
+				},
+				{
+					"id": "01M8HY10X8FGVDVTPGCCVR4JCE",
+					"slug": "f8-1-plus-vite-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übersetze: « Léo fährt schneller als Sami, aber Inès fährt am schnellsten. »",
+					"concept": "Léo roule plus vite que Sami, mais Inès roule le plus vite.",
+					"sample_solution": "Léo roule plus vite que Sami, mais Inès roule le plus vite.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-vite"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V8P7MBDDE4RXD9SJG9",
+			"atom_uri": "urn:zam:atom:01M8HY10V8P7MBDDE4RXD9SJG9",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-emplois-adverbes",
+			"title": "Toujours, souvent, encore",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emplois-adverbes",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10V5E12Y3XRNJPG5XQMS",
+					"type": "soft",
+					"rationale": "Adverbien erkennen, bevor ihre Stellung im Satz geübt wird."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Häufige Adverbien der Zeit, Häufigkeit und Intensität richtig verwenden und im Satz platzieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10X9RC5E7DSSY0S3KNVT",
+					"slug": "f8-1-emplois-adverbes-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wo stehen kurze, häufige Adverbien wie déjà, souvent oder beaucoup im passé composé?",
+					"concept": "zwischen Hilfsverb und Partizip (z. B. j’ai déjà fini)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"zwischen Hilfsverb und Partizip (z. B. j’ai déjà fini)",
+							"immer ganz am Ende nach dem Partizip"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emplois-adverbes"
+				},
+				{
+					"id": "01M8HY10XA0GM7S17J2FTN7GAF",
+					"slug": "f8-1-emplois-adverbes-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Stelle « déjà » an der richtigen Stelle in den Satz ein: « Tu as vu ce film ? »",
+					"concept": "Tu as déjà vu ce film ?",
+					"sample_solution": "Tu as déjà vu ce film ?",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emplois-adverbes"
+				},
+				{
+					"id": "01M8HY10XB1GH6KVEKASEXSBQJ",
+					"slug": "f8-1-emplois-adverbes-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wo steht ein längeres Satzadverb wie « heureusement » typischerweise?",
+					"concept": "Am Satzanfang (z. B. « Heureusement, il a réussi. ») oder hinter dem Partizip, nicht zwischen Hilfsverb und Partizip.",
+					"sample_solution": "Am Satzanfang (z. B. « Heureusement, il a réussi. ») oder hinter dem Partizip, nicht zwischen Hilfsverb und Partizip.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-emplois-adverbes"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10V9RBDGWRMNVF89BBGJ",
+			"atom_uri": "urn:zam:atom:01M8HY10V9RBDGWRMNVF89BBGJ",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-personne-rien",
+			"title": "Personne ne répond",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-personne-rien",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Verneinungen mit personne ne, rien ne, ne … personne und ne … rien als Subjekt und Objekt beherrschen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Verneinungen mit personne ne, rien ne, ne … personne und ne … rien als Subjekt und Objekt beherrschen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XCH9S2CCNRQ313M7J8",
+					"slug": "f8-1-personne-rien-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Steht bei « ne … personne » und « ne … rien » zusätzlich das Wort « pas »?",
+					"concept": "Nein, personne und rien ersetzen pas.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nein, personne und rien ersetzen pas.",
+							"Ja, es heißt ne pas personne."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-personne-rien"
+				},
+				{
+					"id": "01M8HY10XD72HZS1D756458Z56",
+					"slug": "f8-1-personne-rien-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worin unterscheidet sich die Stellung von « rien » und « personne » als Objekt im passé composé?",
+					"concept": "rien steht vor dem Partizip (Je n’ai rien vu), personne steht nach dem Partizip (Je n’ai vu personne).",
+					"sample_solution": "rien steht vor dem Partizip (Je n’ai rien vu), personne steht nach dem Partizip (Je n’ai vu personne).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-personne-rien"
+				},
+				{
+					"id": "01M8HY10XEY1342C3Q0HWRSTWC",
+					"slug": "f8-1-personne-rien-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie heißt „Niemand antwortet“ und „Nichts hat sich geändert“ auf Französisch?",
+					"concept": "Personne ne répond. / Rien n’a changé.",
+					"sample_solution": "Personne ne répond. / Rien n’a changé.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-personne-rien"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VAA5MV76PGZCY5MA10",
+			"atom_uri": "urn:zam:atom:01M8HY10VAA5MV76PGZCY5MA10",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-mise-en-relief",
+			"title": "C’est moi qui ai gagné !",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mise-en-relief",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Mit der mise en relief (c’est … qui / c’est … que) Subjekte und andere Satzglieder gezielt hervorheben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XF5YJ5DJE0KBVB6RCQ",
+					"slug": "f8-1-mise-en-relief-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wann nutzt du bei der mise en relief « c’est … qui » statt « c’est … que »?",
+					"concept": "wenn du das Subjekt hervorhebst",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"wenn du das Subjekt hervorhebst",
+							"wenn du eine Ortsangabe hervorhebst"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mise-en-relief"
+				},
+				{
+					"id": "01M8HY10XGVQZVDJS99X7Z43CZ",
+					"slug": "f8-1-mise-en-relief-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Hebe « moi » als Subjekt im Satz « Je fais le café » mit der mise en relief hervor.",
+					"concept": "C’est moi qui fais le café.",
+					"sample_solution": "C’est moi qui fais le café.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mise-en-relief"
+				},
+				{
+					"id": "01M8HY10XHX26N6NXZHHKZCQQB",
+					"slug": "f8-1-mise-en-relief-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Hebe den Ort « à Strasbourg » im Satz « Le Parlement siège à Strasbourg » hervor.",
+					"concept": "C’est à Strasbourg que le Parlement siège.",
+					"sample_solution": "C’est à Strasbourg que le Parlement siège.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mise-en-relief"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VB8QVZ1EE8Y7R72WBQ",
+			"atom_uri": "urn:zam:atom:01M8HY10VB8QVZ1EE8Y7R72WBQ",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-statistiques",
+			"title": "Un tiers, un quart",
+			"domain": "franzoesisch/klasse-8/f1/nuances",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-statistiques",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-nuances",
+					"topic_title": "Décrire et nuancer"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Zahlen, Mengen und Brüche (un demi, un tiers, un quart, -ième) einsetzen, um Schaubilder und Statistiken zu beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Zahlen, Mengen und Brüche (un demi, un tiers, un quart, -ième) einsetzen, um Schaubilder und Statistiken zu beschreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XJHE47M0TCEP7RJ63G",
+					"slug": "f8-1-statistiques-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet der Bruch « un tiers »?",
+					"concept": "ein Drittel (1/3)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"ein Drittel (1/3)",
+							"ein Viertel (1/4)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-statistiques"
+				},
+				{
+					"id": "01M8HY10XKD11YV0525K3YP0WC",
+					"slug": "f8-1-statistiques-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie heißt die Hälfte, ein Viertel und ein Sechstel im Französischen (mit Artikel)?",
+					"concept": "la moitié / un(e) demi(e) (1/2), un quart (1/4), un sixième (1/6).",
+					"sample_solution": "la moitié / un(e) demi(e) (1/2), un quart (1/4), un sixième (1/6).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-statistiques"
+				},
+				{
+					"id": "01M8HY10XMW7FR15B46DQ0TSRK",
+					"slug": "f8-1-statistiques-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie beschreibst du das Ergebnis eines Schaubilds: „Die Hälfte der Schülerinnen und Schüler kommt mit dem Fahrrad“?",
+					"concept": "La moitié des élèves vient à vélo.",
+					"sample_solution": "La moitié des élèves vient à vélo.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-statistiques"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VC8JV1GDAA2SEY3QXQ",
+			"atom_uri": "urn:zam:atom:01M8HY10VC8JV1GDAA2SEY3QXQ",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-venir-de",
+			"title": "Je viens de rentrer",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-venir-de",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Mit venir de faire qc und être en train de faire qc enge zeitliche Bezüge zur Gegenwart ausdrücken",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XNZMDRHM0HEGPW4ZNC",
+					"slug": "f8-1-venir-de-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Zeitbedeutung hat « venir de + Infinitiv » (z. B. Je viens de rentrer)?",
+					"concept": "gerade eben getan haben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"gerade eben getan haben",
+							"gerade in diesem Moment dabei sein"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-venir-de"
+				},
+				{
+					"id": "01M8HY10XPT6ZNGVPEJ7HZMCRR",
+					"slug": "f8-1-venir-de-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Drücke auf Französisch aus: „Sie ist gerade dabei, ihre Hausaufgaben zu korrigieren.“",
+					"concept": "Elle est en train de corriger ses devoirs.",
+					"sample_solution": "Elle est en train de corriger ses devoirs.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-venir-de"
+				},
+				{
+					"id": "01M8HY10XQJY3W8ZY2571WN7A6",
+					"slug": "f8-1-venir-de-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ordne venir de, être en train de und aller + Infinitiv zeitlich ein.",
+					"concept": "venir de = gerade eben abgeschlossen; être en train de = genau jetzt im Gang; aller + Infinitiv = gleich in naher Zukunft.",
+					"sample_solution": "venir de = gerade eben abgeschlossen; être en train de = genau jetzt im Gang; aller + Infinitiv = gleich in naher Zukunft.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-venir-de"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VDD5YR0SNBSH4DTSMX",
+			"atom_uri": "urn:zam:atom:01M8HY10VDD5YR0SNBSH4DTSMX",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-plus-que-parfait",
+			"title": "J’avais déjà mangé",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-que-parfait",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Das plus-que-parfait mit avoir und être bilden und mit dem Plusquamperfekt bzw. past perfect vergleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Das plus-que-parfait mit avoir und être bilden und mit dem Plusquamperfekt bzw. past perfect vergleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Das plus-que-parfait mit avoir und être bilden und mit dem Plusquamperfekt bzw. past perfect vergleichen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XRHMYQTAK32G1V7WGH",
+					"slug": "f8-1-plus-que-parfait-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie wird das französische plus-que-parfait gebildet?",
+					"concept": "Hilfsverb avoir oder être im Imparfait + Partizip (participe passé)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hilfsverb avoir oder être im Imparfait + Partizip (participe passé)",
+							"Hilfsverb avoir oder être im Präsens + Partizip"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-que-parfait"
+				},
+				{
+					"id": "01M8HY10XSHEGBQEJWSXNX9RM4",
+					"slug": "f8-1-plus-que-parfait-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Setze « partir » für « elle » ins plus-que-parfait.",
+					"concept": "elle était partie (mit être im Imparfait und Angleichung -e).",
+					"sample_solution": "elle était partie (mit être im Imparfait und Angleichung -e).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-que-parfait"
+				},
+				{
+					"id": "01M8HY10XTVCN2W7CFQ9SJBX0Y",
+					"slug": "f8-1-plus-que-parfait-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum bleibt das Partizip in « Elle s’était lavé les mains » unverändert, in « Elle s’était lavée » aber angeglichen?",
+					"concept": "Folgt auf das reflexive Verb ein direktes Objekt (les mains), gleicht sich das Partizip nicht an; ohne direktes Objekt danach gleicht es an das Subjekt an.",
+					"sample_solution": "Folgt auf das reflexive Verb ein direktes Objekt (les mains), gleicht sich das Partizip nicht an; ohne direktes Objekt danach gleicht es an das Subjekt an.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-plus-que-parfait"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VE1MMDV3D379P8AJEB",
+			"atom_uri": "urn:zam:atom:01M8HY10VE1MMDV3D379P8AJEB",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-avant-apres",
+			"title": "Le train était déjà parti",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-avant-apres",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10VDD5YR0SNBSH4DTSMX",
+					"type": "soft",
+					"rationale": "Vorzeitigkeit setzt die Bildung des plus-que-parfait voraus."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Vorzeitigkeit mit dem plus-que-parfait ausdrücken und alle Vergangenheitszeiten sicher auseinanderhalten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Vorzeitigkeit mit dem plus-que-parfait ausdrücken und alle Vergangenheitszeiten sicher auseinanderhalten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XVZMT30QB7SWG412FT",
+					"slug": "f8-1-avant-apres-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Funktion hat das plus-que-parfait im Vergleich zum passé composé?",
+					"concept": "Es drückt die Vorzeitigkeit aus (was vor dem Hauptereignis schon geschehen war).",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es drückt die Vorzeitigkeit aus (was vor dem Hauptereignis schon geschehen war).",
+							"Es beschreibt immer laufende Hintergrundhandlungen oder Wetter."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-avant-apres"
+				},
+				{
+					"id": "01M8HY10XWKYD6WN23SEHXF0N6",
+					"slug": "f8-1-avant-apres-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Verbinde Vorzeitigkeit und Haupthandlung: Als ich ankam (arriver), war der Zug schon abgefahren (partir).",
+					"concept": "Quand je suis arrivé, le train était déjà parti.",
+					"sample_solution": "Quand je suis arrivé, le train était déjà parti.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-avant-apres"
+				},
+				{
+					"id": "01M8HY10XXM4KHJVS9NBBAY2KM",
+					"slug": "f8-1-avant-apres-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Rollen übernehmen imparfait, passé composé und plus-que-parfait in einer Erzählung?",
+					"concept": "imparfait = Hintergrund/Zustand; passé composé = Haupthandlung/Ereignis; plus-que-parfait = Vorzeitigkeit (davor schon geschehen).",
+					"sample_solution": "imparfait = Hintergrund/Zustand; passé composé = Haupthandlung/Ereignis; plus-que-parfait = Vorzeitigkeit (davor schon geschehen).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-avant-apres"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VF2J72Q3XAZS2EN391",
+			"atom_uri": "urn:zam:atom:01M8HY10VF2J72Q3XAZS2EN391",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-pronominaux-passe",
+			"title": "Je me suis levée tôt",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pronominaux-passe",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10VDD5YR0SNBSH4DTSMX",
+					"type": "soft",
+					"rationale": "Reflexive Verben nutzen dieselbe être-Regel und Objektprüfung."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Reflexive Verben in der Vergangenheit (passé composé und plus-que-parfait) konjugieren und richtig angleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Reflexive Verben in der Vergangenheit (passé composé und plus-que-parfait) konjugieren und richtig angleichen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10XYFDXK9KFTT1HFZ4FX",
+					"slug": "f8-1-pronominaux-passe-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Mit welchem Hilfsverb stehen reflexive Verben im passé composé und im plus-que-parfait?",
+					"concept": "immer mit être",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"immer mit être",
+							"immer mit avoir"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pronominaux-passe"
+				},
+				{
+					"id": "01M8HY10XZQFX7BTMRYFSB6K8W",
+					"slug": "f8-1-pronominaux-passe-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Verneine « Je me suis réveillé tôt » im passé composé.",
+					"concept": "Je ne me suis pas réveillé tôt. (ne … pas umschließen Pronomen + Hilfsverb.)",
+					"sample_solution": "Je ne me suis pas réveillé tôt. (ne … pas umschließen Pronomen + Hilfsverb.)",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pronominaux-passe"
+				},
+				{
+					"id": "01M8HY10Y0MF7PYQP4AE19C00B",
+					"slug": "f8-1-pronominaux-passe-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann wird das Partizip bei « Elles se sont lavé les mains » nicht angeglichen?",
+					"concept": "Weil mit « les mains » ein direktes Objekt hinter dem Verb steht (gegenüber: Elles se sont lavées).",
+					"sample_solution": "Weil mit « les mains » ein direktes Objekt hinter dem Verb steht (gegenüber: Elles se sont lavées).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-pronominaux-passe"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VGACG2NGA8W7NHJ06P",
+			"atom_uri": "urn:zam:atom:01M8HY10VGACG2NGA8W7NHJ06P",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-accord-avoir",
+			"title": "Les lettres que j’ai écrites",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-accord-avoir",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Die Angleichung des Partizips nach avoir beim Lesen und Hören erkennen (rezeptiv)",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Y1BJKSH1S0994GY1FH",
+					"slug": "f8-1-accord-avoir-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet „rezeptiv“ bei der Partizip-Angleichung nach avoir in der 8. Klasse?",
+					"concept": "Du erkennst das vorangestellte Bezugsnomen beim Lesen/Hören, musst die Regel aber noch nicht selbst anwenden.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Du erkennst das vorangestellte Bezugsnomen beim Lesen/Hören, musst die Regel aber noch nicht selbst anwenden.",
+							"Du musst sie nur bei reflexiven Verben bilden."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-accord-avoir"
+				},
+				{
+					"id": "01M8HY10Y276Y0VW02QW28KE2C",
+					"slug": "f8-1-accord-avoir-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worauf verweist die Endung -es in « Les photos que j’ai prises sont nettes »?",
+					"concept": "Auf das vorangestellte direkte Objekt « les photos » (feminin Plural) vor dem Hilfsverb ai.",
+					"sample_solution": "Auf das vorangestellte direkte Objekt « les photos » (feminin Plural) vor dem Hilfsverb ai.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-accord-avoir"
+				},
+				{
+					"id": "01M8HY10Y39W9Z8K3TEMJBDJ3N",
+					"slug": "f8-1-accord-avoir-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum steht in « J’ai pris deux photos » kein -es am Partizip « pris »?",
+					"concept": "Weil das direkte Objekt « deux photos » nach dem Verb steht.",
+					"sample_solution": "Weil das direkte Objekt « deux photos » nach dem Verb steht.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-accord-avoir"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VH4YRDXEPZ217M7VHD",
+			"atom_uri": "urn:zam:atom:01M8HY10VH4YRDXEPZ217M7VHD",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-courir-rire",
+			"title": "Courir et rire",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-courir-rire",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Die unregelmäßigen Verben courir, rire und sourire im Präsens und in der Vergangenheit sicher beherrschen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Y4BBJ261KECFH5WRTK",
+					"slug": "f8-1-courir-rire-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie viele r stehen im Präsens von « courir » (z. B. nous … / ils …)?",
+					"concept": "ein r (nous courons, ils courent)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"ein r (nous courons, ils courent)",
+							"zwei r (nous courrons, ils courrent)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-courir-rire"
+				},
+				{
+					"id": "01M8HY10Y51STAN1XCXXQK4XHA",
+					"slug": "f8-1-courir-rire-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie lauten die Partizipien von « courir », « rire » und « sourire »?",
+					"concept": "courir → j’ai couru; rire → j’ai ri; sourire → j’ai souri (ohne -t).",
+					"sample_solution": "courir → j’ai couru; rire → j’ai ri; sourire → j’ai souri (ohne -t).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-courir-rire"
+				},
+				{
+					"id": "01M8HY10Y6QD5WC3MX3F5J6ZW8",
+					"slug": "f8-1-courir-rire-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übersetze: « Sie laufen im Park, und wir haben viel gelacht. »",
+					"concept": "Ils/Elles courent dans le parc, et nous avons beaucoup ri.",
+					"sample_solution": "Ils/Elles courent dans le parc, et nous avons beaucoup ri.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-courir-rire"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VJXHAPXNQKTKBRSXW6",
+			"atom_uri": "urn:zam:atom:01M8HY10VJXHAPXNQKTKBRSXW6",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-croire-mourir",
+			"title": "Croire et mourir",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-croire-mourir",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-grammatik",
+					"topic_title": "Die unregelmäßigen Verben croire und mourir mit Stammwechsel und Hilfsverb sicher verwenden",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Y79T6398Q8JT0W8224",
+					"slug": "f8-1-croire-mourir-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welcher Buchstabe steht im Präsens von « croire » bei nous und vous?",
+					"concept": "ein y (nous croyons, vous croyez)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"ein y (nous croyons, vous croyez)",
+							"ein i (nous croions, vous croiez)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-croire-mourir"
+				},
+				{
+					"id": "01M8HY10Y84YRZN9DQSY04PF2E",
+					"slug": "f8-1-croire-mourir-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie konjugierst du « mourir » im Präsens (je, nous, ils)?",
+					"concept": "je meurs, nous mourons, ils meurent (Stammwechsel eu/ou).",
+					"sample_solution": "je meurs, nous mourons, ils meurent (Stammwechsel eu/ou).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-croire-mourir"
+				},
+				{
+					"id": "01M8HY10Y937H9ACGVH2JDPJ7X",
+					"slug": "f8-1-croire-mourir-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Mit welchem Hilfsverb und Partizip bildest du das passé composé von « mourir » (Beispiel: elle)?",
+					"concept": "Mit être und mort: elle est morte.",
+					"sample_solution": "Mit être und mort: elle est morte.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-croire-mourir"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VKVY2JWYMAVNGSWKXN",
+			"atom_uri": "urn:zam:atom:01M8HY10VKVY2JWYMAVNGSWKXN",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-recit",
+			"title": "Une histoire et ses personnages",
+			"domain": "franzoesisch/klasse-8/f1/recit",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-recit",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10VE1MMDV3D379P8AJEB",
+					"type": "soft",
+					"rationale": "Erzählaufbau verbindet die drei Vergangenheitszeiten im Text."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-recit",
+					"topic_title": "Raconter dans le temps"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Die Struktur einer Erzählung, Charaktere sowie Beziehungen zwischen Protagonisten erfassen und eine Geschichte fortführen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Die Struktur einer Erzählung, Charaktere sowie Beziehungen zwischen Protagonisten erfassen und eine Geschichte fortführen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-lesen",
+					"topic_title": "Die Struktur einer Erzählung, Charaktere sowie Beziehungen zwischen Protagonisten erfassen und eine Geschichte fortführen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YAQ305WW7WJXHAVJ6A",
+					"slug": "f8-1-recit-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welcher Textstrukturierer leitet in französischen Erzählungen oft den plötzlichen Wendepunkt im passé composé ein?",
+					"concept": "soudain / tout à coup",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"soudain / tout à coup",
+							"d’habitude / toujours"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-recit"
+				},
+				{
+					"id": "01M8HY10YB0FFYSRRTQQ8QW5AM",
+					"slug": "f8-1-recit-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worauf achtest du beim Analysieren der Figuren in einem fiktionalen Text?",
+					"concept": "Auf die genannten Charakterzüge der Figuren und auf ihre explizite Beziehung zueinander (z. B. Geschwister, Freunde, Konkurrenten).",
+					"sample_solution": "Auf die genannten Charakterzüge der Figuren und auf ihre explizite Beziehung zueinander (z. B. Geschwister, Freunde, Konkurrenten).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-recit"
+				},
+				{
+					"id": "01M8HY10YCP1VGAFBNSTSRGVZ1",
+					"slug": "f8-1-recit-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie gliederst du die Fortführung einer Erzählung zeitlich sinnvoll?",
+					"concept": "Mit Textstrukturierern wie d’abord, ensuite, soudain, heureusement, finalement sowie passenden Vergangenheitszeiten.",
+					"sample_solution": "Mit Textstrukturierern wie d’abord, ensuite, soudain, heureusement, finalement sowie passenden Vergangenheitszeiten.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-recit"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VM0XQ6HFAQ24CPNAF4",
+			"atom_uri": "urn:zam:atom:01M8HY10VM0XQ6HFAQ24CPNAF4",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-grand-est",
+			"title": "Strasbourg et le Grand Est",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-grand-est",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Die französische Region Grand Est und Strasbourg (auch als Sitz des Europäischen Parlaments) mit Deutschland vergleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Die französische Region Grand Est und Strasbourg (auch als Sitz des Europäischen Parlaments) mit Deutschland vergleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-lesen",
+					"topic_title": "Die französische Region Grand Est und Strasbourg (auch als Sitz des Europäischen Parlaments) mit Deutschland vergleichen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Die französische Region Grand Est und Strasbourg (auch als Sitz des Europäischen Parlaments) mit Deutschland vergleichen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YDV5T8R27NP327SRBW",
+					"slug": "f8-1-grand-est-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche große europäische Institution hält ihre Plenarsitzungen offiziell in Strasbourg (Region Grand Est) ab?",
+					"concept": "das Europäische Parlament",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"das Europäische Parlament",
+							"der Internationale Gerichtshof"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-grand-est"
+				},
+				{
+					"id": "01M8HY10YEYPWDXGNYNK1PWHT1",
+					"slug": "f8-1-grand-est-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wo liegt die Region Grand Est und welcher Fluss bildet dort die Grenze zu Deutschland?",
+					"concept": "Im Nordosten Frankreichs; der Rhein (le Rhin) bildet die Grenze zwischen Grand Est (Strasbourg) und Deutschland.",
+					"sample_solution": "Im Nordosten Frankreichs; der Rhein (le Rhin) bildet die Grenze zwischen Grand Est (Strasbourg) und Deutschland.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-grand-est"
+				},
+				{
+					"id": "01M8HY10YF89J9KYTT6PW61YNX",
+					"slug": "f8-1-grand-est-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worin unterscheidet sich eine französische région (z. B. Grand Est) von einem deutschen Bundesland wie Bayern?",
+					"concept": "Eine région verwaltet u. a. Lycées und den TER, hat aber keine eigene Staatsqualität und keine Landesgesetze wie ein deutsches Bundesland.",
+					"sample_solution": "Eine région verwaltet u. a. Lycées und den TER, hat aber keine eigene Staatsqualität und keine Landesgesetze wie ein deutsches Bundesland.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-grand-est"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VNVQS2X5S3NS5GBC92",
+			"atom_uri": "urn:zam:atom:01M8HY10VNVQS2X5S3NS5GBC92",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-marseille-lille",
+			"title": "Marseille et Lille",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-marseille-lille",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Die Vielfalt des Lebens in französischen Großstädten (immigration, intégration) anhand von Marseille und Lille verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Die Vielfalt des Lebens in französischen Großstädten (immigration, intégration) anhand von Marseille und Lille verstehen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-lesen",
+					"topic_title": "Die Vielfalt des Lebens in französischen Großstädten (immigration, intégration) anhand von Marseille und Lille verstehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YGGQS41QM22GN143SA",
+					"slug": "f8-1-marseille-lille-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "An welchem Meer liegt Marseille und in der Nähe welches Nachbarlands liegt Lille?",
+					"concept": "Marseille liegt am Mittelmeer, Lille im Norden nahe Belgien.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Marseille liegt am Mittelmeer, Lille im Norden nahe Belgien.",
+							"Marseille liegt am Ärmelkanal, Lille an den Pyrenäen."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-marseille-lille"
+				},
+				{
+					"id": "01M8HY10YHV2467XD4PNMMMKA9",
+					"slug": "f8-1-marseille-lille-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum sind Marseille und Lille stark von kultureller Vielfalt (diversité) geprägt?",
+					"concept": "Nach Marseille kamen über den Mittelmeerhafen viele Menschen aus dem Mittelmeerraum und Nordafrika; nach Lille zogen Arbeitskräfte für Bergbau und Textilindustrie (z. B. aus Polen, Italien, Nordafrika).",
+					"sample_solution": "Nach Marseille kamen über den Mittelmeerhafen viele Menschen aus dem Mittelmeerraum und Nordafrika; nach Lille zogen Arbeitskräfte für Bergbau und Textilindustrie (z. B. aus Polen, Italien, Nordafrika).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-marseille-lille"
+				},
+				{
+					"id": "01M8HY10YJT3639WASECDEQ7TW",
+					"slug": "f8-1-marseille-lille-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche zwei Schlüsselbegriffe beschreiben das Einwandern und das Hineinwachsen in das Leben einer Großstadt?",
+					"concept": "l’immigration (Einwanderung) und l’intégration (Integration).",
+					"sample_solution": "l’immigration (Einwanderung) und l’intégration (Integration).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-marseille-lille"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VP9EHWDXK1S6BX2H3T",
+			"atom_uri": "urn:zam:atom:01M8HY10VP9EHWDXK1S6BX2H3T",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-quebec",
+			"title": "Le Québec, province partenaire",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebec",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Die bayerische Partnerprovinz Québec (Montréal, Québec) und die Partnerschaft mit Bayern beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Die bayerische Partnerprovinz Québec (Montréal, Québec) und die Partnerschaft mit Bayern beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-lesen",
+					"topic_title": "Die bayerische Partnerprovinz Québec (Montréal, Québec) und die Partnerschaft mit Bayern beschreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YKD235M3VQB0AMWEH7",
+					"slug": "f8-1-quebec-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Stadt ist die Hauptstadt der kanadischen Provinz Québec?",
+					"concept": "Québec (ohne Artikel; Montréal ist die größte Stadt)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Québec (ohne Artikel; Montréal ist die größte Stadt)",
+							"Montréal"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebec"
+				},
+				{
+					"id": "01M8HY10YMBPSCHSMJK9KDHK42",
+					"slug": "f8-1-quebec-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "An welchem großen Fluss liegen Montréal und Québec, und seit wann ist Québec Partnerprovinz Bayerns?",
+					"concept": "Am Sankt-Lorenz-Strom (le fleuve Saint-Laurent); die Partnerschaft mit Bayern besteht seit 1989.",
+					"sample_solution": "Am Sankt-Lorenz-Strom (le fleuve Saint-Laurent); die Partnerschaft mit Bayern besteht seit 1989.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebec"
+				},
+				{
+					"id": "01M8HY10YNG4AN21BXAGCSPY2D",
+					"slug": "f8-1-quebec-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie verhält sich die Fläche von Québec (ca. 1,7 Mio. km²) im Vergleich zu Bayern?",
+					"concept": "Québec ist mehr als zwanzigmal so groß wie Bayern.",
+					"sample_solution": "Québec ist mehr als zwanzigmal so groß wie Bayern.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebec"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VQDMV6JD5E1YE6JYMG",
+			"atom_uri": "urn:zam:atom:01M8HY10VQDMV6JD5E1YE6JYMG",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-quebecois",
+			"title": "Le français au Québec",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebecois",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10VP9EHWDXK1S6BX2H3T",
+					"type": "soft",
+					"rationale": "Geographische Einordnung der Partnerprovinz vor dem Wortschatz."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Besonderheiten des kanadischen Französisch erkennen und Wörter aus Kontext und Vorwissen erschließen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Besonderheiten des kanadischen Französisch erkennen und Wörter aus Kontext und Vorwissen erschließen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Besonderheiten des kanadischen Französisch erkennen und Wörter aus Kontext und Vorwissen erschließen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YPCSRFKVW7H75D98E3",
+					"slug": "f8-1-quebecois-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Mahlzeit bezeichnet « le dîner » im kanadischen Französisch (Québec)?",
+					"concept": "das Mittagessen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"das Mittagessen",
+							"das Abendessen"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebecois"
+				},
+				{
+					"id": "01M8HY10YQYMZM0SGH6GQP9H5V",
+					"slug": "f8-1-quebecois-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie heißen Frühstück, Mittagessen und Abendessen in Québec im Vergleich zu Frankreich?",
+					"concept": "In Québec: le déjeuner (morgens), le dîner (mittags), le souper (abends); in Frankreich: le petit-déjeuner, le déjeuner, le dîner.",
+					"sample_solution": "In Québec: le déjeuner (morgens), le dîner (mittags), le souper (abends); in Frankreich: le petit-déjeuner, le déjeuner, le dîner.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebecois"
+				},
+				{
+					"id": "01M8HY10YRC9MV7QFB39CQ6GDV",
+					"slug": "f8-1-quebecois-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was bedeuten « la fin de semaine », « le courriel » und die Antwort « Bienvenue ! » in Québec?",
+					"concept": "la fin de semaine = das Wochenende; le courriel = die E-Mail; Bienvenue ! = Gern geschehen! (als Antwort auf Merci !).",
+					"sample_solution": "la fin de semaine = das Wochenende; le courriel = die E-Mail; Bienvenue ! = Gern geschehen! (als Antwort auf Merci !).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-quebecois"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VREC90F069Z46AB3VA",
+			"atom_uri": "urn:zam:atom:01M8HY10VREC90F069Z46AB3VA",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-programme",
+			"title": "Un programme de vacances",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-programme",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprachmittlung",
+					"topic_title": "Längere deutsche Textpassagen über Freizeitangebote und ein Urlaubsprogramm sinngemäß ins Französische übertragen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Längere deutsche Textpassagen über Freizeitangebote und ein Urlaubsprogramm sinngemäß ins Französische übertragen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YSKB7BGJ2DK0BVMJBV",
+					"slug": "f8-1-programme-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie überträgst du einen deutschen Programmpunkt bei der Sprachmittlung richtig ins Französische?",
+					"concept": "sinngemäß mit Uhrzeit, Ort, Preis und knapper Umschreibung unbekannter Eigennamen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"sinngemäß mit Uhrzeit, Ort, Preis und knapper Umschreibung unbekannter Eigennamen",
+							"Wort für Wort mit jedem deutschen Substantiv"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-programme"
+				},
+				{
+					"id": "01M8HY10YTGEKN34DF45ZK3B3R",
+					"slug": "f8-1-programme-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie umschreibst du „eine Stadtführung durch die Altstadt“ auf Französisch?",
+					"concept": "une visite guidée du vieux centre (oder de la vieille ville).",
+					"sample_solution": "une visite guidée du vieux centre (oder de la vieille ville).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-programme"
+				},
+				{
+					"id": "01M8HY10YVMMRT3WWD46K9F38Q",
+					"slug": "f8-1-programme-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie heißt die Donau auf Französisch und wie überträgst du „kostenlos“?",
+					"concept": "die Donau = le Danube; kostenlos = gratuit(e).",
+					"sample_solution": "die Donau = le Danube; kostenlos = gratuit(e).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-programme"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VS6CC66XCSVAFDDJ6Z",
+			"atom_uri": "urn:zam:atom:01M8HY10VS6CC66XCSVAFDDJ6Z",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-chateau",
+			"title": "Au château fort",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chateau",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Einblicke in das Leben im Mittelalter (Rittertum und Burg) auf Französisch beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Einblicke in das Leben im Mittelalter (Rittertum und Burg) auf Französisch beschreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YWW99VS03NEYJ7118F",
+					"slug": "f8-1-chateau-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet « le donjon » bei einer mittelalterlichen Burg (Achtung: falscher Freund!)?",
+					"concept": "der höchste Haupt- und Wohnturm (Bergfried)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"der höchste Haupt- und Wohnturm (Bergfried)",
+							"das unterirdische Kellerverlies"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chateau"
+				},
+				{
+					"id": "01M8HY10YX8Y7HZPA26SMPNKMP",
+					"slug": "f8-1-chateau-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was sind « les douves », « le pont-levis » und « le rempart » einer Burg?",
+					"concept": "les douves = der Wassergraben, le pont-levis = die Zugbrücke über dem Graben, le rempart = die Wehrmauer mit Zinnen.",
+					"sample_solution": "les douves = der Wassergraben, le pont-levis = die Zugbrücke über dem Graben, le rempart = die Wehrmauer mit Zinnen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chateau"
+				},
+				{
+					"id": "01M8HY10YYT749FXKD7KQ2SFJW",
+					"slug": "f8-1-chateau-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie heißt „ein Ritter im Mittelalter“ auf Französisch?",
+					"concept": "un chevalier au Moyen Âge.",
+					"sample_solution": "un chevalier au Moyen Âge.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chateau"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VTTFPWKQZCCRKVQK43",
+			"atom_uri": "urn:zam:atom:01M8HY10VTTFPWKQZCCRKVQK43",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-sport-fetes",
+			"title": "Tour de France, Roland-Garros et Fête de la musique",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sport-fetes",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Bekannte französische Sportereignisse und Veranstaltungen (Tour de France, Roland-Garros, Fête de la musique) kennen und beschreiben",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Bekannte französische Sportereignisse und Veranstaltungen (Tour de France, Roland-Garros, Fête de la musique) kennen und beschreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10YZ9C7940AP7HWEQQH2",
+					"slug": "f8-1-sport-fetes-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "An welchem Datum findet in Frankreich jedes Jahr die Fête de la musique statt?",
+					"concept": "am 21. Juni",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"am 21. Juni",
+							"am 14. Juli"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sport-fetes"
+				},
+				{
+					"id": "01M8HY10Z0P5MDBW9RDZ7XBJS2",
+					"slug": "f8-1-sport-fetes-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wofür stehen Roland-Garros und das maillot jaune?",
+					"concept": "Roland-Garros ist das Pariser Sandplatz-Tennisturnier (Mai/Juni); das maillot jaune trägt der Gesamtführende der Tour de France (Juli).",
+					"sample_solution": "Roland-Garros ist das Pariser Sandplatz-Tennisturnier (Mai/Juni); das maillot jaune trägt der Gesamtführende der Tour de France (Juli).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sport-fetes"
+				},
+				{
+					"id": "01M8HY10Z13T2JF8ZWVQ8MA9DR",
+					"slug": "f8-1-sport-fetes-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was ist das Besondere an der Fête de la musique?",
+					"concept": "Am 21. Juni spielen Profi- und Amateurmusiker überall im Freien kostenlose Konzerte auf Straßen und Plätzen.",
+					"sample_solution": "Am 21. Juni spielen Profi- und Amateurmusiker überall im Freien kostenlose Konzerte auf Straßen und Plätzen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sport-fetes"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VVCTBVD29Y114QVFF5",
+			"atom_uri": "urn:zam:atom:01M8HY10VVCTBVD29Y114QVFF5",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-actualite",
+			"title": "L’actualité en français",
+			"domain": "franzoesisch/klasse-8/f1/espaces",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-actualite",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-espaces",
+					"topic_title": "Grand Est, villes et Québec"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Aktuelle Anlässe altersgemäß recherchieren und als klaren, orthographisch korrekten Artikel für die Schülerzeitung verfassen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Aktuelle Anlässe altersgemäß recherchieren und als klaren, orthographisch korrekten Artikel für die Schülerzeitung verfassen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Z2P4P0ZJ1WY1TB9KYH",
+					"slug": "f8-1-actualite-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie gehst du beim Schreiben über aktuelle Anlässe mit Zahlen, Terminen und Ergebnissen um?",
+					"concept": "Eigene Fakten in verlässlichen Quellen prüfen und nie Zahlen erfinden",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eigene Fakten in verlässlichen Quellen prüfen und nie Zahlen erfinden",
+							"Passende Schätzwerte frei erfinden"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-actualite"
+				},
+				{
+					"id": "01M8HY10Z3GBRMKQ14AVR27G44",
+					"slug": "f8-1-actualite-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche vier Grundfragen beantwortet der Vorspann (le chapeau) eines Zeitungsartikels?",
+					"concept": "Qui ? Quoi ? Où ? Quand ? (Wer, was, wo, wann).",
+					"sample_solution": "Qui ? Quoi ? Où ? Quand ? (Wer, was, wo, wann).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-actualite"
+				},
+				{
+					"id": "01M8HY10Z45D426DWA0E87Q3BB",
+					"slug": "f8-1-actualite-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie ist ein sauber gegliederter Schülerzeitungsartikel auf Französisch aufgebaut?",
+					"concept": "Titre (kurze Überschrift) → Chapeau (W-Fragen) → Corps (Details mit belegten Fakten) → Source (Quellenangabe).",
+					"sample_solution": "Titre (kurze Überschrift) → Chapeau (W-Fragen) → Corps (Details mit belegten Fakten) → Source (Quellenangabe).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-actualite"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VWFATB474WEEPMEJ6J",
+			"atom_uri": "urn:zam:atom:01M8HY10VWFATB474WEEPMEJ6J",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-musique-medias",
+			"title": "Musique et médias",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-musique-medias",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Über aktuelle Unterhaltungsmusik sowie Medien (TV, Film, Buch, Jugendzeitschriften, digitale Medien) sprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Über aktuelle Unterhaltungsmusik sowie Medien (TV, Film, Buch, Jugendzeitschriften, digitale Medien) sprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Über aktuelle Unterhaltungsmusik sowie Medien (TV, Film, Buch, Jugendzeitschriften, digitale Medien) sprechen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Z5RGG2MZVDBN0XQV6D",
+					"slug": "f8-1-musique-medias-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welchen Artikel setzt du nach aimer, adorer oder préférer vor Musikrichtungen oder Medien?",
+					"concept": "den bestimmten Artikel (le, la, l’, les)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"den bestimmten Artikel (le, la, l’, les)",
+							"den Teilungsartikel (du, de la, des)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-musique-medias"
+				},
+				{
+					"id": "01M8HY10Z6Q24CBRP2RSSVZNP2",
+					"slug": "f8-1-musique-medias-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Nenne vier französische Ausdrücke für verschiedene Medien (Buch, Zeitschrift, Film, digitale Medien).",
+					"concept": "un roman / une BD, une revue (pour jeunes), un film / un documentaire, les médias numériques / une chaîne vidéo.",
+					"sample_solution": "un roman / une BD, une revue (pour jeunes), un film / un documentaire, les médias numériques / une chaîne vidéo.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-musique-medias"
+				},
+				{
+					"id": "01M8HY10Z7443N4ZQE3AJRQ0T4",
+					"slug": "f8-1-musique-medias-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übersetze und begründe: « Ich liebe aktuelle französische Lieder, weil der Rhythmus mitreißend ist. »",
+					"concept": "J’adore les chansons françaises actuelles parce que le rythme est entraînant.",
+					"sample_solution": "J’adore les chansons françaises actuelles parce que le rythme est entraînant.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-musique-medias"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VXZ5FGM5374DJYTARV",
+			"atom_uri": "urn:zam:atom:01M8HY10VXZ5FGM5374DJYTARV",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-registre",
+			"title": "Langage familier et argot des jeunes",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-registre",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Sprachebenen (familier, standard, soutenu) unterscheiden und Jugendjargon zurückhaltend sowie situationsgerecht einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb2",
+					"topic_title": "Sprachebenen (familier, standard, soutenu) unterscheiden und Jugendjargon zurückhaltend sowie situationsgerecht einsetzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10Z8XG11YG8R1H9T9NWX",
+					"slug": "f8-1-registre-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In welcher Situation ist das français familier (z. B. « T’as vu ce bouquin ? ») unangebracht?",
+					"concept": "gegenüber Erwachsenen, Lehrkräften, Gastfamilien und in formellen Mails",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"gegenüber Erwachsenen, Lehrkräften, Gastfamilien und in formellen Mails",
+							"in einem kurzen Chat unter sehr engen Freunden"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-registre"
+				},
+				{
+					"id": "01M8HY10Z9R6VK4QAJ17QT3HM0",
+					"slug": "f8-1-registre-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie lautet die Standardsprache für « T’as trop de boulot dans ce bouquin »?",
+					"concept": "Tu as beaucoup de travail dans ce livre.",
+					"sample_solution": "Tu as beaucoup de travail dans ce livre.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-registre"
+				},
+				{
+					"id": "01M8HY10ZA76X6S6MAZVJD07EJ",
+					"slug": "f8-1-registre-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum solltest du Jugendjargon (argot des jeunes) vor allem verstehen, aber selbst zurückhaltend verwenden?",
+					"concept": "Um Lieder und Podcasts zu verstehen, ohne gegenüber Gesprächspartnern unhöflich oder unpassend zu wirken.",
+					"sample_solution": "Um Lieder und Podcasts zu verstehen, ohne gegenüber Gesprächspartnern unhöflich oder unpassend zu wirken.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-registre"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VYAFGT3V8487JXYRPF",
+			"atom_uri": "urn:zam:atom:01M8HY10VYAFGT3V8487JXYRPF",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-chat-rap",
+			"title": "Chat, rap et nétiquette",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chat-rap",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10VXZ5FGM5374DJYTARV",
+					"type": "soft",
+					"rationale": "Registerbewusstsein unterstützt Netiquette in digitalen Beiträgen."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Texte unter bestimmten Vorgaben (Beiträge zu Internetchats, kurze Rap-Texte) unter Beachtung von Netiquette und Datenschutz verfassen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Texte unter bestimmten Vorgaben (Beiträge zu Internetchats, kurze Rap-Texte) unter Beachtung von Netiquette und Datenschutz verfassen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZBVXZDD64Z3WTJW7Z8",
+					"slug": "f8-1-chat-rap-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was gebietet der Datenschutz (la protection des données) in einem Schüler-Chat im Netz?",
+					"concept": "keine Privatadressen, Telefonnummern oder Fotos anderer ohne Zustimmung posten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"keine Privatadressen, Telefonnummern oder Fotos anderer ohne Zustimmung posten",
+							"immer den vollständigen Namen und die Wohnadresse angeben"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chat-rap"
+				},
+				{
+					"id": "01M8HY10ZCYA7X33TDA7W5F4X8",
+					"slug": "f8-1-chat-rap-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was gehört zu einer guten Netiquette in einem französischen Austauschforum?",
+					"concept": "Freundliche Anrede (« Salut à tous ! »), respektvolle Rückmeldung zu anderen Beiträgen und sachliche Kritik.",
+					"sample_solution": "Freundliche Anrede (« Salut à tous ! »), respektvolle Rückmeldung zu anderen Beiträgen und sachliche Kritik.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chat-rap"
+				},
+				{
+					"id": "01M8HY10ZDB5SX0Q78F6ZRHB2M",
+					"slug": "f8-1-chat-rap-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welches gestaltende Merkmal unterscheidet eine kurze Rap-Strophe von einer normalen Chatnachricht?",
+					"concept": "Rhythmus und Endreime in kurzen Zeilen (z. B. chanson / leçon).",
+					"sample_solution": "Rhythmus und Endreime in kurzen Zeilen (z. B. chanson / leçon).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-chat-rap"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10VZ8050H4NS4ZK91J35",
+			"atom_uri": "urn:zam:atom:01M8HY10VZ8050H4NS4ZK91J35",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-expose",
+			"title": "Mon mini-exposé",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-expose",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprechen",
+					"topic_title": "Kurze Vorträge zu vertrauten Themen mithilfe von Notizen und ggf. digitalen Präsentationsformen strukturieren und halten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Kurze Vorträge zu vertrauten Themen mithilfe von Notizen und ggf. digitalen Präsentationsformen strukturieren und halten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Kurze Vorträge zu vertrauten Themen mithilfe von Notizen und ggf. digitalen Präsentationsformen strukturieren und halten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-aussprache",
+					"topic_title": "Kurze Vorträge zu vertrauten Themen mithilfe von Notizen und ggf. digitalen Präsentationsformen strukturieren und halten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZE90EMGZ1PXYXNC75S",
+					"slug": "f8-1-expose-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was gehört während eines Kurzvortrags auf deine Notizkarte oder Präsentationsfolie?",
+					"concept": "Überschrift, knappe Stichpunkte (mots-clés) und ggf. ein Bild mit Quelle",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Überschrift, knappe Stichpunkte (mots-clés) und ggf. ein Bild mit Quelle",
+							"der komplette ausformulierte Text zum Ablesen"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-expose"
+				},
+				{
+					"id": "01M8HY10ZFD25MAY7AXT6FXW7A",
+					"slug": "f8-1-expose-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Mit welchen französischen Wendungen kündigst du einen Vortrag an und beendest ihn?",
+					"concept": "Einleitung: « Aujourd’hui, je vais vous présenter … » · Schluss: « Merci de votre attention ! Avez-vous des questions ? ».",
+					"sample_solution": "Einleitung: « Aujourd’hui, je vais vous présenter … » · Schluss: « Merci de votre attention ! Avez-vous des questions ? ».",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-expose"
+				},
+				{
+					"id": "01M8HY10ZGBR0K99J4JG6N9VD5",
+					"slug": "f8-1-expose-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Gliederungsmarker verbinden den Hauptteil eines Mini-Vortrags flüssig?",
+					"concept": "D’abord … Ensuite … Enfin …",
+					"sample_solution": "D’abord … Ensuite … Enfin …",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-expose"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10W0BVZZ1JYRPHYFJAWG",
+			"atom_uri": "urn:zam:atom:01M8HY10W0BVZZ1JYRPHYFJAWG",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-mots",
+			"title": "Préfixes, suffixes, mots composés",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mots",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Wortbildung (Präfixe, Suffixe, Komposita), Wortfelder und Wortfamilien nutzen, um Wortschatz zu erweitern und neue Wörter zu erschließen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Wortbildung (Präfixe, Suffixe, Komposita), Wortfelder und Wortfamilien nutzen, um Wortschatz zu erweitern und neue Wörter zu erschließen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Wortbildung (Präfixe, Suffixe, Komposita), Wortfelder und Wortfamilien nutzen, um Wortschatz zu erweitern und neue Wörter zu erschließen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZH5WVYDG5BHRWRFR79",
+					"slug": "f8-1-mots-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Bedeutung verleiht das Präfix « re- » einem Verb wie « relire » oder « refaire »?",
+					"concept": "wieder / noch einmal",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"wieder / noch einmal",
+							"Gegenteil / Verneinung"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mots"
+				},
+				{
+					"id": "01M8HY10ZJY6W5QJZ45CJE6NSC",
+					"slug": "f8-1-mots-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie bildet sich das verneinende Präfix in- vor p oder b und was bedeutet « impossible »?",
+					"concept": "Vor p und b wird in- zu im-; impossible bedeutet „unmöglich“.",
+					"sample_solution": "Vor p und b wird in- zu im-; impossible bedeutet „unmöglich“.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mots"
+				},
+				{
+					"id": "01M8HY10ZK0MKEVNJMZ97N3Z3A",
+					"slug": "f8-1-mots-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Woran erkennst du bei « un chanteur / une actrice » und « une chanson » den Unterschied zwischen Person und Sache?",
+					"concept": "Die Suffixe -eur / -euse (bzw. -teur / -trice) bezeichnen handelnde Personen, während Basisnomen wie le chant / la chanson die Sache nennen.",
+					"sample_solution": "Die Suffixe -eur / -euse (bzw. -teur / -trice) bezeichnen handelnde Personen, während Basisnomen wie le chant / la chanson die Sache nennen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-mots"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10W1K35DY80SEKDEQ20W",
+			"atom_uri": "urn:zam:atom:01M8HY10W1K35DY80SEKDEQ20W",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-paraphrase",
+			"title": "Dire autrement",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-paraphrase",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-sprachmittlung",
+					"topic_title": "Sprachliche Lücken durch Umschreibungen mit Relativsätzen sowie Synonyme und Antonyme überbrücken",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Sprachliche Lücken durch Umschreibungen mit Relativsätzen sowie Synonyme und Antonyme überbrücken",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZM41GSG1NAQG4GC8KP",
+					"slug": "f8-1-paraphrase-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Mit welchem Relativpronomen umschreibst du einen Ort wie « une gare » (« C’est un endroit … »)?",
+					"concept": "où (C’est un endroit où …)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"où (C’est un endroit où …)",
+							"qui (C’est un endroit qui …)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-paraphrase"
+				},
+				{
+					"id": "01M8HY10ZNKF6KJM4FP0EV9YQC",
+					"slug": "f8-1-paraphrase-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Umschreibe « le médecin » und « le parapluie » mithilfe eines Relativsatzes.",
+					"concept": "le médecin: C’est une personne qui soigne les malades. le parapluie: C’est un objet qu’on utilise quand il pleut.",
+					"sample_solution": "le médecin: C’est une personne qui soigne les malades. le parapluie: C’est un objet qu’on utilise quand il pleut.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-paraphrase"
+				},
+				{
+					"id": "01M8HY10ZPARHE3HNQMNQFD1A3",
+					"slug": "f8-1-paraphrase-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie kannst du ein fehlendes Adjektiv über ein Antonym oder Synonym ersetzen (Beispiel: bon marché / content)?",
+					"concept": "Mit verneintem Gegenteil (« ce n’est pas cher ») oder Synonym (« heureux / ravi »).",
+					"sample_solution": "Mit verneintem Gegenteil (« ce n’est pas cher ») oder Synonym (« heureux / ravi »).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-paraphrase"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10W2SQSQRRZ22MSD9HB2",
+			"atom_uri": "urn:zam:atom:01M8HY10W2SQSQRRZ22MSD9HB2",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-outils",
+			"title": "Dictionnaire, fiches et correcteur",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-outils",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Wörterbücher, Nachschlagewerke, fiches d’écriture, Fehlerprotokolle und digitale Prüfwerkzeuge gezielt einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-wortschatz",
+					"topic_title": "Wörterbücher, Nachschlagewerke, fiches d’écriture, Fehlerprotokolle und digitale Prüfwerkzeuge gezielt einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-aussprache",
+					"topic_title": "Wörterbücher, Nachschlagewerke, fiches d’écriture, Fehlerprotokolle und digitale Prüfwerkzeuge gezielt einsetzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb3",
+					"topic_title": "Wörterbücher, Nachschlagewerke, fiches d’écriture, Fehlerprotokolle und digitale Prüfwerkzeuge gezielt einsetzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZQ3JKKV6F5R3VT0P34",
+					"slug": "f8-1-outils-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was zeigt die Abkürzung « n. f. » hinter einem Wort im französischen Wörterbuch?",
+					"concept": "nom féminin (weibliches Nomen → la / une)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"nom féminin (weibliches Nomen → la / une)",
+							"nouvelle forme (unregelmäßiges Verb)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-outils"
+				},
+				{
+					"id": "01M8HY10ZRBGN47X6VJFX1JBRS",
+					"slug": "f8-1-outils-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie wählst du bei einem mehrdeutigen Wort wie « glace » im Wörterbuch die richtige Übersetzung?",
+					"concept": "Über die Wortart, die nummerierten Bedeutungen und vor allem die französischen Beispielsätze im Kontext (Eis vs. Speiseeis vs. Spiegel).",
+					"sample_solution": "Über die Wortart, die nummerierten Bedeutungen und vor allem die französischen Beispielsätze im Kontext (Eis vs. Speiseeis vs. Spiegel).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-outils"
+				},
+				{
+					"id": "01M8HY10ZSCXJRSTSBQB87CQ7R",
+					"slug": "f8-1-outils-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worauf achtest du beim Einsatz einer digitalen Rechtschreib- und Grammatikprüfung?",
+					"concept": "Dokumentsprache bewusst auf Französisch stellen und jeden Korrekturvorschlag mithilfe der eigenen fiche d’écriture selbst prüfen.",
+					"sample_solution": "Dokumentsprache bewusst auf Französisch stellen und jeden Korrekturvorschlag mithilfe der eigenen fiche d’écriture selbst prüfen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-outils"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10W3HCY9GHK4E2E9PQ7X",
+			"atom_uri": "urn:zam:atom:01M8HY10W3HCY9GHK4E2E9PQ7X",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-sons",
+			"title": "Suspense, solennel, but",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sons",
+			"prerequisites": [
+				{
+					"atom_id": "01M8HY10W2SQSQRRZ22MSD9HB2",
+					"type": "soft",
+					"rationale": "IPA-Lautschrift aus Wörterbucheinträgen gezielt für Ausnahmen nutzen."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.2-aussprache",
+					"topic_title": "Abweichende Graphem-Phonem-Beziehungen (suspense, solennel, Auslaut bei but) mithilfe von IPA und Hörbeispielen korrekt aussprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-horen",
+					"topic_title": "Abweichende Graphem-Phonem-Beziehungen (suspense, solennel, Auslaut bei but) mithilfe von IPA und Hörbeispielen korrekt aussprechen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb1.1-schreiben",
+					"topic_title": "Abweichende Graphem-Phonem-Beziehungen (suspense, solennel, Auslaut bei but) mithilfe von IPA und Hörbeispielen korrekt aussprechen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZTCQM897G4MQC3Z4WX",
+					"slug": "f8-1-sons-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie spricht man die Silbe -enn- im Wort « solennel » aus?",
+					"concept": "wie ein kurzes a: [sɔ.la.nɛl]",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"wie ein kurzes a: [sɔ.la.nɛl]",
+							"als Nasalvokal: [sɔ.lɑ̃.nɛl]"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sons"
+				},
+				{
+					"id": "01M8HY10ZV3C9NWQPJYSADR89W",
+					"slug": "f8-1-sons-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Besonderheit gilt am Wortende von « le suspense » und « le but »?",
+					"concept": "Bei suspense [sys.pɛns] wird das abschließende s gesprochen; bei le but [byt] klingt das finale -t meist mit (besonders am Satzende).",
+					"sample_solution": "Bei suspense [sys.pɛns] wird das abschließende s gesprochen; bei le but [byt] klingt das finale -t meist mit (besonders am Satzende).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sons"
+				},
+				{
+					"id": "01M8HY10ZWZ67CWKH0GEVX9WHP",
+					"slug": "f8-1-sons-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wozu hilft dir die IPA-Lautschrift im Wörterbuch bei unbekannten Wörtern?",
+					"concept": "Sie zeigt eindeutig Laute wie Nasale oder abweichende Aussprachen (z. B. suspense [sys.pɛns]), die sich nicht aus der Schreibung erraten lassen.",
+					"sample_solution": "Sie zeigt eindeutig Laute wie Nasale oder abweichende Aussprachen (z. B. suspense [sys.pɛns]), die sich nicht aus der Schreibung erraten lassen.",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-sons"
+				}
+			]
+		},
+		{
+			"id": "01M8HY10W4J0VXETKDNZRQ5DJY",
+			"atom_uri": "urn:zam:atom:01M8HY10W4J0VXETKDNZRQ5DJY",
+			"namespace": "zam-academy-franzoesisch-gymnasium-8",
+			"slug": "f8-1-valences",
+			"title": "Aider quelqu’un, téléphoner à quelqu’un",
+			"domain": "franzoesisch/klasse-8/f1/medias",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-valences",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "franzoesisch-gymnasium-8",
+					"topic_code": "f1-medias",
+					"topic_title": "Médias, langue et méthodes"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb5",
+					"topic_title": "Verbvalenzen des Französischen sicher anwenden und falsche Übersetzungen aus dem Deutschen vermeiden",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "franzoesisch",
+					"topic_code": "f1-lb4",
+					"topic_title": "Verbvalenzen des Französischen sicher anwenden und falsche Übersetzungen aus dem Deutschen vermeiden",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8HY10ZX26423WXHV7XY3000",
+					"slug": "f8-1-valences-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welches Objektpronomen braucht « téléphoner » für eine Person (Ich rufe ihn/sie an)?",
+					"concept": "lui (Je lui téléphone.)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"lui (Je lui téléphone.)",
+							"le / la (Je le téléphone.)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-valences"
+				},
+				{
+					"id": "01M8HY10ZYYXVBZ6JQB3AEDP0M",
+					"slug": "f8-1-valences-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum ist « J’attends pour le bus » falsch, und wie heißt es richtig?",
+					"concept": "attendre verlangt im Französischen ein direktes Objekt ohne Präposition: « J’attends le bus. » (ebenso: aider quelqu’un, chercher quelque chose).",
+					"sample_solution": "attendre verlangt im Französischen ein direktes Objekt ohne Präposition: « J’attends le bus. » (ebenso: aider quelqu’un, chercher quelque chose).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-valences"
+				},
+				{
+					"id": "01M8HY10ZZFXKFCEZNBC3VABPX",
+					"slug": "f8-1-valences-transfer",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie unterscheidest du die Präpositionen nach « jouer » bei Sport und Musikinstrument?",
+					"concept": "Sport und Spiele mit à (jouer au foot / aux cartes); Musikinstrumente mit de (jouer de la guitare / du piano).",
+					"sample_solution": "Sport und Spiele mit à (jouer au foot / aux cartes); Musikinstrumente mit de (jouer de la guitare / du piano).",
+					"source_link": "https://academy.zam-os.org/franzoesisch-gymnasium-8/#lesson=f8-1-valences"
+				}
+			]
+		}
+	]
+}

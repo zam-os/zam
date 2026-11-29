@@ -522,6 +522,11 @@ function slugForItem(atom: KvtAtom, item: KvtPracticeItem): string {
   return `${base}-${tier}-${item.id.slice(-6).toLowerCase()}`;
 }
 
+/** Public Academy slugs are chosen per package, while token addresses are unique per library. */
+function academyCollisionSlug(slug: string, itemId: string): string {
+  return `${slug}-${itemId.toLowerCase()}`;
+}
+
 /**
  * The fast check as stored: canonical JSON, or null.
  *
@@ -1098,6 +1103,8 @@ async function installTileInTransaction(
   opts: InstallKvtOptions = {},
 ): Promise<InstallKvtResult> {
   const onProgress = opts.onProgress;
+  const publicAcademy =
+    !opts.provider && tileInNamespace(tile.tile_id, "zam-academy");
   return db.transaction(async (tx) => {
     // Serialize the ownership checks with other tile installs on PostgreSQL.
     if (tx.dialect === "postgres") {
@@ -1158,6 +1165,7 @@ async function installTileInTransaction(
     let atomPrereqs = 0;
     let tokenPrereqs = 0;
     let itemsSuperseded = 0;
+    const tokenAtAddress = tx.prepare("SELECT id FROM tokens WHERE slug = ?");
 
     for (const atom of tile.atoms) {
       await tx
@@ -1282,10 +1290,16 @@ async function installTileInTransaction(
         };
         const existing = await getTokenById(tx, item.id);
         if (!existing) {
-          const slug = slugForItem(atom, item);
-          const holder = (await tx
-            .prepare("SELECT id FROM tokens WHERE slug = ?")
-            .get(slug)) as { id: string } | undefined;
+          let slug = slugForItem(atom, item);
+          let holder = (await tokenAtAddress.get(slug)) as
+            | { id: string }
+            | undefined;
+          if (holder && publicAcademy) {
+            slug = academyCollisionSlug(slug, item.id);
+            holder = (await tokenAtAddress.get(slug)) as
+              | { id: string }
+              | undefined;
+          }
           if (holder) {
             throw new Error(
               `Practice item ${item.id} claims address ${slug}, which ` +
@@ -1351,10 +1365,18 @@ async function installTileInTransaction(
         // A published address must not change under a learner. Silently
         // ignoring the new value was the third way this could go: not applied,
         // not refused, just gone.
-        if (item.slug?.trim() && item.slug.trim() !== existing.slug) {
+        const declaredSlug = item.slug?.trim();
+        if (
+          declaredSlug &&
+          declaredSlug !== existing.slug &&
+          !(
+            publicAcademy &&
+            academyCollisionSlug(declaredSlug, item.id) === existing.slug
+          )
+        ) {
           throw new Error(
             `Item ${item.id} is published as ${existing.slug}; ` +
-              `tile ${tile.tile_id} renames it to ${item.slug.trim()}. ` +
+              `tile ${tile.tile_id} renames it to ${declaredSlug}. ` +
               `Slugs are immutable — mint a new item or keep the address.`,
           );
         }

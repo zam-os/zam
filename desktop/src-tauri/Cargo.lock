@@ -5380,7 +5380,7 @@ dependencies = [
 
 [[package]]
 name = "zam-app"
-version = "0.69.0"
+version = "0.70.0"
 dependencies = [
  "block2",
  "objc2",

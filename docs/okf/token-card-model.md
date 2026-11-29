@@ -8,7 +8,7 @@ tags:
   - tokens
   - cards
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/token-card-model.md"
-timestamp: 2026-11-26T06:00:00.000Z
+timestamp: 2026-11-28T21:52:06.040Z
 ---
 
 ZAM's published central-learning model separates five objects:
@@ -262,6 +262,11 @@ area.
   bundled copy is older and enrols through `enrolBundledCell`, with the
   fetched tile as `resolveTile`.
 - **„Aktualisieren“** installs the newer catalog version of one held cell.
+- **Local item addresses.** Two public Academy packages can publish the same
+  readable item slug for different practice-item IDs. A new item whose slug
+  is already taken receives its own ID as a suffix in the library. A later
+  install of either item keeps its stored address. Cards and review histories
+  belong to their item IDs and move only through declared `replaces`.
 - **Progress.** Desktop and Mobile show a bar from the start of taking or
   updating a cell. Installation counts prepared practice items. Enrolment
   checks each distinct in-scope atom once and counts checked items, including
@@ -749,6 +754,14 @@ Geographie 7, and 4 in Geschichte 7) with no `retired_items`. All source
 `de-by:` school cells remain bundled for existing learners and are not offered
 for first-time enrolment in learner UI (ADR 2026-11-22).
 
+Release 0.70.0 bundles 131 Academy cells. The French 6 Gymnasium split
+keeps the same practice-item IDs across the first- and second-language
+packages, including all 138 items moved to the second-language package.
+The new bundles declare 33 approved legacy replacements through `replaces`.
+Four individually approved Economics and Law items leave the review queue
+through `retired_items` and retain their review history. All source
+`de-by:` school cells remain bundled.
+
 Different cells may reuse the same atom and some of the same practice items.
 Installation status therefore checks every declared atom and item id, while
 enrolment status checks personal card coverage of every in-scope atom. Personal
@@ -758,7 +771,7 @@ changed mappings require real re-retrieval.
 
 # Citations
 - Code: `desktop/src/cell-import-progress.ts`, `desktop/src/academy-list.ts`, `src/kernel/library/item-replacements.ts`, `src/kernel/library/kvt-attach.ts`
-- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`
+- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`
 - [ADR 2026-11-22 — ZAM Academy Index Browser and Removal of the Curriculum Wizard](../adr/2026-11-22-academy-index-browser-and-wizard-removal.md)
 - [ADR 2026-10-26 — Explicit Withdrawal of Published Curriculum Bindings](../adr/2026-10-26-curriculum-binding-withdrawals.md)
 - [ADR 2026-10-19 — ZAM Academy Cells](../adr/2026-10-19-zam-academy-cells.md)

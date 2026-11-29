@@ -551,6 +551,7 @@ export const WELTWISSEN_SUBJECT_ALIASES: Readonly<
   bwr: { subject: "wirtschaft-recht", area: "rechnungswesen" },
   pug: { subject: "politik-und-gesellschaft" },
   wirtschaft: { subject: "wirtschaft-recht" },
+  wib: { subject: "wirtschaft-recht" },
   recht: { subject: "wirtschaft-recht" },
   wirtschaft_recht: { subject: "wirtschaft-recht" },
   nut: { subject: "biologie" },
