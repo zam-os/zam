@@ -8,7 +8,7 @@ tags:
   - surfaces
   - plugins
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/mcp-surfaces.md"
-timestamp: 2026-11-15T12:00:00.000Z
+timestamp: 2026-11-30T19:40:25.356Z
 ---
 
 `zam mcp` starts ZAM's stdio **Model Context Protocol** server. It is the
@@ -390,6 +390,18 @@ carries the reason a model may call it and the options it may not pass.
 Arbitrary settings, secret-bearing configuration, trusted folders and model
 endpoint confirmation remain excluded (see
 [agent-trust-model.md](agent-trust-model.md)).
+
+## Tool-call timeouts
+
+A host can open a panel and omit the `serverTools` capability. Until
+the panel receives its first tool result, Recall allows 10 seconds for
+its review queue on such a host. Other tool calls use the MCP SDK's
+default timeout, including model feedback and any write.
+
+A timeout reports the tool, the host name and version when available,
+and the advertised capability names. The panel cannot confirm the
+outcome of a timed-out request. ZAM Desktop is the fallback, and
+Recall's queue message also offers `zam learn`.
 
 ## Host-owned placement
 
