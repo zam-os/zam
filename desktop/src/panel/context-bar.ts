@@ -35,6 +35,7 @@
  */
 
 import type { App } from "@modelcontextprotocol/ext-apps";
+import { ErrorCode } from "@modelcontextprotocol/sdk/types.js";
 import { t, tf } from "../i18n.js";
 
 // ── Wire shapes (mirror src/vscode-extension/companion-context.ts) ────────
@@ -376,41 +377,15 @@ export function fallbackContextBarState(
 // bundleable regardless: `@modelcontextprotocol/ext-apps` is already a
 // shared dependency of every one of them, not a new import surface.
 
-/**
- * Timeout for a tool call on a host that did not advertise `serverTools`.
- * Such a host may still forward the call (the capability is optional in
- * practice), so the call is tried, but not for the SDK's full 60 s.
- */
-export const UNADVERTISED_TOOL_CALL_TIMEOUT_MS = 10_000;
-
-/** JSON-RPC code the MCP SDK uses for a request that timed out. */
-const REQUEST_TIMEOUT_CODE = -32001;
+const INITIAL_RECALL_QUEUE_TIMEOUT_MS = 10_000;
 
 function isRequestTimeout(error: unknown): boolean {
   return (
     typeof error === "object" &&
     error !== null &&
-    (error as { code?: unknown }).code === REQUEST_TIMEOUT_CODE
+    "code" in error &&
+    error.code === ErrorCode.RequestTimeout
   );
-}
-
-/**
- * Host name/version and advertised capability keys, for diagnostics. Only
- * the capability names are shown, never their values.
- */
-export function describeHost(app: App): {
-  host: string;
-  capabilities: string;
-} {
-  const version = app.getHostVersion();
-  const host = version
-    ? `${version.name}${version.version ? ` ${version.version}` : ""}`
-    : t("panel_host_unknown");
-  const keys = Object.keys(app.getHostCapabilities() ?? {});
-  return {
-    host,
-    capabilities: keys.length > 0 ? keys.join(", ") : t("panel_host_none"),
-  };
 }
 
 /**
@@ -423,30 +398,45 @@ export function describeHost(app: App): {
 export function createCallTool(
   app: App,
 ): (name: string, args: Record<string, unknown>) => Promise<unknown> {
+  let receivedToolResult = false;
   return async (name, args) => {
-    // A host that renders the panel but never forwards `tools/call` to the
-    // server leaves the request to the SDK's 60 s timeout, which surfaces as
-    // a bare "MCP error -32001: Request timed out". A host that does not
-    // advertise `serverTools` gets a short budget instead, and either way a
-    // timeout is reported with the host's name and capabilities, so the
-    // learner sees why the panel cannot load and where to go instead.
     const capabilities = app.getHostCapabilities();
-    const advertised =
-      capabilities === undefined || Boolean(capabilities.serverTools);
+    const serverToolsUnadvertised =
+      capabilities !== undefined && !capabilities.serverTools;
+    const loadsRecallQueue = name === "zam_get_reviews";
+    // The initial queue read doubles as a check for hosts that display the
+    // panel without forwarding calls. A tool result confirms the call path.
+    const options =
+      loadsRecallQueue && serverToolsUnadvertised && !receivedToolResult
+        ? { timeout: INITIAL_RECALL_QUEUE_TIMEOUT_MS }
+        : undefined;
     let result: Awaited<ReturnType<App["callServerTool"]>>;
     try {
-      result = await app.callServerTool(
-        { name, arguments: args },
-        advertised ? undefined : { timeout: UNADVERTISED_TOOL_CALL_TIMEOUT_MS },
-      );
+      result = await app.callServerTool({ name, arguments: args }, options);
+      receivedToolResult = true;
     } catch (error) {
       if (!isRequestTimeout(error)) throw error;
-      throw new Error(
-        tf(
-          advertised ? "panel_tool_call_timeout" : "panel_host_no_server_tools",
-          { tool: name, ...describeHost(app) },
-        ),
+      const hostInfo = app.getHostVersion();
+      const host =
+        [hostInfo?.name, hostInfo?.version].filter(Boolean).join(" ") ||
+        t("panel_host_unknown");
+      const capabilityNames = Object.keys(capabilities ?? {}).join(", ");
+      const message = tf(
+        serverToolsUnadvertised
+          ? "panel_host_no_server_tools"
+          : "panel_tool_call_timeout",
+        {
+          tool: name,
+          host,
+          capabilities: capabilityNames || t("panel_host_none"),
+        },
       );
+      const fallback = t(
+        loadsRecallQueue
+          ? "panel_recall_call_fallback"
+          : "panel_tool_call_fallback",
+      );
+      throw new Error(`${message} ${fallback}`, { cause: error });
     }
     const first = result.content?.[0];
     const text = first && first.type === "text" ? first.text : undefined;

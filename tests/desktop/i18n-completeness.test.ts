@@ -187,6 +187,12 @@ const CONTEXTBAR_KEYS = [
   "btn_contextbar_discard_switch",
   "contextbar_confirm_switch_user",
   "contextbar_confirm_switch_agent",
+  "panel_host_unknown",
+  "panel_host_none",
+  "panel_host_no_server_tools",
+  "panel_tool_call_timeout",
+  "panel_tool_call_fallback",
+  "panel_recall_call_fallback",
 ] as const;
 
 // OKF visualizer panel + 2D graph panel chrome (issue #191): okf.ts shipped
