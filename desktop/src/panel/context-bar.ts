@@ -377,6 +377,43 @@ export function fallbackContextBarState(
 // shared dependency of every one of them, not a new import surface.
 
 /**
+ * Timeout for a tool call on a host that did not advertise `serverTools`.
+ * Such a host may still forward the call (the capability is optional in
+ * practice), so the call is tried, but not for the SDK's full 60 s.
+ */
+export const UNADVERTISED_TOOL_CALL_TIMEOUT_MS = 10_000;
+
+/** JSON-RPC code the MCP SDK uses for a request that timed out. */
+const REQUEST_TIMEOUT_CODE = -32001;
+
+function isRequestTimeout(error: unknown): boolean {
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    (error as { code?: unknown }).code === REQUEST_TIMEOUT_CODE
+  );
+}
+
+/**
+ * Host name/version and advertised capability keys, for diagnostics. Only
+ * the capability names are shown, never their values.
+ */
+export function describeHost(app: App): {
+  host: string;
+  capabilities: string;
+} {
+  const version = app.getHostVersion();
+  const host = version
+    ? `${version.name}${version.version ? ` ${version.version}` : ""}`
+    : t("panel_host_unknown");
+  const keys = Object.keys(app.getHostCapabilities() ?? {});
+  return {
+    host,
+    capabilities: keys.length > 0 ? keys.join(", ") : t("panel_host_none"),
+  };
+}
+
+/**
  * Build the one `zam_*` tool-call helper every panel needs. Success answers
  * carry JSON on `content[0].text` (never `structuredContent` — the server's
  * `wrapHandler` re-wraps a bare-array result as `{ result }`, which would
@@ -387,7 +424,30 @@ export function createCallTool(
   app: App,
 ): (name: string, args: Record<string, unknown>) => Promise<unknown> {
   return async (name, args) => {
-    const result = await app.callServerTool({ name, arguments: args });
+    // A host that renders the panel but never forwards `tools/call` to the
+    // server leaves the request to the SDK's 60 s timeout, which surfaces as
+    // a bare "MCP error -32001: Request timed out". A host that does not
+    // advertise `serverTools` gets a short budget instead, and either way a
+    // timeout is reported with the host's name and capabilities, so the
+    // learner sees why the panel cannot load and where to go instead.
+    const capabilities = app.getHostCapabilities();
+    const advertised =
+      capabilities === undefined || Boolean(capabilities.serverTools);
+    let result: Awaited<ReturnType<App["callServerTool"]>>;
+    try {
+      result = await app.callServerTool(
+        { name, arguments: args },
+        advertised ? undefined : { timeout: UNADVERTISED_TOOL_CALL_TIMEOUT_MS },
+      );
+    } catch (error) {
+      if (!isRequestTimeout(error)) throw error;
+      throw new Error(
+        tf(
+          advertised ? "panel_tool_call_timeout" : "panel_host_no_server_tools",
+          { tool: name, ...describeHost(app) },
+        ),
+      );
+    }
     const first = result.content?.[0];
     const text = first && first.type === "text" ? first.text : undefined;
 

@@ -1020,6 +1020,12 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     btn_recall_ask: "Preguntar",
     btn_recall_checking: "Comprobando…",
     recall_load_failed_title: "No se pudieron cargar las tarjetas",
+    panel_host_unknown: "host desconocido",
+    panel_host_none: "ninguna",
+    panel_host_no_server_tools:
+      "Este host ({host}) muestra los paneles de ZAM, pero no entregó la llamada {tool} al servidor y no anuncia llamadas a herramientas del servidor (capacidades: {capabilities}). Usa ZAM Desktop o ejecuta `zam learn`.",
+    panel_tool_call_timeout:
+      "El host ({host}) no entregó a tiempo la llamada {tool} al servidor de ZAM (capacidades: {capabilities}). Inténtalo de nuevo o usa ZAM Desktop.",
     recall_badge_quick: "Modo rápido",
     recall_badge_smart: "Modo inteligente",
     recall_next_due: "→ vence de nuevo {due}",
@@ -2069,6 +2075,12 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     btn_recall_ask: "Demander",
     btn_recall_checking: "Vérification…",
     recall_load_failed_title: "Impossible de charger les cartes",
+    panel_host_unknown: "hôte inconnu",
+    panel_host_none: "aucune",
+    panel_host_no_server_tools:
+      "Cet hôte ({host}) affiche les panneaux ZAM, mais n'a pas transmis l'appel {tool} au serveur et n'annonce pas les appels d'outils serveur (capacités : {capabilities}). Utilisez ZAM Desktop ou lancez `zam learn`.",
+    panel_tool_call_timeout:
+      "L'hôte ({host}) n'a pas transmis à temps l'appel {tool} au serveur ZAM (capacités : {capabilities}). Réessayez ou utilisez ZAM Desktop.",
     recall_badge_quick: "Mode rapide",
     recall_badge_smart: "Mode intelligent",
     recall_next_due: "→ à revoir {due}",
@@ -3100,6 +3112,12 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     btn_recall_ask: "Perguntar",
     btn_recall_checking: "Verificando…",
     recall_load_failed_title: "Não foi possível carregar os cartões",
+    panel_host_unknown: "host desconhecido",
+    panel_host_none: "nenhuma",
+    panel_host_no_server_tools:
+      "Este host ({host}) mostra os painéis do ZAM, mas não entregou a chamada {tool} ao servidor e não anuncia chamadas de ferramentas do servidor (capacidades: {capabilities}). Use o ZAM Desktop ou execute `zam learn`.",
+    panel_tool_call_timeout:
+      "O host ({host}) não entregou a tempo a chamada {tool} ao servidor ZAM (capacidades: {capabilities}). Tente novamente ou use o ZAM Desktop.",
     recall_badge_quick: "Modo rápido",
     recall_badge_smart: "Modo inteligente",
     recall_next_due: "→ vence novamente {due}",
@@ -4066,6 +4084,12 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     btn_recall_ask: "提问",
     btn_recall_checking: "检查中…",
     recall_load_failed_title: "无法加载卡片",
+    panel_host_unknown: "未知主机",
+    panel_host_none: "无",
+    panel_host_no_server_tools:
+      "此主机（{host}）可以显示 ZAM 面板，但没有把 {tool} 调用转发给服务器，也没有声明服务器工具调用能力（能力：{capabilities}）。请使用 ZAM Desktop 或运行 `zam learn`。",
+    panel_tool_call_timeout:
+      "主机（{host}）没有及时把 {tool} 调用转发给 ZAM 服务器（能力：{capabilities}）。请重试或使用 ZAM Desktop。",
     recall_badge_quick: "快速模式",
     recall_badge_smart: "智能模式",
     recall_next_due: "→ 下次到期：{due}",
@@ -5079,6 +5103,12 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     btn_recall_ask: "質問する",
     btn_recall_checking: "確認中…",
     recall_load_failed_title: "カードを読み込めませんでした",
+    panel_host_unknown: "不明なホスト",
+    panel_host_none: "なし",
+    panel_host_no_server_tools:
+      "このホスト（{host}）は ZAM パネルを表示できますが、{tool} の呼び出しをサーバーに転送せず、サーバーツール呼び出しも宣言していません（機能: {capabilities}）。ZAM Desktop を使うか、`zam learn` を実行してください。",
+    panel_tool_call_timeout:
+      "ホスト（{host}）が {tool} の呼び出しを時間内に ZAM サーバーへ転送しませんでした（機能: {capabilities}）。もう一度試すか、ZAM Desktop を使ってください。",
     recall_badge_quick: "クイックモード",
     recall_badge_smart: "スマートモード",
     recall_next_due: "→ 次回期限：{due}",
@@ -6566,6 +6596,12 @@ const TRANSLATIONS: Record<string, Record<string, string>> = {
     btn_recall_ask: "Ask",
     btn_recall_checking: "Checking…",
     recall_load_failed_title: "Could not load cards",
+    panel_host_unknown: "unknown host",
+    panel_host_none: "none",
+    panel_host_no_server_tools:
+      "This host ({host}) shows ZAM panels but did not deliver the {tool} call to the server, and it does not advertise server tool calls (capabilities: {capabilities}). Use ZAM Desktop or run `zam learn` instead.",
+    panel_tool_call_timeout:
+      "The host ({host}) did not deliver the {tool} call to the ZAM server in time (capabilities: {capabilities}). Try again, or use ZAM Desktop.",
     recall_badge_quick: "Quick mode",
     recall_badge_smart: "Smart mode",
     recall_next_due: "→ due again {due}",
@@ -8775,6 +8811,12 @@ const TRANSLATIONS: Record<string, Record<string, string>> = {
     btn_recall_ask: "Fragen",
     btn_recall_checking: "Prüfe…",
     recall_load_failed_title: "Karten konnten nicht geladen werden",
+    panel_host_unknown: "unbekannter Host",
+    panel_host_none: "keine",
+    panel_host_no_server_tools:
+      "Dieser Host ({host}) zeigt ZAM-Panels an, hat den Aufruf {tool} aber nicht an den Server weitergegeben und meldet keine Server-Tool-Aufrufe (Fähigkeiten: {capabilities}). Nutze ZAM Desktop oder starte `zam learn`.",
+    panel_tool_call_timeout:
+      "Der Host ({host}) hat den Aufruf {tool} nicht rechtzeitig an den ZAM-Server weitergegeben (Fähigkeiten: {capabilities}). Versuche es erneut oder nutze ZAM Desktop.",
     recall_badge_quick: "Schnellmodus",
     recall_badge_smart: "Smart-Modus",
     recall_next_due: "→ wieder fällig {due}",
