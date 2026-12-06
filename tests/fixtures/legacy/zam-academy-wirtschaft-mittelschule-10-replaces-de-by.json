@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "e6a235f75fe87b9d57af38bd61011027b891492c",
+  "note": "Kein Altbestand für Wirtschaft und Beruf 10 der Mittelschule in zam-os/zam (geprüft anhand tests/fixtures/curriculum/ und src/kernel/library/bundled-cells.ts @ e6a235f75fe87b9d57af38bd61011027b891492c: keine de-by:mittelschule-Zelle vorhanden). WiB 10 wird an der Mittelschule nur in der Mittlere-Reife-Klasse M10 unterrichtet; die Regelklasse endet mit WiB 9. Thematisch benachbarte Zellen anderer Schularten (de-by:realschule-8-wirtschaft-recht-konsum-geld-jugend, de-by:realschule-10-wirtschaft-recht-strafrecht-arbeitsrecht-sozialstaat, de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur, de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen, de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik u. a.) bleiben nach Thomas' Entscheidung vom 28. November 2026 bei ihrer Schulart. Die Academy-Zellen wirtschaft-mittelschule-7/8/9 sind eigene Pakete, keine de-by-Altzellen. Daher keine Ersetzungen oder Stilllegungen.",
+  "sources": [],
+  "rows": []
+}

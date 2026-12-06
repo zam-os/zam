@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-11-29",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+	"source": "Thomas, Codex Desktop conversation for ZAM Academy PR #238 on 2026-11-29: “Altkarten-Zuordnung freigegeben”. This approval covers the four Grade 8 rows, all category C with keep-active.",
+	"neighbouring_grade_review": "Grade 7 items remain under the existing approved Grade 7 proposals. Grade 9 item J01 tests stop with a gerund vs. an infinitive, a Grade 8 topic in both language tracks. The two Grade 8 packages do not claim its history; a single owner is pending. Grade 9 J02–J04 are composites or topics outside the Grade 8 scope.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa-kvt.json",
+			"tile_id": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"version": "2026.08.1",
+			"sha256": "40e20c194aaf41e16fe7bed855338388b9c046acd57f91884c9ea8fd6d48adb4"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"de_by_id": "01K8G8J0000000000000000J01",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Full reported-speech backshift belongs to Grade 9 English as a first foreign language. The Grade 8 package does not teach the complete old retrieval."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"de_by_id": "01K8G8J0000000000000000J02",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "The prompt combines past perfect (Grade 7), passive (Grade 8) and full reported speech (Grade 9). No Grade 8 successor preserves the whole prompt and its answer."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"de_by_id": "01K8G8J0000000000000000J03",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "The 1963 March on Washington falls outside the Grade 8 topic list. Its history stays on the existing item."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"de_by_id": "01K8G8J0000000000000000J04",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "This composite combines founding history with the Civil War, the Civil Rights Movement and modern US geography. The lessons about independence and westward expansion cover only part of the retrieval."
+		}
+	]
+}

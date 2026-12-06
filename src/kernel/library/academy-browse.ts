@@ -177,11 +177,19 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
       to: 13,
     },
     {
-      id: "fosbos",
-      name: "FOS / BOS",
-      wo: "an der FOS / BOS",
-      short: "FOS/BOS",
+      id: "fos",
+      name: "Fachoberschule",
+      wo: "an der Fachoberschule",
+      short: "FOS",
       from: 11,
+      to: 13,
+    },
+    {
+      id: "bos",
+      name: "Berufsoberschule",
+      wo: "an der Berufsoberschule",
+      short: "BOS",
+      from: 12,
       to: 13,
     },
   ],
@@ -368,7 +376,7 @@ const SUBJECT_ALIASES: Record<string, string> = {
 };
 
 const SLUG_SCHOOL_GRADE =
-  /-(grundschule|mittelschule|realschule|gymnasium|fosbos)-(\d{1,2})$/;
+  /-(grundschule|mittelschule|realschule|gymnasium|fos|bos)-(\d{1,2})$/;
 
 export function taxonomyFromIndex(
   index: AcademyIndex | null | undefined,
@@ -450,6 +458,13 @@ function inferFromTile(
     if (firstPart && knownSubjects.has(firstPart)) {
       fach = firstPart;
     }
+  }
+
+  // A second-language package may bind the first language's curriculum
+  // subject; its name keeps it on the second-language path.
+  const secondLanguage = /^([a-z]+)-2fs-/.exec(app);
+  if (secondLanguage && knownSubjects.has(`${secondLanguage[1]}-2fs`)) {
+    fach = `${secondLanguage[1]}-2fs`;
   }
 
   // Latin packages share the curriculum subject across both language paths.

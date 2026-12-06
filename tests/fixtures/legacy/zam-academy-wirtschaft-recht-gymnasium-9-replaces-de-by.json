@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-02",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #252, 2026-12-02: „Freigabe für die Zuordnung der Altkarten erteilt! Du darfst als Admin mergen“",
+  "note": "Approved: 0 A, 0 B, 8 C. The four Grade 9 items and the Grade 10 synthesis J04 stay active. Grade 10 items J01–J03 retire as corrected or split content. The Grade 8 file belongs to the approved Grade 8 mapping.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur-kvt.json",
+      "sha256": "4b09913bd9e277e98f2521664e7b8a8b9e91c164827c8f2ebe468946ff4af300",
+      "tile_id": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen-kvt.json",
+      "sha256": "e3eacd170b309c5d852b011b98d6bbf74ae583e19f19fe9afe5162df6cb5c0de",
+      "tile_id": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Collective bargaining autonomy is outside the Grade 9 WWG purchase-law and business curriculum."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis combines employment law and social market economy, neither of which has a Grade 9 WWG successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The primary objective of the European System of Central Banks is outside the Grade 9 WWG curriculum."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Business cycles, monetary policy and the economic policy objectives are outside the Grade 9 WWG curriculum."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire",
+      "reason": "The old wording specifies no immediate cash payment, which does not rule out complete payment by another means. The new invoice case explicitly says no payment has been made. The corrected case does not inherit mastery automatically."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire",
+      "reason": "This synthesis is split across contract formation, capacity and consumer rights. Its shorthand on cure and subsequent remedies does not cover the current rules for consumer sales."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire",
+      "reason": "The old answer conflates a shareholder’s contribution with company assets. The new item asks which assets generally answer for liabilities of the incorporated company."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This multi-part item spans additional company forms, corporate bodies and funding classifications beyond the lessons. No single successor preserves the whole retrieval."
+    }
+  ]
+}

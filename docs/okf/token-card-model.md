@@ -8,7 +8,7 @@ tags:
   - tokens
   - cards
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/token-card-model.md"
-timestamp: 2026-11-28T21:52:06.040Z
+timestamp: 2026-12-06T13:42:28.388Z
 ---
 
 ZAM's published central-learning model separates five objects:
@@ -762,6 +762,18 @@ Four individually approved Economics and Law items leave the review queue
 through `retired_items` and retain their review history. All source
 `de-by:` school cells remain bundled.
 
+Release 0.71.0 bundles 176 Academy cells and changes the retirement rule: a
+`de-by:` school cell leaves the bundle once a bundled Academy cell covers its
+school type, grade and subject. 75 school cells moved to
+`tests/fixtures/legacy/`, including those kept beside their Academy cells
+since 0.64.0; 52 remain. A learner keeps every card of a retired cell. Cards
+with an approved successor move through `replaces`; the others stay in review.
+The 45 new cells declare 54 approved replacements and 4 approved
+`retired_items`. The Academy browser's offline taxonomy lists `fos` and
+`bos` as separate school types, and a `<language>-2fs-` package stays on the
+second-language path even when it binds the first language's curriculum
+subject.
+
 Different cells may reuse the same atom and some of the same practice items.
 Installation status therefore checks every declared atom and item id, while
 enrolment status checks personal card coverage of every in-scope atom. Personal
@@ -771,7 +783,7 @@ changed mappings require real re-retrieval.
 
 # Citations
 - Code: `desktop/src/cell-import-progress.ts`, `desktop/src/academy-list.ts`, `src/kernel/library/item-replacements.ts`, `src/kernel/library/kvt-attach.ts`
-- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`
+- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`, `tests/kernel/zam-academy-2026-12-06-cells.test.ts`
 - [ADR 2026-11-22 — ZAM Academy Index Browser and Removal of the Curriculum Wizard](../adr/2026-11-22-academy-index-browser-and-wizard-removal.md)
 - [ADR 2026-10-26 — Explicit Withdrawal of Published Curriculum Bindings](../adr/2026-10-26-curriculum-binding-withdrawals.md)
 - [ADR 2026-10-19 — ZAM Academy Cells](../adr/2026-10-19-zam-academy-cells.md)

@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-06
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
 ## 2026-11-30
 
 - **Update** — [MCP Transport and Surfaces](mcp-surfaces.md)

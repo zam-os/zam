@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-03",
+  "source": "Thomas gab die Freigabe im Antigravity-Chat für PR #259 (Chemie 9 Gymnasium) am 2026-12-03: „Altzellen-Mapping freigegeben. Du darfst als Admin mergne“. Damit sind die drei Kategorie-A-Ersetzungen (01K8G9F…J03 → c9g-daniell-minuspol-oxidation, 01K8G8F…J01 → c9g-edelgase-hauptgruppe, 01K8G8F…J03 → c9g-fluor-elektronegativitaet) und das Aktiv-Belassen der fünf Kategorie-C-Karten freigegeben; de-by:gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse verbleibt in chemie-gymnasium-8.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie-kvt.json",
+      "tile_id": "de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie",
+      "version": "2026.08.1",
+      "sha256": "8488416060ce9d3b888b7f1a8f97ff5ffa8ed98b7fcffa2aef8de6b22c0a8026"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung-kvt.json",
+      "tile_id": "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
+      "version": "2026.08.1",
+      "sha256": "9bf4187bc8dd949001ddaa649238d943416083c36030aade15f3e6d1db49faa0"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie",
+      "de_by_id": "01K8G9F0000000000000000J01",
+      "de_by_question": "Was geschieht mit der Oxidationszahl (OZ) eines Atoms während eines Oxidationsvorgangs (Elektronenabgabe)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Oxidationszahlen gehören im bayerischen LehrplanPLUS nicht zur Jahrgangsstufe 9, sondern zur Einführung in die Redox-Systematik ab Jgst. 10/11. Chemie 9 nutzt ausschließlich Elektronendonator/-akzeptor und Ionenladungen; kein Nachfolger in diesem Paket."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie",
+      "de_by_id": "01K8G9F0000000000000000J02",
+      "de_by_question": "Systematisiere das Konzept der Redoxreaktionen und die Bestimmung von Oxidationszahlen: 1. Erweiterter Redoxbegriff: Oxidation (Erhöhung der OZ), Reduktion (Erniedrigung der OZ) … 2. Die 6 Regeln für Oxidationszahlen … 3. Aufstellen von Redox-Gleichungen",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu Oxidationszahlen (6 OZ-Regeln, KGV-Bilanz mit H⁺/H₂O), die über Chemie 9 (LB 3 bzw. CH LB 6) hinausgeht. Eine Lernhistorie darf nicht auf mehrere Karten verteilt werden; bleibt aktiv für Chemie 10/11."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie",
+      "de_by_id": "01K8G9F0000000000000000J03",
+      "de_by_question": "Welche Elektrode fungiert in einem galvanischen Element (wie dem Daniell-Element) als Minuspol (Anode), an dem die Oxidation (Elektronenabgabe des unedleren Metalls) stattfindet?",
+      "category": "A",
+      "academy_slug": "c9g-daniell-minuspol-oxidation",
+      "action": "replace",
+      "reason": "Beide Karten fragen gezielt nach der Elektrode, an der im Daniell-Element (galvanischen Element) das unedlere Metall (Zink) oxidiert wird und die Elektronen abgibt (Minuspol/Anode). Hinweis zur Entscheidung an Thomas: Die Altkarte nennt „Minuspol (Anode)“ bereits im Fragesatz; die neue Karte c9g-daniell-minuspol-oxidation korrigiert diese Selbstbeantwortung und behält denselben Einzelabruf."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie",
+      "de_by_id": "01K8G9F0000000000000000J04",
+      "de_by_question": "Analysiere die elektrochemische Spannungsreihe, das Galvanische Element und die Elektrolyse: 1. Die Redoxreihe … 2. Das Galvanische Element (Daniell-Element, Spannungsmessung, E⁰) … 3. Elektrolyse",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese über Standardpotenziale/Nernst-Vorwissen, Daniell-Zelle und Elektrolyse. Im Paket werden Redoxreihe, galvanisches Element und Elektrolyse in eigenen Lektionen getrennt geübt; Standardpotenziale E⁰ liegen nicht in C9."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
+      "de_by_id": "01K8G8F0000000000000000J01",
+      "de_by_question": "Welche Hauptgruppe im Periodensystem der Elemente (PSE) besitzt bereits eine vollbesetzte Valenzschale (Edelgaskonfiguration mit 8 Valenzelektronen bzw. 2 bei Helium) und ist daher chemisch besonders reaktionsträge?",
+      "category": "A",
+      "academy_slug": "c9g-edelgase-hauptgruppe",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf zur 8. Hauptgruppe (Edelgase) mit abgeschlossener Valenzstufe und besonderer Reaktionsträgheit. Im Paket Chemie 8 Gymnasium (PR #230) wurde diese Karte explizit als Kategorie C für Chemie 9 aktiv gelassen, weil Energiestufenmodell und Edelgaskonfiguration nach LehrplanPLUS erst in C9 (LB 2 NTG bzw. LB 5 CH) unterrichtet werden. Nachbarjahrgangs-Zuordnung zur Entscheidung durch Thomas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
+      "de_by_id": "01K8G8F0000000000000000J02",
+      "de_by_question": "Analysiere das Schalenmodell, das PSE und die Entstehung der Ionenbindung: 1. Schalenmodell nach Bohr … 2. PSE … 3. Edelgasregel … 4. Ionenbindung",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese aus Bohrschem Schalenmodell (2n²), PSE, Oktettregel und Ionengitter/Coulomb-Kräften; verteilt sich auf mehrere C9-Lektionen (gekreuzt mit C8-Ionenbindung) und nutzt 2n² statt Energiestufenmodell bis Z = 20."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
+      "de_by_id": "01K8G8F0000000000000000J03",
+      "de_by_question": "Welches Element besitzt im gesamten Periodensystem den höchsten Elektronegativitätswert nach Pauling (EN = 4,0) und zieht bindende Elektronenpaare am stärksten an?",
+      "category": "A",
+      "academy_slug": "c9g-fluor-elektronegativitaet",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf zu Fluor als elektronegativstem Element (EN = 4,0). Wurde in Chemie 8 Gymnasium explizit für Chemie 9 (NTG LB 5) zurückgestellt; Nachbarjahrgangs-Zuordnung zur Entscheidung durch Thomas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
+      "de_by_id": "01K8G8F0000000000000000J04",
+      "de_by_question": "Analysiere die Elektronenpaarbindung und polare Moleküle: 1. Kovalente Bindung (Lewis-Schreibweise, Doppel-/Dreifachbindung) … 2. Elektronegativität EN … 3. Polare Bindung & Dipolmoleküle",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Umfassende Synthese über LB 4 (Orbital-/Valenzstrichmodell) und LB 5 (EN, Bindungspolarität, Dipolmoleküle); keine einzelne Zielkarte hält den gesamten Inhalt."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-03",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"source": "Thomas in the Muse Code session for zam-os/zam-academy PR #255 on 2026-12-03: “Approval for the old card migration is given hereby.” The approval covers this inventory as decided: all four items stay Category C keep-active in this cell, so this cell declares no replaces and no retired_items; the J01 and J03 histories already move in the approved englisch-gymnasium-9 mapping (2026-11-30) and are not claimed a second time.",
+	"neighbouring_grade_review": "The grade 9 cell de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth is already mapped with approval in englisch-gymnasium-9 (approved 2026-11-30): J01 moves to e9-ing-forms-check, J03 moves to e9-commonwealth-check, J02 and J04 stay keep-active (Category C). This second-language package therefore claims none of the four histories and lists all four as Category C keep-active with reference to englisch-gymnasium-9 (see docs/englisch-gymnasium-9-coverage.md, Decision for englisch-2fs-gymnasium-9). The neighbouring grade 8 cell de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa J01 is likewise already transferred in englisch-gymnasium-9 (e9-reported-statements-check) and is not claimed here.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-9-englisch-participles-gerund-british-empire-commonwealth-kvt.json",
+			"tile_id": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"version": "2026.08.1",
+			"sha256": "8e8b38879bab3c7b221d92c541c88479f59d8e7d79c95449e56f74b2c5fe4bf1"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J01",
+			"de_by_question": "Welche Bedeutung hat der Satz mit Gerundium: 'He stopped smoking.' im Vergleich zu 'He stopped to smoke.'?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Already transferred with approval in englisch-gymnasium-9 (approved 2026-11-30): J01 moves to e9-ing-forms-check for the same stop smoking versus stop to smoke retrieval. This second-language cell must not claim the history a second time, so it stays active here as Category C with reference to englisch-gymnasium-9."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J02",
+			"de_by_question": "Analysiere Participle Clauses, Gerund vs. Infinitive und Modal Auxiliaries in the Past: 1. Participle Clauses (Partizipialsätze zur Satzverkürzung):   * Present Participle (-ing): Ersetzt Aktivsätze bei Gleichzeitigkeit oder Kausalität ('Seeing the police, the thief ran away' = When/Because he saw the police...).   * Past Participle (3rd form / -ed): Ersetzt Passivsätze ('Built in 1889, the Eiffel Tower is famous' = As it was built in 1889...).   * Having + Past Participle: Drückt Vorzeitigkeit im Aktiv aus ('Having finished her homework, she met her friends' = After she had finished...), 2. Gerund vs. Infinitive bei Bedeutungsunterschied:   * stop + Gerund (Aufhören mit Tätigkeit) vs. stop + to-Infinitive (Unterbrechung, um etwas anderes zu tun).   * remember / forget + Gerund (Rückblickende Erinnerung an eine vergangene Handlung) vs. + to-Infinitive (Vorausschauend an eine Pflicht denken), 3. Modal Auxiliaries in the Past: must have done (logische Schlussfolgerung), should have done (versäumte Pflicht/Vorwurf), could have done (nicht genutzte Möglichkeit), can't/couldn't have done (Unmöglichkeit).",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Composite of participle clauses, gerund/infinitive contrasts and modal auxiliaries in the past; englisch-gymnasium-9 already keeps it active as Category C because modal-past forms are outside grade 9 and no single successor preserves the whole prompt. Same decision here: keep-active."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J03",
+			"de_by_question": "What is the primary modern purpose of the Commonwealth of Nations, comprising 56 independent member states?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Already transferred with approval in englisch-gymnasium-9 (approved 2026-11-30): J03 moves to e9-commonwealth-check for the same Commonwealth-purpose retrieval. This second-language cell must not claim the history a second time, so it stays active here as Category C with reference to englisch-gymnasium-9."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J04",
+			"de_by_question": "Analyse the historical development from the British Empire to the modern Commonwealth and multicultural Britain: 1. The British Empire (Peak in the late 19th/early 20th century):   * 'The empire on which the sun never sets': Covered a quarter of the world's landmass and population.   * Motivations: Economic exploitation (raw materials like tea, spices, cotton, minerals), trade routes, and ideological 'civilizing mission' (Rudyard Kipling's 'White Man's Burden').   * India as the 'Jewel in the Crown', 2. Decolonisation & Independence: Post-WWII decline, Indian Independence in 1947 led by Mahatma Gandhi (non-violent resistance / Satyagraha), 'Wind of Change' across Africa in the 1950s/1960s, 3. The Commonwealth of Nations: 56 voluntary sovereign countries; regular Commonwealth Games and summits promoting democracy, education, and development, 4. Multicultural Britain & Migration: The arrival of the Empire Windrush (1948) from the Caribbean; post-war immigration from South Asia (India, Pakistan, Bangladesh); cultural diversity, culinary fusion, challenges of integration, and contemporary debates on postcolonial identity.",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Four-part Empire-to-Commonwealth-to-multicultural-Britain composite; englisch-gymnasium-9 already keeps it active as Category C because no successor preserves the whole arc (peak Empire, Gandhi 1947, Wind of Change, Windrush 1948). Same decision here: keep-active."
+		}
+	]
+}

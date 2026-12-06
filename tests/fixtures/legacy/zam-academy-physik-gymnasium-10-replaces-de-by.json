@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-04",
+  "source": "Thomas, in the Codex chat for zam-os/zam-academy PR #268 on 2026-12-04: „Freigabe erteilt! Du darfst als Admin mergen“. This followed the summary naming alpha-particle composition and the mass defect as the two pending matches.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz-kvt.json",
+      "tile_id": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "version": "2026.08.1",
+      "sha256": "2c2782a2d43ce5a6d68fa15be1e44485796251abea6179d9ac939441228bde51"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J01",
+      "de_by_question": "Woraus besteht die ionisierende Alphastrahlung ( Alpha -Strahlung) physikalisch?",
+      "category": "A",
+      "academy_slug": "ph10-alpha-teilchen",
+      "action": "replace",
+      "reason": "Both prompts retrieve the helium-4 nucleus, with two protons and two neutrons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J02",
+      "de_by_question": "Analysiere die drei radioaktiven Strahlungsarten und das Zerfallsgesetz: 1. Die Strahlungsarten im Vergleich: * Alpha -Zerfall: Aussendung eines Helium-4-Kerns ( Helium mit Massenzahl 4 und Kernladungszahl …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis combines radiation, full decay equations, the decay constant and activity. Ph10 distributes the in-scope skills across distinct cards."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J03",
+      "de_by_question": "Warum ist die gemessene Masse eines stabilen Atomkerns stets kleiner als die Summe der Massen seiner einzelnen freien Protonen und Neutronen (Massendefekt)?",
+      "category": "A",
+      "academy_slug": "ph10-massendefekt",
+      "action": "replace",
+      "reason": "Both prompts retrieve the release of binding energy and corresponding decrease in rest mass on forming a bound nucleus."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J04",
+      "de_by_question": "Analysiere den Massendefekt, die Bindungsenergie und die Kernreaktionen: 1. Der Massendefekt Delta m: * Beim Zusammenschluss freier Nukleonen zu einem Kern ist die Kernmasse m Kern kleiner als die Summe der …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis contains an incorrect claim about the highest binding energy per nucleon and combines separate nuclear-energy topics."
+    }
+  ]
+}

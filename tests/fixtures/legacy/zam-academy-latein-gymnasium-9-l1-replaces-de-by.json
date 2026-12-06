@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-01",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "source": "Thomas in the Codex Desktop chat for Academy PR #248 on 2026-12-01: “Kartenmigration freigegeben. Du darfst als Admin mergen!”",
+  "sources": [
+    {
+      "id": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
+      "fixture": "tests/fixtures/de-by-gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere-kvt.json",
+      "sha256": "ea946517f7f863f4d63f630192352582882366530a937a1989a78fee48438f4e"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_id": "01K8G9K0000000000000000J01",
+      "de_by_cell": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Already replaced by l8-gerundiv-praedikativ-check in latein-gymnasium-8-l1 under its approved mapping. Grade 9 makes no separate claim on this card."
+    },
+    {
+      "de_by_id": "01K8G9K0000000000000000J02",
+      "de_by_cell": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite spans the gerund and gerundive from earlier grades. Grade 9 revisits individual structures during reading without retaining the whole retrieval."
+    },
+    {
+      "de_by_id": "01K8G9K0000000000000000J03",
+      "de_by_cell": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "l9-caesar-perspektive-check",
+      "reason": "Both cards ask which grammatical person Caesar uses to report his own actions. The new wording avoids a claim about every passage."
+    },
+    {
+      "de_by_id": "01K8G9K0000000000000000J04",
+      "de_by_cell": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The older composite combines genre, propaganda, virtues and many figures of speech. No single successor preserves that entire retrieval and some examples warrant correction."
+    }
+  ]
+}

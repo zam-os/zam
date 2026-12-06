@@ -1,0 +1,3400 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-gymnasium-10",
+	"version": "2026.12.1",
+	"title": "Deutsch 10 Gymnasium (ZAM Academy)",
+	"description": "55 Lektionen und 110 Wiederholungsfragen für Deutsch in Jahrgangsstufe 10 am Gymnasium in Bayern, einschließlich des Profilbereichs am Musischen Gymnasium.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/deutsch",
+			"label": "LehrplanPLUS · Deutsch 10, Gymnasium",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F",
+			"label": "Immanuel Kant · Beantwortung der Frage: Was ist Aufklärung? (1784) · Wikisource",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/nathan-der-weise/chapter/5",
+			"label": "Gotthold Ephraim Lessing · Nathan der Weise (1779), Dritter Aufzug · Projekt Gutenberg",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/gotthold-ephraim-lessing-fabeln/chapter/47",
+			"label": "Gotthold Ephraim Lessing · Der Rabe und der Fuchs, aus: Fabeln (1759) · Projekt Gutenberg",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Der_Schimmelreiter",
+			"label": "Theodor Storm · Der Schimmelreiter (1888) · Wikisource",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/79",
+			"label": "Johann Peter Eckermann · Gespräche mit Goethe, Gespräch über die „Novelle“ (1827) · Projekt Gutenberg",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Es_ist_alles_eitel",
+			"label": "Andreas Gryphius · Es ist alles eitel (Fassung 1658) · Wikisource",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_Stadt_(Heym)",
+			"label": "Georg Heym · Die Stadt (1911) · Wikisource",
+			"checked": "2026-12-05"
+		},
+		{
+			"uri": "https://www.dwds.de/",
+			"label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+			"checked": "2026-12-05"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9A",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9A",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-zuhoeren-diskurs",
+			"title": "Aufmerksam zuhören und differenziert Rückmeldung geben",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zuhoeren-diskurs",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9B",
+					"slug": "d10-zuhoeren-diskurs-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Womit beginnst du am besten deine Antwort auf einen längeren Diskussionsbeitrag?",
+					"concept": "Mit einer kurzen Wiedergabe des Gehörten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zuhoeren-diskurs",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit einer kurzen Wiedergabe des Gehörten",
+							"Mit einem Gegenbeispiel aus dem eigenen Alltag"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9C",
+					"slug": "d10-zuhoeren-diskurs-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Dinge erfasst du, wenn du einem Gesprächsbeitrag genau zuhörst?",
+					"concept": "Aussage, Absicht und Argumentation",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zuhoeren-diskurs",
+					"sample_solution": "Ich halte fest, was behauptet oder vorgeschlagen wird (Aussage), was die Person erreichen will (Absicht) und womit sie die Aussage stützt (Argumentation). Erst dann antworte ich."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9D",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9D",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-hoertext-eroertern",
+			"title": "Einen längeren Hörtext zusammenfassen und Strittiges erörtern",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-hoertext-eroertern",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9E",
+					"slug": "d10-hoertext-eroertern-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was notierst du beim Zuhören eines längeren Kommentars?",
+					"concept": "Schlüsselwörter zu Thema, Kernaussagen und Begründungen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-hoertext-eroertern",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Schlüsselwörter zu Thema, Kernaussagen und Begründungen",
+							"Jeden Satz möglichst vollständig"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9F",
+					"slug": "d10-hoertext-eroertern-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bedeutet es, nach einem Hörtext „Strittiges zu erörtern“?",
+					"concept": "Die offene Streitfrage benennen und Argumente beider Seiten abwägen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-hoertext-eroertern",
+					"sample_solution": "Ich benenne die Frage, über die man begründet verschiedener Meinung sein kann, sammle Argumente beider Seiten, wäge sie gegeneinander ab und nehme am Ende begründet Stellung."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9G",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9G",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-vortragen-interpretierend",
+			"title": "Literarische Texte interpretierend vortragen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-vortragen-interpretierend",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9H",
+					"slug": "d10-vortragen-interpretierend-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie liest du einen Satz vor, der über das Versende hinausläuft?",
+					"concept": "Ohne Pause am Versende weiter",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-vortragen-interpretierend",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ohne Pause am Versende weiter",
+							"Mit einer deutlichen Pause am Versende"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9J",
+					"slug": "d10-vortragen-interpretierend-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet einen interpretierenden Vortrag von bloßem Vorlesen?",
+					"concept": "Er macht eine begründete Deutung durch Betonung, Pausen und Tempo hörbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-vortragen-interpretierend",
+					"sample_solution": "Ich lege zuerst fest, wie ich den Text verstehe, und markiere dann Betonungen, Pausen und Tempo. So hört das Publikum meine Deutung, und ich kann jede Entscheidung am Text begründen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9K",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9K",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-praesentieren-frei",
+			"title": "Komplexe Themen frei und adressatengerecht präsentieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-praesentieren-frei",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9M",
+					"slug": "d10-praesentieren-frei-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört auf die Karteikarten für einen freien Vortrag?",
+					"concept": "Nur Stichwörter in der Reihenfolge des Vortrags",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-praesentieren-frei",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nur Stichwörter in der Reihenfolge des Vortrags",
+							"Der vollständige Text des Vortrags"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9N",
+					"slug": "d10-praesentieren-frei-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie kombinierst du in einer Präsentation die Grundformen des Sprechens?",
+					"concept": "Erzählend veranschaulichen, informierend erklären, argumentierend begründen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-praesentieren-frei",
+					"sample_solution": "Eine kurze Erzählung oder ein Fall macht das Problem anschaulich, ein informierender Teil erklärt Begriffe und Zusammenhänge, und ein argumentierender Teil begründet meine Einschätzung."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9P",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9P",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-rhetorik-stimme",
+			"title": "Rhetorische, stimmliche und nonverbale Mittel gezielt einsetzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rhetorik-stimme",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9Q",
+					"slug": "d10-rhetorik-stimme-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt eine Frage, die keine Antwort verlangt, sondern sie nahelegt?",
+					"concept": "Rhetorische Frage",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rhetorik-stimme",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Rhetorische Frage",
+							"Entscheidungsfrage"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9R",
+					"slug": "d10-rhetorik-stimme-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie unterstützt du ein Trikolon am Ende einer Rede mit Stimme und Körper?",
+					"concept": "Steigern, mit der Hand mitzählen, danach eine Pause machen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rhetorik-stimme",
+					"sample_solution": "Ich spreche die drei Glieder mit leicht steigender Lautstärke, zähle mit der Hand mit, halte Blickkontakt und mache danach eine kurze Pause, damit die Aussage wirkt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9S",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9S",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sach-beziehungsebene",
+			"title": "Sach- und Beziehungsebene unterscheiden",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sach-beziehungsebene",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9T",
+					"slug": "d10-sach-beziehungsebene-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie nennt man das Sprechen über die Art, wie man miteinander spricht?",
+					"concept": "Metakommunikation",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sach-beziehungsebene",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Metakommunikation",
+							"Monolog"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9V",
+					"slug": "d10-sach-beziehungsebene-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum misslingt ein Gespräch oft trotz klarer Sachinformation?",
+					"concept": "Der Empfänger hört auf der Beziehungsebene etwas anderes als gemeint",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sach-beziehungsebene",
+					"sample_solution": "Jede Äußerung hat einen Inhalts- und einen Beziehungsaspekt. Wenn der Sender sachlich informieren will, der Empfänger aber einen Vorwurf hört, sprechen beide auf verschiedenen Ebenen, und das Gespräch kippt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9W",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9W",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-unfaire-kommunikation",
+			"title": "Unfaire Strategien erkennen und fair antworten",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-unfaire-kommunikation",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1SZ2Q89XYWSYXAYGW9S",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9X",
+					"slug": "d10-unfaire-kommunikation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt die unfaire Strategie, die Gegenposition verzerrt wiederzugeben, um sie leichter zu widerlegen?",
+					"concept": "Strohmann-Argument",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-unfaire-kommunikation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Strohmann-Argument",
+							"Einräumung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGW9Y",
+					"slug": "d10-unfaire-kommunikation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie antwortest du fair auf einen persönlichen Angriff in einer Diskussion?",
+					"concept": "Die Strategie ruhig benennen und zur Sache zurückkehren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-unfaire-kommunikation",
+					"sample_solution": "Ich benenne ruhig, dass meine Person statt meines Arguments angegriffen wird, und führe das Gespräch zur Sache zurück, etwa: „Mein Alter ändert nichts an dem Argument. Es geht darum, dass …“."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGW9Z",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGW9Z",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-diskussion-leiten",
+			"title": "Eine Diskussion vorbereiten, leiten und auswerten",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-diskussion-leiten",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGWA0",
+					"slug": "d10-diskussion-leiten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört in die Zusammenfassung am Ende einer Diskussion?",
+					"concept": "Einigkeit, bleibender Dissens und offene Fragen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-diskussion-leiten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einigkeit, bleibender Dissens und offene Fragen",
+							"Das Urteil der Moderation, wer gewonnen hat"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGWA1",
+					"slug": "d10-diskussion-leiten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wozu dient eine Einräumung wie „Es stimmt, dass …, aber …“?",
+					"concept": "Sie nimmt die Gegenseite ernst und macht den eigenen Standpunkt glaubwürdiger",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-diskussion-leiten",
+					"sample_solution": "Mit einer Einräumung erkenne ich einen berechtigten Punkt der Gegenseite an und zeige dann, warum mein Argument trotzdem schwerer wiegt. Das wirkt fair und überzeugender als reiner Widerspruch."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1SZ2Q89XYWSYXAYGWA2",
+			"atom_uri": "urn:zam:atom:01M93RR1SZ2Q89XYWSYXAYGWA2",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-szenisch-interpretieren",
+			"title": "Szenische Verfahren für die Interpretation nutzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-szenisch-interpretieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGWA3",
+					"slug": "d10-szenisch-interpretieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt das szenische Verfahren, bei dem jemand ausspricht, was eine Figur denkt, aber nicht sagt?",
+					"concept": "Hilfs-Ich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-szenisch-interpretieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hilfs-Ich",
+							"Regieanweisung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1SZ2Q89XYWSYXAYGWA4",
+					"slug": "d10-szenisch-interpretieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was zeigt ein Standbild, obwohl sich niemand bewegt?",
+					"concept": "Beziehungen der Figuren durch Abstand, Blick und Haltung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-szenisch-interpretieren",
+					"sample_solution": "Abstand zeigt Nähe oder Distanz, Blickrichtung zeigt Aufmerksamkeit oder Ausweichen, und Haltung zeigt Macht oder Unterordnung. So wird eine Deutung der Szene sichtbar und lässt sich am Text prüfen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576T9",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576T9",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-lektuere-repertoire",
+			"title": "Das eigene Lektürerepertoire erweitern",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lektuere-repertoire",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TA",
+					"slug": "d10-lektuere-repertoire-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bedeutet „Medienverbund“ bei einem literarischen Werk?",
+					"concept": "Das Werk erscheint als Buch, Hörbuch, Film, Inszenierung oder Graphic Novel.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lektuere-repertoire",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das Werk erscheint als Buch, Hörbuch, Film, Inszenierung oder Graphic Novel.",
+							"Das Werk wurde von mehreren Verlagen gedruckt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TB",
+					"slug": "d10-lektuere-repertoire-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "In welche drei Richtungen erweiterst du dein Lektürerepertoire in der 10. Klasse?",
+					"concept": "Klassische Literatur, moderne Literatur und Sachbuch",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lektuere-repertoire",
+					"sample_solution": "Ich lese klassische Literatur wie ein Drama der Aufklärung, moderne und gegenwärtige Literatur wie einen Roman des 20. oder 21. Jahrhunderts und Sachbücher zu einem Thema. Fassungen im Medienverbund ergänzen die Lektüre."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TC",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TC",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-deutungshypothese",
+			"title": "Deutungshypothesen entwickeln und mit Kontext prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-deutungshypothese",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TD",
+					"slug": "d10-deutungshypothese-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist eine Deutungshypothese?",
+					"concept": "Eine begründete, am Text überprüfbare Vermutung über die Bedeutung eines Textes",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-deutungshypothese",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine begründete, am Text überprüfbare Vermutung über die Bedeutung eines Textes",
+							"Die endgültige, einzig richtige Deutung eines Textes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TE",
+					"slug": "d10-deutungshypothese-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie hilft dir eine Zusatzinformation, eine Deutungshypothese weiterzuentwickeln?",
+					"concept": "Sie ordnet Textstellen in Zeit, Leitideen oder Biografie ein und schärft die Deutung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-deutungshypothese",
+					"sample_solution": "Ich prüfe, ob die Zusatzinformation zu Textstellen passt. Bei Gryphius erklärt der Dreißigjährige Krieg die Bilder der Zerstörung, und die alte Bedeutung von „eitel“ als „nichtig“ zeigt, dass es um Vergänglichkeit geht."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TF",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TF",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-analytisch-lesen",
+			"title": "Analytisch lesen und Quellen kritisch prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-analytisch-lesen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TG",
+					"slug": "d10-analytisch-lesen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wo findest du auf einer Internetseite, wer für den Inhalt verantwortlich ist?",
+					"concept": "Im Impressum",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-analytisch-lesen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Im Impressum",
+							"In der Suchleiste"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TH",
+					"slug": "d10-analytisch-lesen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Fragen stellst du bei der Quellenkritik einer Internetseite?",
+					"concept": "Wer ist verantwortlich, welche Absicht, belegt, aktuell, unabhängig bestätigt?",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-analytisch-lesen",
+					"sample_solution": "Ich prüfe im Impressum, wer verantwortlich ist, erschließe die Absicht (informieren, werben, überzeugen), suche nach Belegen und Datum und bestätige wichtige Angaben in einer zweiten, unabhängigen Quelle."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TJ",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TJ",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-aufklaerung-kant",
+			"title": "Die Aufklärung: Kants Antwort auf die Frage nach der Mündigkeit",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufklaerung-kant",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TK",
+					"slug": "d10-aufklaerung-kant-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann ist Unmündigkeit nach Kant selbst verschuldet?",
+					"concept": "Wenn Entschluss und Mut fehlen, den eigenen Verstand zu gebrauchen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufklaerung-kant",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wenn Entschluss und Mut fehlen, den eigenen Verstand zu gebrauchen",
+							"Wenn ein Mensch noch nicht volljährig ist"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TM",
+					"slug": "d10-aufklaerung-kant-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie definiert Kant die Aufklärung, und wie lautet ihr Wahlspruch?",
+					"concept": "Ausgang aus selbst verschuldeter Unmündigkeit; „Sapere aude!“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufklaerung-kant",
+					"sample_solution": "Kant nennt Aufklärung den Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit. Der Wahlspruch „Sapere aude!“ heißt: Habe Mut, dich deines eigenen Verstandes zu bedienen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TN",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TN",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-ringparabel",
+			"title": "Lessings Ringparabel: Toleranz als Aufgabe",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-ringparabel",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TJ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TP",
+					"slug": "d10-ringparabel-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was rät der Richter in Lessings Ringparabel den drei Söhnen?",
+					"concept": "Jeder soll die Kraft seines Rings durch gutes Handeln beweisen.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-ringparabel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Jeder soll die Kraft seines Rings durch gutes Handeln beweisen.",
+							"Sie sollen die Ringe einschmelzen lassen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TQ",
+					"slug": "d10-ringparabel-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wofür steht der Ring in Lessings Ringparabel, und welche Deutung legt die Parabel nahe?",
+					"concept": "Für die Religion; ihr Wert zeigt sich im menschlichen Handeln",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-ringparabel",
+					"sample_solution": "Die drei Ringe stehen für Judentum, Christentum und Islam. Da sich nicht beweisen lässt, welcher echt ist, soll jeder den Wert seiner Religion durch vorurteilsfreie Liebe, Sanftmut und Wohltun zeigen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TR",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TR",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-novelle-rahmen",
+			"title": "Die Novelle: unerhörte Begebenheit, Rahmen und Binnenerzählung",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-novelle-rahmen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TS",
+					"slug": "d10-novelle-rahmen-check",
+					"replaces": [
+						"01K8G8H0000000000000000J03"
+					],
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie bestimmte Goethe 1827 die Gattung der Novelle?",
+					"concept": "Als „eine sich ereignete, unerhörte Begebenheit“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-novelle-rahmen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Als „eine sich ereignete, unerhörte Begebenheit“",
+							"Als „ein Spiel von Rede und Gegenrede“"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TT",
+					"slug": "d10-novelle-rahmen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet Rahmen- und Binnenerzählung, und wozu dient der Rahmen?",
+					"concept": "Der Rahmen zeigt, wie die Binnengeschichte erzählt wird, und weckt Zweifel an ihr",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-novelle-rahmen",
+					"sample_solution": "Die Rahmenerzählung zeigt eine Erzählsituation, etwa einen Schulmeister im Wirtshaus. Darin eingebettet ist die Binnenerzählung, die Geschichte Hauke Haiens. Der Rahmen lässt fragen, wer erzählt und wie zuverlässig."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TV",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TV",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-raumsemantik-motive",
+			"title": "Raumsemantik und Motive deuten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-raumsemantik-motive",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TW",
+					"slug": "d10-raumsemantik-motive-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein Leitmotiv?",
+					"concept": "Ein Bild oder Gegenstand, der an Schlüsselstellen bedeutungsvoll wiederkehrt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-raumsemantik-motive",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Bild oder Gegenstand, der an Schlüsselstellen bedeutungsvoll wiederkehrt",
+							"Der erste Satz einer Erzählung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TX",
+					"slug": "d10-raumsemantik-motive-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Bedeutung trägt der Deich in Storms „Schimmelreiter“ raumsemantisch?",
+					"concept": "Er ist die Grenze zwischen geschütztem Menschenland und bedrohlichem Meer",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-raumsemantik-motive",
+					"sample_solution": "Auf der einen Seite liegt die Marsch, das bewirtschaftete Land der Menschen, auf der anderen das Meer als Naturgewalt. Der Deich trennt beide Räume. Hauke Haien will diese Grenze verschieben und Ordnung gegen die Natur durchsetzen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576TY",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576TY",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-zeit-fokalisierung",
+			"title": "Zeitliche Ordnung und Fokalisierung untersuchen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zeit-fokalisierung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576TZ",
+					"slug": "d10-zeit-fokalisierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt es, wenn das Erzählen länger dauert als das erzählte Geschehen?",
+					"concept": "Zeitdehnung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zeit-fokalisierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zeitdehnung",
+							"Zeitraffung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V0",
+					"slug": "d10-zeit-fokalisierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet interne und externe Fokalisierung?",
+					"concept": "Intern: aus der Wahrnehmung einer Figur; extern: nur das Äußere wie eine Kamera",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-zeit-fokalisierung",
+					"sample_solution": "Bei interner Fokalisierung nimmt der Leser Gedanken und Gefühle einer Figur mit wahr und weiß so viel wie sie. Bei externer Fokalisierung sieht er nur, was von außen beobachtbar ist."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576V1",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576V1",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-drama-figuren",
+			"title": "Figurenkonzeption und Dialogführung im Drama",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-figuren",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TN",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V2",
+					"slug": "d10-drama-figuren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie nennt man eine Dramenfigur, die sich im Lauf der Handlung verändert?",
+					"concept": "Dynamische Figur",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-figuren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Dynamische Figur",
+							"Typisierte Figur"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V3",
+					"slug": "d10-drama-figuren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie zeigt die Dialogführung in der Ringparabel-Szene, dass sich die Macht verschiebt?",
+					"concept": "Saladin drängt erst, gibt Nathan dann recht und hört zu; Nathan führt das Gespräch",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-figuren",
+					"sample_solution": "Zu Beginn fordert Saladin als mächtiger Sultan und drängt Nathan („Komm mit deinem Märchen / Nur bald zu Ende.“). Im Beiseite „Der Mann hat recht. / Ich muß verstummen.“ gibt er ihm recht, will dann selbst das Urteil hören, ruft „Herrlich! herrlich!“ und bittet am Ende um Nathans Freundschaft. Der Geprüfte führt nun das Gespräch, der Prüfende hört zu."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576V4",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576V4",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-drama-inszenierung",
+			"title": "Ein Drama als Theaterinszenierung erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-inszenierung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V5",
+					"slug": "d10-drama-inszenierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum ist jede Theaterinszenierung eines Dramas eine Deutung?",
+					"concept": "Weil Regie und Spiel durch Raum, Sprechweise und Körpersprache Bedeutungen festlegen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-inszenierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weil Regie und Spiel durch Raum, Sprechweise und Körpersprache Bedeutungen festlegen",
+							"Weil jede Inszenierung den Text neu schreibt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V6",
+					"slug": "d10-drama-inszenierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche aufführungsbezogenen Aspekte untersuchst du an einer Inszenierung?",
+					"concept": "Bühnenraum, Licht, Sprechweise, Mimik und Körpersprache",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-drama-inszenierung",
+					"sample_solution": "Ich achte darauf, wie Bühnenbild und Licht die Situation deuten, wie Figuren sprechen (Tempo, Lautstärke, Pausen) und was Mimik, Gestik und Bewegung im Raum über ihre Beziehungen zeigen. Jede Entscheidung prüfe ich am Text."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576V7",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576V7",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sonett",
+			"title": "Das Sonett: Form und Funktion bei Gryphius",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sonett",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TC",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V8",
+					"slug": "d10-sonett-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie ist ein Sonett in seiner klassischen deutschen Form aufgebaut?",
+					"concept": "Zwei Quartette und zwei Terzette, vierzehn Verse",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sonett",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zwei Quartette und zwei Terzette, vierzehn Verse",
+							"Drei Quartette und ein Reimpaar"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576V9",
+					"slug": "d10-sonett-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum eignet sich der barocke Alexandriner besonders für Antithesen?",
+					"concept": "Die Zäsur nach der dritten Hebung teilt den Vers in zwei gegenüberstellbare Hälften",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sonett",
+					"sample_solution": "Der Alexandriner hat sechs Hebungen und eine Zäsur in der Mitte. Die beiden Vershälften lassen sich gegeneinander stellen, etwa „Was dieser heute baut/ reist jener morgen ein“."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VA",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VA",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-lyrik-modern",
+			"title": "Tradition und Moderne: Heyms Sonett „Die Stadt“",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lyrik-modern",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576V7",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VB",
+					"slug": "d10-lyrik-modern-check",
+					"replaces": [
+						"01K8GAA0000000000000000J01"
+					],
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt das Stilmittel expressionistischer Lyrik, bei dem unverbundene Eindrücke Zeile für Zeile aneinandergereiht werden?",
+					"concept": "Reihungsstil",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lyrik-modern",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Reihungsstil",
+							"Kreuzreim"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VC",
+					"slug": "d10-lyrik-modern-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie verbindet Heyms „Die Stadt“ Tradition und Moderne?",
+					"concept": "Traditionelle Sonettform, gefüllt mit modernen Großstadtbildern und Reihungsstil",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-lyrik-modern",
+					"sample_solution": "Das Gedicht hat die strenge Form des Sonetts mit Quartetten und Terzetten. Inhaltlich zeigt es die anonyme Großstadt mit kühnen Personifikationen und Reihungsstil. Die geordnete Form steht in Spannung zum chaotischen Inhalt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VD",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VD",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-gestaltend-schreiben",
+			"title": "Gestaltend arbeiten: Formvorgaben und Leerstellen nutzen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gestaltend-schreiben",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VE",
+					"slug": "d10-gestaltend-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was übernimmst du bei einem Parallelgedicht von der Vorlage?",
+					"concept": "Bauform und Satzmuster, nicht den Inhalt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gestaltend-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Bauform und Satzmuster, nicht den Inhalt",
+							"Den Inhalt, aber nicht die Form"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VF",
+					"slug": "d10-gestaltend-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist eine Leerstelle in einem literarischen Text, und wie kannst du sie gestaltend füllen?",
+					"concept": "Etwas Wichtiges, das der Text nicht erzählt; zum Beispiel mit einem inneren Monolog",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gestaltend-schreiben",
+					"sample_solution": "Eine Leerstelle ist eine Lücke, etwa die Gedanken einer Figur in einem entscheidenden Moment. Ich fülle sie mit einem inneren Monolog, Brief oder Tagebucheintrag, der stimmig zu Figur, Zeit und Sprache des Originals bleibt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VG",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VG",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-digitale-literatur",
+			"title": "Digitale Literatur: kollaborativ, vernetzt, multimedial",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digitale-literatur",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VH",
+					"slug": "d10-digitale-literatur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein Hypertext?",
+					"concept": "Ein Text aus verlinkten Teilen, durch die Leser ihren eigenen Weg wählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digitale-literatur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Text aus verlinkten Teilen, durch die Leser ihren eigenen Weg wählen",
+							"Ein besonders langer, gedruckter Roman"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VJ",
+					"slug": "d10-digitale-literatur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bedeutet Entlinearisierung bei digitaler Literatur, und welche Folge hat sie?",
+					"concept": "Keine feste Reihenfolge mehr; jeder Leser erlebt einen anderen Textverlauf",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digitale-literatur",
+					"sample_solution": "Durch Links lösen sich Anfang, Mitte und Ende als feste Reihenfolge auf. Leser wählen verschiedene Wege, sodass jeder eine andere Geschichte erlebt und ein klarer Spannungsbogen schwerer zu gestalten ist."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VK",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VK",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-fiktional-faktual",
+			"title": "Fiktional oder faktual? Den Textbegriff klären",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-fiktional-faktual",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VM",
+					"slug": "d10-fiktional-faktual-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welches Signal deutet besonders deutlich auf einen fiktionalen Text hin?",
+					"concept": "Der Erzähler kennt die Gedanken anderer Figuren.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-fiktional-faktual",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Der Erzähler kennt die Gedanken anderer Figuren.",
+							"Der Text nennt Ort und Datum."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VN",
+					"slug": "d10-fiktional-faktual-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann gilt im digitalen Zeitalter auch ein Gefüge aus Bild, Ton und Schrift als Text?",
+					"concept": "Wenn es zusammenhängend (kohärent) ist und eine erkennbare Absicht hat",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-fiktional-faktual",
+					"sample_solution": "Der erweiterte Textbegriff fragt nicht nach dem Material, sondern nach Zusammenhang und Absicht. Ein Erklärvideo mit Schrift und Ton ist ein Text, weil seine Teile zusammenhängen und informieren wollen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VP",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VP",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-literarische-wertung",
+			"title": "Literatur begründet werten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-literarische-wertung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VQ",
+					"slug": "d10-literarische-wertung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welches Kriterium fragt, wie stimmig und originell Sprache, Form und Aufbau eines Textes sind?",
+					"concept": "Ästhetische Qualität",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-literarische-wertung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ästhetische Qualität",
+							"Subjektive Relevanz"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VR",
+					"slug": "d10-literarische-wertung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Kriterien nutzt du für eine literarische Wertung?",
+					"concept": "Subjektive Relevanz, zeitgenössische Bedeutsamkeit, ästhetische Qualität",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-literarische-wertung",
+					"sample_solution": "Ich frage, was mir der Text bedeutet (subjektive Relevanz), welche Bedeutung er für seine Zeit und für heute hat (zeitgenössische Bedeutsamkeit) und wie stimmig und originell er gestaltet ist (ästhetische Qualität). Dann wäge ich ab."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VS",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VS",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-argumentierende-texte",
+			"title": "Argumentierende Texte analysieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentierende-texte",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VT",
+					"slug": "d10-argumentierende-texte-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist die zentrale Aufgabe, wenn du ein sprachliches Mittel in einem Kommentar analysierst?",
+					"concept": "Seine Funktion für die Absicht des Textes erklären",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentierende-texte",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Seine Funktion für die Absicht des Textes erklären",
+							"Möglichst viele Mittel auflisten"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VV",
+					"slug": "d10-argumentierende-texte-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Aspekte untersuchst du an einem argumentierenden Text?",
+					"concept": "These, Struktur, Argumentationsweise, Adressatenbezug, Intention, Sprache",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentierende-texte",
+					"sample_solution": "Ich bestimme die These, beschreibe den Aufbau, prüfe die Art der Argumente, frage, wen der Text anspricht und was er erreichen will, und erkläre, wie sprachliche Mittel diese Absicht unterstützen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VW",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VW",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-texte-vergleichen",
+			"title": "Themengleiche Texte und Medien vergleichen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-texte-vergleichen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VX",
+					"slug": "d10-texte-vergleichen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was legst du vor einem systematischen Textvergleich zuerst fest?",
+					"concept": "Die Vergleichsaspekte, die für alle Texte gelten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-texte-vergleichen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Vergleichsaspekte, die für alle Texte gelten",
+							"Welcher Text dir am besten gefällt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576VY",
+					"slug": "d10-texte-vergleichen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum musst du beim Vergleich themengleicher Texte die mediale Form einbeziehen?",
+					"concept": "Weil Bild, Ton, Kürze und Teilbarkeit die Wirkung prägen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-texte-vergleichen",
+					"sample_solution": "Ein Video wirkt durch Bilder, Musik und Tempo, ein Post durch Kürze, Emojis und schnelle Verbreitung, ein Kommentar durch ausführliche Argumentation. Dieselbe Aussage kann je nach Form stärker oder schwächer wirken und unterschiedlich gut belegt sein."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576VZ",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576VZ",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-medien-gestaltungsmittel",
+			"title": "Film, Hörspiel und Graphic Novel als eigene Kunstwerke",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-medien-gestaltungsmittel",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W0",
+					"slug": "d10-medien-gestaltungsmittel-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Einstellungsgröße zeigt eine Figur klein in einer weiten Umgebung?",
+					"concept": "Totale",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-medien-gestaltungsmittel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Totale",
+							"Großaufnahme"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W1",
+					"slug": "d10-medien-gestaltungsmittel-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Mit welchen Mitteln erzeugt ein Hörspiel Bilder im Kopf?",
+					"concept": "Mit Stimmen, Geräuschen, Musik und Stille",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-medien-gestaltungsmittel",
+					"sample_solution": "Weil nichts zu sehen ist, wirken Stimmen, Geräusche, Musik und Stille zusammen. Plötzliche Stille nach lautem Wind kann zum Beispiel Spannung erzeugen, und die Bilder entstehen in der Vorstellung der Hörenden."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576W2",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576W2",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-schreibformen-kombinieren",
+			"title": "Erzählen, informieren, argumentieren: Grundformen kombinieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-schreibformen-kombinieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W3",
+					"slug": "d10-schreibformen-kombinieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Funktion hat eine kurze erzählende Passage am Anfang eines Kommentars?",
+					"concept": "Sie veranschaulicht das Problem und holt die Leser in die Situation.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-schreibformen-kombinieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie veranschaulicht das Problem und holt die Leser in die Situation.",
+							"Sie beweist die These."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W4",
+					"slug": "d10-schreibformen-kombinieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Funktion hat jede der drei Grundformen in einem kombinierten Text?",
+					"concept": "Erzählen veranschaulicht, Informieren schafft Grundlagen, Argumentieren begründet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-schreibformen-kombinieren",
+					"sample_solution": "Eine erzählende oder schildernde Passage macht ein Problem anschaulich, ein informierender Teil liefert überprüfbare Fakten und Begriffe, und der argumentierende Teil begründet das Urteil."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576W5",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576W5",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-stilmittel-gestalten",
+			"title": "Mit Nominalstil, Perspektivwechsel, Ironie und Pointe gestalten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stilmittel-gestalten",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W6",
+					"slug": "d10-stilmittel-gestalten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie nennt man ein Stilmittel, das etwas anderes sagt, als gemeint ist, sodass der Leser die Kritik aus dem Zusammenhang erkennt?",
+					"concept": "Ironie",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stilmittel-gestalten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ironie",
+							"Metapher"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W7",
+					"slug": "d10-stilmittel-gestalten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet Nominalstil und Verbalstil in ihrer Wirkung?",
+					"concept": "Nominalstil verdichtet und wirkt sachlich, Verbalstil wirkt lebendig und leichter lesbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stilmittel-gestalten",
+					"sample_solution": "Der Nominalstil packt viele Informationen in Substantive, etwa in Gliederungen oder Protokollen, kann aber schwerfällig wirken. Der Verbalstil nutzt Verben und Nebensätze und liest sich lebendiger."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576W8",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576W8",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-mitschrift",
+			"title": "Strukturiert mitschreiben und protokollieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mitschrift",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576W9",
+					"slug": "d10-mitschrift-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hält ein Ergebnisprotokoll fest?",
+					"concept": "Nur Beschlüsse und Ergebnisse",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mitschrift",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nur Beschlüsse und Ergebnisse",
+							"Jeden Redebeitrag in der Reihenfolge"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WA",
+					"slug": "d10-mitschrift-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Angaben gehören in den Kopf eines Protokolls?",
+					"concept": "Anlass, Datum, Ort, Beginn und Ende, Anwesende, Protokollführung, Tagesordnung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mitschrift",
+					"sample_solution": "Der Kopf nennt Anlass, Datum, Ort, Beginn und Ende, die Anwesenden, wer Protokoll führt und die Tagesordnung. So lässt sich die Sitzung später eindeutig zuordnen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WB",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WB",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-exzerpt-zitieren",
+			"title": "Exzerpieren, zitieren und Quellen nachweisen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-exzerpt-zitieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WC",
+					"slug": "d10-exzerpt-zitieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie markierst du eine Auslassung in einem wörtlichen Zitat?",
+					"concept": "Mit drei Punkten in eckigen Klammern",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-exzerpt-zitieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit drei Punkten in eckigen Klammern",
+							"Mit einem Gedankenstrich"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WD",
+					"slug": "d10-exzerpt-zitieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was gehört in ein Exzerpt zu einem Sachtext?",
+					"concept": "Quellenangabe, Kernaussagen in eigenen Worten, Zitate mit Fundstelle",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-exzerpt-zitieren",
+					"sample_solution": "Ich notiere zuerst die vollständige Quelle. Dann halte ich die für meine Fragestellung wichtigen Aussagen in eigenen Worten fest und ergänze ausgewählte wörtliche Zitate mit Seiten- oder Zeilenangabe."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WE",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WE",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-digital-ueberarbeiten",
+			"title": "Digital schreiben, im Team überarbeiten, im Portfolio dokumentieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digital-ueberarbeiten",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WF",
+					"slug": "d10-digital-ueberarbeiten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was dokumentiert ein Prozess-Portfolio beim Schreiben?",
+					"concept": "Fassungen, Rückmeldungen und die Reflexion der Überarbeitung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digital-ueberarbeiten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Fassungen, Rückmeldungen und die Reflexion der Überarbeitung",
+							"Nur die Note der Endfassung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WG",
+					"slug": "d10-digital-ueberarbeiten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ersetzt die automatische Rechtschreibprüfung nicht dein eigenes Korrekturlesen?",
+					"concept": "Sie übersieht Fehler wie „das“ statt „dass“, die nur im Satzzusammenhang erkennbar sind",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-digital-ueberarbeiten",
+					"sample_solution": "Das Programm prüft vor allem, ob es ein Wort gibt. Ob „das“ oder „dass“, „seid“ oder „seit“ richtig ist, hängt vom Satz ab; das erkennt sie oft nicht. Deshalb lese ich selbst gezielt Korrektur."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WH",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WH",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-gliederung",
+			"title": "Texte adressatengerecht planen und formal gliedern",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gliederung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WJ",
+					"slug": "d10-gliederung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie formulierst du Gliederungspunkte in der Regel?",
+					"concept": "Knapp und einheitlich im Nominalstil",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gliederung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Knapp und einheitlich im Nominalstil",
+							"Als Fragen an den Leser"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WK",
+					"slug": "d10-gliederung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Regel gilt, wenn du einen Gliederungspunkt unterteilst?",
+					"concept": "Es braucht mindestens zwei Unterpunkte",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-gliederung",
+					"sample_solution": "Wer einen Punkt unterteilt, braucht mindestens zwei Unterpunkte, sonst ist es keine Teilung. Ein einzelner Unterpunkt gehört in die Formulierung des Oberpunkts."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WM",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WM",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-informieren-material",
+			"title": "Aus Materialien informieren: definieren und erklären",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-informieren-material",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WN",
+					"slug": "d10-informieren-material-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woraus besteht eine Definition eines Begriffs?",
+					"concept": "Aus Oberbegriff und unterscheidendem Merkmal",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-informieren-material",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aus Oberbegriff und unterscheidendem Merkmal",
+							"Aus einem Synonym und einem Beispiel"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WP",
+					"slug": "d10-informieren-material-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du mit mehreren Materialien in einem informierenden Text um?",
+					"concept": "Auswählen, nach Fragen ordnen und verknüpfen statt nacheinander nacherzählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-informieren-material",
+					"sample_solution": "Ich wähle aus, was für meine Leser und meine Frage wichtig ist, ordne die Informationen nach Teilfragen und verknüpfe Angaben aus verschiedenen Materialien. Zahlen beschreibe ich in Worten und bleibe neutral."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WQ",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WQ",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sachtextanalyse-schreiben",
+			"title": "Die Analyse eines pragmatischen Textes schreiben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sachtextanalyse-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576VS",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WR",
+					"slug": "d10-sachtextanalyse-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Aus welchen drei Teilen besteht ein guter Analysesatz?",
+					"concept": "Beobachtung, Beleg und Funktion",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sachtextanalyse-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beobachtung, Beleg und Funktion",
+							"Zitat, Zitat und Zitat"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WS",
+					"slug": "d10-sachtextanalyse-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was gehört in die Einleitung einer Sachtextanalyse?",
+					"concept": "Autor, Titel, Textsorte, Erscheinungsort und -datum, Thema",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sachtextanalyse-schreiben",
+					"sample_solution": "Die Einleitung nennt Autorin oder Autor, Titel, Textsorte, wo und wann der Text erschienen ist und fasst das Thema in einem Satz zusammen. So weiß der Leser, worum es geht."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WT",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WT",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-interpretation-schreiben",
+			"title": "Literarische Texte interpretieren und Figuren charakterisieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-interpretation-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TC",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WV",
+					"slug": "d10-interpretation-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie wird eine Figur indirekt charakterisiert?",
+					"concept": "Durch ihr Verhalten und ihre Sprache",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-interpretation-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Durch ihr Verhalten und ihre Sprache",
+							"Durch eine ausdrückliche Aussage des Erzählers"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WW",
+					"slug": "d10-interpretation-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was gehört in die Einleitung einer Interpretation?",
+					"concept": "Autor, Titel, Gattung, Entstehungszeit und eine Deutungshypothese",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-interpretation-schreiben",
+					"sample_solution": "Ich nenne Autor, Titel, Gattung und Entstehungszeit und formuliere eine Deutungshypothese, die im Hauptteil am Text überprüft und im Schluss gegebenenfalls erweitert wird."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576WX",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576WX",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-eroerterung-material",
+			"title": "Materialgestützt und differenziert erörtern",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-eroerterung-material",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WY",
+					"slug": "d10-eroerterung-material-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Formulierung vermeidet ein Pauschalurteil?",
+					"concept": "„Für manche Jugendliche kann ständige Erreichbarkeit belastend sein.“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-eroerterung-material",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"„Für manche Jugendliche kann ständige Erreichbarkeit belastend sein.“",
+							"„Alle Jugendlichen sind handysüchtig.“"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576WZ",
+					"slug": "d10-eroerterung-material-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was macht ein Fazit in einer Erörterung „abwägend“?",
+					"concept": "Es gewichtet Argumente beider Seiten und lässt den eigenen Standpunkt erkennen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-eroerterung-material",
+					"sample_solution": "Ein abwägendes Fazit nennt, welche Argumente schwerer wiegen und warum, erkennt berechtigte Einwände an und formuliert dann einen klaren eigenen Standpunkt, oft mit einer Bedingung oder einem Vorschlag."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576X0",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576X0",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-essay",
+			"title": "Essayistisch schreiben: einen Gedanken umkreisen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-essay",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576WX",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X1",
+					"slug": "d10-essay-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet einen Essay von einer klassischen Erörterung?",
+					"concept": "Er umkreist sein Thema persönlich und offen, ohne festes Schema.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-essay",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er umkreist sein Thema persönlich und offen, ohne festes Schema.",
+							"Er verzichtet auf jede eigene Meinung."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X2",
+					"slug": "d10-essay-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Mittel sind typisch für essayistisches Schreiben?",
+					"concept": "Persönliche Stimme, Beispiele, erzählende Passagen, Fragen, Vergleiche",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-essay",
+					"sample_solution": "Ein Essay spricht mit persönlicher Stimme, auch in der Ich-Form, nutzt anschauliche Beispiele und kleine Erzählungen, stellt Fragen, verwirft Gedanken, arbeitet mit Vergleichen und gestaltet seine Sprache bewusst."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576X3",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576X3",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-argumentationstypen",
+			"title": "Argumentationstypen variieren und auf Stichhaltigkeit prüfen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentationstypen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X4",
+					"slug": "d10-argumentationstypen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt ein Argument, das einen vergleichbaren Fall aus einem anderen Bereich überträgt?",
+					"concept": "Analogieargument",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentationstypen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Analogieargument",
+							"Autoritätsargument"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X5",
+					"slug": "d10-argumentationstypen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann ist ein Autoritätsargument stichhaltig?",
+					"concept": "Wenn die Autorität im betreffenden Fachgebiet anerkannt und zuständig ist",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-argumentationstypen",
+					"sample_solution": "Ein Autoritätsargument trägt nur, wenn die zitierte Person oder Institution im Fachgebiet der These anerkannt ist. Eine Berühmtheit aus einem anderen Bereich ist keine Autorität für diese Frage."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576X6",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576X6",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-aufbau-verknuepfen",
+			"title": "Linear, antithetisch oder nach Sachgebieten aufbauen und schlüssig verknüpfen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufbau-verknuepfen",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576WX",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X7",
+					"slug": "d10-aufbau-verknuepfen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welcher Aufbau passt zu einer Entscheidungsfrage wie „Sollte der Unterricht später beginnen?“",
+					"concept": "Antithetisch",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufbau-verknuepfen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Antithetisch",
+							"Chronologisch"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576X8",
+					"slug": "d10-aufbau-verknuepfen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie ordnest du die Argumente im Sanduhr-Prinzip?",
+					"concept": "Gegenseite vom stärksten zum schwächsten, eigene Seite vom schwächsten zum stärksten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-aufbau-verknuepfen",
+					"sample_solution": "Ich beginne mit der Gegenposition und ihrem stärksten Argument und ende dort mit dem schwächsten. Nach einem Wendepunkt folgt die eigene Position vom schwächsten zum stärksten Argument, das so am Ende nachwirkt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T0WZ6N92RFWPZ576X9",
+			"atom_uri": "urn:zam:atom:01M93RR1T0WZ6N92RFWPZ576X9",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-kohaerenz-ueberarbeiten",
+			"title": "Texte auf Kohärenz und Geschlossenheit überarbeiten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kohaerenz-ueberarbeiten",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576WE",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576XA",
+					"slug": "d10-kohaerenz-ueberarbeiten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann ist ein Text kohärent?",
+					"concept": "Wenn seine Sätze inhaltlich und logisch zusammenhängen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kohaerenz-ueberarbeiten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wenn seine Sätze inhaltlich und logisch zusammenhängen",
+							"Wenn jeder Satz gleich lang ist"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T0WZ6N92RFWPZ576XB",
+					"slug": "d10-kohaerenz-ueberarbeiten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Mit welchen Prüfaufträgen überarbeitest du einen Text auf Kohärenz und Geschlossenheit?",
+					"concept": "Pronomenbezüge, Übergänge zwischen Absätzen, roter Faden bis zum Schluss",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kohaerenz-ueberarbeiten",
+					"sample_solution": "Ich prüfe nacheinander, ob jedes Pronomen eindeutig verweist, ob Absätze mit Übergängen verbunden sind, ob etwas vom Thema abweicht und ob der Schluss die Frage der Einleitung wieder aufgreift."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7J9",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7J9",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sprachebenen-register",
+			"title": "Sprachebenen und Register: Fachsprache, Dialekt, Jugendsprache",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachebenen-register",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JA",
+					"slug": "d10-sprachebenen-register-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Leistung hat Fachsprache vor allem?",
+					"concept": "Präzise Verständigung unter Fachleuten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachebenen-register",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Präzise Verständigung unter Fachleuten",
+							"Abgrenzung gegenüber Erwachsenen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JB",
+					"slug": "d10-sprachebenen-register-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was versteht man unter einem Register?",
+					"concept": "Die an Situation, Gegenüber und Zweck angepasste Sprachform",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachebenen-register",
+					"sample_solution": "Ein Register ist die Sprachform, die ein Sprecher je nach Situation wählt: im Arztbrief fachsprachlich, in der Nachricht an Eltern standardsprachlich, im Chat unter Freunden umgangs- oder jugendsprachlich."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JC",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JC",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sprachwandel",
+			"title": "Sprachwandel in Vergangenheit und Gegenwart",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachwandel",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576V7",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JD",
+					"slug": "d10-sprachwandel-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie nennt man es, wenn ein früher neutrales Wort wie „Weib“ abwertend wird?",
+					"concept": "Bedeutungsverschlechterung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachwandel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Bedeutungsverschlechterung",
+							"Bedeutungserweiterung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JE",
+					"slug": "d10-sprachwandel-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bedeutete „eitel“ in Gryphius' Sonett „Es ist alles eitel“?",
+					"concept": "Nichtig, vergänglich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachwandel",
+					"sample_solution": "Im Barock bedeutete „eitel“ „nichtig, leer, vergänglich“. Gryphius' Titel sagt also: Alles Irdische vergeht. Die heutige Bedeutung „selbstverliebt“ ist das Ergebnis von Bedeutungswandel."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JF",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JF",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sprachkontakt-mehrsprachigkeit",
+			"title": "Sprachkontakt und Mehrsprachigkeit",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachkontakt-mehrsprachigkeit",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JG",
+					"slug": "d10-sprachkontakt-mehrsprachigkeit-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt ein englisch klingendes Wort, das es so im Englischen nicht gibt, etwa „Handy“?",
+					"concept": "Scheinanglizismus",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachkontakt-mehrsprachigkeit",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Scheinanglizismus",
+							"Lehnübersetzung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JH",
+					"slug": "d10-sprachkontakt-mehrsprachigkeit-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran erkennt man, dass ein Wort wie „Fenster“ ein Lehnwort ist?",
+					"concept": "Aussprache, Schreibung und Beugung sind ans Deutsche angepasst",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprachkontakt-mehrsprachigkeit",
+					"sample_solution": "„Fenster“ stammt aus dem lateinischen „fenestra“, ist aber in Aussprache, Schreibung und Beugung vollständig eingedeutscht. Deshalb nimmt man es nicht mehr als fremd wahr."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JJ",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JJ",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-kommunikation-oeffentlich-privat",
+			"title": "Öffentlich oder privat, mündlich oder schriftlich: Kommunikation einordnen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kommunikation-oeffentlich-privat",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JK",
+					"slug": "d10-kommunikation-oeffentlich-privat-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie ist eine Chatnachricht unter Freunden meist einzuordnen?",
+					"concept": "Medial schriftlich, konzeptionell mündlich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kommunikation-oeffentlich-privat",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Medial schriftlich, konzeptionell mündlich",
+							"Medial mündlich, konzeptionell schriftlich"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JM",
+					"slug": "d10-kommunikation-oeffentlich-privat-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was kennzeichnet öffentliche im Unterschied zu privater Kommunikation?",
+					"concept": "Großes, oft unbekanntes Publikum, Dauerhaftigkeit und höhere Verbindlichkeit",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-kommunikation-oeffentlich-privat",
+					"sample_solution": "Öffentliche Kommunikation kann von vielen unbekannten Menschen wahrgenommen werden, bleibt oft dauerhaft abrufbar und wird als verbindliche Aussage verstanden. Private Kommunikation findet im vertrauten Kreis statt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JN",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JN",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-stil-kohaerenz",
+			"title": "Stilbruch, Ironie, Ellipse und Textverknüpfung",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stil-kohaerenz",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576X9",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JP",
+					"slug": "d10-stil-kohaerenz-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt die Auslassung von Satzteilen, die man aus dem Zusammenhang ergänzt?",
+					"concept": "Ellipse",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stil-kohaerenz",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ellipse",
+							"Anapher"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JQ",
+					"slug": "d10-stil-kohaerenz-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Funktion hat explizite Textverknüpfung für die Kohärenz?",
+					"concept": "Sie macht logische Beziehungen und Bezüge zwischen Sätzen sichtbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-stil-kohaerenz",
+					"sample_solution": "Konnektoren, Verweiswörter und Pronomen zeigen, wie Sätze zusammenhängen, etwa als Begründung, Gegensatz oder Folge. Der Leser muss die Beziehung dann nicht erraten."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JR",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JR",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-sprache-system",
+			"title": "Sprache als System und als Verständigungsmittel",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprache-system",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JS",
+					"slug": "d10-sprache-system-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bedeutet es, dass sprachliche Zeichen arbiträr sind?",
+					"concept": "Lautform und Bedeutung sind durch Konvention, nicht von Natur verbunden.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprache-system",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Lautform und Bedeutung sind durch Konvention, nicht von Natur verbunden.",
+							"Jedes Wort ahmt den Klang seines Gegenstands nach."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JT",
+					"slug": "d10-sprache-system-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Ebene der Sprache untersucht, was eine Äußerung in einer Situation bewirken soll?",
+					"concept": "Die Pragmatik",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-sprache-system",
+					"sample_solution": "Die Pragmatik untersucht den Sprachgebrauch in Situationen: Der Satz „Es zieht“ ist semantisch eine Feststellung, pragmatisch oft eine Bitte, das Fenster zu schließen."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JV",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JV",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-satzbau-textgrammatik",
+			"title": "Satzbau und Textgrammatik: Strukturen und ihre Funktion",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-satzbau-textgrammatik",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576VA",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JW",
+					"slug": "d10-satzbau-textgrammatik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt die Verbindung eines Hauptsatzes mit untergeordneten Nebensätzen?",
+					"concept": "Hypotaxe",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-satzbau-textgrammatik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hypotaxe",
+							"Parataxe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JX",
+					"slug": "d10-satzbau-textgrammatik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was beschreibt die Thema-Rhema-Abfolge?",
+					"concept": "Ein Satz knüpft an Bekanntes an (Thema) und bringt dann Neues (Rhema)",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-satzbau-textgrammatik",
+					"sample_solution": "Jeder Satz beginnt meist mit etwas Bekanntem und fügt Neues hinzu. Das Neue eines Satzes wird oft zum Thema des nächsten; so entsteht ein Faden, dem der Leser folgen kann."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7JY",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7JY",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-abstraktion-nominalisierung",
+			"title": "Abstrahieren: Nominalisierung, Oberbegriff, Passiv",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-abstraktion-nominalisierung",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576WH",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7JZ",
+					"slug": "d10-abstraktion-nominalisierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Form der Abstrahierung macht aus „weil Familien entlastet werden“ den Gliederungspunkt „Entlastung der Familien“?",
+					"concept": "Nominalisierung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-abstraktion-nominalisierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nominalisierung",
+							"Passivbildung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K0",
+					"slug": "d10-abstraktion-nominalisierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welcher Nachteil droht bei übertriebenem Nominalstil?",
+					"concept": "Der Text wird schwer lesbar, weil Handlungen und Handelnde verschwinden",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-abstraktion-nominalisierung",
+					"sample_solution": "Reihen sich viele Nomen im Genitiv aneinander, verschwinden die Verben und damit die Handlungen und Handelnden. Der Leser muss erst rekonstruieren, wer was tut; ein verbaler Satz ist oft klarer."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7K1",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7K1",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-wortschatz-nachschlagen",
+			"title": "Wortschatz erweitern: erschließen und nachschlagen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-wortschatz-nachschlagen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K2",
+					"slug": "d10-wortschatz-nachschlagen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bedeutet „unerhört“ in Goethes Bestimmung der Novelle als „unerhörte Begebenheit“?",
+					"concept": "Noch nie gehört, neuartig",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-wortschatz-nachschlagen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Noch nie gehört, neuartig",
+							"Empörend, skandalös"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K3",
+					"slug": "d10-wortschatz-nachschlagen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Mit welchen drei Strategien erschließt du ein unbekanntes Wort in einem anspruchsvollen Text?",
+					"concept": "Zusammenhang deuten, Wort in Bausteine zerlegen, im Nachschlagewerk prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-wortschatz-nachschlagen",
+					"sample_solution": "Ich erschließe die Bedeutung zuerst aus dem Zusammenhang, zerlege das Wort in Vorsilbe, Stamm und Nachsilbe und prüfe dann im Wörterbuch, etwa im DWDS, welche Bedeutung zu meinem Text passt."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7K4",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7K4",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-rechtschreibung-fehleranalyse",
+			"title": "Richtig schreiben: Fehler analysieren und Strategien einsetzen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rechtschreibung-fehleranalyse",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K5",
+					"slug": "d10-rechtschreibung-fehleranalyse-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Mit welcher Probe unterscheidest du „das“ und „dass“?",
+					"concept": "Ersatzprobe mit „dieses“ oder „welches“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rechtschreibung-fehleranalyse",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ersatzprobe mit „dieses“ oder „welches“",
+							"Verlängerungsprobe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K6",
+					"slug": "d10-rechtschreibung-fehleranalyse-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann steht vor einer Infinitivgruppe sicher ein Komma?",
+					"concept": "Wenn sie mit um, ohne, statt, anstatt, außer oder als eingeleitet wird",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-rechtschreibung-fehleranalyse",
+					"sample_solution": "Nach dem amtlichen Regelwerk ist das Komma verpflichtend, wenn die Infinitivgruppe mit um, ohne, statt, anstatt, außer oder als beginnt, etwa „Sie kam, ohne gefrühstückt zu haben.“"
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7K7",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7K7",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-mug-ringparabel-inszenieren",
+			"title": "MuG: Die Ringparabel fächerverbindend inszenieren",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-ringparabel-inszenieren",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1SZ2Q89XYWSYXAYGWA2",
+					"type": "soft"
+				},
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TN",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K8",
+					"slug": "d10-mug-ringparabel-inszenieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Womit beginnt ein Inszenierungsversuch zu einem literarischen Text?",
+					"concept": "Mit einer Deutung des Textes",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-ringparabel-inszenieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit einer Deutung des Textes",
+							"Mit der Auswahl der Kostüme"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7K9",
+					"slug": "d10-mug-ringparabel-inszenieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie kann Musik die Gleichwertigkeit der drei Ringe hörbar machen?",
+					"concept": "Durch einen Kanon, in dem drei Gruppen dieselbe Melodie zeitversetzt singen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-ringparabel-inszenieren",
+					"sample_solution": "Im Kanon singen alle Stimmen dieselbe Melodie, nur zeitversetzt; keine ist die Hauptstimme. So wird hörbar, dass die drei Ringe gleichwertig sind und erst zusammen ein Ganzes ergeben."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7KA",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7KA",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-mug-aufklaerung-kuenste",
+			"title": "MuG: Motive der Aufklärung in Literatur, Bild und Musik",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-aufklaerung-kuenste",
+			"prerequisites": [
+				{
+					"atom_id": "01M93RR1T0WZ6N92RFWPZ576TJ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7KB",
+					"slug": "d10-mug-aufklaerung-kuenste-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wen verflucht die Schlusszeile von Lessings Fabel „Der Rabe und der Fuchs“?",
+					"concept": "Die Schmeichler",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-aufklaerung-kuenste",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Schmeichler",
+							"Die Gärtner"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7KC",
+					"slug": "d10-mug-aufklaerung-kuenste-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welches Bildmotiv gab der Epoche der Aufklärung in mehreren Sprachen den Namen?",
+					"concept": "Das Licht der Vernunft, das die Dunkelheit vertreibt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-aufklaerung-kuenste",
+					"sample_solution": "Die Aufklärung versteht die Vernunft als Licht, das Unwissen und Vorurteil vertreibt. Daher heißt die Epoche im Französischen „les Lumières“ und im Englischen „Enlightenment“."
+				}
+			]
+		},
+		{
+			"id": "01M93RR1T1SHVE1C7SD01ZA7KD",
+			"atom_uri": "urn:zam:atom:01M93RR1T1SHVE1C7SD01ZA7KD",
+			"namespace": "zam-academy-deutsch-gymnasium-10",
+			"slug": "d10-mug-schreiben-nach-bild-musik",
+			"title": "MuG: Eigene literarische Texte nach Bildern und Musik schreiben",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 15,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-schreiben-nach-bild-musik",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-10",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7KE",
+					"slug": "d10-mug-schreiben-nach-bild-musik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist beim Schreiben nach einem Bild der erste Schritt?",
+					"concept": "Genau wahrnehmen und Eindrücke notieren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-schreiben-nach-bild-musik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Genau wahrnehmen und Eindrücke notieren",
+							"Sofort die Biografie des Malers recherchieren"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M93RR1T1SHVE1C7SD01ZA7KF",
+					"slug": "d10-mug-schreiben-nach-bild-musik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Perspektiven kannst du beim Schreiben nach einem Bild wählen?",
+					"concept": "Eine Figur im Bild, einen Gegenstand, den Betrachter oder den Maler",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-10/#lesson=d10-mug-schreiben-nach-bild-musik",
+					"sample_solution": "Ich kann eine Figur oder ein Tier im Bild sprechen lassen, einen Gegenstand, mich als Betrachter oder den Maler selbst. Jede Perspektive eröffnet einen anderen Zugang zum Bild."
+				}
+			]
+		}
+	]
+}

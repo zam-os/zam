@@ -1,0 +1,2384 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:franzoesisch-2fs-gymnasium-9",
+  "version": "2026.12.1",
+  "title": "Französisch 9 (2. Fremdsprache) Gymnasium (ZAM Academy)",
+  "description": "French as the second foreign language, Bavaria: 24 lessons, 72 visual construction goals, 48 production tasks and 72 linked recall cards. Listening at natural speed, spontaneous interaction and current research require additional classroom practice.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/2-fremdsprache",
+      "label": "ISB · Französisch 9 (2. Fremdsprache), Gymnasium",
+      "checked": "2026-12-01"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8SP6XJWYYDEE6WNJ8J4XKPA",
+      "atom_uri": "urn:zam:atom:01M8SP6XJWYYDEE6WNJ8J4XKPA",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-futur-simple",
+      "title": "Le futur simple",
+      "domain": "franzoesisch/avenir",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-simple",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "avenir",
+          "topic_title": "Ton avenir"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Zukünftiges mit dem futur simple ausdrücken",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Zukünftiges mit dem futur simple ausdrücken",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Zukünftiges mit dem futur simple ausdrücken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJW7F72C7DHTGZWPJVG",
+          "slug": "f9-futur-simple-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie bildest du das futur simple von « visiter » in der nous-Form?",
+          "concept": "Nous visiterons.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-simple",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nous visiterons.",
+              "Nous visiterez."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXZS9JMGWF58RQ5X22",
+          "slug": "f9-futur-simple-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Form bedeutet « ich werde nehmen »?",
+          "concept": "Je prendrai.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-simple",
+          "sample_solution": "Je prendrai."
+        },
+        {
+          "id": "01M8SP6XJXWGKH2KCZSVZKYFWC",
+          "slug": "f9-futur-simple-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du «Morgen werde ich Fotos machen» mit prendre?",
+          "concept": "Demain, je prendrai des photos.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-simple",
+          "sample_solution": "Demain, je prendrai des photos."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX7B2HBMJK87PWBZM5",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX7B2HBMJK87PWBZM5",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-futur-irreguliers",
+      "title": "Futur: unregelmäßige Stämme",
+      "domain": "franzoesisch/avenir",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-irreguliers",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJWYYDEE6WNJ8J4XKPA",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "avenir",
+          "topic_title": "Ton avenir"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Unregelmäßige Futurstämme sicher verwenden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-wortschatz",
+          "topic_title": "Unregelmäßige Futurstämme sicher verwenden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Unregelmäßige Futurstämme sicher verwenden",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXYJHN500E0GHYPWB4",
+          "slug": "f9-futur-irreguliers-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Futurstamm gehört zu « aller »?",
+          "concept": "ir- (j'irai).",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-irreguliers",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ir- (j'irai).",
+              "aller- (j'allerai)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXTFGGKJE33BHFJE89",
+          "slug": "f9-futur-irreguliers-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie heißt «ich werde erhalten» (recevoir) im futur simple?",
+          "concept": "Je recevrai.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-irreguliers",
+          "sample_solution": "Je recevrai."
+        },
+        {
+          "id": "01M8SP6XJX5K4XEVYSE1T40SK3",
+          "slug": "f9-futur-irreguliers-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Form bedeutet «ich werde sein» von être?",
+          "concept": "Je serai.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-futur-irreguliers",
+          "sample_solution": "Je serai."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX330TJHN09TFZ6PNK",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX330TJHN09TFZ6PNK",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-traumjob-praktikum",
+      "title": "Traumjob und Praktikum",
+      "domain": "franzoesisch/avenir",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-traumjob-praktikum",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX7B2HBMJK87PWBZM5",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "avenir",
+          "topic_title": "Ton avenir"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Über Berufswünsche und ein Praktikum sprechen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Über Berufswünsche und ein Praktikum sprechen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprachmittlung",
+          "topic_title": "Über Berufswünsche und ein Praktikum sprechen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Über Berufswünsche und ein Praktikum sprechen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX58BCGDB9HN6ZRF1V",
+          "slug": "f9-traumjob-praktikum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Wort bedeutet «Praktikum» in «Je fais un ___»?",
+          "concept": "stage.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-traumjob-praktikum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "stage.",
+              "travail."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXKC28KYRR0VE3ZRM7",
+          "slug": "f9-traumjob-praktikum-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du «Später werde ich Architekt sein»?",
+          "concept": "Plus tard, je serai architecte.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-traumjob-praktikum",
+          "sample_solution": "Plus tard, je serai architecte."
+        },
+        {
+          "id": "01M8SP6XJXMQNFAC0SB2784BWT",
+          "slug": "f9-traumjob-praktikum-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du «Ich entdecke die Arbeit in einer Firma» über dein Praktikum?",
+          "concept": "Je découvrirai le travail dans une entreprise.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-traumjob-praktikum",
+          "sample_solution": "Je découvrirai le travail dans une entreprise."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXHP4SJ0ZMSDA5BTST",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXHP4SJ0ZMSDA5BTST",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-projet-avenir",
+      "title": "Ein Zukunftsprojekt präsentieren",
+      "domain": "franzoesisch/avenir",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-projet-avenir",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX330TJHN09TFZ6PNK",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "avenir",
+          "topic_title": "Ton avenir"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Ein eigenes Projekt planen und vorstellen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Ein eigenes Projekt planen und vorstellen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Ein eigenes Projekt planen und vorstellen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb4",
+          "topic_title": "Ein eigenes Projekt planen und vorstellen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Ein eigenes Projekt planen und vorstellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXQ01DFA3RR7BNBQWR",
+          "slug": "f9-projet-avenir-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Wort eröffnet eine Reihenfolge?",
+          "concept": "d'abord.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-projet-avenir",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "d'abord.",
+              "enfin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXXFB6AC2AK10851XG",
+          "slug": "f9-projet-avenir-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Du schließt deine Präsentation: «___, je répondrai aux questions.»",
+          "concept": "Enfin, je répondrai aux questions.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-projet-avenir",
+          "sample_solution": "Enfin, je répondrai aux questions."
+        },
+        {
+          "id": "01M8SP6XJXJHV9SZ78T1VS4PW4",
+          "slug": "f9-projet-avenir-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie leitest du den Mittelteil ein: «___, je montrerai des exemples»?",
+          "concept": "Ensuite, je montrerai des exemples.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-projet-avenir",
+          "sample_solution": "Ensuite, je montrerai des exemples."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXGBD1P6X5PJB0WNEE",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXGBD1P6X5PJB0WNEE",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-conditionnel-present",
+      "title": "Le conditionnel présent",
+      "domain": "franzoesisch/conditions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-present",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXHP4SJ0ZMSDA5BTST",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "conditions",
+          "topic_title": "Si … alors"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Wünsche und Höflichkeit mit dem conditionnel présent",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Wünsche und Höflichkeit mit dem conditionnel présent",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Wünsche und Höflichkeit mit dem conditionnel présent",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXE2N8SVW161EN8A5K",
+          "slug": "f9-conditionnel-present-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie bildest du « je voudrais »?",
+          "concept": "Futurstamm voudr- + -ais.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-present",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Futurstamm voudr- + -ais.",
+              "Infinitiv + -ai."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXQCAVHJW8883GRP6R",
+          "slug": "f9-conditionnel-present-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bittest du höflich um Hilfe?",
+          "concept": "Pourriez-vous m'aider?",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-present",
+          "sample_solution": "Pourriez-vous m'aider?"
+        },
+        {
+          "id": "01M8SP6XJXYJA4ZG3B7120HW4B",
+          "slug": "f9-conditionnel-present-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du höflich «Ich möchte die Schweiz besuchen»?",
+          "concept": "Je voudrais visiter la Suisse.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-present",
+          "sample_solution": "Je voudrais visiter la Suisse."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXWE5JX2F9YBEJH1M7",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXWE5JX2F9YBEJH1M7",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-conditionnel-passe",
+      "title": "Le conditionnel passé",
+      "domain": "franzoesisch/conditions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-passe",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXGBD1P6X5PJB0WNEE",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "conditions",
+          "topic_title": "Si … alors"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Nicht erfüllte Möglichkeiten in der Vergangenheit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Nicht erfüllte Möglichkeiten in der Vergangenheit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Nicht erfüllte Möglichkeiten in der Vergangenheit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXCSMGHND1ENP90FVB",
+          "slug": "f9-conditionnel-passe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie bildest du das conditionnel passé von « visiter »?",
+          "concept": "j'aurais visité.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-passe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "j'aurais visité.",
+              "je visiterais visité."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX5P55EDNPR6FK8QYD",
+          "slug": "f9-conditionnel-passe-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Hilfsverb braucht « aller » im conditionnel passé?",
+          "concept": "être: je serais allé(e).",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-passe",
+          "sample_solution": "être: je serais allé(e)."
+        },
+        {
+          "id": "01M8SP6XJX3V7QT8CK5H767FEK",
+          "slug": "f9-conditionnel-passe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Form bedeutet «ich hätte Versailles gern besucht»?",
+          "concept": "J'aurais aimé visiter Versailles.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conditionnel-passe",
+          "sample_solution": "J'aurais aimé visiter Versailles."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXYR082BPZFCKYQM03",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXYR082BPZFCKYQM03",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-si-types",
+      "title": "Les phrases avec si I–III",
+      "domain": "franzoesisch/conditions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-si-types",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXWE5JX2F9YBEJH1M7",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "conditions",
+          "topic_title": "Si … alors"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Die drei si-Satz-Typen unterscheiden und bilden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Die drei si-Satz-Typen unterscheiden und bilden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb4",
+          "topic_title": "Die drei si-Satz-Typen unterscheiden und bilden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Die drei si-Satz-Typen unterscheiden und bilden",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXXZHA3PPY7DG2R5PZ",
+          "slug": "f9-si-types-check",
+          "replaces": [
+            "01K8G9M0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was steht im si-Satz Typ II direkt nach si?",
+          "concept": "das imparfait.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-si-types",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das imparfait.",
+              "das conditionnel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXN0HAT4GNQN9BZ8ZV",
+          "slug": "f9-si-types-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vervollständige Typ III: «Si j'avais su, je ___ (venir) plus tôt.»",
+          "concept": "Je serais venu(e) plus tôt.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-si-types",
+          "sample_solution": "Je serais venu(e) plus tôt."
+        },
+        {
+          "id": "01M8SP6XJX5RZDX39ED5JV07YE",
+          "slug": "f9-si-types-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vervollständige Typ II: «Si j'avais plus de temps, je ___ (visiter) la Suisse.»",
+          "concept": "Je visiterais la Suisse.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-si-types",
+          "sample_solution": "Je visiterais la Suisse."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX5G485J19HCTWEDVS",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX5G485J19HCTWEDVS",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-conseils-conditions",
+      "title": "Ratschläge geben",
+      "domain": "franzoesisch/conditions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conseils-conditions",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXYR082BPZFCKYQM03",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "conditions",
+          "topic_title": "Si … alors"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Ratschläge und Bedingungen im Alltag verbinden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Ratschläge und Bedingungen im Alltag verbinden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Ratschläge und Bedingungen im Alltag verbinden",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Ratschläge und Bedingungen im Alltag verbinden",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX8M9AGFJXHZGM3N5D",
+          "slug": "f9-conseils-conditions-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Form gibt einen höflichen Ratschlag?",
+          "concept": "Tu devrais te reposer.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conseils-conditions",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tu devrais te reposer.",
+              "Tu devras te reposer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXVMM6E4B01JKGAAWX",
+          "slug": "f9-conseils-conditions-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchen zwei Formen gibst du einen freundlichen Ratschlag?",
+          "concept": "Mit tu devrais und tu pourrais.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conseils-conditions",
+          "sample_solution": "Mit tu devrais und tu pourrais."
+        },
+        {
+          "id": "01M8SP6XJX7EEDGT06W9MS55HK",
+          "slug": "f9-conseils-conditions-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie rätst du freundlich «Du solltest mehr schlafen»?",
+          "concept": "Tu devrais dormir plus.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conseils-conditions",
+          "sample_solution": "Tu devrais dormir plus."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXHCND1Z6Z8QGXXYRJ",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXHCND1Z6Z8QGXXYRJ",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-pronom-y",
+      "title": "Le pronom « y »",
+      "domain": "franzoesisch/pronoms",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-y",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX5G485J19HCTWEDVS",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "pronoms",
+          "topic_title": "Kurz und klar"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Bereits Genanntes mit y ersetzen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Bereits Genanntes mit y ersetzen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Bereits Genanntes mit y ersetzen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXH6XJ1BR7X6AEBRCY",
+          "slug": "f9-pronom-y-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie antwortest du « Ja, ich fahre dorthin » zu « Tu vas à Strasbourg »?",
+          "concept": "Oui, j'y vais.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-y",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Oui, j'y vais.",
+              "Oui, je vais y."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX93JEGR1J5ZY64MBC",
+          "slug": "f9-pronom-y-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was ersetzt das Pronomen y – und wo steht es im Satz?",
+          "concept": "y ersetzt à/en/dans/sur + Ort/Sache (keine Personen) und steht direkt vor dem Verb.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-y",
+          "sample_solution": "y ersetzt à/en/dans/sur + Ort/Sache (keine Personen) und steht direkt vor dem Verb."
+        },
+        {
+          "id": "01M8SP6XJXZE6QDS5HQKMJAS5J",
+          "slug": "f9-pronom-y-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie antwortest du «Ja, ich denke oft daran» zu «Tu penses à ton projet?»?",
+          "concept": "Oui, j'y pense souvent.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-y",
+          "sample_solution": "Oui, j'y pense souvent."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXA1RKKPPQJC5TSCHC",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXA1RKKPPQJC5TSCHC",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-pronom-en",
+      "title": "Le pronom « en »",
+      "domain": "franzoesisch/pronoms",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-en",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXHCND1Z6Z8QGXXYRJ",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "pronoms",
+          "topic_title": "Kurz und klar"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Mengen und Herkunft mit en ausdrücken",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-wortschatz",
+          "topic_title": "Mengen und Herkunft mit en ausdrücken",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Mengen und Herkunft mit en ausdrücken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXTMH9XM9PJCEV2RXG",
+          "slug": "f9-pronom-en-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie sagst du « Ich nehme ein Kilo davon » bei Äpfeln?",
+          "concept": "J'en prends un kilo.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-en",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "J'en prends un kilo.",
+              "Je prends en un kilo."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXR4Z8EDPW10A1FBBF",
+          "slug": "f9-pronom-en-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was ersetzt en – und was bleibt nach en stehen?",
+          "concept": "en ersetzt Mengen mit de/du/des und Herkunft mit de; Zahlen und Mengenangaben bleiben stehen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-en",
+          "sample_solution": "en ersetzt Mengen mit de/du/des und Herkunft mit de; Zahlen und Mengenangaben bleiben stehen."
+        },
+        {
+          "id": "01M8SP6XJXZ5RDSCQD57TDDB1B",
+          "slug": "f9-pronom-en-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie antwortest du «Ja, ich möchte drei davon» zu «Tu veux des photos?»?",
+          "concept": "Oui, j'en veux trois.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-pronom-en",
+          "sample_solution": "Oui, j'en veux trois."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXSD0WKA5A26Q5GXA2",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXSD0WKA5A26Q5GXA2",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-indefinis",
+      "title": "Déterminants et pronoms indéfinis",
+      "domain": "franzoesisch/pronoms",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-indefinis",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXA1RKKPPQJC5TSCHC",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "pronoms",
+          "topic_title": "Kurz und klar"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-wortschatz",
+          "topic_title": "Unbestimmte Mengen präzise benennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-grammatik",
+          "topic_title": "Unbestimmte Mengen präzise benennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Unbestimmte Mengen präzise benennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Unbestimmte Mengen präzise benennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXJ02BBQ7DAQQHD222",
+          "slug": "f9-indefinis-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Form passt: « ___ élève a un projet »?",
+          "concept": "Chaque.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-indefinis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Chaque.",
+              "Chacun."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX67G8FP2V8N9DWZDH",
+          "slug": "f9-indefinis-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was unterscheidet chaque von chacun?",
+          "concept": "chaque steht vor einem Nomen im Singular, chacun steht allein.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-indefinis",
+          "sample_solution": "chaque steht vor einem Nomen im Singular, chacun steht allein."
+        },
+        {
+          "id": "01M8SP6XJXAFZHMMGWYDAGYXTG",
+          "slug": "f9-indefinis-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du «Alle sind bereit» mit tout?",
+          "concept": "Tous sont prêts.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-indefinis",
+          "sample_solution": "Tous sont prêts."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXJAYQGGCW6PTDDGNQ",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXJAYQGGCW6PTDDGNQ",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-diagramme-decrire",
+      "title": "Diagramme beschreiben",
+      "domain": "franzoesisch/pronoms",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-diagramme-decrire",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXSD0WKA5A26Q5GXA2",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "pronoms",
+          "topic_title": "Kurz und klar"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-wortschatz",
+          "topic_title": "Diskontinuierliche Texte genau beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Diskontinuierliche Texte genau beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Diskontinuierliche Texte genau beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Diskontinuierliche Texte genau beschreiben",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX7THQ2YS4WCEQ2JT1",
+          "slug": "f9-diagramme-decrire-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Womit schließt du eine Diagrammbeschreibung ab?",
+          "concept": "On peut conclure que …",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-diagramme-decrire",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "On peut conclure que …",
+              "Le diagramme montre …"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXJB28C6Z3A10N7ARG",
+          "slug": "f9-diagramme-decrire-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In welcher Reihenfolge beschreibst du ein Diagramm?",
+          "concept": "Thema nennen (Le diagramme montre …), Werte beschreiben, dann folgern (On peut conclure que …).",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-diagramme-decrire",
+          "sample_solution": "Thema nennen (Le diagramme montre …), Werte beschreiben, dann folgern (On peut conclure que …)."
+        },
+        {
+          "id": "01M8SP6XJXYAAKC6MERDSYR06R",
+          "slug": "f9-diagramme-decrire-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie beginnst du eine Diagrammbeschreibung auf Französisch?",
+          "concept": "Le diagramme montre les loisirs des jeunes.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-diagramme-decrire",
+          "sample_solution": "Le diagramme montre les loisirs des jeunes."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXEDQB143GVAT6JY9P",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXEDQB143GVAT6JY9P",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-opinion-debat",
+      "title": "Meinung sagen und reagieren",
+      "domain": "franzoesisch/opinions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-opinion-debat",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXJAYQGGCW6PTDDGNQ",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "opinions",
+          "topic_title": "Ton avis compte"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Meinungen äußern und auf andere reagieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Meinungen äußern und auf andere reagieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "Meinungen äußern und auf andere reagieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Meinungen äußern und auf andere reagieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX39G41N1H0GYF6YH2",
+          "slug": "f9-opinion-debat-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie sagst du « Meiner Meinung nach »?",
+          "concept": "À mon avis.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-opinion-debat",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "À mon avis.",
+              "Je suis d'accord."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX6GFSZD218RPN0VPB",
+          "slug": "f9-opinion-debat-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchen Bausteinen sagst du deine Meinung und begründest sie?",
+          "concept": "Je pense que / À mon avis + Meinung, begründet mit parce que.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-opinion-debat",
+          "sample_solution": "Je pense que / À mon avis + Meinung, begründet mit parce que."
+        },
+        {
+          "id": "01M8SP6XJXXFCQSDJFN0FAM7VV",
+          "slug": "f9-opinion-debat-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sagst du «Meiner Meinung nach sind Vlogs interessant»?",
+          "concept": "À mon avis, les vlogs sont intéressants.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-opinion-debat",
+          "sample_solution": "À mon avis, les vlogs sont intéressants."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX683AG8RG5W2XJBTC",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX683AG8RG5W2XJBTC",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-conflit-ami",
+      "title": "Konflikte fair lösen",
+      "domain": "franzoesisch/opinions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conflit-ami",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXEDQB143GVAT6JY9P",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "opinions",
+          "topic_title": "Ton avis compte"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "In Konflikten Stellung nehmen und vermitteln",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "In Konflikten Stellung nehmen und vermitteln",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "In Konflikten Stellung nehmen und vermitteln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX2CWBYCEAJHPW3YJ4",
+          "slug": "f9-conflit-ami-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Einstieg beschreibt einen Lösungsvorschlag?",
+          "concept": "On pourrait parler calmement.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conflit-ami",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "On pourrait parler calmement.",
+              "On pourrait crier plus fort."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXZE39FFCE76PDAR11",
+          "slug": "f9-conflit-ami-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In welchen drei Schritten löst du einen Konflikt fair?",
+          "concept": "Situation beschreiben, eigene Sicht sagen, Lösung vorschlagen (z. B. On pourrait …).",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conflit-ami",
+          "sample_solution": "Situation beschreiben, eigene Sicht sagen, Lösung vorschlagen (z. B. On pourrait …)."
+        },
+        {
+          "id": "01M8SP6XJXVTRHDSF003SJ2DN0",
+          "slug": "f9-conflit-ami-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was sagst du: «Wir könnten morgen in Ruhe reden»?",
+          "concept": "On pourrait parler calmement demain.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-conflit-ami",
+          "sample_solution": "On pourrait parler calmement demain."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXPH154BRQDZR0N2GS",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXPH154BRQDZR0N2GS",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-kurzpraesentation",
+      "title": "Kurzpräsentation halten",
+      "domain": "franzoesisch/opinions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-kurzpraesentation",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX683AG8RG5W2XJBTC",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "opinions",
+          "topic_title": "Ton avis compte"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprechen",
+          "topic_title": "Eine vorbereitete Präsentation mit Notizen vortragen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Eine vorbereitete Präsentation mit Notizen vortragen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb4",
+          "topic_title": "Eine vorbereitete Präsentation mit Notizen vortragen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXF8JAH56EN5B3BGWQ",
+          "slug": "f9-kurzpraesentation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf stützt du dich beim freien Vortragen?",
+          "concept": "Kurze Notizen als Stütze.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-kurzpraesentation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kurze Notizen als Stütze.",
+              "Auswendig gelernte lange Sätze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXFHT94W7V1FC8CTBT",
+          "slug": "f9-kurzpraesentation-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hältst du eine Kurzpräsentation – womit statt ganzer Sätze?",
+          "concept": "Begrüßen, Thema nennen, drei Schritte vortragen, danken und Fragen einladen – mit kurzen Notizen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-kurzpraesentation",
+          "sample_solution": "Begrüßen, Thema nennen, drei Schritte vortragen, danken und Fragen einladen – mit kurzen Notizen."
+        },
+        {
+          "id": "01M8SP6XJXWJKBSKZR61B0XEX9",
+          "slug": "f9-kurzpraesentation-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie eröffnest du eine Kurzpräsentation über deine Reise nach Strasbourg?",
+          "concept": "Bonjour, je vais vous présenter mon voyage à Strasbourg.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-kurzpraesentation",
+          "sample_solution": "Bonjour, je vais vous présenter mon voyage à Strasbourg."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXWGBSHKCCWCHVCF1G",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXWGBSHKCCWCHVCF1G",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-brief-email-ratschlaege",
+      "title": "Briefe und E-Mails schreiben",
+      "domain": "franzoesisch/opinions",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-brief-email-ratschlaege",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXPH154BRQDZR0N2GS",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "opinions",
+          "topic_title": "Ton avis compte"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Informationen, Gedanken und Ratschläge schriftlich darlegen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprachmittlung",
+          "topic_title": "Informationen, Gedanken und Ratschläge schriftlich darlegen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Informationen, Gedanken und Ratschläge schriftlich darlegen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXSY73SDTCZ0QYDSMG",
+          "slug": "f9-brief-email-ratschlaege-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Womit gibst du in einer E-Mail einen freundlichen Ratschlag?",
+          "concept": "Tu devrais …",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-brief-email-ratschlaege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tu devrais …",
+              "Tu dois immédiatement …"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX94HHF003MGC7V6MR",
+          "slug": "f9-brief-email-ratschlaege-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie ist eine freundschaftliche E-Mail aufgebaut?",
+          "concept": "Anrede, Gedanken und Ratschläge mit Konnektoren verbinden, Schluss mit À bientôt oder Amitiés.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-brief-email-ratschlaege",
+          "sample_solution": "Anrede, Gedanken und Ratschläge mit Konnektoren verbinden, Schluss mit À bientôt oder Amitiés."
+        },
+        {
+          "id": "01M8SP6XJXFP08GCX62G8BKQTC",
+          "slug": "f9-brief-email-ratschlaege-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gibst du in einer E-Mail den Ratschlag «Besuch die Kathedrale»?",
+          "concept": "Tu devrais visiter la cathédrale.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-brief-email-ratschlaege",
+          "sample_solution": "Tu devrais visiter la cathédrale."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXE9Z0M7F4556MS6XN",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXE9Z0M7F4556MS6XN",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-grand-est-strasbourg",
+      "title": "Grand Est und Strasbourg",
+      "domain": "franzoesisch/france-suisse",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-grand-est-strasbourg",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXWGBSHKCCWCHVCF1G",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "france-suisse",
+          "topic_title": "France et Suisse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "Die Region Grand Est und Strasbourg kennenlernen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Die Region Grand Est und Strasbourg kennenlernen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-lesen",
+          "topic_title": "Die Region Grand Est und Strasbourg kennenlernen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXY1ZB5W3ZGZ2QY86C",
+          "slug": "f9-grand-est-strasbourg-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt Strasbourg?",
+          "concept": "Im Grand Est an der Grenze zu Deutschland.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-grand-est-strasbourg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Grand Est an der Grenze zu Deutschland.",
+              "Im Süden am Mittelmeer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXH2MES9W86T4AFGJB",
+          "slug": "f9-grand-est-strasbourg-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist Strasbourg ein Symbol für Europa?",
+          "concept": "Grenzstadt zu Deutschland und Sitz des Europäischen Parlaments.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-grand-est-strasbourg",
+          "sample_solution": "Grenzstadt zu Deutschland und Sitz des Europäischen Parlaments."
+        },
+        {
+          "id": "01M8SP6XJXGPY8GJQ53SR7CY87",
+          "slug": "f9-grand-est-strasbourg-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wo sitzt das Europäische Parlament?",
+          "concept": "Das Europäische Parlament sitzt in Strasbourg.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-grand-est-strasbourg",
+          "sample_solution": "Das Europäische Parlament sitzt in Strasbourg."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXDSF0K8H2KSXXJP96",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXDSF0K8H2KSXXJP96",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-suisse-francais",
+      "title": "Die Schweiz und Schweizer Französisch",
+      "domain": "franzoesisch/france-suisse",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-suisse-francais",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXE9Z0M7F4556MS6XN",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "france-suisse",
+          "topic_title": "France et Suisse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "Die frankophone Schweiz und ihre Sprachmerkmale kennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Die frankophone Schweiz und ihre Sprachmerkmale kennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.2-wortschatz",
+          "topic_title": "Die frankophone Schweiz und ihre Sprachmerkmale kennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX7X56X41HQ4RN0PJW",
+          "slug": "f9-suisse-francais-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie heißt 90 im Schweizer Französischen oft?",
+          "concept": "nonante.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-suisse-francais",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "nonante.",
+              "quatre-vingt-dix."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXCMKWESTX7RYEDYBW",
+          "slug": "f9-suisse-francais-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei Zahlwörter sind typisch für die Suisse romande?",
+          "concept": "septante (70) und nonante (90).",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-suisse-francais",
+          "sample_solution": "septante (70) und nonante (90)."
+        },
+        {
+          "id": "01M8SP6XJXTVQ5YF865PP5HGGQ",
+          "slug": "f9-suisse-francais-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Zahl bedeutet «septante» im Schweizer Französischen?",
+          "concept": "Septante bedeutet 70.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-suisse-francais",
+          "sample_solution": "Septante bedeutet 70."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXG99EE1YZYRZYV6J8",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXG99EE1YZYRZYV6J8",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-versailles-sonnenkoenig",
+      "title": "Versailles und der Sonnenkönig",
+      "domain": "franzoesisch/france-suisse",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-versailles-sonnenkoenig",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXDSF0K8H2KSXXJP96",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "france-suisse",
+          "topic_title": "France et Suisse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "Versailles damals und heute beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Versailles damals und heute beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-lesen",
+          "topic_title": "Versailles damals und heute beschreiben",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Versailles damals und heute beschreiben",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXT9YN6MYVRZ71V4XH",
+          "slug": "f9-versailles-sonnenkoenig-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeigte die Architektur von Versailles vor allem?",
+          "concept": "Die Macht des Königs.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-versailles-sonnenkoenig",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Macht des Königs.",
+              "Die Armut des Landes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX9CD5N4HWAMGA3A3B",
+          "slug": "f9-versailles-sonnenkoenig-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wofür steht Versailles – damals und heute?",
+          "concept": "Damals Machtsitz von Louis XIV., heute weltbekanntes Museum.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-versailles-sonnenkoenig",
+          "sample_solution": "Damals Machtsitz von Louis XIV., heute weltbekanntes Museum."
+        },
+        {
+          "id": "01M8SP6XJXBRDKJA8DHRA9SBW4",
+          "slug": "f9-versailles-sonnenkoenig-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wer machte Versailles zum Machtzentrum Frankreichs?",
+          "concept": "Louis XIV, der Sonnenkönig.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-versailles-sonnenkoenig",
+          "sample_solution": "Louis XIV, der Sonnenkönig."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXWA5CG17E8Q8DDRXK",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXWA5CG17E8Q8DDRXK",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-amitie-22-janvier",
+      "title": "Der 22. Januar und die Freundschaft",
+      "domain": "franzoesisch/france-suisse",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-amitie-22-janvier",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXG99EE1YZYRZYV6J8",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "france-suisse",
+          "topic_title": "France et Suisse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb2",
+          "topic_title": "Die deutsch-französische Freundschaft verstehen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Die deutsch-französische Freundschaft verstehen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-lesen",
+          "topic_title": "Die deutsch-französische Freundschaft verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX8DN0G0B7CV5AWN52",
+          "slug": "f9-amitie-22-janvier-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür steht der 22. Januar?",
+          "concept": "Für die deutsch-französische Freundschaft.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-amitie-22-janvier",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für die deutsch-französische Freundschaft.",
+              "Für den französischen Nationalfeiertag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX90J8CTEFB42E25EH",
+          "slug": "f9-amitie-22-janvier-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was begründet der 22. Januar 1963 für Frankreich und Deutschland?",
+          "concept": "Der Élysée-Vertrag von 1963 begründete die deutsch-französische Freundschaft.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-amitie-22-janvier",
+          "sample_solution": "Der Élysée-Vertrag von 1963 begründete die deutsch-französische Freundschaft."
+        },
+        {
+          "id": "01M8SP6XJXBAKMV9TY5AYS02XW",
+          "slug": "f9-amitie-22-janvier-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was wurde am 22. Januar 1963 unterzeichnet?",
+          "concept": "Der Élysée-Vertrag wurde unterzeichnet.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-amitie-22-janvier",
+          "sample_solution": "Der Élysée-Vertrag wurde unterzeichnet."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX8ANJB2MCRDHSYHHN",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX8ANJB2MCRDHSYHHN",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-lecture-jeunesse",
+      "title": "Jugendromane lesen",
+      "domain": "franzoesisch/textes-medias",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-lecture-jeunesse",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXWA5CG17E8Q8DDRXK",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "textes-medias",
+          "topic_title": "Textes et médias"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-lesen",
+          "topic_title": "Leicht didaktisierte Jugendtexte verstehen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Leicht didaktisierte Jugendtexte verstehen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Leicht didaktisierte Jugendtexte verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJX89AAQWJZPKBM5NKC",
+          "slug": "f9-lecture-jeunesse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was hilft dir, einen Jugendroman-Auszug zu verstehen?",
+          "concept": "Bekannte Wörter und die Überschrift nutzen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-lecture-jeunesse",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bekannte Wörter und die Überschrift nutzen.",
+              "Jedes Wort einzeln übersetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXT1X0ZET7B9ZRRDY6",
+          "slug": "f9-lecture-jeunesse-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie erschließt du einen neuen Jugendroman-Auszug zuerst?",
+          "concept": "Über Überschrift und bekannte Wörter orientieren, dann gezielt Informationen entnehmen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-lecture-jeunesse",
+          "sample_solution": "Über Überschrift und bekannte Wörter orientieren, dann gezielt Informationen entnehmen."
+        },
+        {
+          "id": "01M8SP6XJX6C4DKNJQVWA9MZCK",
+          "slug": "f9-lecture-jeunesse-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was tust du zuerst, um einen Jugendroman-Auszug zu verstehen?",
+          "concept": "Ich nutze Überschrift und bekannte Wörter.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-lecture-jeunesse",
+          "sample_solution": "Ich nutze Überschrift und bekannte Wörter."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJX3CHPJCMEEJWYYCM4",
+      "atom_uri": "urn:zam:atom:01M8SP6XJX3CHPJCMEEJWYYCM4",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-film-vlog",
+      "title": "Filme und Vlogs verstehen",
+      "domain": "franzoesisch/textes-medias",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-film-vlog",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX8ANJB2MCRDHSYHHN",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "textes-medias",
+          "topic_title": "Textes et médias"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-hoeren",
+          "topic_title": "Hörsehtexte und filmische Mittel einschätzen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Hörsehtexte und filmische Mittel einschätzen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Hörsehtexte und filmische Mittel einschätzen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXTSWX68HMSBZRZSFE",
+          "slug": "f9-film-vlog-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was schätzt du in Vlogs kritisch ein?",
+          "concept": "Die Selbstdarstellung der Person.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-film-vlog",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Selbstdarstellung der Person.",
+              "Die Anzahl der Abonnenten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXWK58NP6N35A50ETV",
+          "slug": "f9-film-vlog-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was prüfst du bei einem Vlog besonders kritisch?",
+          "concept": "Wie sich die Person selbst darstellt; Bild, Ton und Sprache wirken zusammen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-film-vlog",
+          "sample_solution": "Wie sich die Person selbst darstellt; Bild, Ton und Sprache wirken zusammen."
+        },
+        {
+          "id": "01M8SP6XJX83EF0ENR39ABMBRV",
+          "slug": "f9-film-vlog-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie zeigt Emma im Vlog die Kathedrale, um zu beeindrucken?",
+          "concept": "Elle filme la cathédrale de très près.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-film-vlog",
+          "sample_solution": "Elle filme la cathédrale de très près."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXZ1J7NVPM9F4897V0",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXZ1J7NVPM9F4897V0",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-sprachmittlung-presse",
+      "title": "Sprachmittlung: Presse und Interviews",
+      "domain": "franzoesisch/textes-medias",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-sprachmittlung-presse",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJX3CHPJCMEEJWYYCM4",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "textes-medias",
+          "topic_title": "Textes et médias"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-sprachmittlung",
+          "topic_title": "Längere Passagen sinngemäß übertragen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Längere Passagen sinngemäß übertragen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb4",
+          "topic_title": "Längere Passagen sinngemäß übertragen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Längere Passagen sinngemäß übertragen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXJ0X63Y97N622RX3X",
+          "slug": "f9-sprachmittlung-presse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist bei Sprachmittlung am wichtigsten?",
+          "concept": "Den Sinn adressatengerecht übertragen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-sprachmittlung-presse",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Sinn adressatengerecht übertragen.",
+              "Jedes Wort in gleicher Reihenfolge übersetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJXD2Q4F9N233SJFV3Z",
+          "slug": "f9-sprachmittlung-presse-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was heißt Sprachmittlung – und was hilft bei fehlenden Wörtern?",
+          "concept": "Sinngemäß und adressatengerecht übertragen; fehlende Wörter umschreiben.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-sprachmittlung-presse",
+          "sample_solution": "Sinngemäß und adressatengerecht übertragen; fehlende Wörter umschreiben."
+        },
+        {
+          "id": "01M8SP6XJXK1YX0ZK6GXSC7NVV",
+          "slug": "f9-sprachmittlung-presse-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was ist bei Sprachmittlung wichtiger als Wort-für-Wort-Übersetzung?",
+          "concept": "Inhalte sinngemäß zu übertragen.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-sprachmittlung-presse",
+          "sample_solution": "Inhalte sinngemäß zu übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SP6XJXCBCS133ZK254DH15",
+      "atom_uri": "urn:zam:atom:01M8SP6XJXCBCS133ZK254DH15",
+      "namespace": "zam-academy-franzoesisch-2fs-gymnasium-9",
+      "slug": "f9-texte-creer-interview",
+      "title": "Eigene Texte gestalten",
+      "domain": "franzoesisch/textes-medias",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-texte-creer-interview",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SP6XJXZ1J7NVPM9F4897V0",
+          "type": "soft",
+          "rationale": "Builds on the previous lesson in this learning path."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "franzoesisch-2fs-gymnasium-9",
+          "topic_code": "textes-medias",
+          "topic_title": "Textes et médias"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb1.1-schreiben",
+          "topic_title": "Geschichten, Monologe und ein Interview gestalten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb3",
+          "topic_title": "Geschichten, Monologe und ein Interview gestalten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "franzoesisch",
+          "topic_code": "lb5",
+          "topic_title": "Geschichten, Monologe und ein Interview gestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SP6XJXDNKWVC3J4SVPCCWB",
+          "slug": "f9-texte-creer-interview-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zur Gestaltung eigener Texte?",
+          "concept": "Vorlage nutzen und Text überarbeiten.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-texte-creer-interview",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vorlage nutzen und Text überarbeiten.",
+              "Text ohne Struktur sofort abgeben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SP6XJX42K9YFXYATTDAMDZ",
+          "slug": "f9-texte-creer-interview-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gehst du bei einem eigenen Text von der Vorlage bis zur Präsentation vor?",
+          "concept": "Vorlage nutzen, mit Struktur und Konnektoren schreiben, überarbeiten, dann präsentieren.",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-texte-creer-interview",
+          "sample_solution": "Vorlage nutzen, mit Struktur und Konnektoren schreiben, überarbeiten, dann präsentieren."
+        },
+        {
+          "id": "01M8SP6XJXX64G77TFD08KCM3W",
+          "slug": "f9-texte-creer-interview-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was fragst du am Anfang eines Interviews nach dem Traumberuf?",
+          "concept": "Quel est ton métier de rêve?",
+          "source_link": "https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/#lesson=f9-texte-creer-interview",
+          "sample_solution": "Quel est ton métier de rêve?"
+        }
+      ]
+    }
+  ]
+}

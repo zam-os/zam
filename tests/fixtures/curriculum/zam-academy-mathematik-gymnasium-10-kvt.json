@@ -1,0 +1,2802 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:mathematik-gymnasium-10",
+  "version": "2026.12.2",
+  "title": "Mathematik 10 Gymnasium (ZAM Academy)",
+  "description": "Fünf Lernbereiche für die 10. Klasse am Gymnasium. 22 Lektionen mit interaktiven Laboren, Aufgaben auf zwei Stufen und verlinkten Lernkarten.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-04T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/mathematik",
+      "checked": "2026-12-04",
+      "label": "M10, LB 1–5"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9198WV485VBDPST1TQKBCVP",
+      "atom_uri": "urn:zam:atom:01M9198WV485VBDPST1TQKBCVP",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "wachstumsvergleich",
+      "title": "Linear oder exponentiell?",
+      "domain": "mathematik/analysis",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=wachstumsvergleich",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-1-wachstum",
+          "topic_title": "Etappe 1: Exponentielles Wachstum und Logarithmus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb1",
+          "topic_title": "Exponentielles Wachstum und Logarithmus",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4BTC259D8JVYNYP0N",
+          "slug": "wachstumsvergleich-konstanter-faktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was kennzeichnet exponentielles Wachstum im Unterschied zu linearem Wachstum?",
+          "concept": "In gleichen Zeitabschnitten wird mit demselben Faktor multipliziert.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=wachstumsvergleich",
+          "choice_distractors": [
+            {
+              "text": "In gleichen Zeitabschnitten wird derselbe Betrag addiert.",
+              "reason": "Das ist Kennzeichen eines linearen Modells."
+            },
+            {
+              "text": "Nach jedem Zeitschritt bleibt der Wert immer gleich.",
+              "reason": "Das beschreibt höchstens den konstanten Sonderfall."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In gleichen Zeitabschnitten wird mit demselben Faktor multipliziert.",
+              "In gleichen Zeitabschnitten wird derselbe Betrag addiert."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA10000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9198WV4S009V3G0WST5JT07",
+          "slug": "wachstumsvergleich-abnahmefaktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welcher Faktor gehört zu einer Abnahme um 20 Prozent pro Schritt?",
+          "concept": "0,8",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=wachstumsvergleich",
+          "choice_distractors": [
+            {
+              "text": "0,2",
+              "reason": "Das ist der Verlustanteil, nicht der Rest."
+            },
+            {
+              "text": "1,2",
+              "reason": "Dieser Faktor beschreibt eine Zunahme."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "0,8",
+              "0,2"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV40YDX8HT4WMBFNZV0",
+          "slug": "wachstumsvergleich-wertefolge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "80, 100, 125: Welches Wachstumsmodell passt und warum?",
+          "concept": "Exponentiell: Faktor 1,25.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=wachstumsvergleich",
+          "choice_distractors": [
+            {
+              "text": "Linear: Zuwachs um 20.",
+              "reason": "Der zweite Zuwachs beträgt 25."
+            },
+            {
+              "text": "Exponentiell: Faktor 1,5.",
+              "reason": "Der Faktor ist 100 geteilt durch 80, also 1,25."
+            }
+          ],
+          "sample_solution": "Die beiden Quotienten sind gleich, während die Differenzen 20 und 25 verschieden sind."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4FN2NCHATAW02BZJT",
+      "atom_uri": "urn:zam:atom:01M9198WV4FN2NCHATAW02BZJT",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "exponentialgraph",
+      "title": "Der Graph von b · aˣ",
+      "domain": "mathematik/analysis",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=exponentialgraph",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV485VBDPST1TQKBCVP",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-1-wachstum",
+          "topic_title": "Etappe 1: Exponentielles Wachstum und Logarithmus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb1",
+          "topic_title": "Exponentielles Wachstum und Logarithmus",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4PP886YMWY17EWBZY",
+          "slug": "exponentialgraph-achsenabschnitt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Wo trifft der Graph von "
+            },
+            {
+              "type": "math",
+              "tex": "b\\cdot a^x",
+              "speech": "b mal a hoch x"
+            },
+            {
+              "type": "text",
+              "text": " die y-Achse?"
+            }
+          ],
+          "concept": "Bei y gleich b.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=exponentialgraph",
+          "choice_distractors": [
+            {
+              "text": "Bei y gleich a.",
+              "reason": "Die Basis bestimmt den Faktor pro Schritt."
+            },
+            {
+              "text": "Bei y gleich null.",
+              "reason": "Null ist der y-Wert nur für b gleich null."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei y gleich b.",
+              "Bei y gleich a."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV475Q4W4MRT06J01Q3",
+          "slug": "exponentialgraph-asymptote",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Welche waagrechte Asymptote hat eine nicht konstante Exponentialfunktion der Form "
+            },
+            {
+              "type": "math",
+              "tex": "b\\cdot a^x",
+              "speech": "b mal a hoch x"
+            },
+            {
+              "type": "text",
+              "text": "?"
+            }
+          ],
+          "concept": "Die x-Achse.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=exponentialgraph",
+          "choice_distractors": [
+            {
+              "text": "Die y-Achse.",
+              "reason": "Die y-Achse verläuft senkrecht."
+            },
+            {
+              "text": "Die Höhe des Startwerts.",
+              "reason": "Der Startwert ist der y-Achsenabschnitt."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die x-Achse.",
+              "Die y-Achse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV45H4M9PZA4QM4RZGQ",
+          "slug": "exponentialgraph-spiegelung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Ist "
+            },
+            {
+              "type": "math",
+              "tex": "f(x)=-2\\cdot 3^x",
+              "speech": "f von x gleich minus zwei mal drei hoch x"
+            },
+            {
+              "type": "text",
+              "text": " steigend oder fallend? Begründe."
+            }
+          ],
+          "concept": "Fallend: Der negative Faktor spiegelt die steigende Grundkurve.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=exponentialgraph",
+          "choice_distractors": [
+            {
+              "text": "Steigend: Eine Basis größer als eins genügt für Zunahme.",
+              "reason": "Das gilt bei einem positiven Vorfaktor."
+            },
+            {
+              "text": "Konstant: Negative Vorfaktoren heben das Wachstum auf.",
+              "reason": "Der Faktor kehrt die Richtung um, ohne die Änderungen aufzuheben."
+            }
+          ],
+          "sample_solution": "Die positive Potenz wächst streng. Die Multiplikation mit einer negativen Zahl kehrt die Ungleichung und damit die Monotonie um."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4CTEYQXTHEY764R5F",
+      "atom_uri": "urn:zam:atom:01M9198WV4CTEYQXTHEY764R5F",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "logarithmus",
+      "title": "Logarithmus und Exponentialgleichung",
+      "domain": "mathematik/analysis",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=logarithmus",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4FN2NCHATAW02BZJT",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-1-wachstum",
+          "topic_title": "Etappe 1: Exponentielles Wachstum und Logarithmus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb1",
+          "topic_title": "Exponentielles Wachstum und Logarithmus",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4CRW7JPEZVMDAV2HW",
+          "slug": "logarithmus-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Was fragt der Logarithmus "
+            },
+            {
+              "type": "math",
+              "tex": "\\log_a(u)",
+              "speech": "Logarithmus zur Basis a von u"
+            },
+            {
+              "type": "text",
+              "text": " ab?"
+            }
+          ],
+          "concept": "Den Exponenten, der die Basis a zur Zahl u potenziert.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=logarithmus",
+          "choice_distractors": [
+            {
+              "text": "Den Faktor, mit dem man a multipliziert und u erhält.",
+              "reason": "Das wäre ein Quotient."
+            },
+            {
+              "text": "Die Basis, mit der man u zur Hochzahl a potenziert.",
+              "reason": "Die Basis ist schon vorgegeben."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Exponenten, der die Basis a zur Zahl u potenziert.",
+              "Den Faktor, mit dem man a multipliziert und u erhält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV48GRM6CEE9750TF26",
+          "slug": "logarithmus-potenzregel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Welche Regel gilt für "
+            },
+            {
+              "type": "math",
+              "tex": "\\log_a(u^z)",
+              "speech": "Logarithmus zur Basis a von u hoch z"
+            },
+            {
+              "type": "text",
+              "text": " bei zulässiger Basis und positivem u?"
+            }
+          ],
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "z\\cdot\\log_a(u)",
+              "speech": "z mal Logarithmus von u zur Basis a"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=logarithmus",
+          "choice_distractors": [
+            {
+              "text": "logᵤ(aᶻ).",
+              "reason": "Hier sind Basis und Argument vertauscht."
+            },
+            {
+              "text": "u · logₐ(z).",
+              "reason": "Der Exponent steht als Faktor vor dem Logarithmus."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "z mal Logarithmus von u zur Basis a.",
+              "logᵤ(aᶻ)."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA10000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9198WV4Z1MN7KQF6FC9ZEP8",
+          "slug": "logarithmus-isolieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Löse die Gleichung "
+            },
+            {
+              "type": "math",
+              "tex": "3\\cdot 2^x=24",
+              "speech": "drei mal zwei hoch x ist vierundzwanzig"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "concept": "3",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=logarithmus",
+          "choice_distractors": [
+            {
+              "text": "8",
+              "reason": "Acht ist der Potenzwert, nicht der Exponent."
+            },
+            {
+              "text": "21",
+              "reason": "Der Faktor drei wird durch Division beseitigt."
+            }
+          ],
+          "sample_solution": "Teile durch drei. Zwei hoch x ist acht, und zwei hoch drei ist acht."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4D1C8KZQS7EDKMWFH",
+      "atom_uri": "urn:zam:atom:01M9198WV4D1C8KZQS7EDKMWFH",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "schwellenzeit",
+      "title": "Schwellen bei Wachstum und Zerfall",
+      "domain": "mathematik/analysis",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=schwellenzeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV485VBDPST1TQKBCVP",
+          "weight": 0.7
+        },
+        {
+          "atom_id": "01M9198WV4CTEYQXTHEY764R5F",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-1-wachstum",
+          "topic_title": "Etappe 1: Exponentielles Wachstum und Logarithmus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb1",
+          "topic_title": "Exponentielles Wachstum und Logarithmus",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4R0B88D2VJHGYEMDQ",
+          "slug": "schwellenzeit-halbwertszeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was bedeutet eine Halbwertszeit von vier Stunden?",
+          "concept": "Je vier Stunden bleibt die Hälfte des jeweiligen Bestands.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=schwellenzeit",
+          "choice_distractors": [
+            {
+              "text": "Der Bestand ist nach vier Stunden vollständig verschwunden.",
+              "reason": "Bei einer Halbierung bleibt ein positiver Rest."
+            },
+            {
+              "text": "Je Stunde sinkt der Bestand um denselben absoluten Betrag.",
+              "reason": "Das wäre eine lineare Abnahme."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Je vier Stunden bleibt die Hälfte des jeweiligen Bestands.",
+              "Der Bestand ist nach vier Stunden vollständig verschwunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4WVPEYA1Y8WJ4SQVD",
+          "slug": "schwellenzeit-schwelle-graph",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie liest du den Zeitpunkt für eine vorgegebene Bestandsschwelle graphisch ab?",
+          "concept": "Am Schnitt mit der waagrechten Linie auf Höhe der Schwelle.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=schwellenzeit",
+          "choice_distractors": [
+            {
+              "text": "Am Schnitt der Wachstumskurve mit der y-Achse.",
+              "reason": "Das liefert den Startwert."
+            },
+            {
+              "text": "An der Steigung der Tangente an der Schwelle.",
+              "reason": "Die Steigung gibt die Änderungsrate an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Schnitt mit der waagrechten Linie auf Höhe der Schwelle.",
+              "Am Schnitt der Wachstumskurve mit der y-Achse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4A1HVZQEQREPMW02E",
+          "slug": "schwellenzeit-dreimal-halbieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Ein Stoff startet bei 64 Gramm, die Halbwertszeit beträgt zwei Stunden. Wann sind acht Gramm übrig?",
+          "concept": "6 Stunden",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=schwellenzeit",
+          "choice_distractors": [
+            {
+              "text": "3 Stunden",
+              "reason": "Drei ist die Anzahl der Halbierungen, nicht die Dauer."
+            },
+            {
+              "text": "8 Stunden",
+              "reason": "Eine weitere Halbierung ergäbe vier Gramm."
+            }
+          ],
+          "sample_solution": "64, 32, 16, 8 sind drei Halbierungen. Jede dauert zwei Stunden."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4W26GSFZ3V02FR9B1",
+      "atom_uri": "urn:zam:atom:01M9198WV4W26GSFZ3V02FR9B1",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "baumdiagramm",
+      "title": "Baumdiagramme und Urnen",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=baumdiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-2-zufall",
+          "topic_title": "Etappe 2: Zusammengesetzte Zufallsexperimente und stochastische Simulationen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb2",
+          "topic_title": "Zusammengesetzte Zufallsexperimente und stochastische Simulationen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4R5WC64QJZ388NKD2",
+          "slug": "baumdiagramm-knoten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wozu addieren sich die Astwahrscheinlichkeiten, die aus einem Knoten ausgehen?",
+          "concept": "1",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=baumdiagramm",
+          "choice_distractors": [
+            {
+              "text": "0,5",
+              "reason": "Die Summe hängt nicht von der Zahl der Ausgänge ab."
+            },
+            {
+              "text": "2",
+              "reason": "Die ausgehenden Wahrscheinlichkeiten müssen sich zusammen zu einem sicheren Ereignis ergänzen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1",
+              "0,5"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV430R898VBJDXFNJR4",
+          "slug": "baumdiagramm-zuruecklegen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie ändert Ziehen mit Zurücklegen das Baumdiagramm gegenüber Ziehen ohne Zurücklegen?",
+          "concept": "Die Zusammensetzung bleibt für die nächste Ziehung gleich.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=baumdiagramm",
+          "choice_distractors": [
+            {
+              "text": "Nach der ersten Ziehung enthält die Urne eine Kugel weniger.",
+              "reason": "Das ist Ziehen ohne Zurücklegen."
+            },
+            {
+              "text": "Die Farbe der ersten Kugel fällt im zweiten Zug sicher wieder an.",
+              "reason": "Zurücklegen macht keine Farbe sicher."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zusammensetzung bleibt für die nächste Ziehung gleich.",
+              "Nach der ersten Ziehung enthält die Urne eine Kugel weniger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4JVTT8QJNGNB30GKB",
+          "slug": "baumdiagramm-zweiter-ast",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Drei rote und zwei blaue Kugeln: Erst fällt Rot, ohne Zurücklegen. Wie groß ist dann die Chance auf Blau?",
+          "concept": "2 von 4",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=baumdiagramm",
+          "choice_distractors": [
+            {
+              "text": "2 von 5",
+              "reason": "Die gezogene Kugel fehlt im Nenner."
+            },
+            {
+              "text": "1 von 4",
+              "reason": "Blau ist im Vorrat unverändert."
+            }
+          ],
+          "sample_solution": "Nach Rot sind zwei rote und zwei blaue Kugeln von insgesamt vier übrig."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4QN5WEFMK1WXQ5VQX",
+      "atom_uri": "urn:zam:atom:01M9198WV4QN5WEFMK1WXQ5VQX",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "pfadregeln",
+      "title": "Pfadregeln anwenden",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=pfadregeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4W26GSFZ3V02FR9B1",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-2-zufall",
+          "topic_title": "Etappe 2: Zusammengesetzte Zufallsexperimente und stochastische Simulationen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb2",
+          "topic_title": "Zusammengesetzte Zufallsexperimente und stochastische Simulationen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4J27SKXMW5598C780",
+          "slug": "pfadregeln-entlang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie berechnest du die Wahrscheinlichkeit eines einzelnen vollständigen Pfades?",
+          "concept": "Multipliziere seine Astwahrscheinlichkeiten.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=pfadregeln",
+          "choice_distractors": [
+            {
+              "text": "Addiere seine Astwahrscheinlichkeiten.",
+              "reason": "Summiert wird über verschiedene passende Pfade."
+            },
+            {
+              "text": "Multipliziere die Wahrscheinlichkeiten sämtlicher Äste des Baums.",
+              "reason": "Es zählen nur Äste auf dem betrachteten Pfad."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Multipliziere seine Astwahrscheinlichkeiten.",
+              "Addiere seine Astwahrscheinlichkeiten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4277YA78SF0Q46HCQ",
+          "slug": "pfadregeln-vereinigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie berechnest du die Wahrscheinlichkeit eines Ereignisses mit mehreren passenden Pfaden?",
+          "concept": "Addiere die Wahrscheinlichkeiten dieser Pfade.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=pfadregeln",
+          "choice_distractors": [
+            {
+              "text": "Multipliziere die Wahrscheinlichkeiten dieser Pfade.",
+              "reason": "Die Multiplikation wirkt innerhalb eines Pfades."
+            },
+            {
+              "text": "Teile durch die Zahl der insgesamt vorhandenen Pfade.",
+              "reason": "Pfade können verschieden wahrscheinlich sein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Addiere die Wahrscheinlichkeiten dieser Pfade.",
+              "Multipliziere die Wahrscheinlichkeiten dieser Pfade."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4E4ZBN6XACH1K35GW",
+          "slug": "pfadregeln-irgendein-treffer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Die Wahrscheinlichkeit für zwei Fehlversuche hintereinander beträgt 0,36. Wie wahrscheinlich ist mindestens ein Treffer bei zwei Versuchen?",
+          "concept": "0,64",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=pfadregeln",
+          "choice_distractors": [
+            {
+              "text": "0,4",
+              "reason": "Die Gegenwahrscheinlichkeit berechnest du durch Subtraktion von eins."
+            },
+            {
+              "text": "0,72",
+              "reason": "Verdoppeln liefert keine Gegenwahrscheinlichkeit."
+            }
+          ],
+          "sample_solution": "Ziehe die Wahrscheinlichkeit für keinen Treffer von eins ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4VX6FBHAV878B280W",
+      "atom_uri": "urn:zam:atom:01M9198WV4VX6FBHAV878B280W",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "zufallssimulation",
+      "title": "Zufallsexperimente simulieren",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=zufallssimulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4QN5WEFMK1WXQ5VQX",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-2-zufall",
+          "topic_title": "Etappe 2: Zusammengesetzte Zufallsexperimente und stochastische Simulationen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb2",
+          "topic_title": "Zusammengesetzte Zufallsexperimente und stochastische Simulationen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4X5Q3TT4RK8H8KEWJ",
+          "slug": "zufallssimulation-quote",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie schätzt du eine Wahrscheinlichkeit aus wiederholten Simulationen?",
+          "concept": "Trefferzahl durch die Zahl aller Versuche teilen.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=zufallssimulation",
+          "choice_distractors": [
+            {
+              "text": "Gesamtzahl durch die Trefferzahl teilen.",
+              "reason": "Der Anteil muss höchstens eins sein."
+            },
+            {
+              "text": "Treffer durch die Zahl der Fehlversuche teilen.",
+              "reason": "Beide Ausgänge zählen im Nenner."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Trefferzahl durch die Zahl aller Versuche teilen.",
+              "Gesamtzahl durch die Trefferzahl teilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4ATDY53EJXGC3AT0Z",
+          "slug": "zufallssimulation-ziegenwechsel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wann gewinnt die Wechselstrategie, wenn die Spielleitung immer eine Ziege zeigt und einen Wechsel anbietet?",
+          "concept": "Wenn die erste Wahl eine Ziege war.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=zufallssimulation",
+          "choice_distractors": [
+            {
+              "text": "Wenn die erste Wahl bereits der Gewinn war.",
+              "reason": "Dann gibt der Wechsel den Gewinn ab."
+            },
+            {
+              "text": "Wenn die Spielleitung zufällig die Gewinntür öffnet.",
+              "reason": "Das schließt die Regel des Experiments aus."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die erste Wahl eine Ziege war.",
+              "Wenn die erste Wahl bereits der Gewinn war."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4WR03K0GCG7VHH0JF",
+          "slug": "zufallssimulation-versuche-vergleichen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Zwei Simulationsläufe schätzen dieselbe Chance: 72 Prozent bei 25 Versuchen, 66 Prozent bei 2 500. Welcher Lauf schwankt typischerweise weniger?",
+          "concept": "Der mit 2 500 Versuchen.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=zufallssimulation",
+          "choice_distractors": [
+            {
+              "text": "Der mit 25 Versuchen.",
+              "reason": "Wenige Ergebnisse verändern den Anteil stärker."
+            },
+            {
+              "text": "Beide schwanken gleich.",
+              "reason": "Die Einheit sagt nichts über Stichprobenstreuung."
+            }
+          ],
+          "sample_solution": "Ein einzelner Treffer verändert bei 2 500 Versuchen einen kleineren Anteil. Eine größere Stichprobe schwankt typischerweise weniger."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4FFC69QVSATMTW59C",
+      "atom_uri": "urn:zam:atom:01M9198WV4FFC69QVSATMTW59C",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "monte-carlo",
+      "title": "π mit Zufall und Streifen schätzen",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=monte-carlo",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4VX6FBHAV878B280W",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-2-zufall",
+          "topic_title": "Etappe 2: Zusammengesetzte Zufallsexperimente und stochastische Simulationen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb2",
+          "topic_title": "Zusammengesetzte Zufallsexperimente und stochastische Simulationen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4VN5PWZDNZ87B5T9W",
+          "slug": "monte-carlo-treffertest",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Bedingung muss ein Punkt im Einheitsquadrat erfüllen, um im Viertelkreis um den Ursprung zu liegen?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "x^2+y^2\\le 1",
+              "speech": "x Quadrat plus y Quadrat ist höchstens eins"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=monte-carlo",
+          "choice_distractors": [
+            {
+              "text": "x + y ≤ 1.",
+              "reason": "Das beschreibt ein Dreieck."
+            },
+            {
+              "text": "x ≤ 0,5.",
+              "reason": "Eine Grenze nur für x liefert einen Streifen im Quadrat."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "x Quadrat plus y Quadrat ist höchstens eins.",
+              "x + y ≤ 1."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4SGYSJRNEXTYZFD01",
+          "slug": "monte-carlo-pi-faktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Warum vervierfachst du bei der Monte-Carlo-Methode den Trefferanteil?",
+          "concept": "Die Trefferfläche ist ein Viertel des Einheitskreises.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=monte-carlo",
+          "choice_distractors": [
+            {
+              "text": "Das Einheitsquadrat hat vier Seiten.",
+              "reason": "Die Seitenanzahl liefert den Faktor nicht."
+            },
+            {
+              "text": "Bei vier Ziehungen trifft genau ein Zufallspunkt.",
+              "reason": "Trefferzahlen sind zufällig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Trefferfläche ist ein Viertel des Einheitskreises.",
+              "Das Einheitsquadrat hat vier Seiten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4G2TP09D4FPKSFZJF",
+          "slug": "monte-carlo-pi-schaetzung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "790 der 1 000 Zufallspunkte liegen im Viertelkreis. Welchen Wert für Pi erhältst du?",
+          "concept": "3,16",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=monte-carlo",
+          "choice_distractors": [
+            {
+              "text": "0,79",
+              "reason": "Das ist der Anteil des Viertelkreises."
+            },
+            {
+              "text": "1,58",
+              "reason": "Verdoppeln berücksichtigt nur einen Halbkreis."
+            }
+          ],
+          "sample_solution": "Der Trefferanteil ist 790 geteilt durch 1 000. Für den vollen Einheitskreis multipliziere mit vier."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4YGKE2S3GB74Z18EZ",
+      "atom_uri": "urn:zam:atom:01M9198WV4YGKE2S3GB74Z18EZ",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "bogenmass",
+      "title": "Bogenmaß am Einheitskreis",
+      "domain": "mathematik/trigonometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=bogenmass",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-3-sinus",
+          "topic_title": "Etappe 3: Sinus- und Kosinusfunktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb3",
+          "topic_title": "Sinus- und Kosinusfunktion",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4WHR694M6EKZ38D3X",
+          "slug": "bogenmass-volle-drehung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welches Bogenmaß entspricht einer vollen Drehung von 360 Grad am Einheitskreis?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "2\\pi",
+              "speech": "zwei Pi"
+            },
+            {
+              "type": "text",
+              "text": " Radiant."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=bogenmass",
+          "choice_distractors": [
+            {
+              "text": "Ein Pi Radiant.",
+              "reason": "Das ist eine halbe Drehung."
+            },
+            {
+              "text": "Ein halbes Pi Radiant.",
+              "reason": "Das ist eine Vierteldrehung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "zwei Pi Radiant.",
+              "Ein Pi Radiant."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA00000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9198WV43NVWGFSSSMPQJ2PQ",
+          "slug": "bogenmass-grad-in-radiant",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie wandelst du einen Winkelwert in Grad ins Bogenmaß um?",
+          "concept": "Mit Pi multiplizieren und durch 180 teilen.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=bogenmass",
+          "choice_distractors": [
+            {
+              "text": "Durch Pi teilen und mit 180 multiplizieren.",
+              "reason": "Das ist der Rückweg zu Grad."
+            },
+            {
+              "text": "Mit Pi multiplizieren und durch 360 teilen.",
+              "reason": "Das gäbe nur die Hälfte des gesuchten Bogenmaßes."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Pi multiplizieren und durch 180 teilen.",
+              "Durch Pi teilen und mit 180 multiplizieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV44P63F1PTKVEVM0S7",
+          "slug": "bogenmass-bogenlaenge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Ein Kreis mit Radius sechs Zentimetern wird um 90 Grad durchlaufen. Welche Bogenlänge ergibt sich?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "3\\pi",
+              "speech": "drei Pi"
+            },
+            {
+              "type": "text",
+              "text": " Zentimeter."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=bogenmass",
+          "choice_distractors": [
+            {
+              "text": "Sechs Pi Zentimeter.",
+              "reason": "Das ist ein halber Umfang."
+            },
+            {
+              "text": "Drei Zentimeter.",
+              "reason": "Die 90 Grad ergeben ein halbes Pi Radiant."
+            }
+          ],
+          "sample_solution": "90 Grad sind ein halbes Pi Radiant. Multipliziere mit dem Radius sechs Zentimeter."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4DQCD60WS5CTXQ9BW",
+      "atom_uri": "urn:zam:atom:01M9198WV4DQCD60WS5CTXQ9BW",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "einheitskreis",
+      "title": "Sinus und Kosinus am Einheitskreis",
+      "domain": "mathematik/trigonometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=einheitskreis",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4YGKE2S3GB74Z18EZ",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-3-sinus",
+          "topic_title": "Etappe 3: Sinus- und Kosinusfunktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb3",
+          "topic_title": "Sinus- und Kosinusfunktion",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV41ZPHBDQSEKG6VTKR",
+          "slug": "einheitskreis-zuordnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Koordinaten am Einheitskreis entsprechen Kosinus und Sinus?",
+          "concept": "Kosinus waagerecht, Sinus senkrecht.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=einheitskreis",
+          "choice_distractors": [
+            {
+              "text": "Sinus waagerecht, Kosinus senkrecht.",
+              "reason": "Das vertauscht die Projektionen."
+            },
+            {
+              "text": "Kosinus ist der Radius, Sinus die Bogenlänge.",
+              "reason": "Beide Funktionswerte sind Projektionen des Kreispunkts."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kosinus waagerecht, Sinus senkrecht.",
+              "Sinus waagerecht, Kosinus senkrecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4M2SB39W6EAYQ9TAE",
+          "slug": "einheitskreis-volle-periode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was geschieht mit der Position am Einheitskreis, wenn ein Winkel um 360 Grad vergrößert wird?",
+          "concept": "Sie bleibt gleich.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=einheitskreis",
+          "choice_distractors": [
+            {
+              "text": "Sie landet gegenüber.",
+              "reason": "Das wäre eine halbe Drehung."
+            },
+            {
+              "text": "Sie spiegelt sich an der y-Achse.",
+              "reason": "Eine volle Drehung führt zum Start zurück."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bleibt gleich.",
+              "Sie landet gegenüber."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4MVS1R6EVFW4Z8B46",
+          "slug": "einheitskreis-zweiter-winkel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Der Sinus beschreibe die Höhe des Kreispunkts bei 30 Grad. Welcher andere Winkel in einer vollen positiven Drehung hat dieselbe Höhe?",
+          "concept": "150 Grad",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=einheitskreis",
+          "choice_distractors": [
+            {
+              "text": "330 Grad",
+              "reason": "Der Winkel liegt im vierten Quadranten und hat negativen Sinus."
+            },
+            {
+              "text": "210 Grad",
+              "reason": "Der Winkel liegt unterhalb der x-Achse."
+            }
+          ],
+          "sample_solution": "Spiegle den Punkt an der y-Achse. Der Winkel im zweiten Quadranten ist 180 Grad minus 30 Grad."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4HBK43XTRQTCJ53SC",
+      "atom_uri": "urn:zam:atom:01M9198WV4HBK43XTRQTCJ53SC",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "sinus-kosinus-graph",
+      "title": "Vom Kreis zur Sinus- und Kosinuskurve",
+      "domain": "mathematik/trigonometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-kosinus-graph",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4DQCD60WS5CTXQ9BW",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-3-sinus",
+          "topic_title": "Etappe 3: Sinus- und Kosinusfunktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb3",
+          "topic_title": "Sinus- und Kosinusfunktion",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4M4F4B7NX1QPFGRAG",
+          "slug": "sinus-kosinus-graph-grundperiode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was ist die kleinste positive Periode der Sinusgrundfunktion im Bogenmaß?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "2\\pi",
+              "speech": "zwei Pi"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-kosinus-graph",
+          "choice_distractors": [
+            {
+              "text": "π",
+              "reason": "Eine halbe Umdrehung kehrt das Vorzeichen um."
+            },
+            {
+              "text": "π : 2",
+              "reason": "Das ist der Abstand zwischen einem Maximum und der nächsten Nullstelle."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "zwei Pi.",
+              "π"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4VRK27Y53MHSY86FS",
+          "slug": "sinus-kosinus-graph-verschiebung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie bekommst du den Kosinusgraphen durch eine Verschiebung des Sinusgraphen?",
+          "concept": "Verschiebe um eine Viertelperiode nach links.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-kosinus-graph",
+          "choice_distractors": [
+            {
+              "text": "Verschiebe um eine Viertelperiode nach rechts.",
+              "reason": "Dann liegt bei null ein Tiefpunkt."
+            },
+            {
+              "text": "Verschiebe um eine Einheit nach oben.",
+              "reason": "Dann läge die Mittellinie bei eins."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verschiebe um eine Viertelperiode nach links.",
+              "Verschiebe um eine Viertelperiode nach rechts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4R3X3GN7P4GYF9ZBC",
+          "slug": "sinus-kosinus-graph-quartale",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Wie lauten die Sinuswerte nach einer Viertel-, einer halben und einer Dreivierteldrehung?",
+          "concept": "1, 0, −1",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-kosinus-graph",
+          "choice_distractors": [
+            {
+              "text": "0, 1, 0",
+              "reason": "Der Sinus ist bei einer halben Drehung null."
+            },
+            {
+              "text": "0, −1, 1",
+              "reason": "Die Höhe am Einheitskreis ist nach der ersten Vierteldrehung eins."
+            }
+          ],
+          "sample_solution": "Am Einheitskreis geht der Zeiger von oben über links nach unten. Die Höhen sind eins, null und minus eins."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV43VZESXY72JY0J6DR",
+      "atom_uri": "urn:zam:atom:01M9198WV43VZESXY72JY0J6DR",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "sinus-parameter",
+      "title": "Sinusgraphen verändern und rekonstruieren",
+      "domain": "mathematik/trigonometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-parameter",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4HBK43XTRQTCJ53SC",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-3-sinus",
+          "topic_title": "Etappe 3: Sinus- und Kosinusfunktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb3",
+          "topic_title": "Sinus- und Kosinusfunktion",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV49M1D8R2Y6AXFV251",
+          "slug": "sinus-parameter-amplitude",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie liest du die Amplitude am Graphen einer nicht konstanten Sinuswelle ab?",
+          "concept": "Als halben Abstand von höchstem und tiefstem Wert.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-parameter",
+          "choice_distractors": [
+            {
+              "text": "Als Mittelwert von höchstem und tiefstem Wert.",
+              "reason": "Das ergibt die Mittellage."
+            },
+            {
+              "text": "Als Abstand zwischen zwei Hochpunkten auf der x-Achse.",
+              "reason": "Das ist die Periode."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als halben Abstand von höchstem und tiefstem Wert.",
+              "Als Mittelwert von höchstem und tiefstem Wert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV448R23TMCDYXJPTAD",
+          "slug": "sinus-parameter-periode-parameter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was passiert mit der Periode, wenn du in der Sinusfunktion den Faktor des Winkels von eins auf zwei verdoppelst?",
+          "concept": "Sie halbiert sich.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-parameter",
+          "choice_distractors": [
+            {
+              "text": "Sie verdoppelt sich.",
+              "reason": "Der Winkel im Sinus wächst doppelt so schnell."
+            },
+            {
+              "text": "Sie bleibt gleich.",
+              "reason": "Geändert wird die horizontale Skalierung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie halbiert sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4F1H7P58SYBFXDM00",
+          "slug": "sinus-parameter-mittellage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Der tiefste Wert einer Sinuswelle ist eins, der höchste fünf. Gib Amplitude und Mittellage an.",
+          "concept": "Amplitude 2, Mittellage 3.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=sinus-parameter",
+          "choice_distractors": [
+            {
+              "text": "Amplitude 4, Mittellage 1.",
+              "reason": "Vier ist die volle Höhendifferenz."
+            },
+            {
+              "text": "Amplitude 3, Mittellage 2.",
+              "reason": "Amplitude und Mittellage sind vertauscht."
+            }
+          ],
+          "sample_solution": "Die halbe Höhendifferenz ist zwei. Das Mittel der Extremwerte ist drei."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4S9FZHPN85SG080K3",
+      "atom_uri": "urn:zam:atom:01M9198WV4S9FZHPN85SG080K3",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "periodische-modelle",
+      "title": "Periodische Vorgänge modellieren",
+      "domain": "mathematik/trigonometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=periodische-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV43VZESXY72JY0J6DR",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-3-sinus",
+          "topic_title": "Etappe 3: Sinus- und Kosinusfunktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb3",
+          "topic_title": "Sinus- und Kosinusfunktion",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV486KWMQCKFR0EKSEG",
+          "slug": "periodische-modelle-start-kosinus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Winkelfunktion startet bei Winkel null am Maximum?",
+          "concept": "Die Kosinusgrundfunktion.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=periodische-modelle",
+          "choice_distractors": [
+            {
+              "text": "Die Sinusgrundfunktion.",
+              "reason": "Der Sinus startet bei null."
+            },
+            {
+              "text": "Die Tangensgrundfunktion.",
+              "reason": "Sie startet bei null und hat in der Periode kein Maximum."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kosinusgrundfunktion.",
+              "Die Sinusgrundfunktion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4ZSTPQ5067SZB39FX",
+          "slug": "periodische-modelle-omega",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was bedeutet die Periode in einem Modell für ein gleichmäßig drehendes Riesenrad?",
+          "concept": "Die Zeit für einen vollständigen Umlauf.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=periodische-modelle",
+          "choice_distractors": [
+            {
+              "text": "Die Höhe der Drehachse über dem Boden.",
+              "reason": "Das ist die Mittellage."
+            },
+            {
+              "text": "Die Zeit vom höchsten zum tiefsten Punkt.",
+              "reason": "Das ist die halbe Periode."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zeit für einen vollständigen Umlauf.",
+              "Die Höhe der Drehachse über dem Boden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV44C0SGCZMD7QZZVFW",
+          "slug": "periodische-modelle-gondel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Höchster Punkt 18 Meter, tiefster Punkt zwei Meter, Umlaufzeit 40 Sekunden. Wie hoch ist die Gondel zehn Sekunden nach dem Start ganz oben?",
+          "concept": "10 Meter",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=periodische-modelle",
+          "choice_distractors": [
+            {
+              "text": "6 Meter",
+              "reason": "Nach einer Vierteldrehung liegt die Gondel genau auf Achsenhöhe."
+            },
+            {
+              "text": "20 Meter",
+              "reason": "Zwanzig Meter liegen sogar über dem höchsten Punkt."
+            }
+          ],
+          "sample_solution": "Zehn Sekunden sind eine Vierteldrehung. Die Gondel ist dann in der Mitte zwischen 18 und zwei Metern."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4G0MB91ZZM4ERHX50",
+      "atom_uri": "urn:zam:atom:01M9198WV4G0MB91ZZM4ERHX50",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "grad-und-endverhalten",
+      "title": "Grad und Verhalten im Unendlichen",
+      "domain": "mathematik/algebra",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=grad-und-endverhalten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-4-polynome",
+          "topic_title": "Etappe 4: Ganzrationale Funktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb4",
+          "topic_title": "Ganzrationale Funktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4VHPKJMMGBS4BH7HC",
+          "slug": "grad-und-endverhalten-leitglied",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welcher Teil eines Polynoms bestimmt das Verhalten des Graphen für sehr große Beträge von x?",
+          "concept": "Der Term mit dem höchsten Exponenten und seinem Vorfaktor.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=grad-und-endverhalten",
+          "choice_distractors": [
+            {
+              "text": "Der konstante Term, weil er sich nicht ändert.",
+              "reason": "Er bestimmt den y-Achsenabschnitt."
+            },
+            {
+              "text": "Der Term mit dem betragsgrößten Koeffizienten unabhängig von der Potenz.",
+              "reason": "Für ausreichend große Beträge von x dominiert die höchste Potenz."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Term mit dem höchsten Exponenten und seinem Vorfaktor.",
+              "Der konstante Term, weil er sich nicht ändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4KXQRY2G10MVB911K",
+          "slug": "grad-und-endverhalten-gerader-grad",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was gilt für die Endrichtungen des Graphen bei geradem Polynomgrad?",
+          "concept": "Beide Enden zeigen in dieselbe Richtung.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=grad-und-endverhalten",
+          "choice_distractors": [
+            {
+              "text": "Die Enden zeigen in entgegengesetzte Richtungen.",
+              "reason": "Das geschieht bei ungeradem Grad."
+            },
+            {
+              "text": "Beide Enden zeigen immer nach oben.",
+              "reason": "Bei negativem Leitkoeffizienten zeigen beide nach unten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide Enden zeigen in dieselbe Richtung.",
+              "Die Enden zeigen in entgegengesetzte Richtungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4W6KSVVGH6TWR4C2N",
+          "slug": "grad-und-endverhalten-faktorgrad",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Bestimme Grad und rechte Endrichtung von "
+            },
+            {
+              "type": "math",
+              "tex": "-2(x-1)^2(x+3)",
+              "speech": "minus zwei mal x minus eins zum Quadrat mal x plus drei"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "concept": "Grad drei, rechts nach unten.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=grad-und-endverhalten",
+          "choice_distractors": [
+            {
+              "text": "Grad zwei, rechts nach unten.",
+              "reason": "Der zweite Faktor erhöht den Grad um eins."
+            },
+            {
+              "text": "Grad drei, rechts nach oben.",
+              "reason": "Der Leitkoeffizient ist negativ."
+            }
+          ],
+          "sample_solution": "Die höchsten Potenzen der Faktoren multiplizieren sich zur dritten Potenz. Ihr Vorfaktor ist minus zwei."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4S501KZDGY7T2JQ1M",
+      "atom_uri": "urn:zam:atom:01M9198WV4S501KZDGY7T2JQ1M",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "nullstellen",
+      "title": "Nullstellen und Vielfachheit",
+      "domain": "mathematik/algebra",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=nullstellen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4G0MB91ZZM4ERHX50",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-4-polynome",
+          "topic_title": "Etappe 4: Ganzrationale Funktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb4",
+          "topic_title": "Ganzrationale Funktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4ZRTZMR1WKBZYDS9J",
+          "slug": "nullstellen-vielfachheit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Was macht der Graph an einer Nullstelle gerader Vielfachheit?",
+          "concept": "Er berührt die x-Achse ohne Vorzeichenwechsel.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=nullstellen",
+          "choice_distractors": [
+            {
+              "text": "Er wechselt an der Nullstelle das Vorzeichen.",
+              "reason": "Das passiert bei ungerader Vielfachheit."
+            },
+            {
+              "text": "Er bleibt auf der x-Achse bis zur nächsten Nullstelle.",
+              "reason": "Der Graph nimmt direkt daneben wieder von null verschiedene Werte an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er berührt die x-Achse ohne Vorzeichenwechsel.",
+              "Er wechselt an der Nullstelle das Vorzeichen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4FAEP5BCWAHE6BGQ6",
+          "slug": "nullstellen-substitution",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Substitution hilft bei einer biquadratischen Gleichung mit vierter und zweiter Potenz?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "z=x^2",
+              "speech": "z gleich x Quadrat"
+            },
+            {
+              "type": "text",
+              "text": "; z ist nicht negativ."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=nullstellen",
+          "choice_distractors": [
+            {
+              "text": "z = x⁴; z ist negativ.",
+              "reason": "Auch die vierte Potenz ist nicht negativ, und mit ihr erhältst du keine quadratische Gleichung für z."
+            },
+            {
+              "text": "z = 2x; z ist stets positiv.",
+              "reason": "Das ersetzt die Potenzen nicht durch eine quadratische Gleichung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "z gleich x Quadrat; z ist nicht negativ.",
+              "z = x⁴; z ist negativ."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4RGTAX7SBH2D7W8E1",
+          "slug": "nullstellen-biquadratisch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Welche reellen Lösungen liefert "
+            },
+            {
+              "type": "math",
+              "tex": "x^4-5x^2+4=0",
+              "speech": "x hoch vier minus fünf x Quadrat plus vier ist null"
+            },
+            {
+              "type": "text",
+              "text": "?"
+            }
+          ],
+          "concept": "−2, −1, 1 und 2.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=nullstellen",
+          "choice_distractors": [
+            {
+              "text": "1 und 4.",
+              "reason": "Das sind die Werte nach der Substitution, noch nicht die Werte von x."
+            },
+            {
+              "text": "−4, −1, 1 und 4.",
+              "reason": "Ziehe die Wurzel aus den beiden Substitutionslösungen."
+            }
+          ],
+          "sample_solution": "Mit z gleich x Quadrat bekommst du z gleich eins und vier. Positive Werte von z liefern jeweils beide Vorzeichen der Wurzel."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4Z13E2F42RXTB1PY2",
+      "atom_uri": "urn:zam:atom:01M9198WV4Z13E2F42RXTB1PY2",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "symmetrie",
+      "title": "Achsensymmetrie und Punktsymmetrie",
+      "domain": "mathematik/algebra",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=symmetrie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4G0MB91ZZM4ERHX50",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-4-polynome",
+          "topic_title": "Etappe 4: Ganzrationale Funktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb4",
+          "topic_title": "Ganzrationale Funktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4ZF7QE7DDYVTYEW3F",
+          "slug": "symmetrie-punktsymmetrie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie prüfst du rechnerisch, ob ein Funktionsgraph punktsymmetrisch zum Ursprung ist?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "f(-x)=-f(x)",
+              "speech": "f von minus x ist minus f von x"
+            },
+            {
+              "type": "text",
+              "text": " für alle x im Definitionsbereich."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=symmetrie",
+          "choice_distractors": [
+            {
+              "text": "f(−x) und f(x) sind für alle x gleich.",
+              "reason": "Das ist die Symmetrie zur y-Achse."
+            },
+            {
+              "text": "f(0) = 0 reicht als einzige Bedingung.",
+              "reason": "Ein einzelner Punkt genügt für den Nachweis nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "f von minus x ist minus f von x für alle x im Definitionsbereich.",
+              "f(−x) und f(x) sind für alle x gleich."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA20000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9198WV4HFK2BZ93BFBKM8RN",
+          "slug": "symmetrie-achsensymmetrie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie erkennst du bei einem Polynom Achsensymmetrie zur y-Achse aus seinen Exponenten?",
+          "concept": "Alle vorkommenden Exponenten sind gerade, einschließlich null.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=symmetrie",
+          "choice_distractors": [
+            {
+              "text": "Alle vorkommenden Exponenten sind ungerade.",
+              "reason": "Das gibt bei einem nicht verschwindenden Polynom Punktsymmetrie."
+            },
+            {
+              "text": "Es gibt gerade und ungerade Exponenten mit demselben Vorfaktor.",
+              "reason": "Gleiche Vorfaktoren heben den Vorzeichenwechsel nicht auf."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle vorkommenden Exponenten sind gerade, einschließlich null.",
+              "Alle vorkommenden Exponenten sind ungerade."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4VA9SM3F31WJCG0KJ",
+          "slug": "symmetrie-symmetrietest",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Ist "
+            },
+            {
+              "type": "math",
+              "tex": "x^3-2x+1",
+              "speech": "x hoch drei minus zwei x plus eins"
+            },
+            {
+              "type": "text",
+              "text": " zum Ursprung punktsymmetrisch? Begründe kurz."
+            }
+          ],
+          "concept": "Nein: Der konstante Summand verhindert Punktsymmetrie.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=symmetrie",
+          "choice_distractors": [
+            {
+              "text": "Ja: Die höchste Potenz ist ungerade.",
+              "reason": "Der Grad allein entscheidet die Symmetrie nicht."
+            },
+            {
+              "text": "Ja: Die beiden Terme mit x haben ungerade Exponenten.",
+              "reason": "Auch die Konstante gehört zum Funktionsterm."
+            }
+          ],
+          "sample_solution": "Bei x gleich null ist der Funktionswert eins. Für Punktsymmetrie zum Ursprung müsste er gleich seinem negativen Wert und damit null sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4178X8TRWBXVQ6D16",
+      "atom_uri": "urn:zam:atom:01M9198WV4178X8TRWBXVQ6D16",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "koerpernetze",
+      "title": "Pyramiden und Kegel zeichnen",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=koerpernetze",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4TRX6RD1D4C4X1KYN",
+          "slug": "koerpernetze-kegelnetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Aus welchen zwei Flächen besteht das Netz eines geraden Kreiskegels?",
+          "concept": "Grundkreis und Kreissektor.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=koerpernetze",
+          "choice_distractors": [
+            {
+              "text": "Grundkreis und Rechteck.",
+              "reason": "Ein Rechteck passt als Zylindermantel."
+            },
+            {
+              "text": "Zwei Grundkreise und ein Rechteck.",
+              "reason": "Das wäre das Netz eines Zylinders."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Grundkreis und Kreissektor.",
+              "Grundkreis und Rechteck."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4KX0146EJN77MMX5H",
+          "slug": "koerpernetze-pyramiden-netz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie viele Dreiecksflächen umgeben die Grundfläche im Netz einer quadratischen Pyramide?",
+          "concept": "4",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=koerpernetze",
+          "choice_distractors": [
+            {
+              "text": "3",
+              "reason": "Das passt zu einer dreieckigen Grundfläche."
+            },
+            {
+              "text": "5",
+              "reason": "Die fünfte Fläche ist das Grundquadrat."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "4",
+              "3"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4T0MECQK3WVG2WNT4",
+          "slug": "koerpernetze-dreieckshoehe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Die Grundkante einer geraden quadratischen Pyramide misst sechs Zentimeter, die Körperhöhe vier. Wie hoch ist ein Seitendreieck im Netz?",
+          "concept": "5 Zentimeter",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=koerpernetze",
+          "choice_distractors": [
+            {
+              "text": "4 Zentimeter",
+              "reason": "Das ist die senkrechte Körperhöhe."
+            },
+            {
+              "text": "10 Zentimeter",
+              "reason": "Die Pythagoras-Kathete ist die halbe Grundkante."
+            }
+          ],
+          "sample_solution": "Benutze das rechtwinklige Dreieck aus Körperhöhe vier und halber Grundkante drei. Die Hypotenuse ist fünf Zentimeter."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV45PXD5YW3X94X6DSX",
+      "atom_uri": "urn:zam:atom:01M9198WV45PXD5YW3X94X6DSX",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "rotationskoerper",
+      "title": "Zylinder, Kegel und Kugel als Rotationskörper",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=rotationskoerper",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4178X8TRWBXVQ6D16",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4BP22H8QWVH4015RT",
+          "slug": "rotationskoerper-kegelrotation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Um welche Achse drehst du ein rechtwinkliges Dreieck, damit ein gerader Kreiskegel entsteht?",
+          "concept": "Um eine Kathete.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=rotationskoerper",
+          "choice_distractors": [
+            {
+              "text": "Um die Hypotenuse.",
+              "reason": "Dann entstehen zwei Spitzkörper mit gemeinsamem Grundkreis."
+            },
+            {
+              "text": "Um eine äußere Parallele.",
+              "reason": "Sie ist keine durch die Kathete verlaufende Achse."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um eine Kathete.",
+              "Um die Hypotenuse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV437W3FYDKDAT0PYP5",
+          "slug": "rotationskoerper-kugelrotation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche ebene Fläche wird bei Drehung um ihren Durchmesser zur Kugel?",
+          "concept": "Eine Halbkreisfläche.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=rotationskoerper",
+          "choice_distractors": [
+            {
+              "text": "Ein rechtwinkliges Dreieck.",
+              "reason": "Um eine Kathete ergibt es einen Kegel."
+            },
+            {
+              "text": "Ein Rechteck.",
+              "reason": "Um seine Seite ergibt es einen Zylinder."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Halbkreisfläche.",
+              "Ein rechtwinkliges Dreieck."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4GG73HE4NA96QB4KY",
+          "slug": "rotationskoerper-radius-achse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Ein Rechteck mit Seiten drei und sieben Zentimeter dreht sich um die Seite mit sieben Zentimetern. Nenne den Körper und seinen Radius.",
+          "concept": "Zylinder, drei Zentimeter.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=rotationskoerper",
+          "choice_distractors": [
+            {
+              "text": "Zylinder, sieben Zentimeter.",
+              "reason": "Sieben Zentimeter ist die Höhe entlang der Drehachse."
+            },
+            {
+              "text": "Kegel, drei Zentimeter.",
+              "reason": "Bei einem Rechteck ist der Radius entlang der Achse konstant."
+            }
+          ],
+          "sample_solution": "Die sieben Zentimeter liegen auf der Drehachse. Der größte Abstand zur Achse ist die andere Seite, drei Zentimeter."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV4ZKBYAS2PB0YR41JP",
+      "atom_uri": "urn:zam:atom:01M9198WV4ZKBYAS2PB0YR41JP",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "prisma-und-pyramide",
+      "title": "Cavalieri, Prisma und Pyramide",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=prisma-und-pyramide",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4178X8TRWBXVQ6D16",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4M14355K7PMP7A14Y",
+          "slug": "prisma-und-pyramide-cavalieri",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Bedingung sichert bei zwei Körpern gleicher Höhe nach Cavalieri gleiches Volumen?",
+          "concept": "Auf jeder Höhe haben parallele Schnittflächen denselben Inhalt.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=prisma-und-pyramide",
+          "choice_distractors": [
+            {
+              "text": "Beide Körper haben nur dieselbe Grundfläche.",
+              "reason": "Die Grundfläche ist nur einer der Schnitte."
+            },
+            {
+              "text": "Die beiden Körper haben eine gleich lange schräge Kante.",
+              "reason": "Eine einzelne Kante vergleicht die Schnitte nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf jeder Höhe haben parallele Schnittflächen denselben Inhalt.",
+              "Beide Körper haben nur dieselbe Grundfläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4FK8WHW47F9QPRRZK",
+          "slug": "prisma-und-pyramide-pyramiden-faktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welchen Anteil eines Prismenvolumens hat eine Pyramide mit derselben Grundfläche und Höhe?",
+          "concept": "Ein Drittel.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=prisma-und-pyramide",
+          "choice_distractors": [
+            {
+              "text": "Die Hälfte.",
+              "reason": "Es gelten andere Schichtflächen als beim Prisma."
+            },
+            {
+              "text": "Ein Viertel.",
+              "reason": "Der Wert entsteht bei einer einzelnen Querschnittsfläche auf halber Höhe."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Drittel.",
+              "Die Hälfte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV43JQYXSWBN05DH3BN",
+          "slug": "prisma-und-pyramide-mittelschnitt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Eine Pyramide hat Grundfläche 36 Quadratzentimeter. Wie groß ist der parallele Schnitt auf halber Höhe?",
+          "concept": "9 Quadratzentimeter",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=prisma-und-pyramide",
+          "choice_distractors": [
+            {
+              "text": "18 Quadratzentimeter",
+              "reason": "Eine halbierte Seitenlänge ergibt ein Viertel der Fläche."
+            },
+            {
+              "text": "12 Quadratzentimeter",
+              "reason": "Der Faktor ein Drittel gehört zum Volumen."
+            }
+          ],
+          "sample_solution": "Parallel auf halber Höhe ist der Längenfaktor ein Halb. Sein Quadrat ist ein Viertel."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV49RJS5GAGETBA8ZYC",
+      "atom_uri": "urn:zam:atom:01M9198WV49RJS5GAGETBA8ZYC",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "kegel",
+      "title": "Kegelmantel und Kegelvolumen",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kegel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV4ZKBYAS2PB0YR41JP",
+          "weight": 0.7
+        },
+        {
+          "atom_id": "01M9198WV45PXD5YW3X94X6DSX",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV41D1E5A6VBJYD18Q7",
+          "slug": "kegel-mantelflaeche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Woraus berechnest du die Mantelfläche eines geraden Kreiskegels?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "M=\\pi\\cdot r\\cdot s",
+              "speech": "Pi mal Grundradius mal Mantellinie"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kegel",
+          "choice_distractors": [
+            {
+              "text": "M = π · r · h.",
+              "reason": "Die Höhe ist nicht der Radius des Sektors."
+            },
+            {
+              "text": "M = π · r².",
+              "reason": "Das ist die Grundfläche."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Pi mal Grundradius mal Mantellinie.",
+              "M = π · r · h."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV40AVN901FP64DEFM2",
+          "slug": "kegel-grenzfall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Warum lässt sich das Kegelvolumen aus dem Pyramidenvolumen herleiten?",
+          "concept": "Einbeschriebene Vielecke nähern bei gleicher Höhe den Grundkreis an.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kegel",
+          "choice_distractors": [
+            {
+              "text": "Der Kreis hat denselben Umfang wie jedes einbeschriebene Vieleck.",
+              "reason": "Der Vieleckumfang ändert sich mit der Eckenzahl."
+            },
+            {
+              "text": "Die Kegelhöhe muss dabei mit jeder Ecke größer werden.",
+              "reason": "Die Höhe bleibt für alle verglichenen Pyramiden gleich."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einbeschriebene Vielecke nähern bei gleicher Höhe den Grundkreis an.",
+              "Der Kreis hat denselben Umfang wie jedes einbeschriebene Vieleck."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4NRSN44MEVX74CTX4",
+          "slug": "kegel-kegelvolumen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Ein Kreiskegel hat neun Quadratzentimeter Grundfläche und sechs Zentimeter Höhe. Wie groß ist sein Volumen?",
+          "concept": "18 Kubikzentimeter",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kegel",
+          "choice_distractors": [
+            {
+              "text": "54 Kubikzentimeter",
+              "reason": "Das ist das entsprechende Zylindervolumen."
+            },
+            {
+              "text": "27 Kubikzentimeter",
+              "reason": "Halbieren liefert nicht das Kegelvolumen."
+            }
+          ],
+          "sample_solution": "Multipliziere Grundfläche mit Höhe und teile durch drei."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV41C56PXQN2W7ZH861",
+      "atom_uri": "urn:zam:atom:01M9198WV41C56PXQN2W7ZH861",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "kugel",
+      "title": "Kugeloberfläche und Kugelvolumen",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kugel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV49RJS5GAGETBA8ZYC",
+          "weight": 0.7
+        },
+        {
+          "atom_id": "01M9198WV45PXD5YW3X94X6DSX",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4MC308M4HDC3SWG3Y",
+          "slug": "kugel-volumen-kugel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie lautet die Volumenformel einer Kugel mit Radius r?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "V=\\frac{4}{3}\\pi r^3",
+              "speech": "vier Drittel mal Pi mal Radius hoch drei"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kugel",
+          "choice_distractors": [
+            {
+              "text": "V = 4 · π · r².",
+              "reason": "Das ist die Oberfläche."
+            },
+            {
+              "text": "V = (π · r³) : 3.",
+              "reason": "Das entspricht einem Kegel mit Radius und Höhe r."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "vier Drittel mal Pi mal Radius hoch drei.",
+              "V = 4 · π · r²."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8G9B0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9198WV4A08D8BAP7K6XDBCF",
+          "slug": "kugel-oberflaeche-kugel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Wie lautet die Oberflächenformel einer Kugel mit Radius r?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "O=4\\pi r^2",
+              "speech": "vier mal Pi mal Radius Quadrat"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kugel",
+          "choice_distractors": [
+            {
+              "text": "O = π · r².",
+              "reason": "Das ist die Fläche eines Großkreises."
+            },
+            {
+              "text": "O = 2πr.",
+              "reason": "Das ist der Umfang eines Großkreises."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "vier mal Pi mal Radius Quadrat.",
+              "O = π · r²."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4HN9053Z0R3N7ZMNA",
+          "slug": "kugel-radius-verdoppeln",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Was passiert mit Volumen und Oberfläche, wenn sich der Radius einer Kugel verdoppelt?",
+          "concept": "Volumen achtfach, Oberfläche vierfach.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=kugel",
+          "choice_distractors": [
+            {
+              "text": "Volumen vierfach, Oberfläche achtfach.",
+              "reason": "Fläche skaliert quadratisch, Volumen kubisch."
+            },
+            {
+              "text": "Volumen und Oberfläche doppelt.",
+              "reason": "Nur Längen skalieren mit dem einfachen Faktor."
+            }
+          ],
+          "sample_solution": "Das Volumen enthält die dritte Potenz des Radius, die Fläche das Quadrat. Zwei hoch drei ist acht; zwei hoch zwei ist vier."
+        }
+      ]
+    },
+    {
+      "id": "01M9198WV46JRA7R76P0JGEPE3",
+      "atom_uri": "urn:zam:atom:01M9198WV46JRA7R76P0JGEPE3",
+      "namespace": "zam-academy-mathematik-gymnasium-10",
+      "slug": "raumprobleme",
+      "title": "Raumgeometrie in Anwendungen",
+      "domain": "mathematik/geometrie",
+      "reduction": "axiomatic",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=raumprobleme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9198WV49RJS5GAGETBA8ZYC",
+          "weight": 0.7
+        },
+        {
+          "atom_id": "01M9198WV41C56PXQN2W7ZH861",
+          "weight": 0.7
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-gymnasium-10",
+          "topic_code": "stage-5-raum",
+          "topic_title": "Etappe 5: Fortführung der Raumgeometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "mathematik",
+          "topic_code": "lb5",
+          "topic_title": "Fortführung der Raumgeometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9198WV4SSYE435J2ME3Q5MX",
+          "slug": "raumprobleme-neigung-winkel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welches Verhältnis gibt den Tangens des Neigungswinkels zwischen Kegelmantellinie und Grundfläche an?",
+          "concept": "Senkrechte Höhe geteilt durch Grundradius.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=raumprobleme",
+          "choice_distractors": [
+            {
+              "text": "Grundradius geteilt durch senkrechte Höhe.",
+              "reason": "Das gibt den Tangens des Komplementwinkels."
+            },
+            {
+              "text": "Senkrechte Höhe geteilt durch Mantellinie.",
+              "reason": "Das wäre der Sinus des Neigungswinkels."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Senkrechte Höhe geteilt durch Grundradius.",
+              "Grundradius geteilt durch senkrechte Höhe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4PDZK2WF8T0JM7K1Q",
+          "slug": "raumprobleme-sichtbare-flaeche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "materiality": "material",
+          "question": "Welche Flächen zählen bei der Oberfläche zweier mit passenden Grundflächen verklebter Körper?",
+          "concept": "Nur die von außen sichtbaren Flächen.",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=raumprobleme",
+          "choice_distractors": [
+            {
+              "text": "Alle Flächen beider Körper zusammen.",
+              "reason": "Die Klebeflächen liegen innen."
+            },
+            {
+              "text": "Nur die beiden Grundflächen.",
+              "reason": "Gerade diese beiden verschwinden an der Fuge."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die von außen sichtbaren Flächen.",
+              "Alle Flächen beider Körper zusammen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9198WV4J6H2TZ0KXQHCNCP5",
+          "slug": "raumprobleme-halber-kegel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "materiality": "material",
+          "question": "Ein Kegel mit vier Zentimeter Grundradius wird auf halber Höhe parallel zum Boden geschnitten. Wie groß ist der Radius dort?",
+          "concept": "2 Zentimeter",
+          "source_link": "https://academy.zam-os.org/mathematik-gymnasium-10/#lesson=raumprobleme",
+          "choice_distractors": [
+            {
+              "text": "1 Zentimeter",
+              "reason": "Ein Viertel gilt für die Fläche, nicht für den Radius."
+            },
+            {
+              "text": "4 Zentimeter",
+              "reason": "Das gilt nur am unteren Grundkreis."
+            }
+          ],
+          "sample_solution": "Der Schnitt halbiert den senkrechten Abstand vom Spitzenpunkt. Wegen ähnlicher Dreiecke halbiert sich auch der Radius."
+        }
+      ]
+    }
+  ]
+}

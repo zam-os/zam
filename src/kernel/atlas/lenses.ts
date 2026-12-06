@@ -870,7 +870,9 @@ const SCHOOL_TYPE_NAMES: Readonly<Record<string, string>> = {
   realschule: "Realschule",
   gymnasium: "Gymnasium",
   fachoberschule: "Fachoberschule",
+  fos: "Fachoberschule",
   berufsoberschule: "Berufsoberschule",
+  bos: "Berufsoberschule",
   wirtschaftsschule: "Wirtschaftsschule",
 };
 

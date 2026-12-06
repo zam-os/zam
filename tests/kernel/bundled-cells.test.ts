@@ -293,14 +293,10 @@ describe("Bundled learning cells (Phase 1)", () => {
       );
       expect(
         ids({ grade: 7, subject: "bwl-rechnungswesen", track: "wpfg2-3" }),
-      ).toContain(
-        "de-by:realschule-7-bwr-bestandskonten-buchungssatz-eroeffnung",
-      );
+      ).toContain("zam-academy:bwr-realschule-7");
       expect(
         ids({ grade: 7, subject: "bwl-rechnungswesen", track: "wpfg1" }),
-      ).not.toContain(
-        "de-by:realschule-7-bwr-bestandskonten-buchungssatz-eroeffnung",
-      );
+      ).not.toContain("zam-academy:bwr-realschule-7");
       expect(
         ids({ grade: 10, subject: "wirtschaft-und-recht", track: "wpfg2-3" }),
       ).toContain(
@@ -329,8 +325,7 @@ describe("Bundled learning cells (Phase 1)", () => {
           track,
         }).map((cell) => cell.id);
       // BayRSO Anlage 1: BwR is taught in II (7-10) and IIIa (7-8 only).
-      const bwr =
-        "de-by:realschule-7-bwr-bestandskonten-buchungssatz-eroeffnung";
+      const bwr = "zam-academy:bwr-realschule-7";
       for (const track of ["II", "wpfg2", "IIIa", "wpfg3a", "III", "wpfg3"])
         expect(cells("bwr", 7, track)).toContain(bwr);
       for (const track of ["IIIb", "wpfg3b", "I", "wpfg1"])

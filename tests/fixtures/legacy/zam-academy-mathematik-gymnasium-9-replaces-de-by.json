@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-01",
+  "source": "Thomas, Claude Code session reviewing and merging PR 246 (zam-os/zam-academy), 2026-12-01: „Freigabe zur Kartenübernahme erteilt“, given after the concrete table (3 A, 0 B, 9 C: 1 retire, 8 keep-active, including the A row from the neighbouring Grade 10 trigonometry cell) was laid out in the PR and its reviews. Earlier, in the Claude Code session coordinating the Gymnasium 9 packages, 2026-11-30, before the mapping was drawn up: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“.",
+  "note": "Approved: 3 A, 0 B, 9 C. Two A rows come from the two Grade 9 cells, one from the neighbouring Grade 10 trigonometry cell (de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass), whose law of cosines LehrplanPLUS now teaches in M9 LB 7.2. One C row is retired (cell retired_items), eight stay active. The two Grade 8 cells are not taken in: mathematik-gymnasium-8 already maps all eight of their items.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie-kvt.json",
+      "sha256": "a265d5ae035f882387765df0b3b4f30e407d90f4bebe56f0003cef197d4cd56f",
+      "tile_id": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit-kvt.json",
+      "sha256": "9e5331c26b6b240c35e5a557e6a980d8c2aff3a0ed539b60218ac32d8eedd9c8",
+      "tile_id": "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass-kvt.json",
+      "sha256": "01a8a420f17e934e8e25a5a6a2c60b96ee514f4e20e660fd4ab1b771045ba371",
+      "tile_id": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
+      "de_by_id": "01K8G9A0000000000000000J01",
+      "de_by_question": "Wie viele reelle Lösungen besitzt eine quadratische Gleichung ax^2 + bx + c = 0, wenn ihre Diskriminante D = b^2 - 4ac < 0 ist?",
+      "category": "A",
+      "academy_slug": "qf-5-diskriminante",
+      "action": "replace",
+      "reason": "The same single retrieval: the number of real solutions of ax² + bx + c = 0 when the discriminant is negative (none, L = { }). The successor asks the identical question in the lesson qf-5-loesungsformel."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
+      "de_by_id": "01K8G9A0000000000000000J02",
+      "de_by_question": "Analysiere quadratische Funktionen und Gleichungen: 1. Darstellungsformen der Parabel:   * Scheitelpunktform: f(x) = a(x - d)^2 + e \\implies Scheitelpunkt S(d \\mid e).   * Allgemeine Form (Normalform): f(x) = ax^2 + bx + c (c = y-Achsenabschnitt).   * Linearfaktorform (faktorisierte Form): f(x) = a(x - x_1)(x - x_2) bei Nullstellen x_1, x_2, 2. Bedeutung des Formfaktors a:   * a > 0: nach oben geöffnet (Tiefpunkt); a < 0: nach unten geöffnet (Hochpunkt).   * |a| > 1: gestreckt / schmaler als Normalparabel; |a| < 1: gestaucht / breiter, 3. Die Mitternachtsformel (Große Lösungsformel):   x_{1,2} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}   * Diskriminante D = b^2 - 4ac: D > 0 \\implies 2 Nullstellen; D = 0 \\implies 1 doppelte Nullstelle (Scheitelpunkt auf x-Achse); D < 0 \\implies 0 Nullstellen, 4. Bestimme Scheitelpunkt und Nullstellen der Parabel p: f(x) = 2x^2 - 8x + 6.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire",
+      "reason": "Multi-part synthesis on the three forms of a parabola, the factor a, the quadratic formula, the discriminant and the worked example 2x² − 8x + 6. Every part is now its own card in qf-1-parameter to qf-7-darstellungsformen (the example is qf-3-aufgabe). One history must not be spread over several cards, so no successor declares replaces; the old card leaves active reviews."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
+      "de_by_id": "01K8G9A0000000000000000J03",
+      "de_by_question": "Wie ist der Sinus eines spitzen Winkels \\alpha in einem rechtwinkligen Dreieck definiert?",
+      "category": "A",
+      "academy_slug": "tr-2-sinus",
+      "action": "replace",
+      "reason": "The same single retrieval: the definition of the sine of an acute angle in a right-angled triangle as opposite side : hypotenuse. The successor asks the identical question in the lesson tr-2-sin-cos-tan."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
+      "de_by_id": "01K8G9A0000000000000000J04",
+      "de_by_question": "Systematisiere die Satzgruppe des Pythagoras und die Trigonometrie am rechtwinkligen Dreieck: 1. Die Satzgruppe des Pythagoras (rechtwinkliges Dreieck \\triangle ABC mit Hypotenuse c, Katheten a, b, Höhe h und Hypotenusenabschnitten p, q):   * Satz des Pythagoras: a^2 + b^2 = c^2.   * Höhensatz des Euklid: h^2 = p \\cdot q.   * Kathetensatz des Euklid: a^2 = c \\cdot p und b^2 = c \\cdot q, 2. Trigonometrische Verhältnisse:   * \\sin \\alpha = \\frac{\\text{Gegenkathete von } \\alpha}{\\text{Hypotenuse}}.   * \\cos \\alpha = \\frac{\\text{Ankathete von } \\alpha}{\\text{Hypotenuse}}.   * \\tan \\alpha = \\frac{\\text{Gegenkathete von } \\alpha}{\\text{Ankathete von } \\alpha} = \\frac{\\sin \\alpha}{\\cos \\alpha}, 3. Trigonometrischer Pythagoras: \\sin^2 \\alpha + \\cos^2 \\alpha = 1, 4. Ein rechtwinkliges Dreieck hat die Hypotenuse c = 10\\,\\text{cm} und einen Winkel \\alpha = 30^\\circ. Berechne exakt die Katheten a und b sowie die Fläche A (nutze \\sin 30^\\circ = 0{,}5 und \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis on the Satzgruppe des Pythagoras (including Höhensatz and Kathetensatz) and trigonometry. Höhensatz and Kathetensatz are not part of the LehrplanPLUS Fachlehrplan M9 Gymnasium, so no card of the new cell covers them, and a B successor would have to keep the whole old prompt. Kept active as a standalone review."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
+      "de_by_id": "01K8G9B0000000000000000J01",
+      "de_by_question": "Wie lautet die exakte mathematische Formel für das Volumen V einer Kugel mit dem Radius r?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The volume of a sphere belongs to M10 LB 5 (Fortführung der Raumgeometrie) under LehrplanPLUS, not to M9. Kept active so a future Mathematik 10 Gymnasium package can propose an A row."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
+      "de_by_id": "01K8G9B0000000000000000J02",
+      "de_by_question": "Systematisiere die Raumgeometrie spitzer und runder Körper: 1. Spitzkörper (Pyramide und Kegel):   * Pyramide: V = \\frac{1}{3} G \\cdot h, Oberfläche O = G + M (Summe der Dreiecksflächen).   * Kreiskegel (Radius r, Höhe h, Mantellinie s = \\sqrt{r^2 + h^2}): V = \\frac{1}{3} \\pi r^2 h, Mantelfläche M = \\pi r s, Gesamtoberfläche O = \\pi r^2 + \\pi r s, 2. Die Kugel:   * Volumen: V = \\frac{4}{3}\\pi r^3.   * Oberfläche: O = 4\\pi r^2, 3. Prinzip von Cavalieri: Haben zwei Körper dieselbe Höhe und sind ihre Schnittflächen in jeder parallelen Schnittebene flächengleich, so besitzen beide Körper dasselbe Volumen, 4. Berechne das Volumen V und die Mantelfläche M eines geraden Kreiskegels mit Radius r = 6\\,\\text{cm} und Höhe h = 8\\,\\text{cm}.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis on pyramid, cone, sphere and Cavalieri's principle; all of it is M10 LB 5 under LehrplanPLUS. Kept active for a future Mathematik 10 Gymnasium package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
+      "de_by_id": "01K8G9B0000000000000000J03",
+      "de_by_question": "Wann heißen zwei stochastische Ereignisse A und B im mathematischen Sinne stochastisch unabhängig?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Stochastic independence belongs to M11 LB 3 (Bedingte Wahrscheinlichkeit und stochastische Unabhängigkeit), not to M9 LB 3, which only links two events with intersection, union, four-field table and the addition rule. Kept active; no other package maps this id on origin/main."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
+      "de_by_id": "01K8G9B0000000000000000J04",
+      "de_by_question": "Analysiere bedingte Wahrscheinlichkeiten, Vierfeldertafeln und stochastische Unabhängigkeit: 1. Bedingte Wahrscheinlichkeit:   * Definition: Die Wahrscheinlichkeit, dass B eintritt, unter der Voraussetzung, dass A bereits eingetreten ist (P(A) > 0):     \\mathbf{P_A(B) = P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}} 2. Die Vierfeldertafel: Systematische Darstellung der Schnittmengen P(A \\cap B), P(A \\cap \\overline{B}), P(\\overline{A} \\cap B), P(\\overline{A} \\cap \\overline{B}) und der Randwahrscheinlichkeiten P(A), P(\\overline{A}), P(B), P(\\overline{B}), 3. Stochastische Unabhängigkeit: A und B sind stochastisch unabhängig \\iff P(A \\cap B) = P(A) \\cdot P(B) \\iff P_A(B) = P(B), 4. In einer Schule treiben 60\\% der Schüler Sport (S), 40\\% spielen ein Musikinstrument (M) und 24\\% tun beides (S \\cap M). Prüfe rechnerisch, ob Sporttreiben und Musizieren stochastisch unabhängig sind.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis on conditional probability, four-field tables and independence; conditional probability and independence are M11 content. Only the four-field table is M9, which is not enough for a B successor. Kept active."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
+      "de_by_id": "01K8GA00000000000000000J01",
+      "de_by_question": "Welche Formel beschreibt den Kosinussatz zur Berechnung der Seite a im allgemeinen Dreieck \\triangle ABC bei gegebenen Seiten b, c und eingeschlossenem Winkel \\alpha?",
+      "category": "A",
+      "academy_slug": "sk-3-formel",
+      "action": "replace",
+      "reason": "Neighbouring-grade cell: the law of cosines is now taught in M9 LB 7.2 (Sinus- und Kosinussatz). The same single retrieval: the formula a² = b² + c² − 2bc · cos α for the side opposite the included angle. The successor asks the identical question in the lesson sk-3-kosinussatz."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
+      "de_by_id": "01K8GA00000000000000000J02",
+      "de_by_question": "Analysiere Sinussatz, Kosinussatz und die trigonometrische Flächenberechnung im allgemeinen Dreieck: 1. Der Sinussatz:   * In jedem Dreieck verhalten sich die Seiten wie die Sinuswerte ihrer Gegenwinkel:     \\mathbf{\\frac{a}{\\sin \\alpha} = \\frac{b}{\\sin \\beta} = \\frac{c}{\\sin \\gamma} = 2R} \\quad (R = \\text{Umkreisradius})   * Anwendung: Gegeben sind zwei Winkel und eine Seite (WSW/SWW) oder zwei Seiten und der der größeren Seite gegenüberliegende Winkel (Ssw), 2. Der Kosinussatz (Verallgemeinerung des Satzes von Pythagoras):   * a^2 = b^2 + c^2 - 2bc \\cos \\alpha, b^2 = a^2 + c^2 - 2ac \\cos \\beta, c^2 = a^2 + b^2 - 2ab \\cos \\gamma.   * Für \\gamma = 90^\\circ gilt \\cos 90^\\circ = 0 \\implies c^2 = a^2 + b^2 (Pythagoras als Spezialfall).   * Anwendung: Gegeben sind drei Seiten (SSS \\implies \\cos \\alpha = \\frac{b^2 + c^2 - a^2}{2bc}) oder zwei Seiten und der eingeschlossene Winkel (SWS), 3. Trigonometrische Flächenformel: A = \\frac{1}{2} a b \\sin \\gamma = \\frac{1}{2} b c \\sin \\alpha = \\frac{1}{2} a c \\sin \\beta, 4. Ein Dreieck hat die Seiten b = 6\\,\\text{cm}, c = 10\\,\\text{cm} und den eingeschlossenen Winkel \\alpha = 60^\\circ. Berechne die dritte Seite a und die Fläche A (nutze \\cos 60^\\circ = 0{,}5 und \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Neighbouring-grade cell. Multi-part synthesis on the law of sines (with the circumradius 2R), the law of cosines, the trigonometric area formula and a worked example. The area formula and 2R are not part of M9 LB 7.2, so no successor covers the whole card. Kept active."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
+      "de_by_id": "01K8GA00000000000000000J03",
+      "de_by_question": "Wie viel Radiant (rad) im Bogenmaß entspricht einem vollen Winkel von 360^\\circ am Einheitskreis?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Neighbouring-grade cell. Radian measure belongs to M10 LB 3 (Sinus- und Kosinusfunktion), not to M9. Kept active for a future Mathematik 10 Gymnasium package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
+      "de_by_id": "01K8GA00000000000000000J04",
+      "de_by_question": "Erkläre den Übergang von geometrischen Winkeln zu reellen Winkelfunktionen am Einheitskreis: 1. Der Einheitskreis (r = 1):   * Ein Zeiger vom Ursprung (0|0) schließt mit der positiven x-Achse den Winkel \\alpha ein.   * Die Koordinaten des Kreis-Endpunktes definieren die Winkelfunktionen: \\mathbf{P(\\cos \\alpha \\mid \\sin \\alpha)}.   * Vorzeichen in den 4 Quadranten: Sinus positiv in Q1/Q2, negativ in Q3/Q4; Kosinus positiv in Q1/Q4, negativ in Q2/Q3, 2. Das Bogenmaß (x in Radiant / rad):   * Entspricht der Bogenlänge b auf dem Einheitskreis:     \\mathbf{x = \\frac{\\alpha}{180^\\circ} \\cdot \\pi} \\iff \\mathbf{\\alpha = \\frac{x}{\\pi} \\cdot 180^\\circ}   * Standardwerte: 0^\\circ = 0, 30^\\circ = \\frac{\\pi}{6}, 45^\\circ = \\frac{\\pi}{4}, 60^\\circ = \\frac{\\pi}{3}, 90^\\circ = \\frac{\\pi}{2}, 180^\\circ = \\pi, 270^\\circ = \\frac{3\\pi}{2}, 360^\\circ = 2\\pi, 3. Die allgemeine Sinusfunktion f(x) = a \\cdot \\sin(b(x - c)) + d:   * |a|: Amplitude (Ausschlag).   * b: Frequenzfaktor \\implies Periode p = \\frac{2\\pi}{|b|}.   * c: Phasenverschiebung in x-Richtung.   * d: Vertikale Verschiebung (Ruhelage).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Neighbouring-grade cell. Multi-part synthesis on the unit circle, radian measure and the general sine function; radian measure and sine functions are M10 LB 3. Kept active."
+    }
+  ]
+}

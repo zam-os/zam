@@ -1,0 +1,1529 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-mittelschule-10",
+  "version": "2026.12.1",
+  "title": "Wirtschaft und Beruf 10 Mittelschule (ZAM Academy)",
+  "description": "Alle fünf Lernbereiche von Wirtschaft und Beruf in Jahrgangsstufe 10 an der bayerischen Mittelschule (Mittlere-Reife-Klasse M10, 22 Lektionen): Projekt und Schülerfirma mit selbständiger Leittextmethode, Berufswahlprozess abschließend verwalten, Wege nach dem mittleren Schulabschluss, Ausbildungsmarkt und Beratung, Existenzgründung, Bewerbung und Vorstellungsgespräch, regionale Wirtschaft und Standortfaktoren, Strukturwandel, globale Verflechtungen, Innovation, Rechtsformen GmbH und AG, Börse und Aktie, bürgerliches und öffentliches Recht, Handlungsfreiheit, Gerichte und Vertragsfreiheit sowie technische Innovation und Wirtschaft.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-05T08:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-mittelschule-10/",
+      "checked": "2026-12-05",
+      "label": "ZAM Academy · Wirtschaft und Beruf 10 Mittelschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/wib/mittlere-reife-klasse",
+      "checked": "2026-12-05",
+      "label": "LehrplanPLUS · Wirtschaft und Beruf M10"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gmbhg/__5.html",
+      "checked": "2026-12-05",
+      "label": "GmbHG § 5 · Stammkapital"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/aktg/__7.html",
+      "checked": "2026-12-05",
+      "label": "AktG § 7 · Mindestnennbetrag des Grundkapitals"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_2.html",
+      "checked": "2026-12-05",
+      "label": "GG Art. 2 · Handlungsfreiheit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gkg_2004/anlage_2.html",
+      "checked": "2026-12-05",
+      "label": "GKG Anlage 2 · Gebührentabelle"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M93DKMK9RYAN8W2Q2GRN6ZN2",
+      "atom_uri": "urn:zam:atom:01M93DKMK9RYAN8W2Q2GRN6ZN2",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-pr-schuelerfirma-handlung",
+      "title": "Die Schülerfirma: ein Projekt nach der vollständigen Handlung",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-schuelerfirma-handlung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9XJ137V051Y44CJMR",
+          "slug": "wib10-pr-schuelerfirma-handlung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche fünf Phasen hat ein Projekt nach der vollständigen Handlung?",
+          "concept": "Projektinitiative, Projektplanung, Projektdurchführung, Projektpräsentation und Projektreflexion.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-schuelerfirma-handlung",
+          "materiality": "material",
+          "sample_solution": "Erst Idee und Ziel klären, dann planen, durchführen, das Ergebnis vorstellen und am Ende Soll und Ist vergleichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Projektinitiative, Projektplanung, Projektdurchführung, Projektpräsentation und Projektreflexion.",
+              "Initiative, Planung, Durchführung, Präsentation und Bewertung durch die Lehrkraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9NHPNXNMQD47CSX5Z",
+          "slug": "wib10-pr-schuelerfirma-handlung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie prüfst du den Erfolg einer Schülerfirma am Ende?",
+          "concept": "Gewinn = Einnahmen − Ausgaben; im Soll-Ist-Vergleich weicht der Ist-Gewinn vom Plan ab, hier 240 € statt 200 €, also +40 € = +20 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-schuelerfirma-handlung",
+          "materiality": "material",
+          "sample_solution": "Plan 500 − 300 = 200 €; Ist 560 − 320 = 240 €; Abweichung 40 € = 20 % über Plan. Die Reflexion deutet die Abweichung."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK97D3WRVVJVJ5RMBWJ",
+      "atom_uri": "urn:zam:atom:01M93DKMK97D3WRVVJVJ5RMBWJ",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-pr-leittext-selbstaendig",
+      "title": "Leittextmethode selbständig: eigene Themen, eigene Leittexte",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-leittext-selbstaendig",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9RYAN8W2Q2GRN6ZN2",
+          "type": "soft",
+          "rationale": "Die Leittextmethode steuert die Arbeit in der Schülerfirma."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9WG2ZV35M6BPKW26J",
+          "slug": "wib10-pr-leittext-selbstaendig-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche sechs Schritte hat die Leittextmethode?",
+          "concept": "Informieren, Planen, Entscheiden, Ausführen, Kontrollieren und Bewerten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-leittext-selbstaendig",
+          "materiality": "material",
+          "sample_solution": "Du informierst dich, planst, entscheidest im Fachgespräch, führst aus, kontrollierst mit eigenen Kriterien und bewertest am Ende.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Informieren, Planen, Entscheiden, Ausführen, Kontrollieren und Bewerten.",
+              "Informieren, Planen, Ausführen, Entscheiden, Kontrollieren und Bewerten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9VWTAEW5TDQSA3JEE",
+          "slug": "wib10-pr-leittext-selbstaendig-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was heißt es, die Leittextmethode selbständig anzuwenden?",
+          "concept": "Du formulierst eigene Leitfragen, erstellst einen Arbeitsplan mit Puffer und kontrollierst mit eigenen Kriterien; die Lehrkraft berät nur.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=pr-leittext-selbstaendig",
+          "materiality": "material",
+          "sample_solution": "28 Std. Arbeit + 25 % Puffer = 35 Std.; bei 4 Std./Woche 9 Wochen. Eigene Leitfragen und Kontrollkriterien werden im Fachgespräch besprochen."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK90CN60M84BS1MPNBN",
+      "atom_uri": "urn:zam:atom:01M93DKMK90CN60M84BS1MPNBN",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-berufswahlportfolio",
+      "title": "Den Berufswahlprozess abschließend dokumentieren und verwalten",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-berufswahlportfolio",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK95E3PYGDK4PSZ0B20",
+          "slug": "wib10-bo-berufswahlportfolio-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört in ein Berufswahlportfolio?",
+          "concept": "Interessen und Stärken, Praktikumsberichte, Beratungsnotizen, Bewerbungsunterlagen sowie Termine und Fristen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-berufswahlportfolio",
+          "materiality": "material",
+          "sample_solution": "Das Portfolio sammelt Nachweise der Berufswahl; private Dinge gehören nicht hinein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Interessen und Stärken, Praktikumsberichte, Beratungsnotizen, Bewerbungsunterlagen sowie Termine und Fristen.",
+              "Nur die Noten der letzten drei Zeugnisse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9QS546QC4V3H2J0KX",
+          "slug": "wib10-bo-berufswahlportfolio-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was heißt es, den Berufswahlprozess abschließend zu verwalten?",
+          "concept": "Die Entscheidung mit Begründung und Plan B dokumentieren, die Unterlagen aktuell halten und den Prozess am Ende der M10 bewusst abschließen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-berufswahlportfolio",
+          "materiality": "material",
+          "sample_solution": "8 Unterlagen · 30 Min. = 4 Std.; bei 2 Std./Woche 2 Wochen. Danach Entscheidung und Plan B festhalten und den Prozess beenden."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9X1TSJZ67793WYZJM",
+      "atom_uri": "urn:zam:atom:01M93DKMK9X1TSJZ67793WYZJM",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-wege-nach-mittlerem-abschluss",
+      "title": "Wege nach dem mittleren Schulabschluss: FOS, BOS, Fachschule, Ausbildung",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-wege-nach-mittlerem-abschluss",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK90CN60M84BS1MPNBN",
+          "type": "soft",
+          "rationale": "Die Bildungswege bauen auf dem dokumentierten Berufswahlprozess auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK96ZYP0EDC44YMGNME",
+          "slug": "wib10-bo-wege-nach-mittlerem-abschluss-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche schulischen Wege öffnen nach dem mittleren Schulabschluss die Hochschule?",
+          "concept": "Die Fachoberschule (FOS, 13. Klasse) und die Berufsoberschule (BOS) nach abgeschlossener Ausbildung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-wege-nach-mittlerem-abschluss",
+          "materiality": "material",
+          "sample_solution": "FOS direkt nach der M10, BOS nach einer Ausbildung; beide geben nach der 12. Klasse die Fachhochschulreife und nach der 13. die Hochschulreife. Die Fachschule führt zum Techniker.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Fachoberschule (FOS, 13. Klasse) und die Berufsoberschule (BOS) nach abgeschlossener Ausbildung.",
+              "Nur die duale Ausbildung im Betrieb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9JKDY93B0S44SRQZ9",
+          "slug": "wib10-bo-wege-nach-mittlerem-abschluss-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lange dauert der Weg Ausbildung + BOS + Bachelorstudium?",
+          "concept": "3 Jahre Ausbildung + 2 Jahre BOS + 3 Jahre Studium = 8 Jahre; der FOS-Weg (3 + 3) dauert 6 Jahre, also 2 Jahre kürzer.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-wege-nach-mittlerem-abschluss",
+          "materiality": "material",
+          "sample_solution": "Weg A 3 + 2 + 3 = 8 Jahre; Weg B 3 + 3 = 6 Jahre; Unterschied 2 Jahre. Der Ausbildungsweg bringt Erfahrung und Vergütung."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9V48S3AN9YM9P3JAC",
+      "atom_uri": "urn:zam:atom:01M93DKMK9V48S3AN9YM9P3JAC",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-arbeitsmarkt-beratung",
+      "title": "Ausbildungsmarkt überregional und Beratungsangebote selbständig nutzen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-arbeitsmarkt-beratung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9X1TSJZ67793WYZJM",
+          "type": "soft",
+          "rationale": "Die Markt- und Beratungsangebote ergänzen die Bildungswege."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9HJE5FW2GTVCM5MR3",
+          "slug": "wib10-bo-arbeitsmarkt-beratung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet eine Angebots-Nachfrage-Relation von 95?",
+          "concept": "Auf 100 Nachfragende kommen 95 Ausbildungsangebote; der Markt ist angespannt (unter 100).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-arbeitsmarkt-beratung",
+          "materiality": "material",
+          "sample_solution": "ANR = 1.900 : 2.000 · 100 = 95. Es fehlen rechnerisch 100 Plätze; überregionale Suche erweitert die Chancen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf 100 Nachfragende kommen 95 Ausbildungsangebote; der Markt ist angespannt (unter 100).",
+              "95 % der Betriebe bilden aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK96BSBGBBQ7401SMDX",
+          "slug": "wib10-bo-arbeitsmarkt-beratung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Beratungsangebot erkundet deine Stärken und passenden Berufe?",
+          "concept": "Check-U der Bundesagentur für Arbeit; BERUFENET informiert über Berufe, das Lehrstellenradar zeigt freie Plätze, die Berufsberatung begleitet persönlich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-arbeitsmarkt-beratung",
+          "materiality": "material",
+          "sample_solution": "Check-U erkundet Stärken, BERUFENET beschreibt Berufe, das Lehrstellenradar zeigt Plätze im Handwerk, die Berufsberatung hilft bei der Entscheidung."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9J3XHFC8QPRCKKKNR",
+      "atom_uri": "urn:zam:atom:01M93DKMK9J3XHFC8QPRCKKKNR",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-existenzgruendung",
+      "title": "Existenzgründung: unternehmerische Selbständigkeit als Langzeitziel",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-existenzgruendung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK99RFQKFGZS0C829H5",
+          "slug": "wib10-bo-existenzgruendung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeigt der Break-even einer Gründung?",
+          "concept": "Die Absatzmenge, ab der die Kosten gedeckt sind: Fixkosten : Deckungsbeitrag, aufgerundet.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-existenzgruendung",
+          "materiality": "material",
+          "sample_solution": "Deckungsbeitrag = Preis − variable Kosten. Bei 2.000 € Fixkosten und 150 € Deckungsbeitrag sind es 14 Stück; darunter Verlust, darüber Gewinn.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Absatzmenge, ab der die Kosten gedeckt sind: Fixkosten : Deckungsbeitrag, aufgerundet.",
+              "Den Zeitpunkt, an dem der Gründungskredit zurückgezahlt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9MCCRVK00BSARKFDV",
+          "slug": "wib10-bo-existenzgruendung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hoch ist der Gewinn bei 20 Stück, wenn der Deckungsbeitrag 150 € und die Fixkosten 2.000 € betragen?",
+          "concept": "20 · 150 − 2.000 = 1.000 € Gewinn vor Steuern; bei 10 Stück wären es −500 € Verlust.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-existenzgruendung",
+          "materiality": "material",
+          "sample_solution": "20 · 150 = 3.000 €; 3.000 − 2.000 = 1.000 € Gewinn. Break-even 14 Stück. Selbständigkeit ist ein Langzeitziel mit Risiken."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9NKJJZFJ6QQPTSJW2",
+      "atom_uri": "urn:zam:atom:01M93DKMK9NKJJZFJ6QQPTSJW2",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-bewerbungsmappe",
+      "title": "Die Bewerbungsmappe überarbeiten: vollständig und formgerecht",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-bewerbungsmappe",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK90CN60M84BS1MPNBN",
+          "type": "soft",
+          "rationale": "Die Bewerbungsmappe nutzt die Unterlagen des Portfolios."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9DRR45DEQCT6A5S0P",
+          "slug": "wib10-bo-bewerbungsmappe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört in eine vollständige Bewerbungsmappe für einen Ausbildungsplatz?",
+          "concept": "Anschreiben, tabellarischer Lebenslauf, die letzten Zeugnisse und Praktikumsbescheinigungen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-bewerbungsmappe",
+          "materiality": "material",
+          "sample_solution": "Online alles als eine PDF mit sprechendem Dateinamen; das Anschreiben wird individuell an Betrieb und Beruf angepasst.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anschreiben, tabellarischer Lebenslauf, die letzten Zeugnisse und Praktikumsbescheinigungen.",
+              "Nur das Anschreiben und ein Foto."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9B6G64VNBAFB20CBC",
+          "slug": "wib10-bo-bewerbungsmappe-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viele Wochen brauchst du für 10 Bewerbungen zu je 75 Minuten bei 3 Stunden pro Woche?",
+          "concept": "10 · 75 = 750 Min. = 12,5 Std.; 12,5 : 3 = 4,17, aufgerundet 5 Wochen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-bewerbungsmappe",
+          "materiality": "material",
+          "sample_solution": "750 Minuten sind 12,5 Stunden; bei 3 Stunden pro Woche 5 Wochen. Rechtzeitig vor dem Bewerbungsschluss beginnen."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9HVXYWM70PWFVM3JX",
+      "atom_uri": "urn:zam:atom:01M93DKMK9HVXYWM70PWFVM3JX",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-bo-vorstellungsgespraech",
+      "title": "Vorstellungsgespräche erproben: Vorbereitung und persönliche Wirkung",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-vorstellungsgespraech",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9NKJJZFJ6QQPTSJW2",
+          "type": "soft",
+          "rationale": "Das Gespräch folgt auf die überarbeitete Bewerbungsmappe."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK96Z7H9900HA36NEEM",
+          "slug": "wib10-bo-vorstellungsgespraech-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch entsteht deine persönliche Wirkung im Vorstellungsgespräch?",
+          "concept": "Durch Kleidung, Gestik, Mimik und Sprache – angemessen, aufrecht, Blickkontakt, deutlich und höflich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-vorstellungsgespraech",
+          "materiality": "material",
+          "sample_solution": "Vorbereitung ist inhaltlich (Betrieb, Antworten üben) und organisatorisch (Anfahrt mit Puffer, Kleidung, Mappe).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Kleidung, Gestik, Mimik und Sprache – angemessen, aufrecht, Blickkontakt, deutlich und höflich.",
+              "Nur durch die Note im letzten Zeugnis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK924AKR0Y85YBGEK45",
+          "slug": "wib10-bo-vorstellungsgespraech-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bereitest du dich inhaltlich und organisatorisch auf ein Vorstellungsgespräch vor?",
+          "concept": "Betrieb recherchieren, eigene Stärken und Antworten üben, Anfahrt mit Zeitpuffer planen, Kleidung und Mappe bereitlegen und eigene Fragen überlegen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=bo-vorstellungsgespraech",
+          "materiality": "material",
+          "sample_solution": "Ben recherchiert die Bäckerei, übt drei Antworten, plant 20 Minuten Puffer und nimmt Mappe und Notizblock mit; danach wertet er Stärke und Verbesserung aus."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK92NW8AK0GJ8AYM53P",
+      "atom_uri": "urn:zam:atom:01M93DKMK92NW8AK0GJ8AYM53P",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-region-unternehmen",
+      "title": "Unternehmen der Region in einer Zusammenschau",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-region-unternehmen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK99VPS4JS5NY6ABQH6",
+          "slug": "wib10-wi-region-unternehmen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört in eine Zusammenschau bedeutsamer Unternehmen der Region?",
+          "concept": "Branche, Rechtsform, Beschäftigte, Produkte und Ausbildungsangebote, dazu die Infrastruktur.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-region-unternehmen",
+          "materiality": "material",
+          "sample_solution": "Die Zusammenschau zeigt, wovon die Region lebt und wie abhängig sie von einzelnen Betrieben ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Branche, Rechtsform, Beschäftigte, Produkte und Ausbildungsangebote, dazu die Infrastruktur.",
+              "Nur die Namen der Geschäftsführungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9Z0EYDG81KE0ZWN83",
+          "slug": "wib10-wi-region-unternehmen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie groß ist der Anteil der Großunternehmen, wenn 2 Betriebe je 1.000 von 4.000 Beschäftigten stellen?",
+          "concept": "2.000 : 4.000 · 100 = 50 %; die Hälfte der Arbeitsplätze hängt an zwei Betrieben.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-region-unternehmen",
+          "materiality": "material",
+          "sample_solution": "2 · 1.000 + 10 · 100 + 200 · 5 = 4.000. Groß 2.000 : 4.000 · 100 = 50 %. Die Region ist von wenigen Betrieben abhängig."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9BFKRMHAKXZP3YSAX",
+      "atom_uri": "urn:zam:atom:01M93DKMK9BFKRMHAKXZP3YSAX",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-standortfaktoren",
+      "title": "Standortfaktoren vergleichen: hart und weich",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortfaktoren",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK92NW8AK0GJ8AYM53P",
+          "type": "soft",
+          "rationale": "Der Standortvergleich baut auf der Zusammenschau der Region auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9MHRJYK1WHMECG0NJ",
+          "slug": "wib10-wi-standortfaktoren-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist ein weicher Standortfaktor?",
+          "concept": "Freizeitwert, Image, Kultur und Wohnqualität – sie betreffen die Lebensqualität, nicht messbare Kosten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortfaktoren",
+          "materiality": "material",
+          "sample_solution": "Harte Faktoren sind Verkehr, Flächen, Fachkräfte und Abgaben; weiche entscheiden, ob Menschen gern bleiben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freizeitwert, Image, Kultur und Wohnqualität – sie betreffen die Lebensqualität, nicht messbare Kosten.",
+              "Die Grundstücks- und Mietkosten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9YKHEB3BA6PTDEBP8",
+          "slug": "wib10-wi-standortfaktoren-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum gewinnt je nach Gewichtung ein anderer Standort?",
+          "concept": "Der Nutzwert ist die Summe aus Punkte · Gewicht; gewichtet ein Betrieb die Flächenkosten höher, gewinnt das Land statt der Stadt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortfaktoren",
+          "materiality": "material",
+          "sample_solution": "A 4,2 gegen B 3,6 bei 40/30/20/10; mit Flächenkosten 50 % gewinnt B 4,6 gegen A 2,9. Die Gewichte müssen 100 % ergeben."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9S723P886YT4AZG1W",
+      "atom_uri": "urn:zam:atom:01M93DKMK9S723P886YT4AZG1W",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-strukturwandel",
+      "title": "Strukturwandel: warum sich die Wirtschaft einer Region wandelt",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-strukturwandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9BFKRMHAKXZP3YSAX",
+          "type": "soft",
+          "rationale": "Der Strukturwandel erklärt die Veränderung der Standortfaktoren."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9M81SP50NASQ725PT",
+          "slug": "wib10-wi-strukturwandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was sind Gründe für regionalen Strukturwandel?",
+          "concept": "Technischer Wandel (Automatisierung), Globalisierung (Verlagerung) und Tertiarisierung (Wachstum der Dienstleistungen).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-strukturwandel",
+          "materiality": "material",
+          "sample_solution": "Einfache Tätigkeiten werden weniger, Fachkraft- und Dienstleistungsberufe nehmen zu; Weiterbildung wird wichtiger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Technischer Wandel (Automatisierung), Globalisierung (Verlagerung) und Tertiarisierung (Wachstum der Dienstleistungen).",
+              "Nur zufällige Betriebsschließungen ohne Ursache."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9F31ZNGXMP8FNS02Y",
+          "slug": "wib10-wi-strukturwandel-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie ändert sich der Dienstleistungsanteil, wenn er von 40 % auf 70 % steigt?",
+          "concept": "Er steigt um 30 Prozentpunkte; der Industrieanteil fällt im Beispiel von 52 % auf 26 %, also um 26 Prozentpunkte.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-strukturwandel",
+          "materiality": "material",
+          "sample_solution": "Bei 10.000 Beschäftigten: früher 8/52/40 %, heute 4/26/70 %. Dienstleistung +30, Industrie −26 Prozentpunkte."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK92NZMZ5YZY84KW1F7",
+      "atom_uri": "urn:zam:atom:01M93DKMK92NZMZ5YZY84KW1F7",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-standortsicherung",
+      "title": "Standortsicherung: Maßnahmen recherchieren und bewerten",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortsicherung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9X2284K29K7CA73TH",
+          "slug": "wib10-wi-standortsicherung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine Maßnahme zur Standortsicherung?",
+          "concept": "Existenzgründungen fördern, Arbeitsplätze schaffen und sichern sowie harte und weiche Standortfaktoren verbessern.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortsicherung",
+          "materiality": "material",
+          "sample_solution": "Bund und Länder fördern die regionale Wirtschaftsstruktur gemeinsam (Art. 91a GG); bewerten heißt Kosten, Nutzen und Nachhaltigkeit prüfen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Existenzgründungen fördern, Arbeitsplätze schaffen und sichern sowie harte und weiche Standortfaktoren verbessern.",
+              "Betriebe schließen, um kurzfristig Kosten zu sparen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9BT61NW41A8VSN9EY",
+          "slug": "wib10-wi-standortsicherung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viele Arbeitsplätze schaffen 2 Mio € Förderung, wenn jede Gründung 50.000 € kostet und 3 Plätze schafft?",
+          "concept": "2.000.000 : 50.000 = 40 Gründungen; 40 · 3 = 120 Arbeitsplätze, das sind 5 % von 2.400 Arbeitslosen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-standortsicherung",
+          "materiality": "material",
+          "sample_solution": "40 Gründungen · 3 = 120 Plätze; 120 : 2.400 · 100 = 5 %. Die Maßnahme wirkt, löst das Problem aber nicht allein."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK99MJVKWC3XKEMDCY0",
+      "atom_uri": "urn:zam:atom:01M93DKMK99MJVKWC3XKEMDCY0",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-global-verflechtung",
+      "title": "Die Region im globalen Markt: Verflechtungen und Wirtschaftskreislauf",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-global-verflechtung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9EYRFFS5ZTB5E4365",
+          "slug": "wib10-wi-global-verflechtung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet eine Exportquote von 40 %?",
+          "concept": "40 % der Produktion werden ins Ausland verkauft; Exporte fließen als Einnahmen ins Inland.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-global-verflechtung",
+          "materiality": "material",
+          "sample_solution": "Exportquote = Exporte : Produktion · 100 = 20 : 50 · 100 = 40 %. Importe lassen Geld ins Ausland fließen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "40 % der Produktion werden ins Ausland verkauft; Exporte fließen als Einnahmen ins Inland.",
+              "40 % der Vorleistungen kommen aus dem Ausland."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9YKJ3EY4ZEST6VQQR",
+          "slug": "wib10-wi-global-verflechtung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie fließen Exporte und Importe im erweiterten Wirtschaftskreislauf?",
+          "concept": "Exporte bringen Geld ins Inland, Importe lassen Geld ins Ausland fließen; die Region ist mit dem globalen Markt verflochten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-global-verflechtung",
+          "materiality": "material",
+          "sample_solution": "20 Mio € Exporte ins Inland, 8 Mio € Importe ins Ausland. Chancen sind Absatzmärkte, Risiken Abhängigkeit und Zölle."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9X71KHZ6K28E3N5A2",
+      "atom_uri": "urn:zam:atom:01M93DKMK9X71KHZ6K28E3N5A2",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-innovation-wettbewerb",
+      "title": "Innovation als Voraussetzung für Wettbewerbsfähigkeit",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-innovation-wettbewerb",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK98AYDHDK6AF9JQ8YN",
+          "slug": "wib10-wi-innovation-wettbewerb-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist Innovation eine Voraussetzung für Wettbewerbsfähigkeit?",
+          "concept": "Wer bessere Produkte oder günstigere Verfahren bietet, behauptet sich am Markt; ohne Innovation verliert ein Betrieb Aufträge.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-innovation-wettbewerb",
+          "materiality": "material",
+          "sample_solution": "Produktinnovation schafft Neues am Markt, Prozessinnovation produziert günstiger; beide sichern die Wettbewerbsfähigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wer bessere Produkte oder günstigere Verfahren bietet, behauptet sich am Markt; ohne Innovation verliert ein Betrieb Aufträge.",
+              "Weil Innovation immer staatlich gefördert wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9HGZD65TF88AAN3DV",
+          "slug": "wib10-wi-innovation-wettbewerb-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nach wie vielen Jahren amortisiert sich eine Innovation über 60.000 € bei 20.000 € Netto-Mehrerlös?",
+          "concept": "60.000 : 20.000 = 3 Jahre; danach bringt die Innovation weiteren Gewinn.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-innovation-wettbewerb",
+          "materiality": "material",
+          "sample_solution": "Netto = 30.000 − 10.000 = 20.000 €; 60.000 : 20.000 = 3 Jahre Amortisation."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9GJSJMZ36HBN5FKBQ",
+      "atom_uri": "urn:zam:atom:01M93DKMK9GJSJMZ36HBN5FKBQ",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-rechtsformen-gmbh-ag",
+      "title": "Rechtsformen: GmbH und AG als Kapitalgesellschaften",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-rechtsformen-gmbh-ag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9KD87BAB1EDTKPCBF",
+          "slug": "wib10-wi-rechtsformen-gmbh-ag-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie hoch ist das Mindeststammkapital einer GmbH?",
+          "concept": "25.000 € (§ 5 GmbHG); die Summe der Geschäftsanteile muss das Stammkapital ergeben.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-rechtsformen-gmbh-ag",
+          "materiality": "material",
+          "sample_solution": "Die AG braucht mindestens 50.000 € Grundkapital (§ 7 AktG); beide haften beschränkt auf das Gesellschaftsvermögen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "25.000 € (§ 5 GmbHG); die Summe der Geschäftsanteile muss das Stammkapital ergeben.",
+              "50.000 €, wie bei einer AG."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9Y9VK24BS71842C9B",
+          "slug": "wib10-wi-rechtsformen-gmbh-ag-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie haften Personengesellschaften und Kapitalgesellschaften?",
+          "concept": "Personenunternehmen und Personengesellschaften (Einzelunternehmen, GbR, OHG) haften unbeschränkt persönlich; GmbH und AG beschränkt auf das Gesellschaftsvermögen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-rechtsformen-gmbh-ag",
+          "materiality": "material",
+          "sample_solution": "Beim KG haftet der Kommanditist nur bis zur Haftsumme. Die Rechtsform schützt das Privatvermögen, verlangt aber Mindestkapital."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK99266NVCX85Z5XFR8",
+      "atom_uri": "urn:zam:atom:01M93DKMK99266NVCX85Z5XFR8",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-boerse-aktie",
+      "title": "Börse und Aktie: Kapitalbeschaffung und Geldanlage",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-boerse-aktie",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9GJSJMZ36HBN5FKBQ",
+          "type": "soft",
+          "rationale": "Die Aktie setzt das Verständnis der Rechtsform AG voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9Z45MQRJQEB0FQNNG",
+          "slug": "wib10-wi-boerse-aktie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine Aktie?",
+          "concept": "Ein Anteil am Grundkapital einer AG; der Aktionär ist Miteigentümer, nicht Kreditgeber.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-boerse-aktie",
+          "materiality": "material",
+          "sample_solution": "Die AG beschafft über Aktien Eigenkapital (Primärmarkt); an der Börse handeln Anleger untereinander (Sekundärmarkt).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Anteil am Grundkapital einer AG; der Aktionär ist Miteigentümer, nicht Kreditgeber.",
+              "Ein Kredit, den ein Anleger einem Unternehmen gibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9HYTCY67RBYCZH4GV",
+          "slug": "wib10-wi-boerse-aktie-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hoch sind Kaufkosten und Dividendenrendite bei 40 Aktien zu 25 €, 10 € Gebühr und 1,20 € Dividende?",
+          "concept": "Kaufkosten 40 · 25 + 10 = 1.010 €; Dividende 48 €; Rendite 1,20 : 25 · 100 = 4,8 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-boerse-aktie",
+          "materiality": "material",
+          "sample_solution": "Kurswert 1.000 € + 10 € = 1.010 €. Dividende 40 · 1,20 = 48 €. Rendite 4,8 %. Langfristig beobachten statt täglich erschrecken."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9P0SQEC3HBH2R6210",
+      "atom_uri": "urn:zam:atom:01M93DKMK9P0SQEC3HBH2R6210",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-wi-aktien-chancen-risiken",
+      "title": "Aktien: Chancen und Risiken abwägen und begründet entscheiden",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-aktien-chancen-risiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK99266NVCX85Z5XFR8",
+          "type": "soft",
+          "rationale": "Die Abwägung baut auf dem Verständnis von Börse und Aktie auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9Y30ENN2B6BNQWE8E",
+          "slug": "wib10-wi-aktien-chancen-risiken-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum senkt ein Aktienfonds das Risiko gegenüber einer Einzelaktie?",
+          "concept": "Er streut über viele Unternehmen und Branchen; fällt eines, federn die anderen den Verlust ab.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-aktien-chancen-risiken",
+          "materiality": "material",
+          "sample_solution": "Fonds sind nicht staatlich garantiert und können fallen, aber weniger stark als eine Einzelaktie. Ein langer Horizont mindert das Risiko.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er streut über viele Unternehmen und Branchen; fällt eines, federn die anderen den Verlust ab.",
+              "Weil Fonds nie im Kurs fallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK96HBA7EHPPR74D294",
+          "slug": "wib10-wi-aktien-chancen-risiken-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie groß ist das schlechte Jahr eines Mixes aus 10 % Einzelaktie, 50 % Fonds und 40 % Tagesgeld?",
+          "concept": "0,1 · (−35) + 0,5 · (−20) + 0,4 · 2 = −12,7 % statt −35 % einer reinen Einzelaktie (Modellwerte).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=wi-aktien-chancen-risiken",
+          "materiality": "material",
+          "sample_solution": "Erwartet 4,6 %, schlechtes Jahr −12,7 %. Streuung und ein Notgroschen mindern das Risiko; die Entscheidung braucht einen langen Horizont."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK93PF4W6G3J0C4KBJM",
+      "atom_uri": "urn:zam:atom:01M93DKMK93PF4W6G3J0C4KBJM",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-re-buergerliches-oeffentliches-recht",
+      "title": "Bürgerliches Recht und öffentliches Recht",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-buergerliches-oeffentliches-recht",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb4",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Recht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9TQ5VT5JZTB2PZT9Q",
+          "slug": "wib10-re-buergerliches-oeffentliches-recht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran unterscheidest du bürgerliches und öffentliches Recht?",
+          "concept": "Bürgerliches Recht regelt Gleichgeordnete (BGB), öffentliches Recht das hoheitliche Verhältnis Staat–Bürger.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-buergerliches-oeffentliches-recht",
+          "materiality": "material",
+          "sample_solution": "Kauf und Miete sind bürgerlich; Bußgeld, Baugenehmigung und Strafrecht sind öffentlich. Der Bereich entscheidet über Regeln und Gericht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bürgerliches Recht regelt Gleichgeordnete (BGB), öffentliches Recht das hoheitliche Verhältnis Staat–Bürger.",
+              "Am Alter der beteiligten Personen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9W0GMD4DJBB2RTZWS",
+          "slug": "wib10-re-buergerliches-oeffentliches-recht-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welcher Fall gehört zum öffentlichen Recht: Kaufvertrag oder Bußgeldbescheid?",
+          "concept": "Der Bußgeldbescheid der Stadt ist öffentliches Recht (Verwaltungsrecht), weil die Stadt hoheitlich handelt; der Kaufvertrag ist bürgerliches Recht.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-buergerliches-oeffentliches-recht",
+          "materiality": "material",
+          "sample_solution": "Gleichgeordnet → bürgerliches Recht, Zivilgericht. Hoheitlich → öffentliches Recht: Bußgeld → Einspruch zum Amtsgericht (OWiG), Verwaltungsbescheid → Widerspruch/Verwaltungsgericht, Strafsache → Strafgericht."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK915KJBFGMTZQVQVPK",
+      "atom_uri": "urn:zam:atom:01M93DKMK915KJBFGMTZQVQVPK",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-re-handlungsfreiheit",
+      "title": "Allgemeine Handlungsfreiheit und ihre Grenzen",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-handlungsfreiheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK93PF4W6G3J0C4KBJM",
+          "type": "soft",
+          "rationale": "Die Handlungsfreiheit konkretisiert die Unterscheidung der Rechtsbereiche."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb4",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Recht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9R54PRTF9CQ8D4EZ6",
+          "slug": "wib10-re-handlungsfreiheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Schranken setzt Art. 2 Abs. 1 GG der Handlungsfreiheit?",
+          "concept": "Die Rechte anderer, die verfassungsmäßige Ordnung und das Sittengesetz.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-handlungsfreiheit",
+          "materiality": "material",
+          "sample_solution": "Du darfst dich frei entfalten, solange du nicht die Rechte anderer verletzt, gegen Gesetze oder das Sittengesetz verstößt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Rechte anderer, die verfassungsmäßige Ordnung und das Sittengesetz.",
+              "Alter, Geschlecht und Wohnort."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK9R3DFBW60BRP49FHK",
+          "slug": "wib10-re-handlungsfreiheit-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist nächtliche laute Musik eine Grenze der Handlungsfreiheit?",
+          "concept": "Sie verletzt die Rechte anderer (Nachtruhe); die Freiheit endet dort, wo die Freiheit anderer beginnt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-handlungsfreiheit",
+          "materiality": "material",
+          "sample_solution": "Berufswahl ist gedeckt; Lärm nachts, Diebstahl (Gesetz) und Wucher (Sittengesetz, § 138 BGB) sind begrenzt."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9DBETMDAX7NXRWBJ5",
+      "atom_uri": "urn:zam:atom:01M93DKMK9DBETMDAX7NXRWBJ5",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-re-gerichte-rechtsdurchsetzung",
+      "title": "Rechte durchsetzen: der Gang zu den Gerichten",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-gerichte-rechtsdurchsetzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK93PF4W6G3J0C4KBJM",
+          "type": "soft",
+          "rationale": "Der Rechtsweg setzt die Unterscheidung von bürgerlichem und öffentlichem Recht voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb4",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Recht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9ATD0B6TR5Q7EF90M",
+          "slug": "wib10-re-gerichte-rechtsdurchsetzung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer trägt nach § 91 ZPO die Kosten des Rechtsstreits?",
+          "concept": "Die unterliegende Partei, einschließlich der notwendigen Kosten der Gegenseite.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-gerichte-rechtsdurchsetzung",
+          "materiality": "material",
+          "sample_solution": "Der Staat stellt die Gerichte, damit Recht ohne Gewalt durchgesetzt wird; wer verliert, trägt Gerichtskosten und Anwaltskosten beider Seiten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die unterliegende Partei, einschließlich der notwendigen Kosten der Gegenseite.",
+              "Immer der Staat, weil er die Gerichte stellt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK91ZX58ESCWDMBV8XV",
+          "slug": "wib10-re-gerichte-rechtsdurchsetzung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hoch sind die Gerichtskosten einer Klage bei 2.000 € Streitwert (1,0-Gebühr 103 €)?",
+          "concept": "Klage 3,0 · 103 = 309 €; Mahnverfahren 0,5 · 103 = 51,50 € (mindestens 38 €).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-gerichte-rechtsdurchsetzung",
+          "materiality": "material",
+          "sample_solution": "GKG Anlage 2: 1,0-Gebühr 103 €. KV 1210 Klage 3,0 = 309 €; KV 1100 Mahnverfahren 0,5 = 51,50 €. Das Kostenrisiko vor der Klage bedenken."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9FWMSPJB7HHQ705VD",
+      "atom_uri": "urn:zam:atom:01M93DKMK9FWMSPJB7HHQ705VD",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-re-vertragsfreiheit",
+      "title": "Vertragsfreiheit: Verträge schließen und ihre Grenzen",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-vertragsfreiheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK915KJBFGMTZQVQVPK",
+          "type": "soft",
+          "rationale": "Die Vertragsfreiheit folgt aus der allgemeinen Handlungsfreiheit."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb4",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Recht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK96QF49JA620QGAPXT",
+          "slug": "wib10-re-vertragsfreiheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was folgt aus der allgemeinen Handlungsfreiheit für das bürgerliche Recht?",
+          "concept": "Die Vertragsfreiheit: Verträge frei schließen und gestalten, auf nahezu allen Gebieten des bürgerlichen Rechts.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-vertragsfreiheit",
+          "materiality": "material",
+          "sample_solution": "Ein Vertrag kommt durch Antrag und Annahme zustande; § 145 BGB bindet an den Antrag. Grenzen setzen § 134 und § 138 BGB.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Vertragsfreiheit: Verträge frei schließen und gestalten, auf nahezu allen Gebieten des bürgerlichen Rechts.",
+              "Der Staat schreibt jeden Vertragsinhalt vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK91N74FHS5S1EV81EV",
+          "slug": "wib10-re-vertragsfreiheit-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hoch ist die Vertragssumme für 3 Lampen à 12,50 € mit 10 % Rabatt und 4,90 € Versand?",
+          "concept": "3 · 12,50 = 37,50 €; − 3,75 € Rabatt + 4,90 € Versand = 38,65 €.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=re-vertragsfreiheit",
+          "materiality": "material",
+          "sample_solution": "Netto 37,50 €, Rabatt 3,75 €, Gesamt 38,65 €. Antrag und Annahme müssen übereinstimmen; Wucher ist nach § 138 BGB nichtig."
+        }
+      ]
+    },
+    {
+      "id": "01M93DKMK9PPEXNVSDSG24YKJM",
+      "atom_uri": "urn:zam:atom:01M93DKMK9PPEXNVSDSG24YKJM",
+      "namespace": "zam-academy-wirtschaft-mittelschule-10",
+      "slug": "wib10-te-innovation-wirtschaft",
+      "title": "Technische Innovation und wirtschaftliche Entwicklung",
+      "domain": "wib/technik",
+      "reduction": "formal",
+      "typical_age_min": 15.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=te-innovation-wirtschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M93DKMK9X71KHZ6K28E3N5A2",
+          "type": "soft",
+          "rationale": "Die technische Innovation vertieft die Innovation als Wettbewerbsfaktor."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-10",
+          "topic_code": "lb5",
+          "topic_title": "Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Technik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93DKMK9D54A5SS4KDMDK0XK",
+          "slug": "wib10-te-innovation-wirtschaft-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was entscheidet im Automatisierungsmodell, ob Betroffene die neuen Fachkraftstellen bekommen?",
+          "concept": "Ihre Weiterbildung und Qualifikation; ohne sie bleiben die Stellen unbesetzt oder werden von außen besetzt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=te-innovation-wirtschaft",
+          "materiality": "material",
+          "sample_solution": "20 einfache Stellen fallen weg, 12 neue entstehen; sind 12 weitergebildet, werden alle intern besetzt, 8 müssen sich neu orientieren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Weiterbildung und Qualifikation; ohne sie bleiben die Stellen unbesetzt oder werden von außen besetzt.",
+              "Die Dauer ihrer Betriebszugehörigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93DKMK96S4D61JXECKS7BZ9",
+          "slug": "wib10-te-innovation-wirtschaft-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie wirkt technische Innovation auf die Wirtschaft?",
+          "concept": "Sie steigert Produktivität und Wettbewerbsfähigkeit, senkt Stückkosten, ersetzt einfache Tätigkeiten und schafft neue Berufsfelder – national und international.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-10/#lesson=te-innovation-wirtschaft",
+          "materiality": "material",
+          "sample_solution": "Mehr Stück je Stunde senkt die Stückkosten. Gewinner sind Betriebe und Beschäftigte, die sich anpassen; Grenzen sind Zeit, Kosten, Können, Sicherheit und Umwelt."
+        }
+      ]
+    }
+  ]
+}

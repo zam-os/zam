@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -6,17 +6,15 @@ import {
   type Database,
   enrolBundledCell,
   findBundledCellsForScope,
-  getBundledCellEnrolment,
-  getBundledCellsWithStatus,
-  isBundledCellInstalled,
   listBundledCells,
   openDatabase,
 } from "../../src/kernel/index.js";
 
-// Mathematik 5, Geographie 5 and (from 0.65.0) Biologie / Natur und Technik 5
-// moved to their ZAM Academy cells; the superseded school cells are archived
-// in tests/fixtures/legacy/.
-const GYM5_CELL_IDS = ["de-by:gymnasium-5-englisch-starter-grammar-tenses"];
+// Mathematik 5, Geographie 5, (from 0.65.0) Biologie / Natur und Technik 5 and
+// (from 0.71.0) Englisch 5 moved to their ZAM Academy cells; the superseded
+// school cells are archived in tests/fixtures/legacy/. No Grade 5 school cell
+// is bundled any more.
+const RETIRED_GYM5_IDS = ["de-by:gymnasium-5-englisch-starter-grammar-tenses"];
 const ACADEMY_GYM5_IDS = [
   "zam-academy:biologie-gymnasium-5",
   "zam-academy:deutsch-gymnasium-5",
@@ -42,62 +40,42 @@ describe("Gymnasium Bayern 5 Curriculum Cells (Unterstufe / G9)", () => {
     rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it("lists all remaining Gymnasium 5 school cells and their Academy successor", () => {
+  it("bundles the Grade 5 Academy cells and no Grade 5 school cell", () => {
     const cells = listBundledCells();
-    expect(cells.length).toBeGreaterThanOrEqual(77);
-
-    for (const cellId of GYM5_CELL_IDS) {
-      const cell = cells.find((c) => c.id === cellId);
-      expect(
-        cell,
-        `Cell ${cellId} should be present in bundled cells`,
-      ).toBeDefined();
-      expect(cell?.gradeLabel).toContain("Gymnasium");
-      expect(cell?.atomCount).toBe(4);
-      expect(cell?.inScopeAtomIds.length).toBe(4);
-    }
     for (const cellId of ACADEMY_GYM5_IDS) {
       expect(
         cells.find((c) => c.id === cellId),
         `Academy cell ${cellId} should be present`,
       ).toBeDefined();
     }
+    for (const cellId of RETIRED_GYM5_IDS) {
+      expect(cells.some((c) => c.id === cellId)).toBe(false);
+      const file = `de-by-${cellId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+    expect(cells.some((c) => c.id.startsWith("de-by:gymnasium-5-"))).toBe(
+      false,
+    );
   });
 
-  it("finds all Grade 5 Gymnasium cells using findBundledCellsForScope", () => {
+  it("finds the Grade 5 Academy cells, and no retired school cell, by scope", () => {
     const gym5Cells = findBundledCellsForScope({
       provider: "lehrplanplus-bayern",
       schoolType: "gymnasium",
       grade: 5,
     });
-    expect(gym5Cells.length).toBeGreaterThanOrEqual(
-      GYM5_CELL_IDS.length + ACADEMY_GYM5_IDS.length,
-    );
-    for (const cellId of [...GYM5_CELL_IDS, ...ACADEMY_GYM5_IDS]) {
+    for (const cellId of ACADEMY_GYM5_IDS) {
       expect(
         gym5Cells.some((c) => c.id === cellId),
         `findBundledCellsForScope should include ${cellId}`,
       ).toBe(true);
     }
-  });
-
-  it("installs and enrols cleanly into Englisch 5 Starter Grammar and Tenses", async () => {
-    const userId = "01K4TESTUSERGYM50000000001";
-    const cellId = "de-by:gymnasium-5-englisch-starter-grammar-tenses";
-
-    expect(await isBundledCellInstalled(db, cellId)).toBe(false);
-
-    const res = await enrolBundledCell(db, userId, cellId);
-    expect(res.success).toBe(true);
-    expect(res.installed).toBe(true);
-    expect(res.cardsCreated).toBe(8); // 4 atoms * 2 practice items
-    expect(res.alreadyEnrolled).toBe(false);
-
-    expect(await isBundledCellInstalled(db, cellId)).toBe(true);
-    const enrolment = await getBundledCellEnrolment(db, userId, cellId);
-    expect(enrolment.installed).toBe(true);
-    expect(enrolment.enrolled).toBe(true);
-    expect(enrolment.cardCount).toBe(8);
+    for (const cellId of RETIRED_GYM5_IDS) {
+      expect(gym5Cells.some((c) => c.id === cellId)).toBe(false);
+    }
   });
 
   it("installs and enrols cleanly into Deutsch 5 Märchen, Fabeln und Erlebniserzählung", async () => {
@@ -114,28 +92,5 @@ describe("Gymnasium Bayern 5 Curriculum Cells (Unterstufe / G9)", () => {
       )
       .all()) as Array<{ id: string; title: string; slug: string }>;
     expect(dAtoms).toHaveLength(1);
-  });
-
-  it("supports simultaneous enrolment in all remaining Grade 5 Gymnasium school cells without conflict", async () => {
-    const userId = "01K4TESTUSERALLGYM50000001";
-
-    let totalCardsCreated = 0;
-    for (const cellId of GYM5_CELL_IDS) {
-      const res = await enrolBundledCell(db, userId, cellId);
-      expect(res.success).toBe(true);
-      expect(res.installed).toBe(true);
-      totalCardsCreated += res.cardsCreated;
-    }
-
-    expect(totalCardsCreated).toBe(8);
-
-    const statuses = await getBundledCellsWithStatus(db, userId);
-    const gym5Statuses = statuses.filter((s) => GYM5_CELL_IDS.includes(s.id));
-    expect(gym5Statuses.length).toBe(GYM5_CELL_IDS.length);
-    for (const status of gym5Statuses) {
-      expect(status.installed).toBe(true);
-      expect(status.enrolled).toBe(true);
-      expect(status.cardCount).toBe(8);
-    }
   });
 });

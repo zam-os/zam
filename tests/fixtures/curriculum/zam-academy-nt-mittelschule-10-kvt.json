@@ -1,0 +1,3138 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:nt-mittelschule-10",
+  "version": "2026.12.0",
+  "title": "Natur und Technik 10 Mittelschule (ZAM Academy)",
+  "publisher": "ZAM Academy",
+  "description": "Natur und Technik 10 (LehrplanPLUS Bayern) für die Mittlere-Reife-Klasse: Naturwissenschaftliches Arbeiten; digitale Technik; Gehirn, Hormone, Evolution, Zellkern und Gentechnik; Periodensystem und chemische Bindungen, Chemie des Kohlenstoffs; lineare und beschleunigte Bewegungen.",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/nt/mittlere-reife-klasse",
+      "label": "LehrplanPLUS Bayern · Natur und Technik M10",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M92NZ30X1NEW408MQYWZY3VQ",
+      "atom_uri": "urn:zam:atom:01M92NZ30X1NEW408MQYWZY3VQ",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "daten-auswerten",
+      "title": "Daten auswerten: Trends und Zusammenhänge",
+      "domain": "nt/nt10/arbeiten",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=daten-auswerten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage1",
+          "topic_title": "Naturwissenschaftlich arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliches Arbeiten",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ30YJWWWNVDQ7K7KMD8C",
+          "slug": "daten-auswerten-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was prüfst du, bevor du aus Messdaten einen Trend ableitest?",
+          "concept": "Ob es genug Messwerte gibt und der Vergleich fair ist.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=daten-auswerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob es genug Messwerte gibt und der Vergleich fair ist.",
+              "Ob das Diagramm bunt genug ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ30ZKSPGK184YYFSDPTX",
+          "slug": "daten-auswerten-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Größen steigen gemeinsam. Folgt daraus, dass die eine die andere verursacht?",
+          "concept": "Nein, gemeinsames Auftreten beweist keine Ursache.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=daten-auswerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, gemeinsames Auftreten beweist keine Ursache.",
+              "Ja, gemeinsames Steigen beweist immer eine Ursache."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ310YDEZF7Q0TWJ6DAZV",
+          "slug": "daten-auswerten-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Messreihe hat nur drei Werte, einer weicht stark ab. Was schließt du?",
+          "concept": "Die Aussagekraft ist gering; mehr Messwerte sind nötig.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=daten-auswerten",
+          "sample_solution": "Ich prüfe, ob der abweichende Wert ein Messfehler sein kann, und wiederhole die Messung. Mit nur drei Werten ist kein sicherer Trend erkennbar; erst eine größere Messreihe unter gleichen Bedingungen erlaubt eine Aussage."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ311GG13R25Z2MPPT0Y3",
+      "atom_uri": "urn:zam:atom:01M92NZ311GG13R25Z2MPPT0Y3",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "medien-pruefen",
+      "title": "Medien prüfen und fachlich diskutieren",
+      "domain": "nt/nt10/arbeiten",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=medien-pruefen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ30X1NEW408MQYWZY3VQ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage1",
+          "topic_title": "Naturwissenschaftlich arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliches Arbeiten",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31277QKCMBSXSGXMKQN",
+          "slug": "medien-pruefen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran prüfst du eine Behauptung in einem Video?",
+          "concept": "Quelle, Belege, Fachwissen und weitere seriöse Quellen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=medien-pruefen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Quelle, Belege, Fachwissen und weitere seriöse Quellen.",
+              "Daran, wie viele Likes das Video hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ313EFS4N9W3CJ7P36RS",
+          "slug": "medien-pruefen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet eine Sachaussage von einem Werturteil?",
+          "concept": "Eine Sachaussage ist richtig oder falsch, ein Werturteil wird begründet.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=medien-pruefen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Sachaussage ist richtig oder falsch, ein Werturteil wird begründet.",
+              "Ein Werturteil lässt sich immer messen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ314E22EGN7REMCXCPH9",
+          "slug": "medien-pruefen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Beitrag behauptet: „Wir nutzen nur 10 % unseres Gehirns.“ Wie gehst du vor?",
+          "concept": "Mit Fachwissen und seriösen Quellen prüfen: Die Aussage ist falsch.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=medien-pruefen",
+          "sample_solution": "Ich frage, wer das sagt und welche Belege genannt werden, und vergleiche mit dem Fachwissen: Messungen der Hirnaktivität zeigen, dass alle Bereiche des Gehirns genutzt werden. Die Behauptung ist fachlich falsch."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ315HFX5SM6NS54AHWCT",
+      "atom_uri": "urn:zam:atom:01M92NZ315HFX5SM6NS54AHWCT",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "bewerten-nachhaltig",
+      "title": "Bewerten: Werte, Gesellschaft, Nachhaltigkeit",
+      "domain": "nt/nt10/arbeiten",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewerten-nachhaltig",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ311GG13R25Z2MPPT0Y3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage1",
+          "topic_title": "Naturwissenschaftlich arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliches Arbeiten",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ316CWPV6QXBTJ0T4RVQ",
+          "slug": "bewerten-nachhaltig-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Dimensionen hat Nachhaltigkeit?",
+          "concept": "ökologisch, ökonomisch und sozial",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewerten-nachhaltig",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ökologisch, ökonomisch und sozial",
+              "schnell, billig und bequem"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ317NF0C8778NBZSJ4SS",
+          "slug": "bewerten-nachhaltig-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woraus setzt sich eine begründete Bewertung zusammen?",
+          "concept": "Aus Sachwissen und einem offengelegten Wertesystem.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewerten-nachhaltig",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Sachwissen und einem offengelegten Wertesystem.",
+              "Nur aus dem eigenen Bauchgefühl."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3182XJJTJ5SNK4DH7HF",
+          "slug": "bewerten-nachhaltig-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Personen bewerten dieselben Fakten unterschiedlich. Wie kann das sein?",
+          "concept": "Sie gewichten die Werte verschieden.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewerten-nachhaltig",
+          "sample_solution": "Beide können dieselben Fakten haben, aber ein anderes Wertesystem: Wer die Umwelt stark gewichtet, wählt eine andere Option als jemand, dem die Kosten wichtiger sind. Deshalb legt man in einer Bewertung die eigenen Werte offen."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ319H8Q5NAPCT8N6BVPN",
+      "atom_uri": "urn:zam:atom:01M92NZ319H8Q5NAPCT8N6BVPN",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "digitale-geraete",
+      "title": "Wie Geräte digital wurden",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=digitale-geraete",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31ASPX89E1MVXJF3044",
+          "slug": "digitale-geraete-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vorteil digitaler Daten gegenüber analogen gilt beim Kopieren?",
+          "concept": "Sie lassen sich verlustfrei kopieren.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=digitale-geraete",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie lassen sich verlustfrei kopieren.",
+              "Jede Kopie wird etwas schlechter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31B8P8MTMN3B6TQXX2Z",
+          "slug": "digitale-geraete-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum vereint ein Smartphone heute Telefon, Kamera und Musikspieler?",
+          "concept": "Alle Inhalte sind Bits und lassen sich in einem Gerät verarbeiten.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=digitale-geraete",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle Inhalte sind Bits und lassen sich in einem Gerät verarbeiten.",
+              "Weil analoge Technik kleiner ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31CXJ5QDW8KHMKKQM77",
+          "slug": "digitale-geraete-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe am Beispiel Musik einen Vorteil der Digitaltechnik.",
+          "concept": "Digitale Musik rauscht nicht und lässt sich verlustfrei kopieren und packen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=digitale-geraete",
+          "sample_solution": "Eine Schallplatte nutzt sich ab und rauscht, jede Kassettenkopie wird schlechter. Digitale Musik besteht aus Bits: Sie lässt sich ohne Verlust kopieren, komprimieren und auf einem Smartphone mit anderen Daten speichern."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ31DW5JBKP7G4ZZ34V94",
+      "atom_uri": "urn:zam:atom:01M92NZ31DW5JBKP7G4ZZ34V94",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "analog-digital",
+      "title": "Analoge und digitale Signale",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=analog-digital",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ319H8Q5NAPCT8N6BVPN",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31EJ382TZTDCQ36844T",
+          "slug": "analog-digital-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein analoges Signal?",
+          "concept": "Ein Signal, das sich stufenlos ändert.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=analog-digital",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Signal, das sich stufenlos ändert.",
+              "Ein Signal, das nur die Werte 0 und 1 kennt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31F5AK07G0KXWCM5GMF",
+          "slug": "analog-digital-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Stufen unterscheidet ein Wandler mit 3 Bit?",
+          "concept": "2³ = 8 Stufen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=analog-digital",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2³ = 8 Stufen",
+              "3 Stufen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31GZ2Y5HXXWZXBAYVGK",
+          "slug": "analog-digital-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne die Schritte der Analog-Digital-Wandlung.",
+          "concept": "Abtasten, auf Stufen runden, binär codieren.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=analog-digital",
+          "sample_solution": "Der Wandler misst das Signal in gleichen Zeitabständen (abtasten), rundet jeden Messwert auf eine der 2ⁿ Stufen und speichert die Stufe als Binärzahl. Mehr Messwerte und mehr Bit machen das Signal genauer, erzeugen aber mehr Daten."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ31H48CVKMX2A8QE32T1",
+      "atom_uri": "urn:zam:atom:01M92NZ31H48CVKMX2A8QE32T1",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "binaersystem",
+      "title": "Das Binärsystem",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=binaersystem",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ31DW5JBKP7G4ZZ34V94",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31J0JJ1RPKG3ZB5ZYCE",
+          "slug": "binaersystem-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Stellenwerte hat das Binärsystem?",
+          "concept": "1, 2, 4, 8, 16, …",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=binaersystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1, 2, 4, 8, 16, …",
+              "1, 10, 100, 1000, …"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31KKC53QQPPZWGBCQ6P",
+          "slug": "binaersystem-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Bit hat ein Byte?",
+          "concept": "8 Bit",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=binaersystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "8 Bit",
+              "10 Bit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31M8D50BD9GVYKDT137",
+          "slug": "binaersystem-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wandle die Dezimalzahl 13 in eine Binärzahl um.",
+          "concept": "1101",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=binaersystem",
+          "sample_solution": "13 = 8 + 4 + 1, also 1 · 8 + 1 · 4 + 0 · 2 + 1 · 1. Oder: 13 : 2 = 6 Rest 1, 6 : 2 = 3 Rest 0, 3 : 2 = 1 Rest 1, 1 : 2 = 0 Rest 1; die Reste von unten gelesen ergeben 1101."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ31N1RDTRFAPH25SW26D",
+      "atom_uri": "urn:zam:atom:01M92NZ31N1RDTRFAPH25SW26D",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "logische-schaltungen",
+      "title": "Transistoren und logische Schaltungen",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=logische-schaltungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ31H48CVKMX2A8QE32T1",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31P3MTGF53JY4W5PR2Q",
+          "slug": "logische-schaltungen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist der Ausgang einer UND-Schaltung 1?",
+          "concept": "Nur wenn alle Eingänge 1 sind.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=logische-schaltungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur wenn alle Eingänge 1 sind.",
+              "Wenn mindestens ein Eingang 1 ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31QV8Q13J08CSRW7DJ0",
+          "slug": "logische-schaltungen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was macht ein Transistor im Prozessor?",
+          "concept": "Er schaltet als elektronischer Schalter Strom ein oder aus.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=logische-schaltungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er schaltet als elektronischer Schalter Strom ein oder aus.",
+              "Er speichert Daten dauerhaft auf einer Scheibe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31R530TX35Z1N8NAHVN",
+          "slug": "logische-schaltungen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie viele Zeilen hat die Wahrheitstabelle einer Schaltung mit drei Eingängen, und warum?",
+          "concept": "2³ = 8 Zeilen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=logische-schaltungen",
+          "sample_solution": "Jeder Eingang kann 0 oder 1 sein. Bei drei Eingängen gibt es 2 · 2 · 2 = 8 Kombinationen, also 8 Zeilen in der Wahrheitstabelle."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ31SRSJ8ZE8C067DMY8G",
+      "atom_uri": "urn:zam:atom:01M92NZ31SRSJ8ZE8C067DMY8G",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "datenuebertragung",
+      "title": "Daten übertragen mit Funk und Licht",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenuebertragung",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ31N1RDTRFAPH25SW26D",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31TW3NCZM3PR776J8YH",
+          "slug": "datenuebertragung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Womit überträgt eine Glasfaser Daten?",
+          "concept": "mit Lichtimpulsen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenuebertragung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit Lichtimpulsen",
+              "mit Schallwellen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31VW9W4FK3KZADCY0DD",
+          "slug": "datenuebertragung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet man die Übertragungszeit?",
+          "concept": "Datenmenge in Bit : Datenrate",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenuebertragung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Datenmenge in Bit : Datenrate",
+              "Datenrate : Datenmenge"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31W4DHHSHRZTB5D8QE8",
+          "slug": "datenuebertragung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche WLAN und Glasfaser für einen großen Download.",
+          "concept": "Glasfaser ist schneller und kaum störanfällig.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenuebertragung",
+          "sample_solution": "Glasfaser überträgt mit Licht sehr hohe Datenraten und ist kaum störanfällig. WLAN ist bequem und drahtlos, aber Wände, Abstand und Nachbarnetze bremsen es; für große Dateien ist die Glasfaser im Vorteil."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ31XNJ7W93W3V05C1PS6",
+      "atom_uri": "urn:zam:atom:01M92NZ31XNJ7W93W3V05C1PS6",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "datenspeicher",
+      "title": "Optisch, magnetisch, elektronisch speichern",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenspeicher",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ31SRSJ8ZE8C067DMY8G",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ31YEG13QJEVG920P849",
+          "slug": "datenspeicher-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie werden Daten auf einer Festplatte gespeichert?",
+          "concept": "magnetisch, auf einer drehenden Scheibe",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenspeicher",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "magnetisch, auf einer drehenden Scheibe",
+              "optisch mit einem Laser"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ31ZPHVW2Y2GR850R4FX",
+          "slug": "datenspeicher-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie speichert ein USB-Stick Daten?",
+          "concept": "elektronisch als Ladungen in Transistoren",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenspeicher",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "elektronisch als Ladungen in Transistoren",
+              "magnetisch auf einer Scheibe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ320R96PFSZCD1A53E85",
+          "slug": "datenspeicher-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sollte man wichtige Fotos zusätzlich sichern?",
+          "concept": "Jedes Speichermedium kann ausfallen oder verloren gehen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=datenspeicher",
+          "sample_solution": "Festplatten, SSDs und Sticks können kaputtgehen, gestohlen werden oder verloren gehen. Eine zweite Kopie an einem anderen Ort, etwa auf einer externen Festplatte, schützt vor Datenverlust."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ3211N8C8FB924MWYYPR",
+      "atom_uri": "urn:zam:atom:01M92NZ3211N8C8FB924MWYYPR",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "chancen-risiken",
+      "title": "Chancen und Risiken der digitalen Technik",
+      "domain": "nt/nt10/digitaltechnik",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=chancen-risiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ31XNJ7W93W3V05C1PS6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage2",
+          "topic_title": "Lebensgrundlage digitale Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb2",
+          "topic_title": "Lebensgrundlage digitale Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ322F4DGERM7XV0JG3P2",
+          "slug": "chancen-risiken-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Nenne ein Risiko der digitalen Technik für den Datenschutz.",
+          "concept": "Apps sammeln persönliche Daten wie Standort und Kontakte.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=chancen-risiken",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Apps sammeln persönliche Daten wie Standort und Kontakte.",
+              "Digitale Geräte verbrauchen keinen Strom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ323THWD6C91B20B8J88",
+          "slug": "chancen-risiken-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie schützt du dich in einem offenen WLAN?",
+          "concept": "Keine sensiblen Daten wie Bankzugänge übertragen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=chancen-risiken",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine sensiblen Daten wie Bankzugänge übertragen.",
+              "Das Passwort laut vorlesen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ324E3QE1E0FZD4MVBTK",
+          "slug": "chancen-risiken-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine kostenlose Taschenlampen-App will Zugriff auf Kontakte und Standort. Wie entscheidest du?",
+          "concept": "Ablehnen: Die App braucht diese Daten nicht.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=chancen-risiken",
+          "sample_solution": "Eine Taschenlampe braucht weder Kontakte noch Standort. Die App sammelt vermutlich Daten, um sie zu verkaufen. Ich verweigere die Berechtigung oder nutze die eingebaute Taschenlampe."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ3254GPZG7T0FP8VCM55",
+      "atom_uri": "urn:zam:atom:01M92NZ3254GPZG7T0FP8VCM55",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "gehirn",
+      "title": "Das Gehirn: Zentrale des Nervensystems",
+      "domain": "nt/nt10/gehirn",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage3",
+          "topic_title": "Das Gehirn"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ326ADVW40GAB4ZNY8KK",
+          "slug": "gehirn-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Teil des Gehirns ist für das Gleichgewicht zuständig?",
+          "concept": "das Kleinhirn",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das Kleinhirn",
+              "das Nachhirn"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ327MDXVZEGRMN59V8WE",
+          "slug": "gehirn-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bilden Gehirn und Rückenmark zusammen?",
+          "concept": "das Zentralnervensystem",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das Zentralnervensystem",
+              "das vegetative Nervensystem"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ328MDENMHJD2EQ7GQQN",
+          "slug": "gehirn-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist eine Verletzung des Nachhirns lebensgefährlich?",
+          "concept": "Es steuert Atmung und Herzschlag.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn",
+          "sample_solution": "Das Nachhirn (verlängertes Mark) steuert lebenswichtige Vorgänge wie Atmung und Herzschlag. Fällt es aus, bleiben diese Funktionen stehen."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ329NEC925H11WV12K4B",
+      "atom_uri": "urn:zam:atom:01M92NZ329NEC925H11WV12K4B",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "nervenzelle",
+      "title": "Nervenzellen und Synapsen",
+      "domain": "nt/nt10/gehirn",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=nervenzelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ3254GPZG7T0FP8VCM55",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage3",
+          "topic_title": "Das Gehirn"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32AAD28V8JD2FM5DEAF",
+          "slug": "nervenzelle-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wird ein Signal an der Synapse übertragen?",
+          "concept": "chemisch durch Botenstoffe",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=nervenzelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "chemisch durch Botenstoffe",
+              "elektrisch durch einen Draht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32BK656M6F57QAVE2YH",
+          "slug": "nervenzelle-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Teil der Nervenzelle nimmt Signale auf?",
+          "concept": "die Dendriten",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=nervenzelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Dendriten",
+              "die Endknöpfchen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32C8SM0T87D0AY8V726",
+          "slug": "nervenzelle-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum können Gifte an Synapsen gefährlich sein?",
+          "concept": "Sie stören Ausschüttung, Bindung oder Abbau der Botenstoffe.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=nervenzelle",
+          "sample_solution": "An der Synapse werden Botenstoffe ausgeschüttet, an Rezeptoren gebunden und wieder abgebaut. Ein Gift kann die Rezeptoren blockieren oder den Abbau verhindern; dann kommt das Signal nicht an oder hört nicht auf, Muskeln erschlaffen oder verkrampfen."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ32DE32VPZ858KSJWQ26",
+      "atom_uri": "urn:zam:atom:01M92NZ32DE32VPZ858KSJWQ26",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "gehirn-erkrankungen",
+      "title": "Erkrankungen des Gehirns: Parkinson und Demenz",
+      "domain": "nt/nt10/gehirn",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn-erkrankungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ329NEC925H11WV12K4B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage3",
+          "topic_title": "Das Gehirn"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32EFJRPXDR4ARSNED9X",
+          "slug": "gehirn-erkrankungen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Ursache hat die Parkinson-Krankheit?",
+          "concept": "Dopamin bildende Nervenzellen im Mittelhirn sterben ab.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn-erkrankungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dopamin bildende Nervenzellen im Mittelhirn sterben ab.",
+              "Ein Virus befällt das Kleinhirn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32FNCNDJZF7E9V7ZD8T",
+          "slug": "gehirn-erkrankungen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bewirkt L‑Dopa bei Parkinson?",
+          "concept": "Es lindert die Symptome, heilt aber nicht.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn-erkrankungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es lindert die Symptome, heilt aber nicht.",
+              "Es heilt die Krankheit vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32G5EMAWRFY4CDG1HDF",
+          "slug": "gehirn-erkrankungen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was senkt das Risiko für Demenz?",
+          "concept": "Bewegung sowie geistige und soziale Aktivität",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gehirn-erkrankungen",
+          "sample_solution": "Regelmäßige Bewegung, geistige Herausforderungen und soziale Kontakte halten Nervenzellen aktiv und gut durchblutet. Dazu kommen gesunde Ernährung und der Verzicht auf Rauchen; sie senken das Risiko, heilen eine bestehende Demenz aber nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ32H0X6JQE9GVRS2HEPY",
+      "atom_uri": "urn:zam:atom:01M92NZ32H0X6JQE9GVRS2HEPY",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "hormone",
+      "title": "Hormone als Signalstoffe",
+      "domain": "nt/nt10/hormone",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=hormone",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage4",
+          "topic_title": "Steuerung durch Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32JEF67C6JVBWHB5ASC",
+          "slug": "hormone-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gelangen Hormone zu ihren Zielzellen?",
+          "concept": "mit dem Blut",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=hormone",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit dem Blut",
+              "über Nervenfasern"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32K3BYSVPHT2ZRPGHYV",
+          "slug": "hormone-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wirkt ein Hormon nur an bestimmten Zellen?",
+          "concept": "Nur sie haben den passenden Rezeptor (Schlüssel-Schloss-Prinzip).",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=hormone",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur sie haben den passenden Rezeptor (Schlüssel-Schloss-Prinzip).",
+              "Weil das Hormon nur in diese Zellen fließt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32M7QNAS6AH96WK2VE1",
+          "slug": "hormone-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche die Signalübertragung durch Hormone und durch Nerven.",
+          "concept": "Hormone wirken langsamer, aber länger und im ganzen Körper.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=hormone",
+          "sample_solution": "Nervensignale sind sehr schnell und gezielt, wirken aber kurz. Hormone werden ins Blut abgegeben, erreichen den ganzen Körper langsamer und wirken länger, aber nur an Zellen mit passendem Rezeptor."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ32NS85DXQ9YVJQD2VCM",
+      "atom_uri": "urn:zam:atom:01M92NZ32NS85DXQ9YVJQD2VCM",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "blutzucker-regelkreis",
+      "title": "Der Regelkreis des Blutzuckers",
+      "domain": "nt/nt10/hormone",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=blutzucker-regelkreis",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ32H0X6JQE9GVRS2HEPY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage4",
+          "topic_title": "Steuerung durch Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32P6FDY28FXJQT9GJZ6",
+          "slug": "blutzucker-regelkreis-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Hormon senkt den Blutzucker?",
+          "concept": "Insulin",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=blutzucker-regelkreis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Insulin",
+              "Glukagon"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32Q1NZK60EGXNDB49FP",
+          "slug": "blutzucker-regelkreis-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Drüse misst den Blutzucker und bildet Insulin?",
+          "concept": "die Bauchspeicheldrüse",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=blutzucker-regelkreis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Bauchspeicheldrüse",
+              "die Schilddrüse"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32RW6D6K0KSBGESWC1Q",
+          "slug": "blutzucker-regelkreis-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe den Regelkreis nach einer zuckerreichen Mahlzeit.",
+          "concept": "Insulin wird ausgeschüttet, der Blutzucker sinkt wieder.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=blutzucker-regelkreis",
+          "sample_solution": "Der Blutzucker steigt. Die Bauchspeicheldrüse misst das und schüttet Insulin aus. Zellen nehmen Glucose auf, die Leber speichert sie als Glykogen, und der Blutzucker sinkt zurück zum Sollwert."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ32SYTR07RNCG0VE59FD",
+      "atom_uri": "urn:zam:atom:01M92NZ32SYTR07RNCG0VE59FD",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "stress",
+      "title": "Stress: Nerven- und Hormonsystem",
+      "domain": "nt/nt10/hormone",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stress",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ32NS85DXQ9YVJQD2VCM",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage4",
+          "topic_title": "Steuerung durch Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32TD348JNZVZD3ZH6BR",
+          "slug": "stress-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Hormon schüttet der Körper in der Alarmphase von Stress aus?",
+          "concept": "Adrenalin",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stress",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Adrenalin",
+              "Insulin"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32VQEXHV06ZB6QK4GRE",
+          "slug": "stress-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was hilft gegen Dauerstress?",
+          "concept": "Bewegung, Ruhephasen und ausreichend Schlaf",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stress",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bewegung, Ruhephasen und ausreichend Schlaf",
+              "Mehr Bildschirmzeit am Abend"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32WPBY8YTD1TKMBD77G",
+          "slug": "stress-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum schadet Dauerstress der Gesundheit?",
+          "concept": "Cortisol bleibt hoch: Schlafstörungen, Herz-Kreislauf-Beschwerden.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stress",
+          "sample_solution": "Bei Dauerstress bleibt der Körper im Widerstand: Die Nebennierenrinde schüttet weiter Cortisol aus. Das stört den Schlaf, schwächt die Abwehr und belastet Herz und Kreislauf. Bewegung, Pausen und Schlaf bauen Stress ab."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ32X051V5M8RP3H7X9NR",
+      "atom_uri": "urn:zam:atom:01M92NZ32X051V5M8RP3H7X9NR",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "fossilien",
+      "title": "Fossilien und Erdzeitalter",
+      "domain": "nt/nt10/evolution",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=fossilien",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage5",
+          "topic_title": "Vererbung und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ32Y3703QDE3ERQ7PQ3Y",
+          "slug": "fossilien-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Eigenschaften hat ein Leitfossil?",
+          "concept": "kurze Zeit gelebt, weit verbreitet, häufig",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=fossilien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "kurze Zeit gelebt, weit verbreitet, häufig",
+              "lange Zeit gelebt, selten, nur an einem Ort"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ32ZH2ACJ541V0E68ZDS",
+          "slug": "fossilien-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welches Erdzeitalter gehören Ammoniten?",
+          "concept": "ins Erdmittelalter",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=fossilien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ins Erdmittelalter",
+              "in die Erdneuzeit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ330RM289Z9S72D42SHP",
+          "slug": "fossilien-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum gilt Archaeopteryx als Übergangsform?",
+          "concept": "Sie hat Merkmale von Reptilien und Vögeln.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=fossilien",
+          "sample_solution": "Archaeopteryx hatte Federn und Flügel wie ein Vogel, aber Zähne, Krallen an den Flügeln und eine lange Schwanzwirbelsäule wie ein Reptil. Das zeigt, dass Vögel und Reptilien verwandt sind."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ3311A01M2G437XXW4QW",
+      "atom_uri": "urn:zam:atom:01M92NZ3311A01M2G437XXW4QW",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "evolutionsfaktoren",
+      "title": "Mutation, Selektion, Isolation",
+      "domain": "nt/nt10/evolution",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=evolutionsfaktoren",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ32X051V5M8RP3H7X9NR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage5",
+          "topic_title": "Vererbung und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ3326R7R7ZJ1D8262QXT",
+          "slug": "evolutionsfaktoren-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Evolutionsfaktor erzeugt zufällig neue Merkmale?",
+          "concept": "die Mutation",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=evolutionsfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Mutation",
+              "die Selektion"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ333AXJC661076AFB7Y2",
+          "slug": "evolutionsfaktoren-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bewirkt Isolation in der Evolution?",
+          "concept": "Getrennte Populationen entwickeln sich unabhängig weiter.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=evolutionsfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Getrennte Populationen entwickeln sich unabhängig weiter.",
+              "Alle Lebewesen werden gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ334CRZFCDJJ1SWWZWXX",
+          "slug": "evolutionsfaktoren-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum wurden in Industriegebieten dunkle Birkenspanner häufiger?",
+          "concept": "Auf rußigen Stämmen wurden sie seltener gefressen (Selektion).",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=evolutionsfaktoren",
+          "sample_solution": "Die dunkle Form entstand durch Mutation. Auf den rußgeschwärzten Stämmen waren dunkle Falter schlechter zu sehen und wurden seltener von Vögeln gefressen. Sie hatten mehr Nachkommen, ihr Anteil stieg über die Generationen."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ3353QYTHN64HDX7HK0J",
+      "atom_uri": "urn:zam:atom:01M92NZ3353QYTHN64HDX7HK0J",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "stammesgeschichte-mensch",
+      "title": "Die Stammesgeschichte des Menschen",
+      "domain": "nt/nt10/evolution",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stammesgeschichte-mensch",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ3311A01M2G437XXW4QW",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage5",
+          "topic_title": "Vererbung und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ336M9WZR622ZNP6ETPY",
+          "slug": "stammesgeschichte-mensch-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welchen Vorteil brachte der aufrechte Gang?",
+          "concept": "Die Hände wurden frei für Werkzeuge und Tragen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stammesgeschichte-mensch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Hände wurden frei für Werkzeuge und Tragen.",
+              "Er machte das Gehirn kleiner."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ337X9AY7G2R26M3PCWW",
+          "slug": "stammesgeschichte-mensch-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo entstand Homo sapiens?",
+          "concept": "in Afrika",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stammesgeschichte-mensch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in Afrika",
+              "in Europa"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3387HG2BWQZRSCTTC7S",
+          "slug": "stammesgeschichte-mensch-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Stammt der Mensch vom Schimpansen ab?",
+          "concept": "Nein, beide haben gemeinsame Vorfahren.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=stammesgeschichte-mensch",
+          "sample_solution": "Nein. Mensch und Schimpanse sind heute lebende Arten, die sich vor mehreren Millionen Jahren aus gemeinsamen Vorfahren getrennt entwickelt haben. Der Stammbaum verzweigt sich, er ist keine Leiter."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ339KN4M5H5JXJV604CR",
+      "atom_uri": "urn:zam:atom:01M92NZ339KN4M5H5JXJV604CR",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "meiose",
+      "title": "Meiose: Bildung der Keimzellen",
+      "domain": "nt/nt10/zellkern",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=meiose",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage6",
+          "topic_title": "Zellkern im Blickpunkt der Forschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33ACCV3YRJVG78F51MR",
+          "slug": "meiose-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Chromosomen hat eine menschliche Keimzelle?",
+          "concept": "23",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=meiose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "23",
+              "46"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33BVF8AG1S4G22HAJ7R",
+          "slug": "meiose-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Zellen mit einfachem Chromosomensatz entstehen in der Meiose aus einer Zelle?",
+          "concept": "vier",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=meiose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "vier",
+              "zwei"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33CVMN0Z83QTP8FRKDP",
+          "slug": "meiose-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sind Geschwister nicht gleich, obwohl sie dieselben Eltern haben?",
+          "concept": "Die Chromosomenpaare werden in der Meiose zufällig verteilt.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=meiose",
+          "sample_solution": "In der 1. Reifeteilung werden die Partner der Chromosomenpaare zufällig auf die Keimzellen verteilt. Bei 23 Paaren gibt es 2²³, also etwa 8,4 Millionen Kombinationen je Elternteil; dazu kommt die zufällige Befruchtung."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ33DSQR24E5ZSERD34R3",
+      "atom_uri": "urn:zam:atom:01M92NZ33DSQR24E5ZSERD34R3",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "dna",
+      "title": "Die DNA: Aufbau und Verdopplung",
+      "domain": "nt/nt10/zellkern",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=dna",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ339KN4M5H5JXJV604CR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage6",
+          "topic_title": "Zellkern im Blickpunkt der Forschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33E9XBQ3ZX572EY9K0F",
+          "slug": "dna-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Basen paaren sich in der DNA?",
+          "concept": "A mit T, G mit C",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=dna",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "A mit T, G mit C",
+              "A mit G, T mit C"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33FAGH0BTEZW018MVE8",
+          "slug": "dna-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was entsteht bei der Verdopplung eines DNA-Moleküls?",
+          "concept": "zwei gleiche DNA-Moleküle",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=dna",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "zwei gleiche DNA-Moleküle",
+              "ein doppelt so langes DNA-Molekül"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33GCATN3J4MJBVFHWX8",
+          "slug": "dna-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ergänze den Gegenstrang zu ATGCCG und erkläre die Regel.",
+          "concept": "TACGGC",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=dna",
+          "sample_solution": "In der DNA paaren sich immer A und T sowie G und C. Zu A gehört T, zu T A, zu G C und zu C G. Aus ATGCCG wird daher der Gegenstrang TACGGC."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ33HA6Y3K5ZTAAB4DWNR",
+      "atom_uri": "urn:zam:atom:01M92NZ33HA6Y3K5ZTAAB4DWNR",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "proteinbiosynthese",
+      "title": "Vom Gen zum Merkmal: Proteinbiosynthese",
+      "domain": "nt/nt10/zellkern",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=proteinbiosynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ33DSQR24E5ZSERD34R3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage6",
+          "topic_title": "Zellkern im Blickpunkt der Forschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33JSTKF8NRW12RJF20N",
+          "slug": "proteinbiosynthese-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Basen der mRNA stehen für eine Aminosäure?",
+          "concept": "drei (ein Codon)",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "drei (ein Codon)",
+              "eine"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33KPK4ME0CY8HN932XP",
+          "slug": "proteinbiosynthese-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo findet die Translation statt?",
+          "concept": "an den Ribosomen im Zellplasma",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "an den Ribosomen im Zellplasma",
+              "im Zellkern"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33M6W0MFEWSE625Q6JA",
+          "slug": "proteinbiosynthese-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe den Weg vom Gen zum Merkmal.",
+          "concept": "Gen → mRNA → Protein → Merkmal",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=proteinbiosynthese",
+          "sample_solution": "Im Zellkern wird das Gen in mRNA umgeschrieben (Transkription). Die mRNA wandert zu den Ribosomen, wo je drei Basen eine Aminosäure festlegen (Translation). Das entstehende Protein bewirkt das Merkmal, etwa als Farbstoff oder Enzym."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ33N7TCYC82H1ZB0GFGD",
+      "atom_uri": "urn:zam:atom:01M92NZ33N7TCYC82H1ZB0GFGD",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "gentechnik",
+      "title": "Gentechnik: Klonen und Gen Pharming",
+      "domain": "nt/nt10/zellkern",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gentechnik",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ33HA6Y3K5ZTAAB4DWNR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage6",
+          "topic_title": "Zellkern im Blickpunkt der Forschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33P88PAG605Y52S4P6N",
+          "slug": "gentechnik-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woher stammt die Erbinformation eines geklonten Tieres?",
+          "concept": "von der Spenderin des Zellkerns",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gentechnik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "von der Spenderin des Zellkerns",
+              "von der Leihmutter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33QFE4WNKACGPCTEJN6",
+          "slug": "gentechnik-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist Gen Pharming?",
+          "concept": "Tiere bilden mithilfe eines eingebrachten Gens ein Medikament.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gentechnik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tiere bilden mithilfe eines eingebrachten Gens ein Medikament.",
+              "Pflanzen werden ohne Erde gezüchtet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33RBBTW8GC3Q2RZ1ZDV",
+          "slug": "gentechnik-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne eine Chance und ein Risiko des Gen Pharmings.",
+          "concept": "Chance: Medikamente; Risiko: Tierwohl und Fehlversuche.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gentechnik",
+          "sample_solution": "Chance: Tiere können menschliche Eiweiße wie Medikamente in ihrer Milch bilden, die sonst schwer herzustellen sind. Risiko: Viele Versuche misslingen, die Tiere können leiden, und es stellt sich die Frage, ob man Tiere so nutzen darf."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ33S8T3QAVV4ACVH92MK",
+      "atom_uri": "urn:zam:atom:01M92NZ33S8T3QAVV4ACVH92MK",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "humangenetik",
+      "title": "Angewandte Humangenetik: Embryonenschutzgesetz",
+      "domain": "nt/nt10/zellkern",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=humangenetik",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ33N7TCYC82H1ZB0GFGD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage6",
+          "topic_title": "Zellkern im Blickpunkt der Forschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb3",
+          "topic_title": "Mensch und Gesundheit",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33T4SHN8TB9NBSWRTBG",
+          "slug": "humangenetik-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet In-vitro-Fertilisation?",
+          "concept": "Befruchtung einer Eizelle im Labor",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=humangenetik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Befruchtung einer Eizelle im Labor",
+              "Befruchtung im Mutterleib ohne Hilfe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33VJ4NNDF7SHWJEE6M8",
+          "slug": "humangenetik-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verbietet das deutsche Embryonenschutzgesetz?",
+          "concept": "Eizellspende, Leihmutterschaft und Klonen von Menschen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=humangenetik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eizellspende, Leihmutterschaft und Klonen von Menschen",
+              "jede künstliche Befruchtung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33WYZAYFB9M48PEKGXN",
+          "slug": "humangenetik-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie gehst du vor, um einen eigenen Standpunkt zur Reproduktionsmedizin zu begründen?",
+          "concept": "Fakten und Werte trennen, Argumente abwägen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=humangenetik",
+          "sample_solution": "Ich kläre zuerst die Fakten: Erfolgsraten, Risiken, was das Gesetz erlaubt. Dann nenne ich die Werte, die betroffen sind, etwa Kinderwunsch und Schutz des Embryos, wäge Argumente ab und begründe meinen Standpunkt."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ33XM1SG9Q7KYDY8X94E",
+      "atom_uri": "urn:zam:atom:01M92NZ33XM1SG9Q7KYDY8X94E",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "periodensystem",
+      "title": "Das Periodensystem",
+      "domain": "nt/nt10/bindungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=periodensystem",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage7",
+          "topic_title": "Periodensystem und chemische Bindungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ33YABNFW0QH3VKBS62E",
+          "slug": "periodensystem-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gibt die Ordnungszahl eines Elements an?",
+          "concept": "die Zahl der Protonen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=periodensystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Zahl der Protonen",
+              "die Zahl der Neutronen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ33Z9K5HSEWDMDV34NMD",
+          "slug": "periodensystem-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was haben Elemente derselben Hauptgruppe gemeinsam?",
+          "concept": "gleich viele Außenelektronen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=periodensystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "gleich viele Außenelektronen",
+              "gleich viele Schalen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ340MG34ZW5NSSVEC9J9",
+          "slug": "periodensystem-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wo stehen die Nebengruppenelemente, und ab welchem Element beginnen sie?",
+          "concept": "In der Mitte ab der 4. Periode, beginnend mit Scandium.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=periodensystem",
+          "sample_solution": "Ab der 4. Periode wird eine innere Schale aufgefüllt. Diese Elemente, beginnend mit Scandium (Ordnungszahl 21), stehen als Nebengruppen in der Mitte des Periodensystems zwischen der II. und III. Hauptgruppe."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ3413SZX5H7P4B92W1J0",
+      "atom_uri": "urn:zam:atom:01M92NZ3413SZX5H7P4B92W1J0",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "ionenbindung",
+      "title": "Ionenbindung und Salze",
+      "domain": "nt/nt10/bindungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=ionenbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ33XM1SG9Q7KYDY8X94E",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage7",
+          "topic_title": "Periodensystem und chemische Bindungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ342RF5G2NHBEEAEQMM8",
+          "slug": "ionenbindung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was macht ein Metallatom bei der Ionenbindung?",
+          "concept": "Es gibt Außenelektronen ab und wird zum positiven Ion.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=ionenbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es gibt Außenelektronen ab und wird zum positiven Ion.",
+              "Es nimmt Elektronen auf und wird negativ."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3438THDVVFMH00KTVWY",
+          "slug": "ionenbindung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Verhältnisformel hat Magnesiumchlorid?",
+          "concept": "MgCl₂",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=ionenbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "MgCl₂",
+              "MgCl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3448GWVAHVWXT2JEDZG",
+          "slug": "ionenbindung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe mit der Edelgasregel die Formel von Natriumchlorid.",
+          "concept": "Na gibt 1 Elektron ab, Cl nimmt 1 auf: NaCl",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=ionenbindung",
+          "sample_solution": "Natrium hat ein Außenelektron und gibt es ab; das Na⁺-Ion hat dann die Elektronenanordnung von Neon. Chlor hat sieben Außenelektronen und nimmt eines auf; das Cl⁻-Ion hat die Anordnung von Argon. Die Ladungen gleichen sich 1 : 1 aus: NaCl."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34590QZPHQ52QQMBARS",
+      "atom_uri": "urn:zam:atom:01M92NZ34590QZPHQ52QQMBARS",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "metallbindung",
+      "title": "Metallbindung",
+      "domain": "nt/nt10/bindungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=metallbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ3413SZX5H7P4B92W1J0",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage7",
+          "topic_title": "Periodensystem und chemische Bindungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ3466556D5F9J5QQF2YX",
+          "slug": "metallbindung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was hält die Atomrümpfe in einem Metall zusammen?",
+          "concept": "das Elektronengas aus frei beweglichen Elektronen",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=metallbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das Elektronengas aus frei beweglichen Elektronen",
+              "gemeinsame Elektronenpaare zwischen zwei Atomen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ347PBMZ5749Y7EP7QS1",
+          "slug": "metallbindung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum leiten Metalle den elektrischen Strom?",
+          "concept": "Ihre Elektronen sind frei beweglich.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=metallbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Elektronen sind frei beweglich.",
+              "Ihre Ionen sitzen fest im Gitter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ348PVM7RNT06EZV8182",
+          "slug": "metallbindung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum verformt sich ein Metall beim Hammerschlag, ein Salzkristall zerspringt aber?",
+          "concept": "Im Metall hält das Elektronengas die Schichten weiter zusammen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=metallbindung",
+          "sample_solution": "Im Metall gleiten die Atomrümpfe aneinander vorbei, und das Elektronengas hält sie weiter zusammen. Im Salz rücken beim Verschieben gleich geladene Ionen nebeneinander und stoßen sich ab; der Kristall zerspringt."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ349EHQBKT0F1KENC2NT",
+      "atom_uri": "urn:zam:atom:01M92NZ349EHQBKT0F1KENC2NT",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "elektronenpaarbindung",
+      "title": "Elektronenpaarbindung und Elektronegativität",
+      "domain": "nt/nt10/bindungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=elektronenpaarbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ34590QZPHQ52QQMBARS",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M92NZ3413SZX5H7P4B92W1J0",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage7",
+          "topic_title": "Periodensystem und chemische Bindungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34ADPV81VA3YKD1PM11",
+          "slug": "elektronenpaarbindung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gibt die Elektronegativität an?",
+          "concept": "wie stark ein Atom das gemeinsame Elektronenpaar anzieht",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=elektronenpaarbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "wie stark ein Atom das gemeinsame Elektronenpaar anzieht",
+              "wie viele Elektronen ein Atom hat"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34BN01SVJTJ0N6W57ZX",
+          "slug": "elektronenpaarbindung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Bindung liegt bei ΔEN unter 0,5 vor?",
+          "concept": "eine unpolare Elektronenpaarbindung",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=elektronenpaarbindung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine unpolare Elektronenpaarbindung",
+              "eine Ionenbindung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34C6PJ1TDXZ9NJZNKRB",
+          "slug": "elektronenpaarbindung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist die Bindung zwischen H und O polar?",
+          "concept": "Sauerstoff zieht das Elektronenpaar stärker an (ΔEN 1,2).",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=elektronenpaarbindung",
+          "sample_solution": "Sauerstoff hat die Elektronegativität 3,4, Wasserstoff 2,2. Die Differenz 1,2 liegt zwischen 0,5 und 1,7: Das Elektronenpaar ist zum O-Atom verschoben, O wird teilweise negativ (δ−), H teilweise positiv (δ+)."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34DWPYZCAWK2W0MNRC2",
+      "atom_uri": "urn:zam:atom:01M92NZ34DWPYZCAWK2W0MNRC2",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "wasser",
+      "title": "Wasser: ein besonderer Stoff",
+      "domain": "nt/nt10/bindungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=wasser",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ349EHQBKT0F1KENC2NT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage7",
+          "topic_title": "Periodensystem und chemische Bindungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34EEQF0W80C8FEVWR3N",
+          "slug": "wasser-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist das Wassermolekül ein Dipol?",
+          "concept": "Es ist gewinkelt, und die O–H-Bindungen sind polar.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=wasser",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es ist gewinkelt, und die O–H-Bindungen sind polar.",
+              "Es ist gerade gebaut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34FST7RVWZEQ8282FG3",
+          "slug": "wasser-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum hat Wasser eine so hohe Siedetemperatur?",
+          "concept": "Wasserstoffbrücken halten die Moleküle zusammen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=wasser",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasserstoffbrücken halten die Moleküle zusammen.",
+              "Wassermoleküle sind besonders schwer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34GPJASDT171QQD7D1A",
+          "slug": "wasser-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein geladener Stab lenkt einen Wasserstrahl ab, einen Heptanstrahl nicht. Erkläre.",
+          "concept": "Wasser ist ein Dipol, Heptan ist unpolar.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=wasser",
+          "sample_solution": "Wassermoleküle sind Dipole: Sie drehen ihre entgegengesetzt geladene Seite zum Stab und werden angezogen, egal ob er positiv oder negativ geladen ist. Heptanmoleküle sind unpolar und werden nicht angezogen."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34H00BN7DTAQK3MKXGB",
+      "atom_uri": "urn:zam:atom:01M92NZ34H00BN7DTAQK3MKXGB",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "cracken-alkene",
+      "title": "Cracken und Alkene",
+      "domain": "nt/nt10/kohlenstoff",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=cracken-alkene",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage8",
+          "topic_title": "Chemie des Kohlenstoffs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34JF5E828HB8F4BFG69",
+          "slug": "cracken-alkene-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche allgemeine Summenformel haben Alkene?",
+          "concept": "CₙH₂ₙ",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=cracken-alkene",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CₙH₂ₙ",
+              "CₙH₂ₙ₊₂"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34KC1DRAKCBT92AF4B6",
+          "slug": "cracken-alkene-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie weist man ein Alken nach?",
+          "concept": "Es entfärbt Bromwasser.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=cracken-alkene",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es entfärbt Bromwasser.",
+              "Es trübt Kalkwasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34MT74B7P7KM8HEDKZA",
+          "slug": "cracken-alkene-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum entsteht beim Cracken eines Alkans neben einem kürzeren Alkan immer ein Alken?",
+          "concept": "Die H-Atome reichen nicht für zwei gesättigte Bruchstücke.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=cracken-alkene",
+          "sample_solution": "Ein Alkan CₙH₂ₙ₊₂ hat zu wenige Wasserstoffatome, um beim Spalten zwei Alkane zu bilden. Ein Bruchstück bildet deshalb eine C=C‑Doppelbindung, zum Beispiel C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34NDFRYFVW9FJQ5JSYS",
+      "atom_uri": "urn:zam:atom:01M92NZ34NDFRYFVW9FJQ5JSYS",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "molekuel-eigenschaften",
+      "title": "Molekülbau und Eigenschaften",
+      "domain": "nt/nt10/kohlenstoff",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=molekuel-eigenschaften",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ34H00BN7DTAQK3MKXGB",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M92NZ34DWPYZCAWK2W0MNRC2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage8",
+          "topic_title": "Chemie des Kohlenstoffs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34P3QVWW3AYW3Q46JEG",
+          "slug": "molekuel-eigenschaften-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ändert sich die Siedetemperatur der Alkane mit der Kettenlänge?",
+          "concept": "Sie steigt.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=molekuel-eigenschaften",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie steigt.",
+              "Sie sinkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34QM64GW4BSFHAZHYB1",
+          "slug": "molekuel-eigenschaften-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche funktionelle Gruppe haben Alkanole?",
+          "concept": "die Hydroxygruppe –OH",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=molekuel-eigenschaften",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Hydroxygruppe –OH",
+              "eine C=C‑Doppelbindung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34RGM4JB32A4WJ2V6X4",
+          "slug": "molekuel-eigenschaften-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum mischt sich Ethanol mit Wasser, Hexan aber nicht?",
+          "concept": "Die polare OH-Gruppe bildet Wasserstoffbrücken mit Wasser.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=molekuel-eigenschaften",
+          "sample_solution": "Ethanol hat eine polare OH-Gruppe, die mit Wassermolekülen Wasserstoffbrücken bildet. Hexan ist unpolar. Es gilt: Ähnliches löst sich in Ähnlichem, polar in polar, unpolar in unpolar."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34S8CNGF23Y8ARWA29G",
+      "atom_uri": "urn:zam:atom:01M92NZ34S8CNGF23Y8ARWA29G",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "kunststoffe-herstellen",
+      "title": "Kunststoffe herstellen",
+      "domain": "nt/nt10/kohlenstoff",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoffe-herstellen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ34NDFRYFVW9FJQ5JSYS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage8",
+          "topic_title": "Chemie des Kohlenstoffs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34TTQGPN1QTB67T3WPZ",
+          "slug": "kunststoffe-herstellen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Monomere eignen sich für eine Polymerisation?",
+          "concept": "Moleküle mit einer C=C‑Doppelbindung",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoffe-herstellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Moleküle mit einer C=C‑Doppelbindung",
+              "Moleküle ohne Doppelbindung wie Ethan"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34VN7SSB0S0X3A3T95N",
+          "slug": "kunststoffe-herstellen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was wird bei einer Polykondensation abgespalten?",
+          "concept": "ein kleines Molekül, meist Wasser",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoffe-herstellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein kleines Molekül, meist Wasser",
+              "nichts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34W4XGGBBMQN2BJ69QY",
+          "slug": "kunststoffe-herstellen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie viele Wassermoleküle werden frei, wenn sich 20 Bausteine durch Polykondensation zu einer Kette verbinden?",
+          "concept": "19",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoffe-herstellen",
+          "sample_solution": "Zwischen 20 Bausteinen gibt es 20 − 1 = 19 Verknüpfungen. An jeder Verknüpfung wird ein Wassermolekül abgespalten, also werden 19 Wassermoleküle frei."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ34XENG28N28DDXS0JGR",
+      "atom_uri": "urn:zam:atom:01M92NZ34XENG28N28DDXS0JGR",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "kunststoff-recycling",
+      "title": "Kunststoff-Recycling und Umwelt",
+      "domain": "nt/nt10/kohlenstoff",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoff-recycling",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ34S8CNGF23Y8ARWA29G",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M92NZ315HFX5SM6NS54AHWCT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage8",
+          "topic_title": "Chemie des Kohlenstoffs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ34YASRPACD7NK2RA198",
+          "slug": "kunststoff-recycling-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was passiert beim werkstofflichen Recycling?",
+          "concept": "Kunststoff wird eingeschmolzen und neu geformt.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoff-recycling",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kunststoff wird eingeschmolzen und neu geformt.",
+              "Kunststoff wird verbrannt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ34Z1T1XT3TEW763D410",
+          "slug": "kunststoff-recycling-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist Mikroplastik?",
+          "concept": "winzige Kunststoffteilchen, z. B. aus zerfallendem Plastikmüll",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoff-recycling",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "winzige Kunststoffteilchen, z. B. aus zerfallendem Plastikmüll",
+              "ein abbaubarer Naturstoff"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ350V2FQAB7D3VY6HCE5",
+          "slug": "kunststoff-recycling-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist Mehrweg meist nachhaltiger als Recycling?",
+          "concept": "Die Flasche wird viele Male wieder befüllt.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=kunststoff-recycling",
+          "sample_solution": "Beim Recycling muss der Kunststoff gesammelt, sortiert, eingeschmolzen und neu geformt werden; dabei geht Energie und Qualität verloren. Eine Mehrwegflasche wird nur gespült und viele Male wieder befüllt. Vermeiden und wiederverwenden kommt vor dem Verwerten."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ351WJRTAZY2FDWHMJ38",
+      "atom_uri": "urn:zam:atom:01M92NZ351WJRTAZY2FDWHMJ38",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "waschmittel",
+      "title": "Waschmittel und Tenside",
+      "domain": "nt/nt10/kohlenstoff",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=waschmittel",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ34XENG28N28DDXS0JGR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage8",
+          "topic_title": "Chemie des Kohlenstoffs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ352CQNCKBEVTNJ5C7NP",
+          "slug": "waschmittel-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ist ein Tensid-Teilchen gebaut?",
+          "concept": "hydrophiler Kopf und hydrophober Schwanz",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=waschmittel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "hydrophiler Kopf und hydrophober Schwanz",
+              "zwei hydrophile Enden"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ353R126XFESCN0RZPHH",
+          "slug": "waschmittel-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum müssen Tenside in der EU biologisch abbaubar sein?",
+          "concept": "Sie gelangen ins Abwasser und schädigen sonst Gewässer.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=waschmittel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie gelangen ins Abwasser und schädigen sonst Gewässer.",
+              "Damit die Wäsche besser riecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3541DA29AS11PYHM9W2",
+          "slug": "waschmittel-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, wie Spülmittel Fett vom Teller löst.",
+          "concept": "Tenside umhüllen Fetttröpfchen und bilden Mizellen.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=waschmittel",
+          "sample_solution": "Die hydrophoben Schwänze der Tenside dringen ins Fett, die hydrophilen Köpfe bleiben im Wasser. So umhüllen die Tenside kleine Fetttröpfchen und bilden Mizellen, die im Wasser verteilt bleiben und weggespült werden."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ355S9Z6B8S93VZ9FG6D",
+      "atom_uri": "urn:zam:atom:01M92NZ355S9Z6B8S93VZ9FG6D",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "gleichfoermige-bewegung",
+      "title": "Gleichförmige Bewegung",
+      "domain": "nt/nt10/bewegungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gleichfoermige-bewegung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage9",
+          "topic_title": "Lineare und beschleunigte Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ3560Z234ER8JPNPVPHP",
+          "slug": "gleichfoermige-bewegung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie sieht das Weg-Zeit-Diagramm einer gleichförmigen Bewegung aus?",
+          "concept": "eine Gerade durch den Ursprung",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gleichfoermige-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine Gerade durch den Ursprung",
+              "eine waagrechte Linie"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ357F4Z3ATCVANG6HHTA",
+          "slug": "gleichfoermige-bewegung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie rechnet man m/s in km/h um?",
+          "concept": "mal 3,6",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gleichfoermige-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mal 3,6",
+              "durch 3,6"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ3589DXJAFQKFX99G58Y",
+          "slug": "gleichfoermige-bewegung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Radfahrer legt 600 m in 2 min zurück. Berechne seine Geschwindigkeit.",
+          "concept": "5 m/s = 18 km/h",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=gleichfoermige-bewegung",
+          "sample_solution": "v = Δs : Δt = 600 m : 120 s = 5 m/s. Umgerechnet: 5 · 3,6 = 18 km/h."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ359AJ6T3SQQNGV7GY6Z",
+      "atom_uri": "urn:zam:atom:01M92NZ359AJ6T3SQQNGV7GY6Z",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "beschleunigte-bewegung",
+      "title": "Gleichmäßig beschleunigte Bewegung",
+      "domain": "nt/nt10/bewegungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=beschleunigte-bewegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ355S9Z6B8S93VZ9FG6D",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage9",
+          "topic_title": "Lineare und beschleunigte Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ35A5FE656EJ5FA2B7XM",
+          "slug": "beschleunigte-bewegung-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Formel gilt für den Weg bei gleichmäßiger Beschleunigung aus dem Stand?",
+          "concept": "s = ½ · a · t²",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=beschleunigte-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "s = ½ · a · t²",
+              "s = a · t"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35BX4YB1NCA6NECSE41",
+          "slug": "beschleunigte-bewegung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie sieht das v‑t‑Diagramm einer gleichmäßig beschleunigten Bewegung aus dem Stand aus?",
+          "concept": "eine Gerade durch den Ursprung",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=beschleunigte-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine Gerade durch den Ursprung",
+              "ein Parabelast"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35CZ7MVH1RRQA9KETBZ",
+          "slug": "beschleunigte-bewegung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Auto beschleunigt aus dem Stand 4 s lang mit 2 m/s². Berechne Geschwindigkeit und Weg.",
+          "concept": "v = 8 m/s, s = 16 m",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=beschleunigte-bewegung",
+          "sample_solution": "v = a · t = 2 m/s² · 4 s = 8 m/s. s = ½ · a · t² = ½ · 2 m/s² · (4 s)² = 16 m."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ35D5EWDSNHDCQXTFK28",
+      "atom_uri": "urn:zam:atom:01M92NZ35D5EWDSNHDCQXTFK28",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "bewegungen-messen",
+      "title": "Bewegungen messen und auswerten",
+      "domain": "nt/nt10/bewegungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewegungen-messen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ359AJ6T3SQQNGV7GY6Z",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage9",
+          "topic_title": "Lineare und beschleunigte Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ35E77653B7A0A3K76SM",
+          "slug": "bewegungen-messen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du in einer Messtabelle eine gleichförmige Bewegung?",
+          "concept": "In gleichen Zeiten werden gleiche Wege zurückgelegt.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewegungen-messen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In gleichen Zeiten werden gleiche Wege zurückgelegt.",
+              "Die Wegabschnitte werden immer größer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35FFMTD4ZN3DKYMYTTY",
+          "slug": "bewegungen-messen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie bestimmst du die Beschleunigung aus zwei Geschwindigkeiten?",
+          "concept": "a = Δv : Δt",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewegungen-messen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "a = Δv : Δt",
+              "a = Δs · Δt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35GW2KD7Y5988XXT7R9",
+          "slug": "bewegungen-messen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Wagen ist nach 1 s bei 0,5 m und nach 3 s bei 4,5 m. Bestimme die mittlere Geschwindigkeit.",
+          "concept": "2 m/s",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bewegungen-messen",
+          "sample_solution": "v = (s₂ − s₁) : (t₂ − t₁) = (4,5 m − 0,5 m) : (3 s − 1 s) = 4 m : 2 s = 2 m/s. Bei gleichmäßiger Beschleunigung gilt sie für die Mitte des Zeitraums, also für t = 2 s."
+        }
+      ]
+    },
+    {
+      "id": "01M92NZ35H31M0M2G3WWCNBYGP",
+      "atom_uri": "urn:zam:atom:01M92NZ35H31M0M2G3WWCNBYGP",
+      "namespace": "zam-academy-nt-mittelschule-10",
+      "slug": "bremsweg",
+      "title": "Bremsweg und Anhalteweg",
+      "domain": "nt/nt10/bewegungen",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bremsweg",
+      "prerequisites": [
+        {
+          "atom_id": "01M92NZ35D5EWDSNHDCQXTFK28",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "nt-mittelschule-10",
+          "topic_code": "stage9",
+          "topic_title": "Lineare und beschleunigte Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "nt",
+          "topic_code": "lb4",
+          "topic_title": "Materie, Stoffe und Technik",
+          "track": "M"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92NZ35J2CMFJJ8635BXGTMN",
+          "slug": "bremsweg-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woraus setzt sich der Anhalteweg zusammen?",
+          "concept": "Reaktionsweg + Bremsweg",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bremsweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reaktionsweg + Bremsweg",
+              "nur aus dem Bremsweg"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35KGQH10WJJYFT7QVNF",
+          "slug": "bremsweg-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ändert sich der Bremsweg bei doppelter Geschwindigkeit?",
+          "concept": "Er wird viermal so lang.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bremsweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er wird viermal so lang.",
+              "Er wird doppelt so lang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92NZ35MYJNYRGGKT58P1JYQ",
+          "slug": "bremsweg-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist Tempo 30 vor Schulen sinnvoll? Begründe mit dem Bremsweg.",
+          "concept": "Der Bremsweg wächst mit v², bei 30 km/h ist er viel kürzer.",
+          "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=bremsweg",
+          "sample_solution": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit, der Reaktionsweg linear. Bei 30 km/h ist der Anhalteweg viel kürzer als bei 50 km/h; ein Auto kommt vor einem Kind, das plötzlich auf die Straße läuft, eher zum Stehen."
+        }
+      ]
+    }
+  ]
+}

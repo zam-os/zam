@@ -36,22 +36,21 @@ const BAYERN_GYMNASIUM_SUBJECTS = new Set([
 ]);
 
 const ENROL_SMOKE_CELLS = [
-  "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
-  "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
-  "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
-  "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+  "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte",
+  "de-by:gymnasium-11-chemie-naturstoffe-kohlenhydrate-glukose-staerke",
+  "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
   "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
   "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
 ];
 
 describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality Audit", () => {
-  it("verifies global uniqueness and schema compliance across all 111 remaining Gymnasium Bayern cells (Grades 5-13)", () => {
+  it("verifies global uniqueness and schema compliance across all 47 remaining Gymnasium Bayern cells (Grades 5-13)", () => {
     const allCells = listBundledCells();
     const byGymCells = allCells.filter((c) =>
       c.tile_id.startsWith("de-by:gymnasium-"),
     );
 
-    expect(byGymCells.length).toBe(111);
+    expect(byGymCells.length).toBe(47);
 
     const allAtomIds = new Set<string>();
     const allItemIds = new Set<string>();
@@ -110,21 +109,23 @@ describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality 
       }
     }
 
-    expect(gradeCellCounts[5]).toBe(1);
-    expect(gradeCellCounts[6]).toBe(2);
-    expect(gradeCellCounts[7]).toBe(11);
-    expect(gradeCellCounts[8]).toBe(16);
-    expect(gradeCellCounts[9]).toBe(15);
-    expect(gradeCellCounts[10]).toBe(18);
-    expect(gradeCellCounts[11]).toBe(17);
+    // From 0.71.0 a school cell retires once a ZAM Academy course covers its
+    // grade and subject; Grades 5 and 10 have none left.
+    expect(gradeCellCounts[5]).toBeUndefined();
+    expect(gradeCellCounts[6]).toBe(1);
+    expect(gradeCellCounts[7]).toBe(1);
+    expect(gradeCellCounts[8]).toBe(3);
+    expect(gradeCellCounts[9]).toBe(1);
+    expect(gradeCellCounts[10]).toBeUndefined();
+    expect(gradeCellCounts[11]).toBe(10);
     expect(gradeCellCounts[12]).toBe(16);
     expect(gradeCellCounts[13]).toBe(15);
 
     expect(allAtomIds.size).toBe(
       byGymCells.reduce((acc, c) => acc + c.atoms.length, 0),
     );
-    expect(allAtomIds.size).toBe(232);
-    expect(allItemIds.size).toBe(460);
+    expect(allAtomIds.size).toBe(100);
+    expect(allItemIds.size).toBe(196);
   });
 
   it("finds Wirtschaft and NuT cells under official LehrplanPLUS subject slugs", () => {
@@ -166,7 +167,7 @@ describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality 
       rmSync(tempDir, { recursive: true, force: true });
     });
 
-    it("installs previously short-id STEM cells and a Wirtschaft cell", async () => {
+    it("installs remaining STEM, Geographie and Wirtschaft school cells", async () => {
       const userId = "01K4TESTUSERGYMINTEG000001";
       for (const cellId of ENROL_SMOKE_CELLS) {
         const cell = listBundledCells().find((c) => c.tile_id === cellId);

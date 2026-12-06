@@ -208,6 +208,13 @@ describe("bundled tiles carry clean card text (ADR 2026-10-14b)", () => {
     const BORN_SEGMENTED = new Set([
       "zam-academy-biologie-gymnasium-11-kvt.json 01M724F0PYEXCZD2CVYC6T98KB",
       "zam-academy-nt-mittelschule-6-kvt.json 01M7D7XM5RCCFT06YDPZCXEVBK",
+      "zam-academy-franzoesisch-gymnasium-10-kvt.json 01M919Q5BV4BJBCEA0PVGB64HV",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NW2333T63YS1P35D18A",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NWEQD5AEKM3E5A3AVAB",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NWHBNQN4Y5K793YJB89",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NX1QPZMM2AB2PJTH10R",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NX93ZXD59NH5998NCZQ",
+      "zam-academy-nt-mittelschule-8-kvt.json 01M8KS4NXN4XB64EYMTKPFA5GC",
     ]);
     const undeclared = ALL.filter(
       ({ file, item }) =>

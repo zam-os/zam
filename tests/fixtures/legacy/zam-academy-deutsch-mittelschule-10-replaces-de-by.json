@@ -1,0 +1,11 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-05",
+	"note": "The ZAM tree contains no legacy de-by cell for Mittelschule German in any grade, and no Academy cell for Deutsch 10 Mittelschule. The existing Mittelschule packages for grades 5 to 9 teach their own grades and keep their review histories. The cross-school cells on overlapping topics (Realschule 10, Gymnasium 10) belong to those packages. Thomas confirmed on 2026-12-05 that no legacy cell of a neighbouring grade belongs to this mapping, so the cell ships without replaces and without retired_items.",
+	"source_repository": "zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"source": "Thomas am 2026-12-05 im OpenCode-Chat zu Academy PR #282 mit den Worten „Kartenvorschlag angenommen, Du darfst als Admin mergen.“",
+	"sources": [],
+	"rows": []
+}
