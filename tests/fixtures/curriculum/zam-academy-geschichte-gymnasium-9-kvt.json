@@ -1,0 +1,2280 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-gymnasium-9",
+  "version": "2026.12.2",
+  "title": "Geschichte 9 Gymnasium (ZAM Academy)",
+  "description": "22 Lektionen zum kurzen 20. Jahrhundert mit Quellenwerkstätten und 66 ZAM-Lernkarten. Gymnasium Bayern, 9. Jahrgangsstufe.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-04T12:25:50Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-gymnasium-9/",
+      "label": "Geschichte 9 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/geschichte",
+      "label": "ISB · LehrplanPLUS Geschichte 9 Gymnasium",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://weimar.bundesarchiv.de/WEIMAR/DE/Content/Dokumente-zur-Zeitgeschichte/1918-11-12_aufruf-frauenwahlrecht.html",
+      "label": "Bundesarchiv · Aufruf an das deutsche Volk",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution/einfuehrung-frauenwahlrecht",
+      "label": "DHM · Einführung des Frauenwahlrechts",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/verfassung",
+      "label": "DHM · Reichsverfassung 1919",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://de.wikisource.org/wiki/Weimarer_Verfassung",
+      "label": "Reichsgesetzblatt · Weimarer Reichsverfassung (Wikisource)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik",
+      "label": "DHM · Innenpolitik in der Weimarer Republik",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/hitler",
+      "label": "DHM · Hitler-Putsch 1923",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/bestand/objekt/flugblatt-nsdap-deutsche-heraus-1923",
+      "label": "DHM · NS-Flugblatt nach dem gescheiterten Putsch",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/locarno",
+      "label": "DHM · Verträge von Locarno",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/alltagsleben",
+      "label": "DHM · Alltagsleben in der Weimarer Republik",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/nsdap",
+      "label": "DHM · Die NSDAP in der Weimarer Republik",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/national-socialist-german-workers-party-nsdap-election-poster-1932",
+      "label": "DHI Washington · NSDAP-Wahlplakat 1932 (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/ns-propaganda",
+      "label": "DHM · Die NS-Propaganda",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/ns-regime",
+      "label": "DHM · Das NS-Regime",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://de.wikisource.org/wiki/Gesetz_zur_Behebung_der_Not_von_Volk_und_Reich",
+      "label": "Reichsgesetzblatt · Ermächtigungsgesetz mit Wortlaut (Wikisource)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://encyclopedia.ushmm.org/content/en/article/indoctrinating-youth",
+      "label": "USHMM · Schule und Indoktrination mit Buchseite (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.kz-gedenkstaette-dachau.de/forschung-und-sammlung/digitales-gedenkbuch/",
+      "label": "KZ-Gedenkstätte Dachau · Digitales Gedenkbuch",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.kz-gedenkstaette-dachau.de/nachrichten/dokumentenuebergabe-im-nordrhein-westfaelischen-landtag/",
+      "label": "KZ-Gedenkstätte Dachau · Bericht über Häftlingsbriefe und Postzensur",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg",
+      "label": "DHM · Der Zweite Weltkrieg",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://encyclopedia.ushmm.org/content/de/article/invasion-of-the-soviet-union-june-1941",
+      "label": "USHMM · Der Überfall auf die Sowjetunion",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+      "label": "US National Archives · Japans Kapitulation (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://encyclopedia.ushmm.org/content/de/article/introduction-to-the-holocaust",
+      "label": "USHMM · Einführung in den Holocaust",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://encyclopedia.ushmm.org/content/de/article/kristallnacht",
+      "label": "USHMM · Novemberpogrome",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/nuernberger-gesetze-1935",
+      "label": "DHM · Nürnberger Gesetze 1935",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/widerstandsgruppe-weisse-rose/",
+      "label": "Bundesarchiv · Archivgut der Weißen Rose",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.weisse-rose-stiftung.de/widerstandsgruppe-weisse-rose/flugblaetter/vi-flugblatt-der-weissen-rose/",
+      "label": "Weiße Rose Stiftung · Sechstes Flugblatt im Wortlaut",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.gdw-berlin.de/vertiefung/themen/11-der-umsturzversuch-vom-20-juli-1944",
+      "label": "Gedenkstätte Deutscher Widerstand · Umsturzversuch vom 20. Juli 1944",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.archives.gov/founding-docs/declaration-transcript",
+      "label": "US National Archives · Unabhängigkeitserklärung im Wortlaut (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen",
+      "label": "Élysée · Erklärung der Menschen- und Bürgerrechte (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://en.chateauversailles.fr/discover/history/key-dates/summoning-estates-general-1789",
+      "label": "Schloss Versailles · Einberufung der Generalstände 1789 (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.bundestag.de/parlament/geschichte/parlamentarismus/kaiserreich",
+      "label": "Deutscher Bundestag · Parlamentarismus im Kaiserreich",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_1.html",
+      "label": "Bundesministerium der Justiz · Grundgesetz, Artikel 1",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.un.org/german/sites/default/files/2024-09/ar217a3.pdf",
+      "label": "Vereinte Nationen · Allgemeine Erklärung der Menschenrechte (PDF)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.echr.coe.int/documents/d/echr/convention_deu",
+      "label": "Europäischer Gerichtshof für Menschenrechte · Menschenrechtskonvention (PDF)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://hudoc.echr.coe.int/eng?i=001-233206",
+      "label": "Europäischer Gerichtshof für Menschenrechte · Urteil KlimaSeniorinnen (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://hudoc.exec.coe.int/?i=004-65565",
+      "label": "Europarat · Umsetzung des Urteils KlimaSeniorinnen (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/befreiung-und-besatzung/potsdamer-konferenz.html",
+      "label": "Haus der Geschichte · Potsdamer Konferenz",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/karte-besatzungszonen.html",
+      "label": "Haus der Geschichte · Karte Besatzungszonen 1945–1949",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre.html",
+      "label": "Haus der Geschichte · Nachkriegsjahre",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://portale.hdbg.de/neuanfaenge/",
+      "label": "Haus der Bayerischen Geschichte · Neuanfänge, Heimatvertriebene in Bayern",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung",
+      "label": "Haus der Geschichte · Flucht und Vertreibung",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.bayern.landtag.de/parlament/dokumente/rechtsgrundlagen/bayerische-verfassung/",
+      "label": "Bayerischer Landtag · Bayerische Verfassung",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung.html",
+      "label": "Haus der Geschichte · Doppelte Staatsgründung",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/kalter-krieg.html",
+      "label": "Haus der Geschichte · Kalter Krieg",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-westen/souveraenitaet.html",
+      "label": "Haus der Geschichte · Pariser Verträge und Souveränität",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm",
+      "label": "NATO · Nordatlantikvertrag (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "label": "US Office of the Historian · Kuba-Krise (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://history.state.gov/historicaldocuments/frus1961-63v06/d67",
+      "label": "US Office of the Historian · Kennedys Botschaft vom 27. Oktober (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102",
+      "label": "US Office of the Historian · Chruschtschows Botschaft vom 28. Oktober (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:MPs_outside_US_Embassy,_Saigon_morning_of_31_January_1968.jpg",
+      "label": "U.S. Army · Aufnahme aus Saigon (Wikimedia Commons)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://history.state.gov/milestones/1961-1968/tet",
+      "label": "US Office of the Historian · Tet-Offensive (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.ap.org/media-center/ap-in-the-news/2018/how-an-iconic-ap-photo-showed-toll-of-vietnam-war-to-america/",
+      "label": "Art Greenspon / AP · Pressefoto und Entstehung (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.presidency.ucsb.edu/documents/the-presidents-address-the-nation-announcing-steps-limit-the-war-vietnam-and-reporting-his",
+      "label": "The American Presidency Project · Johnsons Rede vom 31. März 1968 (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.osce.org/helsinki-final-act",
+      "label": "OSZE · Schlussakte von Helsinki (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/ausstellungen-1/aufbrueche-bilder-des-epochenwechsels-in-der-ddr-und-ostmitteleuropa-1989-1991",
+      "label": "Haus der Geschichte · Aufbrüche in Ostmitteleuropa",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution.html",
+      "label": "Haus der Geschichte · Friedliche Revolution",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/dokument-aufbruch-89.html",
+      "label": "Haus der Geschichte · Gründungsaufruf des Neuen Forums von 1989",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/zeitgeschichtliches-forum/ausstellungen/aufbruch-im-osten-fotografien-von-harald-schmitt",
+      "label": "Haus der Geschichte · Aufbruch im Osten, Bilder von Harald Schmitt",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+      "label": "The National Archives · Teilung Britisch-Indiens mit Punjab-Karte (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted",
+      "label": "UK Parliament · Indian Independence Act (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://unmogip.unmissions.org/en/unmogip-background",
+      "label": "UNMOGIP · Hintergrund zum Kaschmirkonflikt (Englisch)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://digitallibrary.un.org/record/4090681/files/UNMOGIP_3828_R25.pdf",
+      "label": "Vereinte Nationen · Karte der Kontrolllinie in Kaschmir (Englisch, PDF)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.bpb.de/system/files/dokument_pdf/BPB_IzpB_367_Nationalsozialismus_261008_gesamt_barr.pdf#page=24",
+      "label": "bpb · Reichstagswahlergebnisse nach dem Statistischen Jahrbuch (PDF, S. 24)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.annefrank.org/de/anne-frank/wer-ist-anne-frank/",
+      "label": "Anne Frank Haus · Wer ist Anne Frank?",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:US_Army_Germany_occupation_zones_1945.jpg",
+      "label": "U.S. Army · Quellenkarte der Besatzungszonen 1946 (Wikimedia Commons)",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Entnazifizierung",
+      "label": "Historisches Lexikon Bayerns · Entnazifizierung",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/dokument-entnazifizierungsbescheinigung.html",
+      "label": "Haus der Geschichte · Hessische Entnazifizierungsbescheinigung",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.gdw-berlin.de/fileadmin/bilder/publikationen/begleitmaterialien/Faksimiles_PDFs_deutsch/FS_10.1_DE_2.Aufl-RZ-web.pdf",
+      "label": "Gedenkstätte Deutscher Widerstand · Entwurf einer Regierungserklärung (PDF)",
+      "checked": "2026-12-03"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8YKYCB79Z1FVQWBH79KSKH2",
+      "atom_uri": "urn:zam:atom:01M8YKYCB79Z1FVQWBH79KSKH2",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-novemberrevolution",
+      "title": "Wer machte 1918 die Republik?",
+      "domain": "geschichte/weimar",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=novemberrevolution",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7TM645398KG4F947M",
+          "slug": "g9-novemberrevolution-wahlen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=novemberrevolution",
+          "question": "Wer erhielt 1918/19 erstmals reichsweit das aktive und passive Wahlrecht?",
+          "concept": "Frauen konnten die Nationalversammlung wählen und selbst gewählt werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Frauen konnten die Nationalversammlung wählen und selbst gewählt werden.",
+              "Nur weibliche Mitglieder der Arbeiter- und Soldatenräte durften wählen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB736HKAH88EZAB0NJC",
+          "slug": "g9-novemberrevolution-monarchie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=novemberrevolution",
+          "question": "Welcher politische Umbruch geschah in Deutschland im November 1918?",
+          "concept": "Die Monarchie im Reich endete und die Republik wurde ausgerufen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Monarchie im Reich endete und die Republik wurde ausgerufen.",
+              "Die Reichsverfassung von 1871 wurde unverändert bestätigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB70ZFFMB90G6GVQ13K",
+          "slug": "g9-novemberrevolution-raete",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=novemberrevolution",
+          "question": "Warum bedeutete die Novemberrevolution keinen einheitlichen Plan für die Republik?",
+          "concept": "Räteanhänger und Befürworter einer gewählten Nationalversammlung hatten unterschiedliche Ziele.",
+          "materiality": "material",
+          "sample_solution": "Arbeiter- und Soldatenräte trugen den Umbruch. Ein Teil der Linken wollte ihnen dauerhaft politische Macht geben, während andere auf eine vom ganzen Volk gewählte Nationalversammlung setzten."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7J6WPXXXA3TQG92ET",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7J6WPXXXA3TQG92ET",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-weimarer-verfassung",
+      "title": "Wie war die Macht in Weimar verteilt?",
+      "domain": "geschichte/weimar",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=weimarer-verfassung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB79Z1FVQWBH79KSKH2",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB74VPW9J7X4V8HDNZB",
+          "slug": "g9-weimarer-verfassung-artikel-48",
+          "replaces": ["01K8G9R0000000000000000J01"],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=weimarer-verfassung",
+          "question": "Welcher Artikel der Weimarer Reichsverfassung ermöglichte Notverordnungen und die vorübergehende Außerkraftsetzung bestimmter Grundrechte durch den Reichspräsidenten?",
+          "concept": "Artikel 48.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Artikel 48.",
+              "Artikel 54."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7C1FNVE8JFEAW93C1",
+          "slug": "g9-weimarer-verfassung-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=weimarer-verfassung",
+          "question": "Welches Kontrollrecht hatte der Reichstag gegen Maßnahmen nach Artikel 48?",
+          "concept": "Er konnte verlangen, dass die Maßnahmen aufgehoben wurden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er konnte verlangen, dass die Maßnahmen aufgehoben wurden.",
+              "Er konnte erst nach einer Neuwahl in die Maßnahmen eingreifen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7QDNPMR1HX9FHYVQK",
+          "slug": "g9-weimarer-verfassung-praesidialkabinette",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=weimarer-verfassung",
+          "question": "Warum verstärkten sich Notverordnung und Reichstagsauflösung ab 1930 als Mittel gegen parlamentarische Kontrolle?",
+          "concept": "Der Reichspräsident konnte die Kontrolle schwächen, indem er den Reichstag auflöste.",
+          "materiality": "material",
+          "sample_solution": "Der Reichstag konnte die Aufhebung einer Notmaßnahme fordern. Wurde er aufgelöst, konnte er bis zur Neuwahl keine neue Entscheidung fällen. Dadurch wurde Regieren ohne feste parlamentarische Mehrheit erleichtert."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7J3X2N6WR8RJMXHPW",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7J3X2N6WR8RJMXHPW",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-krisenjahr",
+      "title": "1923: Geldentwertung und Umsturzversuch",
+      "domain": "geschichte/weimar",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=krisenjahr",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7J6WPXXXA3TQG92ET",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7GKAT5BKMYXBMNSMD",
+          "slug": "g9-krisenjahr-ruhrbesetzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=krisenjahr",
+          "question": "Welche Staaten besetzten 1923 das Ruhrgebiet?",
+          "concept": "Frankreich und Belgien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Frankreich und Belgien.",
+              "Großbritannien und die USA."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB75FWS9AVKA1Z8EWCY",
+          "slug": "g9-krisenjahr-hitler-putsch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=krisenjahr",
+          "question": "Was war der Hitler-Putsch von 1923?",
+          "concept": "Ein in München gescheiterter Versuch, die bayerische Regierung und die Reichsregierung zu stürzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein in München gescheiterter Versuch, die bayerische Regierung und die Reichsregierung zu stürzen.",
+              "Ein Wahlsieg der NSDAP, der Hitler ins Kanzleramt brachte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB70CW1VHGYBFHNC0A3",
+          "slug": "g9-krisenjahr-hyperinflation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=krisenjahr",
+          "question": "Wie trug die Finanzierung des passiven Widerstands 1923 zur Hyperinflation bei?",
+          "concept": "Der Staat finanzierte Hilfen mit Geldschöpfung, während Teile der Wirtschaft stillstanden.",
+          "materiality": "material",
+          "sample_solution": "Die Reichsregierung zahlte während des Ruhrkampfs unter anderem Löhne und Hilfen. Geldschöpfung bei geringer Produktion und sinkenden Einnahmen verschärfte die bereits laufende Inflation."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7C8CSH3GNDQW7Y032",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7C8CSH3GNDQW7Y032",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-stabilisierung",
+      "title": "Wie stabil waren die Goldenen Zwanziger?",
+      "domain": "geschichte/weimar",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=stabilisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7J3X2N6WR8RJMXHPW",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7VADE34TZVKDAA4HF",
+          "slug": "g9-stabilisierung-dawes-plan",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=stabilisierung",
+          "question": "Wofür stand der Dawes-Plan in der Weimarer Republik?",
+          "concept": "Er ordnete die Reparationszahlungen neu. US-Kredite unterstützten die Stabilisierung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er ordnete die Reparationszahlungen neu. US-Kredite unterstützten die Stabilisierung.",
+              "Er beendete alle Reparationsforderungen sofort und unterband US-Kredite."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7EBKB7TJV1X7VBMX6",
+          "slug": "g9-stabilisierung-locarno",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=stabilisierung",
+          "question": "Welche außenpolitische Entwicklung stand für Annäherung in der Mitte der 1920er-Jahre?",
+          "concept": "Die Verträge von Locarno und Deutschlands Beitritt zum Völkerbund.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Verträge von Locarno und Deutschlands Beitritt zum Völkerbund.",
+              "Die Besetzung des Ruhrgebiets und der deutsche Austritt aus dem Völkerbund."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7PK0Z95DEQ2XSR4C3",
+          "slug": "g9-stabilisierung-abhaengigkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=stabilisierung",
+          "question": "Warum erhöhte dieselbe Kreditfinanzierung Aufschwung und Verwundbarkeit?",
+          "concept": "US-Kredite förderten Investitionen, konnten in der Krise aber abgezogen werden.",
+          "materiality": "material",
+          "sample_solution": "Kredite erweiterten den Spielraum für Wiederaufbau und Wachstum. Als die internationale Krise ausbrach, konnte ihr Abzug deutsche Unternehmen und Banken besonders hart treffen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7YR2ZR8A6JYMYD87F",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7YR2ZR8A6JYMYD87F",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-ende-weimar",
+      "title": "Warum scheiterte die Weimarer Demokratie?",
+      "domain": "geschichte/weimar",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ende-weimar",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7J6WPXXXA3TQG92ET",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M8YKYCB7C8CSH3GNDQW7Y032",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Weimarer Republik – die erste deutsche Demokratie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB77DC30GQS66398NN4",
+          "slug": "g9-ende-weimar-hitler-ernennung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ende-weimar",
+          "question": "Wer ernannte Hitler am 30. Januar 1933 zum Reichskanzler?",
+          "concept": "Reichspräsident Paul von Hindenburg.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reichspräsident Paul von Hindenburg.",
+              "Der Reichstag durch eine Direktwahl des Kanzlers."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7WCNBFK50DFAPN8YY",
+          "slug": "g9-ende-weimar-wahldaten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ende-weimar",
+          "question": "Wie änderte sich der Reichstagsstimmenanteil der NSDAP zwischen Juli und November 1932?",
+          "concept": "Er sank von 37,3 auf 33,1 Prozent.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er sank von 37,3 auf 33,1 Prozent.",
+              "Er stieg auf eine absolute Mehrheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB72TDWHJN6180XDSEE",
+          "slug": "g9-ende-weimar-scheitern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ende-weimar",
+          "question": "Wie wirkten Krise und politische Entscheidungen beim Ende Weimars zusammen?",
+          "concept": "Die Wirtschaftskrise stärkte antidemokratische Kräfte. Die Ernennung Hitlers war eine politische Entscheidung.",
+          "materiality": "material",
+          "sample_solution": "Massenarbeitslosigkeit und Polarisierung steigerten den Zulauf zur NSDAP, während Präsidialkabinette das Parlament schwächten. Hindenburg und konservative Eliten eröffneten Hitler durch die Kanzlerernennung den Zugang zur Regierung."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7E7Z597QBVTGWMKDC",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7E7Z597QBVTGWMKDC",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-diktaturaufbau",
+      "title": "Wie wurde aus der Regierung eine Diktatur?",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=diktaturaufbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7YR2ZR8A6JYMYD87F",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7GCZDXZ0TED5CSESS",
+          "slug": "g9-diktaturaufbau-ermaechtigungsgesetz",
+          "replaces": ["01K8G9R0000000000000000J03"],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=diktaturaufbau",
+          "question": "Welches am 24. März 1933 verkündete Gesetz erlaubte der Hitler-Regierung, ohne den Reichstag Gesetze zu erlassen?",
+          "concept": "Das Ermächtigungsgesetz, offiziell „Gesetz zur Behebung der Not von Volk und Reich“.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Ermächtigungsgesetz, offiziell „Gesetz zur Behebung der Not von Volk und Reich“.",
+              "Die Reichstagsbrandverordnung vom Februar 1933."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB79F1477KHMVFPZ78V",
+          "slug": "g9-diktaturaufbau-gleichschaltung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=diktaturaufbau",
+          "question": "Was bedeutet Gleichschaltung im nationalsozialistischen Deutschland?",
+          "concept": "Die erzwungene Unterordnung von Ländern, Einrichtungen und Organisationen unter die NS-Herrschaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die erzwungene Unterordnung von Ländern, Einrichtungen und Organisationen unter die NS-Herrschaft.",
+              "Das freiwillige Zusammenarbeiten unabhängiger Parteien und Gewerkschaften."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7J4F3Z8E4QB54T4ZX",
+          "slug": "g9-diktaturaufbau-kontrollverlust",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=diktaturaufbau",
+          "question": "Wie ergänzten sich Reichstagsbrandverordnung und Ermächtigungsgesetz?",
+          "concept": "Die Verordnung setzte Grundrechte aus. Das Gesetz entmachtete die parlamentarische Kontrolle über Reichsgesetze.",
+          "materiality": "material",
+          "sample_solution": "Die Notverordnung schuf Voraussetzungen für breite Verfolgung politischer Gegner. Das Ermächtigungsgesetz verlagerte die Gesetzgebung zur Regierung, die dadurch den Reichstag umgehen konnte."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7BBHAH33DHTHYNHW3",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7BBHAH33DHTHYNHW3",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-ns-propaganda",
+      "title": "Wie sollte NS-Propaganda Menschen beeinflussen?",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ns-propaganda",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7E7Z597QBVTGWMKDC",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB757D4HDE2PVCTMEAN",
+          "slug": "g9-ns-propaganda-volksgemeinschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ns-propaganda",
+          "question": "Was versprach der NS-Begriff „Volksgemeinschaft“?",
+          "concept": "Zugehörigkeit für ideologisch Ausgewählte und Ausschluss angeblich Fremder.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zugehörigkeit für ideologisch Ausgewählte und Ausschluss angeblich Fremder.",
+              "Gleichberechtigte Zugehörigkeit für alle Menschen im Reich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7GHXBKJ1T1GZF9YB4",
+          "slug": "g9-ns-propaganda-antisemitismus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ns-propaganda",
+          "question": "Was bezeichnet Antisemitismus?",
+          "concept": "Vorurteile, Feindseligkeit und Diskriminierung gegenüber Jüdinnen und Juden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vorurteile, Feindseligkeit und Diskriminierung gegenüber Jüdinnen und Juden.",
+              "Das Recht, die eigene Religion frei auszuüben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB79VMWCH2NWHYA2XZ6",
+          "slug": "g9-ns-propaganda-bildquelle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ns-propaganda",
+          "question": "Warum belegt ein NS-Propagandabild allein keine Zustimmung des Publikums?",
+          "concept": "Es zeigt die Gestaltung aus Sicht seiner Urheber. Die Rezeption braucht andere Quellen.",
+          "materiality": "material",
+          "sample_solution": "Das Bild belegt, welche Botschaft mit welchen Mitteln verbreitet werden sollte. Um Zustimmung, Gleichgültigkeit oder Ablehnung zu untersuchen, braucht man etwa Tagebücher oder andere Zeugnisse der Zuschauerinnen und Zuschauer."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB74DE9YH3HMSRQ1Q2Z",
+      "atom_uri": "urn:zam:atom:01M8YKYCB74DE9YH3HMSRQ1Q2Z",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-dachau",
+      "title": "Dachau: Was erzählen Briefe aus dem KZ?",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=dachau",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7E7Z597QBVTGWMKDC",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7RXVJM0RM34YWNCAM",
+          "slug": "g9-dachau-beginn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=dachau",
+          "question": "Welche Funktion hatte das KZ Dachau kurz nach seiner Eröffnung 1933?",
+          "concept": "Das NS-Regime internierte dort vor allem politische Gegner.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das NS-Regime internierte dort vor allem politische Gegner.",
+              "Es war zunächst ein freiwilliges Arbeitslager für Kriegsheimkehrer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7R2F5K5QXCVN1VZF9",
+          "slug": "g9-dachau-postzensur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=dachau",
+          "question": "Was belegt ein Zensurstempel auf einem Brief aus dem KZ Dachau unmittelbar?",
+          "concept": "Dass der Brief von einer Kontrollstelle bearbeitet wurde.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass der Brief von einer Kontrollstelle bearbeitet wurde.",
+              "Dass der Brief den gesamten Lageralltag vollständig schildert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7E93F8Q0Y2KY1TJYF",
+          "slug": "g9-dachau-briefe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=dachau",
+          "question": "Warum können Häftlingsbrief und Bericht nach der Befreiung dieselbe Zeit unterschiedlich schildern?",
+          "concept": "Sie entstanden unter verschiedenen Bedingungen, insbesondere hinsichtlich Überwachung und möglicher Folgen.",
+          "materiality": "material",
+          "sample_solution": "Die Lagerverwaltung konnte Briefe prüfen oder Teile unleserlich machen. Ein Bericht nach der Befreiung stand weniger unter diesem unmittelbaren Druck, konnte aber von zeitlichem Abstand und Erinnerungen geprägt sein."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7DBZEMW152DVWSPG4",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7DBZEMW152DVWSPG4",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-zweiter-weltkrieg",
+      "title": "Warum traf der Krieg die Zivilbevölkerung so stark?",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=zweiter-weltkrieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7E7Z597QBVTGWMKDC",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7WBDEF06RJ5YKPTTQ",
+          "slug": "g9-zweiter-weltkrieg-kriegsbeginn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=zweiter-weltkrieg",
+          "question": "Welches Ereignis markiert den Beginn des Zweiten Weltkriegs in Europa?",
+          "concept": "Der deutsche Überfall auf Polen am 1. September 1939.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der deutsche Überfall auf Polen am 1. September 1939.",
+              "Der deutsche Angriff auf die Sowjetunion im Juni 1941."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7PGXVTJ1826PZCKQ4",
+          "slug": "g9-zweiter-weltkrieg-kapitulation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=zweiter-weltkrieg",
+          "question": "Warum werden für die deutsche Kapitulation im Mai 1945 der 8. und der 9. Mai genannt?",
+          "concept": "Beim Inkrafttreten am späten 8. Mai mitteleuropäischer Zeit war es in Moskau bereits der 9. Mai.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Inkrafttreten am späten 8. Mai mitteleuropäischer Zeit war es in Moskau bereits der 9. Mai.",
+              "Der 8. Mai bezeichnet die deutsche und der 9. Mai die japanische Kapitulation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7PSBQFX27GHGD5VWE",
+          "slug": "g9-zweiter-weltkrieg-vernichtungskrieg",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=zweiter-weltkrieg",
+          "question": "Wodurch betraf der deutsche Vernichtungskrieg gegen die Sowjetunion unmittelbar die Zivilbevölkerung?",
+          "concept": "Die Besatzung verfolgte rassistische Ziele und verband Eroberung mit Hungerpolitik, Zwangsarbeit und Massenmord.",
+          "materiality": "material",
+          "sample_solution": "Die deutsche Führung setzte Gewalt gezielt gegen Zivilpersonen ein. Besatzungsmaßnahmen wie Verschleppung und bewusste Unterversorgung zerstörten zivile Lebensgrundlagen und ergänzten die unmittelbare Verfolgung und Ermordung."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB7SGSZJJTRDSXN2SN2",
+      "atom_uri": "urn:zam:atom:01M8YKYCB7SGSZJJTRDSXN2SN2",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-shoa",
+      "title": "Von der Entrechtung zum Völkermord",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=shoa",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7BBHAH33DHTHYNHW3",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M8YKYCB7DBZEMW152DVWSPG4",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7JY2SG725ERNV7P54",
+          "slug": "g9-shoa-novemberpogrome",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=shoa",
+          "question": "Was geschah am 9. und 10. November 1938?",
+          "concept": "Bei den Novemberpogromen griffen Nationalsozialisten und weitere Beteiligte jüdische Menschen und Einrichtungen an.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei den Novemberpogromen griffen Nationalsozialisten und weitere Beteiligte jüdische Menschen und Einrichtungen an.",
+              "Der Reichstag verkündete das Ermächtigungsgesetz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB76JJS20NQ7HMGAZDV",
+          "slug": "g9-shoa-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=shoa",
+          "question": "Was bezeichnet die Shoa beziehungsweise der Holocaust?",
+          "concept": "Die systematische Verfolgung und Ermordung von rund sechs Millionen europäischen Jüdinnen und Juden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die systematische Verfolgung und Ermordung von rund sechs Millionen europäischen Jüdinnen und Juden.",
+              "Ausschließlich die Zerstörungen durch alliierte Luftangriffe im Zweiten Weltkrieg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7RNRE2DHY8NYJ9CNM",
+          "slug": "g9-shoa-lager",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=shoa",
+          "question": "Wie unterschieden sich Konzentrationslager und Vernichtungslager in ihrer Hauptfunktion?",
+          "concept": "Konzentrationslager dienten Haft, Terror und Zwangsarbeit. Vernichtungslager dienten vorrangig dem systematischen Massenmord.",
+          "materiality": "material",
+          "sample_solution": "Auch in Konzentrationslagern starben und wurden viele Menschen ermordet. Der Unterschied liegt im vorrangigen Zweck. Der Auschwitz-Komplex vereinte verschiedene Lagerfunktionen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB76KGMRCGKSAFEJMVH",
+      "atom_uri": "urn:zam:atom:01M8YKYCB76KGMRCGKSAFEJMVH",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-widerstand",
+      "title": "Welche Spielräume hatte der Widerstand?",
+      "domain": "geschichte/nationalsozialismus",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=widerstand",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7BBHAH33DHTHYNHW3",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M8YKYCB7DBZEMW152DVWSPG4",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB7V8KS3S47MZ0Y57B1",
+          "slug": "g9-widerstand-weisse-rose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=widerstand",
+          "question": "Mit welchem Mittel wandte sich die Weiße Rose 1942/43 an die Öffentlichkeit?",
+          "concept": "Sie verfasste und verbreitete Flugblätter gegen das NS-Regime.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verfasste und verbreitete Flugblätter gegen das NS-Regime.",
+              "Sie leitete den militärischen Umsturzversuch im Juli 1944."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB7T0CST6KT7CR4PZF3",
+          "slug": "g9-widerstand-datum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=widerstand",
+          "question": "Wann fand der mit Stauffenberg verbundene Umsturzversuch statt?",
+          "concept": "Am 20. Juli 1944.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 20. Juli 1944.",
+              "Am 9. November 1938."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB85F3FNJ6R8EXCPY1X",
+          "slug": "g9-widerstand-formen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=widerstand",
+          "question": "Worin unterschieden sich das sechste Flugblatt der Weißen Rose und der Umsturzversuch vom 20. Juli in ihrer unmittelbaren Absicht?",
+          "concept": "Das Flugblatt sollte Widerspruch mobilisieren. Der Umsturzversuch zielte auf einen Machtwechsel.",
+          "materiality": "material",
+          "sample_solution": "Die Weiße Rose wandte sich mit dem sechsten Blatt an Studierende und forderte Widerspruch. Militärische und zivile Verschwörer versuchten am 20. Juli, Hitler zu töten und das Regime zu stürzen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8FG93ZVVVHDBN77AJ",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8FG93ZVVVHDBN77AJ",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-menschenrechte-1776-1789",
+      "title": "Von ständischen Vorrechten zu Menschenrechten",
+      "domain": "geschichte/menschenrechte",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=menschenrechte-1776-1789",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8PTN4J5E5W5GR394W",
+          "slug": "g9-menschenrechte-1776-1789-stand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=menschenrechte-1776-1789",
+          "question": "Wovon hingen Vorrechte in der Ständegesellschaft oft ab?",
+          "concept": "Von der Zugehörigkeit zu einem Stand, etwa zum erblichen Adel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Zugehörigkeit zu einem Stand, etwa zum erblichen Adel.",
+              "Ausschließlich von gleichen Rechten aller Personen unabhängig von ihrer Herkunft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8BF0J2MHZWTBR9ZQT",
+          "slug": "g9-menschenrechte-1776-1789-daten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=menschenrechte-1776-1789",
+          "question": "Welche beiden Erklärungen stammen aus den Jahren 1776 und 1789?",
+          "concept": "Die amerikanische Unabhängigkeitserklärung und die französische Menschen- und Bürgerrechtserklärung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die amerikanische Unabhängigkeitserklärung und die französische Menschen- und Bürgerrechtserklärung.",
+              "Die Weimarer Reichsverfassung und das Grundgesetz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB87JKENZTWMS2HF5Q6",
+          "slug": "g9-menschenrechte-1776-1789-gleichheitsanspruch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=menschenrechte-1776-1789",
+          "question": "Warum ist die Sprache der Gleichheit kein Beleg dafür, dass 1776 oder 1789 sofort alle Personen gleiche Rechte hatten?",
+          "concept": "Die Erklärungen formulieren einen Anspruch. Die Praxis schloss viele Menschen aus.",
+          "materiality": "material",
+          "sample_solution": "Die Erklärungstexte begründen allgemeine Rechte, doch Wahlregeln und gesellschaftliche Praxis begrenzten ihre Anwendung. So blieb Sklaverei in den USA bestehen und Frauen hatten in der Regel keine gleichberechtigte politische Mitsprache."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB82SQ1CBPRSAPMHBMF",
+      "atom_uri": "urn:zam:atom:01M8YKYCB82SQ1CBPRSAPMHBMF",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-grundrechte-deutschland",
+      "title": "Grundrechte in Deutschland seit 1871",
+      "domain": "geschichte/menschenrechte",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=grundrechte-deutschland",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7J6WPXXXA3TQG92ET",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M8YKYCB8FG93ZVVVHDBN77AJ",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M8YKYCB7SGSZJJTRDSXN2SN2",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8XCXQNC1ZD0ZRSJ2S",
+          "slug": "g9-grundrechte-deutschland-kaiserreich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=grundrechte-deutschland",
+          "question": "Enthielt die Reichsverfassung von 1871 einen eigenen Grundrechtskatalog?",
+          "concept": "Nein. Einzelne Rechte konnten in Landesverfassungen und Gesetzen geregelt sein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein. Einzelne Rechte konnten in Landesverfassungen und Gesetzen geregelt sein.",
+              "Ja. Sie enthielt den Grundrechtskatalog des heutigen Grundgesetzes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8E9V2AY94CJ3J7C1E",
+          "slug": "g9-grundrechte-deutschland-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=grundrechte-deutschland",
+          "question": "Welche Staatsgewalten binden die Grundrechte nach Art. 1 Abs. 3 des Grundgesetzes?",
+          "concept": "Gesetzgebung, vollziehende Gewalt und Rechtsprechung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesetzgebung, vollziehende Gewalt und Rechtsprechung.",
+              "Nur Gesetzgebung und Landesregierungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8JPZFEXM1WHN5QDBN",
+          "slug": "g9-grundrechte-deutschland-rechtsschutz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=grundrechte-deutschland",
+          "question": "Warum ergänzt unabhängige gerichtliche Kontrolle einen Grundrechtskatalog?",
+          "concept": "Sie hilft, Grundrechte gegenüber staatlichen Maßnahmen tatsächlich durchzusetzen.",
+          "materiality": "material",
+          "sample_solution": "Ein Text kann Rechte garantieren. Ein unabhängiges Gericht kann bei einem Streit prüfen, ob eine konkrete staatliche Maßnahme das beanspruchte Grundrecht verletzt."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8GGTCMY0VBAF44P0K",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8GGTCMY0VBAF44P0K",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-rechte-durchsetzen",
+      "title": "Wer setzt Menschenrechte durch?",
+      "domain": "geschichte/menschenrechte",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=rechte-durchsetzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB82SQ1CBPRSAPMHBMF",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Rechte des Menschen gestern und heute (Längsschnitt)",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8EAX8ZYF5YV1MDVRE",
+          "slug": "g9-rechte-durchsetzen-un-1948",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=rechte-durchsetzen",
+          "question": "Was verabschiedete die UN-Generalversammlung 1948 zur Geltung von Menschenrechten?",
+          "concept": "Die Allgemeine Erklärung der Menschenrechte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Allgemeine Erklärung der Menschenrechte.",
+              "Die Europäische Menschenrechtskonvention."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8DG56PXGZSFDJWKYK",
+          "slug": "g9-rechte-durchsetzen-emrk",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=rechte-durchsetzen",
+          "question": "Welches Gericht prüft Individualbeschwerden nach der Europäischen Menschenrechtskonvention?",
+          "concept": "Der Europäische Gerichtshof für Menschenrechte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Europäische Gerichtshof für Menschenrechte.",
+              "Der Gerichtshof der Europäischen Union."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8VSGYBKT1AFZDEF3R",
+          "slug": "g9-rechte-durchsetzen-urteil-umsetzen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=rechte-durchsetzen",
+          "question": "Worin unterscheiden sich Urteil und Umsetzung nach der EMRK?",
+          "concept": "Das Gericht stellt Verletzungen fest. Der Staat setzt das Urteil unter Aufsicht des Ministerkomitees um.",
+          "materiality": "material",
+          "sample_solution": "Der Gerichtshof prüft die Beschwerde und entscheidet über Konventionsverletzungen. Der betroffene Staat muss das endgültige Urteil umsetzen. Das Ministerkomitee des Europarats beaufsichtigt die Umsetzung."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB81433ZPQXMDN8G7H6",
+      "atom_uri": "urn:zam:atom:01M8YKYCB81433ZPQXMDN8G7H6",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-potsdam-besatzung",
+      "title": "Was regelten die Siegermächte 1945?",
+      "domain": "geschichte/nachkriegszeit",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=potsdam-besatzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB7DBZEMW152DVWSPG4",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB828P5FTBZMYTB8AD9",
+          "slug": "g9-potsdam-besatzung-teilnehmer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=potsdam-besatzung",
+          "question": "Welche drei Mächte verhandelten im Sommer 1945 auf der Potsdamer Konferenz?",
+          "concept": "Die USA, Großbritannien und die Sowjetunion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die USA, Großbritannien und die Sowjetunion.",
+              "Die USA, Frankreich und Italien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8XZYTZ8TKDDB66SJZ",
+          "slug": "g9-potsdam-besatzung-berlin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=potsdam-besatzung",
+          "question": "Welche Besonderheit hatte die Besatzung Berlins nach 1945?",
+          "concept": "Berlin lag in der sowjetischen Zone und wurde selbst in vier Sektoren unterteilt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Berlin lag in der sowjetischen Zone und wurde selbst in vier Sektoren unterteilt.",
+              "Berlin lag in der amerikanischen Zone und wurde ausschließlich von den USA verwaltet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8994PWPHVJNPST8KB",
+          "slug": "g9-potsdam-besatzung-zonen-staaten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=potsdam-besatzung",
+          "question": "Warum entspricht die Karte der vier Besatzungszonen von 1945 keiner Karte zweier deutscher Staaten?",
+          "concept": "Die Zonen zeigen alliierte Verwaltungsgebiete. Zwei deutsche Staaten entstanden 1949.",
+          "materiality": "material",
+          "sample_solution": "Die Besatzungsmächte übten 1945 die oberste Gewalt in unterschiedlichen Zonen aus. Erst die Entwicklung nach der Besatzung führte 1949 zu Bundesrepublik und DDR als deutschen Staaten."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8NJMK7BB9NHFD2E5J",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8NJMK7BB9NHFD2E5J",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-bayern-neuanfang",
+      "title": "Wie begann der Alltag in Bayern neu?",
+      "domain": "geschichte/nachkriegszeit",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=bayern-neuanfang",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB81433ZPQXMDN8G7H6",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8T8V9BM41S4R2ZJ48",
+          "slug": "g9-bayern-neuanfang-bayerische-verfassung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=bayern-neuanfang",
+          "question": "In welchem Jahr nahmen die Wahlberechtigten die Verfassung des Freistaats Bayern im Volksentscheid an?",
+          "concept": "1946.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1946.",
+              "1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8ZTG93HREWHK2KCXG",
+          "slug": "g9-bayern-neuanfang-vertreibung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=bayern-neuanfang",
+          "question": "Was unterscheidet Vertreibung von Flucht im unmittelbaren Verlauf?",
+          "concept": "Vertreibung erzwingt das Verlassen eines Gebietes. Flucht erfolgt aus einer als bedrohlich erfahrenen Lage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vertreibung erzwingt das Verlassen eines Gebietes. Flucht erfolgt aus einer als bedrohlich erfahrenen Lage.",
+              "Vertreibung setzt eine freiwillig vereinbarte Abreise voraus. Flucht beginnt ausschließlich nach einem förmlichen Befehl."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB88T784E62D7M1Y51B",
+          "slug": "g9-bayern-neuanfang-wohnungsnot",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=bayern-neuanfang",
+          "question": "Warum konnte sich die Wohnungsnot in Bayern nach Kriegsende verschärfen?",
+          "concept": "Kriegsschäden verringerten den Wohnraum, während der Zuzug den Bedarf erhöhte.",
+          "materiality": "material",
+          "sample_solution": "Kriegszerstörungen und Versorgungsprobleme machten viele Wohnungen unbenutzbar. Gleichzeitig benötigten Flüchtlinge und Vertriebene Unterkunft. Geringes Angebot und steigender Bedarf verstärkten einander."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8HEQB921GXQQMG7HP",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8HEQB921GXQQMG7HP",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-staatsgruendungen",
+      "title": "Warum entstanden 1949 zwei deutsche Staaten?",
+      "domain": "geschichte/nachkriegszeit",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=staatsgruendungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB81433ZPQXMDN8G7H6",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Deutschland und die Siegermächte 1945–1949",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB80PE0AVQ6N4BFE167",
+          "slug": "g9-staatsgruendungen-grundgesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=staatsgruendungen",
+          "question": "Wann wurde das Grundgesetz der Bundesrepublik Deutschland verkündet?",
+          "concept": "Am 23. Mai 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 23. Mai 1949.",
+              "Am 7. Oktober 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8WK0JR9SXHKEF8KEH",
+          "slug": "g9-staatsgruendungen-ddr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=staatsgruendungen",
+          "question": "Wann wurde die DDR gegründet?",
+          "concept": "Am 7. Oktober 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 7. Oktober 1949.",
+              "Am 23. Mai 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB80CB6RGN0YGR1HZ6Q",
+          "slug": "g9-staatsgruendungen-blockade",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=staatsgruendungen",
+          "question": "Warum verschärften Währungsreform und Berlin-Blockade die politische Teilung?",
+          "concept": "Getrennte Währungen und der Streit um Berlin verstärkten die getrennte Entwicklung der Besatzungszonen.",
+          "materiality": "material",
+          "sample_solution": "Als Währungsentscheidungen der Besatzungsmächte aufeinandertrafen, sperrte die Sowjetunion die Zugänge nach West-Berlin. Die Westmächte versorgten die Stadt per Luftbrücke. Der Konflikt offenbarte das Scheitern vieler gemeinsamer Entscheidungen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8N485M56PVJ4A00AR",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8N485M56PVJ4A00AR",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-blockbildung",
+      "title": "Was bedeutete Blockbildung für Menschen?",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=blockbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB8HEQB921GXQQMG7HP",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB83Q3PZSNCMTN6KJFH",
+          "slug": "g9-blockbildung-nato",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=blockbildung",
+          "question": "Welchem Militärbündnis trat die Bundesrepublik unter Konrad Adenauer 1955 bei?",
+          "concept": "Der NATO.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der NATO.",
+              "Dem Warschauer Pakt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8VV707MG047GGFWGQ",
+          "slug": "g9-blockbildung-warschauer-pakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=blockbildung",
+          "question": "Welchem Militärbündnis gehörte die DDR ab 1955 an?",
+          "concept": "Dem Warschauer Pakt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dem Warschauer Pakt.",
+              "Der NATO."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB852CR5MQ7BDV33EN5",
+          "slug": "g9-blockbildung-deutsche-frage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=blockbildung",
+          "question": "Warum erschwerte die Blockbildung eine Lösung der Deutschen Frage?",
+          "concept": "Eine Veränderung des geteilten Deutschlands hätte auch das Kräfteverhältnis der Blöcke berührt.",
+          "materiality": "material",
+          "sample_solution": "Die Bundesrepublik gehörte zur NATO, die DDR zum Warschauer Pakt. Eine Einigung über die staatliche Zukunft Deutschlands betraf deshalb auch die Sicherheits- und Bündnisinteressen von USA, Sowjetunion und ihren Verbündeten."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB87TTYD0V15P84QFFH",
+      "atom_uri": "urn:zam:atom:01M8YKYCB87TTYD0V15P84QFFH",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-kuba-krise",
+      "title": "Wie gelang ein Ausweg aus der Kuba-Krise?",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=kuba-krise",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB8N485M56PVJ4A00AR",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8ZYSH75QRWJ0KZWVY",
+          "slug": "g9-kuba-krise-jahr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=kuba-krise",
+          "question": "In welchem Jahr erreichte die Kuba-Krise mit der Konfrontation um sowjetische Raketen ihren Höhepunkt?",
+          "concept": "1962.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1962.",
+              "1968."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8WRPMM0PJ4SK077ZK",
+          "slug": "g9-kuba-krise-sowjetischer-abzug",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=kuba-krise",
+          "question": "Welches zentrale öffentliche Zugeständnis machte die Sowjetunion in der Kuba-Krise?",
+          "concept": "Sie zog ihre Raketen aus Kuba ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zog ihre Raketen aus Kuba ab.",
+              "Sie schloss sich der Fortsetzung der Seesperre gegen Kuba an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8KYXTCY1EYMT29X10",
+          "slug": "g9-kuba-krise-kompromiss",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=kuba-krise",
+          "question": "Weshalb bleibt die Erklärung des Kuba-Krisenkompromisses mit öffentlichen Botschaften allein unvollständig?",
+          "concept": "Der spätere Abzug der US-Jupiter-Raketen aus der Türkei wurde vertraulich in Aussicht gestellt.",
+          "materiality": "material",
+          "sample_solution": "Öffentlich bekannt wurden der sowjetische Abzug und das US-Nichtangriffsversprechen. Vertraulich wurde zugleich der Abzug der US-Raketen aus der Türkei zugesagt. Dafür sind zusätzliche diplomatische Quellen nötig."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8Q9V3NK8HH5R72HPS",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8Q9V3NK8HH5R72HPS",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-vietnam",
+      "title": "Was zeigten Bilder aus dem Vietnamkrieg?",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=vietnam",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB8N485M56PVJ4A00AR",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8H02YMGH7SV0TCW2Y",
+          "slug": "g9-vietnam-tet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=vietnam",
+          "question": "In welchem Jahr fand die Tet-Offensive statt?",
+          "concept": "1968.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1968.",
+              "1962."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8WN3VA07G7WTDDK2F",
+          "slug": "g9-vietnam-bildbeobachtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=vietnam",
+          "question": "Welche Aussage trägt das Archivfoto vom 31. Januar 1968 aus Saigon unmittelbar?",
+          "concept": "US-Militärpolizisten waren in der Nähe der US-Botschaft im Einsatz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "US-Militärpolizisten waren in der Nähe der US-Botschaft im Einsatz.",
+              "Eine Mehrheit der US-Bevölkerung lehnte wegen des Fotos den Krieg ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB82EJ8R60D3G6FEDBW",
+          "slug": "g9-vietnam-medienwirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=vietnam",
+          "question": "Warum reicht ein Pressefoto allein nicht als Beleg für seinen Einfluss auf eine Regierungsentscheidung?",
+          "concept": "Das Bild belegt eine Perspektive auf den Krieg. Zeitlich passende Belege müssen die politische Wirkung zeigen.",
+          "materiality": "material",
+          "sample_solution": "Man braucht unter anderem den Aufnahme- und Veröffentlichungszeitpunkt, Belege zur öffentlichen Reaktion und Quellen aus politischen Beratungen. Ein später aufgenommenes Foto kann eine frühere Entscheidung nicht beeinflusst haben."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB86Q1ES0FBPG7ASC7V",
+      "atom_uri": "urn:zam:atom:01M8YKYCB86Q1ES0FBPG7ASC7V",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-ostblock-umbruch",
+      "title": "Wie zerfiel der Ostblock?",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ostblock-umbruch",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YKYCB8N485M56PVJ4A00AR",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff, eine Methode oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8J9PVWW0FEKJ1SRJW",
+          "slug": "g9-ostblock-umbruch-beginn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ostblock-umbruch",
+          "question": "Mit welchen Jahren verbindet der Lehrplan den Umbruch im Ostblock als Epochenwende?",
+          "concept": "Mit 1989/90.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit 1989/90.",
+              "Mit 1961/62."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8A82PJPDSF1PSZXVQ",
+          "slug": "g9-ostblock-umbruch-wandel-polen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ostblock-umbruch",
+          "question": "Welchen politischen Wandel erreichte die Solidarność 1989 in Polen?",
+          "concept": "Am Runden Tisch wurden teilweise freie Wahlen vereinbart.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Runden Tisch wurden teilweise freie Wahlen vereinbart.",
+              "Polen trat zur Stabilisierung der Regierung neu dem Warschauer Pakt bei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB8YGYW32WCHQ187J23",
+          "slug": "g9-ostblock-umbruch-epochenwende",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=ostblock-umbruch",
+          "question": "Warum geht der Begriff Epochenwende 1989/90 über den Mauerfall hinaus?",
+          "concept": "In mehreren Ländern änderten sich Herrschaftsformen, und die Blockordnung zerfiel.",
+          "materiality": "material",
+          "sample_solution": "Polen, die DDR und andere Staaten erlebten unterschiedliche Umbrüche. Auf die deutsche Einheit folgten 1991 die Auflösung des Warschauer Pakts und der Sowjetunion. Damit endete ein Gefüge internationaler Bündnisse."
+        }
+      ]
+    },
+    {
+      "id": "01M8YKYCB8E8N8FWCQPV8R2BXH",
+      "atom_uri": "urn:zam:atom:01M8YKYCB8E8N8FWCQPV8R2BXH",
+      "namespace": "zam-academy-geschichte-gymnasium-9",
+      "slug": "g9-entkolonialisierung",
+      "title": "Was folgte aus der Teilung Britisch-Indiens?",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=entkolonialisierung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Weltpolitik im Kalten Krieg",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YKYCB8F5HTYZFT36RT9ZGY",
+          "slug": "g9-entkolonialisierung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=entkolonialisierung",
+          "question": "Was bedeutet Entkolonialisierung?",
+          "concept": "Das Ende kolonialer Herrschaft und die Erlangung politischer Selbstbestimmung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Ende kolonialer Herrschaft und die Erlangung politischer Selbstbestimmung.",
+              "Die Aufteilung eines bereits unabhängigen Staats in Besatzungszonen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB86A10A2AKEKHDX44C",
+          "slug": "g9-entkolonialisierung-staaten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=entkolonialisierung",
+          "question": "Welche zwei Staaten wurden 1947 bei der Teilung Britisch-Indiens unabhängig?",
+          "concept": "Indien und Pakistan.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Indien und Pakistan.",
+              "Indien und Bangladesch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YKYCB86970H6R8ASPCQAXY",
+          "slug": "g9-entkolonialisierung-grenze-kontrolllinie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-9/#lesson=entkolonialisierung",
+          "question": "Worin unterscheiden sich die Teilungsgrenze im Punjab und die spätere Kontrolllinie in Kaschmir?",
+          "concept": "Der Punjab wurde durch eine Staatsgrenze geteilt. Die Kontrolllinie hält eine faktische Teilung ohne abschließende Statusregelung fest.",
+          "materiality": "material",
+          "sample_solution": "Im Punjab zog die Grenzkommission 1947 eine Grenze zwischen Indien und Pakistan. In Kaschmir zeigt die Kontrolllinie die von Indien und Pakistan kontrollierten Gebiete. Sie trifft keine abschließende Entscheidung über den territorialen Status."
+        }
+      ]
+    }
+  ]
+}

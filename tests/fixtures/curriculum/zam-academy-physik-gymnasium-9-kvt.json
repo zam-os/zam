@@ -1,0 +1,3388 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-gymnasium-9",
+  "version": "2026.11.1",
+  "title": "Physik 9 Gymnasium (ZAM Academy)",
+  "description": "Wiederhole Energie als Erhaltungsgröße, Atome und Photonen, das Teilchenmodell, Wärmetransport und Klima nach LehrplanPLUS Bayern. Für das NTG kommen Ozeane, Rückkopplungen, die Klimadebatte und ein Dämmprojekt hinzu. Jede Karte führt zur passenden Lektion.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-gymnasium-9/",
+      "label": "ZAM Academy · Physik 9 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/physik",
+      "checked": "2026-11-30",
+      "label": "LehrplanPLUS · Physik 9 Gymnasium"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8PTS5ZPTX54P2YGYD29SW1S",
+      "atom_uri": "urn:zam:atom:01M8PTS5ZPTX54P2YGYD29SW1S",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-energieformen",
+      "title": "Energieformen und Energieumwandlungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energieformen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS622Q06CFCG3YR1EQJ2F",
+          "slug": "ph9-fall-umwandlung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energieformen",
+          "question": "In welche Energieform wird Höhenenergie beim freien Fall umgewandelt?",
+          "materiality": "material",
+          "concept": "In kinetische Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "In kinetische Energie."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "In Spannenergie."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS625RR8E10QNRA2W036Z",
+          "slug": "ph9-spannenergie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energieformen",
+          "question": "Welche Energieform steckt in einem gespannten Bogen?",
+          "materiality": "material",
+          "concept": "Spannenergie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Spannenergie."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Kinetische Energie."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS627CPJJ6DWFQB9YZQ74",
+          "slug": "ph9-halfpipe-reibung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energieformen",
+          "question": "Eine Skaterin rollt ohne Anschwung durch eine Halfpipe. Warum erreicht sie auf der anderen Seite nicht ganz ihre Starthöhe?",
+          "materiality": "material",
+          "concept": "Reibung wandelt einen Teil der Energie in innere Energie um.",
+          "sample_solution": "Am Start hat sie nur Höhenenergie. Unterwegs wird sie in kinetische Energie und wieder in Höhenenergie umgewandelt. Reibung und Luftwiderstand wandeln dabei einen Teil in innere Energie von Rollen, Bahn und Luft um. Diese Energie fehlt für die Höhe; verloren ist sie nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS5ZRSSE4PXHVVTV8QW6W",
+      "atom_uri": "urn:zam:atom:01M8PTS5ZRSSE4PXHVVTV8QW6W",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-hoehe-bewegung",
+      "title": "Höhenenergie und kinetische Energie berechnen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=hoehe-bewegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZPTX54P2YGYD29SW1S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS62A239RHJKMJEFP8GYY",
+          "slug": "ph9-hoehenenergie-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=hoehe-bewegung",
+          "question": "Wie berechnest du die Höhenenergie eines Körpers der Masse m in der Höhe h?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E=m\\cdot g\\cdot h",
+              "speech": "E gleich m mal g mal h"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E=m\\cdot g\\cdot h",
+                  "speech": "E gleich m mal g mal h"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E=\\frac{m\\cdot g}{h}",
+                  "speech": "E gleich m mal g durch h"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62CAFDJ7RVD17CBRNNZ",
+          "slug": "ph9-kinetisch-doppelt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=hoehe-bewegung",
+          "question": "Wie ändert sich die kinetische Energie eines Körpers, wenn sich seine Geschwindigkeit verdoppelt?",
+          "materiality": "material",
+          "concept": "Sie vervierfacht sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie vervierfacht sich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie verdoppelt sich."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62F1KB3YM4MHT8EY807",
+          "slug": "ph9-ball-kinetisch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=hoehe-bewegung",
+          "question": "Ein Ball mit 0,5 kg fliegt mit 8 m/s. Welche kinetische Energie hat er?",
+          "materiality": "material",
+          "concept": "16 J",
+          "sample_solution": "Die kinetische Energie ist E = ½ · m · v². Eingesetzt: ½ · 0,5 kg · (8 m/s)² = 0,25 kg · 64 m²/s² = 16 J."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS5ZVZDKEG70PDYQ6MZ9M",
+      "atom_uri": "urn:zam:atom:01M8PTS5ZVZDKEG70PDYQ6MZ9M",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-energiebilanz",
+      "title": "Energieerhaltung: mechanische Bilanzen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiebilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZRSSE4PXHVVTV8QW6W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS62JXSTJC6A146CYSCY6",
+          "slug": "ph9-fall-masse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiebilanz",
+          "question": "Hängt die Aufprallgeschwindigkeit beim freien Fall ohne Luftwiderstand von der Masse ab?",
+          "materiality": "material",
+          "concept": "Nein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Nein."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ja, schwere Körper werden schneller."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62MPSTM5DR7KYNGCJPS",
+          "slug": "ph9-energieerhaltung-mechanik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiebilanz",
+          "question": "Was bleibt in einem reibungsfreien mechanischen System konstant?",
+          "materiality": "material",
+          "concept": "Die Summe aus Höhenenergie, kinetischer Energie und Spannenergie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Summe aus Höhenenergie, kinetischer Energie und Spannenergie."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die kinetische Energie."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62PHHN12Q5YHGH1N5GM",
+          "slug": "ph9-stein-20m",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiebilanz",
+          "question": "Ein Stein fällt ohne Luftwiderstand aus 20 m Höhe. Mit welcher Geschwindigkeit kommt er unten an?",
+          "materiality": "material",
+          "concept": "Mit etwa 19,8 m/s.",
+          "sample_solution": "Energieerhaltung: m · g · h = ½ · m · v². Die Masse kürzt sich heraus: v = √(2 · g · h) = √(2 · 9,81 m/s² · 20 m) = √(392,4 m²/s²) ≈ 19,8 m/s."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS5ZX8PW7YDMWY5TNMMJH",
+      "atom_uri": "urn:zam:atom:01M8PTS5ZX8PW7YDMWY5TNMMJH",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-arbeit",
+      "title": "Arbeit: Energie zuführen und entziehen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=arbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZPTX54P2YGYD29SW1S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS62SJ6W14VQ3QJ20K6H0",
+          "slug": "ph9-arbeit-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=arbeit",
+          "question": "Wie berechnest du die Arbeit, wenn die Kraft F in Richtung des Weges s wirkt?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "W=F\\cdot s",
+              "speech": "W gleich F mal s"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "W=F\\cdot s",
+                  "speech": "W gleich F mal s"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "W=\\frac{F}{s}",
+                  "speech": "W gleich F durch s"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62VA4Y02NS49F0DRQ5T",
+          "slug": "ph9-hubarbeit-weg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=arbeit",
+          "question": "Hängt die Hubarbeit ohne Reibung vom gewählten Weg nach oben ab?",
+          "materiality": "material",
+          "concept": "Nein, nur von Gewichtskraft und Höhenunterschied.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Nein, nur von Gewichtskraft und Höhenunterschied."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ja, ein längerer Weg braucht mehr Arbeit."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS62YRWBJ6TG0QPTSNNE1",
+          "slug": "ph9-arbeit-prozessgroesse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=arbeit",
+          "question": "Warum ist die Arbeit eine Prozessgröße, die Energie aber eine Zustandsgröße?",
+          "materiality": "material",
+          "concept": "Arbeit beschreibt eine Energieübertragung bei einem Vorgang, Energie einen Zustand.",
+          "sample_solution": "Ein angehobener Körper hat eine bestimmte Höhenenergie; das beschreibt seinen Zustand. Beim Heben wird ihm durch eine Kraft längs des Weges Energie zugeführt. Diese Arbeit gibt es nur während des Vorgangs; danach hat der Körper Energie, aber keine Arbeit."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS600WNMDNSSS1047JG8H",
+      "atom_uri": "urn:zam:atom:01M8PTS600WNMDNSSS1047JG8H",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-kraft-energie-leistung",
+      "title": "Kraft, Energie, Arbeit und Leistung unterscheiden",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=kraft-energie-leistung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZX8PW7YDMWY5TNMMJH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS630G6XRBYVJEW5F7H6V",
+          "slug": "ph9-einheit-energie-arbeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=kraft-energie-leistung",
+          "question": "In welcher SI-Einheit gibst du Energie und Arbeit an?",
+          "materiality": "material",
+          "concept": "In Joule: 1 J = 1 N · m.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "In Joule: 1 J = 1 N · m."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "In Watt."
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8G8C0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M8PTS633T0NHVQRXH3F7VW0J",
+          "slug": "ph9-leistung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=kraft-energie-leistung",
+          "question": "Wie berechnest du die Leistung aus der umgesetzten Energie ΔE und der Zeit Δt?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "P=\\frac{\\Delta E}{\\Delta t}",
+              "speech": "P gleich Delta E durch Delta t"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "P=\\frac{\\Delta E}{\\Delta t}",
+                  "speech": "P gleich Delta E durch Delta t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "P=\\Delta E\\cdot\\Delta t",
+                  "speech": "P gleich Delta E mal Delta t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS635HVTPR1JWQXJEH1Y1",
+          "slug": "ph9-arbeit-leistung-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=kraft-energie-leistung",
+          "question": "Zwei Personen tragen gleich schwere Kisten gleich hoch, eine davon schneller. Wie unterscheiden sich ihre Arbeit und ihre Leistung?",
+          "materiality": "material",
+          "concept": "Die Arbeit ist gleich; die schnellere Person hat die größere Leistung.",
+          "sample_solution": "Beide verrichten dieselbe Hubarbeit W = m · g · h, weil Masse und Höhe gleich sind. Die Leistung P = W / t ist umso größer, je kürzer die Zeit ist; die schnellere Person leistet also mehr."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS6020S3W7JBVDW8J65D3",
+      "atom_uri": "urn:zam:atom:01M8PTS6020S3W7JBVDW8J65D3",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-leistung-messen",
+      "title": "Experiment: die eigene Leistung bestimmen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistung-messen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS600WNMDNSSS1047JG8H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.1",
+          "topic_title": "Mechanische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS637WAP4SZD0M0VV15N3",
+          "slug": "ph9-treppe-hoehe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistung-messen",
+          "question": "Welche Strecke gehört bei der Hubarbeit auf einer Treppe in die Rechnung?",
+          "materiality": "material",
+          "concept": "Der senkrechte Höhenunterschied.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der senkrechte Höhenunterschied."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Länge der Treppe entlang der Stufen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63AYDJ10N0J45AZ5NQE",
+          "slug": "ph9-hubleistung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistung-messen",
+          "question": "Wie bestimmst du die Hubleistung beim Treppenlauf aus Masse m, Höhenunterschied h und Zeit t?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "P=\\frac{m\\cdot g\\cdot h}{t}",
+              "speech": "P gleich m mal g mal h durch t"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "P=\\frac{m\\cdot g\\cdot h}{t}",
+                  "speech": "P gleich m mal g mal h durch t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "P=\\frac{m\\cdot g\\cdot t}{h}",
+                  "speech": "P gleich m mal g mal t durch h"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63CDX9VJK7MXZWMEV5Y",
+          "slug": "ph9-treppe-rechnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistung-messen",
+          "question": "Ein Schüler mit 50 kg überwindet auf einer Treppe 3 m Höhe in 5 s. Welche Hubleistung erreicht er?",
+          "materiality": "material",
+          "concept": "Etwa 294 W.",
+          "sample_solution": "W = m · g · h = 50 kg · 9,81 N/kg · 3 m = 1471,5 J. P = W / t = 1471,5 J / 5 s ≈ 294 W."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS605EV2NZ23ZSV33VW22",
+      "atom_uri": "urn:zam:atom:01M8PTS605EV2NZ23ZSV33VW22",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-ladung",
+      "title": "Ladung, Elementarladung und Stromstärke",
+      "domain": "physik/elektrizitaet",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ladung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS63F0WFNGE5V88QA5JRM",
+          "slug": "ph9-ladung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ladung",
+          "question": "Wie hängen Ladung Q, Stromstärke I und Zeit t zusammen?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "Q=I\\cdot t",
+              "speech": "Q gleich I mal t"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "Q=I\\cdot t",
+                  "speech": "Q gleich I mal t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "Q=\\frac{I}{t}",
+                  "speech": "Q gleich I durch t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63HH3PQZG57EP14JM22",
+          "slug": "ph9-elementarladung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ladung",
+          "question": "Was gilt für jede Ladung, die ein Körper trägt?",
+          "materiality": "material",
+          "concept": "Sie ist ein ganzzahliges Vielfaches der Elementarladung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie ist ein ganzzahliges Vielfaches der Elementarladung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie kann jeden beliebigen Wert annehmen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63MW1PY5GH2ZYHP924G",
+          "slug": "ph9-akku-mah",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ladung",
+          "question": "Ein Akku hat die Angabe 3000 mAh. Wie viel Ladung in Coulomb ist das?",
+          "materiality": "material",
+          "concept": "10 800 C",
+          "sample_solution": "Milliamperestunden sind Stromstärke mal Zeit, also eine Ladung: 3000 mAh = 3 A · 1 h = 3 A · 3600 s = 10 800 C, denn 1 C = 1 A · s."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS608XNV7AXXA8GT5WAXT",
+      "atom_uri": "urn:zam:atom:01M8PTS608XNV7AXXA8GT5WAXT",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-potential",
+      "title": "Spannung als Potentialdifferenz",
+      "domain": "physik/elektrizitaet",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=potential",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS605EV2NZ23ZSV33VW22"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS63QRXR19MQXKD4YR26J",
+          "slug": "ph9-energie-ladung-spannung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=potential",
+          "question": "Wie berechnest du die an einem Bauteil umgesetzte Energie aus Ladung Q und Spannung U?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E=Q\\cdot U",
+              "speech": "E gleich Q mal U"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E=Q\\cdot U",
+                  "speech": "E gleich Q mal U"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E=\\frac{Q}{U}",
+                  "speech": "E gleich Q durch U"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63SPC91206JXAC9BZQZ",
+          "slug": "ph9-potentialdifferenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=potential",
+          "question": "Was ist die Spannung zwischen zwei Punkten im Potentialmodell?",
+          "materiality": "material",
+          "concept": "Die Differenz ihrer Potentiale.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Differenz ihrer Potentiale."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Summe ihrer Potentiale."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS63V9B6RCBKHF9FZQYAH",
+          "slug": "ph9-lampe-12v",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=potential",
+          "question": "Durch eine Lampe an 12 V fließen 5 C. Wie viel Energie wird in der Lampe umgesetzt?",
+          "materiality": "material",
+          "concept": "60 J",
+          "sample_solution": "Die Spannung gibt die Energie pro Ladung an: Bei 12 V setzt jedes Coulomb 12 J um. Also ist E = Q · U = 5 C · 12 V = 60 J."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60ADXK0JJNS29C80H22",
+      "atom_uri": "urn:zam:atom:01M8PTS60ADXK0JJNS29C80H22",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-drei-widerstaende",
+      "title": "Schaltungen mit bis zu drei Widerständen analysieren",
+      "domain": "physik/elektrizitaet",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=drei-widerstaende",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS608XNV7AXXA8GT5WAXT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS63YAP8YKSWQ7Z7E7R5N",
+          "slug": "ph9-leitung-potential",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=drei-widerstaende",
+          "question": "Ändert sich das Potential entlang einer Leitung ohne Bauteil?",
+          "materiality": "material",
+          "concept": "Praktisch nicht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Praktisch nicht."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ja, es sinkt wie an einem Widerstand."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS640DPCCTTB4ZMP27PKC",
+          "slug": "ph9-gemischt-r1-strom",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=drei-widerstaende",
+          "question": "R₁ liegt vor zwei parallelen Zweigen. Wie groß ist der Strom durch R₁ im Vergleich zu den Zweigströmen?",
+          "materiality": "material",
+          "concept": "So groß wie die Summe der beiden Zweigströme.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "So groß wie die Summe der beiden Zweigströme."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "So groß wie einer der Zweigströme."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS643H3JV79H2PX4SRZAT",
+          "slug": "ph9-knoten-rechnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=drei-widerstaende",
+          "question": "An einer 12-V-Quelle liegt R₁ vor zwei parallelen Zweigen mit je 20 Ω. Am Knoten liegen 4 V. Welche Stromstärke fließt durch R₁?",
+          "materiality": "material",
+          "concept": "0,4 A",
+          "sample_solution": "Jeder Zweig liegt an 4 V: I = 4 V / 20 Ω = 0,2 A. Beide Zweigströme zusammen fließen durch R₁: 0,2 A + 0,2 A = 0,4 A. An R₁ liegen 12 V − 4 V = 8 V; also ist R₁ = 8 V / 0,4 A = 20 Ω."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60DBAKWH64G56VS2ND9",
+      "atom_uri": "urn:zam:atom:01M8PTS60DBAKWH64G56VS2ND9",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-leistungsbilanz",
+      "title": "Leistungsbilanz einer Schaltung",
+      "domain": "physik/elektrizitaet",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistungsbilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS608XNV7AXXA8GT5WAXT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS6465ZQDH4HG3MC5TEQG",
+          "slug": "ph9-leistung-ui",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistungsbilanz",
+          "question": "Wie berechnest du die elektrische Leistung eines Bauteils aus Spannung U und Stromstärke I?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "P=U\\cdot I",
+              "speech": "P gleich U mal I"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "P=U\\cdot I",
+                  "speech": "P gleich U mal I"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "P=\\frac{U}{I}",
+                  "speech": "P gleich U durch I"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS648SXG9DMNG5DZMZ72G",
+          "slug": "ph9-leistungsbilanz-summe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistungsbilanz",
+          "question": "Wie hängt die Leistung der Quelle mit den Leistungen der Widerstände in ihrem Stromkreis zusammen?",
+          "materiality": "material",
+          "concept": "Sie ist gleich ihrer Summe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie ist gleich ihrer Summe."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie ist gleich der größten Einzelleistung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64A4P3ZDC6K4M1A8X06",
+          "slug": "ph9-reihe-leistung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=leistungsbilanz",
+          "question": "R₁ = 10 Ω und R₂ = 20 Ω liegen in Reihe an 6 V. Welche Leistung gibt die Quelle ab?",
+          "materiality": "material",
+          "concept": "1,2 W",
+          "sample_solution": "I = 6 V / 30 Ω = 0,2 A. P = U · I = 6 V · 0,2 A = 1,2 W; davon setzt R₁ 0,4 W und R₂ 0,8 W um."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60FYN4Y8NT0VBCW5RH5",
+      "atom_uri": "urn:zam:atom:01M8PTS60FYN4Y8NT0VBCW5RH5",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-wirkungsgrad",
+      "title": "Wirkungsgrad und die Bewertung eines Geräts",
+      "domain": "physik/elektrizitaet",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=wirkungsgrad",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60DBAKWH64G56VS2ND9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb1.2",
+          "topic_title": "Elektrische Energie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS64DDA0HF2AYVQ36FHS0",
+          "slug": "ph9-wirkungsgrad-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=wirkungsgrad",
+          "question": "Wie ist der Wirkungsgrad η eines Geräts definiert?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\eta=\\frac{P_{\\text{genutzt}}}{P_{\\text{aufgenommen}}}",
+              "speech": "eta gleich genutzte Leistung durch aufgenommene Leistung"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\eta=\\frac{P_{\\text{genutzt}}}{P_{\\text{aufgenommen}}}",
+                  "speech": "eta gleich genutzte Leistung durch aufgenommene Leistung"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\eta=\\frac{P_{\\text{aufgenommen}}}{P_{\\text{genutzt}}}",
+                  "speech": "eta gleich aufgenommene Leistung durch genutzte Leistung"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64GBVKNMM343Z01R00D",
+          "slug": "ph9-wirkungsgrad-kleiner-eins",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=wirkungsgrad",
+          "question": "Warum ist der Wirkungsgrad realer Geräte kleiner als 100 %?",
+          "materiality": "material",
+          "concept": "Ein Teil der Energie wird nicht genutzt, meist als Wärme an die Umgebung abgegeben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Teil der Energie wird nicht genutzt, meist als Wärme an die Umgebung abgegeben."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Teil der Energie wird vernichtet."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64KR18VM8476BY2P263",
+          "slug": "ph9-bewertung-gewichtung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=wirkungsgrad",
+          "question": "Warum können zwei Bewertungen der Umweltverträglichkeit desselben Geräts verschieden ausfallen?",
+          "materiality": "material",
+          "concept": "Sie wählen und gewichten die Aspekte unterschiedlich.",
+          "sample_solution": "Eine Bewertung hängt davon ab, welche Aspekte man betrachtet, etwa Wirkungsgrad, Energiebedarf im Jahr, Herstellung oder Lebensdauer, und wie stark man sie gewichtet. Wer nur den Wirkungsgrad betrachtet, urteilt anders als jemand, der auch die Herstellung einbezieht."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60JHZD7215RR2TEG9PV",
+      "atom_uri": "urn:zam:atom:01M8PTS60JHZD7215RR2TEG9PV",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-photonen",
+      "title": "Das Photonenmodell des Lichts",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=photonen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS605EV2NZ23ZSV33VW22"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Atome"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb2",
+          "topic_title": "Atome",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS64NH38V2ZPAZSKBRJX5",
+          "slug": "ph9-photonenenergie-farbe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=photonen",
+          "question": "Wovon hängt die Energie eines einzelnen Photons ab?",
+          "materiality": "material",
+          "concept": "Von der Farbe des Lichts.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Von der Farbe des Lichts."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Von der Helligkeit des Lichts."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64QSSG74PX5R9C9FCR0",
+          "slug": "ph9-blau-rot",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=photonen",
+          "question": "Welche Photonen haben mehr Energie: blaue oder rote?",
+          "materiality": "material",
+          "concept": "Blaue.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Blaue."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Rote."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64T7S638HTTBG02N7F5",
+          "slug": "ph9-uv-risiko",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=photonen",
+          "question": "Warum ist UV-Strahlung für die Haut gefährlicher als Infrarotstrahlung gleicher Intensität?",
+          "materiality": "material",
+          "concept": "UV-Photonen haben genug Energie, um Moleküle in Hautzellen zu verändern.",
+          "sample_solution": "Die Wirkung hängt von der Energie des einzelnen Photons ab. UV-Photonen sind energiereicher als sichtbares Licht und können Moleküle in Hautzellen verändern; Folgen sind Sonnenbrand und ein höheres Hautkrebsrisiko. Infrarot-Photonen haben dafür zu wenig Energie; sie erwärmen das Gewebe nur."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60MA6MNNMRKKT8MTV7R",
+      "atom_uri": "urn:zam:atom:01M8PTS60MA6MNNMRKKT8MTV7R",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-spektren",
+      "title": "Kontinuierliche Spektren und Linienspektren",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=spektren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60JHZD7215RR2TEG9PV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Atome"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb2",
+          "topic_title": "Atome",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS64WPS8YDDVPWV57Z9VF",
+          "slug": "ph9-gluehlampe-spektrum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=spektren",
+          "question": "Welche Art von Spektrum sendet ein glühender Festkörper aus?",
+          "materiality": "material",
+          "concept": "Ein kontinuierliches Spektrum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein kontinuierliches Spektrum."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Linienspektrum."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS64Z59DA7SW3X0CC4A0B",
+          "slug": "ph9-absorption-dunkel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=spektren",
+          "question": "Was zeigt ein Absorptionsspektrum an den Stellen, an denen ein kaltes Gas Licht absorbiert?",
+          "materiality": "material",
+          "concept": "Dunkle Linien.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Dunkle Linien."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Besonders helle Linien."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS651795YHT3NTSCSCZX8",
+          "slug": "ph9-linien-fingerabdruck",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=spektren",
+          "question": "Wie kann man herausfinden, welche Elemente die äußere Hülle eines Sterns enthält?",
+          "materiality": "material",
+          "concept": "Man vergleicht die dunklen Linien seines Spektrums mit den Linien bekannter Elemente.",
+          "sample_solution": "Jedes Element hat Linien bei festen Wellenlängen. Die kühlere Hülle eines Sterns absorbiert Licht aus dem heißen Inneren genau bei diesen Wellenlängen; dunkle Linien bei 656 nm und 486 nm zeigen zum Beispiel Wasserstoff an."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60P1VXJQ3G1MDQ3ZXBN",
+      "atom_uri": "urn:zam:atom:01M8PTS60P1VXJQ3G1MDQ3ZXBN",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-energiestufen",
+      "title": "Das Energiestufenmodell des Atoms",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiestufen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60MA6MNNMRKKT8MTV7R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Atome"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb2",
+          "topic_title": "Atome",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS654N59AKZCAPJYK0GER",
+          "slug": "ph9-photon-differenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiestufen",
+          "question": "Welche Energie hat das Photon, das ein Atom beim Übergang zwischen zwei Energiestufen aussendet?",
+          "materiality": "material",
+          "concept": "Die Differenz der beiden Energiestufen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Differenz der beiden Energiestufen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Energie der oberen Stufe."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS6565TW175YG6ES0GHST",
+          "slug": "ph9-diskrete-stufen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiestufen",
+          "question": "Warum sendet ein leuchtendes Gas nur einzelne Linien statt eines kontinuierlichen Spektrums aus?",
+          "materiality": "material",
+          "concept": "Seine Atome haben nur diskrete Energiestufen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Seine Atome haben nur diskrete Energiestufen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Das Gas ist für ein kontinuierliches Spektrum zu kalt."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS6596QMHJTTPGZY1NBK5",
+          "slug": "ph9-modellatom-emission",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=energiestufen",
+          "question": "Ein Modellatom hat Energiestufen bei 0 eV, 2,1 eV und 3,4 eV. Welche Photonenenergien kann es aussenden, nachdem es auf 3,4 eV angeregt wurde?",
+          "materiality": "material",
+          "concept": "3,4 eV, 1,3 eV und 2,1 eV.",
+          "sample_solution": "Direkt in den Grundzustand: 3,4 eV − 0 eV = 3,4 eV. Über die mittlere Stufe: erst 3,4 eV − 2,1 eV = 1,3 eV, dann 2,1 eV − 0 eV = 2,1 eV."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60SYKNNYMWJHK1HX95M",
+      "atom_uri": "urn:zam:atom:01M8PTS60SYKNNYMWJHK1HX95M",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-atmosphaere",
+      "title": "Das Absorptionsspektrum der Erdatmosphäre",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=atmosphaere",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60P1VXJQ3G1MDQ3ZXBN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Atome"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb2",
+          "topic_title": "Atome",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS65BKN00HVV462NTB262",
+          "slug": "ph9-ozon-uv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=atmosphaere",
+          "question": "Welches Gas der Atmosphäre absorbiert vor allem die ultraviolette Strahlung unterhalb von etwa 0,3 µm?",
+          "materiality": "material",
+          "concept": "Ozon.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ozon."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Kohlenstoffdioxid."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS65DWMZ4GW7NXHDA67EB",
+          "slug": "ph9-ueberlagerung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=atmosphaere",
+          "question": "Wie entsteht das Absorptionsdiagramm der Atmosphäre aus den Diagrammen der einzelnen Gase?",
+          "materiality": "material",
+          "concept": "Durch Überlagerung ihrer Absorptionsbereiche.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Durch Überlagerung ihrer Absorptionsbereiche."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Es entspricht dem Diagramm des häufigsten Gases, Stickstoff."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS65GHDJVG8860BWP1V4W",
+          "slug": "ph9-atmosphaere-durchlaessig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=atmosphaere",
+          "question": "Warum lässt die Atmosphäre das Sonnenlicht weitgehend durch, die Wärmestrahlung der Erde aber kaum?",
+          "materiality": "material",
+          "concept": "Sonnenlicht liegt vor allem im sichtbaren Bereich, in dem kaum absorbiert wird; die Wärmestrahlung der Erde im Infrarot, wo Wasserdampf und CO₂ stark absorbieren.",
+          "sample_solution": "Sonnenlicht hat sein Maximum um 0,5 µm; dort haben die Gase der Atmosphäre keine starken Absorptionsbanden. Die Erdoberfläche strahlt im Infrarot um 10 µm. Wasserdampf und CO₂ absorbieren dort große Bereiche; nur das Fenster zwischen etwa 8 µm und 13 µm lässt Strahlung direkt ins All."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60V02XSNXRG0NJB2QSJ",
+      "atom_uri": "urn:zam:atom:01M8PTS60V02XSNXRG0NJB2QSJ",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-temperatur",
+      "title": "Temperatur und absolute Temperaturskala",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=temperatur",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZRSSE4PXHVVTV8QW6W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS65JSHEWPKR610QNPJQM",
+          "slug": "ph9-absoluter-nullpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=temperatur",
+          "question": "Welcher Celsius-Temperatur entspricht der absolute Nullpunkt 0 K?",
+          "materiality": "material",
+          "concept": "−273,15 °C",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "−273,15 °C"
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "−100 °C"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8G8D0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M8PTS65NJ414JF88M45EZRKS",
+          "slug": "ph9-temperatur-teilchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=temperatur",
+          "question": "Wofür ist die absolute Temperatur im Teilchenmodell ein Maß?",
+          "materiality": "material",
+          "concept": "Für die mittlere kinetische Energie der Teilchen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Für die mittlere kinetische Energie der Teilchen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Für die Anzahl der Teilchen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS65QAGB3ZTF57NCVF19C",
+          "slug": "ph9-celsius-verdopplung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=temperatur",
+          "question": "Ein Gas wird von 27 °C auf 54 °C erwärmt. Verdoppelt sich dabei die mittlere kinetische Energie seiner Teilchen?",
+          "materiality": "material",
+          "concept": "Nein, sie steigt nur um etwa 9 %.",
+          "sample_solution": "Die mittlere kinetische Energie ist proportional zur absoluten Temperatur. 27 °C sind etwa 300 K, 54 °C etwa 327 K; das sind nur 9 % mehr. Verdoppeln würde sie sich erst bei 600 K, also bei etwa 327 °C."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS60YTXK6APQYCSCVBBH3",
+      "atom_uri": "urn:zam:atom:01M8PTS60YTXK6APQYCSCVBBH3",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-innere-energie",
+      "title": "Innere Energie im Teilchenmodell",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=innere-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60V02XSNXRG0NJB2QSJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS65TJQPD0CB883T8PJ90",
+          "slug": "ph9-innere-energie-def",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=innere-energie",
+          "question": "Aus welchen Anteilen besteht die innere Energie eines Körpers?",
+          "materiality": "material",
+          "concept": "Aus der kinetischen und der potentiellen Energie aller seiner Teilchen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Aus der kinetischen und der potentiellen Energie aller seiner Teilchen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nur aus der Höhenenergie des Körpers."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS65W1ETM0KPSDQVP9BSF",
+          "slug": "ph9-badewanne-tee",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=innere-energie",
+          "question": "Hat eine volle Badewanne mit 40 °C warmem Wasser mehr innere Energie als eine Tasse Tee mit 80 °C?",
+          "materiality": "material",
+          "concept": "Ja, weil sie viel mehr Teilchen enthält.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ja, weil sie viel mehr Teilchen enthält."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nein, weil ihre Temperatur niedriger ist."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS65ZX78F88H9VDWXRHTF",
+          "slug": "ph9-temperatur-vs-innere",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=innere-energie",
+          "question": "Warum ist die Temperatur nicht dasselbe wie die innere Energie eines Körpers?",
+          "materiality": "material",
+          "concept": "Die Temperatur ist ein Maß für die mittlere Energie eines Teilchens, die innere Energie die Summe über alle Teilchen.",
+          "sample_solution": "Die Temperatur misst die mittlere kinetische Energie pro Teilchen und hängt nicht von der Größe des Körpers ab. Die innere Energie addiert die kinetischen und potentiellen Energien aller Teilchen; ein großer Körper hat deshalb bei gleicher Temperatur mehr innere Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS610JSF9VDEM13QRHH0G",
+      "atom_uri": "urn:zam:atom:01M8PTS610JSF9VDEM13QRHH0G",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-aggregatzustand",
+      "title": "Aggregatzustände ändern: Energie für die Teilchenabstände",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=aggregatzustand",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60YTXK6APQYCSCVBBH3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS662FNWVACZGRC4NCSPT",
+          "slug": "ph9-siedeplateau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=aggregatzustand",
+          "question": "Warum bleibt die Temperatur von siedendem Wasser bei Normaldruck bei 100 °C, obwohl weiter Energie zugeführt wird?",
+          "materiality": "material",
+          "concept": "Die zugeführte Energie erhöht die potentielle Energie der Teilchen, nicht ihre mittlere kinetische Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die zugeführte Energie erhöht die potentielle Energie der Teilchen, nicht ihre mittlere kinetische Energie."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Das Wasser kann keine Energie mehr aufnehmen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8G8D0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M8PTS664PEKFSERKFCWKF7W0",
+          "slug": "ph9-kondensieren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=aggregatzustand",
+          "question": "Gibt Wasserdampf beim Kondensieren Energie ab oder nimmt er Energie auf?",
+          "materiality": "material",
+          "concept": "Er gibt Energie ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er gibt Energie ab."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er nimmt Energie auf."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS666CJCHVG6VVVXHSAVW",
+          "slug": "ph9-modell-realitaet",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=aggregatzustand",
+          "question": "Warum vermischt der Satz „Beim Schmelzen werden die Teilchen weich“ Modell- und Realitätsebene?",
+          "materiality": "material",
+          "concept": "Weich wird der Stoff; die Teilchen im Modell ändern nur Anordnung, Abstände und Bewegung.",
+          "sample_solution": "Eigenschaften wie fest, weich oder warm gehören zum Stoff, den wir beobachten. Im Teilchenmodell lösen sich beim Schmelzen die Teilchen aus ihren festen Plätzen; ihre Abstände und ihre potentielle Energie ändern sich. Ein einzelnes Teilchen ist weder fest noch flüssig."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS612WZ5XN05162NHRQTM",
+      "atom_uri": "urn:zam:atom:01M8PTS612WZ5XN05162NHRQTM",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-gasdruck",
+      "title": "Der Druck eines Gases im Teilchenmodell",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=gasdruck",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60V02XSNXRG0NJB2QSJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS669JTXW23XN01NXVBMT",
+          "slug": "ph9-druck-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=gasdruck",
+          "question": "Wie ist der Druck p aus Kraft F und Fläche A definiert?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "p=\\frac{F}{A}",
+              "speech": "p gleich F durch A"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "p=\\frac{F}{A}",
+                  "speech": "p gleich F durch A"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "p=F\\cdot A",
+                  "speech": "p gleich F mal A"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66BM9RB6XYWVGD34ZDS",
+          "slug": "ph9-druck-entstehung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=gasdruck",
+          "question": "Wodurch entsteht im Teilchenmodell der Druck eines Gases auf die Gefäßwand?",
+          "materiality": "material",
+          "concept": "Durch die Stöße der Teilchen gegen die Wand.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Durch die Stöße der Teilchen gegen die Wand."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Durch das Gewicht der ruhenden Teilchen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66EHWP72PQ9VJBYWRBQ",
+          "slug": "ph9-mehr-gas-druck",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=gasdruck",
+          "question": "Warum steigt der Druck in einem geschlossenen Reifen, wenn man bei gleicher Temperatur mehr Luft hineinpumpt?",
+          "materiality": "material",
+          "concept": "Mehr Teilchen stoßen pro Sekunde gegen die Wand.",
+          "sample_solution": "Bei gleicher Temperatur stoßen die Teilchen im Mittel gleich heftig. Mit mehr Teilchen im gleichen Volumen treffen aber mehr Stöße pro Sekunde jede Fläche der Wand; die Kraft pro Fläche und damit der Druck steigen."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS6152GNRWGE7Q4E48XC9",
+      "atom_uri": "urn:zam:atom:01M8PTS6152GNRWGE7Q4E48XC9",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-druckaenderung",
+      "title": "Druckänderungen und Teilchenströme",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=druckaenderung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS612WZ5XN05162NHRQTM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.1",
+          "topic_title": "Das Teilchenmodell",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS66G9H1MPED6AW86BK4E",
+          "slug": "ph9-stroemungsrichtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=druckaenderung",
+          "question": "In welche Richtung strömt Luft zwischen zwei verbundenen Bereichen unterschiedlichen Drucks?",
+          "materiality": "material",
+          "concept": "Vom höheren zum niedrigeren Druck.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Vom höheren zum niedrigeren Druck."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Vom niedrigeren zum höheren Druck."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66K15BZ5SSR4ZRXZPBD",
+          "slug": "ph9-halbes-volumen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=druckaenderung",
+          "question": "Wie ändert sich der Druck eines eingeschlossenen Gases bei gleicher Temperatur, wenn man sein Volumen halbiert?",
+          "materiality": "material",
+          "concept": "Er verdoppelt sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er verdoppelt sich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er halbiert sich."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66P299EH9E5D1DVJ8Y2",
+          "slug": "ph9-reifen-fahrt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=druckaenderung",
+          "question": "Warum steigt der Reifendruck nach einer langen Autobahnfahrt?",
+          "materiality": "material",
+          "concept": "Die Luft im Reifen wird wärmer; bei fast gleichem Volumen steigt der Druck mit der absoluten Temperatur.",
+          "sample_solution": "Verformung und Reibung erwärmen Reifen und Luft. Die Teilchen sind dann schneller und stoßen häufiger und heftiger gegen die Wand. Weil sich das Volumen kaum ändert, steigt der Druck ungefähr im selben Verhältnis wie die absolute Temperatur."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS617BV6KQP19AYJJ5EX7",
+      "atom_uri": "urn:zam:atom:01M8PTS617BV6KQP19AYJJ5EX7",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-waermekapazitaet",
+      "title": "Temperaturerhöhung und spezifische Wärmekapazität",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermekapazitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60YTXK6APQYCSCVBBH3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS66R4X8AB668DFPSVWKB",
+          "slug": "ph9-waermekapazitaet-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermekapazitaet",
+          "question": "Wie berechnest du die Energie ΔE, die einen Körper der Masse m um ΔT erwärmt?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta E=c\\cdot m\\cdot\\Delta T",
+              "speech": "Delta E gleich c mal m mal Delta T"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta E=c\\cdot m\\cdot\\Delta T",
+                  "speech": "Delta E gleich c mal m mal Delta T"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta E=\\frac{c\\cdot m}{\\Delta T}",
+                  "speech": "Delta E gleich c mal m durch Delta T"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66TVGZ7X2469FQ8F91R",
+          "slug": "ph9-wasser-c",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermekapazitaet",
+          "question": "Wie viel Energie braucht man ungefähr, um 1 kg Wasser um 1 K zu erwärmen?",
+          "materiality": "material",
+          "concept": "Etwa 4,2 kJ.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Etwa 4,2 kJ."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Etwa 1 J."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS66XBSP2EBEMJ2VM5FWP",
+          "slug": "ph9-wasser-erwaermen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermekapazitaet",
+          "question": "Wie viel Energie braucht man, um 2 kg Wasser von 20 °C auf 100 °C zu erwärmen?",
+          "materiality": "material",
+          "concept": "Etwa 670 kJ.",
+          "sample_solution": "Die Temperatur steigt um ΔT = 80 K. Mit der spezifischen Wärmekapazität von Wasser gilt ΔE = c · m · ΔT = 4,19 kJ/(kg · K) · 2 kg · 80 K = 670,4 kJ."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS619MQ0N1CTVS4DSQ9TK",
+      "atom_uri": "urn:zam:atom:01M8PTS619MQ0N1CTVS4DSQ9TK",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-waerme-arbeit",
+      "title": "Wärme und Arbeit: zwei Wege zur inneren Energie",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waerme-arbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS5ZX8PW7YDMWY5TNMMJH"
+        },
+        {
+          "atom_id": "01M8PTS60YTXK6APQYCSCVBBH3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS670TQZGAKPVD2F7QMPD",
+          "slug": "ph9-zwei-wege",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waerme-arbeit",
+          "question": "Auf welche zwei Arten kann sich die innere Energie eines Körpers ändern?",
+          "materiality": "material",
+          "concept": "Durch Arbeit oder durch Wärme.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Durch Arbeit oder durch Wärme."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nur durch Wärme."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS672HWRZ6XVG6HCFB8YF",
+          "slug": "ph9-waerme-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waerme-arbeit",
+          "question": "Was bezeichnet der Begriff Wärme in der Physik?",
+          "materiality": "material",
+          "concept": "Energie, die wegen eines Temperaturunterschieds übertragen wird.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Energie, die wegen eines Temperaturunterschieds übertragen wird."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Energie, die ein heißer Körper enthält."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS675PRFGQ1H6ZVHVQE3G",
+          "slug": "ph9-pumpe-warm",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waerme-arbeit",
+          "question": "Warum wird eine Luftpumpe beim schnellen Pumpen warm?",
+          "materiality": "material",
+          "concept": "Beim Zusammendrücken wird an der Luft Arbeit verrichtet; ihre innere Energie steigt.",
+          "sample_solution": "Der Kolben verrichtet beim Zusammendrücken Arbeit an der Luft. Weil es schnell geht, gibt die Luft in dieser Zeit kaum Wärme ab. Nach ΔU = W + Q steigt ihre innere Energie, und Luft und Pumpe werden warm."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61CKGG9ZMH3BSDPXCRD",
+      "atom_uri": "urn:zam:atom:01M8PTS61CKGG9ZMH3BSDPXCRD",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-waermetransport",
+      "title": "Wärmeleitung, Konvektion und Wärmestrahlung",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermetransport",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS619MQ0N1CTVS4DSQ9TK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS677RVWNJCP7TM1CWG08",
+          "slug": "ph9-konvektion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermetransport",
+          "question": "Bei welcher Art des thermischen Energietransports nimmt strömende Materie die Energie mit?",
+          "materiality": "material",
+          "concept": "Bei der Konvektion.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Bei der Konvektion."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Bei der Wärmestrahlung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67A65675752BYZS7KRF",
+          "slug": "ph9-vakuum-transport",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermetransport",
+          "question": "Welche Art des thermischen Energietransports funktioniert auch im Vakuum?",
+          "materiality": "material",
+          "concept": "Die Wärmestrahlung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Wärmestrahlung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Wärmeleitung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67DFEK8S55JF1DENMAH",
+          "slug": "ph9-boden-luft",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=waermetransport",
+          "question": "Wie gelangt Energie von der sonnenbeschienenen Erdoberfläche in die Luft darüber?",
+          "materiality": "material",
+          "concept": "Durch Wärmeleitung an die bodennahe Luft, Konvektion und Wärmestrahlung des Bodens.",
+          "sample_solution": "Die Sonne erwärmt vor allem den Boden. Er gibt Energie durch Wärmeleitung an die Luft direkt über ihm ab; diese Luft dehnt sich aus und steigt auf (Konvektion). Außerdem strahlt der Boden Infrarotstrahlung ab, die Treibhausgase der Luft zum Teil absorbieren."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61EG5ZTYC3RVENV9VH6",
+      "atom_uri": "urn:zam:atom:01M8PTS61EG5ZTYC3RVENV9VH6",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-treibhausversuch",
+      "title": "Modellversuch zum Treibhauseffekt",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=treibhausversuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60SYKNNYMWJHK1HX95M"
+        },
+        {
+          "atom_id": "01M8PTS61CKGG9ZMH3BSDPXCRD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS67F9A2DVDSSA36SE4KP",
+          "slug": "ph9-co2-versuch-rolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=treibhausversuch",
+          "question": "Welche Rolle spielt Kohlenstoffdioxid im Modellversuch zum Treibhauseffekt?",
+          "materiality": "material",
+          "concept": "Es absorbiert Infrarotstrahlung vom erwärmten Boden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Es absorbiert Infrarotstrahlung vom erwärmten Boden."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Es hält sichtbares Licht der Lampe zurück."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67JC2MGSS2NHSWEJ0XE",
+          "slug": "ph9-glas-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=treibhausversuch",
+          "question": "Warum ist ein geschlossenes Glas kein vollständiges Modell der Erdatmosphäre?",
+          "materiality": "material",
+          "concept": "Es verhindert auch Konvektion, die es in der Atmosphäre gibt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Es verhindert auch Konvektion, die es in der Atmosphäre gibt."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Weil es keine Luft enthält."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67M30BBQJPR03JPZSER",
+          "slug": "ph9-fairer-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=treibhausversuch",
+          "question": "Warum darf sich beim Modellversuch zum Treibhauseffekt nur die Gasfüllung zwischen den beiden Gläsern unterscheiden?",
+          "materiality": "material",
+          "concept": "Sonst lässt sich ein Temperaturunterschied nicht dem CO₂ zuordnen.",
+          "sample_solution": "Unterscheiden sich zwei Bedingungen, etwa Gasfüllung und Lampenabstand, kann der Temperaturunterschied von beiden kommen. Nur wenn Abstand, Glas, Bodenfarbe, Starttemperatur und Messzeiten gleich sind, darf man den Unterschied auf das CO₂ zurückführen."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61HEACEAN24CMX4C54N",
+      "atom_uri": "urn:zam:atom:01M8PTS61HEACEAN24CMX4C54N",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-strahlungsgleichgewicht",
+      "title": "Energieflüsse und Strahlungsgleichgewicht der Erde",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=strahlungsgleichgewicht",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS61EG5ZTYC3RVENV9VH6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS67QA772684VGV47GND5",
+          "slug": "ph9-gleichgewicht-abstrahlung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=strahlungsgleichgewicht",
+          "question": "Wie viel Energie strahlt die Erde im Strahlungsgleichgewicht im Mittel ab?",
+          "materiality": "material",
+          "concept": "So viel, wie sie von der Sonne absorbiert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "So viel, wie sie von der Sonne absorbiert."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Weniger, als sie absorbiert."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67SAPW410Y9Y01MMZEM",
+          "slug": "ph9-mehr-treibhausgase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=strahlungsgleichgewicht",
+          "question": "Was bewirken mehr Treibhausgase im einfachen Strahlungsmodell bei gleicher Sonneneinstrahlung?",
+          "materiality": "material",
+          "concept": "Ein neues Gleichgewicht bei höherer Oberflächentemperatur.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein neues Gleichgewicht bei höherer Oberflächentemperatur."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Erde absorbiert weniger Sonnenlicht."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS67WEYQ5S3MK5QWWW9TT",
+          "slug": "ph9-ohne-treibhausgase",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=strahlungsgleichgewicht",
+          "question": "Wie kalt wäre die Erdoberfläche im einfachen Strahlungsmodell ohne Treibhausgase, wenn sie im Mittel 240 W/m² Sonnenstrahlung absorbiert?",
+          "materiality": "material",
+          "concept": "Etwa −18 °C, also 255 K.",
+          "sample_solution": "Ohne Treibhausgase strahlt der Boden direkt ins All. Im Gleichgewicht muss er 240 W/m² abstrahlen; das gelingt bei etwa 255 K, also −18 °C. Erst die Gegenstrahlung der Atmosphäre macht die Oberfläche wärmer."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61K7NHVTH4J31E43K41",
+      "atom_uri": "urn:zam:atom:01M8PTS61K7NHVTH4J31E43K41",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-klimaquelle",
+      "title": "Eine Quelle zum Klimawandel physikalisch auswerten",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaquelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS61HEACEAN24CMX4C54N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS67YY8CGSS0RQ6HTB925",
+          "slug": "ph9-co2-ursprung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaquelle",
+          "question": "Woraus stammt das zusätzliche Kohlenstoffdioxid in der Atmosphäre vor allem?",
+          "materiality": "material",
+          "concept": "Aus der Verbrennung fossiler Energieträger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Aus der Verbrennung fossiler Energieträger."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Aus Vulkanausbrüchen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS681SGD9C155H2V4ZZQ9",
+          "slug": "ph9-mechanismus-co2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaquelle",
+          "question": "Welcher physikalische Vorgang verbindet mehr CO₂ mit einer wärmeren Erdoberfläche?",
+          "materiality": "material",
+          "concept": "CO₂ absorbiert Infrarotstrahlung und strahlt einen Teil zum Boden zurück.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "CO₂ absorbiert Infrarotstrahlung und strahlt einen Teil zum Boden zurück."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "CO₂ hält sichtbares Sonnenlicht zurück."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS6831DX04JCRRE3CKH3D",
+          "slug": "ph9-argumentationskette",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaquelle",
+          "question": "Aus welchen Gliedern besteht eine physikalisch schlüssige Argumentationskette zum menschengemachten Klimawandel?",
+          "materiality": "material",
+          "concept": "Beobachtung, Ursache, Mechanismus und Folge.",
+          "sample_solution": "Messungen zeigen die Erwärmung (Beobachtung). Zusätzliche Treibhausgase aus fossilen Energieträgern sind die Ursache. Sie absorbieren Infrarotstrahlung, die Gegenstrahlung wächst (Mechanismus). Daraus folgen etwa der Anstieg des Meeresspiegels und das Abschmelzen von Gletschern (Folge)."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61P04GA3X394E9Q1BSJ",
+      "atom_uri": "urn:zam:atom:01M8PTS61P04GA3X394E9Q1BSJ",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-klimaschutz",
+      "title": "Maßnahmen für den Klimaschutz bewerten",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60FYN4Y8NT0VBCW5RH5"
+        },
+        {
+          "atom_id": "01M8PTS61K7NHVTH4J31E43K41"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb3.2",
+          "topic_title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS686ADB7MXD8PQSKRRZN",
+          "slug": "ph9-energie-pt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaschutz",
+          "question": "Wie berechnest du die elektrische Energie aus Leistung P und Betriebsdauer t?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E=P\\cdot t",
+              "speech": "E gleich P mal t"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E=P\\cdot t",
+                  "speech": "E gleich P mal t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E=\\frac{P}{t}",
+                  "speech": "E gleich P durch t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS688FRZAES2QB3KNHQNZ",
+          "slug": "ph9-kwh-joule",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaschutz",
+          "question": "Wie viele Joule sind 1 kWh?",
+          "materiality": "material",
+          "concept": "3,6 MJ, also 3 600 000 J.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "3,6 MJ, also 3 600 000 J."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "1000 J."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68BXF1RCX0QESXS7VH5",
+          "slug": "ph9-standby-jahr",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimaschutz",
+          "question": "Ein Gerät braucht im Standby 5 W und steckt das ganze Jahr in der Steckdose. Wie viel Energie ist das pro Jahr?",
+          "materiality": "material",
+          "concept": "Etwa 44 kWh.",
+          "sample_solution": "Ein Jahr hat 365 · 24 h = 8760 h. Die Energie ist E = P · t = 5 W · 8760 h = 43 800 Wh, also etwa 44 kWh."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61RPSQKQANXM3FD0PMD",
+      "atom_uri": "urn:zam:atom:01M8PTS61RPSQKQANXM3FD0PMD",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-ozeane",
+      "title": "Ozeane: Energiespeicher und Meeresspiegel",
+      "domain": "physik/klima",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ozeane",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS617BV6KQP19AYJJ5EX7"
+        },
+        {
+          "atom_id": "01M8PTS61HEACEAN24CMX4C54N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "exam_relevant": false,
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS68D1FNARMHDF47WXGFT",
+          "slug": "ph9-meereis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ozeane",
+          "question": "Hebt schmelzendes Meereis den Meeresspiegel nennenswert an?",
+          "materiality": "material",
+          "concept": "Nein, schwimmendes Eis verdrängt bereits so viel Wasser, wie es beim Schmelzen ergibt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Nein, schwimmendes Eis verdrängt bereits so viel Wasser, wie es beim Schmelzen ergibt."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ja, genauso wie schmelzende Gletscher an Land."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68GE996FQKXKRQAX9E0",
+          "slug": "ph9-ozean-speicher",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ozeane",
+          "question": "Welche Eigenschaft des Wassers macht die Ozeane zu einem großen Energiespeicher?",
+          "materiality": "material",
+          "concept": "Seine große spezifische Wärmekapazität.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Seine große spezifische Wärmekapazität."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Seine geringe Dichte."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68K7QDCZKH5NF5539XA",
+          "slug": "ph9-ausdehnung-abschaetzung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=ozeane",
+          "question": "Eine 1000 m tiefe Wassersäule erwärmt sich um 0,5 K. Um wie viel steigt ihre Oberfläche, wenn sich Wasser um 0,0002 pro Kelvin ausdehnt?",
+          "materiality": "material",
+          "concept": "Um etwa 10 cm.",
+          "sample_solution": "Jeder Meter Wasser dehnt sich pro Kelvin um 0,0002 m aus: Δh = h · 0,0002 pro K · ΔT = 1000 m · 0,0002 · 0,5 = 0,1 m = 10 cm."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61VFAG9GMH3SH0MDH0V",
+      "atom_uri": "urn:zam:atom:01M8PTS61VFAG9GMH3SH0MDH0V",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-rueckkopplungen",
+      "title": "Rückkopplungen und Kippelemente im Klimasystem",
+      "domain": "physik/klima",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=rueckkopplungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS61HEACEAN24CMX4C54N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "exam_relevant": false,
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS68NG2VP3Q642GB0ZDQ5",
+          "slug": "ph9-eis-albedo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=rueckkopplungen",
+          "question": "Wie wirkt die Eis-Albedo-Rückkopplung bei einer Erwärmung: verstärkend oder dämpfend?",
+          "materiality": "material",
+          "concept": "Verstärkend.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Verstärkend."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Dämpfend."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68RDHS0TD05RHZDT0VG",
+          "slug": "ph9-kippelement",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=rueckkopplungen",
+          "question": "Was ist ein Kippelement im Klimasystem?",
+          "materiality": "material",
+          "concept": "Ein Teil des Klimasystems, der nach Überschreiten einer Schwelle in einen neuen, sich selbst erhaltenden Zustand übergeht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Teil des Klimasystems, der nach Überschreiten einer Schwelle in einen neuen, sich selbst erhaltenden Zustand übergeht."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Eine kurze, zufällige Wetterschwankung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68TV95GKRRG3DZ9SAZV",
+          "slug": "ph9-abstrahlung-daempfend",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=rueckkopplungen",
+          "question": "Warum ist die stärkere Abstrahlung einer wärmeren Erde eine dämpfende Rückkopplung?",
+          "materiality": "material",
+          "concept": "Die wärmere Erde gibt mehr Energie ins All ab und wirkt so der Erwärmung entgegen.",
+          "sample_solution": "Ein wärmerer Körper strahlt mehr Energie ab. Erwärmt sich die Erde, steigt ihre Abstrahlung ins All, bis Energiezufuhr und Energieabgabe wieder gleich sind. Die Folge der Erwärmung bremst also die Erwärmung."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS61XW0XHAQN4H6A0WA7P",
+      "atom_uri": "urn:zam:atom:01M8PTS61XW0XHAQN4H6A0WA7P",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-klimadebatte",
+      "title": "Alternative Erklärungen der Erderwärmung prüfen",
+      "domain": "physik/klima",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimadebatte",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS61K7NHVTH4J31E43K41"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb4.1",
+          "topic_title": "Klima",
+          "exam_relevant": false,
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS68XM0DRY5YFC2B9887K",
+          "slug": "ph9-stratosphaere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimadebatte",
+          "question": "Wie verhält sich die Stratosphäre, wenn mehr Treibhausgase die Hauptursache einer Erwärmung sind?",
+          "materiality": "material",
+          "concept": "Sie kühlt sich ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie kühlt sich ab."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie erwärmt sich wie die untere Atmosphäre."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS68ZZR0G8WAEAH9MQP8V",
+          "slug": "ph9-kalter-winter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimadebatte",
+          "question": "Warum widerlegt ein einzelner kalter Winter die globale Erwärmung nicht?",
+          "materiality": "material",
+          "concept": "Klima beschreibt langjährige Mittelwerte, nicht einzelnes Wetter.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Klima beschreibt langjährige Mittelwerte, nicht einzelnes Wetter."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Weil kalte Winter nur in einzelnen Ländern vorkommen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS6925QD9XNS16QZGNX30",
+          "slug": "ph9-hypothese-pruefen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=klimadebatte",
+          "question": "Eine Webseite erklärt die Erderwärmung mit einer stärkeren Sonne. Wie prüfst du diese Erklärung naturwissenschaftlich?",
+          "materiality": "material",
+          "concept": "Ich leite aus ihr eine Vorhersage ab und vergleiche sie mit Messungen.",
+          "sample_solution": "Eine stärkere Sonne würde die ganze Atmosphäre erwärmen, auch die Stratosphäre. Gemessen wird aber, dass sich die Stratosphäre abkühlt, während sich die untere Atmosphäre erwärmt. Die Vorhersage widerspricht der Messung; als Hauptursache scheidet die Sonne deshalb aus."
+        }
+      ]
+    },
+    {
+      "id": "01M8PTS6200382N4NMZD80FV5P",
+      "atom_uri": "urn:zam:atom:01M8PTS6200382N4NMZD80FV5P",
+      "namespace": "zam-academy-physik-gymnasium-9",
+      "slug": "ph9-daemmung",
+      "title": "Projekt: Wärmedämmung wie ein Stromkreis berechnen",
+      "domain": "physik/waermelehre",
+      "reduction": "classical",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=daemmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8PTS60ADXK0JJNS29C80H22"
+        },
+        {
+          "atom_id": "01M8PTS61CKGG9ZMH3BSDPXCRD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-9",
+          "topic_code": "lb4.2",
+          "topic_title": "Vertiefung prozessbezogener Kompetenzen anhand ausgewählter weiterer Inhalte",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "physik",
+          "topic_code": "lb4.2",
+          "topic_title": "Vertiefung prozessbezogener Kompetenzen anhand ausgewählter weiterer Inhalte",
+          "exam_relevant": false,
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8PTS694RHQYQ23PW7WKZ28N",
+          "slug": "ph9-analogie-spannung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=daemmung",
+          "question": "Welcher elektrischen Größe entspricht in der Analogie zur Wärmedämmung der Temperaturunterschied?",
+          "materiality": "material",
+          "concept": "Der Spannung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der Spannung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Der Stromstärke."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS696X5FMNVP70535WMG1",
+          "slug": "ph9-schichten-reihe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=daemmung",
+          "question": "Wie verhalten sich die Wärmewiderstände von Schichten, die hintereinander liegen?",
+          "materiality": "material",
+          "concept": "Sie addieren sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie addieren sich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nur der kleinste zählt."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8PTS6995NC6GDQMECGPCJVZ",
+          "slug": "ph9-fenster-parallel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-9/#lesson=daemmung",
+          "question": "Warum bringt eine noch dickere Wanddämmung wenig, wenn ein großes, schlecht dämmendes Fenster bleibt?",
+          "materiality": "material",
+          "concept": "Fenster und Wand liegen parallel; der große Wärmestrom durch das Fenster bleibt.",
+          "sample_solution": "Fenster und Wand bilden parallele Wege; ihre Wärmeströme addieren sich. Eine dickere Dämmung verkleinert nur den Strom durch die Wand. Ist der Strom durch das Fenster schon größer als der durch die Wand, ändert sich der Gesamtverlust kaum."
+        }
+      ]
+    }
+  ]
+}

@@ -158,9 +158,10 @@ describe.each(cells)(
       try {
         const oldItems = [];
         for (const source of mapping.sources) {
-          expect(getBundledCellTile(source.tile_id)).toBeDefined();
+          // The source cells retired to legacy/ in 0.71.0.
+          expect(getBundledCellTile(source.tile_id)).toBeUndefined();
           const bytes = readFileSync(
-            join(fixtures, "curriculum", basename(source.file)),
+            join(fixtures, "legacy", basename(source.file)),
           );
           expect(createHash("sha256").update(bytes).digest("hex")).toBe(
             source.sha256,

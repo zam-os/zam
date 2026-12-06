@@ -1,0 +1,2761 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:politik-gymnasium-10",
+  "version": "2026.12.0",
+  "title": "Politik und Gesellschaft 10 Gymnasium (ZAM Academy)",
+  "description": "Politik und Gesellschaft 10 Gymnasium Bayern (einstündig in HG, SG, NTG, MuG, WWG sowie zweistündig im SWG, LehrplanPLUS): Werte und Grundrechte im demokratischen Staat, politische Verantwortung, Medien und Bundestagswahlrecht, Zusammenwirken der Verfassungsorgane und Gesetzgebung sowie Grundzüge internationaler Zusammenarbeit. 30 Lektionen (21 gemeinsame Kernlektionen + 9 SWG-Vertiefungen) und 60 Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/pug/einstuendig",
+      "label": "ISB Bayern · LehrplanPLUS PuG 10 (HG, SG, NTG, MuG, WWG)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/pug/zweistuendig",
+      "label": "ISB Bayern · LehrplanPLUS PuG 10 (SWG)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/",
+      "label": "Grundgesetz · amtliches Inhaltsverzeichnis",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+      "label": "Grundgesetz · Präambel (Frieden in einem vereinten Europa)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_1.html",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_2.html",
+      "label": "Grundgesetz · Art. 2 (Freie Entfaltung der Persönlichkeit)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_5.html",
+      "label": "Grundgesetz · Art. 5 (Meinungs-, Presse- und Kunstfreiheit)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_8.html",
+      "label": "Grundgesetz · Art. 8 (Versammlungsfreiheit)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_9.html",
+      "label": "Grundgesetz · Art. 9 (Vereinigungs- und Koalitionsfreiheit)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_17.html",
+      "label": "Grundgesetz · Art. 17 (Petitionsrecht)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_20.html",
+      "label": "Grundgesetz · Art. 20 (Verfassungsprinzipien und Widerstandsrecht)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_21.html",
+      "label": "Grundgesetz · Art. 21 (Politische Parteien)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_23.html",
+      "label": "Grundgesetz · Art. 23 (Europäische Union)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_24.html",
+      "label": "Grundgesetz · Art. 24 (Systeme kollektiver Sicherheit)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_25.html",
+      "label": "Grundgesetz · Art. 25 (Vorrang des Völkerrechts)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_26.html",
+      "label": "Grundgesetz · Art. 26 (Verbot des Angriffskrieges)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_38.html",
+      "label": "Grundgesetz · Art. 38 (Wahlrechtsgrundsätze und freies Mandat)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_50.html",
+      "label": "Grundgesetz · Art. 50 (Aufgaben des Bundesrates)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_54.html",
+      "label": "Grundgesetz · Art. 54 (Wahl des Bundespräsidenten)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_63.html",
+      "label": "Grundgesetz · Art. 63 (Wahl des Bundeskanzlers)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_65.html",
+      "label": "Grundgesetz · Art. 65 (Richtlinien-, Ressort- und Kollegialprinzip)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_67.html",
+      "label": "Grundgesetz · Art. 67 (Konstruktives Misstrauensvotum)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_68.html",
+      "label": "Grundgesetz · Art. 68 (Vertrauensfrage)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_76.html",
+      "label": "Grundgesetz · Art. 76 (Gesetzesvorlagen)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_77.html",
+      "label": "Grundgesetz · Art. 77 (Beschlussfassung und Vermittlungsausschuss)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_79.html",
+      "label": "Grundgesetz · Art. 79 (Verfassungsänderung und Ewigkeitsklausel)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_93.html",
+      "label": "Grundgesetz · Art. 93 (Zuständigkeit des Bundesverfassungsgerichts)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/partg/",
+      "label": "Parteiengesetz (PartG) · amtliche Fassung",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bwahlg/",
+      "label": "Bundeswahlgesetz (BWahlG) · amtliche Fassung",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/",
+      "label": "bpb · Das Politiklexikon",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/",
+      "label": "bpb · Das Rechtslexikon",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/",
+      "label": "bpb · Deutsche Demokratie",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/",
+      "label": "bpb · einfach POLITIK",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/parteien/",
+      "label": "bpb · Themenfeld Parteien",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/",
+      "label": "bpb · Wahlen in Deutschland",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/bundestagswahlen/",
+      "label": "bpb · Bundestagswahlen",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/medien-journalismus/",
+      "label": "bpb · Medien und Journalismus",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/informationen-waehler/wahlsystem.html",
+      "label": "Bundeswahlleiterin · Wahlsystem zur Bundestagswahl 2025",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundestag.de/parlament/aufgaben",
+      "label": "Deutscher Bundestag · Funktion und Aufgaben",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468",
+      "label": "Deutscher Bundestag · Weg der Gesetzgebung",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundestag.de/abgeordnete",
+      "label": "Deutscher Bundestag · Abgeordnete und Arbeitsweise",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundestag.de/ausschuesse/a02_Petitionsausschuss",
+      "label": "Deutscher Bundestag · Petitionsausschuss",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.mitmischen.de/",
+      "label": "mitmischen.de · Jugendportal des Deutschen Bundestags",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.lobbyregister.bundestag.de/startseite",
+      "label": "Deutscher Bundestag · Lobbyregister",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundesrat.de/DE/homepage/homepage-node.html",
+      "label": "Bundesrat · Aufgaben und Mitwirkung der Länder",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundesregierung.de/breg-de",
+      "label": "Bundesregierung · Aufgaben und Arbeitsweise",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bundespraesident.de/DE/amt-und-aufgaben/amt-und-aufgaben_node.html",
+      "label": "Bundespräsident · Amt und Aufgaben",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.auswaertiges-amt.de/de",
+      "label": "Auswärtiges Amt · Deutsche Außenpolitik",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.bmz.de/de",
+      "label": "BMZ · Entwicklungspolitik und internationale Kooperation",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_de",
+      "label": "Europäische Union · Institutionen und Organe",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://unric.org/de/die-charta-der-vereinten-nationen/",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+      "label": "NATO · Nordatlantikvertrag (Originaltext)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://www.osce.org/",
+      "label": "OSZE · Organization for Security and Co-operation in Europe",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Politik",
+      "label": "Wikipedia · Politik",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Staat",
+      "label": "Wikipedia · Staat",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Leviathan_(Thomas_Hobbes)",
+      "label": "Wikipedia · Leviathan (Thomas Hobbes)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Absolutismus",
+      "label": "Wikipedia · Absolutismus",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Nationalsozialismus",
+      "label": "Wikipedia · Nationalsozialismus",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Menschenw%C3%BCrde",
+      "label": "Wikipedia · Menschenwürde",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Grundrecht_(Deutschland)",
+      "label": "Wikipedia · Grundrechte (Deutschland)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Meinungsfreiheit",
+      "label": "Wikipedia · Meinungsfreiheit",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Streitbare_Demokratie",
+      "label": "Wikipedia · Streitbare Demokratie",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Karikatur",
+      "label": "Wikipedia · Karikatur",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Volkssouver%C3%A4nit%C3%A4t",
+      "label": "Wikipedia · Volkssouveränität",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/B%C3%BCrgerinitiative",
+      "label": "Wikipedia · Bürgerinitiative",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Pluralismus_(Politik)",
+      "label": "Wikipedia · Pluralismus (Politik)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Filterblase",
+      "label": "Wikipedia · Filterblase",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Interessenverband",
+      "label": "Wikipedia · Interessenverband",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Lobbyismus",
+      "label": "Wikipedia · Lobbyismus",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Politische_Partei",
+      "label": "Wikipedia · Politische Partei",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Wahlrechtsgrunds%C3%A4tze",
+      "label": "Wikipedia · Wahlrechtsgrundsätze",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bundestagswahlrecht",
+      "label": "Wikipedia · Bundestagswahlrecht",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Politikzyklus",
+      "label": "Wikipedia · Politikzyklus",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Verfassungsorgan",
+      "label": "Wikipedia · Verfassungsorgan",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gewaltenteilung",
+      "label": "Wikipedia · Gewaltenteilung",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Parlamentarisches_Regierungssystem",
+      "label": "Wikipedia · Parlamentarisches Regierungssystem",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bundeskanzler_(Deutschland)",
+      "label": "Wikipedia · Bundeskanzler (Deutschland)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Konstruktives_Misstrauensvotum",
+      "label": "Wikipedia · Konstruktives Misstrauensvotum",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Freies_Mandat",
+      "label": "Wikipedia · Freies Mandat",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Deutscher_Bundestag",
+      "label": "Wikipedia · Deutscher Bundestag",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
+      "label": "Wikipedia · Bundesrat (Deutschland)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Deutschland)",
+      "label": "Wikipedia · Bundespräsident (Deutschland)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bundesverfassungsgericht",
+      "label": "Wikipedia · Bundesverfassungsgericht",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gesetzgebungsverfahren_(Deutschland)",
+      "label": "Wikipedia · Gesetzgebungsverfahren (Deutschland)",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Vermittlungsausschuss",
+      "label": "Wikipedia · Vermittlungsausschuss",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Au%C3%9Fenpolitik_der_Bundesrepublik_Deutschland",
+      "label": "Wikipedia · Außenpolitik der Bundesrepublik Deutschland",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Vereinte_Nationen",
+      "label": "Wikipedia · Vereinte Nationen",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+      "label": "Wikipedia · Europäische Union",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/NATO",
+      "label": "Wikipedia · NATO",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Europarat",
+      "label": "Wikipedia · Europarat",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Organisation_f%C3%BCr_Sicherheit_und_Zusammenarbeit_in_Europa",
+      "label": "Wikipedia · OSZE",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/G7",
+      "label": "Wikipedia · G7",
+      "checked": "2026-12-04"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Multilateralismus",
+      "label": "Wikipedia · Multilateralismus",
+      "checked": "2026-12-04"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M91AF73FKTZ2RGVJ20QAQ871",
+      "atom_uri": "urn:zam:atom:01M91AF73FKTZ2RGVJ20QAQ871",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-politik-vorerfahrungen",
+      "title": "Politik im Alltag: eigene Vorerfahrungen und Grundhaltungen",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politik-vorerfahrungen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74DJ6E82GGN07WAA5RQ",
+          "slug": "pg10-politik-vorerfahrungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran lässt sich erkennen, dass eine Alltagssituation eine politische Dimension besitzt?",
+          "concept": "Daran, dass verbindliche Regeln für viele Menschen ausgehandelt und durchgesetzt werden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politik-vorerfahrungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Daran, dass verbindliche Regeln für viele Menschen ausgehandelt und durchgesetzt werden.",
+              "Daran, dass nur Ministerien in Berlin ohne Betroffene darüber beraten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Daran, dass alle Beteiligten schon vorab dieselbe persönliche Erfahrung teilen.",
+              "reason": "Verwechselt gleichartige Erfahrungen mit der Notwendigkeit verbindlicher Regelung von Konflikten."
+            },
+            {
+              "text": "Daran, dass eine Frage ausschließlich als unverbindliche Freizeitmeinung im Freundeskreis bleibt.",
+              "reason": "Politisch wird ein Thema erst durch kollektive Verbindlichkeit statt bloß privater Meinung."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74EJYV6R9MNEK5W6MH3",
+          "slug": "pg10-politik-vorerfahrungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidest du bei einem Streitthema im Alltag spontane Vorerfahrung von einer begründeten politischen Grundhaltung?",
+          "concept": "Während spontane Vorerfahrungen vom eigenen Nutzen ausgehen, prüft eine begründete Grundhaltung systematisch Interessen, betroffene Grundwerte wie Freiheit oder Gerechtigkeit sowie Folgen für alle Beteiligten.",
+          "sample_solution": "Während spontane Vorerfahrungen vom eigenen Nutzen ausgehen, prüft eine begründete Grundhaltung systematisch Interessen, betroffene Grundwerte wie Freiheit oder Gerechtigkeit sowie Folgen für alle Beteiligten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politik-vorerfahrungen"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73GGKYBRGSQ1RWF3S7Z",
+      "atom_uri": "urn:zam:atom:01M91AF73GGKYBRGSQ1RWF3S7Z",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-werte-normen-inselspiel",
+      "title": "Werte, Normen und Regeln: das Inselspiel als Modell",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-werte-normen-inselspiel",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73FKTZ2RGVJ20QAQ871",
+          "reason": "Baut auf der Einsicht in verbindliche Gemeinschaftsregeln auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74FFY65BXSKVW2X8T0M",
+          "slug": "pg10-werte-normen-inselspiel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Schutzaufgabe erfüllen Grundrechte selbst dann, wenn Entscheidungen nach dem Mehrheitsprinzip fallen?",
+          "concept": "Sie ziehen auch der Mehrheit Grenzen, damit Einzelne und Minderheiten geschützt bleiben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-werte-normen-inselspiel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ziehen auch der Mehrheit Grenzen, damit Einzelne und Minderheiten geschützt bleiben.",
+              "Sie ersetzen jede einzelne Gruppenabstimmung durch ein unbefristetes Einzelveto."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie erlauben der größeren Gruppe, Minderheiten bei Bedarf alle Mitspracherechte zu entziehen.",
+              "reason": "Kehrt den Schutzsinn von Grundrechten gegen Übergriffe einer Mehrheit ins Gegenteil um."
+            },
+            {
+              "text": "Sie beschreiben nur unverbindliche Wünsche, die hinter reiner Mehrheitsmacht zurückstehen.",
+              "reason": "Verkennt, dass Grundrechte rechtlich bindende Schranken für jede Mehrheit darstellen."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74GEFBZW84CRTQD9NQV",
+          "slug": "pg10-werte-normen-inselspiel-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre am Modell des Inselspiels den Unterschied zwischen Werten, Normen und Grundrechten.",
+          "concept": "Werte sind übergeordnete Leitvorstellungen wie Fairness und Sicherheit; Normen setzen sie in konkrete Verhaltensregeln um; Grundrechte sichern als unverfügbare Schutzregeln Freiheit und Würde jedes Einzelnen auch gegenüber Mehrheiten.",
+          "sample_solution": "Werte sind übergeordnete Leitvorstellungen wie Fairness und Sicherheit; Normen setzen sie in konkrete Verhaltensregeln um; Grundrechte sichern als unverfügbare Schutzregeln Freiheit und Würde jedes Einzelnen auch gegenüber Mehrheiten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-werte-normen-inselspiel"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73HNGDAKDNGQRYREWW5",
+      "atom_uri": "urn:zam:atom:01M91AF73HNGDAKDNGQRYREWW5",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-staatstheorie-hobbes",
+      "title": "Staatstheorie und Staatsfunktionen: Thomas Hobbes’ Leviathan",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-staatstheorie-hobbes",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73GGKYBRGSQ1RWF3S7Z",
+          "reason": "Vertieft die Notwendigkeit gemeinsamer Regeln staatstheoretisch."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74H3RBXMCK42D4ZR4SS",
+          "slug": "pg10-staatstheorie-hobbes-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum schließen die Menschen in Thomas Hobbes’ Staatstheorie „Leviathan“ einen Gesellschaftsvertrag?",
+          "concept": "Sie verzichten auf private Selbstjustiz, damit ein staatliches Gewaltmonopol inneren Frieden sichert.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-staatstheorie-hobbes",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verzichten auf private Selbstjustiz, damit ein staatliches Gewaltmonopol inneren Frieden sichert.",
+              "Sie schaffen jedes Gesetz ab, um Konflikte völlig frei unter sich auszutragen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie richten sofort geheime Parlamentswahlen mit regelmäßigen Koalitionswechseln ein.",
+              "reason": "Projiziert den modernen demokratischen Parteienstaat fälschlich in Hobbes’ absoluten Souverän."
+            },
+            {
+              "text": "Sie übertragen mehreren rivalisierenden Ritterbünden dauerhaft das Recht zur Privatfehde.",
+              "reason": "Hobbes begründet gerade das Ende privater Gegengewalt durch eine zentrale Staatsmacht."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74JTK688E72P7DBP749",
+          "slug": "pg10-staatstheorie-hobbes-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin übernimmt der moderne demokratische Verfassungsstaat Thomas Hobbes’ Grundgedanken, und wo widerspricht er ihm bewusst?",
+          "concept": "Der Verfassungsstaat übernimmt das staatliche Gewaltmonopol gegen Selbstjustiz, lehnt aber Hobbes’ unkontrollierten Herrscher ab und bindet alle Staatsgewalt an Grundrechte, Gewaltenteilung und Wahlen.",
+          "sample_solution": "Der Verfassungsstaat übernimmt das staatliche Gewaltmonopol gegen Selbstjustiz, lehnt aber Hobbes’ unkontrollierten Herrscher ab und bindet alle Staatsgewalt an Grundrechte, Gewaltenteilung und Wahlen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-staatstheorie-hobbes"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73J9493E51XRK6N3A90",
+      "atom_uri": "urn:zam:atom:01M91AF73J9493E51XRK6N3A90",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-historische-gegenbilder",
+      "title": "Demokratische Werte im historischen Kontrast: Absolutismus und NS-Diktatur",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-historische-gegenbilder",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73HNGDAKDNGQRYREWW5",
+          "reason": "Vergleicht absolute Machtkonzentration mit der NS-Diktatur und dem Rechtsstaat."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74KF3ZK8BQKJK54YFZP",
+          "slug": "pg10-historische-gegenbilder-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet die Stellung der Bevölkerung im Absolutismus im Vergleich zum demokratischen Rechtsstaat?",
+          "concept": "Bewohner galten als rechtlich abgestufte Untertanen ohne einklagbare Grundrechte gegenüber fürstlicher Macht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-historische-gegenbilder",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bewohner galten als rechtlich abgestufte Untertanen ohne einklagbare Grundrechte gegenüber fürstlicher Macht.",
+              "Alle Stände wählten in gleichen geheimen Wahlen eine vom Monarchen unabhängige Regierung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Unabhängige Verfassungsrichter hoben jederzeit belastende Dekrete des Königs wegen Art. 1 GG auf.",
+              "reason": "Im Absolutismus gab es weder geschriebene Grundrechte noch Gewaltenteilung gegen den Monarchen."
+            },
+            {
+              "text": "Geistliche, Adelige und Bauern besaßen vor Gericht und Parlament stets dieselben Mitbestimmungsrechte.",
+              "reason": "Verkennt die Ungleichheit der Ständegesellschaft als typisches Merkmal des Absolutismus."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74M4BA9CTRBAGSGMCQF",
+          "slug": "pg10-historische-gegenbilder-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum formuliert das Grundgesetz von 1949 Art. 1, Gewaltenteilung und Ewigkeitsklausel als historische Antwort auf die NS-Diktatur?",
+          "concept": "Weil die NS-Diktatur Grundrechte, Parlament und unabhängige Justiz ausschaltete und systematischen Terror verübte, verankerte das Grundgesetz unantastbare Menschenwürde, unmittelbare Grundrechtsbindung und Machtbegrenzung als Schutz gegen Willkür.",
+          "sample_solution": "Weil die NS-Diktatur Grundrechte, Parlament und unabhängige Justiz ausschaltete und systematischen Terror verübte, verankerte das Grundgesetz unantastbare Menschenwürde, unmittelbare Grundrechtsbindung und Machtbegrenzung als Schutz gegen Willkür.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-historische-gegenbilder"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73KV31GCFCXNQQNQSFY",
+      "atom_uri": "urn:zam:atom:01M91AF73KV31GCFCXNQQNQSFY",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-menschenwuerde-grundrechte",
+      "title": "Menschenwürde (Art. 1 GG) sowie Menschen- und Bürgerrechte (Art. 2–19 GG)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-menschenwuerde-grundrechte",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73GGKYBRGSQ1RWF3S7Z",
+          "reason": "Konkretisiert Grundrechte als Schutzordnung im Grundgesetz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74NJHQ5K0VXJYVRKT2Y",
+          "slug": "pg10-menschenwuerde-grundrechte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie unterscheidet der Wortlaut des Grundgesetzes Menschenrechte von Bürgerrechten?",
+          "concept": "Menschenrechte stehen jedem Menschen in Deutschland zu, Bürgerrechte dem Wortlaut nach Deutschen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-menschenwuerde-grundrechte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschenrechte stehen jedem Menschen in Deutschland zu, Bürgerrechte dem Wortlaut nach Deutschen.",
+              "Menschenrechte gelten ab der Volljährigkeit, Bürgerrechte dagegen bereits seit der Geburt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bürgerrechte gelten als unverbindliche Leitziele, Menschenrechte binden allein Privatvereine.",
+              "reason": "Nach Art. 1 Abs. 3 GG binden alle Grundrechte sämtliche drei Staatsgewalten unmittelbar."
+            },
+            {
+              "text": "Menschenrechte schützt nur die Polizei vor Ort, Bürgerrechte ausschließlich die Europäische Union.",
+              "reason": "Vermengt grundrechtlichen Geltungsbereich mit organisatorischen Zuständigkeiten."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74P8HVNSW37EABVS2FY",
+          "slug": "pg10-menschenwuerde-grundrechte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche doppelte Verpflichtung legt Art. 1 Abs. 1 GG dem Staat auf, und warum greift die Menschenwürde auch bei Debatten in sozialen Netzwerken?",
+          "concept": "Der Staat muss die Menschenwürde selbst achten und zugleich vor Übergriffen schützen; in sozialen Netzwerken deckt Art. 5 GG zwar harte Sachkritik, doch herabwürdigende Erniedrigung oder Drohung verletzt Würde und Ehre anderer.",
+          "sample_solution": "Der Staat muss die Menschenwürde selbst achten und zugleich vor Übergriffen schützen; in sozialen Netzwerken deckt Art. 5 GG zwar harte Sachkritik, doch herabwürdigende Erniedrigung oder Drohung verletzt Würde und Ehre anderer.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-menschenwuerde-grundrechte"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73MSX5CNAEYQ9ACNYCM",
+      "atom_uri": "urn:zam:atom:01M91AF73MSX5CNAEYQ9ACNYCM",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-grundrechte-spannungsfeld",
+      "title": "Grundrechte im Spannungsverhältnis: Meinungsfreiheit und ihre Grenzen",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-grundrechte-spannungsfeld",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73KV31GCFCXNQQNQSFY",
+          "reason": "Wendet die Grundrechtsbindung auf Grundrechtskollisionen an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74Q0BH72D9Y81EG39WP",
+          "slug": "pg10-grundrechte-spannungsfeld-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Schranken nennt Art. 5 Abs. 2 GG ausdrücklich für die Meinungsfreiheit?",
+          "concept": "Allgemeine Gesetze, gesetzliche Bestimmungen zum Jugendschutz sowie das Recht der persönlichen Ehre.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-grundrechte-spannungsfeld",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Allgemeine Gesetze, gesetzliche Bestimmungen zum Jugendschutz sowie das Recht der persönlichen Ehre.",
+              "Haushaltssparziele, Beschlüsse von Schulkonferenzen sowie parteiinterne Satzungen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Wünsche lokaler Behörden, Umfragewerte von Parteien sowie private Nutzungsbedingungen im Netz.",
+              "reason": "Nur die in Art. 5 Abs. 2 GG benannten verfassungsmäßigen Schranken dürfen eingreifen."
+            },
+            {
+              "text": "Einstimmige Gemeinderatsvoten, allgemeine Höflichkeitsregeln sowie bloße Geschmacksurteile.",
+              "reason": "Unbequeme Meinungen dürfen nicht wegen bloßer Missbilligung verboten werden."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74R2HR0FDG0CBWKBES4",
+          "slug": "pg10-grundrechte-spannungsfeld-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Prüfschritte verlangt das Rechtsstaatsprinzip beim Grundsatz der Verhältnismäßigkeit, wenn in ein Grundrecht eingegriffen wird?",
+          "concept": "Ein Grundrechtseingriff braucht ein Gesetz und einen legitimen Zweck; er muss geeignet (wirksam), erforderlich (mildestes gleich wirksames Mittel) sowie angemessen sein, um praktische Konkordanz zwischen beiden Rechten zu wahren.",
+          "sample_solution": "Ein Grundrechtseingriff braucht ein Gesetz und einen legitimen Zweck; er muss geeignet (wirksam), erforderlich (mildestes gleich wirksames Mittel) sowie angemessen sein, um praktische Konkordanz zwischen beiden Rechten zu wahren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-grundrechte-spannungsfeld"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73NHF5WZDEJMMGV47S1",
+      "atom_uri": "urn:zam:atom:01M91AF73NHF5WZDEJMMGV47S1",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-verfassungskern-wehrhafte-demokratie",
+      "title": "Verfassungskern und wehrhafte Demokratie (Art. 1, 20 und 79 Abs. 3 GG)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungskern-wehrhafte-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73KV31GCFCXNQQNQSFY",
+          "reason": "Verbindet Art. 1 GG mit Art. 20 und Art. 79 Abs. 3 GG."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74S70FQP2BFCG0ASPPT",
+          "slug": "pg10-verfassungskern-wehrhafte-demokratie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was schützt die Ewigkeitsklausel des Art. 79 Abs. 3 GG selbst vor Zweidrittelmehrheiten?",
+          "concept": "Bundesstaatlichkeit, Länderbeteiligung bei Gesetzen sowie die Grundsätze der Artikel 1 und 20 GG.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungskern-wehrhafte-demokratie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bundesstaatlichkeit, Länderbeteiligung bei Gesetzen sowie die Grundsätze der Artikel 1 und 20 GG.",
+              "Alle Paragrafen des Bürgerlichen Gesetzbuchs sowie jede konkrete Schulferienordnung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sämtliche einzelnen Verfassungsartikel ohne jede Möglichkeit zur Zweidrittelreform.",
+              "reason": "Nach Art. 79 Abs. 2 GG sind Anpassungen außerhalb des Verfassungskerns durchaus zulässig."
+            },
+            {
+              "text": "Allein die Amtszeit des Bundespräsidenten sowie die Geschäftsordnung des Bundesrates.",
+              "reason": "Art. 79 Abs. 3 GG schützt die tragenden Strukturprinzipien und die Menschenwürde."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74TEY7S412AMQ4G2W6H",
+          "slug": "pg10-verfassungskern-wehrhafte-demokratie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum greifen Art. 1, Art. 20 und Art. 79 Abs. 3 GG im Konzept der wehrhaften Demokratie wie ein Schutzschloss ineinander?",
+          "concept": "Art. 1 GG sichert Menschenwürde und Grundrechtsbindung, Art. 20 GG verankert Demokratie, Rechts-, Sozial- und Bundesstaat samt Gewaltenteilung, und Art. 79 Abs. 3 GG entzieht diesen Kern jeder legalen Abschaffung von innen.",
+          "sample_solution": "Art. 1 GG sichert Menschenwürde und Grundrechtsbindung, Art. 20 GG verankert Demokratie, Rechts-, Sozial- und Bundesstaat samt Gewaltenteilung, und Art. 79 Abs. 3 GG entzieht diesen Kern jeder legalen Abschaffung von innen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungskern-wehrhafte-demokratie"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73P4R2GAD7YS0X60A40",
+      "atom_uri": "urn:zam:atom:01M91AF73P4R2GAD7YS0X60A40",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-karikaturen-grundrechte",
+      "title": "Mediale Debatten über Grundrechte: politische Karikaturen auswerten",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-karikaturen-grundrechte",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73MSX5CNAEYQ9ACNYCM",
+          "reason": "Überträgt Grundrechtskonflikte auf politische Karikaturen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Werte leben im demokratischen Staat",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74VWBPPTEC5TVX9ZATY",
+          "slug": "pg10-karikaturen-grundrechte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Reihenfolge solltest du eine politische Karikatur methodisch auswerten?",
+          "concept": "Zuerst Bildelemente und Quelle neutral beschreiben, danach Symbole im Kontext deuten, zuletzt beurteilen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-karikaturen-grundrechte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst Bildelemente und Quelle neutral beschreiben, danach Symbole im Kontext deuten, zuletzt beurteilen.",
+              "Zuerst das eigene politische Urteil fällen, danach nur zum Urteil passende Bildelemente suchen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Allein die Sprechblase nachschlagen und auf Kontextangaben wie Datum und Quelle verzichten.",
+              "reason": "Ohne Kontext und Beschreibung von Überzeichnungen bleiben Aussageabsicht und Einseitigkeit unklar."
+            },
+            {
+              "text": "Eine Karikatur wie ein neutrales Pressefoto behandeln und jede satirische Übertreibung ignorieren.",
+              "reason": "Gerade Überzeichnung, Kontrast und Symbolik transportieren die meinungsbildende These."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74WZX056TWCGR0HGN37",
+          "slug": "pg10-karikaturen-grundrechte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum schützt Art. 5 GG politische Karikaturen besonders weitgehend, und wo endet dieser Schutz trotzdem?",
+          "concept": "Satire und Überzeichnung decken Missstände zu spitzen Debattenbeiträgen auf und sind durch Meinungs-, Presse- und Kunstfreiheit geschützt; unzulässig wird eine Karikatur bei Verletzung der Menschenwürde oder gezielter Verleumdung.",
+          "sample_solution": "Satire und Überzeichnung decken Missstände zu spitzen Debattenbeiträgen auf und sind durch Meinungs-, Presse- und Kunstfreiheit geschützt; unzulässig wird eine Karikatur bei Verletzung der Menschenwürde oder gezielter Verleumdung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-karikaturen-grundrechte"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73QPV4TPA7KV9V1MBF0",
+      "atom_uri": "urn:zam:atom:01M91AF73QPV4TPA7KV9V1MBF0",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-mitwirkung-volkssouveraenitaet",
+      "title": "Politische Mitwirkung und Volkssouveränität: Chancen und Grenzen",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-mitwirkung-volkssouveraenitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73NHF5WZDEJMMGV47S1",
+          "reason": "Knüpft am Demokratieprinzip aus Art. 20 Abs. 2 GG an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74XGJRJMM36XCHF4G45",
+          "slug": "pg10-mitwirkung-volkssouveraenitaet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen rechtlichen Vorteil hat eine förmliche Petition nach Art. 17 GG gegenüber einer Umfrage auf einer Privatplattform?",
+          "concept": "Der Petitionsausschuss des Parlaments muss das Anliegen sachlich prüfen und begründet beantworten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-mitwirkung-volkssouveraenitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Petitionsausschuss des Parlaments muss das Anliegen sachlich prüfen und begründet beantworten.",
+              "Bereits fünfhundert Unterschriften ersetzen unmittelbar die dritte Lesung im Deutschen Bundestag."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine förmliche Petition schaltet den Gemeinderat aus und beschließt sofort den Haushalt.",
+              "reason": "Das Petitionsrecht begründet ein Prüf- und Antwortrecht, keine eigene Beschlussgewalt."
+            },
+            {
+              "text": "Private Online-Abstimmungen verpflichten den Bundesrat binnen vierzehn Tagen zur Gesetzesänderung.",
+              "reason": "Private Plattformen erzeugen öffentlichen Druck, aber keinerlei rechtliche Prüfpflicht."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF74Y44WNZF08RHA4YCH4",
+          "slug": "pg10-mitwirkung-volkssouveraenitaet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche politische Beteiligungsformen außerhalb von Wahlen hinsichtlich ihrer typischen Chancen und rechtlichen Grenzen.",
+          "concept": "Petitionen erzwingen parlamentarische Prüfung, Bürgerinitiativen und Demonstrationen erzeugen öffentliche Aufmerksamkeit und Druck; ihnen fehlt jedoch eigene Gesetzgebungsmacht, sodass tragfähige Argumente und Partner in den Gremien nötig bleiben.",
+          "sample_solution": "Petitionen erzwingen parlamentarische Prüfung, Bürgerinitiativen und Demonstrationen erzeugen öffentliche Aufmerksamkeit und Druck; ihnen fehlt jedoch eigene Gesetzgebungsmacht, sodass tragfähige Argumente und Partner in den Gremien nötig bleiben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-mitwirkung-volkssouveraenitaet"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73RJBTVFA0CRS4XHPHB",
+      "atom_uri": "urn:zam:atom:01M91AF73RJBTVFA0CRS4XHPHB",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-pluralismus-medien-interessen",
+      "title": "Pluralistische Demokratie: Meinungs- und Interessenvielfalt",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-pluralismus-medien-interessen",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73QPV4TPA7KV9V1MBF0",
+          "reason": "Baut auf organisierter und öffentlicher Beteiligung auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF74Z014DG89HZGTCP23Q",
+          "slug": "pg10-pluralismus-medien-interessen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie entsteht das Gemeinwohl nach dem Verständnis einer pluralistischen Demokratie?",
+          "concept": "Es wird im offenen, verfassungstreuen Wettbewerb verschiedener Gruppen und Medien immer wieder ausgehandelt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-pluralismus-medien-interessen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wird im offenen, verfassungstreuen Wettbewerb verschiedener Gruppen und Medien immer wieder ausgehandelt.",
+              "Es wird vorab verbindlich von einer staatlichen Planungskommission ohne Streit festgelegt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es folgt automatisch allein aus den Stellungnahmen der finanzstärksten Wirtschaftsverbände.",
+              "reason": "Ungleiche Organisationsmacht ist gerade eine Gefahr, der Parlament und freie Medien gegensteuern."
+            },
+            {
+              "text": "Es existiert nur dort, wo alle Bürgerinnen und Bürger vorab derselben Partei angehören.",
+              "reason": "Pluralismus anerkennt unterschiedliche Lebenslagen und Werte gerade als demokratischen Normalfall."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF750ZAN7JJ9G7R7XAH6K",
+          "slug": "pg10-pluralismus-medien-interessen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Spielregeln braucht eine pluralistische Demokratie, und welche besondere Aufgabe haben dabei Massenmedien?",
+          "concept": "Gruppen müssen Verfassung, Gewaltfreiheit, Kompromissbereitschaft und Minderheitenschutz anerkennen; Massenmedien informieren breit, ordnen Positionen ein und kontrollieren Politik sowie gut finanzierte Teilinteressen öffentlich.",
+          "sample_solution": "Gruppen müssen Verfassung, Gewaltfreiheit, Kompromissbereitschaft und Minderheitenschutz anerkennen; Massenmedien informieren breit, ordnen Positionen ein und kontrollieren Politik sowie gut finanzierte Teilinteressen öffentlich.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-pluralismus-medien-interessen"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73S3P17G9A0D7660SK7",
+      "atom_uri": "urn:zam:atom:01M91AF73S3P17G9A0D7660SK7",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-filterblasen-urteilsbildung",
+      "title": "Filterblasen durchschauen und differenziert urteilen",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-filterblasen-urteilsbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73RJBTVFA0CRS4XHPHB",
+          "reason": "Prüft mediale Informationsbedingungen für eigene Urteile."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF751J8BMFB4X1TDAB677",
+          "slug": "pg10-filterblasen-urteilsbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheiden sich Sachurteil und Werturteil bei der politischen Meinungsbildung?",
+          "concept": "Das Sachurteil klärt belegbare Fakten und Folgen, das Werturteil wägt Maßstäbe wie Gerechtigkeit ab.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-filterblasen-urteilsbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Sachurteil klärt belegbare Fakten und Folgen, das Werturteil wägt Maßstäbe wie Gerechtigkeit ab.",
+              "Das Sachurteil enthält nur eigene Gefühle, das Werturteil gibt ausschließlich Gesetzestexte wieder."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beide Begriffe bezeichnen gleichbedeutend kurze Schlagworte aus einem empfohlenen Social-Media-Feed.",
+              "reason": "Kritische Urteilsbildung trennt überprüfbare Empirie bewusst von begründeter Bewertung."
+            },
+            {
+              "text": "Das Werturteil steht immer am Anfang jeder Recherche, bevor überhaupt Daten eingesehen werden.",
+              "reason": "Ohne solides Sachurteil auf geprüfter Datenbasis bleibt ein Werturteil bloßes Bauchgefühl."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF752STVH0WR084GVBK3K",
+          "slug": "pg10-filterblasen-urteilsbildung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie entstehen Filterblasen im Netz, und mit welchen Schritten gelangst du trotzdem zu einem differenzierten politischen Urteil?",
+          "concept": "Algorithmen verstärken klickstarke, einseitige Inhalte nach bisherigen Vorlieben; Gegenstrategien sind Urheber- und Belegprüfung, Vergleich unabhängiger Medien, aktive Suche nach Gegenargumenten sowie Trennung von Sach- und Werturteil.",
+          "sample_solution": "Algorithmen verstärken klickstarke, einseitige Inhalte nach bisherigen Vorlieben; Gegenstrategien sind Urheber- und Belegprüfung, Vergleich unabhängiger Medien, aktive Suche nach Gegenargumenten sowie Trennung von Sach- und Werturteil.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-filterblasen-urteilsbildung"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73TQK58M7S7ZBM39YAE",
+      "atom_uri": "urn:zam:atom:01M91AF73TQK58M7S7ZBM39YAE",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-interessengruppen-gemeinwohl",
+      "title": "Interessengruppen, Verbände und NGOs zwischen Partikularinteresse und Gemeinwohl",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-interessengruppen-gemeinwohl",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73RJBTVFA0CRS4XHPHB",
+          "reason": "Vertieft organisierte Interessenvertretung im Blick auf Gemeinwohl."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75321JMWZKXFYW9QF3G",
+          "slug": "pg10-interessengruppen-gemeinwohl-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Zweck erfüllt das gesetzliche Lobbyregister beim Deutschen Bundestag?",
+          "concept": "Es legt öffentlich offen, welche Interessenvertreter im Auftrag welcher Akteure Politik beraten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-interessengruppen-gemeinwohl",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es legt öffentlich offen, welche Interessenvertreter im Auftrag welcher Akteure Politik beraten.",
+              "Es verbietet Gewerkschaften und NGOs grundsätzlich jede schriftliche Stellungnahme an Ausschüsse."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es teilt großen Verbänden feste Stimmrechtsanteile bei der Schlussabstimmung im Plenum zu.",
+              "reason": "Gesetzgebung bleibt allein Aufgabe gewählter Abgeordneter; das Register schafft Transparenz."
+            },
+            {
+              "text": "Es prüft ausschließlich Spenden an Sportvereine ohne politischen Bezug zum Bundestag.",
+              "reason": "Das Lobbyregister erfasst Interessenvertretung gegenüber Bundestag und Bundesregierung."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF754XV82T1PEX6APNGE2",
+          "slug": "pg10-interessengruppen-gemeinwohl-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Stelle Chancen und Risiken von Lobbyismus durch Wirtschaftsverbände und NGOs im Gesetzgebungsprozess gegenüber.",
+          "concept": "Verbände und NGOs liefern unentbehrliches Fach- und Praxiswissen aus Betrieben, Umwelt oder Verbraucherschutz; Risiken entstehen durch ungleiche Finanzmacht und verdeckten Druck, weshalb Transparenz und breite Anhörungen unverzichtbar sind.",
+          "sample_solution": "Verbände und NGOs liefern unentbehrliches Fach- und Praxiswissen aus Betrieben, Umwelt oder Verbraucherschutz; Risiken entstehen durch ungleiche Finanzmacht und verdeckten Druck, weshalb Transparenz und breite Anhörungen unverzichtbar sind.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-interessengruppen-gemeinwohl"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73VP1KWWNYAHWZM3G24",
+      "atom_uri": "urn:zam:atom:01M91AF73VP1KWWNYAHWZM3G24",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-parteien-vs-interessenverbaende",
+      "title": "Parteien und Interessengruppen im Vergleich",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-vs-interessenverbaende",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73TQK58M7S7ZBM39YAE",
+          "reason": "Kontrastiert Interessengruppen direkt mit politischen Parteien."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF755469N7HSPMP30E4YS",
+          "slug": "pg10-parteien-vs-interessenverbaende-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheiden Art. 21 GG und § 2 PartG eine politische Partei klar von einem Interessenverband (Art. 9 GG)?",
+          "concept": "Parteien stellen Kandidaturen für Parlamente auf und entwickeln Gesamtprogramme über alle Politikfelder.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-vs-interessenverbaende",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Parteien stellen Kandidaturen für Parlamente auf und entwickeln Gesamtprogramme über alle Politikfelder.",
+              "Nur Interessenverbände dürfen Spenden annehmen, während Parteien vollständig ohne Budget arbeiten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Parteien vertreten stets nur ein einzelnes Fachthema, Verbände hingegen stellen Bundeskanzler.",
+              "reason": "Vertauscht genau das Spezialisierungsmerkmal der Verbände mit dem Gesamtanspruch der Parteien."
+            },
+            {
+              "text": "Interessenverbände unterliegen der öffentlichen Rechenschaft über Vermögen und Parteimitglieder.",
+              "reason": "Die besondere Rechenschaftspflicht zur Finanzherkunft gilt nach Art. 21 Abs. 1 GG gerade für Parteien."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF756F7SZ4GMPQC8VH9T1",
+          "slug": "pg10-parteien-vs-interessenverbaende-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum gelten für politische Parteien nach Art. 21 GG strengere demokratische und finanzielle Pflichten als für Verbände nach Art. 9 GG?",
+          "concept": "Weil Parteien durch Wahlen Mandate gewinnen, Gesetze beschließen und Regierungen bilden, wirken sie unmittelbar an staatlicher Machtausübung mit und müssen innerparteilich demokratisch organisiert sein sowie Finanzen offenlegen.",
+          "sample_solution": "Weil Parteien durch Wahlen Mandate gewinnen, Gesetze beschließen und Regierungen bilden, wirken sie unmittelbar an staatlicher Machtausübung mit und müssen innerparteilich demokratisch organisiert sein sowie Finanzen offenlegen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-vs-interessenverbaende"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73WXY72FAPYSACJ9698",
+      "atom_uri": "urn:zam:atom:01M91AF73WXY72FAPYSACJ9698",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-parteien-funktionen-spektrum",
+      "title": "Funktionen der Parteien und Wandel des Parteienspektrums",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-funktionen-spektrum",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73RJBTVFA0CRS4XHPHB",
+          "reason": "Knüpft an den Wettbewerb in der pluralistischen Demokratie an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF7577VHJJM4VV33308Q2",
+          "slug": "pg10-parteien-funktionen-spektrum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe übernehmen Parteien im Rahmen ihrer Rekrutierungsfunktion?",
+          "concept": "Sie wählen in demokratischen Versammlungen geeignetes Personal für Parlamentsmandate und Ämter aus.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-funktionen-spektrum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wählen in demokratischen Versammlungen geeignetes Personal für Parlamentsmandate und Ämter aus.",
+              "Sie zählen am Wahlabend eigenhändig sämtliche Stimmzettel ohne amtliche Wahlleitung aus."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie bestimmen bereits vor der Wahl ohne Wählerstimmen fest über alle Fraktionsstärken.",
+              "reason": "Personalauswahl bereitet die Kandidatur vor; über Sitze entscheiden allein die Wählerinnen und Wähler."
+            },
+            {
+              "text": "Sie verhängen für alle Medien verbindliche Themenlisten, um Streitfragen auszuschließen.",
+              "reason": "Freie Medien berichten unabhängig; Parteien bündeln Interessen für ihren eigenen Wettbewerb."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF758PANDN9EFHTNV1VS0",
+          "slug": "pg10-parteien-funktionen-spektrum-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verändern ein vielfältigeres Parteienspektrum und digitale Kommunikation heute die Arbeit der Parteien?",
+          "concept": "Ein breiteres Spektrum bildet vielfältige Positionen genauer ab, erschwert aber stabile Zweierkoalitionen; digitale Medien erleichtern schnelle direkte Ansprache, erhöhen jedoch den Druck zu Zuspitzung und Personalisierung.",
+          "sample_solution": "Ein breiteres Spektrum bildet vielfältige Positionen genauer ab, erschwert aber stabile Zweierkoalitionen; digitale Medien erleichtern schnelle direkte Ansprache, erhöhen jedoch den Druck zu Zuspitzung und Personalisierung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parteien-funktionen-spektrum"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73XFX30WMHSSTJTCRNN",
+      "atom_uri": "urn:zam:atom:01M91AF73XFX30WMHSSTJTCRNN",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-wahlen-funktionen-bedeutung",
+      "title": "Funktionen demokratischer Wahlen und Bedeutung der Wahlteilnahme",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-wahlen-funktionen-bedeutung",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73WXY72FAPYSACJ9698",
+          "reason": "Verbindet das Parteiangebot mit den Wahlfunktionen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF7599GGC1W4Q97CH9FPX",
+          "slug": "pg10-wahlen-funktionen-bedeutung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was leistet die Kontrollfunktion demokratischer Wahlen?",
+          "concept": "Wählerinnen und Wähler können eine Regierung nach der Wahlperiode bewerten und friedlich abwählen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-wahlen-funktionen-bedeutung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wählerinnen und Wähler können eine Regierung nach der Wahlperiode bewerten und friedlich abwählen.",
+              "Die Gewinnerpartei darf jede künftige Wahl bei guter Wirtschaftslage freiwillig aussetzen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Amtierende Abgeordnete bleiben bei hoher Wahlbeteiligung automatisch auf Lebenszeit im Amt.",
+              "reason": "Demokratische Legitimation gilt stets nur auf Zeit und verlangt regelmäßige Erneuerung."
+            },
+            {
+              "text": "Sie verhindert jeden offenen Wettbewerb zwischen Regierung und Opposition auf dem Stimmzettel.",
+              "reason": "Gerade echte Auswahl zwischen Alternativen unterscheidet freie Wahlen von Scheinwahlen."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75AVJGT65HWJDXEH9FW",
+          "slug": "pg10-wahlen-funktionen-bedeutung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum hat es spürbare politische Folgen, wenn bestimmte Altersgruppen überdurchschnittlich häufig auf die Wahlteilnahme verzichten?",
+          "concept": "Auch wenn rechtlich jede Stimme gleich zählt, orientieren Parteien Programme und Haushaltsprioritäten stärker an verlässlich wählenden Gruppen; wer geschlossen fernbleibt, verliert politisches Gewicht für seine Anliegen.",
+          "sample_solution": "Auch wenn rechtlich jede Stimme gleich zählt, orientieren Parteien Programme und Haushaltsprioritäten stärker an verlässlich wählenden Gruppen; wer geschlossen fernbleibt, verliert politisches Gewicht für seine Anliegen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-wahlen-funktionen-bedeutung"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73YBE1MPQ9PJ1M5M92K",
+      "atom_uri": "urn:zam:atom:01M91AF73YBE1MPQ9PJ1M5M92K",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-bundestagswahl-system",
+      "title": "Wahlrechtsgrundsätze (Art. 38 GG) und System der Bundestagswahl",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundestagswahl-system",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73XFX30WMHSSTJTCRNN",
+          "reason": "Konkretisiert Wahlfunktionen im deutschen Bundestagswahlsystem."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75BZZ0P06ZCM2J1KTY0",
+          "slug": "pg10-bundestagswahl-system-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rolle spielt die Zweitstimme bei der Bundestagswahl nach dem Prinzip der Zweitstimmendeckung?",
+          "concept": "Sie bestimmt die Sitzanteile der Parteien an den festen 630 Sitzen; Direktmandate gelten innerhalb dieses Kontingents.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundestagswahl-system",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bestimmt die Sitzanteile der Parteien an den festen 630 Sitzen; Direktmandate gelten innerhalb dieses Kontingents.",
+              "Sie erzeugt durch Überhang- und Ausgleichsmandate regelmäßig einen viel größeren Bundestag."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie zählt nur als Ersatzstimme, falls im Wahlkreis zwei Personen exakt gleich viele Erststimmen erhalten.",
+              "reason": "Vertauscht Erst- und Zweitstimme: die Zweitstimme entscheidet die Gesamtstärke jeder Fraktion."
+            },
+            {
+              "text": "Sie vergibt sämtliche Abgeordnetensitze rein nach Mehrheit im jeweiligen einzelnen Bundesland.",
+              "reason": "Verwechselt personalisierte Verhältniswahl mit reiner Mehrheitswahl ohne Landeslistenausgleich."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75C7VHWEK05WFV8EX73",
+          "slug": "pg10-bundestagswahl-system-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welcher Zielkonflikt besteht bei der Fünf-Prozent-Sperrklausel, und welche Rolle spielt dabei die Grundmandatsklausel?",
+          "concept": "Die Sperrklausel sichert ein handlungsfähiges Parlament ohne Kleinstzersplitterung, schließt aber knappe Stimmen für Kleinparteien unter fünf Prozent aus; die Grundmandatsklausel (drei Wahlkreise) und Minderheitenregeln mildern dies ab.",
+          "sample_solution": "Die Sperrklausel sichert ein handlungsfähiges Parlament ohne Kleinstzersplitterung, schließt aber knappe Stimmen für Kleinparteien unter fünf Prozent aus; die Grundmandatsklausel (drei Wahlkreise) und Minderheitenregeln mildern dies ab.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundestagswahl-system"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF73Z6PW1NK5KHTVA0YS6",
+      "atom_uri": "urn:zam:atom:01M91AF73Z6PW1NK5KHTVA0YS6",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-verantwortung-einueben",
+      "title": "Politische Verantwortung einüben: Jugendportal, Wahlsimulation und Mitgestaltung",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verantwortung-einueben",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73YBE1MPQ9PJ1M5M92K",
+          "reason": "Verbindet Wahlverständnis mit eigener Mitgestaltung."
+        },
+        {
+          "atom_id": "01M91AF73S3P17G9A0D7660SK7",
+          "reason": "Nutzt kriteriengeleitete Urteilsbildung für eigene Beiträge."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Verantwortung übernehmen für sich und andere",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75DWEB09JNQ4Q50BKY8",
+          "slug": "pg10-verantwortung-einueben-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch wirkt ein jugendpolitischer Beitrag – etwa auf mitmischen.de oder im Gemeinderat – am überzeugendsten?",
+          "concept": "Er benennt ein klares Zuständigkeitsfeld, stützt sich auf Fakten, prüft Gegenargumente und schlägt Lösungen vor.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verantwortung-einueben",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er benennt ein klares Zuständigkeitsfeld, stützt sich auf Fakten, prüft Gegenargumente und schlägt Lösungen vor.",
+              "Er verzichtet auf Gegenpositionen und konkrete Vorschläge, um maximale Empörung zu wecken."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er richtet pauschale Vorwürfe ohne Fakten an unzuständige Ministerien anderer Ebenen.",
+              "reason": "Ohne klaren Adressaten und geprüfte Sachbasis verpuffen auch berechtigte Anliegen."
+            },
+            {
+              "text": "Er verbietet abweichende Argumente bereits im Vorfeld einer schulischen Wahlsimulation.",
+              "reason": "Demokratische politische Bildung verlangt faire Kontroversität statt Überwältigung."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75EFPKQ1QED49TRSD22",
+          "slug": "pg10-verantwortung-einueben-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne die vier Bausteine einer sachlichen Positionierung für Jugendportal, Wahlsimulation oder schulische Mitgestaltung.",
+          "concept": "Erstens Problem und zuständigen Adressaten genau benennen, zweitens überprüfbare Fakten oder Rechtsregeln einbringen, drittens berechtigte Gegenargumente ernsthaft aufnehmen und viertens einen realisierbaren Lösungsvorschlag formulieren.",
+          "sample_solution": "Erstens Problem und zuständigen Adressaten genau benennen, zweitens überprüfbare Fakten oder Rechtsregeln einbringen, drittens berechtigte Gegenargumente ernsthaft aufnehmen und viertens einen realisierbaren Lösungsvorschlag formulieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verantwortung-einueben"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF740MBZFPTT1KFMFS6YR",
+      "atom_uri": "urn:zam:atom:01M91AF740MBZFPTT1KFMFS6YR",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-politikzyklus",
+      "title": "Der Politikzyklus: Wie politische Lösungen und Mehrheiten entstehen",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politikzyklus",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73QPV4TPA7KV9V1MBF0",
+          "reason": "Verfolgt Beteiligungs- und Akteursprozesse im Politikzyklus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75FGA8N947V86DBGHDR",
+          "slug": "pg10-politikzyklus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum schließt im Modell des Politikzyklus nach der Umsetzung eines Gesetzes die Bewertung (Evaluation) an?",
+          "concept": "Sie prüft die tatsächliche Wirkung im Alltag und zeigt auf, wo Nebenfolgen Korrekturen erfordern.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politikzyklus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie prüft die tatsächliche Wirkung im Alltag und zeigt auf, wo Nebenfolgen Korrekturen erfordern.",
+              "Sie hebt jedes Gesetz nach zwölf Monaten ohne Abstimmung im Bundestag automatisch auf."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie ersetzt nachträglich die vorangegangene Parlamentswahl durch eine reine Losentscheidung.",
+              "reason": "Evaluation liefert Rückkopplung für neue Vorhaben, ändert aber keine Wahlmandate."
+            },
+            {
+              "text": "Sie stellt fest, dass nach einem Gesetzestext niemals mehr politische Debatten entstehen dürfen.",
+              "reason": "Gerade die Evaluation zeigt die Offenheit demokratischer Politik als fortwährenden Lernprozess."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75G2E7K0RWCATTV92AX",
+          "slug": "pg10-politikzyklus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne die fünf Phasen des Politikzyklus und erkläre, warum öffentliche Auseinandersetzung kein Systemfehler ist.",
+          "concept": "Auf Problemwahrnehmung, Auseinandersetzung, Entscheidung, Umsetzung und Bewertung folgt oft ein neuer Zyklus; sichtbare Auseinandersetzung legt Zielkonflikte offen und schafft tragfähigere Mehrheiten als unkontrollierte Durchgriffe.",
+          "sample_solution": "Auf Problemwahrnehmung, Auseinandersetzung, Entscheidung, Umsetzung und Bewertung folgt oft ein neuer Zyklus; sichtbare Auseinandersetzung legt Zielkonflikte offen und schafft tragfähigere Mehrheiten als unkontrollierte Durchgriffe.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-politikzyklus"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF7410ZD8V0PQB8Q70KJ1",
+      "atom_uri": "urn:zam:atom:01M91AF7410ZD8V0PQB8Q70KJ1",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-verfassungsorgane-ueberblick",
+      "title": "Die fünf ständigen Verfassungsorgane der Bundesrepublik Deutschland",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungsorgane-ueberblick",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73NHF5WZDEJMMGV47S1",
+          "reason": "Führt von den Verfassungsprinzipien zu den Bundesorganen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75HJZVHMAJC04RZ3B41",
+          "slug": "pg10-verfassungsorgane-ueberblick-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches der fünf ständigen Verfassungsorgane des Bundes wird direkt vom Volk gewählt?",
+          "concept": "Der Deutsche Bundestag als Volksvertretung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungsorgane-ueberblick",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Deutsche Bundestag als Volksvertretung.",
+              "Der Bundesrat als Vertretung der Landesregierungen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Bundesregierung über direkte Ministerwahl.",
+              "reason": "Das Volk wählt den Bundestag; dieser wählt den Bundeskanzler auf Vorschlag des Bundespräsidenten."
+            },
+            {
+              "text": "Das Bundesverfassungsgericht über Bürgerwahl.",
+              "reason": "Verfassungsrichter werden je zur Hälfte von Bundestag und Bundesrat gewählt."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75J3KFDTEVQMPVBEYR0",
+          "slug": "pg10-verfassungsorgane-ueberblick-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne alle fünf ständigen Verfassungsorgane des Bundes und ordne jedem seine verfassungsrechtliche Hauptaufgabe zu.",
+          "concept": "Der Bundestag erlässt Gesetze, wählt den Kanzler und kontrolliert; der Bundesrat bringt nach Art. 50 GG Länderinteressen ein; die Bundesregierung führt Exekutive und Vorlagen; der Bundespräsident repräsentiert und fertigt Gesetze aus; das Bundesverfassungsgericht wahrt das Grundgesetz.",
+          "sample_solution": "Der Bundestag erlässt Gesetze, wählt den Kanzler und kontrolliert; der Bundesrat bringt nach Art. 50 GG Länderinteressen ein; die Bundesregierung führt Exekutive und Vorlagen; der Bundespräsident repräsentiert und fertigt Gesetze aus; das Bundesverfassungsgericht wahrt das Grundgesetz.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-verfassungsorgane-ueberblick"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF742SFP648G11XSQ676C",
+      "atom_uri": "urn:zam:atom:01M91AF742SFP648G11XSQ676C",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-parlamentarische-demokratie",
+      "title": "Gewaltenteilung, Gewaltenverschränkung und parlamentarische Demokratie",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parlamentarische-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7410ZD8V0PQB8Q70KJ1",
+          "reason": "Analysiert das Verhältnis zwischen den Verfassungsorganen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75KM74HRHDKPHKV1KWG",
+          "slug": "pg10-parlamentarische-demokratie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt der Begriff „Gewaltenverschränkung“ zwischen Bundestag und Bundesregierung?",
+          "concept": "Die Bundesregierung geht aus der Parlamentsmehrheit hervor und bleibt auf deren Vertrauen angewiesen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parlamentarische-demokratie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bundesregierung geht aus der Parlamentsmehrheit hervor und bleibt auf deren Vertrauen angewiesen.",
+              "Bundesrichter und Kabinettsmitglieder sitzen gemeinsam in demselben Ausschuss für Urteile."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Bundespräsident ernennt den Bundeskanzler dauerhaft unabhängig von Bundestagsmehrheiten.",
+              "reason": "Der Bundeskanzler benötigt nach Art. 63 GG die Mehrheit der Bundestagsmitglieder."
+            },
+            {
+              "text": "Die Oppositionsfraktionen übernehmen im Kabinett automatisch die Leitung aller Ministerien.",
+              "reason": "Die Opposition kontrolliert Regierung und Regierungsfraktionen öffentlich aus dem Parlament."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75MDKRFB411QK5F479S",
+          "slug": "pg10-parlamentarische-demokratie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verläuft die entscheidende Konfliktlinie im Bundestag zwischen Regierung plus Mehrheitsfraktionen und der Opposition?",
+          "concept": "Wegen der Gewaltenverschränkung unterstützen Regierungsfraktionen das gemeinsame Kabinett nach innen, während Oppositionsfraktionen durch Anfragen, Aktuelle Stunden und Untersuchungsausschüsse öffentliche Kontrolle üben und Alternativen zeigen.",
+          "sample_solution": "Wegen der Gewaltenverschränkung unterstützen Regierungsfraktionen das gemeinsame Kabinett nach innen, während Oppositionsfraktionen durch Anfragen, Aktuelle Stunden und Untersuchungsausschüsse öffentliche Kontrolle üben und Alternativen zeigen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-parlamentarische-demokratie"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF743PQS3AN5NR9QP7YHX",
+      "atom_uri": "urn:zam:atom:01M91AF743PQS3AN5NR9QP7YHX",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-bundeskanzler-handlungsspielraum",
+      "title": "Stellung und Handlungsspielraum des Bundeskanzlers",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundeskanzler-handlungsspielraum",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7410ZD8V0PQB8Q70KJ1",
+          "reason": "Vertieft die Rolle der Bundesregierung und des Kanzlers."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75NSHTKPPA2K2XSYS0B",
+          "slug": "pg10-bundeskanzler-handlungsspielraum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Hürde gilt für ein konstruktives Misstrauensvotum gegen den Bundeskanzler nach Art. 67 GG?",
+          "concept": "Der Bundestag muss mit Mehrheit seiner Mitglieder zugleich eine Nachfolgerin oder einen Nachfolger wählen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundeskanzler-handlungsspielraum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Bundestag muss mit Mehrheit seiner Mitglieder zugleich eine Nachfolgerin oder einen Nachfolger wählen.",
+              "Der Bundesrat kann durch schlichtes Nein gegen ein einziges Gesetz den Kanzler abberufen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine bloße negative Mehrheit stürzt den Kanzler sofort ohne neue Kandidatur.",
+              "reason": "Genau solche instabilen Negativmehrheiten der Weimarer Zeit verhindert das „Konstruktive“ in Art. 67 GG."
+            },
+            {
+              "text": "Ein Antrag einer einzelnen Fraktion zwingt die Bundesversammlung binnen sieben Tagen zur Neuwahl.",
+              "reason": "Die Bundesversammlung wählt nach Art. 54 GG den Bundespräsidenten, nicht den Kanzler."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75P6TZBNPCNMWR31T7V",
+          "slug": "pg10-bundeskanzler-handlungsspielraum-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich die verfassungsrechtliche Richtlinienkompetenz (Art. 65 GG) vom realen Handlungsspielraum des Bundeskanzlers?",
+          "concept": "Art. 65 GG gibt dem Kanzler neben Ressort- und Kollegialprinzip das Recht zur Bestimmung politischer Richtlinien; real begrenzen ihn jedoch Koalitionsverträge, Fraktionsflügel, Bundesratsmehrheiten, Verfassungsgericht und Medienöffentlichkeit.",
+          "sample_solution": "Art. 65 GG gibt dem Kanzler neben Ressort- und Kollegialprinzip das Recht zur Bestimmung politischer Richtlinien; real begrenzen ihn jedoch Koalitionsverträge, Fraktionsflügel, Bundesratsmehrheiten, Verfassungsgericht und Medienöffentlichkeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-bundeskanzler-handlungsspielraum"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF744JSBAZ526E64NHAJY",
+      "atom_uri": "urn:zam:atom:01M91AF744JSBAZ526E64NHAJY",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-abgeordnete-art38",
+      "title": "Stellung der Abgeordneten (Art. 38 GG) und Arbeitsweise des Bundestags",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-abgeordnete-art38",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7410ZD8V0PQB8Q70KJ1",
+          "reason": "Untersucht die Stellung einzelner Bundestagsabgeordneter."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75QSZX8JRP67YW74B9M",
+          "slug": "pg10-abgeordnete-art38-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist rechtlicher Fraktionszwang verfassungswidrig, während freiwillige Fraktionsdisziplin zulässig bleibt?",
+          "concept": "Art. 38 GG schützt das freie Gewissensmandat vor Weisung und Mandatsentzug; freiwilliger Teamkompromiss sichert Mehrheiten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-abgeordnete-art38",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Art. 38 GG schützt das freie Gewissensmandat vor Weisung und Mandatsentzug; freiwilliger Teamkompromiss sichert Mehrheiten.",
+              "Nach Art. 38 GG darf keine Abgeordnete Mitglied einer Fraktion oder eines Ausschusses sein."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bei einer Gegenstimme zur eigenen Fraktion erlischt das Bundestagsmandat laut Grundgesetz sofort.",
+              "reason": "Genau davor schützt Art. 38 Abs. 1 Satz 2 GG: Abgeordnete sind nur ihrem Gewissen unterworfen."
+            },
+            {
+              "text": "Nur im Plenum entscheidet das Gewissen, in den Fachausschüssen bindet ausschließlich das Ministerium.",
+              "reason": "Das freie Mandat gilt für jede parlamentarische Tätigkeit, in Ausschüssen wie im Plenum."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75RZBSS206M7J663Z7W",
+          "slug": "pg10-abgeordnete-art38-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie teilen sich im Arbeitsparlament Bundestag Fachausschüsse und Plenum die Aufgaben?",
+          "concept": "In den Fachausschüssen prüfen Abgeordnete Vorlagen im Detail, hören Sachverständige an und erarbeiten Änderungen; das Plenum stellt zentrale Grundsatzpositionen für die Öffentlichkeit dar und fasst abschließende Beschlüsse.",
+          "sample_solution": "In den Fachausschüssen prüfen Abgeordnete Vorlagen im Detail, hören Sachverständige an und erarbeiten Änderungen; das Plenum stellt zentrale Grundsatzpositionen für die Öffentlichkeit dar und fasst abschließende Beschlüsse.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-abgeordnete-art38"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF745TSP65WW5SPHWVKE7",
+      "atom_uri": "urn:zam:atom:01M91AF745TSP65WW5SPHWVKE7",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-gesetzgebungsverfahren",
+      "title": "Das Gesetzgebungsverfahren auf Bundesebene",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebungsverfahren",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7410ZD8V0PQB8Q70KJ1",
+          "reason": "Verbindet Bundestag, Bundesrat, Regierung und Präsident im Verfahren."
+        },
+        {
+          "atom_id": "01M91AF740MBZFPTT1KFMFS6YR",
+          "reason": "Zeigt die verbindliche Entscheidungsphase im Verfassungsrecht."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75SAMXKY0ENP8PFCQNA",
+          "slug": "pg10-gesetzgebungsverfahren-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer darf nach Art. 76 Abs. 1 GG eine Gesetzesvorlage im Bundestag einbringen?",
+          "concept": "Die Bundesregierung, Abgeordnete aus der Mitte des Bundestages sowie der Bundesrat.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebungsverfahren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bundesregierung, Abgeordnete aus der Mitte des Bundestages sowie der Bundesrat.",
+              "Allein die Bundesministerien zusammen mit dem Bundesverfassungsgericht."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich Landesparlamente, kommunale Spitzenverbände sowie der Bundespräsident.",
+              "reason": "Der Kreis der Initiativberechtigten auf Bundesebene ist in Art. 76 Abs. 1 GG abschließend geregelt."
+            },
+            {
+              "text": "Nur Fraktionen der Opposition, nachdem sie vorab den Bundesrat überstimmt haben.",
+              "reason": "Die Mehrheit der Entwürfe stammt sogar von der Bundesregierung; auch Bundesrat und Fraktionen können einbringen."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75TJ5Y7CHEZJAY8YQCC",
+          "slug": "pg10-gesetzgebungsverfahren-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre den Unterschied zwischen Einspruchsgesetz und Zustimmungsgesetz beim Übergang vom Bundestag zum Bundesrat (Art. 77 GG).",
+          "concept": "Bei Zustimmungsgesetzen (z. B. Länderfinanzen oder -verwaltung) scheitert das Gesetz ohne ausdrückliche Bundesratszustimmung; bei Einspruchsgesetzen kann der Bundestag einen Bundesratseinspruch nach Art. 77 Abs. 4 GG überstimmen.",
+          "sample_solution": "Bei Zustimmungsgesetzen (z. B. Länderfinanzen oder -verwaltung) scheitert das Gesetz ohne ausdrückliche Bundesratszustimmung; bei Einspruchsgesetzen kann der Bundestag einen Bundesratseinspruch nach Art. 77 Abs. 4 GG überstimmen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebungsverfahren"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF7467XS85HDYCRZ3Z2WS",
+      "atom_uri": "urn:zam:atom:01M91AF7467XS85HDYCRZ3Z2WS",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-gesetzgebung-einfluss",
+      "title": "Einflussnahme im Gesetzgebungsverfahren: Planspiel und Akteure",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebung-einfluss",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF745TSP65WW5SPHWVKE7",
+          "reason": "Analysiert Einflusschancen in jeder Phase der Gesetzgebung."
+        },
+        {
+          "atom_id": "01M91AF73TQK58M7S7ZBM39YAE",
+          "reason": "Verbindet Verbands- und Medieneinfluss mit Gesetzestexten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75V267Y0YM12W4R7DSP",
+          "slug": "pg10-gesetzgebung-einfluss-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum prüfen Beteiligte bereits den Referentenentwurf in einem Bundesministerium besonders intensiv?",
+          "concept": "In den Ministerien werden Zahlen, Paragrafen und frühe Fachanhörungen für den späteren Gesetzestext geprägt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebung-einfluss",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In den Ministerien werden Zahlen, Paragrafen und frühe Fachanhörungen für den späteren Gesetzestext geprägt.",
+              "Nach dem Ministeriumsentwurf darf kein Bundestagsausschuss jemals ein einziges Wort mehr ändern."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Referentenentwurf ersetzt nach seiner Kabinettsfreigabe das Gesetzgebungsverfahren im Bundestag.",
+              "reason": "Verbindliches Gesetz wird ein Entwurf erst nach drei Lesungen im Bundestag und Bundesratsbeteiligung."
+            },
+            {
+              "text": "In dieser frühen Phase urteilt das Bundesverfassungsgericht abschließend über jede Detailzahl.",
+              "reason": "Das Bundesverfassungsgericht prüft verabschiedete Gesetze erst auf Antrag nachträglich."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75WYC7XD8KF5SEYEWP0",
+          "slug": "pg10-gesetzgebung-einfluss-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Unter welchen demokratischen Voraussetzungen verbessert der Einfluss von Verbänden und Medien die Qualität eines Gesetzes?",
+          "concept": "Praxiswissen und öffentliche Kontrolle decken handwerkliche Mängel früh auf, solange Auftraggeber im Lobbyregister transparent bleiben, Fachausschüsse verschiedene Seiten anhören und gewählte Abgeordnete frei entscheiden.",
+          "sample_solution": "Praxiswissen und öffentliche Kontrolle decken handwerkliche Mängel früh auf, solange Auftraggeber im Lobbyregister transparent bleiben, Fachausschüsse verschiedene Seiten anhören und gewählte Abgeordnete frei entscheiden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-gesetzgebung-einfluss"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF747QTBN0D5A8NSECQ77",
+      "atom_uri": "urn:zam:atom:01M91AF747QTBN0D5A8NSECQ77",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-problemloesungsfaehigkeit",
+      "title": "Problemlösungsfähigkeit der parlamentarischen Demokratie prüfen",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-problemloesungsfaehigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF742SFP648G11XSQ676C",
+          "reason": "Misst die Leistungsfähigkeit parlamentarischer Verfahren."
+        },
+        {
+          "atom_id": "01M91AF745TSP65WW5SPHWVKE7",
+          "reason": "Bezieht Abstimmungskosten zwischen Organen auf reale Lösungen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75XSK1QGBMH18ZH8BTQ",
+          "slug": "pg10-problemloesungsfaehigkeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der Unterschied zwischen Input-Legitimation und Output-Legitimation in der Demokratie?",
+          "concept": "Input prüft faire Beteiligung und Verfahren, Output bewertet wirksame Ergebnisse für reale Probleme.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-problemloesungsfaehigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Input prüft faire Beteiligung und Verfahren, Output bewertet wirksame Ergebnisse für reale Probleme.",
+              "Input misst allein Haushaltsschulden, Output ausschließlich die Dauer von Bundestagsreden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beide Begriffe verlangen, auf Bundesrat und Opposition zugunsten schneller Dekrete zu verzichten.",
+              "reason": "Demokratische Leistungsfähigkeit verbindet gerade verlässliche Beteiligung mit tragfähigen Ergebnissen."
+            },
+            {
+              "text": "Output-Legitimation entsteht schon dann, wenn möglichst viele Ausschüsse ohne Beschluss tagen.",
+              "reason": "Output-Legitimation zielt auf tatsächliche Problemlösung in Infrastruktur, Recht oder Sozialem."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF75YNK9BPP4SAQXJ35WB",
+          "slug": "pg10-problemloesungsfaehigkeit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum sind demokratische Verfahren mit vielen Prüfinstanzen zwar oft langsamer als autoritäre Anordnungen, langfristig aber fehlerfester?",
+          "concept": "Opposition, Bundesrat, Wissenschaft und freie Medien decken handwerkliche Fehler und verdeckte Interessen früh auf und erzeugen tragfähige Kompromisse, während unkontrollierte Systeme Fehlentscheidungen oft zu spät korrigieren.",
+          "sample_solution": "Opposition, Bundesrat, Wissenschaft und freie Medien decken handwerkliche Fehler und verdeckte Interessen früh auf und erzeugen tragfähige Kompromisse, während unkontrollierte Systeme Fehlentscheidungen oft zu spät korrigieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-problemloesungsfaehigkeit"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF748D7H1QJSV409D76EZ",
+      "atom_uri": "urn:zam:atom:01M91AF748D7H1QJSV409D76EZ",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-aussenpolitik-grundgesetz",
+      "title": "Grundgesetz und Ziele deutscher Außenpolitik",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-grundgesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF73NHF5WZDEJMMGV47S1",
+          "reason": "Überträgt Verfassungsbindungen auf deutsche Außenpolitik."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF75ZVF9JW7E7A0RVSEMR",
+          "slug": "pg10-aussenpolitik-grundgesetz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen doppelten verfassungsrechtlichen Rahmen setzen Art. 24 und Art. 26 GG für äußere Sicherheit?",
+          "concept": "Art. 24 GG erlaubt die Einordnung in kollektive Sicherheit, während Art. 26 GG Angriffskriege verbietet.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-grundgesetz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Art. 24 GG erlaubt die Einordnung in kollektive Sicherheit, während Art. 26 GG Angriffskriege verbietet.",
+              "Art. 24 GG untersagt jeden Vertrag mit Nachbarstaaten, Art. 26 GG überträgt Außenpolitik an Länder."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beide Artikel verbieten Deutschland jede Mitarbeit in den Vereinten Nationen und Verteidigungsbündnissen.",
+              "reason": "Gerade Art. 24 Abs. 2 GG öffnet ausdrücklich den Weg in Systeme gegenseitiger kollektiver Sicherheit."
+            },
+            {
+              "text": "Art. 26 GG erklärt Völkerrecht für unverbindlich, sobald wirtschaftliche Handelsinteressen berührt sind.",
+              "reason": "Nach Art. 25 GG bleiben die allgemeinen Regeln des Völkerrechts Bestandteil des Bundesrechts."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF760DHG2A003503S55NT",
+          "slug": "pg10-aussenpolitik-grundgesetz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche außenpolitischen Leitziele lassen sich aus Präambel sowie Art. 1 Abs. 2 und Art. 23–26 GG ableiten?",
+          "concept": "Das Grundgesetz verpflichtet deutsche Außenpolitik auf Friedenswahrung und das Verbot des Angriffskrieges, europäische Integration, Schutz von Menschenrechten, Völkerrechtstreue sowie Einbindung in kollektive Sicherheit.",
+          "sample_solution": "Das Grundgesetz verpflichtet deutsche Außenpolitik auf Friedenswahrung und das Verbot des Angriffskrieges, europäische Integration, Schutz von Menschenrechten, Völkerrechtstreue sowie Einbindung in kollektive Sicherheit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-grundgesetz"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF7491WCDTFQBD908RDJY",
+      "atom_uri": "urn:zam:atom:01M91AF7491WCDTFQBD908RDJY",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-internationale-organisationen",
+      "title": "Deutschland in internationalen Organisationen: UN, EU, NATO, Europarat und OSZE",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-internationale-organisationen",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF748D7H1QJSV409D76EZ",
+          "reason": "Ordnet Organisationen der Verfassungsbasis (Art. 23–24 GG) zu."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF7613X91W53108PC6HR0",
+          "slug": "pg10-internationale-organisationen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheidet sich der Europarat institutionell eindeutig von der Europäischen Union (EU)?",
+          "concept": "Der Europarat schützt mit 46 Staaten Menschenrechte und arbeitet unabhängig von den EU-Organen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-internationale-organisationen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Europarat schützt mit 46 Staaten Menschenrechte und arbeitet unabhängig von den EU-Organen.",
+              "Der Europarat ist eine reine Militäreinheit der NATO für gemeinsame Zollgrenzen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Europarat bildet als Ausschuss der EU-Kommission die gemeinsame Währungspolitik der Eurozone.",
+              "reason": "Verwechselt den eigenständigen Europarat in Straßburg mit Organen der Europäischen Union."
+            },
+            {
+              "text": "Die Europäische Union und der Europarat besitzen exakt dieselbe Mitgliederliste und verwalten nur Sport.",
+              "reason": "EU (27 Staaten, Binnenmarkt und supranationales Recht) und Europarat (46 Staaten, EMRK) sind getrennt."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF762QK0QCXHQ8ANNJEFR",
+          "slug": "pg10-internationale-organisationen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Grenze die Hauptaufgaben von UN, EU, NATO und OSZE im internationalen Engagement Deutschlands knapp gegeneinander ab.",
+          "concept": "Die UN bilden das weltweite Dach für Völkerrecht und globale Fragen; die EU integriert 27 Staaten rechtlich und wirtschaftlich (Art. 23 GG); die NATO sichert kollektive Verteidigung (Art. 5); die OSZE dient als Sicherheits- und Dialogforum.",
+          "sample_solution": "Die UN bilden das weltweite Dach für Völkerrecht und globale Fragen; die EU integriert 27 Staaten rechtlich und wirtschaftlich (Art. 23 GG); die NATO sichert kollektive Verteidigung (Art. 5); die OSZE dient als Sicherheits- und Dialogforum.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-internationale-organisationen"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF74AM4BAZBWYC97EQ0SM",
+      "atom_uri": "urn:zam:atom:01M91AF74AM4BAZBWYC97EQ0SM",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-aussenpolitik-praxis-fall",
+      "title": "Deutsche Außenpolitik an einem Beispiel nachvollziehen",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-praxis-fall",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7491WCDTFQBD908RDJY",
+          "reason": "Zeigt praktisches Handeln innerhalb internationaler Partnernetze."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF763SQ85PJS2FYMHJWR7",
+          "slug": "pg10-aussenpolitik-praxis-fall-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche verfassungsrechtliche Bedingung gilt für bewaffnete Auslandseinsätze der Bundeswehr im Rahmen kollektiver Sicherheit?",
+          "concept": "Sie stehen unter Parlamentsvorbehalt und erfordern grundsätzlich ein Mandat des Deutschen Bundestages.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-praxis-fall",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie stehen unter Parlamentsvorbehalt und erfordern grundsätzlich ein Mandat des Deutschen Bundestages.",
+              "Sie werden allein durch Erlass des Bundesratspräsidenten ohne Bundestagsvotum angeordnet."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Auswärtige Amt entscheidet dauerhaft allein ohne vorherige Befassung der Abgeordneten.",
+              "reason": "Als Parlamentsheer unterliegt die Bundeswehr bei bewaffneten Einsätzen zwingend dem Bundestagsmandat."
+            },
+            {
+              "text": "Bewaffnete Auslandseinsätze bedürfen stets einer bundesweiten Volksabstimmung statt Parlamentsvotum.",
+              "reason": "Nach dem Grundgesetz entscheidet der direkt gewählte Deutsche Bundestag über das Einsatzmandat."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF764QMBX8913XCEW8NBJ",
+          "slug": "pg10-aussenpolitik-praxis-fall-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie greifen zivile, wirtschaftliche und sicherheitspolitische Instrumente in der deutschen Außenpolitik zusammen, und wo liegen ihre Grenzen?",
+          "concept": "Diplomatie hält Gesprächskanäle offen, humanitäre und Entwicklungshilfe stärken Stabilität, Sanktionen erhöhen Druck bei Rechtsbrüchen, und UN-/NATO-Beiträge wahren Frieden; Nebenwirkungen auf Zivilbevölkerung oder Ausweichhandel erfordern Abwägung.",
+          "sample_solution": "Diplomatie hält Gesprächskanäle offen, humanitäre und Entwicklungshilfe stärken Stabilität, Sanktionen erhöhen Druck bei Rechtsbrüchen, und UN-/NATO-Beiträge wahren Frieden; Nebenwirkungen auf Zivilbevölkerung oder Ausweichhandel erfordern Abwägung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-praxis-fall"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF74BD2PTTCEBDT0G07K1",
+      "atom_uri": "urn:zam:atom:01M91AF74BD2PTTCEBDT0G07K1",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-multilateralismus-grenzen",
+      "title": "Chancen und Grenzen multinationaler Zusammenarbeit",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-multilateralismus-grenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF7491WCDTFQBD908RDJY",
+          "reason": "Analysiert Entscheidungsmechanismen multilateraler Institutionen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF765QAP739SYH9CZ3XCY",
+          "slug": "pg10-multilateralismus-grenzen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Zielkonflikt prägt Abstimmungsregeln in großen multinationalen Organisationen?",
+          "concept": "Einstimmigkeit schützt nationale Souveränität, erleichtert aber Blockaden; Mehrheitsregeln erhöhen Handlungsfähigkeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-multilateralismus-grenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einstimmigkeit schützt nationale Souveränität, erleichtert aber Blockaden; Mehrheitsregeln erhöhen Handlungsfähigkeit.",
+              "Je mehr Staaten verhandeln, desto schneller gelten automatisch alle Vorschläge ohne Aussprache."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Im Multilateralismus verfügt jede internationale Organisation über eigene Polizei zur direkten Vollstreckung.",
+              "reason": "Fehlende unmittelbare Zwangsdurchsetzung gegenüber Staaten gehört gerade zu den Grenzen des Multilateralismus."
+            },
+            {
+              "text": "Unilateralismus verpflichtet jeden Staat gesetzlich, zuerst zwanzig Partnerländer um Erlaubnis zu fragen.",
+              "reason": "Unilateralismus bezeichnet umgekehrt das einseitige Vorgehen eines Staates im Alleingang."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF766WJQCGDAGPM2X9JDK",
+          "slug": "pg10-multilateralismus-grenzen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beurteile die Forderung, in der EU-Außenpolitik vom Einstimmigkeitsprinzip zu qualifizierten Mehrheiten überzugehen.",
+          "concept": "Qualifizierte Mehrheiten verhindern Einzelvetos und erhöhen Europas Handlungsfähigkeit bei Menschenrechten oder Sanktionen; gleichzeitig drohen Akzeptanzprobleme überstimmter Mitgliedstaaten in sensiblen Sicherheitsfragen.",
+          "sample_solution": "Qualifizierte Mehrheiten verhindern Einzelvetos und erhöhen Europas Handlungsfähigkeit bei Menschenrechten oder Sanktionen; gleichzeitig drohen Akzeptanzprobleme überstimmter Mitgliedstaaten in sensiblen Sicherheitsfragen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-multilateralismus-grenzen"
+        }
+      ]
+    },
+    {
+      "id": "01M91AF74CJYYN54TJM184R8B0",
+      "atom_uri": "urn:zam:atom:01M91AF74CJYYN54TJM184R8B0",
+      "namespace": "zam-academy-politik-gymnasium-10",
+      "slug": "pg10-aussenpolitik-medien-debatte",
+      "title": "Mediale Darstellung außenpolitischer Themen auswerten und urteilen",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-medien-debatte",
+      "prerequisites": [
+        {
+          "atom_id": "01M91AF74AM4BAZBWYC97EQ0SM",
+          "reason": "Wendet außenpolitisches Fallwissen auf mediale Debatten an."
+        },
+        {
+          "atom_id": "01M91AF73S3P17G9A0D7660SK7",
+          "reason": "Überträgt quellenkritische Urteilsbildung auf Außenpolitik."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91AF767V4PCGESR2ERS5ZVT",
+          "slug": "pg10-aussenpolitik-medien-debatte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du bei einem außenpolitischen Medienbeitrag eine Vermischung von Nachricht und Kommentar?",
+          "concept": "Ein als Tatsachenbericht präsentierter Text enthält versteckte Wertungen statt neutraler W-Fragen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-medien-debatte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein als Tatsachenbericht präsentierter Text enthält versteckte Wertungen statt neutraler W-Fragen.",
+              "Der Bericht zitiert neben dem Auswärtigen Amt auch abweichende Stimmen der Opposition."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Artikel nennt Datum, Ort, Vertragstext und beteiligte Staaten eines internationalen Treffens.",
+              "reason": "Überprüfbare W-Fragen ohne wertende Zuspitzung gehören zur faktenbasierten Nachricht."
+            },
+            {
+              "text": "Ein Meinungsbeitrag ist deutlich mit dem Stichwort „Kommentar“ und Namen gekennzeichnet.",
+              "reason": "Offene Kennzeichnung trennt Meinungsbeiträge sauber von nachrichtlicher Berichterstattung."
+            }
+          ]
+        },
+        {
+          "id": "01M91AF768YSKFHYHB2FQ52DSC",
+          "slug": "pg10-aussenpolitik-medien-debatte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nach welchen Prüfschritten wertest du die mediale Darstellung eines außenpolitischen Konflikts zu einem eigenen Urteil aus?",
+          "concept": "Erstens Darstellungsform (Nachricht, Kommentar oder Clip) klären, zweitens Primärquellen prüfen, drittens sprachliches Framing durch Wortwahl und Bilder erkennen und viertens unterschiedliche Positionen am Grundgesetz messen.",
+          "sample_solution": "Erstens Darstellungsform (Nachricht, Kommentar oder Clip) klären, zweitens Primärquellen prüfen, drittens sprachliches Framing durch Wortwahl und Bilder erkennen und viertens unterschiedliche Positionen am Grundgesetz messen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-10/#lesson=pg10-aussenpolitik-medien-debatte"
+        }
+      ]
+    }
+  ]
+}

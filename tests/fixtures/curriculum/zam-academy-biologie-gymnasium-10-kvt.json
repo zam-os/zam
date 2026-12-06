@@ -1,0 +1,2146 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-gymnasium-10",
+  "version": "2026.12.1",
+  "title": "Biologie 10 Gymnasium (ZAM Academy)",
+  "description": "Biologie 10 Gymnasium nach LehrplanPLUS Bayern: Erkenntnisgewinnung, Ökosystem Mensch, Biomoleküle, Verdauung, Gasaustausch, Kreislauf, Zellatmung und Humanevolution.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 10",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 9",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.infektionsschutz.de/",
+      "label": "BZgA · infektionsschutz.de",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/impfen-node.html",
+      "label": "RKI · Impfen",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/",
+      "label": "DGE · Gesunde Ernährung",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/de/ausgewaehlte_fragen_und_antworten_zu_antibiotikaresistenzen-129837.html",
+      "label": "BfR · Fragen und Antworten zu Antibiotikaresistenzen",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.herzstiftung.de/ihre-herzgesundheit",
+      "label": "Deutsche Herzstiftung · Ihre Herzgesundheit",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://humanorigins.si.edu/evidence/human-fossils/species",
+      "label": "Smithsonian · Human Fossils and Evolution",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M93EY2000R1X4ETRT4PR66RP",
+      "atom_uri": "urn:zam:atom:01M93EY2000R1X4ETRT4PR66RP",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-erkenntnisweg",
+      "title": "Von der Beobachtung zur Hypothese",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-erkenntnisweg",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY2010DME1VM4ZMTYDGV6",
+          "slug": "b10-erkenntnisweg-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Formulierung ist eine überprüfbare Hypothese?",
+          "concept": "Bei gleicher Arbeit sinkt die Pulsfrequenz schneller, wenn Personen regelmäßig ausdauertrainieren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-erkenntnisweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei gleicher Arbeit sinkt die Pulsfrequenz schneller, wenn Personen regelmäßig ausdauertrainieren.",
+              "Ausdauertraining ist grundsätzlich gesund und sollte von allen Menschen betrieben werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY202PF2W2GW2W45TNGZF",
+          "slug": "b10-erkenntnisweg-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Von der Beobachtung zur Hypothese“ am genauesten zusammen?",
+          "concept": "Eine testbare Hypothese verbindet unabhängige und abhängige Variable, lässt sich mit kontrollierbaren Daten prüfen und bleibt trotz fachlicher Begründung vorläufig.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-erkenntnisweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine testbare Hypothese verbindet unabhängige und abhängige Variable, lässt sich mit kontrollierbaren Daten prüfen und bleibt trotz fachlicher Begründung vorläufig.",
+              "Ich beobachte eine Gruppe, in der manche Personen schneller atmen als andere."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY2031PKEZ55EQ9BAQJ76",
+          "slug": "b10-erkenntnisweg-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Gruppe vermutet, dass Händewaschen vor dem Pausenbrot Erkältungen verhindert, und fragt nur Schülerinnen und Schüler, die zuletzt erkältet waren. Entwickle eine stärkere Untersuchung.",
+          "concept": "Eine testbare Hypothese verbindet unabhängige und abhängige Variable, lässt sich mit kontrollierbaren Daten prüfen und bleibt trotz fachlicher Begründung vorläufig.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-erkenntnisweg",
+          "sample_solution": "Die Befragung nur erkrankter Personen erfasst keinen Vergleich und kann Erinnerungsfehler verstärken. Ich dokumentiere bei zwei möglichst ähnlichen Klassen über einen definierten Zeitraum, wie oft Hände vor dem Essen gewaschen werden und wie viele krankheitsbedingte Fehltage auftreten. Ich erhebe weitere Einflüsse wie aktuelle Infektionswellen und unterscheide einen beobachteten Zusammenhang von einer bewiesenen Ursache."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY201Q2WB0QAZ07EK4GBX",
+      "atom_uri": "urn:zam:atom:01M93EY201Q2WB0QAZ07EK4GBX",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-untersuchung-daten",
+      "title": "Untersuchungen dokumentieren und Daten deuten",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-untersuchung-daten",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY2000R1X4ETRT4PR66RP",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Von der Beobachtung zur Hypothese“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY20BJANSJKNH98NECBCJ",
+          "slug": "b10-untersuchung-daten-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum reicht ein Mittelwert allein selten für die Auswertung?",
+          "concept": "Er zeigt nicht, wie stark die Einzelwerte um den Mittelwert streuen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-untersuchung-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er zeigt nicht, wie stark die Einzelwerte um den Mittelwert streuen.",
+              "Er ersetzt alle Originalmessungen und macht das Protokoll unnötig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY20C5FCJ0ZZ607D2AEZX",
+          "slug": "b10-untersuchung-daten-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Untersuchungen dokumentieren und Daten deuten“ am genauesten zusammen?",
+          "concept": "Dokumentiere Rohdaten, Einheiten und Bedingungen; beurteile Trends gemeinsam mit Streuung, Stichprobe und möglichen Fehlerquellen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-untersuchung-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dokumentiere Rohdaten, Einheiten und Bedingungen; beurteile Trends gemeinsam mit Streuung, Stichprobe und möglichen Fehlerquellen.",
+              "Er beweist automatisch eine Ursache für den gemessenen Zusammenhang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY20DVBM25BXK4H2KJJP0",
+          "slug": "b10-untersuchung-daten-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einer Schulmessung sinkt der Ruhepuls über acht Wochen bei der Trainingsgruppe um durchschnittlich 6 Schläge, in der Vergleichsgruppe um 1 Schlag. Begründe, welche Daten noch fehlen, bevor du eine Trainingswirkung verkündest.",
+          "concept": "Dokumentiere Rohdaten, Einheiten und Bedingungen; beurteile Trends gemeinsam mit Streuung, Stichprobe und möglichen Fehlerquellen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-untersuchung-daten",
+          "sample_solution": "Ich benötige Gruppengrößen, Einzelwerte, Streuung, Ausgangswerte und eine gleichartige Ausgangslage. Auch Schlaf, Krankheit, Messzeitpunkt und freiwillige Gruppenzuordnung könnten den Unterschied prägen. Die beobachtete Abnahme passt zu Training, aber eine kausale Aussage verlangt einen kontrollierten Plan und einen statistisch und biologisch begründeten Vergleich."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY202Q83YKRXP8Z88M7SB",
+      "atom_uri": "urn:zam:atom:01M93EY202Q83YKRXP8Z88M7SB",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-modell-grenzen",
+      "title": "Mit Modellen denken und ihre Grenzen prüfen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-modell-grenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY201Q2WB0QAZ07EK4GBX",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Untersuchungen dokumentieren und Daten deuten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY20N8QM63Q0X81B6T1WQ",
+          "slug": "b10-modell-grenzen-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist eine sinnvolle Kritik am Schlüssel-Schloss-Modell?",
+          "concept": "Es erklärt räumliche Passung gut, stellt die Beweglichkeit von Enzym und Substrat aber zu starr dar.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-modell-grenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es erklärt räumliche Passung gut, stellt die Beweglichkeit von Enzym und Substrat aber zu starr dar.",
+              "Es enthält nur Formen und deshalb kann es niemals ein biologisches Prinzip erklären."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY20P5PDRNMXPXZTF9QZ9",
+          "slug": "b10-modell-grenzen-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Mit Modellen denken und ihre Grenzen prüfen“ am genauesten zusammen?",
+          "concept": "Jedes Modell beantwortet nur einen begrenzten Ausschnitt; prüfe seine Vorhersagen, nenne ausgelassene Eigenschaften und entwickle bei Bedarf ein alternatives Modell.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-modell-grenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jedes Modell beantwortet nur einen begrenzten Ausschnitt; prüfe seine Vorhersagen, nenne ausgelassene Eigenschaften und entwickle bei Bedarf ein alternatives Modell.",
+              "Es ist vollständig, sobald es ein Substrat genau in das aktive Zentrum zeichnet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY20Q3BV9DXQ67TJCP6YJ",
+          "slug": "b10-modell-grenzen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur eine zu langsame Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
+          "concept": "Jedes Modell beantwortet nur einen begrenzten Ausschnitt; prüfe seine Vorhersagen, nenne ausgelassene Eigenschaften und entwickle bei Bedarf ein alternatives Modell.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-modell-grenzen",
+          "sample_solution": "Das Modell ergänzt eine Optimumskurve. Unterhalb des Optimums bewegen sich Teilchen bei steigender Temperatur schneller; oberhalb verliert das Protein seine räumliche Struktur und das aktive Zentrum passt nicht mehr zum Substrat. Die neue Darstellung trennt deshalb die RGT-Regel von Denaturierung und darf nicht unendlich steigende Aktivität behaupten."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY2033FV2G3AC98WR1YH9",
+      "atom_uri": "urn:zam:atom:01M93EY2033FV2G3AC98WR1YH9",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-quellen-sprache",
+      "title": "Quellen prüfen und fachsprachlich kommunizieren",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-quellen-sprache",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY202Q83YKRXP8Z88M7SB",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Mit Modellen denken und ihre Grenzen prüfen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY20Z72ZGCD1TBD659V5V",
+          "slug": "b10-quellen-sprache-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Quelle ist für eine Frage nach der empfohlenen Schutzimpfung am belastbarsten?",
+          "concept": "Eine aktuelle Empfehlung der zuständigen deutschen Fachbehörde mit Begründung und Datum.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-quellen-sprache",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine aktuelle Empfehlung der zuständigen deutschen Fachbehörde mit Begründung und Datum.",
+              "Ein unbezeichneter Kommentar mit vielen zustimmenden Reaktionen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY210GA0SAQ3FEF4VZ3J3",
+          "slug": "b10-quellen-sprache-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Quellen prüfen und fachsprachlich kommunizieren“ am genauesten zusammen?",
+          "concept": "Prüfe Herkunft, Methode, Datum und Adressat einer Quelle; übersetze Fachsprache adressatengerecht, ohne Wirkung oder Gültigkeit zu übertreiben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-quellen-sprache",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Prüfe Herkunft, Methode, Datum und Adressat einer Quelle; übersetze Fachsprache adressatengerecht, ohne Wirkung oder Gültigkeit zu übertreiben.",
+              "Eine alte Produktseite, die pauschal alle Impfungen verspricht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY211EDFKC5Z33PEFZTAF",
+          "slug": "b10-quellen-sprache-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Artikel über Antibiotika hat keinen Namen, kein Datum und nur Testimonials, verweist aber auf „Wissenschaft“. Entscheide, ob du ihn für eine Facharbeit nutzt, und nenne eine bessere Recherchefolge.",
+          "concept": "Prüfe Herkunft, Methode, Datum und Adressat einer Quelle; übersetze Fachsprache adressatengerecht, ohne Wirkung oder Gültigkeit zu übertreiben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-quellen-sprache",
+          "sample_solution": "Die Quelle ist für eine wissenschaftliche Aussage unbrauchbar, weil Urheber, Datum, Daten und Methode fehlen und Einzelerfahrungen keine allgemeine Wirkung belegen. Ich beginne mit einer fachlichen Suchplattform oder Fachbehörde, prüfe dort Autor, Originalstudie und Aktualität, lese die Methoden und suche nach übereinstimmenden Quellen mit möglichen Gegenpositionen. Der verwendete Satz wird mit einer eindeutigen Fundstelle und Datum belegt."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY204WS7RK16F0C3JJHBR",
+      "atom_uri": "urn:zam:atom:01M93EY204WS7RK16F0C3JJHBR",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-gesundheit-entscheiden",
+      "title": "Gesundheitsentscheidungen systematisch begründen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheit-entscheiden",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY2033FV2G3AC98WR1YH9",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Quellen prüfen und fachsprachlich kommunizieren“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY2198Z81SFB1GRVW25KY",
+          "slug": "b10-gesundheit-entscheiden-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage gehört in eine begründete Gesundheitsentscheidung?",
+          "concept": "Die gewählte Option wird an priorisierten Kriterien geprüft und später bei veränderter Lage neu bewertet.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheit-entscheiden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die gewählte Option wird an priorisierten Kriterien geprüft und später bei veränderter Lage neu bewertet.",
+              "Die Alternative mit den meisten Stimmen ist biologisch immer die richtige."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21AC8SZ13948N60PBV9",
+          "slug": "b10-gesundheit-entscheiden-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Gesundheitsentscheidungen systematisch begründen“ am genauesten zusammen?",
+          "concept": "Entscheide mit benannten, priorisierten Kriterien, belege die fachlichen Annahmen und formuliere, wann du eine Gesundheitsentscheidung überprüfen würdest.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheit-entscheiden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Entscheide mit benannten, priorisierten Kriterien, belege die fachlichen Annahmen und formuliere, wann du eine Gesundheitsentscheidung überprüfen würdest.",
+              "Eine Maßnahme ist gut, wenn mindestens ein kurzfristiger Vorteil genannt werden kann."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21BJT17AFZ0DDEH1ZTN",
+          "slug": "b10-gesundheit-entscheiden-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine influencerbasierte Kampagne fordert „maximal viele Vitamine“ und beschreibt jede Dosis als Schutz. Entwickle aus der öffentlichen Aussage ein geprüftes Urteil.",
+          "concept": "Entscheide mit benannten, priorisierten Kriterien, belege die fachlichen Annahmen und formuliere, wann du eine Gesundheitsentscheidung überprüfen würdest.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheit-entscheiden",
+          "sample_solution": "Die Aussage ist zu pauschal, weil Vitaminart, Bedarf, Ausgangslage und Dosis fehlen. Bei einem nachgewiesenen Mangel kann gezielte Zufuhr sinnvoll sein; oberhalb des Bedarfs entsteht kein proportional größerer Schutz und hohe Dosen können bei einzelnen Vitaminen schaden. Ich orientiere die Entscheidung an einer qualifizierten Ernährungsberatung und belastbaren Empfehlungen statt an pauschaler Werbung und prüfe bei Beschwerden medizinisch."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY205MHRCSKC37768ZETK",
+      "atom_uri": "urn:zam:atom:01M93EY205MHRCSKC37768ZETK",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-oekosystem-mensch",
+      "title": "Der Körper als Ökosystem",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-oekosystem-mensch",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY204WS7RK16F0C3JJHBR",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Gesundheitsentscheidungen systematisch begründen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY21KCB8GYEKYWGSW65T2",
+          "slug": "b10-oekosystem-mensch-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage beschreibt Symbionten im menschlichen Körper angemessen?",
+          "concept": "Sie können Nährstoffe für sich nutzen und zugleich Schutz oder verwertbare Stoffe für den Menschen liefern.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-oekosystem-mensch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie können Nährstoffe für sich nutzen und zugleich Schutz oder verwertbare Stoffe für den Menschen liefern.",
+              "Sie verursachen in jeder Zahl und an jeder Körperstelle Krankheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21MMRQJFACMQ0CENFMP",
+          "slug": "b10-oekosystem-mensch-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Der Körper als Ökosystem“ am genauesten zusammen?",
+          "concept": "Der Mensch lebt als Ökosystem mit Symbionten, Parasiten und potenziellen Krankheitserregern; wirksame Hygiene und Therapie sollen Übertragung und Krankheit begrenzen, ohne jede nützliche Gemeinschaft zu beseitigen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-oekosystem-mensch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Mensch lebt als Ökosystem mit Symbionten, Parasiten und potenziellen Krankheitserregern; wirksame Hygiene und Therapie sollen Übertragung und Krankheit begrenzen, ohne jede nützliche Gemeinschaft zu beseitigen.",
+              "Sie sind ausschließlich im Darm vorhanden und daher auf Haut ohne Bedeutung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21NKPQ925TG41MFDWSQ",
+          "slug": "b10-oekosystem-mensch-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nach einer Woche Antibiotikatherapie berichtet eine Person von veränderten Stuhlbeschwerden. Erkläre mögliche Zusammenhänge als Hypothesen und sage, warum ärztliche Abklärung nötig ist.",
+          "concept": "Der Mensch lebt als Ökosystem mit Symbionten, Parasiten und potenziellen Krankheitserregern; wirksame Hygiene und Therapie sollen Übertragung und Krankheit begrenzen, ohne jede nützliche Gemeinschaft zu beseitigen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-oekosystem-mensch",
+          "sample_solution": "Antibiotika können empfindliche Darmbakterien reduzieren und damit Nährstoffkonkurrenz und Stoffwechselprodukte verändern. Dadurch können sich andere Arten leichter ausbreiten; das passt als mögliche Erklärung zu Beschwerden, beweist die Ursache aber nicht. Auch eine Erregerinfektion, eine Unverträglichkeit oder eine unabhängige Erkrankung sind möglich, deshalb werden Dauer, Fieber, Blut im Stuhl und Medikamenteneinnahme ärztlich beurteilt."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY206R3VBD3C4FEV64NWQ",
+      "atom_uri": "urn:zam:atom:01M93EY206R3VBD3C4FEV64NWQ",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-bakterien-viren",
+      "title": "Bakterielle und virale Infektionen",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-bakterien-viren",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY205MHRCSKC37768ZETK",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Der Körper als Ökosystem“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY21XYQ4Q3YKKM0Q10ADS",
+          "slug": "b10-bakterien-viren-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wirken Antibiotika nicht gegen ein Influenzavirus?",
+          "concept": "Viren nutzen keine bakteriellen Stoffwechsel- oder Zellwandstrukturen als eigene Zielstruktur.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-bakterien-viren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Viren nutzen keine bakteriellen Stoffwechsel- oder Zellwandstrukturen als eigene Zielstruktur.",
+              "Viren sind grundsätzlich zu klein, um von irgendeinem Arzneistoff erreicht zu werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21YB1X0MPE88QVV3QZT",
+          "slug": "b10-bakterien-viren-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Bakterielle und virale Infektionen“ am genauesten zusammen?",
+          "concept": "Bakterien sind Stoffwechselzellen, Viren benötigen Wirtszellen; Infektionsschutz orientiert sich am Übertragungsweg, Therapie an der tatsächlichen Erregerart.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-bakterien-viren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bakterien sind Stoffwechselzellen, Viren benötigen Wirtszellen; Infektionsschutz orientiert sich am Übertragungsweg, Therapie an der tatsächlichen Erregerart.",
+              "Viren sind resistente Bakterien, die erst durch Antibiotika aktiviert werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY21Z6329NEM3Z7JXGWEG",
+          "slug": "b10-bakterien-viren-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Entwickle einen Infektionsschutzplan für dieselbe Schulklasse gegen einen viralen Atemwegserreger und einen über Zeckenbiss übertragenen bakteriellen Erreger.",
+          "concept": "Bakterien sind Stoffwechselzellen, Viren benötigen Wirtszellen; Infektionsschutz orientiert sich am Übertragungsweg, Therapie an der tatsächlichen Erregerart.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-bakterien-viren",
+          "sample_solution": "Für das Atemwegsvirus konzentriere ich mich auf Luft- und Tröpfchenübertragung: Belüftung, Abstand bei akuten Symptomen, Hustenhygiene und aktuelle Impfempfehlung. Für Borrelien aus Zecken ist Schutz vor Freilandkontakt mit langer heller Kleidung, Kontrolle und frühzeitigem Entfernen einer Zecke wichtiger; Händehygiene allein verhindert keinen Zeckenbiss. Beide Pläne werden fachlich nach Übertragungsweg formuliert."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY207CY18SHKVM5786AWR",
+      "atom_uri": "urn:zam:atom:01M93EY207CY18SHKVM5786AWR",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-immunsystem-allergien",
+      "title": "Unspezifische Abwehr, Antikörper und Allergie",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunsystem-allergien",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY206R3VBD3C4FEV64NWQ",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Bakterielle und virale Infektionen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY227AFSMW0NXNQSVHRG6",
+          "slug": "b10-immunsystem-allergien-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet die Sekundärantwort von der ersten spezifischen Immunantwort?",
+          "concept": "Gedächtniszellen ermöglichen eine schnellere und stärkere Reaktion auf dasselbe Antigen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunsystem-allergien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gedächtniszellen ermöglichen eine schnellere und stärkere Reaktion auf dasselbe Antigen.",
+              "Alle unspezifischen Barrieren verschwinden nach der ersten Infektion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY228E2ER8T7F34Q9F2HZ",
+          "slug": "b10-immunsystem-allergien-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Unspezifische Abwehr, Antikörper und Allergie“ am genauesten zusammen?",
+          "concept": "Unspezifische Abwehr reagiert breit und schnell, spezifische Abwehr erkennt Antigene und bildet Gedächtnis; Allergie ist eine überschießende Fehlreaktion auf ein ungefährliches Allergen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunsystem-allergien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unspezifische Abwehr reagiert breit und schnell, spezifische Abwehr erkennt Antigene und bildet Gedächtnis; Allergie ist eine überschießende Fehlreaktion auf ein ungefährliches Allergen.",
+              "Antikörper der ersten Antwort erkennen anschließend jedes beliebige Allergen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY229T5PW4N4P2R26A832",
+          "slug": "b10-immunsystem-allergien-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Person verwechselt eine Pollenallergie mit einer wiederholten Virusinfektion, weil die Nase beide Male läuft. Entwickle eine begründete Unterscheidung, ohne eine Diagnose selbst zu stellen.",
+          "concept": "Unspezifische Abwehr reagiert breit und schnell, spezifische Abwehr erkennt Antigene und bildet Gedächtnis; Allergie ist eine überschießende Fehlreaktion auf ein ungefährliches Allergen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunsystem-allergien",
+          "sample_solution": "Eine wiederkehrende Bindung an Blütezeit oder bestimmte Orte kann zu einer allergischen Hypothese passen, besonders bei Juckreiz und ohne Fieber. Eine Virusinfektion kann zeitlich unabhängig von Pollen auftreten und eher mit Krankheitsgefühl, Halsschmerz oder Fieber verbunden sein. Weil beide Mechanismen gleichzeitig vorkommen können, sind die Beobachtungen nur ein Hinweis; eine fachliche Untersuchung und bei Bedarf ein Allergietest sind nötig."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20868CMNZVEB23Q36BT",
+      "atom_uri": "urn:zam:atom:01M93EY20868CMNZVEB23Q36BT",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-immunisierung",
+      "title": "Aktive und passive Immunisierung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY207CY18SHKVM5786AWR",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Unspezifische Abwehr, Antikörper und Allergie“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY22H07WZKFD77K1G831K",
+          "slug": "b10-immunisierung-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage gilt für die passive Immunisierung?",
+          "concept": "Fertige Antikörper wirken unmittelbar, werden aber abgebaut und bilden kein eigenes langfristiges Gedächtnis.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fertige Antikörper wirken unmittelbar, werden aber abgebaut und bilden kein eigenes langfristiges Gedächtnis.",
+              "Antigenfragmente lösen sofort dauerhaftes Immungedächtnis aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY22J0QGCC1THYHCDV5VF",
+          "slug": "b10-immunisierung-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Aktive und passive Immunisierung“ am genauesten zusammen?",
+          "concept": "Aktive Immunisierung erzeugt eigenes Immungedächtnis, passive Immunisierung liefert sofort fertige Antikörper; Schutzimpfungen werden für den Erreger und die konkrete Lebenslage begründet.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktive Immunisierung erzeugt eigenes Immungedächtnis, passive Immunisierung liefert sofort fertige Antikörper; Schutzimpfungen werden für den Erreger und die konkrete Lebenslage begründet.",
+              "Sie bedeutet, dass das Immunsystem passiv wird und keine Erreger mehr erkennt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY22KB8JDDWFXAYEC42EY",
+          "slug": "b10-immunisierung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Familie wägt eine Schutzimpfung ab und hört nur den Satz „Es wird immer sicher empfohlen“. Formuliere eine sachgerechte Entscheidungsvorlage mit offenen Fragen.",
+          "concept": "Aktive Immunisierung erzeugt eigenes Immungedächtnis, passive Immunisierung liefert sofort fertige Antikörper; Schutzimpfungen werden für den Erreger und die konkrete Lebenslage begründet.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-immunisierung",
+          "sample_solution": "Ich kläre, gegen welchen Erreger die Impfung schützt, wie schwer Erkrankung und Übertragung sind, welche konkreten Empfehlungen für Alter und Vorerkrankungen gelten und welche Nutzen-Risiken bekannt sind. Die aktuelle Empfehlung und Begründung stammen aus fachlich zuständigen Quellen, nicht aus Werbesätzen. Anschließend wird mit einer Fachperson entschieden und die Entscheidung bei neuer gesundheitlicher Lage oder Empfehlungen überprüft."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY209N67KZ14CA1QVSG88",
+      "atom_uri": "urn:zam:atom:01M93EY209N67KZ14CA1QVSG88",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-antibiotika",
+      "title": "Antibiotika, Resistenz und das Mikrobiom",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-antibiotika",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20868CMNZVEB23Q36BT",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Aktive und passive Immunisierung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Ökosystem Mensch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY22VM0CRSZ93H7D0ZD1D",
+          "slug": "b10-antibiotika-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie entsteht eine antibiotikaresistente Population?",
+          "concept": "Bereits vorhandene oder zufällig entstandene resistente Varianten überleben den Selektionsdruck eher und vermehren sich.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-antibiotika",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bereits vorhandene oder zufällig entstandene resistente Varianten überleben den Selektionsdruck eher und vermehren sich.",
+              "Einzelne Bakterien erfassen die Wirkstoffform und verbessern absichtlich ihre DNA."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY22WHBD7WXXYGMZJBVV6",
+          "slug": "b10-antibiotika-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Antibiotika, Resistenz und das Mikrobiom“ am genauesten zusammen?",
+          "concept": "Antibiotika setzen bei bakteriellen Zielstrukturen an; sachgerechter Einsatz begrenzt Selektion resistenter Varianten und schützt zugleich empfindliche Symbionten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-antibiotika",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Antibiotika setzen bei bakteriellen Zielstrukturen an; sachgerechter Einsatz begrenzt Selektion resistenter Varianten und schützt zugleich empfindliche Symbionten.",
+              "Jede Virusmutation wird durch das Antibiotikum in ein resistentes Bakterium verwandelt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY22XJFWFYCXJ25ZWXR01",
+          "slug": "b10-antibiotika-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem Modell sinkt die sensible Bakterienpopulation von 990 auf 90, die resistente von 10 auf 10. Berechne den neuen Anteil resistenter Zellen und deute die Veränderung.",
+          "concept": "Antibiotika setzen bei bakteriellen Zielstrukturen an; sachgerechter Einsatz begrenzt Selektion resistenter Varianten und schützt zugleich empfindliche Symbionten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-antibiotika",
+          "sample_solution": "Nach dem Selektionsereignis gibt es 90 empfindliche und 10 resistente Zellen, insgesamt 100. Der resistente Anteil steigt von 10 von 1000 = 1 % auf 10 von 100 = 10 %. Die absoluten 10 resistenten Zellen wurden nicht erst erzeugt; ihre Umweltkonkurrenz sank, sodass sie nun einen größeren Anteil bilden und sich stärker weitervermehren können."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20A4W15TN0G3ABCDJWM",
+      "atom_uri": "urn:zam:atom:01M93EY20A4W15TN0G3ABCDJWM",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-offenes-system",
+      "title": "Der Mensch als offenes System",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-offenes-system",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY209N67KZ14CA1QVSG88",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Antibiotika, Resistenz und das Mikrobiom“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY235XMY6KSZQ4ASS5CHD",
+          "slug": "b10-offenes-system-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist der Mensch biologisch ein offenes System?",
+          "concept": "Er tauscht fortlaufend Materie und Energie mit seiner Umgebung aus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-offenes-system",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er tauscht fortlaufend Materie und Energie mit seiner Umgebung aus.",
+              "Seine Körpermasse bleibt deshalb immer exakt konstant."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY2360R5VMWABKZHYT4SW",
+          "slug": "b10-offenes-system-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Der Mensch als offenes System“ am genauesten zusammen?",
+          "concept": "Der Mensch ist ein offenes System: Stoff- und Energieaufnahme, Umbau, Nutzung, Speicherung und Abgabe müssen zusammenspielen, damit Körperfunktionen erhalten bleiben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-offenes-system",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Mensch ist ein offenes System: Stoff- und Energieaufnahme, Umbau, Nutzung, Speicherung und Abgabe müssen zusammenspielen, damit Körperfunktionen erhalten bleiben.",
+              "Alle Nährstoffe können dauerhaft gespeichert werden, ohne Stoffabgabe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY2370F6GVES2MVXA64JV",
+          "slug": "b10-offenes-system-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Diät verspricht Gewichtsverlust durch „Energie sparen ohne Stoffe zu verlieren oder aufzunehmen“. Erkläre mit dem Systemmodell, warum die Behauptung physikalisch und biologisch unvollständig ist.",
+          "concept": "Der Mensch ist ein offenes System: Stoff- und Energieaufnahme, Umbau, Nutzung, Speicherung und Abgabe müssen zusammenspielen, damit Körperfunktionen erhalten bleiben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-offenes-system",
+          "sample_solution": "Gewicht und Energie sind unterschiedliche Bilanzgrößen. Der Körper nimmt Stoffe und chemische Energie auf, speichert sie und gibt Kohlenstoffdioxid, Wasser, Wärme und andere Produkte ab. Eine sinkende Körpermasse kann durch veränderte Wasser-, Kohlenstoff- oder Proteinspeicher entstehen; daraus folgt nicht, dass Energie verschwindet. Belastbare Aussagen brauchen Messzeitraum, Bilanz und Qualitätskriterien statt einer geschlossenen-System-Behauptung."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20B77VCNB383TRD02JP",
+      "atom_uri": "urn:zam:atom:01M93EY20B77VCNB383TRD02JP",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-makronaehrstoffe",
+      "title": "Kohlenhydrate, Fette und Proteine vergleichen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-makronaehrstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20A4W15TN0G3ABCDJWM",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Der Mensch als offenes System“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY23FCCDN6XNRX91H1NNG",
+          "slug": "b10-makronaehrstoffe-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Zuordnung ist molekular korrekt?",
+          "concept": "Stärke ist ein Polysaccharid aus vielen Glucoseeinheiten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-makronaehrstoffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stärke ist ein Polysaccharid aus vielen Glucoseeinheiten.",
+              "Olivenöl ist ein Protein aus vielen Aminosäuren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY23G0Y3PAQJFN2A0GT78",
+          "slug": "b10-makronaehrstoffe-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Kohlenhydrate, Fette und Proteine vergleichen“ am genauesten zusammen?",
+          "concept": "Makronährstoffe lassen sich über ihre molekularen Bausteine und Bindungsform unterscheiden: Kohlenhydrate aus Zuckern, Fette aus Fettsäureresten an Glycerin, Proteine aus Aminosäuren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-makronaehrstoffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Makronährstoffe lassen sich über ihre molekularen Bausteine und Bindungsform unterscheiden: Kohlenhydrate aus Zuckern, Fette aus Fettsäureresten an Glycerin, Proteine aus Aminosäuren.",
+              "Saccharose ist ein Fett aus drei Fettsäureresten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY23H949PH7SJN9MTNVDA",
+          "slug": "b10-makronaehrstoffe-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Sportlerin ersetzt ein vollständiges Frühstück durch reines Zuckerwasser gleicher Energie. Bewerte die Alternative anhand aller drei Makronährstoffgruppen und der Körperfunktionen.",
+          "concept": "Makronährstoffe lassen sich über ihre molekularen Bausteine und Bindungsform unterscheiden: Kohlenhydrate aus Zuckern, Fette aus Fettsäureresten an Glycerin, Proteine aus Aminosäuren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-makronaehrstoffe",
+          "sample_solution": "Zuckerwasser liefert rasch Glucoseenergie, aber kaum Proteine für Aufbau und Reparatur, wenig Fette für essenzielle Fettsäuren und keine ausgewogene Verteilung von Mikronährstoffen. Gleiche Energie ist daher nicht dieselbe Ernährungsqualität. Eine balancierte Mahlzeit kombiniert je nach Dauer und Intensität der Aktivität Kohlenhydrate, Proteine, Fette sowie Wasser, Vitamine und Mineralsalze."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20C7GGZ63NYX9T5ZK91",
+      "atom_uri": "urn:zam:atom:01M93EY20C7GGZ63NYX9T5ZK91",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-ernaehrung",
+      "title": "Ausgewogene Ernährung situationsgerecht planen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-ernaehrung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20B77VCNB383TRD02JP",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Kohlenhydrate, Fette und Proteine vergleichen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY23SB747BGYNH16ZQ3BE",
+          "slug": "b10-ernaehrung-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage beschreibt Mikronährstoffe richtig?",
+          "concept": "Vitamine und Mineralsalze werden in kleinen Mengen benötigt und übernehmen spezifische Regulations- und Aufbauaufgaben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-ernaehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vitamine und Mineralsalze werden in kleinen Mengen benötigt und übernehmen spezifische Regulations- und Aufbauaufgaben.",
+              "Je mehr davon gegessen wird, desto größer wird jede Stoffwechselleistung linear."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY23THC8KR6RK9X4RW4CH",
+          "slug": "b10-ernaehrung-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Ausgewogene Ernährung situationsgerecht planen“ am genauesten zusammen?",
+          "concept": "Ausgewogene Ernährung verbindet ausreichend Energie, Baustoffe, Vitamine, Mineralsalze und Wasser; sie wird nach Lebensumständen, Qualität, Vielfalt und fachlichen Empfehlungen geplant.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-ernaehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausgewogene Ernährung verbindet ausreichend Energie, Baustoffe, Vitamine, Mineralsalze und Wasser; sie wird nach Lebensumständen, Qualität, Vielfalt und fachlichen Empfehlungen geplant.",
+              "Sie liefern ausschließlich Energie und ersetzen Makronährstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY23V9JHMEPG2RQCH6HXR",
+          "slug": "b10-ernaehrung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Person mit starker Belastung im Sport hört, dass eine einzige Proteinshake-Zahl den Bedarf jedes Menschen bestimmt. Entwickle eine kritischere Planung mit fachlich offenen Punkten.",
+          "concept": "Ausgewogene Ernährung verbindet ausreichend Energie, Baustoffe, Vitamine, Mineralsalze und Wasser; sie wird nach Lebensumständen, Qualität, Vielfalt und fachlichen Empfehlungen geplant.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-ernaehrung",
+          "sample_solution": "Ein fixer Wert ignoriert Körpermasse, Trainingsart, Ausgangsernährung, Alter, Gesundheitslage und Gesamtprotein über den Tag. Ich schätze zuerst die Mahlzeiten und die Zielbelastung, vergleiche mit DGE- oder medizinischer Fachberatung und prüfe, ob ein einzelnes Produkt überhaupt nötig ist. Mehr Protein ersetzt weder Energie aus Kohlenhydraten noch Mikronährstoffe, Wasser oder Regeneration."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20DW9D2SKSCZZ63SKDX",
+      "atom_uri": "urn:zam:atom:01M93EY20DW9D2SKSCZZ63SKDX",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-enzyme",
+      "title": "Enzyme, Aktivierungsenergie und Reaktionsbedingungen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-enzyme",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20C7GGZ63NYX9T5ZK91",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Ausgewogene Ernährung situationsgerecht planen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY243KVY8NQ6Q6DS6CDGS",
+          "slug": "b10-enzyme-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verändert ein Enzym an einer Reaktion?",
+          "concept": "Es senkt die Aktivierungsenergie und erhöht dadurch die Reaktionsgeschwindigkeit.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-enzyme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es senkt die Aktivierungsenergie und erhöht dadurch die Reaktionsgeschwindigkeit.",
+              "Es liefert dauerhaft zusätzliche chemische Energie, die im Produkt steckt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY244D0EKXKG3G8SRPF10",
+          "slug": "b10-enzyme-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Enzyme, Aktivierungsenergie und Reaktionsbedingungen“ am genauesten zusammen?",
+          "concept": "Enzyme senken als spezifische Proteinkatalysatoren die Aktivierungsenergie; Temperatur, pH-Wert und Substratkonzentration bestimmen die Reaktionsgeschwindigkeit innerhalb einer begrenzten Optimumspanne.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-enzyme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Enzyme senken als spezifische Proteinkatalysatoren die Aktivierungsenergie; Temperatur, pH-Wert und Substratkonzentration bestimmen die Reaktionsgeschwindigkeit innerhalb einer begrenzten Optimumspanne.",
+              "Es verändert seine eigene Peptidkette bei jeder katalysierten Umwandlung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY245RCJ98ETBBZFMV0VC",
+          "slug": "b10-enzyme-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Enzym arbeitet bei 20 °C mit 10 µmol pro Minute, bei 30 °C mit 20 µmol pro Minute und bei 70 °C mit 1 µmol pro Minute. Interpretiere die drei Werte mit der RGT-Regel und Denaturierung.",
+          "concept": "Enzyme senken als spezifische Proteinkatalysatoren die Aktivierungsenergie; Temperatur, pH-Wert und Substratkonzentration bestimmen die Reaktionsgeschwindigkeit innerhalb einer begrenzten Optimumspanne.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-enzyme",
+          "sample_solution": "Von 20 °C auf 30 °C verdoppelt sich die Rate, was in diesem Bereich zur schnelleren Teilchenbewegung und einer näherungsweisen RGT-Beziehung passt. Bei 70 °C fällt sie trotz hoher Teilchenbewegung stark ab; die Proteinstruktur wird wahrscheinlich zerstört und das aktive Zentrum passt nicht mehr zum Substrat. Das Optimum muss zwischen den Messpunkten oder in deren Nähe liegen, der Versuch zeigt aber noch keine genaue Gradzahl."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20E4JQX4023V5CM2R9D",
+      "atom_uri": "urn:zam:atom:01M93EY20E4JQX4023V5CM2R9D",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-verdauung",
+      "title": "Verdauung: vom Nahrungsstück zu resorbierbaren Teilchen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-verdauung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20DW9D2SKSCZZ63SKDX",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Enzyme, Aktivierungsenergie und Reaktionsbedingungen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY24DV8M3P9674MHV6EW1",
+          "slug": "b10-verdauung-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum muss ein Protein vor der Resorption zerlegt werden?",
+          "concept": "Die große gefaltete Kette passt nicht durch die Transportwege der Dünndarmwand; Aminosäuren oder kurze Peptide sind resorbierbar.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-verdauung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die große gefaltete Kette passt nicht durch die Transportwege der Dünndarmwand; Aminosäuren oder kurze Peptide sind resorbierbar.",
+              "Nur ganze Proteine können durch aktive Transporter der Darmzellen aufgenommen werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY24EJJZ994SX0XV6E1AG",
+          "slug": "b10-verdauung-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Verdauung: vom Nahrungsstück zu resorbierbaren Teilchen“ am genauesten zusammen?",
+          "concept": "Verdauung kombiniert Zerkleinerung, Peristaltik, angepasste pH-Werte und spezifische Enzyme, bis Kohlenhydrate, Fette und Proteine resorbierbare Teilchen bilden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-verdauung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verdauung kombiniert Zerkleinerung, Peristaltik, angepasste pH-Werte und spezifische Enzyme, bis Kohlenhydrate, Fette und Proteine resorbierbare Teilchen bilden.",
+              "Proteine werden ausschließlich für die Fortbewegung des Nahrungsbreis benötigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY24F2QNF4WVDHE653QVQ",
+          "slug": "b10-verdauung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein säureabbindendes Medikament wird kurz mit dem Essen genommen und verändert den pH-Wert im Magen. Leite mögliche Folgen für Proteinverdauung und spätere Dünndarmarbeit ab, ohne eine Behandlung zu empfehlen.",
+          "concept": "Verdauung kombiniert Zerkleinerung, Peristaltik, angepasste pH-Werte und spezifische Enzyme, bis Kohlenhydrate, Fette und Proteine resorbierbare Teilchen bilden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-verdauung",
+          "sample_solution": "Ein höherer Magen-pH kann die dortige Proteinverdauung verlangsamen und verändert zugleich Struktur sowie Keimkontrolle. Größere oder anders zusammengesetzte Teilchen gelangen dann in den Dünndarm, der sie möglicherweise erst mit seinen Enzymen weiter spaltet. Das ist nur eine mögliche Wirkungskette; Medikament, Dosis und Beschwerden müssen fachlich bewertet werden, da Enzyme und Personen unterschiedliche Bedingungen haben."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20FBV45AWM5PBG2H726",
+      "atom_uri": "urn:zam:atom:01M93EY20FBV45AWM5PBG2H726",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-resorption",
+      "title": "Dünndarmwand und Resorption",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-resorption",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20E4JQX4023V5CM2R9D",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Verdauung: vom Nahrungsstück zu resorbierbaren Teilchen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY24Q8T4S61H287HB2W5W",
+          "slug": "b10-resorption-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum verkürzen Kapillaren in einer Darmzotte den Diffusionsweg bei der Resorption?",
+          "concept": "Das Blut nimmt resorbierte wasserlösliche Stoffe nahe an der Epitheloberfläche auf und hält den Abtransport kurz.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-resorption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Blut nimmt resorbierte wasserlösliche Stoffe nahe an der Epitheloberfläche auf und hält den Abtransport kurz.",
+              "Kapillaren erzeugen zusätzliche Darmenzyme im Lumen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY24R710JE88Q7FMQ1DPA",
+          "slug": "b10-resorption-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Dünndarmwand und Resorption“ am genauesten zusammen?",
+          "concept": "Darmzotten und Mikrovilli schaffen viel Austauschfläche; Diffusion folgt dem Gefälle, spezifischer Carriertransport kann Energie nutzen und den Stofffluss gegen ein Gefälle ermöglichen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-resorption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Darmzotten und Mikrovilli schaffen viel Austauschfläche; Diffusion folgt dem Gefälle, spezifischer Carriertransport kann Energie nutzen und den Stofffluss gegen ein Gefälle ermöglichen.",
+              "Kapillaren bringen die gesamte Nahrungsmasse direkt in die Blutbahn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY24S6TWZ75DR13TZWJ00",
+          "slug": "b10-resorption-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bei einer Erkrankung werden Zotten abgeflacht. Leite drei biologische Folgen für Resorption und Nährstoffversorgung ab, ohne Pauschaldiagnosen zu stellen.",
+          "concept": "Darmzotten und Mikrovilli schaffen viel Austauschfläche; Diffusion folgt dem Gefälle, spezifischer Carriertransport kann Energie nutzen und den Stofffluss gegen ein Gefälle ermöglichen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-resorption",
+          "sample_solution": "Abgeflachte Zotten verkleinern die Oberfläche und verringern die Zahl verfügbarer Carrier. Dadurch können Stoffe langsamer und weniger vollständig aufgenommen werden; verbleibender Darminhalt wird verändert verarbeitet. Langfristig könnten Nährstoffmangel, Wasserverlust und Wachstumsschäden auftreten, aber Schwere, betroffene Stoffe und Ursache hängen von der Erkrankung ab und müssen fachlich untersucht werden."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20GQQ1SJDJTSBWG06RP",
+      "atom_uri": "urn:zam:atom:01M93EY20GQQ1SJDJTSBWG06RP",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-gasaustausch",
+      "title": "Diffusion in Lunge und Gewebe",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gasaustausch",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20FBV45AWM5PBG2H726",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Dünndarmwand und Resorption“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY251910C4CJM7JP2BDD1",
+          "slug": "b10-gasaustausch-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Änderung verlangsamt den Gasaustausch am stärksten?",
+          "concept": "Die Diffusionsstrecke wird durch Flüssigkeit oder Entzündung größer.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gasaustausch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Diffusionsstrecke wird durch Flüssigkeit oder Entzündung größer.",
+              "Die große Lungenoberfläche wird in viele kleine Austauschräume gegliedert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY252NJV9KB8GKSK42GJ4",
+          "slug": "b10-gasaustausch-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Diffusion in Lunge und Gewebe“ am genauesten zusammen?",
+          "concept": "Gasaustausch beruht auf Diffusion: Große Oberfläche, großer Konzentrationsunterschied und kurze Strecke begünstigen den Nettofluss von Sauerstoff in das Blut und Kohlenstoffdioxid hinaus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gasaustausch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gasaustausch beruht auf Diffusion: Große Oberfläche, großer Konzentrationsunterschied und kurze Strecke begünstigen den Nettofluss von Sauerstoff in das Blut und Kohlenstoffdioxid hinaus.",
+              "Frisches Blut hält den Konzentrationsunterschied an der Membran aufrecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY2536YXNSP160RAEFABR",
+          "slug": "b10-gasaustausch-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche eine gesunde Lunge mit einem Modell, bei dem die Oberfläche 25 % kleiner und die Diffusionsstrecke doppelt so lang ist. Welche Folgen sind beim Sport zu erwarten?",
+          "concept": "Gasaustausch beruht auf Diffusion: Große Oberfläche, großer Konzentrationsunterschied und kurze Strecke begünstigen den Nettofluss von Sauerstoff in das Blut und Kohlenstoffdioxid hinaus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gasaustausch",
+          "sample_solution": "Eine um 25 % kleinere Fläche kann bei gleicher Tiefe nur drei Viertel der Austauschmenge ermöglichen; eine doppelt lange Strecke verlangsamt den Transfer zusätzlich. In Ruhe reichen Reserven oft noch aus, beim Sport steigt der Sauerstoffbedarf und die Kohlenstoffdioxidproduktion, sodass die kleine Austauschleistung schneller begrenzt. Das qualitative Modell nennt die Richtung, nicht die reale Schwere einer Erkrankung."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20HM9KBRQWEK67M4MT5",
+      "atom_uri": "urn:zam:atom:01M93EY20HM9KBRQWEK67M4MT5",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-herz-kreislauf",
+      "title": "Herz-Kreislauf-System als Transportsystem",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-herz-kreislauf",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20GQQ1SJDJTSBWG06RP",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Diffusion in Lunge und Gewebe“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY25BK5ZHEHY20SM1AQVF",
+          "slug": "b10-herz-kreislauf-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe hat eine Herzklappe?",
+          "concept": "Sie öffnet bei passender Druckrichtung und verhindert Rückfluss des Bluts.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-herz-kreislauf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie öffnet bei passender Druckrichtung und verhindert Rückfluss des Bluts.",
+              "Sie erzeugt Sauerstoff durch Bindung an Hämoglobin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY25CXT2QR7X2FKNSP3DD",
+          "slug": "b10-herz-kreislauf-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Herz-Kreislauf-System als Transportsystem“ am genauesten zusammen?",
+          "concept": "Das Herz-Kreislauf-System koppelt Lungen- und Körperkreislauf; Kammern, Klappen, Hämoglobin und Gefäßwiderstand transportieren Stoffe zwischen Umgebung und Zellen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-herz-kreislauf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Herz-Kreislauf-System koppelt Lungen- und Körperkreislauf; Kammern, Klappen, Hämoglobin und Gefäßwiderstand transportieren Stoffe zwischen Umgebung und Zellen.",
+              "Sie pumpt das Blut eigenständig unabhängig vom Herzmuskel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY25DAZZHF6V8TBJTKA4R",
+          "slug": "b10-herz-kreislauf-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bei einer undichten Herzklappe fließt ein Teil des Bluts nach dem Auswurf zurück. Leite Folgen für Auswurfmenge, Nachfüllung und Sauerstoffversorgung ab.",
+          "concept": "Das Herz-Kreislauf-System koppelt Lungen- und Körperkreislauf; Kammern, Klappen, Hämoglobin und Gefäßwiderstand transportieren Stoffe zwischen Umgebung und Zellen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-herz-kreislauf",
+          "sample_solution": "Rückfluss vermindert die effektiv in die Arterien gelangende Blutmenge pro Schlag. Das Herz muss bei Belastung mit höherer Frequenz arbeiten oder größer füllen, um denselben Transport zu sichern; gleichzeitig können Füllungsdruck und Belastung steigen. Bei reduziertem Auswurf sinkt die Sauerstoffversorgung besonders unter Belastung. Der reale Schweregrad hängt von Klappe, Rückflussmenge und Anpassung ab und braucht fachliche Messungen."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20JRB9PPBRKH1E8TE8V",
+      "atom_uri": "urn:zam:atom:01M93EY20JRB9PPBRKH1E8TE8V",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-gesundheitsvorsorge",
+      "title": "Lunge und Kreislauf gesund erhalten",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheitsvorsorge",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20HM9KBRQWEK67M4MT5",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Herz-Kreislauf-System als Transportsystem“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY25NPWKZYF1ZDW489T4D",
+          "slug": "b10-gesundheitsvorsorge-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum verbessert langfristiges Ausdauertraining die Sauerstoffversorgung?",
+          "concept": "Herz, Blutvolumen, Kapillarisierung und mitochondriale Nutzung passen sich an wiederholte Belastung an.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheitsvorsorge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Herz, Blutvolumen, Kapillarisierung und mitochondriale Nutzung passen sich an wiederholte Belastung an.",
+              "Die Lungenbläschen vervielfachen sich nach jeder einzelnen Trainingseinheit sprunghaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY25P7FSXGRC9ZYPGG743",
+          "slug": "b10-gesundheitsvorsorge-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Lunge und Kreislauf gesund erhalten“ am genauesten zusammen?",
+          "concept": "Aktive Prävention senkt vermeidbare Belastungen von Lunge und Kreislauf; Erste Hilfe sowie Blut- und Organspende brauchen sichere, fachlich regulierte Verfahren und informierte Entscheidungen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheitsvorsorge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktive Prävention senkt vermeidbare Belastungen von Lunge und Kreislauf; Erste Hilfe sowie Blut- und Organspende brauchen sichere, fachlich regulierte Verfahren und informierte Entscheidungen.",
+              "Training verhindert automatisch jede Herz- und Gefäßerkrankung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY25QS7WFHEKZM1P4A040",
+          "slug": "b10-gesundheitsvorsorge-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die Aussage „Ein Herzinfarkt ist nur ein Problem alter Menschen, deshalb ist Prävention in Jugendjahren unnötig“ mithilfe von Gefäßentwicklung und Risikofaktoren.",
+          "concept": "Aktive Prävention senkt vermeidbare Belastungen von Lunge und Kreislauf; Erste Hilfe sowie Blut- und Organspende brauchen sichere, fachlich regulierte Verfahren und informierte Entscheidungen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-gesundheitsvorsorge",
+          "sample_solution": "Gefäßschäden und Arteriosklerose entwickeln sich über Jahre durch Rauchstoffe, Blutdruck, Blutfette, Entzündung und weitere Faktoren; jugendliches Alter bedeutet keine persönliche Risikolosigkeit. Bewegungsmangel, Rauchen und unausgewogene Ernährung können früh beeinflusst werden, während Genetik oder Erkrankungen zusätzlich bestehen. Prävention beginnt daher als Verringerung vermeidbarer Belastung, ohne eine pauschale Altersvorhersage zu machen."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20K9QWQK4PCTJP01Q95",
+      "atom_uri": "urn:zam:atom:01M93EY20K9QWQK4PCTJP01Q95",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-atp-zellatmung",
+      "title": "ATP als mobiler Energieträger",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-atp-zellatmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20JRB9PPBRKH1E8TE8V",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Lunge und Kreislauf gesund erhalten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY25ZFBRQJVWW14BJV8DF",
+          "slug": "b10-atp-zellatmung-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum benötigt die Zelle ATP zusätzlich zu energiereichen Nährstoffen?",
+          "concept": "ATP liefert kleine, universell nutzbare Energieportionen direkt an Arbeitsprozesse und koppelt diese mit Stoffwechsel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-atp-zellatmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ATP liefert kleine, universell nutzbare Energieportionen direkt an Arbeitsprozesse und koppelt diese mit Stoffwechsel.",
+              "ATP enthält mehr Gesamtenergie als ein Glucosemolekül."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY260DHZW0V167G1FTXDT",
+          "slug": "b10-atp-zellatmung-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „ATP als mobiler Energieträger“ am genauesten zusammen?",
+          "concept": "ATP ist ein universeller, kurzzeitig verfügbarer Energieträger: Der exotherme Glucoseabbau lädt ATP aus ADP und Phosphat, die Hydrolyse treibt Muskelarbeit, Transport und Aufbau an.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-atp-zellatmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ATP ist ein universeller, kurzzeitig verfügbarer Energieträger: Der exotherme Glucoseabbau lädt ATP aus ADP und Phosphat, die Hydrolyse treibt Muskelarbeit, Transport und Aufbau an.",
+              "ATP ersetzt Glucose dauerhaft und wird nie zu ADP zurückgebildet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY261QNYE6HTV1V5TS5EJ",
+          "slug": "b10-atp-zellatmung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Zelle erhält für kurze Zeit keinen Sauerstoff. Erkläre anhand des ATP-Modells, warum sie möglicherweise noch Arbeit leistet, aber ihre Gesamtenergieausbeute sinkt.",
+          "concept": "ATP ist ein universeller, kurzzeitig verfügbarer Energieträger: Der exotherme Glucoseabbau lädt ATP aus ADP und Phosphat, die Hydrolyse treibt Muskelarbeit, Transport und Aufbau an.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-atp-zellatmung",
+          "sample_solution": "Vorhandenes ATP und kurz wirksame Phosphatversorgung ermöglichen einige sofortige Arbeitsschritte. Danach kann anaerober Glucoseabbau nur eine kleine ATP-Ausbeute erzeugen; ohne aerobe Oxidation entstehen nicht die vielen ATP-Moleküle pro Glucose. Gleichzeitig sammelt sich Milchsäure bzw. Lactat im Stoffwechsel an und Arbeit wird zeitlich begrenzt. Dauer und Folgen hängen von Zelltyp und Intensität ab."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20M0D8EDMWNW0379HQK",
+      "atom_uri": "urn:zam:atom:01M93EY20M0D8EDMWNW0379HQK",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-aerob-anaerob",
+      "title": "Aerobe Atmung und Milchsäuregärung vergleichen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-aerob-anaerob",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20K9QWQK4PCTJP01Q95",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „ATP als mobiler Energieträger“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel im Menschen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Stoff- und Energieumwandlung im Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY269V4KE9WC8K3Q46CGE",
+          "slug": "b10-aerob-anaerob-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage zum anaeroben Glucoseabbau ist richtig?",
+          "concept": "Er liefert pro Glucose wenig ATP, kann aber kurzfristig schnelle Energie bereitstellen und bildet Lactat.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-aerob-anaerob",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er liefert pro Glucose wenig ATP, kann aber kurzfristig schnelle Energie bereitstellen und bildet Lactat.",
+              "Er oxidiert Glucose vollständig zu Kohlenstoffdioxid und Wasser mit hoher ATP-Ausbeute."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26ADTR8DDKBR4HCT7ZB",
+          "slug": "b10-aerob-anaerob-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Aerobe Atmung und Milchsäuregärung vergleichen“ am genauesten zusammen?",
+          "concept": "Aerober Glucoseabbau liefert pro Glucose viel ATP und CO₂ plus Wasser; anaerobe Milchsäuregärung liefert schnell wenig ATP und Lactat, bevor Erschöpfung und Erholung begrenzen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-aerob-anaerob",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aerober Glucoseabbau liefert pro Glucose viel ATP und CO₂ plus Wasser; anaerobe Milchsäuregärung liefert schnell wenig ATP und Lactat, bevor Erschöpfung und Erholung begrenzen.",
+              "Er arbeitet nur in Pflanzen und kann in menschlichen Muskelzellen nicht auftreten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26BTTVVKBNCYST0M31A",
+          "slug": "b10-aerob-anaerob-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Sportlerinnen leisten gleiche Außenarbeit. Die trainierte hält sie länger mit niedrigerem Lactatanstieg durch. Erkläre mindestens drei biologische Anpassungen und eine Messgrenze.",
+          "concept": "Aerober Glucoseabbau liefert pro Glucose viel ATP und CO₂ plus Wasser; anaerobe Milchsäuregärung liefert schnell wenig ATP und Lactat, bevor Erschöpfung und Erholung begrenzen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-aerob-anaerob",
+          "sample_solution": "Ausdauertraining kann Schlagvolumen, Kapillardichte, Hämoglobintransport und mitochondriale Nutzung erhöhen. Dadurch wird Sauerstoff für die aerobe ATP-Bereitstellung früher und länger verfügbar, anaerobe Überschüsse bleiben geringer. Lactat hängt jedoch auch von Intensität, Ernährung, Tagesform und Messzeit ab; eine Einzelmessung beweist weder einen individuellen Trainingszustand noch den exakten Anteil eines Stoffwechselweges."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20NPX685894VP9YMPT6",
+      "atom_uri": "urn:zam:atom:01M93EY20NPX685894VP9YMPT6",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-geschichte-des-lebens",
+      "title": "Geschichte des Lebens auf der Erde",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-geschichte-des-lebens",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20M0D8EDMWNW0379HQK",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Aerobe Atmung und Milchsäuregärung vergleichen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Mensch und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Vergangenheit und Zukunft des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY26KF2WFRPHR5DH33N8W",
+          "slug": "b10-geschichte-des-lebens-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage zum Auftreten des Menschen ist mit der Erdgeschichte vereinbar?",
+          "concept": "Homo sapiens tritt erst im geologisch sehr jungen Abschnitt der mehr als vier Milliarden Jahre alten Erdgeschichte auf.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-geschichte-des-lebens",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Homo sapiens tritt erst im geologisch sehr jungen Abschnitt der mehr als vier Milliarden Jahre alten Erdgeschichte auf.",
+              "Der moderne Mensch existierte bereits vor den ersten prokaryotischen Zellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26MD1P9371SNJAY8RQV",
+          "slug": "b10-geschichte-des-lebens-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Geschichte des Lebens auf der Erde“ am genauesten zusammen?",
+          "concept": "Das natürliche System verbindet Merkmale mit Abstammung; geologische Zeitskalen zeigen, dass der moderne Mensch erst sehr spät in der langen Geschichte des Lebens auftritt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-geschichte-des-lebens",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das natürliche System verbindet Merkmale mit Abstammung; geologische Zeitskalen zeigen, dass der moderne Mensch erst sehr spät in der langen Geschichte des Lebens auftritt.",
+              "Erdgeschichte und Menschwerdung haben denselben zeitlichen Umfang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26NMR6YNJZGW87Q2V5S",
+          "slug": "b10-geschichte-des-lebens-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Darstellung zeigt fünf gleich breite Kästen für Bakterien, Fische, Säugetiere, Hominini und Homo sapiens. Bewerte sie als Modell der Erdgeschichte und entwirf eine Verbesserung.",
+          "concept": "Das natürliche System verbindet Merkmale mit Abstammung; geologische Zeitskalen zeigen, dass der moderne Mensch erst sehr spät in der langen Geschichte des Lebens auftritt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-geschichte-des-lebens",
+          "sample_solution": "Gleiche Kästen behandeln sehr ungleiche Zeiträume als zeitgleich breit und vermitteln damit eine falsche Quantifizierung; sie können höchstens die Reihenfolge zeigen. Eine Verbesserung verwendet die Reihenfolge mit logarithmischer oder bewusst unterbrochener Zeitachse, gibt reale Zeitdauern an und hebt den kleinen Homo-sapiens-Bereich neben einer Gesamtübersicht gesondert hervor."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20P3A8B7KZPWJKXY78W",
+      "atom_uri": "urn:zam:atom:01M93EY20P3A8B7KZPWJKXY78W",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-mensch-im-natursystem",
+      "title": "Homo sapiens im natürlichen System",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-mensch-im-natursystem",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20NPX685894VP9YMPT6",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Geschichte des Lebens auf der Erde“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Mensch und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Vergangenheit und Zukunft des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY26XS0HFGZDV8C1J8R0T",
+          "slug": "b10-mensch-im-natursystem-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet eine nahe Verwandtschaft zwischen Mensch und Schimpanse in einem Stammbaum?",
+          "concept": "Beide Arten stammen von einem relativ jungen gemeinsamen Vorfahren ab und entwickelten sich seit der Aufspaltung getrennt weiter.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-mensch-im-natursystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide Arten stammen von einem relativ jungen gemeinsamen Vorfahren ab und entwickelten sich seit der Aufspaltung getrennt weiter.",
+              "Der heutige Schimpanse entwickelte sich direkt aus dem heutigen Menschen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26YX0NG0WCFFMG9VCZ6",
+          "slug": "b10-mensch-im-natursystem-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Homo sapiens im natürlichen System“ am genauesten zusammen?",
+          "concept": "Reich, Stamm, Klasse und feinere Gruppen ordnen Homo sapiens über gemeinsame anatomische und molekularbiologische Merkmale; Stammbäume zeigen gemeinsame Vorfahren, keine lineare Höherentwicklung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-mensch-im-natursystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reich, Stamm, Klasse und feinere Gruppen ordnen Homo sapiens über gemeinsame anatomische und molekularbiologische Merkmale; Stammbäume zeigen gemeinsame Vorfahren, keine lineare Höherentwicklung.",
+              "Nähe im Stammbaum beweist, dass eine Art wertvoller oder höherentwickelt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY26Z953S2X9DX4VT80W9",
+          "slug": "b10-mensch-im-natursystem-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem Bild steht „Schimpanse → Urmensch → moderner Mensch“ als gerade Leiter. Korrigiere das evolutionäre Modell in Worten und begründe die Äste.",
+          "concept": "Reich, Stamm, Klasse und feinere Gruppen ordnen Homo sapiens über gemeinsame anatomische und molekularbiologische Merkmale; Stammbäume zeigen gemeinsame Vorfahren, keine lineare Höherentwicklung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-mensch-im-natursystem",
+          "sample_solution": "Ein Stammbaum verzweigt sich: Ein früherer gemeinsamer Vorfahr hatte Nachkommenlinien, aus denen sich heutige Schimpansen- und Menschenlinien unterschiedlich weiterentwickelten. Schimpansen sind keine Zwischenstufe des Menschen; beide lebenden Arten haben ihre eigene lange Evolution seit dem Aufspaltungszeitpunkt. Der moderne Mensch ist deshalb ein Astende, kein Endpunkt einer linearen Leiter."
+        }
+      ]
+    },
+    {
+      "id": "01M93EY20Q9HVCKXB3HNST1233",
+      "atom_uri": "urn:zam:atom:01M93EY20Q9HVCKXB3HNST1233",
+      "namespace": "zam-academy-biologie-gymnasium-10",
+      "slug": "b10-humanevolution-kulturevolution",
+      "title": "Fossilien, Humanevolution und kulturelle Evolution",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-humanevolution-kulturevolution",
+      "prerequisites": [
+        {
+          "atom_id": "01M93EY20P3A8B7KZPWJKXY78W",
+          "type": "hard",
+          "rationale": "Baut auf der vorhergehenden Lektion „Homo sapiens im natürlichen System“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Mensch und Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Vergangenheit und Zukunft des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93EY277ED9DCHE5K68SA692",
+          "slug": "b10-humanevolution-kulturevolution-schnellcheck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aussage beschreibt kulturelle Evolution angemessen?",
+          "concept": "Wissen, Werkzeuge oder Normen können zwischen nichtverwandten Personen weitergegeben werden, oft schneller als genetischer Wandel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-humanevolution-kulturevolution",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wissen, Werkzeuge oder Normen können zwischen nichtverwandten Personen weitergegeben werden, oft schneller als genetischer Wandel.",
+              "Kulturelle Fähigkeiten verändern unmittelbar die DNA jeder lernenden Person."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY278NQ8CSJ89N0YYPWF4",
+          "slug": "b10-humanevolution-kulturevolution-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kernaussage fasst „Fossilien, Humanevolution und kulturelle Evolution“ am genauesten zusammen?",
+          "concept": "Fossilien werden als kombinierte Merkmalsbefunde datiert und mit Hypothesen verglichen; biologische Vererbung und kulturelle Weitergabe erzeugen unterschiedliche Formen und Geschwindigkeiten des Wandels.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-humanevolution-kulturevolution",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fossilien werden als kombinierte Merkmalsbefunde datiert und mit Hypothesen verglichen; biologische Vererbung und kulturelle Weitergabe erzeugen unterschiedliche Formen und Geschwindigkeiten des Wandels.",
+              "Kultureller Wandel ersetzt die biologische Evolution vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93EY279RFFRG9KENNFC41HB",
+          "slug": "b10-humanevolution-kulturevolution-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche bei einer neuen medizinischen Methode biologische und kulturelle Evolution und beurteile die Bedeutung für die Zukunft des Menschen.",
+          "concept": "Fossilien werden als kombinierte Merkmalsbefunde datiert und mit Hypothesen verglichen; biologische Vererbung und kulturelle Weitergabe erzeugen unterschiedliche Formen und Geschwindigkeiten des Wandels.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-humanevolution-kulturevolution",
+          "sample_solution": "Das Wissen über eine Operations- oder Präventionsmethode wird kulturell durch Lehre, Publikation und Technik verbreitet; es muss dafür nicht in der DNA stehen. Wenn die Methode jedoch Fortpflanzung oder Überlebenswahrscheinlichkeit verändert, kann sie langfristig auch die Häufigkeit genetischer Varianten beeinflussen. Zukunftsaussagen benötigen deshalb biologische Wirkung, soziale Zugänglichkeit, ethische Kriterien und Unsicherheit statt technischer Machbarkeit allein."
+        },
+        {
+          "id": "01M93EYBRFJB3C4SAEX4ZCK79R",
+          "slug": "b10-humanevolution-altfrage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "concept": "Evolutionsbelege: Homologie (Divergenz, 3 Kriterien: Lage, Qualität, Kontinuität) vs. Analogie (Konvergenz); Molekulare Uhr; Humanevolution: Australopithecus (Bipedie), Homo habilis (Werkzeuge), Homo erectus (Feuer, Out-of-Africa 1), Neandertaler, Homo sapiens (Out-of-Africa 2, Kunst, Sprache).",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-humanevolution-kulturevolution",
+          "replaces": [
+            "01K8GAE0000000000000000J04"
+          ],
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Analysiere Evolutionsbelege (Homologie vs. Analogie) und die biologische Humanevolution: 1. Homologie vs. Analogie:   * Homologie (Divergenz): Ähnlichkeit von Merkmalen aufgrund gemeinsamer evolutionärer Abstammung. Bauplan ist gleich, Funktion kann stark variieren (z. B. Menschlicher Arm, Vogelflügel, Walflosse, Maulwurfsgrabbein).     - Die 3 Homologiekriterien (Adolf Remane):       1. Kriterium der Lage (gleiche Position im Gefügesystem),       2. Kriterium der spezifischen Qualität (Übereinstimmung in komplexen Feinstrukturen, z. B. Haifischschuppe und Menschenzahn),       3. Kriterium der Kontinuität / Stetigkeit (Verbindung durch fossile oder embryonale Übergangsformen).   * Analogie (Konvergenz): Ähnlichkeit von Merkmalen infolge gleicher Funktion und Anpassung an ähnliche Selektionsdrücke, ohne gemeinsamen stammesgeschichtlichen Ursprung (z. B. Flügel von Vogel und Insekt; Stromlinienform von Hai, Delfin und Ichthyosaurus), 2. Molekularbiologische Verwandtschaftsbelege:   * Aminosäuresequenzvergleich (z. B. Cytochrom c), DNA-DNA-Hybridisierung, Sequenzierung von Mitochondrialer DNA (mtDNA / 'Molekulare Uhr'), 3. Phylogenese des Menschen (Stammbaum der Hominini):   * Australopithecus afarensis (vor ca. 3,5 Mio. Jahren, 'Lucy'): Aufrechter zweibeiniger Gang (Bipedie), Gehirnvolumen noch klein (ca. "
+            },
+            {
+              "type": "math",
+              "tex": "400-500\\,\\text{cm}^3",
+              "speech": "400 bis 500 Kubikzentimeter"
+            },
+            {
+              "type": "text",
+              "text": ").   * Homo habilis (vor ca. 2,5 Mio. Jahren): Erste systematische Werkzeugherstellung (Oldowan-Kultur), Gehirnvolumen ca. "
+            },
+            {
+              "type": "math",
+              "tex": "650\\,\\text{cm}^3",
+              "speech": "650 Kubikzentimeter"
+            },
+            {
+              "type": "text",
+              "text": ".   * Homo erectus (vor ca. 1,8 Mio. Jahren): Nutzung des Feuers, Acheuléen-Faustkeile, erste Auswanderungswelle aus Afrika nach Asien und Europa.   * Homo neanderthalensis (vor ca. 200.000–30.000 Jahren): Kälteangepasst, Großwildjäger, Bestattungsrituale, Gehirnvolumen bis "
+            },
+            {
+              "type": "math",
+              "tex": "1600\\,\\text{cm}^3",
+              "speech": "1600 Kubikzentimeter"
+            },
+            {
+              "type": "text",
+              "text": ".   * Homo sapiens (vor ca. 300.000 Jahren in Afrika entstanden): Symbolische Kunst (Höhlenmalereien), komplexe Sprache. Out-of-Africa-Hypothese: Entstehung in Afrika und weltweite Ausbreitung unter Verdrängung/teilweiser Vermischung mit Neandertalern (1–2 % Neandertaler-DNA bei Nicht-Afrikanern)."
+            }
+          ],
+          "sample_solution": [
+            {
+              "type": "text",
+              "text": "1. Belege für die biologische Evolution: - 1. Homologe Organe (Divergente Entwicklung):   * Merkmale verschiedener Tier- oder Pflanzenarten, die auf einen gemeinsamen evolutionären Vorfahren zurückgehen. Sie können durch Funktionswandel äußerlich völlig verschieden sein (z. B. menschliche Hand zum Greifen, Vogelflügel zum Fliegen, Maulwurfsbein zum Graben, Walflosse zum Schwimmen – alle folgen exakt demselben Grundbauplan aus Oberarmknochen, Elle, Speiche, Handwurzelknochen und 5 Fingern).   * Die 3 Homologiekriterien nach Adolf Remane:     1. Kriterium der Lage: Strukturen sind homolog, wenn sie im Gesamtbauplan die gleiche relative Position einnehmen.     2. Kriterium der spezifischen Qualität: Strukturen sind homolog, wenn sie in zahlreichen komplexen Sondermerkmalen übereinstimmen, selbst wenn ihre Lage abweicht (z. B. Hairschuppen und Säugetierzähne aus Dentin und Schmelz).     3. Kriterium der Stetigkeit (Kontinuität): Strukturen sind homolog, wenn sie sich durch fossile Zwischenformen oder ontogenetische Entwicklungsstufen lückenlos verbinden lassen (z. B. Entwicklung der Gehörknöchelchen Hammer und Amboss aus primären Kiefergelenkknochen der Reptilien). - 2. Analoge Organe (Konvergente Evolution):   * Organe mit gleicher Funktion und äußerlicher Ähnlichkeit, die sich jedoch völlig unabhängig voneinander als Anpassung an identische ökologische Nischen entwickelt haben (z. B. Grabbeine von Maulwurf [Säugetierknochen] und Maulwurfsgrille [Chitin-Insektenbein]). - 3. Rudimente und Atavismen:   * Rudimente: Rückgebildete, funktionslos gewordene Reste ehemals wichtiger Organe (z. B. Wurmfortsatz des Blinddarms, Steißbein, Weisheitszähne beim Menschen; Beckenknochenreste bei Walen).   * Atavismen: Durch Genmutationen oder Deregulation spontan wieder auftretende ursprüngliche Merkmale (z. B. fellartige Ganzkörperbehaarung, überzählige Brustwarzen). 2. Die Stammesgeschichte des Menschen (Humanevolution): - 1. Vormenschen (Australopithecinen, vor 4 bis 2 Mio. Jahren in Ostafrika):   * Australopithecus afarensis (berühmtes Fossil Lucy, Laetoli-Fußspuren): Voll ausgebildeter aufrechter zweibeiniger Gang (Bipedie), Becken schüsselförmig, Wirbelsäule doppelt S-förmig, Gehirnvolumen mit ca. "
+            },
+            {
+              "type": "math",
+              "tex": "450\\,\\text{cm}^3"
+            },
+            {
+              "type": "text",
+              "text": " noch affenähnlich. - 2. Frühmenschen (Homo habilis und Homo rudolfensis, vor 2,5 bis 1,5 Mio. Jahren):   * Gehirnvolumen ca. "
+            },
+            {
+              "type": "math",
+              "tex": "650\\,\\text{cm}^3"
+            },
+            {
+              "type": "text",
+              "text": "; erste gezielte Herstellung von Geröllwerkzeugen (Chopper). - 3. Homo erectus (vor 1,9 Mio. bis 100.000 Jahren):   * Gehirnvolumen ca. "
+            },
+            {
+              "type": "math",
+              "tex": "1000\\,\\text{cm}^3"
+            },
+            {
+              "type": "text",
+              "text": "; symmetrische Faustkeile; aktive Beherrschung des Feuers; wanderte als erste Frühmenschenart aus Afrika nach Asien und Europa aus (Out-of-Africa I). - 4. Homo neanderthalensis (vor 250.000 bis 30.000 Jahren):   * Robuster, muskulöser Körperbau an die europäische Eiszeit angepasst; Gehirnvolumen bis zu "
+            },
+            {
+              "type": "math",
+              "tex": "1600\\,\\text{cm}^3"
+            },
+            {
+              "type": "text",
+              "text": "; komplexe Werkzeuge, Sprache, rituelle Totenbestattungen. - 5. Homo sapiens (Moderner Mensch, vor ca. 300.000 Jahren in Afrika entstanden):   * Ausgeprägtes Kinn, steile Stirn, hochentwickelte symbolische Sprache, Kunst (Höhlenmalereien, Plastiken wie die Venus vom Hohlefels).   * Out-of-Africa-Theorie (Monogenetischer Ursprung): Durch mtDNA- und Genomanalysen zweifelsfrei belegt: Alle heute lebenden Menschen stammen von einer kleinen Gründerpopulation ab, die vor ca. 60.000 Jahren Afrika verließ und die Erde besiedelte. Die genetische Beimischung von ca. 1–2 % Neandertaler-DNA bei eurasischen Populationen beweist seltene Kreuzungsereignisse im Nahen Osten."
+            }
+          ],
+          "materiality": "cosmetic"
+        }
+      ]
+    }
+  ]
+}

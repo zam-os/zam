@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -16,33 +16,37 @@ const plainText = (value: string | CardText | undefined): string =>
   typeof value === "string" ? value : value ? plainProjection(value) : "";
 
 describe("Gymnasium Klasse 11 Bayern LehrplanPLUS Cells", () => {
-  // Mathematik 11 moved to zam-academy:mathematik-gymnasium-11; its four
-  // school cells are archived in tests/fixtures/legacy/.
+  // Mathematik 11 moved to zam-academy:mathematik-gymnasium-11, and from
+  // 0.71.0 Physik, Informatik and Biologie 11 retire to their Academy courses;
+  // the superseded school cells are archived in tests/fixtures/legacy/.
   const gym11Cells = [
-    "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
-    "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
-    "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
     "de-by:gymnasium-11-chemie-naturstoffe-kohlenhydrate-glukose-staerke",
     "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
     "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
-    "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
-    "de-by:gymnasium-11-informatik-datenbanken-normalisierung-sql-joins-acid",
     "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
     "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
     "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
     "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
-    "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
-    "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
     "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
     "de-by:gymnasium-11-geschichte-reichsgruendung-bismarck-imperialismus-erster-weltkrieg",
     "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
   ];
 
-  it("all remaining 17 Gymnasium 11 school cells are bundled and retrievable", () => {
+  const retiredGym11Cells = [
+    "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+    "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+    "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+    "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+    "de-by:gymnasium-11-informatik-datenbanken-normalisierung-sql-joins-acid",
+    "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+    "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+  ];
+
+  it("all remaining 10 Gymnasium 11 school cells are bundled and retrievable", () => {
     const allCells = listBundledCells();
     const cellIds = allCells.map((c) => c.tile_id);
 
-    expect(gym11Cells).toHaveLength(17);
+    expect(gym11Cells).toHaveLength(10);
 
     for (const expectedId of gym11Cells) {
       expect(cellIds).toContain(expectedId);
@@ -74,6 +78,18 @@ describe("Gymnasium Klasse 11 Bayern LehrplanPLUS Cells", () => {
     }
   });
 
+  it("keeps the retired Gymnasium 11 school cells out of the bundle", () => {
+    const cellIds = listBundledCells().map((c) => c.tile_id);
+    for (const retiredId of retiredGym11Cells) {
+      expect(cellIds).not.toContain(retiredId);
+      const file = `de-by-${retiredId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+  });
+
   describe("enrolment", () => {
     let tempDir: string;
     let db: Database;
@@ -88,9 +104,9 @@ describe("Gymnasium Klasse 11 Bayern LehrplanPLUS Cells", () => {
       rmSync(tempDir, { recursive: true, force: true });
     });
 
-    it("installs and enrols a Klasse 11 STEM cell that previously had 25-character ids", async () => {
+    it("installs and enrols a remaining Klasse 11 STEM cell", async () => {
       const cellId =
-        "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan";
+        "de-by:gymnasium-11-chemie-naturstoffe-kohlenhydrate-glukose-staerke";
       const res = await enrolBundledCell(
         db,
         "01K4TESTUSERGYM1100000001",

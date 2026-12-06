@@ -1,0 +1,1219 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-mittelschule-8",
+  "version": "2026.12.1",
+  "title": "Informatik 8 Mittelschule (ZAM Academy)",
+  "description": "LehrplanPLUS Bayern, Informatik R8 und M8: 13 Lektionen mit Entdeckerbildern, Werkstätten, zwei Aufgabenstufen und 39 Abrufkarten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/informatik/regelklasse",
+      "label": "ISB · Informatik R8, Mittelschule",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/informatik/mittlere-reife-klasse",
+      "label": "ISB · Informatik M8, Mittelschule",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M93YTVZVEY8SY1T2ZAQJ24PJ",
+      "atom_uri": "urn:zam:atom:01M93YTVZVEY8SY1T2ZAQJ24PJ",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-informationssysteme",
+      "title": "Wie ein Online-Portal antwortet",
+      "domain": "informatik/informationssysteme",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-informationssysteme",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZVF6TTK0QWAN3BPSWW",
+          "slug": "ms8-informationssysteme-browser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe hat der Browser beim Abruf einer Kursaufgabe?",
+          "concept": "Anfrage senden und Antwort darstellen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-informationssysteme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anfrage senden und Antwort darstellen",
+              "Aufgaben dem Kurs zuordnen und speichern"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVKHFCFNXS449ESKV3",
+          "slug": "ms8-informationssysteme-bestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zum Datenbestand einer Lernplattform?",
+          "concept": "Gespeicherte Aufgaben und Kurszuordnungen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-informationssysteme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gespeicherte Aufgaben und Kurszuordnungen",
+              "Die Tasten eines Schülergeräts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZV8MHEAR824NWSD9CC",
+          "slug": "ms8-informationssysteme-antwort",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe den Weg vom Klick auf eine Kursaufgabe bis zur Anzeige.",
+          "concept": "Der Browser fragt an. Der Dienst lädt die Aufgabendaten und sendet sie zurück. Der Browser zeigt sie an.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-informationssysteme",
+          "sample_solution": "Beim Klick sendet der Browser die Anfrage. Der Dienst findet die Aufgabe für den Kurs und liefert ihre Daten in der Antwort. Der Browser zeigt sie als Seite an."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVGA2CXPM2BMM5K2YH",
+      "atom_uri": "urn:zam:atom:01M93YTVZVGA2CXPM2BMM5K2YH",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-berufsportal",
+      "title": "Treffer für eine Entscheidung nutzen",
+      "domain": "informatik/informationssysteme",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-berufsportal",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVEY8SY1T2ZAQJ24PJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZV2W935NZEEF3RC7ZD",
+          "slug": "ms8-berufsportal-filter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verändert ein Filter in einem Berufsportal?",
+          "concept": "Die sichtbare Trefferliste",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-berufsportal",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die sichtbare Trefferliste",
+              "Die gespeicherten Angebote"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVZ85YGN3A526PNQGK",
+          "slug": "ms8-berufsportal-quelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Im Berufsportal steht ein älterer Eintrag. Wer kann den aktuellen Praktikumstermin am zuverlässigsten bestätigen?",
+          "concept": "Der anbietende Betrieb",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-berufsportal",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der anbietende Betrieb",
+              "Die Redaktion des Berufs-Portals"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZV4MN9GAXMCRQ1GD55",
+          "slug": "ms8-berufsportal-kriterien",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Werkstatt und höchstens 5 km sind Pflicht. A: 4 km, Werkstatt. B: 2 km, Bibliothek. Welches Angebot passt und warum?",
+          "concept": "A: Es erfüllt beide Kriterien.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-berufsportal",
+          "sample_solution": "A liegt 4 km entfernt und bietet Werkstattarbeit. B liegt näher, scheidet aber wegen der Tätigkeit aus. Den Termin von A prüfst du beim Betrieb."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVDDTKK6RKWY0288MG",
+      "atom_uri": "urn:zam:atom:01M93YTVZVDDTKK6RKWY0288MG",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-datenschutz",
+      "title": "Was ein Dienst über dich erfährt",
+      "domain": "informatik/informationssysteme",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVEY8SY1T2ZAQJ24PJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZVFSWQQP5EH264Y2EW",
+          "slug": "ms8-datenschutz-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Eine App speichert deinen Standort. Welche Angabe im Datenschutzhinweis erklärt, warum sie ihn speichert?",
+          "concept": "Angaben zum Verarbeitungszweck",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Angaben zum Verarbeitungszweck",
+              "Angaben zur Speicherdauer"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZV9Q8467670PCRKSJ3",
+          "slug": "ms8-datenschutz-empfaenger",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Ein Portal protokolliert deine Klicks. Wo siehst du nach, ob es sie an eine Werbefirma weitergibt?",
+          "concept": "In den Angaben zu den Datenempfängern",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In den Angaben zu den Datenempfängern",
+              "In den Angaben zur Speicherdauer"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVNVRQTCCN31YRMF4E",
+          "slug": "ms8-datenschutz-freigabe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Für deinen Kurs ist eine Kennung nötig. Standort und Werbeprofil sind optional. Welche Daten gibst du für den Kursbesuch frei?",
+          "concept": "Die Kurskennung genügt.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
+          "sample_solution": "Die Kennung ordnet den Zugriff dem Kurs zu. Die Standortdaten helfen bei der Umgebungssuche, das Profil dient der Werbung. Beide Freigaben können für den Kurs ausbleiben."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVRMF12M1GBF719GZ1",
+      "atom_uri": "urn:zam:atom:01M93YTVZVRMF12M1GBF719GZ1",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-big-data",
+      "title": "Wie aus Klicks Muster werden",
+      "domain": "informatik/informationssysteme",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-big-data",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVDDTKK6RKWY0288MG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZVRGVVKF6VXQRQK04Z",
+          "slug": "ms8-big-data-aggregation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet es, Klickdaten zu aggregieren?",
+          "concept": "Einzelklicks zu Kennzahlen zusammenfassen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-big-data",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einzelklicks zu Kennzahlen zusammenfassen",
+              "Sämtliche Klicks je Konto zu einem Profil verbinden"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZV8B5AHDMQ16WVZYTP",
+          "slug": "ms8-big-data-profil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was lässt ein individuelles Klickprofil über Interessen zu?",
+          "concept": "Eine Vermutung über Interessen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-big-data",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Vermutung über Interessen",
+              "Einen sicheren Nachweis der Absichten"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVZDBD83ZJ7YBPVT51",
+          "slug": "ms8-big-data-entscheidung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Portal möchte das meistgeklickte Thema einer Woche ermitteln. Welche Daten reichen?",
+          "concept": "Die Klicksummen je Thema für die Woche.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-big-data",
+          "sample_solution": "Für jede Themenkategorie werden die Klicks der Woche gezählt. Der größte Wert bestimmt das meistgeklickte Thema. Namen oder persönliche Profile fehlen in dieser Rechnung."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVY1ZYSN26Q58RPCHR",
+      "atom_uri": "urn:zam:atom:01M93YTVZVY1ZYSN26Q58RPCHR",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-tabellenblatt",
+      "title": "Ein Tabellenblatt lesen",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-tabellenblatt",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZVB6CCDYEXKYWKFMRS",
+          "slug": "ms8-tabellenblatt-adresse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen Buchstabe und Zahl in C4?",
+          "concept": "Spalte C, Zeile 4",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-tabellenblatt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Spalte C, Zeile 4",
+              "Zeile C, Spalte 4"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVVB4SW2CW5BWX0WFR",
+          "slug": "ms8-tabellenblatt-eingabezeile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo siehst du die gespeicherte Formel einer ausgewählten Zelle?",
+          "concept": "In der Eingabezeile",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-tabellenblatt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Eingabezeile",
+              "Im Spaltenkopf"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVXF4PMW01JGK71W75",
+          "slug": "ms8-tabellenblatt-anzeige",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "D2 zeigt 8 an. Wie prüfst du, ob dort eine Formel gespeichert ist?",
+          "concept": "D2 markieren und die Eingabezeile ansehen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-tabellenblatt",
+          "sample_solution": "Im Tabellenblatt zeigt D2 in beiden Fällen die 8. Erst die Eingabezeile der aktiven Zelle zeigt, ob der Inhalt einfach 8 ist oder zum Beispiel die Formel =B2*C2."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVNYEH13R6JTN1PT89",
+      "atom_uri": "urn:zam:atom:01M93YTVZVNYEH13R6JTN1PT89",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-formeln",
+      "title": "Zahlen mit Formeln verknüpfen",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-formeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVY1ZYSN26Q58RPCHR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZVJ6BSRT0RW32RYNPD",
+          "slug": "ms8-formeln-start",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welchem Zeichen beginnt eine Formel in üblichen Tabellenprogrammen?",
+          "concept": "Gleichheitszeichen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-formeln",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleichheitszeichen",
+              "Doppelpunkt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVTBRARYYAVN6JEZXC",
+          "slug": "ms8-formeln-operator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür steht das Sternchen in einem Tabellenprogramm?",
+          "concept": "Multiplikation",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-formeln",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Multiplikation",
+              "Division"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVSE5750AJJTDSJCWT",
+          "slug": "ms8-formeln-klammern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "B2 enthält 4, C2 enthält 2. Wie unterscheiden sich die Ergebnisse von B2 mal C2 plus 2 und von (B2 plus 2) mal C2?",
+          "concept": "10 gegenüber 12.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-formeln",
+          "sample_solution": "Ohne Klammer kommt zuerst das Produkt 4 mal 2 = 8, danach die Addition zu 10. Mit Klammer ist die Summe 6 der erste Faktor. 6 mal 2 ergibt 12."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVVKS9GGQXAJQEN13K",
+      "atom_uri": "urn:zam:atom:01M93YTVZVVKS9GGQXAJQEN13K",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-relative-bezuege",
+      "title": "Eine Formel mitwandern lassen",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-relative-bezuege",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVNYEH13R6JTN1PT89"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZV995E52QXSETSP4SW",
+          "slug": "ms8-relative-bezuege-mitwandern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geschieht mit einem relativen Bezug beim Kopieren einer Formel?",
+          "concept": "Er verschiebt sich um den Kopierabstand.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-relative-bezuege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er verschiebt sich um den Kopierabstand.",
+              "Er behält dieselbe Zelladresse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVSHYE8DASGGQHDSDD",
+          "slug": "ms8-relative-bezuege-zeile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In D2 steht ein relativer Bezug auf B2. Wo liegt der Bezug nach Kopieren von D2 nach D5?",
+          "concept": "B5",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-relative-bezuege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "B5",
+              "B2"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVCFQPMK7HSAP4QERT",
+          "slug": "ms8-relative-bezuege-kopieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "D2 multipliziert die Werte aus B2 und C2. Welche Zelladressen nutzt die Formel nach dem Kopieren nach D4 und warum?",
+          "concept": "B4 und C4. Beide Bezüge wandern zwei Zeilen nach unten.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-relative-bezuege",
+          "sample_solution": "Das Ziel liegt zwei Zeilen tiefer und in derselben Spalte. Beide Bezüge sind relativ, also wird die 2 in beiden Adressen um zwei erhöht und der Buchstabe bleibt gleich."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZV8H63VTNNRH471K20",
+      "atom_uri": "urn:zam:atom:01M93YTVZV8H63VTNNRH471K20",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-absolute-bezuege",
+      "title": "Eine Zelle beim Kopieren festhalten",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-absolute-bezuege",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVVKS9GGQXAJQEN13K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZV4QFMN1GF0MJ2KPH2",
+          "slug": "ms8-absolute-bezuege-zeichen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Zeichen kennzeichnen eine vollständig festgehaltene Zelladresse?",
+          "concept": "Ein Dollarzeichen vor Spalte und Zeile",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-absolute-bezuege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Dollarzeichen vor Spalte und Zeile",
+              "Ein Gleichheitszeichen vor der Zeilennummer"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVQ27DRKPP05NC6B6D",
+          "slug": "ms8-absolute-bezuege-wert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was passiert mit dem Ergebnis, wenn sich der Wert einer absolut referenzierten Zelle ändert?",
+          "concept": "Die Formel verwendet den neuen Wert.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-absolute-bezuege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Formel verwendet den neuen Wert.",
+              "Die Formel verwendet den alten Wert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZVA8GGXEMES71SNSWS",
+          "slug": "ms8-absolute-bezuege-kopieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "D2 multipliziert die Menge in B2 mit dem gemeinsamen Preis in der absolut referenzierten Zelle C2. Welche Zelladressen nutzt die Formel nach dem Kopieren nach D4 und warum?",
+          "concept": "B4 bleibt relativ, C2 bleibt absolut.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-absolute-bezuege",
+          "sample_solution": "B2 wandert als relativer Bezug um zwei Zeilen nach unten. Bei C2 halten die beiden Dollarzeichen Spalte und Zeile fest. Die Formel nutzt weiter den gemeinsamen Preis."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVBJWMEQEPNSKY29P6",
+      "atom_uri": "urn:zam:atom:01M93YTVZVBJWMEQEPNSKY29P6",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-objekte-und-methoden",
+      "title": "Objekte mit Methoden verändern",
+      "domain": "informatik/programmieren",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-objekte-und-methoden",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZWTP8AD5FA3BVVZNXY",
+          "slug": "ms8-objekte-und-methoden-eigenschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt eine Eigenschaft eines Objekts?",
+          "concept": "Einen Teil seines Zustands",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-objekte-und-methoden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Teil seines Zustands",
+              "Die Reihenfolge der Anweisungen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZWH2ANZ3QGRJ75W6S4",
+          "slug": "ms8-objekte-und-methoden-aufruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür steht die 2 bei figur.gehe(2) im Modell?",
+          "concept": "Für die Schrittzahl beim Methodenaufruf",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-objekte-und-methoden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für die Schrittzahl beim Methodenaufruf",
+              "Für den Namen des Objekts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZWDDVB2E7B9GCFK31F",
+          "slug": "ms8-objekte-und-methoden-sequenz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum muss „Figur erstellen“ vor „Figur bewegen“ ausgeführt werden?",
+          "concept": "Der Methodenaufruf setzt ein vorhandenes Objekt voraus.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-objekte-und-methoden",
+          "sample_solution": "Die erste Anweisung legt das Objekt mit seinen Startwerten an. Danach kann die Bewegungsmethode seine Position ändern. Ohne Objekt kann der Aufruf es nicht finden."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZV78112X64Y9C63HS5",
+      "atom_uri": "urn:zam:atom:01M93YTVZV78112X64Y9C63HS5",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-variablen-und-datentypen",
+      "title": "Werte in Variablen speichern",
+      "domain": "informatik/programmieren",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-variablen-und-datentypen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZVBJWMEQEPNSKY29P6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZWC4XH0RPXXV458QJN",
+          "slug": "ms8-variablen-und-datentypen-bezeichner",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist in „punkte erhält den Wert 7“ der Bezeichner?",
+          "concept": "punkte",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-variablen-und-datentypen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "punkte",
+              "7"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZW3MQHSX01MKBR54E7",
+          "slug": "ms8-variablen-und-datentypen-typ",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Datentyp passt zu einer Kennung wie „007“, wenn alle Zeichen erhalten bleiben sollen?",
+          "concept": "Text",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-variablen-und-datentypen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Text",
+              "Zahl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZW7S3JEY7EY3QVF8TJ",
+          "slug": "ms8-variablen-und-datentypen-zuweisung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "punkte enthält 7. Was passiert bei der Anweisung „punkte erhält punkte plus 2“?",
+          "concept": "Der neue Wert ist 9.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-variablen-und-datentypen",
+          "sample_solution": "Das Programm liest den bisherigen Wert 7. Es berechnet rechts 7 plus 2 und speichert das Ergebnis 9 links in derselben Variable. Der alte Wert wird damit ersetzt."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZV99FP9TSG7CT1J9E2",
+      "atom_uri": "urn:zam:atom:01M93YTVZV99FP9TSG7CT1J9E2",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-eingabe-verarbeitung-ausgabe",
+      "title": "Ein Programm mit Eingabe und Ausgabe bauen",
+      "domain": "informatik/programmieren",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-eingabe-verarbeitung-ausgabe",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZV78112X64Y9C63HS5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZWVE84X80HKGMGZPZH",
+          "slug": "ms8-eingabe-verarbeitung-ausgabe-eva",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen die Buchstaben EVA?",
+          "concept": "Eingabe, Verarbeitung, Ausgabe",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-eingabe-verarbeitung-ausgabe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eingabe, Verarbeitung, Ausgabe",
+              "Empfangen, Verbinden, Auswählen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZWNEFTJ6KSGXHWG4PW",
+          "slug": "ms8-eingabe-verarbeitung-ausgabe-alternative",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann wird bei einer Wenn-dann-sonst-Alternative der Sonst-Zweig ausgeführt?",
+          "concept": "Wenn die Bedingung falsch ist",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-eingabe-verarbeitung-ausgabe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Bedingung falsch ist",
+              "Wenn die Bedingung wahr ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZW95XDDJNC352VJR49",
+          "slug": "ms8-eingabe-verarbeitung-ausgabe-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "A = 6 und B = 6. Was ändert sich, wenn ein Programm statt „A größer als B“ die Bedingung „A größer oder gleich B“ prüft?",
+          "concept": "Es wechselt vom Sonst- zum Dann-Zweig.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-eingabe-verarbeitung-ausgabe",
+          "sample_solution": "Beim ersten Vergleich ist 6 nicht größer als 6, also ist die Bedingung falsch. Der zweite Vergleich schließt Gleichheit ein und wird für 6 und 6 wahr."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZVFC3EJY5AF6X50YEX",
+      "atom_uri": "urn:zam:atom:01M93YTVZVFC3EJY5AF6X50YEX",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-schleifen-schachteln",
+      "title": "Wiederholungen ineinander setzen",
+      "domain": "informatik/programmieren",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-schleifen-schachteln",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZV99FP9TSG7CT1J9E2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZW1KPX9T6RA5AD5TH7",
+          "slug": "ms8-schleifen-schachteln-innerhalb",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie oft beginnt der innere Block einer verschachtelten Schleife bei jedem äußeren Durchlauf?",
+          "concept": "Einmal neu",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-schleifen-schachteln",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einmal neu",
+              "Nur im ersten äußeren Durchlauf"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZWPPFD68S4T3QWBR4A",
+          "slug": "ms8-schleifen-schachteln-gitter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Schleife wechselt im Lampenmodell die Zeile?",
+          "concept": "Die äußere Schleife",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-schleifen-schachteln",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die äußere Schleife",
+              "Die innere Schleife"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZW2JZWTJPP9PKXHK6F",
+          "slug": "ms8-schleifen-schachteln-rechnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine äußere Schleife läuft über 3 Zeilen, die innere je über 4 Spalten. Nur gerade Spalten leuchten. Wie viele Felder werden besucht, wie viele leuchten?",
+          "concept": "12 besucht, 6 beleuchtet.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-schleifen-schachteln",
+          "sample_solution": "Für jede der 3 Zeilen werden alle 4 Spalten besucht. Pro Zeile erfüllen die Spalten 2 und 4 die Bedingung, also leuchten 2 Lampen je Zeile und insgesamt 6."
+        }
+      ]
+    },
+    {
+      "id": "01M93YTVZV7Y5NAV2AT4H9P3Y1",
+      "atom_uri": "urn:zam:atom:01M93YTVZV7Y5NAV2AT4H9P3Y1",
+      "namespace": "zam-academy-informatik-mittelschule-8",
+      "slug": "ms8-programme-testen",
+      "title": "Programme mit Testfällen verbessern",
+      "domain": "informatik/programmieren",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-programme-testen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93YTVZV99FP9TSG7CT1J9E2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-8",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 8,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93YTVZWWG551R4ZT5PES7H2",
+          "slug": "ms8-programme-testen-soll",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was steht im Soll eines Testfalls?",
+          "concept": "Die erwartete Ausgabe",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-programme-testen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die erwartete Ausgabe",
+              "Die beim Ausführen beobachtete Ausgabe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZWZ35RV4P31XSXHWVH",
+          "slug": "ms8-programme-testen-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Wert prüft bei „ab 10 Punkten“ direkt den Grenzfall?",
+          "concept": "10",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-programme-testen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "10",
+              "11"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93YTVZW2AQQBF9HVRT63VW2",
+          "slug": "ms8-programme-testen-erneut",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum führst du nach einer Reparatur auch die vorher bestandenen Tests erneut aus?",
+          "concept": "Um neue Fehler in bereits funktionierenden Fällen zu erkennen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-programme-testen",
+          "sample_solution": "Änderungen an einem Programm können mehrere Eingaben betreffen. Alte Testfälle zeigen, ob deren Soll weiterhin stimmt. Der neue Test prüft, ob der ursprüngliche Fehler behoben ist."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #277, 2026-12-05: „Approve mapping“ — his answer to the question whether he approves the proposed card mapping (2 A, 10 C). It settles the three open questions as proposed: the Grade 8 items J01 and J03 move into this cell, the J03 successor lives here and not in wirtschaft-recht-gymnasium-9, and Grade 9 J03 stays active.",
+  "note": "Approved: 2 A, 0 B, 10 C. Grade 8 J01 (market price) and Grade 8 J03 (schwebend unwirksam) move their histories to one successor each (replaces). The ten C items stay active; nothing is retired. Grade 8 J04 and Grade 10 J01 to J03 were already retired by the approved WR 8 and WR 9 mappings. The Grade 11 and Grade 12 cells are left to later packages.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz-kvt.json",
+      "sha256": "fd5ff0b3a092c8c1c68b8ae0e7e43d00759101672147e9b798dfb0c3854e6f5d",
+      "tile_id": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur-kvt.json",
+      "sha256": "4b09913bd9e277e98f2521664e7b8a8b9e91c164827c8f2ebe468946ff4af300",
+      "tile_id": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen-kvt.json",
+      "sha256": "e3eacd170b309c5d852b011b98d6bbf74ae583e19f19fe9afe5162df6cb5c0de",
+      "tile_id": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
+      "de_by_id": "01K8G8S0000000000000000J01",
+      "de_by_question": "Was passiert auf einem vollkommenen Markt mit dem Marktpreis, wenn bei unverändertem Angebot die Nachfrage der Konsumenten plötzlich stark ansteigt (Nachfrageüberhang)?",
+      "category": "A",
+      "academy_slug": "wrg10-koordination-praemissen-nachfrage-steigt",
+      "action": "replace",
+      "reason": "Same atomic retrieval: with unchanged supply, rising demand raises the market price (new card: the equilibrium price rises). The market model is a WR 10 competence in both Fachlehrpläne (WWG LB 3, other Ausbildungsrichtungen LB 1); the approved WR 8 mapping kept J01 active because neither WR 8 nor WR 9 teaches it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
+      "de_by_id": "01K8G8S0000000000000000J02",
+      "de_by_question": "(tier2_synthesis without a question text; concept: Wirtschaftskreislauf (5 Sektoren: Haushalte, Unternehmen, Staat, Banken, Ausland); Marktmo…)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis without a question text: circular flow with five sectors, market model and price functions. WR 10 teaches the market model and the price functions but not the circular flow, so no single successor keeps the whole retrieval."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
+      "de_by_id": "01K8G8S0000000000000000J03",
+      "de_by_question": "Welchen rechtlichen Status haben Kaufverträge, die von beschränkt geschäftsfähigen Minderjährigen (7 bis unter 18 Jahre) ohne vorherige Einwilligung der Eltern und ohne Taschengeldparagraf (§ 110 BGB) geschlossen werden?",
+      "category": "A",
+      "academy_slug": "wrg10-geschaeftsfaehigkeit-schwebend",
+      "action": "replace",
+      "reason": "Same atomic retrieval: a contract of a person with limited capacity without consent and outside § 110 BGB is schwebend unwirksam. Legal capacity is WR 10 LB 2 for HG, SG, NTG, MuG and SWG; WWG pupils learn it in WR 9, whose approved mapping left J03 to the Grade 8 mapping, which kept it active. The successor lives here, where it reaches the five non-WWG Ausbildungsrichtungen."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
+      "de_by_id": "01K8G8S0000000000000000J04",
+      "de_by_question": "(tier2_synthesis without a question text; concept: Geld: Funktionen & Inflation (Kaufkraftverlust, EZB 2%); Rechtsfähigkeit (ab Geburt) vs. G…)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already retired by the approved WR 8 mapping (2026-11-28). This package neither transfers nor retires it again."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J01",
+      "de_by_question": "Was besagt das im Grundgesetz (Art. 9 Abs. 3 GG) garantierte Prinzip der Tarifautonomie in Deutschland?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Collective bargaining autonomy (Tarifautonomie) is in neither WR 10 Fachlehrplan; the item stays active as in the approved WR 9 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J02",
+      "de_by_question": "(tier2_synthesis without a question text; concept: Arbeitsrecht: Arbeitsvertrag, Pflichten; Kündigungsschutz (ordentlich: personen-, verhalte…)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Synthesis on employment law and the social market economy; neither is a WR 10 competence. It stays active as in the approved WR 9 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J03",
+      "de_by_question": "Welches vorrangige Ziel verfolgt das Europäische System der Zentralbanken (EZB) gemäß den europäischen Verträgen?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The item asks the primary objective of the European System of Central Banks (price stability). The lesson ge-geldwert (other Ausbildungsrichtungen, LB 1) has a card on the ECB's 2 % target, which is a different retrieval, and the WWG plan has no monetary policy. It stays active as approved."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
+      "de_by_id": "01K8G9S0000000000000000J04",
+      "de_by_question": "(tier2_synthesis without a question text; concept: Konjunktur: 4 Phasen (Aufschwung, Boom, Rezession, Depression); Indikatoren (Früh, Präsenz…)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Business cycles, monetary policy and the economic policy objectives are not WR 10 competences; the item stays active as in the approved WR 9 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J01",
+      "de_by_question": "Welcher Rechtszustand gilt nach § 108 BGB für einen Kaufvertrag über ein 500-Euro-Smartphone, den ein 15-jähriger Jugendlicher ohne vorherige Zustimmung seiner Eltern und ohne sofortige Barzahlung aus seinem Taschengeld abschließt?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already retired by the approved WR 9 mapping (2026-12-02). This package neither transfers nor retires it again."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J02",
+      "de_by_question": "Analysiere die Grundlagen des BGB-Vertragsrechts und die Rechte des Käufers bei Sachmängeln: 1. Stufen der Geschäftsfähigkeit (§§ 104 ff. BGB):   * Geschäftsunfähig (0–6 Jahre): Willenserklärungen sind nichtig (§ 105 BGB).   * Beschränkt geschäftsfähig (7–17 Jahre): Verträge sind wirksam bei lediglich rechtlichem Vorteil oder mit Einwilligung der Eltern. Sonst: schwebend unwirksam bis zur Genehmigung (§ 108 BGB). Ausnahme: Taschengeldparagraph (§ 110 BGB) (vollständige Erfüllung mit Mitteln, die zur freien Verfügung überlassen wurden).   * Voll geschäftsfähig (ab 18 Jahren): Uneingeschränkt gültige Rechtsgeschäfte, 2. Zustandekommen eines Vertrags (§§ 145 ff. BGB):   * Durch zwei übereinstimmende Willenserklärungen: Antrag (Angebot) und Annahme.   * Trennungs- und Abstraktionsprinzip: Strikte juristische Unterscheidung zwischen dem schuldrechtlichen Verpflichtungsgeschäft (Kaufvertrag § 433 BGB) und dem dinglichen Verfügungsgeschäft (Übereignung von Geld und Ware nach § 929 BGB), 3. Rechte des Käufers bei Mangelhaftigkeit der Kaufsache (§§ 437 ff. BGB):   * Vorrangige Nacherfüllung (§ 439 BGB): Käufer hat das Wahlrecht zwischen Nachbesserung (Reparatur) oder Nachlieferung einer mangelfreien Sache.   * Nachrangige Rechte (nach Fristsetzung oder Fehlschlagen der Nacherfüllung):     - Rücktritt vom Kaufvertrag (§§ 440, 323 BGB) (Rückabwicklung Zug um Zug).     - Minderung des Kaufpreises (§ 441 BGB).     - Schadensersatz statt der Leistung (§§ 280, 281 BGB).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already retired by the approved WR 9 mapping (2026-12-02). This package neither transfers nor retires it again."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J03",
+      "de_by_question": "Welche Haftungsbeschränkung kennzeichnet die Gesellschafter einer Gesellschaft mit beschränkter Haftung (GmbH)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already retired by the approved WR 9 mapping (2026-12-02). This package neither transfers nor retires it again."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
+      "de_by_id": "01K8GAH0000000000000000J04",
+      "de_by_question": "Analysiere Rechtsformen von Unternehmen und unternehmerische Finanzierungswege: 1. Rechtsformen von Unternehmen im Vergleich:   * Einzelunternehmen: 1 Inhaber, volle Leitungsbefugnis, unbeschränkte persönliche Haftung mit Privatvermögen, kein Mindestkapital.   * Personengesellschaften (OHG / KG):     - OHG (Offene Handelsgesellschaft): Alle Gesellschafter leiten und haften unmittelbar, unbeschränkt und solidarisch mit Privatvermögen.     - KG (Kommanditgesellschaft): Komplementär haftet unbeschränkt mit Privatvermögen und führt die Geschäfte; Kommanditist haftet nur beschränkt bis zur Höhe seiner Einlage (reiner Kapitalgeber, Kontrollrechte).   * Kapitalgesellschaften (GmbH / AG): Juristische Personen mit eigener Rechtspersönlichkeit; Haftung beschränkt auf das Gesellschaftsvermögen:     - GmbH: Mindeststammkapital 25.000 €; Organe: Geschäftsführer, Gesellschafterversammlung.     - AG (Aktiengesellschaft): Mindestgrundkapital 50.000 €; Stückaktien/Nennwertaktien; Drei-Organ-Struktur: Vorstand (Leitung), Aufsichtsrat (Kontrolle), Hauptversammlung (Aktionäre / Beschlussorgan), 2. Finanzierungsarten von Unternehmen:   * Nach der Herkunft des Kapitals:     - Außenfinanzierung: Kapital fließt von außen zu (Kreditaufnahme [Fremdkapital], Ausgabe neuer Aktien / Beteiligungsfinanzierung [Eigenkapital]).     - Innenfinanzierung: Kapital wird im Unternehmen erwirtschaftet (Selbstfinanzierung aus einbehaltenen Gewinnen/Thesaurierung, Finanzierung aus Abschreibungen).   * Nach der Rechtsstellung der Kapitalgeber:     - Eigenkapital (hohe Krisenfestigkeit, keine Zins-/Tilgungspflicht, Mitspracherechte) vs. Fremdkapital (feste Zins- und Rückzahlungspflicht, zeitlich befristet, keine Mitspracherechte).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part item on company forms, corporate bodies and kinds of financing. The lessons on legal forms and capital requirements cover parts of it, but no single successor keeps the whole retrieval; it stays active as in the approved WR 9 mapping."
+    }
+  ]
+}

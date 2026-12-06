@@ -1,0 +1,1858 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:latein-gymnasium-9-l1",
+  "version": "2026.12.2",
+  "title": "Latein 9 Gymnasium · 1. Fremdsprache (ZAM Academy)",
+  "description": "Originallektüre mit Phaedrus, Nepos, Caesar, Sueton und Martial. 22 Lektionen zu Text, Kultur, Sprache und Methode mit 66 verknüpften ZAM-Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein",
+      "label": "LehrplanPLUS · Latein 9 Gymnasium",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0975.phi001.perseus-lat2%3A1.1/",
+      "label": "Phaedrus · Fabulae 1,1 (Perseus)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.ancienttexts.org/library/latinlibrary/nep.han.html",
+      "label": "Nepos · Hannibal (Latin Library)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/caesar/gall1.shtml",
+      "label": "Caesar · De bello Gallico, Buch 1",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/caesar/gall7.shtml",
+      "label": "Caesar · De bello Gallico, Buch 7",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm",
+      "label": "Sueton · Divus Iulius (Université Grenoble Alpes)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://performance.unibas.ch/texte/Corvus.html",
+      "label": "Phaedrus · Fabulae 1,13 (Universität Basel)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gottwein.de/Lat/nepos/hann01.php",
+      "label": "Nepos · Hannibal, lateinisch und deutsch (E. Gottwein)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://la.wikisource.org/wiki/Epigrammaton_liber_I",
+      "label": "Martial · Epigrammata, Buch 1 (Wikisource)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.mqdq.it/testo/testo/codice/MART%7Cep05%7C043",
+      "label": "Martial · Epigrammata 5,43 (Musisque Deoque)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://rpo.library.utoronto.ca/content/doctor-fell",
+      "label": "Tom Brown · Doctor Fell (University of Toronto)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.tate.org.uk/art/artworks/turner-snow-storm-hannibal-and-his-army-crossing-the-alps-n00490",
+      "label": "J. M. W. Turner · Hannibal in den Alpen (Tate)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm,_Hannibal_and_his_Army_Crossing_the_Alps_-_WGA23167.jpg",
+      "label": "Bildnachweis · Web Gallery of Art / Wikimedia Commons (gemeinfrei)",
+      "checked": "2026-12-01"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8SM2JNZZW0XK9PCKN7RD3R1",
+      "atom_uri": "urn:zam:atom:01M8SM2JNZZW0XK9PCKN7RD3R1",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-phaedrus-bach",
+      "title": "Wolf und Lamm am Bach",
+      "domain": "latein/fabel",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-bach",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "fabel",
+          "topic_title": "Übergangslektüre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Übergangslektüre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP43AZ7SM3BGNXJXYTD",
+          "slug": "l9-phaedrus-bach-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Hinweis klärt die räumliche Lage?",
+          "concept": "superior und inferior",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-bach",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "superior und inferior",
+              "venerant und stabat"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP4B32P2SNT0M0A8VNR",
+          "slug": "l9-phaedrus-bach-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie stehen Wolf und Lamm zu Beginn der Fabel am Bach?",
+          "concept": "Der Wolf steht stromaufwärts, das Lamm stromabwärts.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-bach",
+          "sample_solution": "Der Wolf steht stromaufwärts, das Lamm stromabwärts."
+        },
+        {
+          "id": "01M8SM2JP5HMN9K4TAZV0286R5",
+          "slug": "l9-phaedrus-bach-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche zwei Funktionen erfüllen die ersten Verse der Wolf-und-Lamm-Fabel?",
+          "concept": "Sie stellen Figuren und Schauplatz vor und legen mit den Positionen den Gegenbeweis gegen den späteren Vorwurf an.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-bach",
+          "sample_solution": "Sie stellen Figuren und Schauplatz vor und legen mit den Positionen den Gegenbeweis gegen den späteren Vorwurf an."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JNZ23NXQP2B8Q2ERBBN",
+      "atom_uri": "urn:zam:atom:01M8SM2JNZ23NXQP2B8Q2ERBBN",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-phaedrus-dialog",
+      "title": "Anklage und Gegenbeweis",
+      "domain": "latein/fabel",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-dialog",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JNZZW0XK9PCKN7RD3R1",
+          "type": "soft",
+          "rationale": "Baut auf „Wolf und Lamm am Bach“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "fabel",
+          "topic_title": "Übergangslektüre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Übergangslektüre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP5E0PZZQ8NY2KWSQZ1",
+          "slug": "l9-phaedrus-dialog-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was leistet die Frage des Lamms?",
+          "concept": "Sie bestreitet, dass es die Tat begangen haben kann.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-dialog",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bestreitet, dass es die Tat begangen haben kann.",
+              "Sie bittet um den Weg zum Bach."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP5Z1TCNHGSW4PXP4HE",
+          "slug": "l9-phaedrus-dialog-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bewirkt eine rhetorische Gegenfrage in einem Streit?",
+          "concept": "Sie verlangt in der Regel keine Auskunft. Sie stellt eine Behauptung oder Voraussetzung der Gegenseite infrage.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-dialog",
+          "sample_solution": "Sie verlangt in der Regel keine Auskunft. Sie stellt eine Behauptung oder Voraussetzung der Gegenseite infrage."
+        },
+        {
+          "id": "01M8SM2JP6BTG4DAS8KNV29N5B",
+          "slug": "l9-phaedrus-dialog-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie widerlegt das Lamm den Vorwurf des Wolfs, es habe dessen Wasser getrübt?",
+          "concept": "Es zeigt mit a te … ad meos haustus, dass das Wasser vom Wolf zum Lamm fließt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-dialog",
+          "sample_solution": "Es zeigt mit a te … ad meos haustus, dass das Wasser vom Wolf zum Lamm fließt."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JNZC16NAMXG2Y46NMPG",
+      "atom_uri": "urn:zam:atom:01M8SM2JNZC16NAMXG2Y46NMPG",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-phaedrus-moral",
+      "title": "Aus Vorwänden wird Gewalt",
+      "domain": "latein/fabel",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-moral",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JNZ23NXQP2B8Q2ERBBN",
+          "type": "soft",
+          "rationale": "Baut auf „Anklage und Gegenbeweis“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "fabel",
+          "topic_title": "Übergangslektüre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Übergangslektüre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP680GV5KNJ58ESGPB3",
+          "slug": "l9-phaedrus-moral-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer ist mit qui am Ende gemeint?",
+          "concept": "Menschen, die Unschuldige mit Vorwänden unterdrücken",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-moral",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen, die Unschuldige mit Vorwänden unterdrücken",
+              "alle, die am Bach trinken"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP6V0SKZQ34M1J3MVJM",
+          "slug": "l9-phaedrus-moral-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Funktion hat die Moral am Ende einer Fabel?",
+          "concept": "Sie überträgt die Aussage der konkreten Handlung auf menschliches Verhalten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-moral",
+          "sample_solution": "Sie überträgt die Aussage der konkreten Handlung auf menschliches Verhalten."
+        },
+        {
+          "id": "01M8SM2JP6Q1H1ERND5FNE27RQ",
+          "slug": "l9-phaedrus-moral-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie erkennt man in Phaedrus’ Wolf-und-Lamm-Fabel, dass der Wolf mit Vorwänden arbeitet?",
+          "concept": "Sobald ein Vorwurf widerlegt ist, erhebt er einen neuen. Die Moral nennt das fictis causis.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-moral",
+          "sample_solution": "Sobald ein Vorwurf widerlegt ist, erhebt er einen neuen. Die Moral nennt das fictis causis."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM87779REF7BV7RDMZ1G69",
+      "atom_uri": "urn:zam:atom:01M8SM87779REF7BV7RDMZ1G69",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-phaedrus-rabe",
+      "title": "Der Rabe hört zu gern Lob",
+      "domain": "latein/fabel",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-rabe",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "fabel",
+          "topic_title": "Übergangslektüre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Übergangslektüre",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM8778PPC9378GM80849X1",
+          "slug": "l9-phaedrus-rabe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Absicht erklärt das Lob am besten?",
+          "concept": "Der Fuchs will den Raben zum Öffnen des Schnabels bringen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-rabe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Fuchs will den Raben zum Öffnen des Schnabels bringen.",
+              "Der Fuchs will dem Raben Singen beibringen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM8778D969SJ9TGZA1AKPA",
+          "slug": "l9-phaedrus-rabe-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verliert der Rabe in Phaedrus’ Fabel den Käse?",
+          "concept": "Er lässt sich vom Fuchs durch Lob und eine scheinbare Herausforderung dazu bringen, den Schnabel zu öffnen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-rabe",
+          "sample_solution": "Er lässt sich vom Fuchs durch Lob und eine scheinbare Herausforderung dazu bringen, den Schnabel zu öffnen."
+        },
+        {
+          "id": "01M8SM8779DEA36YM352ZRAVTH",
+          "slug": "l9-phaedrus-rabe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche unterschiedlichen Sprachmittel benutzen bei Phaedrus Fuchs und Wolf, um ihr Ziel zu erreichen?",
+          "concept": "Der Fuchs schmeichelt und provoziert den Raben. Der Wolf setzt das Lamm mit Anschuldigungen und neuen Vorwänden unter Druck.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-phaedrus-rabe",
+          "sample_solution": "Der Fuchs schmeichelt und provoziert den Raben. Der Wolf setzt das Lamm mit Anschuldigungen und neuen Vorwänden unter Druck."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JNZCXZ5X2Y8KCFEZG28",
+      "atom_uri": "urn:zam:atom:01M8SM2JNZCXZ5X2Y8KCFEZG28",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-nepos-portraet",
+      "title": "Wie Nepos Hannibal vorstellt",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-nepos-portraet",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP7ZBT3VWX92W5661M9",
+          "slug": "l9-nepos-portraet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Erklärung gibt Nepos für Hannibals ausbleibenden Sieg?",
+          "concept": "Missgunst im eigenen Lager schwächte ihn.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-nepos-portraet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Missgunst im eigenen Lager schwächte ihn.",
+              "Ihm fehlte von Anfang an militärische Umsicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP7HDKDG4GA1004MHTH",
+          "slug": "l9-nepos-portraet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Gegensatz bildet Nepos mit multorum und unius im Hannibal-Porträt?",
+          "concept": "Er stellt die Missgunst vieler Mitbürger der Tüchtigkeit eines einzelnen Feldherrn gegenüber.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-nepos-portraet",
+          "sample_solution": "Er stellt die Missgunst vieler Mitbürger der Tüchtigkeit eines einzelnen Feldherrn gegenüber."
+        },
+        {
+          "id": "01M8SM2JP7FEC7GC6KKCP57WA9",
+          "slug": "l9-nepos-portraet-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was unterscheidet ein biografisches Charakterurteil von einer chronologischen Notiz?",
+          "concept": "Ein Charakterurteil bewertet oder deutet eine Person anhand ausgewählter Episoden. Eine chronologische Notiz hält zunächst Zeitpunkt und Ereignis fest.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-nepos-portraet",
+          "sample_solution": "Ein Charakterurteil bewertet oder deutet eine Person anhand ausgewählter Episoden. Eine chronologische Notiz hält zunächst Zeitpunkt und Ereignis fest."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP0SX98KW2WYP8Y36PR",
+      "atom_uri": "urn:zam:atom:01M8SM2JP0SX98KW2WYP8Y36PR",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-hannibal-schwur",
+      "title": "Hannibals Eid und sein Weg ins Exil",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-hannibal-schwur",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JNZCXZ5X2Y8KCFEZG28",
+          "type": "soft",
+          "rationale": "Baut auf „Wie Nepos Hannibal vorstellt“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP8D4S591768780TNMX",
+          "slug": "l9-hannibal-schwur-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was will Hannibal mit der Geschichte des Eides bei Antiochos erreichen?",
+          "concept": "Seine Verlässlichkeit als Gegner Roms betonen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-hannibal-schwur",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seine Verlässlichkeit als Gegner Roms betonen",
+              "Sich als römischen Gesandten ausgeben"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP8TNP06FNDE8PQR144",
+          "slug": "l9-hannibal-schwur-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Weshalb erzählt Hannibal von seinem Schwur vor Antiochos?",
+          "concept": "Er will seine Verlässlichkeit als Gegner Roms belegen und das Misstrauen des Königs ausräumen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-hannibal-schwur",
+          "sample_solution": "Er will seine Verlässlichkeit als Gegner Roms belegen und das Misstrauen des Königs ausräumen."
+        },
+        {
+          "id": "01M8SM2JP8HA6DB3QNV67NGDRB",
+          "slug": "l9-hannibal-schwur-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie ordnest du Alpenzug, Zama und Hannibals Aufenthalt bei Antiochos zeitlich?",
+          "concept": "Der Alpenzug fand 218 v. Chr. statt. Auf die Niederlage bei Zama 202 v. Chr. folgten später Flucht und Exil.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-hannibal-schwur",
+          "sample_solution": "Der Alpenzug fand 218 v. Chr. statt. Auf die Niederlage bei Zama 202 v. Chr. folgten später Flucht und Exil."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP09PTQ71DF857XZVSX",
+      "atom_uri": "urn:zam:atom:01M8SM2JP09PTQ71DF857XZVSX",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-caesar-gallien",
+      "title": "Gallien durch Caesars Augen",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-gallien",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JP90WCKKX663SCAWN6T",
+          "slug": "l9-caesar-gallien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf verweist nostra?",
+          "concept": "auf die Sprache des römischen Erzählers und seiner Bezugsgruppe",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-gallien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "auf die Sprache des römischen Erzählers und seiner Bezugsgruppe",
+              "auf die Sprache der Aquitani"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JP9S7M23FTATV4FZ62E",
+          "slug": "l9-caesar-gallien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gliedert Caesar Gallien zu Beginn seines Berichts?",
+          "concept": "Er nennt die Gebiete der Belgae, der Aquitani und der Celtae, die auf Latein Galli heißen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-gallien",
+          "sample_solution": "Er nennt die Gebiete der Belgae, der Aquitani und der Celtae, die auf Latein Galli heißen."
+        },
+        {
+          "id": "01M8SM2JP9NV5V3G63GFXDXPJN",
+          "slug": "l9-caesar-gallien-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Perspektive zeigt Caesars Gegensatz ipsorum lingua und nostra?",
+          "concept": "Er unterscheidet die Eigenbezeichnung Celtae von der römischen Bezeichnung Galli und macht seinen römischen Standpunkt sichtbar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-gallien",
+          "sample_solution": "Er unterscheidet die Eigenbezeichnung Celtae von der römischen Bezeichnung Galli und macht seinen römischen Standpunkt sichtbar."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP0B8M9HM6DPXSRGDT1",
+      "atom_uri": "urn:zam:atom:01M8SM2JP0B8M9HM6DPXSRGDT1",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-caesar-perspektive",
+      "title": "Caesar erzählt in der Er-Form",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-perspektive",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP09PTQ71DF857XZVSX",
+          "type": "soft",
+          "rationale": "Baut auf „Gallien durch Caesars Augen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPA5RT2928Z5SN5S9WW",
+          "slug": "l9-caesar-perspektive-check",
+          "replaces": [
+            "01K8G9K0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Person erzählt Caesar typischerweise von seinem eigenen Handeln?",
+          "concept": "in der dritten Person",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-perspektive",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in der dritten Person",
+              "in der ersten Person Singular"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPAHMY01PHP1SC1ACTD",
+          "slug": "l9-caesar-perspektive-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wieso kann Caesars Er-Form objektiv wirken?",
+          "concept": "Der Autor beschreibt sich selbst als Figur in der dritten Person. Der Text kann wie der Bericht eines Außenstehenden klingen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-perspektive",
+          "sample_solution": "Der Autor beschreibt sich selbst als Figur in der dritten Person. Der Text kann wie der Bericht eines Außenstehenden klingen."
+        },
+        {
+          "id": "01M8SM2JPB58K6QD1HQV82Y5KJ",
+          "slug": "l9-caesar-perspektive-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Woran erkennst du trotz der berichtshaften Er-Form die Perspektive Caesars?",
+          "concept": "Zum Beispiel an provinciam nostram: „unsere Provinz“ zeigt die Zugehörigkeit zur römischen Seite.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-perspektive",
+          "sample_solution": "Zum Beispiel an provinciam nostram: „unsere Provinz“ zeigt die Zugehörigkeit zur römischen Seite."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP09MQW41RE21YE42NE",
+      "atom_uri": "urn:zam:atom:01M8SM2JP09MQW41RE21YE42NE",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-caesar-recht",
+      "title": "Durchzugsrecht und Eroberung",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-recht",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP0B8M9HM6DPXSRGDT1",
+          "type": "soft",
+          "rationale": "Baut auf „Caesar erzählt in der Er-Form“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPBF4XEARSC82W59AM3",
+          "slug": "l9-caesar-recht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was lässt sich aus dem Wortlaut über die Erlaubnis schließen?",
+          "concept": "Caesar rechtfertigt seine Absage mit römischer Praxis.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-recht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Caesar rechtfertigt seine Absage mit römischer Praxis.",
+              "Caesar beruft sich auf ein von beiden Seiten vereinbartes Gesetz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPBZVSYN90RCS702KX2",
+          "slug": "l9-caesar-recht-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begründet Caesar laut eigenem Bericht die Absage an die Helvetier?",
+          "concept": "Er beruft sich mit more et exemplo populi Romani auf die Sitte und das Vorbild des römischen Volkes.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-recht",
+          "sample_solution": "Er beruft sich mit more et exemplo populi Romani auf die Sitte und das Vorbild des römischen Volkes."
+        },
+        {
+          "id": "01M8SM2JPCT8KSVHXSKM6GC2TQ",
+          "slug": "l9-caesar-recht-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne eine längerfristige kulturelle Folge der römischen Eroberung Galliens.",
+          "concept": "Latein verbreitete sich unter anderem durch Verwaltung und Städte. Aus dem gesprochenen Latein entwickelten sich über lange Zeit romanische Sprachen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-caesar-recht",
+          "sample_solution": "Latein verbreitete sich unter anderem durch Verwaltung und Städte. Aus dem gesprochenen Latein entwickelten sich über lange Zeit romanische Sprachen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP1D29VW6YNF07926RT",
+      "atom_uri": "urn:zam:atom:01M8SM2JP1D29VW6YNF07926RT",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-sueton-rubikon",
+      "title": "Caesar und der Würfel",
+      "domain": "latein/macht",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-sueton-rubikon",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP0B8M9HM6DPXSRGDT1",
+          "type": "soft",
+          "rationale": "Baut auf „Caesar erzählt in der Er-Form“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "macht",
+          "topic_title": "Macht und Politik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPC0ED76TD6YMZNR43X",
+          "slug": "l9-sueton-rubikon-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Mittel prägt Suetons Rubikon-Szene besonders?",
+          "concept": "direkte Rede an einem Wendepunkt",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-sueton-rubikon",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "direkte Rede an einem Wendepunkt",
+              "eine administrative Liste von Provinzen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPCFR3T9NE2ZGP22YAZ",
+          "slug": "l9-sueton-rubikon-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Commentarius und biografische Anekdote in den gelesenen Caesar-Texten?",
+          "concept": "Caesar berichtet das eigene Handeln oft in der dritten Person. Sueton verdichtet eine Rubikon-Entscheidung durch Szene und direkte Rede.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-sueton-rubikon",
+          "sample_solution": "Caesar berichtet das eigene Handeln oft in der dritten Person. Sueton verdichtet eine Rubikon-Entscheidung durch Szene und direkte Rede."
+        },
+        {
+          "id": "01M8SM2JPD6G4GKRGWNGGQFE2E",
+          "slug": "l9-sueton-rubikon-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum prüfst du bei Suetons Würfelspruch den Abstand zwischen Niederschrift und Ereignis?",
+          "concept": "Sueton schrieb mehr als ein Jahrhundert später. Der zeitliche Abstand hilft einzuschätzen, welchen Anspruch der überlieferte Wortlaut haben kann.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-sueton-rubikon",
+          "sample_solution": "Sueton schrieb mehr als ein Jahrhundert später. Der zeitliche Abstand hilft einzuschätzen, welchen Anspruch der überlieferte Wortlaut haben kann."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP1RJN5WWXH7Q447STM",
+      "atom_uri": "urn:zam:atom:01M8SM2JP1RJN5WWXH7Q447STM",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-martial-diaulus",
+      "title": "Diaulus wechselt den Beruf",
+      "domain": "latein/spott",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-diaulus",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "spott",
+          "topic_title": "Spott mit spitzer Feder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Spott mit spitzer Feder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPDQCYBWRBP0G2R8MV2",
+          "slug": "l9-martial-diaulus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der Witz?",
+          "concept": "Der Wechsel erscheint als Fortsetzung dessen, was der Arzt schon tat.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-diaulus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wechsel erscheint als Fortsetzung dessen, was der Arzt schon tat.",
+              "Diaulus wechselt vom Bestatter zum Arzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPDB061ZQVZGZZ25BD8",
+          "slug": "l9-martial-diaulus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche sprachlichen Formen verbinden die zwei Tätigkeiten in Martials Diaulus-Epigramm?",
+          "concept": "facit und fecerat wiederholen dasselbe Verb in Gegenwart und Vergangenheit und verbinden den Bestatterberuf mit der früheren Arzttätigkeit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-diaulus",
+          "sample_solution": "facit und fecerat wiederholen dasselbe Verb in Gegenwart und Vergangenheit und verbinden den Bestatterberuf mit der früheren Arzttätigkeit."
+        },
+        {
+          "id": "01M8SM2JPDVTHYHBA7KJ0ZPA53",
+          "slug": "l9-martial-diaulus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Woran erkennst du den typischen Aufbau eines pointierten Epigramms am Diaulus-Gedicht?",
+          "concept": "Die kurze Exposition lässt eine Änderung erwarten. Die Schlusswendung behauptet eine überraschende Gemeinsamkeit der beiden Berufe.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-diaulus",
+          "sample_solution": "Die kurze Exposition lässt eine Änderung erwarten. Die Schlusswendung behauptet eine überraschende Gemeinsamkeit der beiden Berufe."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP1AVARGVNS99QYF6KS",
+      "atom_uri": "urn:zam:atom:01M8SM2JP1AVARGVNS99QYF6KS",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-martial-sabidius",
+      "title": "Sabidius in zwei Übersetzungen",
+      "domain": "latein/spott",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-sabidius",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP1RJN5WWXH7Q447STM",
+          "type": "soft",
+          "rationale": "Baut auf „Diaulus wechselt den Beruf“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "spott",
+          "topic_title": "Spott mit spitzer Feder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Spott mit spitzer Feder",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPEHS9XDJFCPQDEZHBT",
+          "slug": "l9-martial-sabidius-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Wahl erhält die Klammer am genauesten?",
+          "concept": "zweimal dieselbe deutsche Formulierung für non amo te",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-sabidius",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "zweimal dieselbe deutsche Formulierung für non amo te",
+              "zweimal ein anderes Synonym für dicere"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPE92DMSHZ139WQ4546",
+          "slug": "l9-martial-sabidius-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Wirkung hat non amo te am Anfang und Ende von Martial 1,32?",
+          "concept": "Die Wiederholung rahmt das Gedicht und ersetzt die erwartete Begründung durch dieselbe Ablehnung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-sabidius",
+          "sample_solution": "Die Wiederholung rahmt das Gedicht und ersetzt die erwartete Begründung durch dieselbe Ablehnung."
+        },
+        {
+          "id": "01M8SM2JPEEW599QJVZQ79JJ8P",
+          "slug": "l9-martial-sabidius-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nach welchen Kriterien kannst du zwei Übersetzungen eines Epigramms vergleichen?",
+          "concept": "Prüfe äußere Form, Wortwahl und Satzbau am Original. Begründe, welche Funktion oder Wirkung in jeder Fassung erhalten bleibt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-sabidius",
+          "sample_solution": "Prüfe äußere Form, Wortwahl und Satzbau am Original. Begründe, welche Funktion oder Wirkung in jeder Fassung erhalten bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP1WHE8PZZDJ5K776XA",
+      "atom_uri": "urn:zam:atom:01M8SM2JP1WHE8PZZDJ5K776XA",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-martial-metrik",
+      "title": "Hexameter und Pentameter lesen",
+      "domain": "latein/spott",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-metrik",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP1AVARGVNS99QYF6KS",
+          "type": "soft",
+          "rationale": "Baut auf „Sabidius in zwei Übersetzungen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "spott",
+          "topic_title": "Spott mit spitzer Feder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Spott mit spitzer Feder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPFN4T27FZ7AQ7KC24M",
+          "slug": "l9-martial-metrik-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet den Pentameter in diesem Distichon?",
+          "concept": "ein fester Einschnitt nach possum",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-metrik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein fester Einschnitt nach possum",
+              "er hat gar keinen Einschnitt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPFCDANZ9DMWECZT1FY",
+          "slug": "l9-martial-metrik-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Aus welchen beiden Versen besteht ein elegisches Distichon?",
+          "concept": "Aus einem daktylischen Hexameter und einem Pentameter.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-metrik",
+          "sample_solution": "Aus einem daktylischen Hexameter und einem Pentameter."
+        },
+        {
+          "id": "01M8SM2JPFBDCHFER176MDRARF",
+          "slug": "l9-martial-metrik-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie unterscheiden sich Daktylus und Spondeus in der Silbenlänge?",
+          "concept": "Der Daktylus hat eine Länge und zwei Kürzen. Der Spondeus hat zwei Längen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-metrik",
+          "sample_solution": "Der Daktylus hat eine Länge und zwei Kürzen. Der Spondeus hat zwei Längen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP23CFTAY3M139SJ3SC",
+      "atom_uri": "urn:zam:atom:01M8SM2JP23CFTAY3M139SJ3SC",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-martial-werte",
+      "title": "Spott, Status und schöne Zähne",
+      "domain": "latein/spott",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-werte",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP1RJN5WWXH7Q447STM",
+          "type": "soft",
+          "rationale": "Baut auf „Diaulus wechselt den Beruf“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "spott",
+          "topic_title": "Spott mit spitzer Feder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Spott mit spitzer Feder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPFH2A7S8KN2Z3DRXXW",
+          "slug": "l9-martial-werte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wen bezeichnet haec im zweiten Vers?",
+          "concept": "Laecania, die zuletzt Genannte",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-werte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Laecania, die zuletzt Genannte",
+              "Thais, die zuerst Genannte"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPGNAN0AZQTCY6GV05F",
+          "slug": "l9-martial-werte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Gegensätze führen in Martials Zahnepigramm zur Pointe?",
+          "concept": "Schwarz steht gegen schneeweiß, gekauft gegen eigen. Die Erklärung macht den schönen Schein zum Spottziel.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-werte",
+          "sample_solution": "Schwarz steht gegen schneeweiß, gekauft gegen eigen. Die Erklärung macht den schönen Schein zum Spottziel."
+        },
+        {
+          "id": "01M8SM2JPGD92C5E78Q8RGPW6T",
+          "slug": "l9-martial-werte-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie kann man bei einem spöttischen Text Kritik an einer Norm und einen Angriff auf eine Person auseinanderhalten?",
+          "concept": "Prüfe, welches Verhalten oder Ideal die Pointe kritisiert und auf wessen Kosten sie wirkt. Belege beides getrennt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-werte",
+          "sample_solution": "Prüfe, welches Verhalten oder Ideal die Pointe kritisiert und auf wessen Kosten sie wirkt. Belege beides getrennt."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP20Y54W8HRHRK5DR95",
+      "atom_uri": "urn:zam:atom:01M8SM2JP20Y54W8HRHRK5DR95",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-martial-rezeption",
+      "title": "Von Sabidius zu Doctor Fell",
+      "domain": "latein/spott",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-rezeption",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP1AVARGVNS99QYF6KS",
+          "type": "soft",
+          "rationale": "Baut auf „Sabidius in zwei Übersetzungen“ auf."
+        },
+        {
+          "atom_id": "01M8SM2JP23CFTAY3M139SJ3SC",
+          "type": "soft",
+          "rationale": "Baut auf „Spott, Status und schöne Zähne“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "spott",
+          "topic_title": "Spott mit spitzer Feder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Spott mit spitzer Feder",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPGFYT8R04BW9CNDKQ7",
+          "slug": "l9-martial-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was trägt den Wiedererkennungseffekt bei Brown?",
+          "concept": "die kreisförmige Rückkehr zur Ablehnung",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die kreisförmige Rückkehr zur Ablehnung",
+              "ein unveränderter lateinischer Eigenname"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPHAWX7R57NA8QABP65",
+          "slug": "l9-martial-rezeption-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was übernimmt das Tom Brown zugeschriebene Doctor Fell aus dem Sabidius-Epigramm?",
+          "concept": "Die kreisförmige Wiederholung der unbegründeten Ablehnung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-rezeption",
+          "sample_solution": "Die kreisförmige Wiederholung der unbegründeten Ablehnung."
+        },
+        {
+          "id": "01M8SM2JPJZVN0DY38GNYVHVBZ",
+          "slug": "l9-martial-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sind Name, Zeilenzahl und Reim beim Vergleich eines Originals mit einer Bearbeitung wichtig?",
+          "concept": "Sie zeigen, welche Form die Bearbeitung für ein anderes Publikum wählt und welche Wirkung des Originals sie erhalten will.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-martial-rezeption",
+          "sample_solution": "Sie zeigen, welche Form die Bearbeitung für ein anderes Publikum wählt und welche Wirkung des Originals sie erhalten will."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP26BN4GCM9PX622DKQ",
+      "atom_uri": "urn:zam:atom:01M8SM2JP26BN4GCM9PX622DKQ",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-lexikon-kontext",
+      "title": "Welche Bedeutung passt?",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lexikon-kontext",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP09PTQ71DF857XZVSX",
+          "type": "soft",
+          "rationale": "Baut auf „Gallien durch Caesars Augen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPJRPFYGTE4S5ZYDD7A",
+          "slug": "l9-lexikon-kontext-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann passt „jemanden benachrichtigen“?",
+          "concept": "bei aliquem certiorem facere",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lexikon-kontext",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "bei aliquem certiorem facere",
+              "bei iter facere"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPKDHAVS5RDYET4R1NT",
+          "slug": "l9-lexikon-kontext-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeutet iter facere als feste lateinische Wortverbindung?",
+          "concept": "Reisen oder einen Weg zurücklegen. iter per provinciam facere heißt durch die Provinz ziehen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lexikon-kontext",
+          "sample_solution": "Reisen oder einen Weg zurücklegen. iter per provinciam facere heißt durch die Provinz ziehen."
+        },
+        {
+          "id": "01M8SM2JPK0B7Q5EW9SGQFD3KN",
+          "slug": "l9-lexikon-kontext-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie findest du im Schulwörterbuch eine kontextgerechte Bedeutung für eine Verbform?",
+          "concept": "Bestimme das Lemma und prüfe Bedeutungsvarianten, feste Wortgruppen und die Kasusangaben an der konkreten Stelle.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lexikon-kontext",
+          "sample_solution": "Bestimme das Lemma und prüfe Bedeutungsvarianten, feste Wortgruppen und die Kasusangaben an der konkreten Stelle."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP21PR6E310WBA4DNWN",
+      "atom_uri": "urn:zam:atom:01M8SM2JP21PR6E310WBA4DNWN",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-wortfamilie-werte",
+      "title": "Wortfamilien und römische Werte",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-wortfamilie-werte",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JNZCXZ5X2Y8KCFEZG28",
+          "type": "soft",
+          "rationale": "Baut auf „Wie Nepos Hannibal vorstellt“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPKWD632VKTKZBJAF4R",
+          "slug": "l9-wortfamilie-werte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Lesart ist für fides im gemeinsamen Eid am besten begründet?",
+          "concept": "Treue als gegenseitige Verlässlichkeit",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-wortfamilie-werte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Treue als gegenseitige Verlässlichkeit",
+              "persönliches Aussehen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPK07ZMJWPRX85EBJV9",
+          "slug": "l9-wortfamilie-werte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hilft die Wortfamilie iustus, iniustus beim Übersetzen?",
+          "concept": "Das verneinende in- macht aus gerecht ungerecht. Der Satz zeigt, auf wen oder was sich das Urteil bezieht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-wortfamilie-werte",
+          "sample_solution": "Das verneinende in- macht aus gerecht ungerecht. Der Satz zeigt, auf wen oder was sich das Urteil bezieht."
+        },
+        {
+          "id": "01M8SM2JPMB0PJ9F57TQ81942P",
+          "slug": "l9-wortfamilie-werte-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum braucht fides beim Übersetzen den Kontext?",
+          "concept": "Je nach Situation kann fides Treue, Verlässlichkeit, Zusicherung oder Schutz meinen. Der Bezug zu Person und Handlung entscheidet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-wortfamilie-werte",
+          "sample_solution": "Je nach Situation kann fides Treue, Verlässlichkeit, Zusicherung oder Schutz meinen. Der Bezug zu Person und Handlung entscheidet."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP3M1DNJ86MX3WVPCY8",
+      "atom_uri": "urn:zam:atom:01M8SM2JP3M1DNJ86MX3WVPCY8",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-historisches-praesens",
+      "title": "Präsens mitten in der Vergangenheit",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-historisches-praesens",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP0B8M9HM6DPXSRGDT1",
+          "type": "soft",
+          "rationale": "Baut auf „Caesar erzählt in der Er-Form“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPM59GSH44RDBK5XY60",
+          "slug": "l9-historisches-praesens-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was rechtfertigt „schickten“ für mittunt?",
+          "concept": "Der Satz erzählt ein vergangenes Ereignis.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-historisches-praesens",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Satz erzählt ein vergangenes Ereignis.",
+              "mittunt ist lateinisches Perfekt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPMFJVWHBA3W69GNWHJ",
+          "slug": "l9-historisches-praesens-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bezeichnet das historische Präsens?",
+          "concept": "Eine grammatische Präsensform, mit der ein vergangenes Ereignis erzählt wird.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-historisches-praesens",
+          "sample_solution": "Eine grammatische Präsensform, mit der ein vergangenes Ereignis erzählt wird."
+        },
+        {
+          "id": "01M8SM2JPNH1N9XP5KHR6FF03R",
+          "slug": "l9-historisches-praesens-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie entscheidest du bei historischem Präsens über das deutsche Tempus?",
+          "concept": "Prüfe den Erzählzusammenhang. Im neutralen Rückblick passt oft das Präteritum, für eine durchgängige szenische Fassung kann das Präsens passen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-historisches-praesens",
+          "sample_solution": "Prüfe den Erzählzusammenhang. Im neutralen Rückblick passt oft das Präteritum, für eine durchgängige szenische Fassung kann das Präsens passen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP32THPFBCV2MYB09G0",
+      "atom_uri": "urn:zam:atom:01M8SM2JP32THPFBCV2MYB09G0",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-oratio-obliqua",
+      "title": "Wer spricht in der indirekten Rede?",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-oratio-obliqua",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP3M1DNJ86MX3WVPCY8",
+          "type": "soft",
+          "rationale": "Baut auf „Präsens mitten in der Vergangenheit“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPNFQFYSRBC48ZTZ3QD",
+          "slug": "l9-oratio-obliqua-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Weshalb steht haberent im Konjunktiv?",
+          "concept": "Der Grund ist Teil der wiedergegebenen Rede.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-oratio-obliqua",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Grund ist Teil der wiedergegebenen Rede.",
+              "Es steht ein selbständiger Wunsch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPNZ0HFXYZ2STZ4RDGW",
+          "slug": "l9-oratio-obliqua-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie werden Aussagen und abhängige Nebensätze in der lateinischen oratio obliqua typischerweise ausgedrückt?",
+          "concept": "Aussagen stehen oft im AcI. Abhängige Nebensätze stehen typischerweise im Konjunktiv.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-oratio-obliqua",
+          "sample_solution": "Aussagen stehen oft im AcI. Abhängige Nebensätze stehen typischerweise im Konjunktiv."
+        },
+        {
+          "id": "01M8SM2JPPDJ615MSFM5N1XXV7",
+          "slug": "l9-oratio-obliqua-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie deutest du sibi in einer lateinischen indirekten Rede?",
+          "concept": "Bestimme zuerst die Sprecherperspektive. Das Reflexivpronomen kann sich auf die Person oder Gruppe beziehen, deren Rede wiedergegeben wird.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-oratio-obliqua",
+          "sample_solution": "Bestimme zuerst die Sprecherperspektive. Das Reflexivpronomen kann sich auf die Person oder Gruppe beziehen, deren Rede wiedergegeben wird."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP36YYKKXTTPCKHYSMW",
+      "atom_uri": "urn:zam:atom:01M8SM2JP36YYKKXTTPCKHYSMW",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-satzgefuege",
+      "title": "Ein Satz mit zwei Tiefen",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-satzgefuege",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP32THPFBCV2MYB09G0",
+          "type": "soft",
+          "rationale": "Baut auf „Wer spricht in der indirekten Rede?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPP05VRRR86NXYP6ZXG",
+          "slug": "l9-satzgefuege-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sind his rebus adducti kein Ablativus absolutus?",
+          "concept": "adducti steht im Nominativ und bezieht sich auf das Satzsubjekt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-satzgefuege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "adducti steht im Nominativ und bezieht sich auf das Satzsubjekt.",
+              "rebus steht im Nominativ."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPPEBYFNG96TKGK1TAV",
+          "slug": "l9-satzgefuege-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidest du ein Participium coniunctum von einem Ablativus absolutus?",
+          "concept": "Das PC stimmt mit einem Satzglied überein. Im Ablativus absolutus bilden Bezugswort und Partizip eine eigene Gruppe im Ablativ.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-satzgefuege",
+          "sample_solution": "Das PC stimmt mit einem Satzglied überein. Im Ablativus absolutus bilden Bezugswort und Partizip eine eigene Gruppe im Ablativ."
+        },
+        {
+          "id": "01M8SM2JPQ8M0MNNH2HC5JFRK2",
+          "slug": "l9-satzgefuege-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie übersetzt du ad mit kongruentem Gerundiv in ad eas res conficiendas?",
+          "concept": "Als Zweck: um diese Vorhaben zu erledigen. conficiendas stimmt mit res überein.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-satzgefuege",
+          "sample_solution": "Als Zweck: um diese Vorhaben zu erledigen. conficiendas stimmt mit res überein."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP3WBH3TK9CJ35VBC4C",
+      "atom_uri": "urn:zam:atom:01M8SM2JP3WBH3TK9CJ35VBC4C",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-lesestrategien",
+      "title": "Vom Überfliegen zur Übersetzung",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lesestrategien",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP3M1DNJ86MX3WVPCY8",
+          "type": "soft",
+          "rationale": "Baut auf „Präsens mitten in der Vergangenheit“ auf."
+        },
+        {
+          "atom_id": "01M8SM2JP36YYKKXTTPCKHYSMW",
+          "type": "soft",
+          "rationale": "Baut auf „Ein Satz mit zwei Tiefen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPQGG1B6R03NA3B1JM8",
+          "slug": "l9-lesestrategien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zum kursorischen ersten Lesen?",
+          "concept": "Namen und zentrale Handlung erfassen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lesestrategien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Namen und zentrale Handlung erfassen",
+              "jede Form vollständig bestimmen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPRFEQ8Y76AR32B3TG2",
+          "slug": "l9-lesestrategien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wonach suchst du beim kursorischen Lesen eines lateinischen Textes zuerst?",
+          "concept": "Nach Namen, Orten, Signalwörtern und Handlungsschwerpunkten, um eine vorläufige Inhaltsvermutung zu bilden.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lesestrategien",
+          "sample_solution": "Nach Namen, Orten, Signalwörtern und Handlungsschwerpunkten, um eine vorläufige Inhaltsvermutung zu bilden."
+        },
+        {
+          "id": "01M8SM2JPRX7FQ7SVMYCE07PBH",
+          "slug": "l9-lesestrategien-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie prüfst du eine fertige Übersetzung gegen das Original?",
+          "concept": "Ordne die Verben und ihre Handelnden zu. Prüfe Zeitverhältnisse und Bezüge. Vergleiche strittige Ausdrücke mit einer anderen Fassung und begründe Änderungen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-lesestrategien",
+          "sample_solution": "Ordne die Verben und ihre Handelnden zu. Prüfe Zeitverhältnisse und Bezüge. Vergleiche strittige Ausdrücke mit einer anderen Fassung und begründe Änderungen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SM2JP4THMXSTZQFV136F1W",
+      "atom_uri": "urn:zam:atom:01M8SM2JP4THMXSTZQFV136F1W",
+      "namespace": "zam-academy-latein-gymnasium-9-l1",
+      "slug": "l9-quellenwerkstatt",
+      "title": "Eine Quelle prüfen und präsentieren",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-quellenwerkstatt",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SM2JP0SX98KW2WYP8Y36PR",
+          "type": "soft",
+          "rationale": "Baut auf „Hannibals Eid und sein Weg ins Exil“ auf."
+        },
+        {
+          "atom_id": "01M8SM2JP3WBH3TK9CJ35VBC4C",
+          "type": "soft",
+          "rationale": "Baut auf „Vom Überfliegen zur Übersetzung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-9-l1",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Macht und Politik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SM2JPS927FZ1GQYEPV7NN8",
+          "slug": "l9-quellenwerkstatt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Notiz taugt als überprüfbarer Beleg?",
+          "concept": "Nepos, Hannibal 1,2: unius virtutem",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-quellenwerkstatt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nepos, Hannibal 1,2: unius virtutem",
+              "Hannibal war bestimmt der beste Feldherr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8SM2JPS8YVZD6RCW6PVAGVV",
+          "slug": "l9-quellenwerkstatt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Angaben machen ein lateinisches Zitat nachprüfbar?",
+          "concept": "Autor, Werk und genaue Stelle, dazu der zitierte Wortlaut.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-quellenwerkstatt",
+          "sample_solution": "Autor, Werk und genaue Stelle, dazu der zitierte Wortlaut."
+        },
+        {
+          "id": "01M8SM2JPS6WK547MZ4DWHES3G",
+          "slug": "l9-quellenwerkstatt-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie trennst du in einem Quellenvergleich Beleg und Deutung?",
+          "concept": "Nenne zuerst eine genaue Fundstelle und die beobachtbare Formulierung oder das Bilddetail. Erkläre danach, welche Aussage du daraus ableitest.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-9-l1/#lesson=l9-quellenwerkstatt",
+          "sample_solution": "Nenne zuerst eine genaue Fundstelle und die beobachtbare Formulierung oder das Bilddetail. Erkläre danach, welche Aussage du daraus ableitest."
+        }
+      ]
+    }
+  ]
+}

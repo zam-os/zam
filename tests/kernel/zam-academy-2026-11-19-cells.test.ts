@@ -148,6 +148,16 @@ const retiredTiles = new Set([
   "de-by:gymnasium-6-englisch-past-tenses-present-perfect-adjectives",
   "de-by:gymnasium-6-geschichte-urgeschichte-aegypten-griechenland",
   "de-by:gymnasium-6-geschichte-rom-imperium-limes-bayern",
+  // Retired in 0.71.0, when every Grade 7 Academy course covered them.
+  "de-by:gymnasium-7-deutsch-konjunktiv-indirekte-rede-passiv-syntax",
+  "de-by:gymnasium-7-deutsch-texte-inhaltsangabe-ballade-interpretation",
+  "de-by:gymnasium-7-englisch-grammar-present-perfect-modals-conditionals",
+  "de-by:gymnasium-7-geographie-europa-naturraeume-klima-plattentektonik",
+  "de-by:realschule-7-deutsch-inhaltsangabe-sachtexte-literatur",
+  "de-by:realschule-7-deutsch-satzstrukturen-adverbialsaetze-kommasetzung",
+  "de-by:realschule-7-englisch-grammatik-tenses",
+  "de-by:realschule-7-geographie-europa-raum-wirtschaft",
+  "de-by:realschule-7-biologie-wirbeltiere-oekologie",
 ]);
 
 describe.each(cells)("ZAM Academy $app in 0.66.0", (cell) => {

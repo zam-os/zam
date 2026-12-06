@@ -1,0 +1,3272 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-mittelschule-9",
+	"version": "2026.12.1",
+	"title": "Englisch 9 Mittelschule (ZAM Academy)",
+	"description": "Grade 9 English for the Bavarian Mittelschule standard and M tracks, with 36 lessons and 72 recall cards.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/regelklasse",
+			"label": "LehrplanPLUS · Englisch R9",
+			"checked": "2026-12-04"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/mittlere-reife-klasse",
+			"label": "LehrplanPLUS · Englisch M9",
+			"checked": "2026-12-04"
+		},
+		{
+			"uri": "https://www.gov.za/freedom-day",
+			"label": "South African Government · Freedom Day 2013",
+			"checked": "2026-12-04"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M90SH0DBF2A71X0J6544RAE1",
+			"atom_uri": "urn:zam:atom:01M90SH0DBF2A71X0J6544RAE1",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-apprenticeship-interview",
+			"title": "Your apprenticeship interview",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-apprenticeship-interview",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBENN14SEFQM7EKTJ6",
+					"slug": "e9-apprenticeship-interview-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which answer gives the clearest evidence of Nora's strength?",
+					"concept": "She organised and checked the club's material list.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-apprenticeship-interview",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She organised and checked the club's material list.",
+							"She says that she is always perfect."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBBWDE3PYBQD51ENGF",
+					"slug": "e9-apprenticeship-interview-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Teile machen eine Bewerbungsantwort überzeugend?",
+					"concept": "Eine Stärke, ein konkreter Handlungsbeleg und ein sichtbarer Lernpunkt aus Erfahrung.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-apprenticeship-interview",
+					"sample_solution": "Eine Stärke, ein konkreter Handlungsbeleg und ein sichtbarer Lernpunkt aus Erfahrung."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBFSP2JBCJFF5DGZA5",
+			"atom_uri": "urn:zam:atom:01M90SH0DBFSP2JBCJFF5DGZA5",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-careers-conversation",
+			"title": "A conversation about careers",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-careers-conversation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBF2A71X0J6544RAE1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBZ04682TZD4Z6JNTX",
+					"slug": "e9-careers-conversation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is Joel's next step?",
+					"concept": "Visit two places and compare what he learns.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-careers-conversation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Visit two places and compare what he learns.",
+							"Choose an apprenticeship immediately."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB7ZG8HMFBJ4VRXGS0",
+					"slug": "e9-careers-conversation-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was enthält eine deutsche Zusammenfassung des englischen Berufstextes?",
+					"concept": "Joels Interesse, die Unterschiede beider Routen, eine offene Frage und seine nächsten Schritte – sinngemäß statt Wort für Wort.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-careers-conversation",
+					"sample_solution": "Joels Interesse, die Unterschiede beider Routen, eine offene Frage und seine nächsten Schritte – sinngemäß statt Wort für Wort."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBVD79908DJZBPRV2Y",
+			"atom_uri": "urn:zam:atom:01M90SH0DBVD79908DJZBPRV2Y",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-health-service",
+			"title": "Getting help at public services",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-service",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBC7SE0J4WC2PMFYP3",
+					"slug": "e9-health-service-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which details help the police front desk identify the missing bag?",
+					"concept": "Where and when it went missing, and what it looks like",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-service",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Where and when it went missing, and what it looks like",
+							"Only the visitor's favourite colour"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBJ65758H68S603D7Q",
+					"slug": "e9-health-service-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Angaben braucht ein Dienstleistungsgespräch an Klinik oder Polizeistation?",
+					"concept": "Bei Beschwerden: Beobachtung und Beginn; bei einem vermissten Gegenstand: Ort, Zeit und Beschreibung. Das weitere Verfahren klärt die Fachperson.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-service",
+					"sample_solution": "Bei Beschwerden: Beobachtung und Beginn; bei einem vermissten Gegenstand: Ort, Zeit und Beschreibung. Das weitere Verfahren klärt die Fachperson."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB00T35FFPMG146FDM",
+			"atom_uri": "urn:zam:atom:01M90SH0DB00T35FFPMG146FDM",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-health-mediation",
+			"title": "Mediating at a clinic",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBVD79908DJZBPRV2Y"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBCDQXRG1FH7PG8M1D",
+					"slug": "e9-health-mediation-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Information braucht eine Person, die fragt, wohin sie für einen Termin gehen soll?",
+					"concept": "Sie soll sich für einen Termin an eine Praxis wenden.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-mediation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie soll sich für einen Termin an eine Praxis wenden.",
+							"Sie muss immer zuerst in die Notaufnahme."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBNB4S5322A29ZBAP2",
+					"slug": "e9-health-mediation-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran erkennst du gute Sprachmittlung?",
+					"concept": "Sie überträgt den nötigen Sinn adressatengerecht, kürzt Unnötiges und sichert Unklarheiten durch eine Frage.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-health-mediation",
+					"sample_solution": "Sie überträgt den nötigen Sinn adressatengerecht, kürzt Unnötiges und sichert Unklarheiten durch eine Frage."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB9PERBVFYYS8GJZGV",
+			"atom_uri": "urn:zam:atom:01M90SH0DB9PERBVFYYS8GJZGV",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-club-disagreement",
+			"title": "A fair way through a club disagreement",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-club-disagreement",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBF2A71X0J6544RAE1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB2S3V2YEG834TW5GD",
+					"slug": "e9-club-disagreement-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence follows observation, effect and request?",
+					"concept": "You chose the songs twice; I could not take part, so please collect ideas from everyone.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-club-disagreement",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"You chose the songs twice; I could not take part, so please collect ideas from everyone.",
+							"You are always unfair, and I will never listen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBSYCWH31NDB4ZS8ZC",
+					"slug": "e9-club-disagreement-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie formulierst du einen fairen Konfliktbeitrag?",
+					"concept": "Als Beobachtung, Wirkung und konkrete respektvolle Bitte statt als Angriff auf die Person.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-club-disagreement",
+					"sample_solution": "Als Beobachtung, Wirkung und konkrete respektvolle Bitte statt als Angriff auf die Person."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB4PSJWSP6M7TKECSD",
+			"atom_uri": "urn:zam:atom:01M90SH0DB4PSJWSP6M7TKECSD",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-current-interest-presentation",
+			"title": "Presenting a current interest",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-current-interest-presentation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBFSP2JBCJFF5DGZA5"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBTAJZE51EWC50DAMS",
+					"slug": "e9-current-interest-presentation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does Kai support the repair station?",
+					"concept": "Visitors can learn a useful skill there.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-current-interest-presentation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Visitors can learn a useful skill there.",
+							"It replaces every other festival area."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBZQ8HSMHPQSJYTSEY",
+					"slug": "e9-current-interest-presentation-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie baust du einen kurzen interessengeleiteten Vortrag auf?",
+					"concept": "Mit begrenztem Thema, zwei geordneten Belegen, einem Medienzweck und begründeter Position.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-current-interest-presentation",
+					"sample_solution": "Mit begrenztem Thema, zwei geordneten Belegen, einem Medienzweck und begründeter Position."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBERJZEDWWMCBGWTS7",
+			"atom_uri": "urn:zam:atom:01M90SH0DBERJZEDWWMCBGWTS7",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-speech-fillers",
+			"title": "Buying thinking time naturally",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-speech-fillers",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB4PSJWSP6M7TKECSD"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB467P8T40SCZR2XWM",
+					"slug": "e9-speech-fillers-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which utterance reacts and then adds a real question?",
+					"concept": "Really? What would you do there?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-speech-fillers",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Really? What would you do there?",
+							"Well. Well. Well."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBH0J14GQZ8G9XKSS3",
+					"slug": "e9-speech-fillers-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie nutzt M9 Speech Fillers und Gradadverbien im Gespräch?",
+					"concept": "Filler zeigen Reaktion oder gewinnen Denkzeit; completely verstärkt Vollständigkeit und absolutely eine begründete Sicherheit. Danach folgt Inhalt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-speech-fillers",
+					"sample_solution": "Filler zeigen Reaktion oder gewinnen Denkzeit; completely verstärkt Vollständigkeit und absolutely eine begründete Sicherheit. Danach folgt Inhalt."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB97YDTDZY3716C14Q",
+			"atom_uri": "urn:zam:atom:01M90SH0DB97YDTDZY3716C14Q",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-mediation-repair",
+			"title": "Repairing and reformulating a message",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-mediation-repair",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB00T35FFPMG146FDM"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBQ3C7NCV29KVYDP4E",
+					"slug": "e9-mediation-repair-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which repair keeps the meaning but replaces an unclear term?",
+					"concept": "What I mean is the place that checks application forms.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-mediation-repair",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"What I mean is the place that checks application forms.",
+							"The document is impossible to find."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBZQ3WH60XWTVGG2WV",
+					"slug": "e9-mediation-repair-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie reparierst du eine unklare Nachricht?",
+					"concept": "Du benennst die Unklarheit, umschreibst kurz den Sinn und bestätigst oder erfragst den gemeinsamen Bezug.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-mediation-repair",
+					"sample_solution": "Du benennst die Unklarheit, umschreibst kurz den Sinn und bestätigst oder erfragst den gemeinsamen Bezug."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBXP0RZHJBPV9WXKT0",
+			"atom_uri": "urn:zam:atom:01M90SH0DBXP0RZHJBPV9WXKT0",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-tense-relationships",
+			"title": "Which tense fits the viewpoint?",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-tense-relationships",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBCFF2BG55JBMDEK3V",
+					"slug": "e9-tense-relationships-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Warum steht „She has checked the room now“ im present perfect?",
+					"concept": "Die Kontrolle ist mit der jetzigen Situation verbunden.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-tense-relationships",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Kontrolle ist mit der jetzigen Situation verbunden.",
+							"Sie läuft in diesem Moment ohne Ergebnis."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB12FVBYFDA3P4Z3E6",
+					"slug": "e9-tense-relationships-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wählst du die passende englische Zeitform?",
+					"concept": "Nach der Bedeutung: Gewohnheit, laufende Situation, Abschluss, Gegenwartsbezug, Plan oder offene Zukunft.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-tense-relationships",
+					"sample_solution": "Nach der Bedeutung: Gewohnheit, laufende Situation, Abschluss, Gegenwartsbezug, Plan oder offene Zukunft."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB1CT1NF1AE7B328VP",
+			"atom_uri": "urn:zam:atom:01M90SH0DB1CT1NF1AE7B328VP",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-past-progressive",
+			"title": "A background action was running",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-past-progressive",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBXP0RZHJBPV9WXKT0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB2Y0HBN339GF2M2N8",
+					"slug": "e9-past-progressive-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence separates a running background from an event?",
+					"concept": "I was reading a list when my phone rang.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-past-progressive",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I was reading a list when my phone rang.",
+							"I read a list while my phone rings."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB6DETPWD6PQ08VMD5",
+					"slug": "e9-past-progressive-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann nutzt du past progressive im selben Satzabschnitt mit simple past?",
+					"concept": "Past progressive beschreibt den laufenden Hintergrund, simple past das eintretende oder kürzere Ereignis.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-past-progressive",
+					"sample_solution": "Past progressive beschreibt den laufenden Hintergrund, simple past das eintretende oder kürzere Ereignis."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB8S8043VGV63ZDB1K",
+			"atom_uri": "urn:zam:atom:01M90SH0DB8S8043VGV63ZDB1K",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-present-perfect",
+			"title": "A result that matters now",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-present-perfect",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBXP0RZHJBPV9WXKT0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBZW9T2QS7M1V89BE9",
+					"slug": "e9-present-perfect-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence needs the simple past because of a finished time?",
+					"concept": "Yesterday Milo visited a training centre.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-present-perfect",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Yesterday Milo visited a training centre.",
+							"Milo has visited three workplaces."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBPCES7KHMV585DKB8",
+					"slug": "e9-present-perfect-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie unterscheiden sich present perfect und simple past?",
+					"concept": "Present perfect verbindet Erfahrung oder Ergebnis mit jetzt; simple past nennt einen abgeschlossenen Zeitabschnitt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-present-perfect",
+					"sample_solution": "Present perfect verbindet Erfahrung oder Ergebnis mit jetzt; simple past nennt einen abgeschlossenen Zeitabschnitt."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBPP0HPW6VW5ZWJDJ0",
+			"atom_uri": "urn:zam:atom:01M90SH0DBPP0HPW6VW5ZWJDJ0",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-future-forms",
+			"title": "Plan, timetable or open future",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-future-forms",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBXP0RZHJBPV9WXKT0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBT4KSSSJ19A9WP5MN",
+					"slug": "e9-future-forms-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is “The bus leaves at nine fifteen” in the simple present?",
+					"concept": "It is a fixed timetable.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-future-forms",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It is a fixed timetable.",
+							"It is a spontaneous personal promise."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB67ABCBB6MFWYAVWZ",
+					"slug": "e9-future-forms-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran unterscheidest du going to, will und timetable present?",
+					"concept": "Going to bezeichnet einen vorhandenen Plan, will eine offene oder spontane Reaktion und present einen festen Ablauf.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-future-forms",
+					"sample_solution": "Going to bezeichnet einen vorhandenen Plan, will eine offene oder spontane Reaktion und present einen festen Ablauf."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBYWYSAE8QPBYZZEAB",
+			"atom_uri": "urn:zam:atom:01M90SH0DBYWYSAE8QPBYZZEAB",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-word-order-adverbials",
+			"title": "Time, place and manner in order",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-order-adverbials",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBXP0RZHJBPV9WXKT0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB99ZNR5YEAD982VGK",
+					"slug": "e9-word-order-adverbials-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence has a clear SVO core followed by manner, place and time?",
+					"concept": "Mara completed the form carefully at the desk yesterday.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-order-adverbials",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mara completed the form carefully at the desk yesterday.",
+							"Yesterday carefully form completed Mara desk at."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBJXFVM84BG2GN19J2",
+					"slug": "e9-word-order-adverbials-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie ordnest du englische Hauptsätze mit mehreren Angaben?",
+					"concept": "Zuerst SVO, dann meist Art und Weise, Ort und Zeit; Betonung braucht einen bewussten Anfangsplatz.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-order-adverbials",
+					"sample_solution": "Zuerst SVO, dann meist Art und Weise, Ort und Zeit; Betonung braucht einen bewussten Anfangsplatz."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBB4RHYJRR7SSFMX3N",
+			"atom_uri": "urn:zam:atom:01M90SH0DBB4RHYJRR7SSFMX3N",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-if-type-one",
+			"title": "If the condition is possible",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-if-type-one",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBYWYSAE8QPBYZZEAB"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBZX0HEFCVNWY16WW3",
+					"slug": "e9-if-type-one-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence is a possible Type I condition?",
+					"concept": "If you ask politely, the receptionist can help you.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-if-type-one",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"If you ask politely, the receptionist can help you.",
+							"If you asked now, I would be a different person."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBFA23YW7K74TCGXV9",
+					"slug": "e9-if-type-one-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie bildest du eine reale Bedingung vom Typ I?",
+					"concept": "If plus present tense; im Hauptsatz folgen will, can oder der Imperativ passend zur möglichen Folge.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-if-type-one",
+					"sample_solution": "If plus present tense; im Hauptsatz folgen will, can oder der Imperativ passend zur möglichen Folge."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBDB07KBMX0PRNDD5J",
+			"atom_uri": "urn:zam:atom:01M90SH0DBDB07KBMX0PRNDD5J",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-passive-receptive",
+			"title": "Focus on what is made or called",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-passive-receptive",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBXP0RZHJBPV9WXKT0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB1EFCX1WVPAKZVT8H",
+					"slug": "e9-passive-receptive-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Worauf richtet „Application forms are checked by a staff member“ den Fokus?",
+					"concept": "Auf die Formulare und die Prüfung.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-passive-receptive",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Auf die Formulare und die Prüfung.",
+							"Auf eine Person, die als Formular arbeitet."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB8A128VCJ9JG8D2QS",
+					"slug": "e9-passive-receptive-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Worauf richtet das englische Passiv den Blick?",
+					"concept": "Auf Gegenstand, Ereignis oder Ergebnis; der Handelnde bleibt offen oder steht nach by.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-passive-receptive",
+					"sample_solution": "Auf Gegenstand, Ereignis oder Ergebnis; der Handelnde bleibt offen oder steht nach by."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBRZN0D5KRSQXJVXS1",
+			"atom_uri": "urn:zam:atom:01M90SH0DBRZN0D5KRSQXJVXS1",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-comment-adverbs",
+			"title": "Fortunately, however, certainly",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-comment-adverbs",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBAGE99YPJJ9T1AF9T",
+					"slug": "e9-comment-adverbs-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which adverb introduces a contrast to a positive first sentence?",
+					"concept": "However",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-comment-adverbs",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"However",
+							"Fortunately"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBXHGAP8HVRH81TY81",
+					"slug": "e9-comment-adverbs-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was zeigen fortunately, unfortunately, however und certainly?",
+					"concept": "Sie kennzeichnen Bewertung, ungünstige Wendung, Gegensatz oder Sicherheit, verändern aber nicht die Fakten selbst.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-comment-adverbs",
+					"sample_solution": "Sie kennzeichnen Bewertung, ungünstige Wendung, Gegensatz oder Sicherheit, verändern aber nicht die Fakten selbst."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB20RK7V15YQV9QMRX",
+			"atom_uri": "urn:zam:atom:01M90SH0DB20RK7V15YQV9QMRX",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-phrasal-verbs",
+			"title": "Words that work better together",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-phrasal-verbs",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBYWYSAE8QPBYZZEAB"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB17DYR8K63BWEQZGZ",
+					"slug": "e9-phrasal-verbs-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Bedeutung hat „You can count on me“ im Material?",
+					"concept": "Du kannst dich auf mich verlassen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-phrasal-verbs",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Du kannst dich auf mich verlassen.",
+							"Du kannst meine Zahlen prüfen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB0BF1XZK5ESDPQ2MT",
+					"slug": "e9-phrasal-verbs-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie lernst du ein phrasal verb sicher?",
+					"concept": "Als vollständige Verb-Partikel-Einheit mit Bedeutung und mindestens einem passenden Beispielsatz.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-phrasal-verbs",
+					"sample_solution": "Als vollständige Verb-Partikel-Einheit mit Bedeutung und mindestens einem passenden Beispielsatz."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBPB59FQTQXSZF1BT9",
+			"atom_uri": "urn:zam:atom:01M90SH0DBPB59FQTQXSZF1BT9",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-collocations",
+			"title": "Pairs that sound natural",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-collocations",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBYWYSAE8QPBYZZEAB"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBVDW5FQBH9V2EM8FZ",
+					"slug": "e9-collocations-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which collocation is natural?",
+					"concept": "take an exam",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-collocations",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"take an exam",
+							"make an exam"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBCFJ4RMVVT6W3DDMC",
+					"slug": "e9-collocations-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum lernst du Kollokationen als Paar?",
+					"concept": "Bestimmte Verben und Nomen klingen zusammen natürlich; eine einzelne Wortübersetzung reicht dafür nicht.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-collocations",
+					"sample_solution": "Bestimmte Verben und Nomen klingen zusammen natürlich; eine einzelne Wortübersetzung reicht dafür nicht."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBX4FA60PEZYTKX2PQ",
+			"atom_uri": "urn:zam:atom:01M90SH0DBX4FA60PEZYTKX2PQ",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-gerund-patterns",
+			"title": "I enjoy organising it",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-gerund-patterns",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBPB59FQTQXSZF1BT9"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBJZM4N29EX6TNM86T",
+					"slug": "e9-gerund-patterns-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which combination is correct?",
+					"concept": "I am interested in learning.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-gerund-patterns",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I am interested in learning.",
+							"I am interested in learn."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB9KRQRMG0P67VPPM5",
+					"slug": "e9-gerund-patterns-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bestimmt nach enjoy, interested in oder look forward to die ing-Form?",
+					"concept": "Das feste Muster aus Ausdruck oder Präposition plus Gerund, nicht die Bedeutung „gerade jetzt“.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-gerund-patterns",
+					"sample_solution": "Das feste Muster aus Ausdruck oder Präposition plus Gerund, nicht die Bedeutung „gerade jetzt“."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBHKPWP9BWS9X6YBSN",
+			"atom_uri": "urn:zam:atom:01M90SH0DBHKPWP9BWS9X6YBSN",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-contrast-and-modals",
+			"title": "Although it is possible, I may decide",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-contrast-and-modals",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBRZN0D5KRSQXJVXS1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBD0Z23V0775H542QX",
+					"slug": "e9-contrast-and-modals-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence keeps the decision open?",
+					"concept": "I might visit the workshop next month.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-contrast-and-modals",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I might visit the workshop next month.",
+							"I definitely signed the contract."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBZYRP6GA7VKRPB7K3",
+					"slug": "e9-contrast-and-modals-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie zeigen although, may und might unterschiedliche Sicherheit?",
+					"concept": "Although verbindet einen echten Gegensatz; may und might lassen eine reale Zukunftsmöglichkeit offen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-contrast-and-modals",
+					"sample_solution": "Although verbindet einen echten Gegensatz; may und might lassen eine reale Zukunftsmöglichkeit offen."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB1SE66RXNZTQN7AHX",
+			"atom_uri": "urn:zam:atom:01M90SH0DB1SE66RXNZTQN7AHX",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-subjunctive-expressions",
+			"title": "If I were, I wish I were",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-subjunctive-expressions",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBB4RHYJRR7SSFMX3N"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBJNMS4K5JQ9EXRC2Q",
+					"slug": "e9-subjunctive-expressions-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Äußerung ist keine reale Type-I-Bedingung?",
+					"concept": "I wish I were in the workshop right now.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-subjunctive-expressions",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I wish I were in the workshop right now.",
+							"If you are at the entrance, call me."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBD92AYZ1F1T1R3VED",
+					"slug": "e9-subjunctive-expressions-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was drücken If I were und I wish I were aus?",
+					"concept": "Eine Vorstellung, einen Wunsch oder Ratschlag, nicht eine reale Bedingung des Type I.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-subjunctive-expressions",
+					"sample_solution": "Eine Vorstellung, einen Wunsch oder Ratschlag, nicht eine reale Bedingung des Type I."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBZHPHQ4ANYF2D9EBS",
+			"atom_uri": "urn:zam:atom:01M90SH0DBZHPHQ4ANYF2D9EBS",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-global-english",
+			"title": "English as a shared working language",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-global-english",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBCHRZCSS6H40TY8DX",
+					"slug": "e9-global-english-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was zeigt den sachgerechten Umgang mit globalem Englisch?",
+					"concept": "Unklare Begriffe benennen und gemeinsam präzisieren.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-global-english",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Unklare Begriffe benennen und gemeinsam präzisieren.",
+							"Einen Akzent als Beleg für schwaches Wissen behandeln."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBS2B33338H14KVCB1",
+					"slug": "e9-global-english-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran erkennst du erfolgreiche Kommunikation in Global English?",
+					"concept": "An Klarheit, Umformulierung und gemeinsamer Bedeutung; ein Akzent sagt nichts über Können oder Person.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-global-english",
+					"sample_solution": "An Klarheit, Umformulierung und gemeinsamer Bedeutung; ein Akzent sagt nichts über Können oder Person."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBX99T1JMWVGPGJAVA",
+			"atom_uri": "urn:zam:atom:01M90SH0DBX99T1JMWVGPGJAVA",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-south-africa-perspectives",
+			"title": "South Africa beyond one story",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-south-africa-perspectives",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBZHPHQ4ANYF2D9EBS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB8XNY75Q7M5NMYBEB",
+					"slug": "e9-south-africa-perspectives-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does Freedom Day commemorate?",
+					"concept": "The first democratic elections in South Africa in 1994.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-south-africa-perspectives",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The first democratic elections in South Africa in 1994.",
+							"The opening of one school garden in Thandi's city."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB4KZ7PQ5PQC8JQ2J2",
+					"slug": "e9-south-africa-perspectives-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie ordnest du Freedom Day und Vorbilder in einer Südafrika-Darstellung ein?",
+					"concept": "Freedom Day erinnert am 27. April an die ersten demokratischen Wahlen von 1994; Mandela ist nur eine historische Stimme neben lokalen Erfahrungen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-south-africa-perspectives",
+					"sample_solution": "Freedom Day erinnert am 27. April an die ersten demokratischen Wahlen von 1994; Mandela ist nur eine historische Stimme neben lokalen Erfahrungen."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBQCPECT32AY3YXSZR",
+			"atom_uri": "urn:zam:atom:01M90SH0DBQCPECT32AY3YXSZR",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-india-multiple-lives",
+			"title": "India: one country, many contexts",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-india-multiple-lives",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBZHPHQ4ANYF2D9EBS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB4TPEE1MEF6XZS2A7",
+					"slug": "e9-india-multiple-lives-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does the project use a second local-language part?",
+					"concept": "Readers may not share the same first language or context.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-india-multiple-lives",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Readers may not share the same first language or context.",
+							"Nobody in the city understands Kannada."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB1P9N0NTGGXV23Y4Q",
+					"slug": "e9-india-multiple-lives-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie stellst du Indien differenziert dar?",
+					"concept": "Du begrenzt Region und Situation, nennst unterschiedliche Sprachbedarfe und verallgemeinerst kein Vorbild.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-india-multiple-lives",
+					"sample_solution": "Du begrenzt Region und Situation, nennst unterschiedliche Sprachbedarfe und verallgemeinerst kein Vorbild."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBRRW842WSFC7GKKJK",
+			"atom_uri": "urn:zam:atom:01M90SH0DBRRW842WSFC7GKKJK",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-australia-place-and-care",
+			"title": "Australia: place, people and care for country",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-australia-place-and-care",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBZHPHQ4ANYF2D9EBS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBKTHQAMWWQAYQSHMJ",
+					"slug": "e9-australia-place-and-care-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes the museum visit respectful?",
+					"concept": "The class listens to a First Nations educator and uses place names carefully.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-australia-place-and-care",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The class listens to a First Nations educator and uses place names carefully.",
+							"The class treats every landscape in the same way."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBKZCDCJXB6MATFE3H",
+					"slug": "e9-australia-place-and-care-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Ebenen gehören zu einer respektvollen Australien-Darstellung?",
+					"concept": "Konkreter Ort, benannte First Nations Perspective und ein nachvollziehbares nachhaltiges Handeln.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-australia-place-and-care",
+					"sample_solution": "Konkreter Ort, benannte First Nations Perspective und ein nachvollziehbares nachhaltiges Handeln."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBVE7KMWCYADGV2NPY",
+			"atom_uri": "urn:zam:atom:01M90SH0DBVE7KMWCYADGV2NPY",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-new-zealand-aotearoa",
+			"title": "Aotearoa New Zealand in relationships",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-new-zealand-aotearoa",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBZHPHQ4ANYF2D9EBS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB8H8K23KXTM4PV4MY",
+					"slug": "e9-new-zealand-aotearoa-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does the class ask a Māori educator about the place name?",
+					"concept": "The name and cultural context belong in a real, carefully checked source.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-new-zealand-aotearoa",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The name and cultural context belong in a real, carefully checked source.",
+							"A copied video is always enough to explain a ceremony."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB2C70WD9CMSGF4RPE",
+					"slug": "e9-new-zealand-aotearoa-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie behandelst du Māori-Sprache und Kultur in Aotearoa New Zealand?",
+					"concept": "Mit lokaler Quelle, geprüftem Namen und Kontext; kulturelle Formen werden nicht aus Videos kopiert.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-new-zealand-aotearoa",
+					"sample_solution": "Mit lokaler Quelle, geprüftem Namen und Kontext; kulturelle Formen werden nicht aus Videos kopiert."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB9FZ1AHJ5N6GCNF45",
+			"atom_uri": "urn:zam:atom:01M90SH0DB9FZ1AHJ5N6GCNF45",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-stereotypes-and-fair-distance",
+			"title": "From a stereotype to a question",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-stereotypes-and-fair-distance",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBZHPHQ4ANYF2D9EBS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "culture",
+					"topic_title": "Welt und Gesellschaft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB9PB1ZYWTN0T9CNNF",
+					"slug": "e9-stereotypes-and-fair-distance-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Antwort ersetzt das Stereotyp sinnvoll?",
+					"concept": "Welche konkrete Person, welcher Ort und welche Situation sind belegt?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-stereotypes-and-fair-distance",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Welche konkrete Person, welcher Ort und welche Situation sind belegt?",
+							"Welche neue Behauptung gilt jetzt für alle?"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB68638D6C4J8HSR47",
+					"slug": "e9-stereotypes-and-fair-distance-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie überführst du ein kulturelles Stereotyp in eine faire Frage?",
+					"concept": "Du fragst nach Quelle, konkreter Person, Ort und Situation und lässt persönliche Grenzen offen entscheiden.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-stereotypes-and-fair-distance",
+					"sample_solution": "Du fragst nach Quelle, konkreter Person, Ort und Situation und lässt persönliche Grenzen offen entscheiden."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBK4VZRRWQTPXWKF8A",
+			"atom_uri": "urn:zam:atom:01M90SH0DBK4VZRRWQTPXWKF8A",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-application-form-email",
+			"title": "From a form to a cover email",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-application-form-email",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBF2A71X0J6544RAE1"
+				},
+				{
+					"atom_id": "01M90SH0DBPB59FQTQXSZF1BT9"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB2V1WMRZ4EWSYB1MX",
+					"slug": "e9-application-form-email-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence connects experience to the job instead of only naming it?",
+					"concept": "I checked labels, so I can help your welcome team carefully.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-application-form-email",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I checked labels, so I can help your welcome team carefully.",
+							"I am very good at everything."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBSK2K74QX99TPFS33",
+					"slug": "e9-application-form-email-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie unterscheiden sich Bewerbungsformular und Anschreiben?",
+					"concept": "Das Formular ordnet knappe Fakten; die E‑Mail verbindet Stelle, konkreten Beleg und höflichen Schluss.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-application-form-email",
+					"sample_solution": "Das Formular ordnet knappe Fakten; die E‑Mail verbindet Stelle, konkreten Beleg und höflichen Schluss."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBS4HEZEHJBADVVDYY",
+			"atom_uri": "urn:zam:atom:01M90SH0DBS4HEZEHJBADVVDYY",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-service-text-structure",
+			"title": "Build a clear service report",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-service-text-structure",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBYWYSAE8QPBYZZEAB"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBY29R2RYTMYR90F3N",
+					"slug": "e9-service-text-structure-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which detail belongs in the factual report?",
+					"concept": "At 14:10 the mat was wet and the visitor slipped.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-service-text-structure",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"At 14:10 the mat was wet and the visitor slipped.",
+							"The visitor probably broke something."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBT51SHTPA0QQG653J",
+					"slug": "e9-service-text-structure-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Bausteine braucht ein sachlicher Servicebericht?",
+					"concept": "Zeit und Ort, beobachteter Fakt, erfolgte Handlung und zuständige Folgestelle ohne unbelegte Vermutung.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-service-text-structure",
+					"sample_solution": "Zeit und Ort, beobachteter Fakt, erfolgte Handlung und zuständige Folgestelle ohne unbelegte Vermutung."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB7TMHWMZT35WMW8HD",
+			"atom_uri": "urn:zam:atom:01M90SH0DB7TMHWMZT35WMW8HD",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-infographic-evidence",
+			"title": "Read the story behind a graphic",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-infographic-evidence",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBS4HEZEHJBADVVDYY"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB7RSPJBGD8R35MSD3",
+					"slug": "e9-infographic-evidence-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Aussage bleibt im Geltungsbereich der Grafik?",
+					"concept": "Sechs von zwölf befragten 9b-Lernenden wählten in dieser Woche eine Zeitleiste.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-infographic-evidence",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sechs von zwölf befragten 9b-Lernenden wählten in dieser Woche eine Zeitleiste.",
+							"Zeitleisten sind für alle Lernenden immer am besten."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB76JJ2DP8Y7BMT79B",
+					"slug": "e9-infographic-evidence-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was musst du an Tabelle und Balken prüfen, bevor du etwas folgerst?",
+					"concept": "Titel, Spaltenüberschriften, Einheit, Stichprobe und Zeitraum; die gezeigten Werte bleiben von weitergehenden Behauptungen getrennt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-infographic-evidence",
+					"sample_solution": "Titel, Spaltenüberschriften, Einheit, Stichprobe und Zeitraum; die gezeigten Werte bleiben von weitergehenden Behauptungen getrennt."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBN72TYEAH5HHV805E",
+			"atom_uri": "urn:zam:atom:01M90SH0DBN72TYEAH5HHV805E",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-transform-a-story",
+			"title": "Tell the same event from another view",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-transform-a-story",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB1CT1NF1AE7B328VP"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBKMK9FQFTC5HPJMF0",
+					"slug": "e9-transform-a-story-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which detail can Dario know when he sends his message?",
+					"concept": "He is waiting outside and wants to know if Imani is ready.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-transform-a-story",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"He is waiting outside and wants to know if Imani is ready.",
+							"He already knows what the blue note says."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBCZ52FATACAM8QZ4G",
+					"slug": "e9-transform-a-story-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie darfst du in der Fortsetzung die beiden Hinweise verbinden?",
+					"concept": "Den Klassenhinweis aus der Mappe und Jahrgang, Raum sowie Zeit aus der Board-Notiz getrennt nennen und ihre Verbindung nur vorsichtig als möglich darstellen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-transform-a-story",
+					"sample_solution": "Den Klassenhinweis aus der Mappe und Jahrgang, Raum sowie Zeit aus der Board-Notiz getrennt nennen und ihre Verbindung nur vorsichtig als möglich darstellen."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB0KERKXZSRH2YVTXE",
+			"atom_uri": "urn:zam:atom:01M90SH0DB0KERKXZSRH2YVTXE",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-dictionary-and-sound",
+			"title": "Use a dictionary, not just its first line",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-dictionary-and-sound",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "methods",
+					"topic_title": "Lernstrategien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBY6EJ1RVY9N3CKBR3",
+					"slug": "e9-dictionary-and-sound-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which entry fits “They charged a fine for the mistake”?",
+					"concept": "fine · noun · money paid as a punishment",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-dictionary-and-sound",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"fine · noun · money paid as a punishment",
+							"fine · adjective · acceptable weather"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBCRTMNAYCP64P6FYA",
+					"slug": "e9-dictionary-and-sound-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wählst du im Wörterbuch die richtige Bedeutung?",
+					"concept": "Mit Wortart, Fach- oder Satzkontext, Beispielsatz und, bei Aussprache, der IPA-Angabe.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-dictionary-and-sound",
+					"sample_solution": "Mit Wortart, Fach- oder Satzkontext, Beispielsatz und, bei Aussprache, der IPA-Angabe."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBWTAT8WGX0XYFYWJ2",
+			"atom_uri": "urn:zam:atom:01M90SH0DBWTAT8WGX0XYFYWJ2",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-word-families",
+			"title": "Build a useful word family",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-families",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB0KERKXZSRH2YVTXE"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "methods",
+					"topic_title": "Lernstrategien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBJYDM0MHKK3JFBK32",
+					"slug": "e9-word-families-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which word names the person who sends an application?",
+					"concept": "applicant",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-families",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"applicant",
+							"application"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DB3CH08BX9H56XFZC4",
+					"slug": "e9-word-families-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie vernetzt du Wortfamilien, ohne Bedeutungen zu verschleifen?",
+					"concept": "Du ordnest Wurzel und Themenfeld, prüfst aber für jede Form Wortart, Kollokation und false friend neu.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-word-families",
+					"sample_solution": "Du ordnest Wurzel und Themenfeld, prüfst aber für jede Form Wortart, Kollokation und false friend neu."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DB85J4P53XEM9637XM",
+			"atom_uri": "urn:zam:atom:01M90SH0DB85J4P53XEM9637XM",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-learning-strategies",
+			"title": "Listen, read, compare, improve",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-learning-strategies",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB0KERKXZSRH2YVTXE"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "methods",
+					"topic_title": "Lernstrategien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBGJXDWV9V9TDDCZYX",
+					"slug": "e9-learning-strategies-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Notiz gehört zur inferierenden Technik?",
+					"concept": "Vorbereitung wird erwartet, weil bring und before the event opens genannt werden.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-learning-strategies",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vorbereitung wird erwartet, weil bring und before the event opens genannt werden.",
+							"Die Veranstaltung beginnt um 10."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBC5SM8DQ6W35CN2TA",
+					"slug": "e9-learning-strategies-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Einträge gehören in ein wirksames Lernlog?",
+					"concept": "Konkretes Ziel, gewählte Strategie, Textbeleg, festgestellte Schwierigkeit und nächster Schritt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-learning-strategies",
+					"sample_solution": "Konkretes Ziel, gewählte Strategie, Textbeleg, festgestellte Schwierigkeit und nächster Schritt."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBRZRQGS9VCV2TYXRG",
+			"atom_uri": "urn:zam:atom:01M90SH0DBRZRQGS9VCV2TYXRG",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-complex-inference",
+			"title": "What several clues together suggest",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-complex-inference",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DB85J4P53XEM9637XM"
+				},
+				{
+					"atom_id": "01M90SH0DBN72TYEAH5HHV805E"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "methods",
+					"topic_title": "Lernstrategien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DB2ETZHN3FMW0KTTCR",
+					"slug": "e9-complex-inference-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Schlussfolgerung ist aus den Hinweisen am besten abgesichert?",
+					"concept": "Maras Ablehnung könnte mit Unsicherheit über die Übermittlung und einem Kostenrisiko zusammenhängen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-complex-inference",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Maras Ablehnung könnte mit Unsicherheit über die Übermittlung und einem Kostenrisiko zusammenhängen.",
+							"Jeder Betrieb hat ihre Bewerbung absichtlich gelöscht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBWZ6VN8HTVFEH1FXJ",
+					"slug": "e9-complex-inference-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann ist eine anspruchsvolle Inferenz belastbar?",
+					"concept": "Wenn mehrere verstreute Belege verbunden, Schluss und Wortlaut getrennt und eine Grenze oder Alternative geprüft sind.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-complex-inference",
+					"sample_solution": "Wenn mehrere verstreute Belege verbunden, Schluss und Wortlaut getrennt und eine Grenze oder Alternative geprüft sind."
+				}
+			]
+		},
+		{
+			"id": "01M90SH0DBQXHB5BDP4SJE4H0A",
+			"atom_uri": "urn:zam:atom:01M90SH0DBQXHB5BDP4SJE4H0A",
+			"namespace": "zam-academy-englisch-mittelschule-9",
+			"slug": "e9-m-leaving-transition",
+			"title": "A plan beyond middle-school leaving",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-m-leaving-transition",
+			"prerequisites": [
+				{
+					"atom_id": "01M90SH0DBK4VZRRWQTPXWKF8A"
+				},
+				{
+					"atom_id": "01M90SH0DBFSP2JBCJFF5DGZA5"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-9",
+					"topic_code": "methods",
+					"topic_title": "Lernstrategien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90SH0DBQMKJ9XBYWJGPME52",
+					"slug": "e9-m-leaving-transition-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was ist im M9-Plan eine begründete nächste Handlung statt einer endgültigen Entscheidung?",
+					"concept": "Sie fragt nach Praxisteil und Bewerbungsbewertung, bevor sie sich bewirbt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-m-leaving-transition",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie fragt nach Praxisteil und Bewerbungsbewertung, bevor sie sich bewirbt.",
+							"Sie entscheidet heute für den Rest ihres Lebens."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90SH0DBXABB6X99KS39D8BX",
+					"slug": "e9-m-leaving-transition-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie verbindet ein M9-Übergangsplan Inhalt und Gerundmuster?",
+					"concept": "Er nennt Qualifikation, Route und offene Fragen und nutzt before applying beziehungsweise without checking für notwendige Vorbereitung.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-9/#lesson=e9-m-leaving-transition",
+					"sample_solution": "Er nennt Qualifikation, Route und offene Fragen und nutzt before applying beziehungsweise without checking für notwendige Vorbereitung."
+				}
+			]
+		}
+	]
+}

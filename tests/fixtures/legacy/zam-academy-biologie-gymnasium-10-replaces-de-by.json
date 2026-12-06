@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "source": "Thomas approved the mapping in the Copilot chat for Academy PR #281 on 2026-12-05 with the words “Freigabe für das Mapping erteilt. Du darfst als Admin mergen.”",
+  "neighbouring_grade_review": "The neighbouring Grade 10 legacy tile was already inventoried in biologie-gymnasium-9: Thomas approved its atomic natural-selection item for B9 on 2026-12-01. B10 therefore does not claim that item or the two evolution-theory/homology fragments again. Thomas approved the remaining whole composite Humanevolution transfer to one dedicated B10 successor on 2026-12-05. Category C rows do not transfer or retire any history.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-biologie-evolutionstheorie-belege-humanevolution-kvt.json",
+      "tile_id": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "version": "2026.08.1",
+      "sha256": "bd3cf1bf00aede858911d1a4d19b9eff1731d64b621419713ee87a0d9d48ad6f",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-biologie-evolutionstheorie-belege-humanevolution-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "This history is already owned by the separately approved B9 mapping and transferred to b9-selektion-prinzip. The B10 package makes no duplicate claim; no new history is declared here."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite covers Lamarck, Darwin and all five factors of the synthetic theory; current LehrplanPLUS Biologie 10 does not teach evolution theory as a Lernbereich because that curriculum moved to B9 LB 4."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The isolated Remane criterion of position is not named in the current B10 competence rows. B10 uses fossil evidence and anatomical traits for humanevolution without claiming the whole homology-criteria curriculum."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J04",
+      "category": "B",
+      "action": "replace",
+      "academy_slug": "b10-humanevolution-altfrage",
+      "reason": "The whole composite prompt and its complete solution must remain on one successor because it combines homology, molecular evidence and the full hominin sequence. The dedicated B10 card preserves that unit without splitting the learner's history."
+    }
+  ]
+}

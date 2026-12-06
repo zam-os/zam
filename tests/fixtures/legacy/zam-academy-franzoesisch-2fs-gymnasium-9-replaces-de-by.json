@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-02",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source": "Inventory checked on 2026-12-01 in tests/fixtures/curriculum/ and src/kernel/library/bundled-cells.ts of zam-os/zam: one French Gymnasium grade 9 legacy cell with four items (J01-J04). Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried to avoid double-mapping; whether any of their topics belong to this grade 9 mapping is a question for Thomas in the PR. Approval: Thomas in this Muse session on 2026-12-02, on the mapping question in PR #251: \"Du darfst jetzt als Admin mergen. Die Kartenübernahme ist genehmigt.\"",
+  "source_commit": "e6a235f75fe87b9d57af38bd61011027b891492c",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
+      "tile_id": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+      "version": "2026.08.1",
+      "sha256": "05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+      "de_by_id": "01K8G9M0000000000000000J01",
+      "de_by_question": "Welcher Ausdruck verlangt im Französischen zwingend den Modus 'Subjonctif' im folgenden Nebensatz mit que?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Subjonctif is a grade 10 target in the current LehrplanPLUS, not grade 9; no successor in this cell, the old card stays active. Approved as keep-active by Thomas on 2026-12-02."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+      "de_by_id": "01K8G9M0000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Systematisiere den Subjonctif Présent nach Bildung, Auslösern und unregelmäßigen Sonderformen: 1. Regelmäßige Bildung:   * Stamm der 3. Person Plural Präsens (ils/elles) + Endungen: -e, -es, -e, -ions, -iez, -ent (z. B. ils partent "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " que je parte, que tu partes, qu'il parte, que nous partions, que vous partiez, qu'ils partent), 2. Die 4 großen Auslösergruppen (Déclencheurs du Subjonctif):   * Wille, Wunsch, Verbot: vouloir que, désirer que, refuser que, interdire que.   * Notwendigkeit & Pflicht: il faut que, il est nécessaire que, il est important que.   * Gefühle & Emotionen: avoir peur que, craindre que, être content/triste/fier que, regretter que.   * Zweifel & Verneinte Meinungsverben: douter que, ne pas croire que, ne pas penser que, 3. Unregelmäßige Verben: être (sois, sois, soit, soyons, soyez, soient), avoir (aie, aies, ait, ayons, ayez, aient), faire (fasse...), aller (aille, ailles, aille, allions, alliez, aillent), pouvoir (puisse...), savoir (sache...)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Subjonctif is a grade 10 target in the current LehrplanPLUS, not grade 9; no successor in this cell, the old card stays active. Approved as keep-active by Thomas on 2026-12-02."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+      "de_by_id": "01K8G9M0000000000000000J03",
+      "de_by_question": "Welche Zeitform folgt im französischen Si-Satz Typ II (Irrealis der Gegenwart) direkt auf die Konjunktion 'si'?",
+      "category": "A",
+      "academy_slug": "f9-si-types-check",
+      "action": "replace",
+      "reason": "Same atomic retrieval: the old card asks which tense follows si in a type-II sentence; the successor f9-si-types-check asks exactly this (answer: das imparfait). Thomas approved this transfer on 2026-12-02."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+      "de_by_id": "01K8G9M0000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das Conditionnel und die drei Typen der französischen Si-Sätze: 1. Bildung des Conditionnel:   * Conditionnel Présent: Futur-Stamm (Infinitivstamm) + Imparfait-Endungen (-ais, -ais, -ait, -ions, -iez, -aient).   * Conditionnel Passé: Hilfsverb avoir / être im Conditionnel Présent + Participe Passé (j'aurais fait, je serais venu), 2. Die 3 Typen der Si-Sätze (Goldene Regel: Niemals Conditionnel oder Futur direkt nach 'si'! / 'Si n'aime pas les -rais'):   * Typ I (Reale Bedingung / Erfüllbar):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Si } + \\text{Présent} \\implies \\text{Futur simple / Présent / Impératif}}",
+          "block": true,
+          "speech": "Si plus Présent daraus folgt Futur simple / Présent / Impératif"
+        },
+        {
+          "type": "text",
+          "text": "     (Si j'ai le temps, je viendrai te voir.)   * Typ II (Irrealis der Gegenwart / Potentielle Bedingung):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Si } + \\text{Imparfait} \\implies \\text{Conditionnel Présent}}",
+          "block": true,
+          "speech": "Si plus Imparfait daraus folgt Conditionnel Présent"
+        },
+        {
+          "type": "text",
+          "text": "     (Si j'avais beaucoup d'argent, j'achèterais une grande maison.)   * Typ III (Irrealis der Vergangenheit / Nicht mehr erfüllbar):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Si } + \\text{Plus-que-parfait} \\implies \\text{Conditionnel Passé}}",
+          "block": true,
+          "speech": "Si plus Plus-que-parfait daraus folgt Conditionnel Passé"
+        },
+        {
+          "type": "text",
+          "text": "     (Si tu m'avais prévenu, je serais venu t'aider.)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part collective card (Subjonctif systematics, Conditionnel, si types I-III) spanning grade 9 and grade 10 content; no single successor takes its history, the old card stays active. Approved as keep-active by Thomas on 2026-12-02."
+    }
+  ],
+  "authorization": "Thomas approved the card takeover documented here on 2026-12-02: 1 A transfer (J03 -> f9-si-types-check), 3 C keep-active (J01, J02, J04), no retirements. The neighbouring grade 7/8/10/11 French cells were inventoried only and are not part of this mapping."
+}

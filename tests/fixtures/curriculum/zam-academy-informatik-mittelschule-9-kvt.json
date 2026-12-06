@@ -1,0 +1,1372 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-mittelschule-9",
+  "version": "2026.12.1",
+  "title": "Informatik 9 Mittelschule (ZAM Academy)",
+  "description": "LehrplanPLUS Bayern, Informatik R9 und M9: 12 Lektionen mit interaktiven Entdeckerbildern und Werkstätten, zwei Aufgabenniveaus und 36 Abrufkarten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/informatik/regelklasse",
+      "label": "ISB · Informatik R9, Mittelschule",
+      "checked": "2026-12-03"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/informatik/mittlere-reife-klasse",
+      "label": "ISB · Informatik M9, Mittelschule",
+      "checked": "2026-12-03"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8Z02FY7T9WRD82V86FXFPKJ",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7T9WRD82V86FXFPKJ",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-lokales-netzwerk",
+      "title": "Lokale Netzwerke aufbauen",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-lokales-netzwerk",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7JHXH8RA5805WT0SH",
+          "slug": "ms9-lokales-netzwerk-switch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Komponente verbindet mehrere verkabelte PCs gezielt im lokalen Netzwerk?",
+          "concept": "Ein LAN-Switch",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-lokales-netzwerk",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein LAN-Switch",
+              "Ein Accesspoint"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein Accesspoint",
+              "reason": "Verwechselt den Funk-Zugangspunkt fürs WLAN mit dem Kabelverteiler im LAN."
+            },
+            {
+              "text": "Ein Webbrowser",
+              "reason": "Verwechselt eine Anwendungssoftware mit einer Hardware-Netzwerkkomponente."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7EMW5DSW31WHEH8X1",
+          "slug": "ms9-lokales-netzwerk-router",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Netzwerkkomponente verbindet ein lokales Netzwerk mit dem Internet?",
+          "concept": "Der Router",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-lokales-netzwerk",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Router",
+              "Der Switch"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Switch",
+              "reason": "Ein Switch verteilt Pakete nur innerhalb des lokalen Netzes, nicht ins Internet."
+            },
+            {
+              "text": "Der Drucker",
+              "reason": "Verwechselt ein Endgerät im LAN mit dem Netzübergang."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7R5YX6004GYG0T8FQ",
+          "slug": "ms9-lokales-netzwerk-planung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Im Computerraum sollen 6 feste PCs, 1 Netzwerkdrucker und 5 Tablets sowohl lokal als auch mit dem Internet arbeiten. Welche drei Komponenten brauchst du und wofür jeweils?",
+          "concept": "Switch für LAN-Geräte, Accesspoint fürs WLAN der Tablets und Router fürs Internet.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-lokales-netzwerk",
+          "sample_solution": "Ein Switch verbindet die 6 PCs und den Netzwerkdrucker per LAN-Kabel im lokalen Netz. Ein Accesspoint am Switch spannt das WLAN für die 5 Tablets auf. Ein Router verbindet das gesamte Schulnetz mit dem Internet."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY76603EPW4XJ8J480C",
+      "atom_uri": "urn:zam:atom:01M8Z02FY76603EPW4XJ8J480C",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-ip-adressen",
+      "title": "IP-Adressen und Netzverbindungen",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-ip-adressen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY7T9WRD82V86FXFPKJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY71YSZ7VHTNG3RT8Q1",
+          "slug": "ms9-ip-adressen-aufbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus wie vielen Zahlenblöcken besteht eine IPv4-Adresse und welchen Wertebereich hat jeder Block?",
+          "concept": "4 Blöcke von 0 bis 255",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-ip-adressen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "4 Blöcke von 0 bis 255",
+              "4 Blöcke von 1 bis 999"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "3 Blöcke von 0 bis 512",
+              "reason": "Nennt falsche Blockzahl und zu hohe Obergrenze statt 4 Blöcke bis 255."
+            },
+            {
+              "text": "6 Blöcke von 0 bis 100",
+              "reason": "Verwechselt IPv4-Blöcke mit Prozentzahlen oder längeren Kennungen."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7NQ64DFJ2GQ0GHHTR",
+          "slug": "ms9-ip-adressen-konflikt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was entsteht, wenn zwei Geräte im selben lokalen Netzwerk dieselbe IP-Adresse erhalten?",
+          "concept": "Ein Adresskonflikt",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-ip-adressen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Adresskonflikt",
+              "Eine Namensauflösung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Namensauflösung",
+              "reason": "Verwechselt doppelte IP-Vergabe mit der DNS-Übersetzung von Domains."
+            },
+            {
+              "text": "Eine Verschlüsselung",
+              "reason": "Verwechselt einen Konflikt im LAN mit einer Schutzmaßnahme bei HTTPS."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY72452SK9FVAG3W9GT",
+          "slug": "ms9-ip-adressen-lan-wan",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Zwei Familien nutzen in ihren Heimnetzen beide die lokale IP 192.168.1.10 für ihren Laptop. Erkläre, warum kein Konflikt entsteht und welche IP ein externer Webserver sieht.",
+          "concept": "Lokale IPs gelten nur im eigenen LAN; nach außen zeigt jeder Router seine öffentliche IP.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-ip-adressen",
+          "sample_solution": "Die Adresse 192.168.1.10 muss nur innerhalb des jeweiligen lokalen Netzes eindeutig zugewiesen sein. Beim Zugriff aufs Internet vermittelt jeder Router mit seiner eigenen öffentlichen IP-Adresse des Anschlusses, die der externe Webserver sieht."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7FC7PHJXEGTW6J6QA",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7FC7PHJXEGTW6J6QA",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-vermeintliche-anonymitaet",
+      "title": "Vermeintliche Anonymität im Netz",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-vermeintliche-anonymitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY76603EPW4XJ8J480C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY79SAV6JF2RS33ENRR",
+          "slug": "ms9-vermeintliche-anonymitaet-inkognito",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verhindert der Inkognito-Modus im Browser nach dem Schließen des Fensters?",
+          "concept": "Das lokale Speichern von Verlauf und Cookies",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-vermeintliche-anonymitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das lokale Speichern von Verlauf und Cookies",
+              "Die Übertragung der öffentlichen IP-Adresse"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Übertragung der öffentlichen IP-Adresse",
+              "reason": "Glaubt fälschlich, Inkognito verberge die IP gegenüber Webservern."
+            },
+            {
+              "text": "Die Protokollierung beim Internetanbieter",
+              "reason": "Verkennt, dass der Provider die Anschluss-IP unabhängig vom Browsermodus kennt."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7AG5SY04PNGNN1Z15",
+          "slug": "ms9-vermeintliche-anonymitaet-serverlog",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden technischen Angaben im Server-Log machen einen Zugriff zeitlich nachvollziehbar?",
+          "concept": "Öffentliche IP-Adresse und Zeitstempel",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-vermeintliche-anonymitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Öffentliche IP-Adresse und Zeitstempel",
+              "Bildschirmhelligkeit und Dateiname"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bildschirmhelligkeit und Dateiname",
+              "reason": "Nennt lokale Geräteeigenschaften statt netzwerkrelevanter Verbindungsdaten."
+            },
+            {
+              "text": "Fantasiename und Hintergrundfarbe",
+              "reason": "Ein Fantasiename allein identifiziert den Anschluss technisch nicht."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY71JKSE2V8NA0RTAHT",
+          "slug": "ms9-vermeintliche-anonymitaet-spurkette",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Jemand postet im Inkognito-Tab unter einem Fantasienamen eine Beleidigung in einem Forum. Erkläre anhand von Webserver, Router und Provider, warum nur eine vermeintliche Anonymität besteht.",
+          "concept": "Server-Log (IP + Zeit) und Provider-Zuordnung führen trotz Inkognito zum Anschluss.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-vermeintliche-anonymitaet",
+          "sample_solution": "Der Inkognito-Tab löscht nur den lokalen Verlauf am eigenen Gerät. Die Anfrage verlässt das Heimnetz weiterhin über den Router mit seiner öffentlichen IP-Adresse. Der Forumsserver speichert Beitrag, Zeitstempel und öffentliche IP im Log, und der Provider weiß, welchem Anschluss diese IP zu diesem Zeitpunkt zugeteilt war."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7GB5XEH5SZXW5X79C",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7GB5XEH5SZXW5X79C",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-url-dns-http-https",
+      "title": "Von der URL zur Webseite: DNS, HTTP und HTTPS",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-url-dns-http-https",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY76603EPW4XJ8J480C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-1-informationsaustausch",
+          "topic_title": "Digitaler Informationsaustausch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Digitaler Informationsaustausch",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7G3K9ZDDMKJJV41N9",
+          "slug": "ms9-url-dns-http-https-dns",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür sorgt die Namensauflösung (DNS) nach der Eingabe einer Webadresse?",
+          "concept": "Sie übersetzt den Domainnamen in eine IP-Adresse",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-url-dns-http-https",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie übersetzt den Domainnamen in eine IP-Adresse",
+              "Sie verschlüsselt alle Bilder einer Webseite"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verschlüsselt alle Bilder einer Webseite",
+              "reason": "Verwechselt DNS-Namensauflösung mit der Transportverschlüsselung durch HTTPS."
+            },
+            {
+              "text": "Sie zeichnet den HTML-Code direkt am Router",
+              "reason": "Verwechselt DNS mit der Darstellung (Rendering) durch den Browser."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7KV3RDH3GH6H47G1D",
+          "slug": "ms9-url-dns-http-https-https",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Schutzfunktionen ergänzt HTTPS gegenüber unverschlüsseltem HTTP?",
+          "concept": "Verschlüsselung und Authentifizierung des Servers",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-url-dns-http-https",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verschlüsselung und Authentifizierung des Servers",
+              "Namensauflösung und automatisches Drucken im LAN"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Namensauflösung und automatisches Drucken im LAN",
+              "reason": "Verwechselt HTTPS-Sicherheitsfunktionen mit DNS und LAN-Diensten."
+            },
+            {
+              "text": "Speicherplatzsparen und Löschen des lokalen Verlaufs",
+              "reason": "Verwechselt HTTPS mit Datenkompression und Inkognito-Modus."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7NJMVAY1RCXBX47NE",
+          "slug": "ms9-url-dns-http-https-ablauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beschreibe Schritt für Schritt, was von der Eingabe von https://schule-beispiel.de/plan im Browser bis zur Anzeige der Webseite abläuft.",
+          "concept": "URL zerlegen → DNS liefert IP → HTTPS-Zertifikat prüfen → Request senden → Response anzeigen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-url-dns-http-https",
+          "sample_solution": "Zuerst zerlegt der Browser die URL in Protokoll (https), Domain (schule-beispiel.de) und Pfad (/plan). Danach fragt er einen DNS-Server nach der IP-Adresse der Domain. Mit der gelieferten IP baut der Browser über HTTPS eine verschlüsselte Verbindung auf, prüft das Server-Zertifikat (Authentifizierung), sendet den Request für /plan, erhält die Response mit HTML und stellt die Webseite dar."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY73VYPFB41BKPDEE2E",
+      "atom_uri": "urn:zam:atom:01M8Z02FY73VYPFB41BKPDEE2E",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-tabellen-funktionen",
+      "title": "Funktionen in der Tabellenkalkulation",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-tabellen-funktionen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7KM44YRXB8VDRRCZM",
+          "slug": "ms9-tabellen-funktionen-quotient",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was liefert die Tabellenfunktion =QUOTIENT(17; 5) im Unterschied zu =17/5?",
+          "concept": "Den ganzzahligen Anteil 3 ohne Rest",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-tabellen-funktionen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den ganzzahligen Anteil 3 ohne Rest",
+              "Die exakte Dezimalzahl 3,4"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die exakte Dezimalzahl 3,4",
+              "reason": "Verwechselt QUOTIENT mit einer gewöhnlichen Division über /."
+            },
+            {
+              "text": "Nur den Divisionsrest 2",
+              "reason": "Verwechselt QUOTIENT mit der Rest-Funktion (REST)."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7X754VTB8C316A5HN",
+          "slug": "ms9-tabellen-funktionen-trenner",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheiden sich =SUMME(B2:B5) und =SUMME(B2; B5)?",
+          "concept": "Doppelpunkt addiert den Bereich, Semikolon nur zwei Zellen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-tabellen-funktionen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Doppelpunkt addiert den Bereich, Semikolon nur zwei Zellen",
+              "Beide Schreibweisen addieren immer nur B2 und B5"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Semikolon addiert alle vier Zellen, Doppelpunkt nur zwei",
+              "reason": "Vertauscht die Bedeutung von Bereichstrenner (:) und Argumenttrenner (;)."
+            },
+            {
+              "text": "Doppelpunkt multipliziert die Werte, Semikolon addiert sie",
+              "reason": "Verwechselt die Trennzeichen in Zellbereichen mit Rechenoperatoren."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7Y6BCSTCNGZ77S2QH",
+          "slug": "ms9-tabellen-funktionen-einkauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In B2 steht die Menge, in C2 der Einzelpreis; D2 bis D4 enthalten Zeilenpreise. Gib die Formeln für D2 (PRODUKT), D5 (SUMME) und D6 (durch 3 Teams auf 2 Stellen gerundet) an.",
+          "concept": "=PRODUKT(B2; C2), =SUMME(D2:D4) und =RUNDEN(D5/3; 2).",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-tabellen-funktionen",
+          "sample_solution": "In D2 steht =PRODUKT(B2; C2) für Menge mal Einzelpreis. In D5 addiert =SUMME(D2:D4) alle drei Positionen. In D6 teilt =RUNDEN(D5/3; 2) die Gesamtsumme durch 3 und rundet auf zwei Nachkommastellen. Durch Zellbezüge aktualisieren sich alle Ergebnisse automatisch."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7PH9Y1YMPS05R7NVF",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7PH9Y1YMPS05R7NVF",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-prozent-haeufigkeit-geometrie",
+      "title": "Prozent, relative Häufigkeit und Geometrie",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-prozent-haeufigkeit-geometrie",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY73VYPFB41BKPDEE2E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7667VRV1XFHWAXVGJ",
+          "slug": "ms9-prozent-haeufigkeit-geometrie-absolut",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient das Dollarzeichen in einem Zellbezug wie $B$5 beim Kopieren einer Formel?",
+          "concept": "Es hält Spalte und Zeile beim Kopieren fest",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-prozent-haeufigkeit-geometrie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hält Spalte und Zeile beim Kopieren fest",
+              "Es formatiert die Zelle automatisch als Euro-Betrag"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es formatiert die Zelle automatisch als Euro-Betrag",
+              "reason": "Verwechselt das $-Symbol für absolute Bezüge mit einem Währungsformat."
+            },
+            {
+              "text": "Es rundet die Zelle auf ganze Zahlen",
+              "reason": "Verwechselt absolute Zellbezüge mit der RUNDEN-Funktion."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7E8Z88368T7TH64YB",
+          "slug": "ms9-prozent-haeufigkeit-geometrie-wurzel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welcher Tabellenformel berechnest du aus den Rechteckseiten in B2 und C2 die Diagonale?",
+          "concept": "=WURZEL(B2^2+C2^2)",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-prozent-haeufigkeit-geometrie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "=WURZEL(B2^2+C2^2)",
+              "=WURZEL(B2+C2)"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "=SUMME(B2; C2)",
+              "reason": "Addiert nur die Seiten statt den Satz des Pythagoras anzuwenden."
+            },
+            {
+              "text": "=PRODUKT(B2; C2)",
+              "reason": "Berechnet den Flächeninhalt statt der Diagonale."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7DFR8EY0AD21YRJBX",
+          "slug": "ms9-prozent-haeufigkeit-geometrie-umfrage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In B2 bis B4 stehen die Stimmen für drei Ausflugsziele, in B5 steht =SUMME(B2:B4). Wie lautet die kopierbare Formel für die relative Häufigkeit in C2 und wie prüfst du das Ergebnis?",
+          "concept": "=B2/$B$5 in C2 schreiben und nach C3:C4 kopieren; Summe der Anteile muss 100 % sein.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-prozent-haeufigkeit-geometrie",
+          "sample_solution": "In C2 trägst du =B2/$B$5 ein und formatierst als Prozent. Beim Kopieren nach C3 und C4 wandert B2 zu B3 und B4 mit, während $B$5 auf der Gesamtzahl fixiert bleibt. Als Kontrolle muss =SUMME(C2:C4) genau 1 beziehungsweise 100 % ergeben."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7QWFK4GS022Q27PM2",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7QWFK4GS022Q27PM2",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-wenn-funktion",
+      "title": "Entscheidungen mit der WENN-Funktion",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-wenn-funktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY73VYPFB41BKPDEE2E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7Q1A8RF2NPFQZ1Z1C",
+          "slug": "ms9-wenn-funktion-aufbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Argumente stehen in der richtigen Reihenfolge in der WENN-Funktion?",
+          "concept": "Prüfung; Dann-Wert; Sonst-Wert",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-wenn-funktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Prüfung; Dann-Wert; Sonst-Wert",
+              "Dann-Wert; Prüfung; Sonst-Wert"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dann-Wert; Prüfung; Sonst-Wert",
+              "reason": "Vertauscht die Position von Prüfung und Dann-Wert."
+            },
+            {
+              "text": "Prüfung; Summe; Mittelwert",
+              "reason": "Nennt andere Funktionsnamen statt der beiden Ausgabezweige."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7PSHN5D5MKYT6JV30",
+          "slug": "ms9-wenn-funktion-text",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie musst du ein Ausgabewort wie bestanden in einer WENN-Formel kennzeichnen?",
+          "concept": "In Anführungszeichen setzen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-wenn-funktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In Anführungszeichen setzen",
+              "Mit einem Dollarzeichen beginnen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Mit einem Dollarzeichen beginnen",
+              "reason": "Verwechselt Textmarkierung mit absoluten Zellbezügen."
+            },
+            {
+              "text": "Mit einem Doppelpunkt trennen",
+              "reason": "Verwechselt Textmarkierung mit dem Bereichstrenner."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7EYZBE0KZNSNAT3PD",
+          "slug": "ms9-wenn-funktion-grenzfall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Ab einschließlich 50 € Einkaufswert (in B2) entfallen 4,90 € Versandkosten. Schreibe die passende WENN-Formel und erkläre, warum B2>50 am Grenzwert scheitert.",
+          "concept": "=WENN(B2>=50; 0; 4,90); bei > 50 blieben 50 € fälschlich kostenpflichtig.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-wenn-funktion",
+          "sample_solution": "Die richtige Formel lautet =WENN(B2>=50; 0; 4,90). Genau bei 50 € ist 50 ≥ 50 wahr, sodass der Dann-Wert 0 ausgegeben wird. Mit dem Operator > wäre 50 > 50 falsch und ein Einkauf von exakt 50 € müsste fälschlich 4,90 € Versand zahlen."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7WVNQ4PHAQD61QZ6A",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7WVNQ4PHAQD61QZ6A",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-diagramme-waehlen",
+      "title": "Daten als Diagramm darstellen",
+      "domain": "informatik/tabellenkalkulation",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY7PH9Y1YMPS05R7NVF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-2-datenverarbeitung",
+          "topic_title": "Datenverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Datenverarbeitung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7BSBMKWXGXWC9KYNE",
+          "slug": "ms9-diagramme-waehlen-anteile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Diagrammtypen zeigen Anteile an einem Ganzen (Summe 100 %) besonders anschaulich?",
+          "concept": "Kreis- und Streifendiagramm",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kreis- und Streifendiagramm",
+              "Säulen- und Balkendiagramme"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Säulen- und Balkendiagramme",
+              "reason": "Säulen- und Balkendiagramme vergleichen Einzelwerte, betonen aber nicht das 100-%-Ganze."
+            },
+            {
+              "text": "Fluss- und Struktogramme",
+              "reason": "Verwechselt Programmdarstellungen aus LB 3 mit Datendiagrammen."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7YBGBAQZGSXD0WWM4",
+          "slug": "ms9-diagramme-waehlen-balken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann eignet sich ein waagerechtes Balkendiagramm besser als ein Säulendiagramm?",
+          "concept": "Bei langen Kategorienamen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei langen Kategorienamen",
+              "Bei Summen über 100 Prozent"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bei Summen über 100 Prozent",
+              "reason": "Verwechselt die Beschriftungsbreite mit der 100-%-Bedingung für Kreisdiagramme."
+            },
+            {
+              "text": "Bei genau einem Einzelwert",
+              "reason": "Verwechselt den Vergleich mehrerer Kategorien mit einer einzelnen Kennzahl."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY72VHMMNH26AH8G61T",
+          "slug": "ms9-diagramme-waehlen-auswahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Du hast zwei Datensätze: (1) Schulweg-Anteile (Summe 100 %, Fahrrad 25 %) und (2) Besucher von 4 Projekträumen mit langen Namen. Wähle je den passenden Diagrammtyp, begründe die 0-Achse und gib den Kreiswinkel für 25 % an.",
+          "concept": "1 Kreis/Streifen (25 % = 90°), 2 Balkendiagramm; Wertachse startet bei 0.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
+          "sample_solution": "Für die Schulweg-Anteile passt ein Kreis- oder Streifendiagramm; 25 % entsprechen im Kreis 0,25 · 360° = 90°. Für die vier Projekträume mit langen Namen passt ein waagerechtes Balkendiagramm mit Platz für Beschriftungen. Die Wertachse startet bei 0, damit Längenverhältnisse nicht optisch verzerrt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7S4AA8JC2QVTS90KD",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7S4AA8JC2QVTS90KD",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-objekte-bausteine",
+      "title": "Objekte mit Bausteinen steuern",
+      "domain": "informatik/programmierung",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-objekte-bausteine",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7RYMGR7Q97B04DASA",
+          "slug": "ms9-objekte-bausteine-punktnotation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was steht beim Methodenaufruf drohne.sammle() vor und was hinter dem Punkt?",
+          "concept": "Vor dem Punkt das Objekt, dahinter die Methode",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-objekte-bausteine",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor dem Punkt das Objekt, dahinter die Methode",
+              "Vor dem Punkt die Methode, dahinter das Objekt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Vor dem Punkt die Methode, dahinter das Objekt",
+              "reason": "Vertauscht die Reihenfolge in der Punktnotation."
+            },
+            {
+              "text": "Vor dem Punkt ein Datentyp, dahinter eine Zahl",
+              "reason": "Verwechselt Objekt- und Methodenbezeichner mit Datentypen."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7E6R12RZK8ANNY8KM",
+          "slug": "ms9-objekte-bausteine-schachtelung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wohin gehört eine Bedingung, wenn sie in jedem Schleifendurchlauf neu geprüft werden soll?",
+          "concept": "Innerhalb des Schleifenblocks geschachtelt",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-objekte-bausteine",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Innerhalb des Schleifenblocks geschachtelt",
+              "Erst unterhalb des Schleifenblocks"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Erst unterhalb des Schleifenblocks",
+              "reason": "Dort läuft die Bedingung nur ein einziges Mal nach dem Ende der Schleife."
+            },
+            {
+              "text": "Vor dem Erzeugen des Objekts",
+              "reason": "Vor dem Erzeugen existiert noch kein Objekt für den Methodenaufruf."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY70G7K8MKR5GXG8Z3B",
+          "slug": "ms9-objekte-bausteine-ablauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Eine Drohne startet auf (0 | 0) und soll in 4 Schritten nach rechts fliegen, einem Hindernis ausweichen und jeden Stern unterwegs einsammeln. Erkläre die passende Kombination algorithmischer Bausteine.",
+          "concept": "Gezählte Wiederholung (4×) mit eingeschachtelter Hindernis-Alternative und Stern-Prüfung.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-objekte-bausteine",
+          "sample_solution": "Zuerst wird das Drohnen-Objekt auf (0 | 0) erzeugt. Danach läuft eine gezählte Wiederholung mit 4 Durchläufen. Innerhalb der Schleife prüft eine zweiseitige Alternative auf ein Hindernis (ausweichen, sonst vorwärts fliegen) und anschließend eine geschachtelte Bedingung auf einen Stern (bei Ja drohne.sammle() aufrufen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7P27MRY09TC95QBTM",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7P27MRY09TC95QBTM",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-variablen-ein-ausgabe",
+      "title": "Ein- und Ausgabe mit Variablen",
+      "domain": "informatik/programmierung",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-variablen-ein-ausgabe",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY7S4AA8JC2QVTS90KD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY7R2KV538QSE0M5R4W",
+          "slug": "ms9-variablen-ein-ausgabe-eva",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen die drei Buchstaben im EVA-Prinzip einer Anwendung?",
+          "concept": "Eingabe, Verarbeitung, Ausgabe",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-variablen-ein-ausgabe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eingabe, Verarbeitung, Ausgabe",
+              "Entwurf, Verschlüsselung, Anmeldung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Entwurf, Verschlüsselung, Anmeldung",
+              "reason": "Nennt Begriffe aus anderen Themenbereichen statt der Datenverarbeitungskette."
+            },
+            {
+              "text": "Ergebnis, Variable, Alternative",
+              "reason": "Verwechselt einzelne Programmierbegriffe mit dem EVA-Prinzip."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7A7H1H02MD834P482",
+          "slug": "ms9-variablen-ein-ausgabe-datentyp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Datentyp speichert in einem Spiel genau die Zustände wahr oder falsch?",
+          "concept": "Wahrheitswert",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-variablen-ein-ausgabe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wahrheitswert",
+              "Ganzzahl"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ganzzahl",
+              "reason": "Ganzzahlen speichern Zählwerte wie 0, 1, 2 statt wahr/falsch."
+            },
+            {
+              "text": "Dezimalzahl",
+              "reason": "Dezimalzahlen speichern Kommazahlen wie 2,5 statt Wahrheitswerte."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY77QBQ406XP4YAHY6T",
+          "slug": "ms9-variablen-ein-ausgabe-zuweisung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre den Ablauf von versuche ← 0, tipp ← eingabe() und versuche ← versuche + 1 anhand von Bezeichner, Datentyp und Wertzuweisung.",
+          "concept": "Bezeichner benennen Speicherplätze; ← rechnet rechts aus und speichert den neuen Wert links.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-variablen-ein-ausgabe",
+          "sample_solution": "Die Bezeichner versuche und tipp benennen zwei Ganzzahl-Variablen im Speicher. Zuerst erhält versuche den Startwert 0, dann speichert tipp die Nutzereingabe. Bei versuche ← versuche + 1 liest das Programm rechts den bisherigen Wert (0), addiert 1 und speichert das neue Ergebnis (1) wieder links in versuche."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY77A4GQXSSMMDXF7NX",
+      "atom_uri": "urn:zam:atom:01M8Z02FY77A4GQXSSMMDXF7NX",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-teilmethoden-strukturieren",
+      "title": "Programme mit Teilmethoden strukturieren",
+      "domain": "informatik/programmierung",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-teilmethoden-strukturieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY7S4AA8JC2QVTS90KD"
+        },
+        {
+          "atom_id": "01M8Z02FY7P27MRY09TC95QBTM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY79CYGPEVX4B6DHXC5",
+          "slug": "ms9-teilmethoden-strukturieren-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum zerlegst du ein längeres Programm in benannte Teilmethoden?",
+          "concept": "Für Übersicht, Wiederverwendung und leichtere Wartung",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-teilmethoden-strukturieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für Übersicht, Wiederverwendung und leichtere Wartung",
+              "Damit das Programm ohne Variablen auskommt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Damit das Programm ohne Variablen auskommt",
+              "reason": "Teilmethoden ersetzen keine Variablen, sondern gliedern Abläufe."
+            },
+            {
+              "text": "Damit jede Anweisung dreimal kopiert wird",
+              "reason": "Teilmethoden vermeiden gerade das Kopieren gleicher Blöcke."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7204PSVK3RCNQPYGJ",
+          "slug": "ms9-teilmethoden-strukturieren-rueckkehr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo läuft das Programm weiter, nachdem eine aufgerufene Teilmethode beendet ist?",
+          "concept": "Direkt nach dem Aufruf in der Hauptmethode",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-teilmethoden-strukturieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Direkt nach dem Aufruf in der Hauptmethode",
+              "Immer wieder ganz am Anfang des Programms"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Immer wieder ganz am Anfang des Programms",
+              "reason": "Verkennt die geordnete Rückkehr zur genauen Aufrufstelle."
+            },
+            {
+              "text": "Das gesamte Programm beendet sich sofort",
+              "reason": "Das Ende einer Teilmethode beendet nur den Unterablauf, nicht das ganze Programm."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7Z7T5TD2H4V5PWD8V",
+          "slug": "ms9-teilmethoden-strukturieren-umbau",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Ein Quizspiel wiederholt in drei Runden denselben 6-zeiligen Block für Punkteberechnung und Ausgabe. Wie strukturierst du es mit Teilmethoden um und welchen Vorteil bringt das bei einer Bonusregel?",
+          "concept": "punkteAktualisieren() und anzeigeZeigen() auslagern; Bonusregel nur an 1 Stelle ändern.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-teilmethoden-strukturieren",
+          "sample_solution": "Lagere die Teilaufgaben in eigene Methoden wie punkteAktualisieren() und anzeigeZeigen() aus und rufe beide in einer 3-fach-Schleife aus spielStarten() auf. Wenn später eine Bonusregel (+2 statt +1 Punkt) dazukommt, änderst du genau eine Zeile in punkteAktualisieren() statt drei kopierter Blöcke."
+        }
+      ]
+    },
+    {
+      "id": "01M8Z02FY7FTWR9TYSNGGKZ35F",
+      "atom_uri": "urn:zam:atom:01M8Z02FY7FTWR9TYSNGGKZ35F",
+      "namespace": "zam-academy-informatik-mittelschule-9",
+      "slug": "ms9-spiel-testen-optimieren",
+      "title": "Eigene Anwendung testen und optimieren",
+      "domain": "informatik/programmierung",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-spiel-testen-optimieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8Z02FY7P27MRY09TC95QBTM"
+        },
+        {
+          "atom_id": "01M8Z02FY77A4GQXSSMMDXF7NX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-9",
+          "topic_code": "stage-3-programmieren",
+          "topic_title": "Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8Z02FY77CEZ4A84H7EZWG53",
+          "slug": "ms9-spiel-testen-optimieren-testplan",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Arten von Testfällen gehören in einen guten Testplan für ein eigenes Spiel?",
+          "concept": "Normalfälle, Grenzwerte, Fehleingaben und Neustart",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-spiel-testen-optimieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Normalfälle, Grenzwerte, Fehleingaben und Neustart",
+              "Nur ein einzelner glücklicher Normalfall"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur ein einzelner glücklicher Normalfall",
+              "reason": "Übersieht Grenzfehler, ungültige Eingaben und nicht zurückgesetzte Variablen."
+            },
+            {
+              "text": "Nur das Ändern der Schriftfarbe",
+              "reason": "Optische Gestaltung ersetzt keine Prüfung der Programmlogik."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY72F4QNZ984T5Q1RGT",
+          "slug": "ms9-spiel-testen-optimieren-regression",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum führst du nach dem Beheben eines Fehlers auch frühere Tests noch einmal aus?",
+          "concept": "Um neue Nebenfehler an anderen Stellen auszuschließen",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-spiel-testen-optimieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um neue Nebenfehler an anderen Stellen auszuschließen",
+              "Weil alte Testfälle nach jeder Eingabe ungültig werden"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil alte Testfälle nach jeder Eingabe ungültig werden",
+              "reason": "Die Anforderungen bleiben bestehen; alte Tests prüfen ihren Erhalt."
+            },
+            {
+              "text": "Um die Laufzeit künstlich zu verlängern",
+              "reason": "Verkennt den Qualitätssicherungszweck des Regressionstests."
+            }
+          ]
+        },
+        {
+          "id": "01M8Z02FY7FBB10G5T3CQG9589",
+          "slug": "ms9-spiel-testen-optimieren-debuggen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In deinem Spiel gewinnst du ab 3 Punkten, aber bei genau 3 Punkten erscheint „Weiter“, negative Eingaben werden addiert und Runde 2 startet mit 4 Punkten. Nenne die drei passenden Korrekturen.",
+          "concept": "Bedingung auf ≥ 3 ändern, Eingabe < 0 abweisen, Variablen beim Neustart auf 0 setzen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-spiel-testen-optimieren",
+          "sample_solution": "Erstens änderst du die Gewinnbedingung von punkte > 3 auf punkte ≥ 3, damit der Grenzwert 3 gewinnt. Zweitens ergänzt du eine Eingabeprüfung, die negative Werte mit einer klaren Meldung abweist. Drittens setzt du in einer Teilmethode spielZuruecksetzen() die Variable punkte vor jeder neuen Runde auf 0 zurück und wiederholst alle drei Tests."
+        }
+      ]
+    }
+  ]
+}

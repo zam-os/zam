@@ -1,0 +1,600 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-mittelschule-10",
+  "version": "2026.12.1",
+  "title": "Informatik 10 Mittelschule (ZAM Academy)",
+  "description": "LehrplanPLUS Bayern, Informatik M10: 7 Lektionen zu ER-Modellen, Datenbanken, Abfragen und Formularen mit SQLite-Werkstätten, zwei Aufgabenniveaus und 21 Abrufkarten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/informatik/mittlere-reife-klasse",
+      "label": "ISB · Informatik M10, Mittelschule",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M91MJCC0N3HB20S7K62PC33A",
+      "atom_uri": "urn:zam:atom:01M91MJCC0N3HB20S7K62PC33A",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-datenbank",
+      "title": "Wozu eine Datenbank?",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-datenbank",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0910R2PBK1YQDJ3NS",
+          "slug": "ms10-datenbank-datensatz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was stellt eine Zeile in der Tabelle BUCH dar?",
+          "concept": "Einen Datensatz zu einem Buch",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-datenbank",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Datensatz zu einem Buch",
+              "Ein Merkmal aller Bücher"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC05QVY39RKACC11WR6",
+          "slug": "ms10-datenbank-dbms",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was führt die Abfrage auf den Daten der Bücherei aus?",
+          "concept": "Das Datenbankmanagementsystem (DBMS)",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-datenbank",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Datenbankmanagementsystem (DBMS)",
+              "Der Primärschlüssel eines Buchs"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0F30KJH2XV6AHNWXW",
+          "slug": "ms10-datenbank-bestand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wo findest du alle erfassten Bücher einschließlich der noch nie ausgeliehenen? Begründe.",
+          "concept": "Im Buchbestand. Er ist unabhängig von Ausleihvorgängen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-datenbank",
+          "sample_solution": "Im Buchbestand steht jedes erfasste Buch einmal. Eine Ausleihtabelle enthält nur tatsächlich erfasste Ausleihvorgänge."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC0MJKGT0Z6D7K2W8JJ",
+      "atom_uri": "urn:zam:atom:01M91MJCC0MJKGT0Z6D7K2W8JJ",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-er-modell",
+      "title": "Ein ER-Diagramm zeichnen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-er-modell",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC0N3HB20S7K62PC33A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0CMEQRS43P67D5CDH",
+          "slug": "ms10-er-modell-attribut",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist „Kategorie“ im ER-Modell von BUCH?",
+          "concept": "Ein Attribut des Entitätstyps BUCH",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-er-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Attribut des Entitätstyps BUCH",
+              "Eine Beziehung zwischen BUCH und PERSON"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC049P2ZQR4JETEQNRD",
+          "slug": "ms10-er-modell-eins-zu-viele",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Kardinalität hat BUCH zu AUSLEIHE, wenn jede Ausleihe genau einem Buch zugeordnet ist und ein Buch mehrfach ausgeliehen werden kann?",
+          "concept": "1 : n",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-er-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1 : n",
+              "1 : 1"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0FQKGVCDFYR3QHA41",
+          "slug": "ms10-er-modell-beziehung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum steht AUSLEIHE als eigener Entitätstyp zwischen BUCH und PERSON?",
+          "concept": "Jeder Ausleihvorgang verbindet ein Buch mit einer Person und besitzt eigene Merkmale.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-er-modell",
+          "sample_solution": "Eine Ausleihe hat ihre eigene ID und ihren Status. Auch wenn dieselbe Person dasselbe Buch später erneut ausleiht, kann die Bücherei beide Vorgänge getrennt speichern."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC03FJJ7333REVGCGMS",
+      "atom_uri": "urn:zam:atom:01M91MJCC03FJJ7333REVGCGMS",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-relational",
+      "title": "Tabellen mit Schlüsseln verknüpfen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-relational",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC0MJKGT0Z6D7K2W8JJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0EGCBRASVXM8FZTKM",
+          "slug": "ms10-relational-primaerschluessel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe hat ausleihe_id als Primärschlüssel?",
+          "concept": "Eine Ausleihzeile eindeutig identifizieren",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-relational",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Ausleihzeile eindeutig identifizieren",
+              "Die Zeile mit dem Buchtitel verbinden"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0Z8Z6FWANQ68086SM",
+          "slug": "ms10-relational-fremdschluessel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf verweist buch_id in der Ausleihtabelle?",
+          "concept": "Auf den Primärschlüssel in der Buchtabelle",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-relational",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf den Primärschlüssel in der Buchtabelle",
+              "Auf den Primärschlüssel einer anderen Ausleihe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0SQ9EZRVXPDY5FVE1",
+          "slug": "ms10-relational-integritaet",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum lehnt SQLite eine Ausleihe mit unbekannter Buch-ID bei aktiver Fremdschlüsselprüfung ab?",
+          "concept": "Die Buch-ID verweist auf keinen existierenden Datensatz.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-relational",
+          "sample_solution": "Der Fremdschlüssel ausleihe.buch_id verlangt einen passenden Primärschlüssel buch.buch_id. Erst wenn das Buch im Bestand steht, ist der Verweis gültig."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC0E1XY1W58G3CNZ2CD",
+      "atom_uri": "urn:zam:atom:01M91MJCC0E1XY1W58G3CNZ2CD",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-abfragen",
+      "title": "Abfragen über mehrere Tabellen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-abfragen",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC03FJJ7333REVGCGMS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0919695GQKCE67D37",
+          "slug": "ms10-abfragen-join",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche SQL-Klausel verbindet die Ausleihtabelle mit der Buchtabelle?",
+          "concept": "JOIN mit einer passenden ON-Bedingung",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-abfragen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "JOIN mit einer passenden ON-Bedingung",
+              "WHERE ohne Verknüpfung der Tabellen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0358DGY4VXVQGJYRY",
+          "slug": "ms10-abfragen-and-or",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann erfüllt eine Ausleihe die Abfrage „Sachbuch ODER offen“?",
+          "concept": "Wenn mindestens eine der beiden Bedingungen erfüllt ist",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-abfragen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn mindestens eine der beiden Bedingungen erfüllt ist",
+              "Wenn beide Bedingungen erfüllt sein müssen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0Y1WQTEP65Y558WHG",
+          "slug": "ms10-abfragen-zielabfrage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie findest du offene Sachbuch-Ausleihen, wenn der Status in AUSLEIHE und die Kategorie in BUCH steht?",
+          "concept": "Verbinde beide Tabellen über buch_id und filtere mit Sachbuch UND offen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-abfragen",
+          "sample_solution": "JOIN ordnet den Einträgen aus AUSLEIHE je ein Buch zu. WHERE prüft Kategorie = Sachbuch AND Status = offen. SELECT gibt zum Beispiel Titel und Status aus."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC0M4C57KCF6V5CZGF8",
+      "atom_uri": "urn:zam:atom:01M91MJCC0M4C57KCF6V5CZGF8",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-formular",
+      "title": "Formulare für flexible Abfragen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-formular",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC0E1XY1W58G3CNZ2CD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC03GYFEJQ4M8HNT77D",
+          "slug": "ms10-formular-parameter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist $kategorie in einer SQL-Abfrage der Bücherei?",
+          "concept": "Ein Platzhalter für die ausgewählte Kategorie",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-formular",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Platzhalter für die ausgewählte Kategorie",
+              "Der Name der Buchtabelle"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0FNKH3M59RGZZTJ3S",
+          "slug": "ms10-formular-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ändert sich beim Wechsel von „Roman“ zu „Sachbuch“ im Kategorienfeld?",
+          "concept": "Der an den Kategorienparameter gebundene Wert",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-formular",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der an den Kategorienparameter gebundene Wert",
+              "Der Primärschlüssel der Buchtabelle"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0W2FHE7GS3RFNJ32Q",
+          "slug": "ms10-formular-zwei-felder",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verknüpfst du ein Formular mit Kategorie und Status mit der Ausleihabfrage?",
+          "concept": "Ordne jedem Feld seinen Parameter zu und binde beim Absenden die aktuellen Werte.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-formular",
+          "sample_solution": "Die App liest Kategorie und Status, bindet sie an $kategorie und $status und zeigt die Treffer. Bei „Alle“ lässt diese Suchmaske die Bedingung für das betreffende Feld weg."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC0AQQS9BSYBC7SE9Q5",
+      "atom_uri": "urn:zam:atom:01M91MJCC0AQQS9BSYBC7SE9Q5",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-vergleich",
+      "title": "Datenbank oder Tabellenkalkulation?",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-vergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC0N3HB20S7K62PC33A"
+        },
+        {
+          "atom_id": "01M91MJCC0E1XY1W58G3CNZ2CD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0TW0DVRNKVFA6VBWQ",
+          "slug": "ms10-vergleich-diagramm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Werkzeug eignet sich für eine Liste von Stimmenzahlen mit Summe und Diagramm?",
+          "concept": "Eine Tabellenkalkulation",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-vergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Tabellenkalkulation",
+              "Ein Datenbanksystem mit mehreren verknüpften Tabellen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC066XRTJCNVPB3QV0H",
+          "slug": "ms10-vergleich-verweise",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Werkzeug erleichtert die Verwaltung vieler zusammengehöriger Bücher, Personen und Ausleihen?",
+          "concept": "Ein relationales Datenbankmanagementsystem",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-vergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein relationales Datenbankmanagementsystem",
+              "Ein einzelnes Diagramm in einer Tabellenkalkulation"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC06RRWRECGV50QD7HQ",
+          "slug": "ms10-vergleich-auswahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Werkzeug würdest du für laufende Sportgeräte-Ausleihen mit Klassenfilter wählen und warum?",
+          "concept": "Ein relationales DBMS für getrennte Bestände, gültige Verweise und wiederholte Abfragen.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-vergleich",
+          "sample_solution": "Geräte, Klassen und Ausgaben sind eigene Bestände. Schlüssel verbinden sie. Eine Abfrage findet offene Rückgaben einer gewünschten Klasse."
+        }
+      ]
+    },
+    {
+      "id": "01M91MJCC0S4A33ETPT6R07VPA",
+      "atom_uri": "urn:zam:atom:01M91MJCC0S4A33ETPT6R07VPA",
+      "namespace": "zam-academy-informatik-mittelschule-10",
+      "slug": "ms10-anwendung",
+      "title": "Eine Bücherei-Auskunft bauen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-anwendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M91MJCC0M4C57KCF6V5CZGF8"
+        },
+        {
+          "atom_id": "01M91MJCC0AQQS9BSYBC7SE9Q5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-mittelschule-10",
+          "topic_code": "stage-1-datenbanken",
+          "topic_title": "Datenverarbeitung und Programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Datenverarbeitung und Programmieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M91MJCC0DGQVEHGYVTZ2PM6T",
+          "slug": "ms10-anwendung-ablauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Reihenfolge arbeitet die Bücherei-Auskunft?",
+          "concept": "Formularwert lesen, Abfrage ausführen, Treffer ausgeben",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-anwendung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Formularwert lesen, Abfrage ausführen, Treffer ausgeben",
+              "Treffer ausgeben, Formularwert lesen, Abfrage ausführen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0NJN0K116ACWR6ZQ4",
+          "slug": "ms10-anwendung-ausgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zählt die Kurzansicht der Bücherei-Auskunft?",
+          "concept": "Die passenden Zeilen der Abfrage",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-anwendung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die passenden Zeilen der Abfrage",
+              "Die Tabellen der Datenbank"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M91MJCC0ZPXDVGW9ZWWVMBN5",
+          "slug": "ms10-anwendung-test",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie testest du, ob die Bücherei-Auskunft den Kategorienwert in der Abfrage verwendet?",
+          "concept": "Führe zwei passende Eingaben mit unterschiedlichen erwarteten Treffern aus.",
+          "source_link": "https://academy.zam-os.org/informatik-mittelschule-10/#lesson=ms10-anwendung",
+          "sample_solution": "Erwarte bei offenen Roman-Ausleihen „Stadt aus Papier“ und „Roboter in der Pause“. Bei offenen Sachbuch-Ausleihen erwarte „Spuren im Wald“. Stimmen beide Ergebnisse, hat die gewählte Kategorie diese Testläufe beeinflusst."
+        }
+      ]
+    }
+  ]
+}

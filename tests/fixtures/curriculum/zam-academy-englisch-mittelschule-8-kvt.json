@@ -1,0 +1,3360 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-mittelschule-8",
+	"version": "2026.11.1",
+	"title": "Englisch 8 Mittelschule (ZAM Academy)",
+	"description": "Grade 8 English for the Bavarian Mittelschule standard and M tracks, with 36 lessons and 72 recall cards.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/regelklasse",
+			"label": "LehrplanPLUS · Englisch R8",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/mittlere-reife-klasse",
+			"label": "LehrplanPLUS · Englisch M8",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/who-are-canadians.html",
+			"label": "Government of Canada · Who We Are",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.visitjamaica.com/discover-jamaica/people-heritage/language/",
+			"label": "Jamaica Tourist Board · Jamaican Patois",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nps.gov/dena/learn/nature/climate.htm",
+			"label": "National Park Service · Weather and Climate, Denali",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nps.gov/ever/planyourvisit/weather.htm",
+			"label": "National Park Service · Weather, Everglades",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nyc.gov/site/immigrants/language-needs/language-access-hub.page",
+			"label": "City of New York · Language Access Hub",
+			"checked": "2026-11-29"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8KPWFDGY70JW3FA5JSYNYM6",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGY70JW3FA5JSYNYM6",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-interview",
+			"title": "A summer job interview",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDGJ2P1D59DZB3W1DT4",
+					"slug": "e8-interview-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Worauf hörst du in einem Bewerbungsgespräch beim ersten Durchgang?",
+					"concept": "Auf den Anlass und die Hauptaussage.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Auf den Anlass und die Hauptaussage.",
+							"Auf jedes Wort in der richtigen Schreibweise."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDGCXRNV3RWPJA4G6D6",
+					"slug": "e8-interview-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Lea says: “I help new players and show them the rules in small steps.” What strength does this suggest?",
+					"concept": "Lea can explain rules clearly and help new players feel welcome.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview",
+					"sample_solution": "Lea can explain rules clearly and help new players feel welcome."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGM061BD40PKK4XMPR",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGM061BD40PKK4XMPR",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-plans-audio",
+			"title": "Two plans, one Saturday",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-plans-audio",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGY70JW3FA5JSYNYM6"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHWPNDCV645C1HWW35",
+					"slug": "e8-plans-audio-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie hältst du beim Hören die Pläne von zwei Personen auseinander?",
+					"concept": "Ich notiere Namen und Pläne in getrennten Spalten.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-plans-audio",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ich notiere Namen und Pläne in getrennten Spalten.",
+							"Ich schreibe alle Uhrzeiten ohne Namen untereinander."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH7JWF8V414CGXVDAC",
+					"slug": "e8-plans-audio-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Nia finishes at one. Ben swims until two. The café closes at four. Suggest a time and say why it works.",
+					"concept": "Let's meet at half past two. Both are free then and the café is open.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-plans-audio",
+					"sample_solution": "Let's meet at half past two. Both are free then and the café is open."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGTSEK9MTQGDNN2AMH",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGTSEK9MTQGDNN2AMH",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-job-ad",
+			"title": "Which weekend job fits?",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-ad",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH0ESDDYKA3SZB4ZF7",
+					"slug": "e8-job-ad-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet „no experience needed“ in einer Stellenanzeige?",
+					"concept": "Für diese Stelle wird keine Erfahrung vorausgesetzt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-ad",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Für diese Stelle wird keine Erfahrung vorausgesetzt.",
+							"Für diese Stelle gibt es keine weiteren Voraussetzungen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHKFEFP4PDKY9FFH1T",
+					"slug": "e8-job-ad-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Sam is free from eleven. A garden shift runs from nine to twelve; a theatre shift starts at noon. Which shift fits and why?",
+					"concept": "The theatre shift fits because it starts after Sam is free.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-ad",
+					"sample_solution": "The theatre shift fits because it starts after Sam is free."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG31PJZSXG6JF7WEJS",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG31PJZSXG6JF7WEJS",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-story",
+			"title": "The key at the campsite",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-story",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGTSEK9MTQGDNN2AMH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHNJ5FD4HZV9YFRK4Z",
+					"slug": "e8-story-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Wörter zeigen in einer Geschichte einen Sprung zurück?",
+					"concept": "An hour earlier",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-story",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An hour earlier",
+							"An hour later"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHDMZ5KQ91283WXHAR",
+					"slug": "e8-story-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Ava heard something hit a shelf by the towels. Her locker key is missing. A sign says “Found by the towels”. What probably happened?",
+					"concept": "She probably dropped the key by the towels and someone found it.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-story",
+					"sample_solution": "She probably dropped the key by the towels and someone found it."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG6VSX165060ZPYV0Z",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG6VSX165060ZPYV0Z",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-talk",
+			"title": "Could you say that again?",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-talk",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHW65M85R5NRYTYMXS",
+					"slug": "e8-talk-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie bittest du auf Englisch ausdrücklich um langsameres Sprechen?",
+					"concept": "Could you say that more slowly, please?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-talk",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Could you say that more slowly, please?",
+							"Could you take a seat, please?"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHYSEJFXEQYP4E1JTZ",
+					"slug": "e8-talk-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Du brauchst am Bahnhof ein Schließfach, kennst aber das Wort „locker“ nicht. Wie fragst du auf Englisch danach?",
+					"concept": "Is there a place where I can leave my bag safely?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-talk",
+					"sample_solution": "Is there a place where I can leave my bag safely?"
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG8EBACJ3M8TYP0Y0E",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG8EBACJ3M8TYP0Y0E",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-pitch",
+			"title": "My first shift",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-pitch",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG6VSX165060ZPYV0Z"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHTVV24036TA2KHW39",
+					"slug": "e8-pitch-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was hilft dir, einen kurzen Vortrag frei zu halten?",
+					"concept": "Wenige Stichwörter in einer sinnvollen Reihenfolge.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-pitch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wenige Stichwörter in einer sinnvollen Reihenfolge.",
+							"Ein vollständig ausformulierter Text ohne Gliederung."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH4KXS1M7BSETGFP7N",
+					"slug": "e8-pitch-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Du möchtest im Besucherzentrum arbeiten. Beim Schulfest hast du einer Familie den Weg gezeigt. Begründe deinen Berufswunsch auf Englisch.",
+					"concept": "I'd like to work in a visitor centre. I showed a family the way at our school fair and enjoyed helping them.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-pitch",
+					"sample_solution": "I'd like to work in a visitor centre. I showed a family the way at our school fair and enjoyed helping them."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGS7RVB461E7RYEZZD",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGS7RVB461E7RYEZZD",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-notes",
+			"title": "From notes to a message",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-notes",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHDPNZ9QMQ9QQJ5ZDF",
+					"slug": "e8-notes-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was tust du beim note-taking?",
+					"concept": "Ich entnehme einem vorliegenden Text wichtige Informationen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-notes",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ich entnehme einem vorliegenden Text wichtige Informationen.",
+							"Ich sammle eigene Ideen für einen geplanten Text."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHVD45SDH5QZTM39G1",
+					"slug": "e8-notes-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Mache aus „Sat · 10 · footbridge · gloves“ eine kurze englische Nachricht für deine Gruppe.",
+					"concept": "Meet at the footbridge at ten on Saturday. Please bring gloves.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-notes",
+					"sample_solution": "Meet at the footbridge at ten on Saturday. Please bring gloves."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG8T1XJSJZ9HQ3X7FF",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG8T1XJSJZ9HQ3X7FF",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-mediation",
+			"title": "Help at the hotel",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG6VSX165060ZPYV0Z"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHDNQC282K21TGVC62",
+					"slug": "e8-mediation-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Hotelinformation vermittelst du einem Gast, der hinterlegte Koffer abholen möchte?",
+					"concept": "Den notwendigen Gepäckanhänger.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-mediation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Den notwendigen Gepäckanhänger.",
+							"Den Preis für Postkarten in der Lobby."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHMKF90011MFDAM9C3",
+					"slug": "e8-mediation-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Der Gast sagt: „Frag, ob ich meinen Koffer um zwei abholen und dafür den blauen Anhänger zeigen muss.“ Frage auf Englisch.",
+					"concept": "Can I collect my bag at two? Do I need to show the blue tag?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-mediation",
+					"sample_solution": "Can I collect my bag at two? Do I need to show the blue tag?"
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGBAWDQYPGAC1J2BFJ",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGBAWDQYPGAC1J2BFJ",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-job-mediation",
+			"title": "A job summary for a friend",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGTSEK9MTQGDNN2AMH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH1NX1MJMNA7B1ACMF",
+					"slug": "e8-job-mediation-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet „You can swap a shift if another helper agrees“?",
+					"concept": "Du kannst tauschen, wenn eine andere Hilfskraft zustimmt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-mediation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Du kannst tauschen, wenn eine andere Hilfskraft zustimmt.",
+							"Du darfst ohne Absprache später erscheinen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH4JEB69F2SHH0QRY0",
+					"slug": "e8-job-mediation-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Fasse für einen Freund auf Deutsch zusammen: “Ask for a form by Thursday. To swap a shift, another helper must agree and you must tell Jo before Monday.”",
+					"concept": "Du musst bis Donnerstag um ein Formular bitten. Für einen Schichttausch brauchst du die Zustimmung einer anderen Hilfskraft und musst Jo vor Montag informieren.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-mediation",
+					"sample_solution": "Wenn du dich bewerben möchtest, frage bis Donnerstag nach einem Formular. Möchtest du eine Schicht tauschen, frage zuerst eine andere Hilfskraft, ob sie einverstanden ist, und gib Jo vor Montag Bescheid."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG290T7MQTM0BCXAZW",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG290T7MQTM0BCXAZW",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-complaint",
+			"title": "A room mix-up",
+			"domain": "englisch/communication",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-complaint",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG8T1XJSJZ9HQ3X7FF"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "communication",
+					"topic_title": "Kommunikation"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHGFF9EZE908C07SAS",
+					"slug": "e8-complaint-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie eröffnest du höflich eine Beschwerde über ein falsches Zimmer?",
+					"concept": "I booked a twin room. Could you check my booking, please?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-complaint",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I booked a twin room. Could you check my booking, please?",
+							"Give me another key immediately."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHXQMT60E6FJXSAWKZ",
+					"slug": "e8-complaint-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Dein Frühstück ist laut Buchung inklusive, steht aber auf der Rechnung. Beschreibe das Problem auf Englisch und bitte um Prüfung.",
+					"concept": "My booking says breakfast is included, but it's on the bill. Could you check that, please?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-complaint",
+					"sample_solution": "My booking says breakfast is included, but it's on the bill. Could you check that, please?"
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG8KCS1QEXE5SB53EH",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG8KCS1QEXE5SB53EH",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-job-words",
+			"title": "Apply for a job",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-words",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHBY0TDBGAFN1QJ8C7",
+					"slug": "e8-job-words-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Präposition passt: „I'd like to apply … the job“?",
+					"concept": "for",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-words",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"for",
+							"at"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH35F2JN5WG0NPGMK5",
+					"slug": "e8-job-words-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Bitte auf Englisch darum, das Formular auszufüllen und dann Platz zu nehmen.",
+					"concept": "Please fill in the form and take a seat.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-job-words",
+					"sample_solution": "Please fill in the form and take a seat."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGF0B0KS9QFWGQ6C0E",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGF0B0KS9QFWGQ6C0E",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-gerund",
+			"title": "Looking forward to Saturday",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-gerund",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG8KCS1QEXE5SB53EH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHH3WW7R336QDVNF1D",
+					"slug": "e8-gerund-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie ergänzt du „I look forward to … (meet) you“?",
+					"concept": "meeting",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-gerund",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"meeting",
+							"meet"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH9NV4G6GT6BVQ4W8J",
+					"slug": "e8-gerund-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Schreibe einen englischen Schlusssatz für eine Bewerbung, in dem du dich auf die Rückmeldung freust.",
+					"concept": "I look forward to hearing from you.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-gerund",
+					"sample_solution": "I look forward to hearing from you."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGSVHP9DV64XZQNFRG",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGSVHP9DV64XZQNFRG",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-modals",
+			"title": "Able or allowed?",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-modals",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH50X3TJ5B8BAW81JS",
+					"slug": "e8-modals-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Wendung drückt eine Erlaubnis aus?",
+					"concept": "to be allowed to",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-modals",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"to be allowed to",
+							"to be able to"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHFHBCP85EYDNEDA8F",
+					"slug": "e8-modals-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Übersetze „Nach dem Training werden wir die Bremsen prüfen können“ mit einer Ersatzform für can.",
+					"concept": "After the training, we'll be able to check the brakes.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-modals",
+					"sample_solution": "After the training, we'll be able to check the brakes."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGD8HXKXQV3Y4AVW23",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGD8HXKXQV3Y4AVW23",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-comparison",
+			"title": "As quick as the train?",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comparison",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH9A3QGBV9FN1YDEAE",
+					"slug": "e8-comparison-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie vergleichst du zwei gleich schnelle Verbindungen?",
+					"concept": "The bus is as quick as the train.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comparison",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The bus is as quick as the train.",
+							"The bus is as quick than the train."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH5XEJG3D4FBPJ4XXQ",
+					"slug": "e8-comparison-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Beschreibe erst eine vorsichtige Fahrerin und sage dann, wie sie fährt.",
+					"concept": "She is a careful driver. She drives carefully.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comparison",
+					"sample_solution": "She is a careful driver. She drives carefully."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGZSFBWJV4CTN3FF5P",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGZSFBWJV4CTN3FF5P",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-quantities",
+			"title": "A few bags, a little water",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-quantities",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH4YKZWDCSHFMVZJN1",
+					"slug": "e8-quantities-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Wendung passt zu einer kleinen Menge Wasser?",
+					"concept": "a little water",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-quantities",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"a little water",
+							"a few water"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH4MKVQWHVJXFBF2F2",
+					"slug": "e8-quantities-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Drücke auf Englisch aus: Wir haben ein paar Äpfel, aber kaum Zeit.",
+					"concept": "We have a few apples, but we have little time.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-quantities",
+					"sample_solution": "We have a few apples, but we have little time."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGJ34VD0SF517E6WEH",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGJ34VD0SF517E6WEH",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-reflexives",
+			"title": "I hurt myself",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-reflexives",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHG0TJ9WYBY17FWERR",
+					"slug": "e8-reflexives-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie fragst du zwei Personen „Habt ihr euch verletzt?“?",
+					"concept": "Did you hurt yourselves?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-reflexives",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Did you hurt yourselves?",
+							"Did you hurt yourself?"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHC4G0TSD7TDWPFH1Q",
+					"slug": "e8-reflexives-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Ergänze die Formen: „I cut …“ und „Noah burned …“. Beide haben sich selbst verletzt.",
+					"concept": "I cut myself. Noah burned himself.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-reflexives",
+					"sample_solution": "I cut myself. Noah burned himself."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGEGB2QT773FDYZMSM",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGEGB2QT773FDYZMSM",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-emphasis",
+			"title": "I built it myself",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-emphasis",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGJ34VD0SF517E6WEH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHTAMWZPZ1YBEFJMAH",
+					"slug": "e8-emphasis-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was betont „We wrote the script ourselves“?",
+					"concept": "Wir haben das Drehbuch persönlich geschrieben.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-emphasis",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wir haben das Drehbuch persönlich geschrieben.",
+							"Wir haben über uns selbst geschrieben."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHPXH2N6PPS2P21SDT",
+					"slug": "e8-emphasis-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie unterscheidest du die Funktion von herself in „Maya hurt herself“ und „Maya fixed it herself“?",
+					"concept": "Im ersten Satz ist herself das Objekt und verweist auf Maya. Im zweiten ist it das Objekt und herself betont, dass Maya es persönlich getan hat.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-emphasis",
+					"sample_solution": "Im ersten Satz ist herself das Objekt und verweist auf Maya. Im zweiten ist it das Objekt und herself betont, dass Maya es persönlich getan hat."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGPP2NKE6W7YJWS12T",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGPP2NKE6W7YJWS12T",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-relative",
+			"title": "The person who helps visitors",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-relative",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHEC0XS7KW9YPJ4N6F",
+					"slug": "e8-relative-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welches Wort ergänzt „The guide … speaks Spanish“?",
+					"concept": "who",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-relative",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"who",
+							"which"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHG3FFBYZDQHJVM61T",
+					"slug": "e8-relative-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Verbinde „Take the bus“ und „It stops at the lake“ zu einem Satz mit that.",
+					"concept": "Take the bus that stops at the lake.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-relative",
+					"sample_solution": "Take the bus that stops at the lake."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGF3MHXVERBAJM7Q3N",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGF3MHXVERBAJM7Q3N",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-future",
+			"title": "The train leaves at eight",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-future",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHMRZ93DG24TG576FK",
+					"slug": "e8-future-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Form eignet sich für eine feste Abfahrtszeit?",
+					"concept": "The train leaves at eight.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-future",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The train leaves at eight.",
+							"The train leave at eight."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHGYZCAXB529V8BTZF",
+					"slug": "e8-future-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Der Bus fährt laut Fahrplan um sieben. Du hast vor, vorher Wasser zu kaufen. Formuliere beides auf Englisch.",
+					"concept": "The bus leaves at seven. I'm going to buy water first.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-future",
+					"sample_solution": "The bus leaves at seven. I'm going to buy water first."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGPX328RP66VZMNTTG",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGPX328RP66VZMNTTG",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-duration",
+			"title": "For two years, since October",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-duration",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGS7RVB461E7RYEZZD"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH2D6JSV544SMKF7YE",
+					"slug": "e8-duration-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Form steht beim Beginn im Oktober?",
+					"concept": "since October",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-duration",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"since October",
+							"for October"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHM077Z2QTH641WP5G",
+					"slug": "e8-duration-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Schreibe auf Englisch: „Ich helfe seit Oktober im Club und bin seit zwei Jahren im Team.“",
+					"concept": "I've helped at the club since October, and I've been on the team for two years.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-duration",
+					"sample_solution": "I've helped at the club since October, and I've been on the team for two years."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG3S8H3TRX4RYV27Q1",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG3S8H3TRX4RYV27Q1",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-word-order",
+			"title": "Carefully at the station",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-order",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGD8HXKXQV3Y4AVW23"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHS6HW6E940B25ANF7",
+					"slug": "e8-word-order-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Reihenfolge ist für die drei Angaben am Ende typisch?",
+					"concept": "Wie, wo, wann",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-order",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wie, wo, wann",
+							"Wann, wie, wo"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH78RNCQEH3E8RQ61R",
+					"slug": "e8-word-order-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Bilde eine Frage dazu, wo Mia die Taschen kontrolliert hat.",
+					"concept": "Where did Mia check the bags?",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-order",
+					"sample_solution": "Where did Mia check the bags?"
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGNVVZ4E0KXN1JXBRQ",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGNVVZ4E0KXN1JXBRQ",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-passive",
+			"title": "Was born, is made",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-passive",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH29ESAJ5HVY2ZFJWC",
+					"slug": "e8-passive-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was sagt „Lena was born in June“?",
+					"concept": "Lena wurde im Juni geboren.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-passive",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Lena wurde im Juni geboren.",
+							"Lena wird im Juni etwas herstellen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHQ7G2DV000QGXFJGY",
+					"slug": "e8-passive-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Erkläre auf Deutsch „These bags are made from old sails. The first bag was made in 2020.“",
+					"concept": "Die Taschen werden aus alten Segeln hergestellt. Die erste Tasche wurde 2020 hergestellt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-passive",
+					"sample_solution": "Die Taschen werden aus alten Segeln hergestellt. Die erste Tasche wurde 2020 hergestellt."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGKC1SH4CTN5AGXH80",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGKC1SH4CTN5AGXH80",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-sound",
+			"title": "Say it in phrases",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-sound",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHS0GYXQM1MTSZC37Q",
+					"slug": "e8-sound-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welches Wort beginnt mit dem Laut /tʃ/?",
+					"concept": "chip",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-sound",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"chip",
+							"ship"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHR0AN9Q9GM5JQV920",
+					"slug": "e8-sound-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welches Wort betonst du in „Meet me by the gate, not by the café“, wenn du den richtigen Treffpunkt deutlich machen willst?",
+					"concept": "Gate bekommt den Hauptakzent der Bitte und café den Kontrastakzent der Korrektur.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-sound",
+					"sample_solution": "Gate bekommt den Hauptakzent der Bitte und café den Kontrastakzent der Korrektur."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGG9KNV0EC161KXWKJ",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGG9KNV0EC161KXWKJ",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-purpose",
+			"title": "Instead of guessing",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-purpose",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGF0B0KS9QFWGQ6C0E"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "language",
+					"topic_title": "Sprachwerkstatt"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHY4D36TNX98W90TK8",
+					"slug": "e8-purpose-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Form ergänzt „Instead of … (guess), ask a helper“?",
+					"concept": "guessing",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-purpose",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"guessing",
+							"guess"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHPBCFG906VSEQ5HY3",
+					"slug": "e8-purpose-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Schreibe auf Englisch: „Statt eine Karte zu drucken, hängen wir ein Schild auf, damit Besucher uns finden.“",
+					"concept": "Instead of printing a map, we'll put up a sign so that visitors can find us.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-purpose",
+					"sample_solution": "Instead of printing a map, we'll put up a sign so that visitors can find us."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG8DHWBGS3B6JQGTMC",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG8DHWBGS3B6JQGTMC",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-north-america",
+			"title": "Canada, the USA and Jamaica",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-north-america",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "culture",
+					"topic_title": "Landeskunde"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHX28EPRS4TC677MYJ",
+					"slug": "e8-north-america-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welcher Staat liegt südlich von Kuba?",
+					"concept": "Jamaika",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-north-america",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Jamaika",
+							"Kanada"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHJ7S4NWP24Y9YM693",
+					"slug": "e8-north-america-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Erkläre den Unterschied zwischen Englisch und Jamaikanisch (Patois) auf Jamaika in einem Satz.",
+					"concept": "Englisch ist Amtssprache; Jamaikanisch ist daneben im Alltag weit verbreitet.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-north-america",
+					"sample_solution": "Englisch ist Amtssprache; Jamaikanisch ist daneben im Alltag weit verbreitet."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGEVKRRCG08NEZY9TW",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGEVKRRCG08NEZY9TW",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-regions",
+			"title": "From Denali to the Everglades",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-regions",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG8DHWBGS3B6JQGTMC"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "culture",
+					"topic_title": "Landeskunde"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHGZ3QC8CJAH4PB6J8",
+					"slug": "e8-regions-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Beschreibung passt zum Sommer in den Everglades?",
+					"concept": "Warm, humid and rainy",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-regions",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Warm, humid and rainy",
+							"Cold and dry all summer"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH3F52GRXRGKMQ1QDZ",
+					"slug": "e8-regions-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ist die gleiche Wettervorbereitung für Denali und die Everglades nicht sinnvoll?",
+					"concept": "Denali kann auch im Sommer kühl sein, daher helfen Schichten. Die Everglades sind im Sommer warm, feucht und regnerisch, daher hilft Regenschutz.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-regions",
+					"sample_solution": "Denali kann auch im Sommer kühl sein, daher helfen Schichten. Die Everglades sind im Sommer warm, feucht und regnerisch, daher hilft Regenschutz."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG5YQYGHRYRVXHNM15",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG5YQYGHRYRVXHNM15",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-city",
+			"title": "Many languages, one city",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-city",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG8DHWBGS3B6JQGTMC"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "culture",
+					"topic_title": "Landeskunde"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHR5T74KQQKGE68ZD2",
+					"slug": "e8-city-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Aussage bleibt bei einer konkreten Beobachtung?",
+					"concept": "At this event the signs are in two languages.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-city",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"At this event the signs are in two languages.",
+							"Everyone in this city speaks the same two languages."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH099V9DGVW0FZ6HS7",
+					"slug": "e8-city-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Lehne auf einem Fest höflich ab, beim Laternenbasteln mitzumachen, und sage, dass du erst zuschauen willst.",
+					"concept": "Thanks for asking, but I'd like to watch first.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-city",
+					"sample_solution": "Thanks for asking, but I'd like to watch first."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGDQ5521176HYZ6BFA",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGDQ5521176HYZ6BFA",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-camp-travel",
+			"title": "Getting to camp",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-camp-travel",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGF3MHXVERBAJM7Q3N"
+				},
+				{
+					"atom_id": "01M8KPWFDG6VSX165060ZPYV0Z"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "culture",
+					"topic_title": "Landeskunde"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH1S0PN67ZENDPX6F9",
+					"slug": "e8-camp-travel-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie äußerst du beim Einchecken einen höflichen Wunsch?",
+					"concept": "We'd like to check in, please.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-camp-travel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"We'd like to check in, please.",
+							"Give us the key now."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH7CC6HNZ8GM5D6Q2G",
+					"slug": "e8-camp-travel-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Ein Shuttle fährt um 11:20 los und braucht 25 Minuten. Die Rezeption öffnet um zwölf. Was bedeutet das für die Ankunft?",
+					"concept": "It arrives at 11:45, so passengers have to wait until noon.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-camp-travel",
+					"sample_solution": "It arrives at 11:45, so passengers have to wait until noon."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG8RDNG0P7GQGGWVQK",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG8RDNG0P7GQGGWVQK",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-cv",
+			"title": "A CV and a cover email",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-cv",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGTSEK9MTQGDNN2AMH"
+				},
+				{
+					"atom_id": "01M8KPWFDGF0B0KS9QFWGQ6C0E"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHFSHPV12Y7RTEFG2C",
+					"slug": "e8-cv-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Unter welcher Rubrik steht im CV „helped younger players learn rules“?",
+					"concept": "Experience",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-cv",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Experience",
+							"Education"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH7J3DYYYASS8N6HRB",
+					"slug": "e8-cv-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Schreibe einen formellen englischen Satz für eine Bewerbung als Camp-Hilfe. Begründe deine Eignung mit einem konkreten Erlebnis im Sportclub.",
+					"concept": "At my sports club, I teach rules to younger players, so I can help your games team.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-cv",
+					"sample_solution": "At my sports club, I teach rules to younger players, so I can help your games team."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG10AXD0CZAE93RB4E",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG10AXD0CZAE93RB4E",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-comic",
+			"title": "One more panel",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comic",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG31PJZSXG6JF7WEJS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHTYA1JDWHC837FHJX",
+					"slug": "e8-comic-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was kann eine Sprechblase zusätzlich zum Bild zeigen?",
+					"concept": "Was eine Figur sagt oder denkt.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comic",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Was eine Figur sagt oder denkt.",
+							"Welche Seitenzahl der Comic hat."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH7ZR67ZMQB9YWGZ9C",
+					"slug": "e8-comic-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Mel hat zwei Tickets, Jo wartet ohne Handyempfang an der anderen Haltestelle. Wie kannst du sinnvoll anknüpfen?",
+					"concept": "Mel asks whether the bus stops by Jo's stop and gets on with both tickets.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-comic",
+					"sample_solution": "Mel asks whether the bus stops by Jo's stop and gets on with both tickets."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG6KVX13ATV7Z9WQVR",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG6KVX13ATV7Z9WQVR",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-media-club",
+			"title": "The headline and the clip",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-media-club",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDG31PJZSXG6JF7WEJS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "media",
+					"topic_title": "Texte und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH4FC0H5H7F6FZZ8PP",
+					"slug": "e8-media-club-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was sagt dir eine Bildunterschrift mit „Rehearsal“ unter einem Serienfoto?",
+					"concept": "Das Bild zeigt eine Probe.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-media-club",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das Bild zeigt eine Probe.",
+							"Das Bild zeigt sicher das Ende der Serie."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH1TMK4XX928FBBP1J",
+					"slug": "e8-media-club-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Ein Fanclip nutzt Probenfotos und verspricht das Serienende. Welche zwei Hinweise helfen beim Einordnen?",
+					"concept": "Der Clip kommt von einem Fan. Die Bildunterschrift sagt, dass die Fotos eine Probe zeigen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-media-club",
+					"sample_solution": "Der Clip kommt von einem Fan. Die Bildunterschrift sagt, dass die Fotos eine Probe zeigen."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGWWT8DR35B307JGH2",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGWWT8DR35B307JGH2",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-dictionary",
+			"title": "Fine sand, fine weather",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-dictionary",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGZSFBWJV4CTN3FF5P"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "methods",
+					"topic_title": "Lernmethoden"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHRR1APBGN2K6TQ955",
+					"slug": "e8-dictionary-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet book in „Can we book a room?“?",
+					"concept": "reservieren",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-dictionary",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"reservieren",
+							"Buch"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHRXDX840VBCWFWFPC",
+					"slug": "e8-dictionary-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie findest du die passende Bedeutung von fine in „fine sand“?",
+					"concept": "Ich vergleiche sand mit den Beispielen im Wörterbuch. Hier beschreibt fine kleine Körner.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-dictionary",
+					"sample_solution": "Ich vergleiche sand mit den Beispielen im Wörterbuch. Hier beschreibt fine kleine Körner."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGD8B2133CTGF9CJE7",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGD8B2133CTGF9CJE7",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-spelling",
+			"title": "Check before you send",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-spelling",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGWWT8DR35B307JGH2"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "methods",
+					"topic_title": "Lernmethoden"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHB5ND5JN6NHWBXFBH",
+					"slug": "e8-spelling-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Schreibung stimmt bei „I am … on Saturday“?",
+					"concept": "available",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-spelling",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"available",
+							"avaliable"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHABR9HK84NRR8GFZN",
+					"slug": "e8-spelling-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Korrigiere „Please send the form to my adress. I have experiense with children.“",
+					"concept": "Please send the form to my address. I have experience with children.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-spelling",
+					"sample_solution": "Please send the form to my address. I have experience with children."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGT9WSD2H8R3125PXK",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGT9WSD2H8R3125PXK",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-word-families",
+			"title": "From help to helpful",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-families",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGWWT8DR35B307JGH2"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "methods",
+					"topic_title": "Lernmethoden"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHYMVVDFV6BAGSRARM",
+					"slug": "e8-word-families-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welches Wort hat denselben Stamm wie help?",
+					"concept": "helpful",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-families",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"helpful",
+							"training"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDH9V62ADJ331QPKC3V",
+					"slug": "e8-word-families-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Erkläre den Bedeutungsunterschied von helpful und helpless anhand der Endungen.",
+					"concept": "Helpful heißt hilfreich. Helpless heißt hilflos. Die Endung -ful steht hier für vorhandene Hilfe und -less für fehlende Hilfe.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-word-families",
+					"sample_solution": "Helpful heißt hilfreich. Helpless heißt hilflos. Die Endung -ful steht hier für vorhandene Hilfe und -less für fehlende Hilfe."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDG1VMD5B2M813PC5XH",
+			"atom_uri": "urn:zam:atom:01M8KPWFDG1VMD5B2M813PC5XH",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-learning-log",
+			"title": "A listening and reading log",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-learning-log",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGS7RVB461E7RYEZZD"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "methods",
+					"topic_title": "Lernmethoden"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "R",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDH1WCP4VDSKKWHRYGS",
+					"slug": "e8-learning-log-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Strategie hilft am besten, eine neue Abfahrtszeit zu finden?",
+					"concept": "Beim zweiten Durchgang gezielt nach der Zeit suchen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-learning-log",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beim zweiten Durchgang gezielt nach der Zeit suchen.",
+							"Gleich jedes Wort übersetzen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHBSQTXVTKQ21ZSTAD",
+					"slug": "e8-learning-log-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Eine Meldung nennt zuerst einen alten und dann einen neuen Treffpunkt. Wie notierst und prüfst du die Änderung?",
+					"concept": "Ich mache zwei Spalten für alt und neu. Dann prüfe ich, welche Ortsangabe verneint oder ausdrücklich ersetzt wird.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-learning-log",
+					"sample_solution": "Ich mache zwei Spalten für alt und neu. Dann prüfe ich, welche Ortsangabe verneint oder ausdrücklich ersetzt wird."
+				}
+			]
+		},
+		{
+			"id": "01M8KPWFDGT71PZ24CC2KNBSMX",
+			"atom_uri": "urn:zam:atom:01M8KPWFDGT71PZ24CC2KNBSMX",
+			"namespace": "zam-academy-englisch-mittelschule-8",
+			"slug": "e8-interview-clues",
+			"title": "What did the interviewer imply?",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 13,
+			"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview-clues",
+			"prerequisites": [
+				{
+					"atom_id": "01M8KPWFDGY70JW3FA5JSYNYM6"
+				},
+				{
+					"atom_id": "01M8KPWFDG1VMD5B2M813PC5XH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-mittelschule-8",
+					"topic_code": "methods",
+					"topic_title": "Lernmethoden"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 8,
+					"subject": "englisch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8KPWFDHYE4D1BBAZ7HAAVPC",
+					"slug": "e8-interview-clues-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was hilft beim inferierenden Hören?",
+					"concept": "Mehrere belegte Hinweise verknüpfen.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview-clues",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mehrere belegte Hinweise verknüpfen.",
+							"Eine Vermutung als wörtliche Aussage behandeln."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8KPWFDHE7NF78NQ165EQY75",
+					"slug": "e8-interview-clues-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Alex hilft neuen Kindern, Räume zu finden, und schlägt Richtungsschilder vor. Was lässt sich daraus schließen?",
+					"concept": "Alex könnte gut darin sein, Besuchern den Weg zu zeigen. Ob Alex den Job bekommt, wissen wir noch nicht.",
+					"source_link": "https://academy.zam-os.org/englisch-mittelschule-8/#lesson=e8-interview-clues",
+					"sample_solution": "Alex könnte gut darin sein, Besuchern den Weg zu zeigen. Ob Alex den Job bekommt, wissen wir noch nicht."
+				}
+			]
+		}
+	]
+}

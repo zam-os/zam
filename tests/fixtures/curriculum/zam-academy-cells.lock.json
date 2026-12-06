@@ -6,6 +6,12 @@
     "file": "zam-academy-algorithmen-kvt.json"
   },
   {
+    "id": "zam-academy:biologie-gymnasium-10",
+    "version": "2026.12.1",
+    "sha256": "9eda17c65251db7be97ccdc8149262907737e4b535dd716299bfeffc5a5d1e61",
+    "file": "zam-academy-biologie-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:biologie-gymnasium-11",
     "version": "2026.11.3",
     "sha256": "24f547e7a90de3b0951681a578172c067e6c59cefe41e6739876bf8138a0a28b",
@@ -22,6 +28,18 @@
     "version": "2026.11.2",
     "sha256": "c86e17427a3aed0215f637b888302386c6335b0eb17760473d663c4b42b6960e",
     "file": "zam-academy-biologie-gymnasium-6-kvt.json"
+  },
+  {
+    "id": "zam-academy:biologie-gymnasium-8",
+    "version": "2026.11.2",
+    "sha256": "246c4316b4311cbc3725cc5a40a33327b9282d006e35868c130417916987a4e5",
+    "file": "zam-academy-biologie-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:biologie-gymnasium-9",
+    "version": "2026.12.2",
+    "sha256": "b868ce808df4c4194ba0e615c27e0e52dbb2dd94c6e891b6841b56a76b398ec4",
+    "file": "zam-academy-biologie-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:biologie-realschule-10",
@@ -72,10 +90,22 @@
     "file": "zam-academy-bwr-realschule-9-kvt.json"
   },
   {
+    "id": "zam-academy:chemie-gymnasium-10",
+    "version": "2026.12.2",
+    "sha256": "82b59c2e3dcc26fca31f7278f2f26c3b49ea7178d824b606c44619cb7c7b1403",
+    "file": "zam-academy-chemie-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:chemie-gymnasium-8",
     "version": "2026.11.1",
     "sha256": "5f9b754dd40e3d3783744b14fdedb9af2977ab671bdd9a68e4f132fcc55ce9df",
     "file": "zam-academy-chemie-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:chemie-gymnasium-9",
+    "version": "2026.12.1",
+    "sha256": "4cda3e6a4db2e1a53cbceb928c2163c7392ed24d92754f176dc936df0df771a5",
+    "file": "zam-academy-chemie-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:chemie-realschule-10",
@@ -108,6 +138,12 @@
     "file": "zam-academy-deutsch-grundschule-4-kvt.json"
   },
   {
+    "id": "zam-academy:deutsch-gymnasium-10",
+    "version": "2026.12.1",
+    "sha256": "0cd8141d3dcb184b7493dfb6d893840ce3e0673bdfc2e571434cb62904ed81f3",
+    "file": "zam-academy-deutsch-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:deutsch-gymnasium-5",
     "version": "2026.11.2",
     "sha256": "2fc331650e7bfcdffd9204ec8f47aaeaa68e201b355ae035cc10e851ca454e75",
@@ -132,6 +168,18 @@
     "file": "zam-academy-deutsch-gymnasium-8-kvt.json"
   },
   {
+    "id": "zam-academy:deutsch-gymnasium-9",
+    "version": "2026.11.2",
+    "sha256": "7b2ae08f2e7abe877387bce5a7a740b12b4baebaab5fab6966059ecbe7726a78",
+    "file": "zam-academy-deutsch-gymnasium-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:deutsch-mittelschule-10",
+    "version": "2026.12.1",
+    "sha256": "6350763410b326266525c69f1f7750ba2fc8336e57f8b56158b21b88a5921b04",
+    "file": "zam-academy-deutsch-mittelschule-10-kvt.json"
+  },
+  {
     "id": "zam-academy:deutsch-mittelschule-5",
     "version": "2026.11.2",
     "sha256": "2534079de82b168cfa8095e192cc538407cb2f689de676b25508153151d2782c",
@@ -154,6 +202,12 @@
     "version": "2026.11.1",
     "sha256": "3995f5f60d30ff93f369b0c5c38d95426dbcba64fcb055d343a87e503e6d0049",
     "file": "zam-academy-deutsch-mittelschule-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:deutsch-mittelschule-9",
+    "version": "2026.12.1",
+    "sha256": "6df3c939038fe91d2bbd52aa3ccf42a02f4522907bd9e0ecad5b53f9bf5c8f4e",
+    "file": "zam-academy-deutsch-mittelschule-9-kvt.json"
   },
   {
     "id": "zam-academy:deutsch-realschule-10",
@@ -210,6 +264,18 @@
     "file": "zam-academy-englisch-2fs-gymnasium-8-kvt.json"
   },
   {
+    "id": "zam-academy:englisch-2fs-gymnasium-9",
+    "version": "2026.12.1",
+    "sha256": "3d6439071e29955b2918c3bd06aa38e9b5ab79febca7855d5a0fdda67ef582fc",
+    "file": "zam-academy-englisch-2fs-gymnasium-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:englisch-gymnasium-10",
+    "version": "2026.12.1",
+    "sha256": "3401051c120f2094d3dc5ea231b6abb4615b57f95cbeb1a5976c2bf38195b486",
+    "file": "zam-academy-englisch-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:englisch-gymnasium-5",
     "version": "2026.11.2",
     "sha256": "cdca008f6ae1ba501da077c3f9cd302a586805a080f9a1a25ec88187f3af5940",
@@ -228,6 +294,24 @@
     "file": "zam-academy-englisch-gymnasium-7-kvt.json"
   },
   {
+    "id": "zam-academy:englisch-gymnasium-8",
+    "version": "2026.11.1",
+    "sha256": "5d58d7e0aeb61046941e7e0043f1cbb02bf5719f0a9b89022896652cffc6dc50",
+    "file": "zam-academy-englisch-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:englisch-gymnasium-9",
+    "version": "2026.11.1",
+    "sha256": "3546ee5eeaa2e69c9bb4c3fc2d2fdd6ea8dccc9620b9211de8ce36bd974d1828",
+    "file": "zam-academy-englisch-gymnasium-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:englisch-mittelschule-10",
+    "version": "2026.12.1",
+    "sha256": "ae375d40f35b1b2a87ec93e98c9c2c0ad29a0b1ce09811496d794727720b4e81",
+    "file": "zam-academy-englisch-mittelschule-10-kvt.json"
+  },
+  {
     "id": "zam-academy:englisch-mittelschule-5",
     "version": "2026.11.1",
     "sha256": "a77f48c3ebb60412ab10ab1871f553f79e881d674d54a4c42f2b7824828ee9d5",
@@ -244,6 +328,18 @@
     "version": "2026.11.1",
     "sha256": "6810ffe68b6f055006752d2966990855161fb30bf3ca65e7a42a898cf3a9cc18",
     "file": "zam-academy-englisch-mittelschule-7-kvt.json"
+  },
+  {
+    "id": "zam-academy:englisch-mittelschule-8",
+    "version": "2026.11.1",
+    "sha256": "8522310e59902b15123d4ed2ff49fe7935ee8d183d05b85c591c75000990a776",
+    "file": "zam-academy-englisch-mittelschule-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:englisch-mittelschule-9",
+    "version": "2026.12.1",
+    "sha256": "c97b4141efb6902a2e1562b8b2e5223dc668d6b836307832d8aef39220c57ffe",
+    "file": "zam-academy-englisch-mittelschule-9-kvt.json"
   },
   {
     "id": "zam-academy:englisch-realschule-10",
@@ -300,6 +396,18 @@
     "file": "zam-academy-franzoesisch-2fs-gymnasium-8-kvt.json"
   },
   {
+    "id": "zam-academy:franzoesisch-2fs-gymnasium-9",
+    "version": "2026.12.1",
+    "sha256": "76ab7847ffa8c5c2e5d0a3ae053f032a42be5737ea8a9bd58b98d19bd3488647",
+    "file": "zam-academy-franzoesisch-2fs-gymnasium-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:franzoesisch-gymnasium-10",
+    "version": "2026.12.1",
+    "sha256": "593d594fb85ff0d6689865ae62574e3e56d894fa6c49b8c2e9e085cb1881f5eb",
+    "file": "zam-academy-franzoesisch-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:franzoesisch-gymnasium-5",
     "version": "2026.11.1",
     "sha256": "39c0ebf70247c1a05765865917a612fad38508cbdb63295d0ad76629b0738467",
@@ -322,6 +430,12 @@
     "version": "2026.11.1",
     "sha256": "9875c960e9ab19598632a77cafcf29bef77420f63e6288fcb0cece494c3a5a84",
     "file": "zam-academy-franzoesisch-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:franzoesisch-gymnasium-9",
+    "version": "2026.12.2",
+    "sha256": "50bce83af9b98c5a4d910deae4fbddfaa3977e253c17267752e1f25ae4265373",
+    "file": "zam-academy-franzoesisch-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:franzoesisch-realschule-10",
@@ -366,6 +480,12 @@
     "file": "zam-academy-geographie-gymnasium-7-kvt.json"
   },
   {
+    "id": "zam-academy:geographie-mittelschule-10",
+    "version": "2026.12.0",
+    "sha256": "4b99a885562ba02f2c014c74e5fb6c10eb5c01bdb7c292e3167f6788d5e932da",
+    "file": "zam-academy-geographie-mittelschule-10-kvt.json"
+  },
+  {
     "id": "zam-academy:geographie-realschule-5",
     "version": "2026.11.2",
     "sha256": "d08ee4745358f435e299d4edff7886cfd1847dfcfc29190269bbab3ff911c096",
@@ -396,6 +516,12 @@
     "file": "zam-academy-geographie-realschule-9-kvt.json"
   },
   {
+    "id": "zam-academy:geschichte-gymnasium-10",
+    "version": "2026.12.2",
+    "sha256": "5485c6e6bc89e28c05ae2f0636fd593be7a6644e461dc78e92f66202e3a33fc1",
+    "file": "zam-academy-geschichte-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:geschichte-gymnasium-6",
     "version": "2026.11.1",
     "sha256": "8245157a535c4dabe77830f653baef547574c0ecf3d114c2b97ed461a9c4bbaa",
@@ -412,6 +538,12 @@
     "version": "2026.11.2",
     "sha256": "ef55afd7dd3c21222dbb8dfc537ceac7076f34ae73c90e9f7bcb52d030c00816",
     "file": "zam-academy-geschichte-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:geschichte-gymnasium-9",
+    "version": "2026.12.2",
+    "sha256": "084ad5b22b307a40ef4835a3e7533ccd607c62aa80bfc8e33ea31e83364b1829",
+    "file": "zam-academy-geschichte-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:geschichte-realschule-10",
@@ -456,16 +588,46 @@
     "file": "zam-academy-gpg-mittelschule-8-kvt.json"
   },
   {
+    "id": "zam-academy:gpg-mittelschule-9",
+    "version": "2026.12.1",
+    "sha256": "bb8380cedccb2658222bdee0ca1fb1dbdba33f6fd784e38eaa25379dd2e524b1",
+    "file": "zam-academy-gpg-mittelschule-9-kvt.json"
+  },
+  {
     "id": "zam-academy:hsu-grundschule-4",
     "version": "2026.11.5",
     "sha256": "727d74773b04db32750ccd0c744e889deba9a5d62480cf206b465a02019398bb",
     "file": "zam-academy-hsu-grundschule-4-kvt.json"
   },
   {
+    "id": "zam-academy:informatik-gymnasium-10",
+    "version": "2026.12.1",
+    "sha256": "31ea49c382091b9575c7faf8332bb1ad99b52f0011deb4f5517363ebaa084aea",
+    "file": "zam-academy-informatik-gymnasium-10-kvt.json"
+  },
+  {
+    "id": "zam-academy:informatik-gymnasium-11",
+    "version": "2026.12.3",
+    "sha256": "f556489d3810a3eb60bc843f3c86047a035f832c7ea08d4e7460f568792ef9e5",
+    "file": "zam-academy-informatik-gymnasium-11-kvt.json"
+  },
+  {
     "id": "zam-academy:informatik-gymnasium-6",
     "version": "2026.11.2",
     "sha256": "53b6903152f8a1fc0bb9d91096f19d3506f1501066935bb399ec23d5d78869a9",
     "file": "zam-academy-informatik-gymnasium-6-kvt.json"
+  },
+  {
+    "id": "zam-academy:informatik-gymnasium-9",
+    "version": "2026.12.1",
+    "sha256": "86d0de1813d062fa9442cd3c0e11fd2250d00f57f7bac717167765f4923c2149",
+    "file": "zam-academy-informatik-gymnasium-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:informatik-mittelschule-10",
+    "version": "2026.12.1",
+    "sha256": "60d687cd43b376d1d09440bd7127cb7669976193a3a3caa68a40c4959c1361f9",
+    "file": "zam-academy-informatik-mittelschule-10-kvt.json"
   },
   {
     "id": "zam-academy:informatik-mittelschule-6",
@@ -480,6 +642,18 @@
     "file": "zam-academy-informatik-mittelschule-7-kvt.json"
   },
   {
+    "id": "zam-academy:informatik-mittelschule-8",
+    "version": "2026.12.1",
+    "sha256": "b639d00a68c36ec3be81b2e7b7b3794c1fd4a61380a872738e18d3d28709f518",
+    "file": "zam-academy-informatik-mittelschule-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:informatik-mittelschule-9",
+    "version": "2026.12.1",
+    "sha256": "aab31e2f4734f7b3aa934cb58dc6180efc912fee7984a06b3a4b8cb9dc7cced7",
+    "file": "zam-academy-informatik-mittelschule-9-kvt.json"
+  },
+  {
     "id": "zam-academy:informatik-realschule-10",
     "version": "2026.10.1",
     "sha256": "f7b93c334660c109c77fa72d5578a6ee53ba4545d301fe4654ae92e6bdf49c24",
@@ -490,6 +664,12 @@
     "version": "2026.10.3",
     "sha256": "6f7a95cae80bb719014a441277b4dc443777526a4ff56f461ce76b6d4b67fa99",
     "file": "zam-academy-informatik-realschule-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:latein-gymnasium-10",
+    "version": "2026.12.2",
+    "sha256": "30bbb59ed23f97988c1163fffdb42d161094533864dd5f7abd6121967a4a53e2",
+    "file": "zam-academy-latein-gymnasium-10-kvt.json"
   },
   {
     "id": "zam-academy:latein-gymnasium-5",
@@ -534,10 +714,22 @@
     "file": "zam-academy-latein-gymnasium-8-l2-kvt.json"
   },
   {
+    "id": "zam-academy:latein-gymnasium-9-l1",
+    "version": "2026.12.2",
+    "sha256": "dff5d50cd090a52a6474dee13c58a6cc5c14f7ddfeb7339dce076e50555edf21",
+    "file": "zam-academy-latein-gymnasium-9-l1-kvt.json"
+  },
+  {
     "id": "zam-academy:mathematik-grundschule-4",
     "version": "2026.11.16",
     "sha256": "edab06ec0a09c9430803464b6c5d4d64e00e3779705c67a3707867d5806b90d5",
     "file": "zam-academy-mathematik-grundschule-4-kvt.json"
+  },
+  {
+    "id": "zam-academy:mathematik-gymnasium-10",
+    "version": "2026.12.2",
+    "sha256": "3aa088ac40acd43697c474290148fad1da4957b774624c8dad97a6ad464a1d0f",
+    "file": "zam-academy-mathematik-gymnasium-10-kvt.json"
   },
   {
     "id": "zam-academy:mathematik-gymnasium-11",
@@ -580,6 +772,12 @@
     "version": "2026.11.2",
     "sha256": "cfaf4b4352195892f529583a5a5c3f7a5412101fecf79ca210f35c1eb73ac71d",
     "file": "zam-academy-mathematik-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:mathematik-gymnasium-9",
+    "version": "2026.11.1",
+    "sha256": "28b6c7e326214d011948c607da89a799042c091eafd882114ed7d3bc72f6c0b2",
+    "file": "zam-academy-mathematik-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:mathematik-mittelschule-10",
@@ -660,6 +858,12 @@
     "file": "zam-academy-nt-gymnasium-7-kvt.json"
   },
   {
+    "id": "zam-academy:nt-mittelschule-10",
+    "version": "2026.12.0",
+    "sha256": "9cf4fe27ce50902f0e4692f3a1e10a4712ad265ffba649e33abdab8232231d73",
+    "file": "zam-academy-nt-mittelschule-10-kvt.json"
+  },
+  {
     "id": "zam-academy:nt-mittelschule-5",
     "version": "2026.11.1",
     "sha256": "a894ec797412fb3318d3c1bce7a06801663fb79ea7cf96620f792c4fb9b8fd5e",
@@ -678,6 +882,30 @@
     "file": "zam-academy-nt-mittelschule-7-kvt.json"
   },
   {
+    "id": "zam-academy:nt-mittelschule-8",
+    "version": "2026.11.0",
+    "sha256": "3e946b1b1457666148867458f248ec6f14b038d32f16f205424fd263f67f5d96",
+    "file": "zam-academy-nt-mittelschule-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:nt-mittelschule-9",
+    "version": "2026.12.0",
+    "sha256": "1979fa6e1b6002e8b8ea5bf9facde1226b929801e04012d9dbc83535243e9a26",
+    "file": "zam-academy-nt-mittelschule-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:physik-fos-11",
+    "version": "2026.12.0",
+    "sha256": "23974e9a7090f1ed5b83fe7f3720bf320c256bdfdd63e61c888415124a8fe738",
+    "file": "zam-academy-physik-fos-11-kvt.json"
+  },
+  {
+    "id": "zam-academy:physik-gymnasium-10",
+    "version": "2026.12.2",
+    "sha256": "4dbcf67ce9139fdcf089d9d19404e0388f5d98a4b154eb1be8a48d3b6b0c1766",
+    "file": "zam-academy-physik-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:physik-gymnasium-11",
     "version": "2026.11.1",
     "sha256": "37c5491933eeb55a47db46714043c8282429ac920e56480bbf1715589c0e08fc",
@@ -694,6 +922,12 @@
     "version": "2026.11.2",
     "sha256": "498f734b18571d955c7206739ea270c27b3b5719f560e50c0c26d8dd827b0976",
     "file": "zam-academy-physik-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:physik-gymnasium-9",
+    "version": "2026.11.1",
+    "sha256": "0ffcd5611ea4943f8cf20eec300e4dacf0d78ad6e33ab0c955dda6fcaa19425a",
+    "file": "zam-academy-physik-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:physik-realschule-10",
@@ -720,10 +954,22 @@
     "file": "zam-academy-physik-realschule-9-kvt.json"
   },
   {
+    "id": "zam-academy:politik-gymnasium-10",
+    "version": "2026.12.0",
+    "sha256": "5ea69474d9bfd14ae1ee06d6a81031c52ad16ac50e4252b5c2103420d21cc671",
+    "file": "zam-academy-politik-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:politik-gymnasium-8",
     "version": "2026.11.0",
     "sha256": "a926253c9287b52e1a07bf180d96b3818c11aa30299dc122fbceb785de55e53e",
     "file": "zam-academy-politik-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:politik-gymnasium-9",
+    "version": "2026.12.0",
+    "sha256": "71895c12f245f97f2dc74f8b38fb12a9cc633c3bbfec95524d3507f6bca7d03a",
+    "file": "zam-academy-politik-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:politik-mittelschule-6",
@@ -756,6 +1002,12 @@
     "file": "zam-academy-uml-kvt.json"
   },
   {
+    "id": "zam-academy:wirtschaft-mittelschule-10",
+    "version": "2026.12.1",
+    "sha256": "a77cf9f2a390cd2ba16e41f5beb84fb5670d8c4dac62b6eb44fde0539a9fd6ab",
+    "file": "zam-academy-wirtschaft-mittelschule-10-kvt.json"
+  },
+  {
     "id": "zam-academy:wirtschaft-mittelschule-7",
     "version": "2026.11.1",
     "sha256": "db664793d8ef511cb735fbe9594ba3c71b9ab43538a962619dab608db9e9845b",
@@ -768,10 +1020,28 @@
     "file": "zam-academy-wirtschaft-mittelschule-8-kvt.json"
   },
   {
+    "id": "zam-academy:wirtschaft-mittelschule-9",
+    "version": "2026.12.1",
+    "sha256": "6e87ddfc45e777b3b8fab8cda9fadc5ba3fa94f40850ed38117ae087af8b2720",
+    "file": "zam-academy-wirtschaft-mittelschule-9-kvt.json"
+  },
+  {
+    "id": "zam-academy:wirtschaft-recht-gymnasium-10",
+    "version": "2026.12.0",
+    "sha256": "4560dc85860536d6a612ec68a81364544a0df05bc62a52eb9aad186cad391b25",
+    "file": "zam-academy-wirtschaft-recht-gymnasium-10-kvt.json"
+  },
+  {
     "id": "zam-academy:wirtschaft-recht-gymnasium-8",
     "version": "2026.11.0",
     "sha256": "009533215ea3e38c32844872754aa3ac50a3b146d287de9286f688379f26bc12",
     "file": "zam-academy-wirtschaft-recht-gymnasium-8-kvt.json"
+  },
+  {
+    "id": "zam-academy:wirtschaft-recht-gymnasium-9",
+    "version": "2026.12.0",
+    "sha256": "7ee38bac45e1df9dd2e1b1e1feece819adde4141842f610f47a4a5ab0bf57f93",
+    "file": "zam-academy-wirtschaft-recht-gymnasium-9-kvt.json"
   },
   {
     "id": "zam-academy:wirtschaft-recht-realschule-8",

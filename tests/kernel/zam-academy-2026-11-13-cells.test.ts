@@ -70,7 +70,8 @@ const MAPPED_CELLS = [
     transfers: 1,
     retired: 0,
     kept: 7,
-    oldCellsRetired: false,
+    // Retired in 0.71.0, once every Academy course covers its school cells.
+    oldCellsRetired: true,
   },
   {
     app: "physik-gymnasium-11",
@@ -85,7 +86,8 @@ const MAPPED_CELLS = [
     transfers: 3,
     retired: 0,
     kept: 17,
-    oldCellsRetired: false,
+    // Retired in 0.71.0, once every Academy course covers its school cells.
+    oldCellsRetired: true,
   },
 ] as const;
 

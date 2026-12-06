@@ -39,9 +39,9 @@ interface Mapping {
   }>;
 }
 
-const ACTIVE_KEEP_CELLS = new Set([
-  "de-by:realschule-7-biologie-wirbeltiere-oekologie",
-]);
+// Realschule 7 Biologie stayed active here and retired in 0.71.0 with the
+// arrival of zam-academy:biologie-realschule-7.
+const ACTIVE_KEEP_CELLS = new Set<string>();
 
 const MAPPED_CELLS = [
   {

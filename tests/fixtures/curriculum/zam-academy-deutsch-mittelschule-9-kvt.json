@@ -1,0 +1,2607 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-mittelschule-9",
+	"version": "2026.12.1",
+	"title": "Deutsch 9 Mittelschule (ZAM Academy)",
+	"description": "35 Lektionen und 70 Wiederholungsfragen zu Sprechen und Zuhören, Lesen, Schreiben und Sprache für R9 und M9 nach LehrplanPLUS Bayern.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/regelklasse",
+			"checked": "2026-12-04",
+			"label": "LehrplanPLUS Bayern · Deutsch R9"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/mittlere-reife-klasse",
+			"checked": "2026-12-04",
+			"label": "LehrplanPLUS Bayern · Deutsch M9"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf",
+			"checked": "2026-12-04",
+			"label": "Rat für deutsche Rechtschreibung · Amtliches Regelwerk 2024"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M90JCWE3F77ZZCXPXQ2TQ13X",
+			"atom_uri": "urn:zam:atom:01M90JCWE3F77ZZCXPXQ2TQ13X",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "hoertext-werkstatt",
+			"title": "Ein Gespräch hörend erschließen",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoertext-werkstatt",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3W9M0EAZ1ND991F87",
+					"slug": "hoertext-werkstatt-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welcher Eintrag gehört beim Zuhören in die Spalte „offen“?",
+					"concept": "Eine Frage, die im Gespräch noch unbeantwortet bleibt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoertext-werkstatt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine Frage, die im Gespräch noch unbeantwortet bleibt.",
+							"Ein bereits gefasster Beschluss."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3TME3R1DRG20ZVKF5",
+					"slug": "hoertext-werkstatt-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum solltest du einen Vorschlag von einem Beschluss trennen?",
+					"concept": "Ein Vorschlag steht zur Beratung. Ein Beschluss hält fest, worauf sich die Beteiligten geeinigt haben.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoertext-werkstatt",
+					"sample_solution": "Ein Vorschlag steht zur Beratung. Ein Beschluss hält fest, worauf sich die Beteiligten geeinigt haben."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3NMYAXRBMS1W12KRG",
+			"atom_uri": "urn:zam:atom:01M90JCWE3NMYAXRBMS1W12KRG",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "hoerspiel-wirkung",
+			"title": "Stimme, Geräusch und Körpersprache deuten",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoerspiel-wirkung",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3F77ZZCXPXQ2TQ13X",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3Q3CYM4SJG12FJQSE",
+					"slug": "hoerspiel-wirkung-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie begründest du die Wirkung eines Geräuschs im Hörspiel?",
+					"concept": "Nenne den hörbaren Hinweis und erkläre seine Wirkung an der konkreten Stelle.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoerspiel-wirkung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nenne den hörbaren Hinweis und erkläre seine Wirkung an der konkreten Stelle.",
+							"Liste sämtliche Geräusche unabhängig von der Szene auf."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE38J7JC5Z5F5E5DJTB",
+					"slug": "hoerspiel-wirkung-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was kann eine längere Pause vor einer Antwort im Hörspiel bewirken?",
+					"concept": "Sie kann Zögern zeigen oder die Erwartung auf die Antwort steigern. Der Zusammenhang entscheidet.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=hoerspiel-wirkung",
+					"sample_solution": "Sie kann Zögern zeigen oder die Erwartung auf die Antwort steigern. Der Zusammenhang entscheidet."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3ZZK595PW0C6DZ8EW",
+			"atom_uri": "urn:zam:atom:01M90JCWE3ZZK595PW0C6DZ8EW",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "freier-vortrag",
+			"title": "Frei erzählen, berichten und appellieren",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=freier-vortrag",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3KX7A47RJ07CGVBZH",
+					"slug": "freier-vortrag-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wozu dienen Stichwortkarten beim freien Vortrag?",
+					"concept": "Als Gedächtnisstütze für die Gliederung und zentrale Belege.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=freier-vortrag",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Als Gedächtnisstütze für die Gliederung und zentrale Belege.",
+							"Als Manuskript, das du vollständig vorliest."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3Z4HGGB0FA6D6VG8F",
+					"slug": "freier-vortrag-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was macht ein Vortragsmedium anschaulich?",
+					"concept": "Es zeigt einen wichtigen Zusammenhang so übersichtlich, dass das Publikum ihn beim Zuhören erkennen kann.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=freier-vortrag",
+					"sample_solution": "Es zeigt einen wichtigen Zusammenhang so übersichtlich, dass das Publikum ihn beim Zuhören erkennen kann."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3S4RF09N360GYQH9R",
+			"atom_uri": "urn:zam:atom:01M90JCWE3S4RF09N360GYQH9R",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "vier-seiten",
+			"title": "Gespräche auf der Sach- und Beziehungsebene führen",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=vier-seiten",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE35C9M8AF26RYRNBF9",
+					"slug": "vier-seiten-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hörst du mit dem Appell-Ohr?",
+					"concept": "Was die andere Person von dir möchte.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=vier-seiten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Was die andere Person von dir möchte.",
+							"Welche reine Sachinformation genannt wird."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3HM2MRRM3ZQTXR9R2",
+					"slug": "vier-seiten-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum ist eine klärende Nachfrage in einem Konflikt hilfreich?",
+					"concept": "Die Frage prüft, ob der Eindruck zur gemeinten Botschaft passt, und eröffnet ein sachliches Gespräch.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=vier-seiten",
+					"sample_solution": "Die Frage prüft, ob der Eindruck zur gemeinten Botschaft passt, und eröffnet ein sachliches Gespräch."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3VXVKGJPJSFCHWN7F",
+			"atom_uri": "urn:zam:atom:01M90JCWE3VXVKGJPJSFCHWN7F",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "moderation-und-lernziel",
+			"title": "Diskussionen moderieren und Lernziele setzen",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=moderation-und-lernziel",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3S4RF09N360GYQH9R",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE359VJY2KBPCFRDMZK",
+					"slug": "moderation-und-lernziel-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hältst du am Ende einer moderierten Diskussion fest?",
+					"concept": "Die Entscheidung, nächste Schritte und verbleibende offene Punkte.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=moderation-und-lernziel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Entscheidung, nächste Schritte und verbleibende offene Punkte.",
+							"Nur die Reihenfolge der Wortmeldungen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE33J8BCEFKK6NA7W3Y",
+					"slug": "moderation-und-lernziel-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie reagierst du beim Debattieren auf ein starkes Gegenargument?",
+					"concept": "Gib es fair wieder und prüfe, ob es deinen Standpunkt einschränkt oder verändert.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=moderation-und-lernziel",
+					"sample_solution": "Gib es fair wieder und prüfe, ob es deinen Standpunkt einschränkt oder verändert."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3N5F1C11B2ZX4XFKY",
+			"atom_uri": "urn:zam:atom:01M90JCWE3N5F1C11B2ZX4XFKY",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "szenenwerkstatt",
+			"title": "Eine Rolle gestalten und eine Szene verändern",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=szenenwerkstatt",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3NMYAXRBMS1W12KRG",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3XXYSB6NM4N96JSDB",
+					"slug": "szenenwerkstatt-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie hilft die Rollenbiografie bei szenischem Spiel?",
+					"concept": "Sie verbindet Ziele und Erfahrungen der Figur mit Entscheidungen über Stimme und Handlung.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=szenenwerkstatt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie verbindet Ziele und Erfahrungen der Figur mit Entscheidungen über Stimme und Handlung.",
+							"Sie legt für jede Aufführung alle Bewegungen zwingend fest."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3GTNKVGMEKE2BGV34",
+					"slug": "szenenwerkstatt-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Elemente solltest du bei szenischem Feedback trennen?",
+					"concept": "Die sicht- oder hörbare Beobachtung und die Wirkung, die du daraus ableitest.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=szenenwerkstatt",
+					"sample_solution": "Die sicht- oder hörbare Beobachtung und die Wirkung, die du daraus ableitest."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE39S0EQB2X44NFXH1B",
+			"atom_uri": "urn:zam:atom:01M90JCWE39S0EQB2X44NFXH1B",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "telefonat-bewerbung",
+			"title": "Ein Bewerbungstelefonat üben",
+			"domain": "deutsch/mittelschule-9/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=telefonat-bewerbung",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3ZZK595PW0C6DZ8EW",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE37RGM2KC5XHNMY03N",
+					"slug": "telefonat-bewerbung-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum wiederholst du einen vereinbarten Termin am Ende eines Telefonats?",
+					"concept": "Damit beide Seiten Datum, Uhrzeit und gegebenenfalls Ort abgleichen können.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=telefonat-bewerbung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Damit beide Seiten Datum, Uhrzeit und gegebenenfalls Ort abgleichen können.",
+							"Damit du den Namen des Betriebs nicht nennen musst."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3KV1RSRBG1J0PMWNY",
+					"slug": "telefonat-bewerbung-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie kannst du im Bewerbungsgespräch Interesse glaubwürdig zeigen?",
+					"concept": "Nenne eine konkrete Erfahrung und erkläre, was du im Betrieb lernen möchtest.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=telefonat-bewerbung",
+					"sample_solution": "Nenne eine konkrete Erfahrung und erkläre, was du im Betrieb lernen möchtest."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3RMD2RMJ2HYE4251N",
+			"atom_uri": "urn:zam:atom:01M90JCWE3RMD2RMJ2HYE4251N",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "lesestrategien-grafik",
+			"title": "Text und Schaubild erschließen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=lesestrategien-grafik",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3628ZYGFBMDB345MG",
+					"slug": "lesestrategien-grafik-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du zuerst, wenn du ein Schaubild auswertest?",
+					"concept": "Thema, Zeitraum, Einheit und die Bedeutung der dargestellten Größen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=lesestrategien-grafik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Thema, Zeitraum, Einheit und die Bedeutung der dargestellten Größen.",
+							"Nur die Farbe des längsten Balkens."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3J31E0Z7KMXHMT4S5",
+					"slug": "lesestrategien-grafik-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann eignet sich eine Tabelle besser als ein Balkendiagramm?",
+					"concept": "Wenn genaue Einzelwerte oder mehrere Merkmale zu jeder Zeile wichtig sind.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=lesestrategien-grafik",
+					"sample_solution": "Wenn genaue Einzelwerte oder mehrere Merkmale zu jeder Zeile wichtig sind."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3ASQ7ZADJAD1QY18E",
+			"atom_uri": "urn:zam:atom:01M90JCWE3ASQ7ZADJAD1QY18E",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "kontext-recherche",
+			"title": "Hintergrundwissen für eine Deutung nutzen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kontext-recherche",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3RMD2RMJ2HYE4251N",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3W1WFCP3KFBC3TPM4",
+					"slug": "kontext-recherche-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was leistet Hintergrundwissen bei einer Textdeutung?",
+					"concept": "Es kann eine Lesart stützen, die sich auch am Text belegen lässt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kontext-recherche",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es kann eine Lesart stützen, die sich auch am Text belegen lässt.",
+							"Es bestimmt allein die Bedeutung jeder Textstelle."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE365WASSQWYXB3TTKA",
+					"slug": "kontext-recherche-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Worauf achtest du beim Vergleich zweier Zusatzquellen?",
+					"concept": "Prüfe Urheberschaft, Zweck, Zeitbezug und ob Angaben durch Belege nachvollziehbar sind.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kontext-recherche",
+					"sample_solution": "Prüfe Urheberschaft, Zweck, Zeitbezug und ob Angaben durch Belege nachvollziehbar sind."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE33WCV9FSW2078P5C5",
+			"atom_uri": "urn:zam:atom:01M90JCWE33WCV9FSW2078P5C5",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "kurzgeschichte-deutung",
+			"title": "Eine Kurzgeschichte mit Zitaten deuten",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kurzgeschichte-deutung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3D7EHW7FD319BP7AJ",
+					"slug": "kurzgeschichte-deutung-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht ein Zitat in der literarischen Deutung zum Beleg?",
+					"concept": "Die Erklärung, wie der Wortlaut die Deutung stützt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kurzgeschichte-deutung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Erklärung, wie der Wortlaut die Deutung stützt.",
+							"Seine Länge unabhängig von der Analyse."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3PSZ0AFP2BR5GB1H1",
+					"slug": "kurzgeschichte-deutung-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Wirkung kann ein offener Schluss haben?",
+					"concept": "Er lädt dazu ein, den möglichen Fortgang zu erwägen und verschiedene Lesarten am Text zu prüfen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=kurzgeschichte-deutung",
+					"sample_solution": "Er lädt dazu ein, den möglichen Fortgang zu erwägen und verschiedene Lesarten am Text zu prüfen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3Z2PCF19WTM9BHXG1",
+			"atom_uri": "urn:zam:atom:01M90JCWE3Z2PCF19WTM9BHXG1",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "gedicht-und-drama",
+			"title": "Gedicht, Erzählung und Drama vergleichen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=gedicht-und-drama",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE33WCV9FSW2078P5C5",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE365RN49JSSBPB8WBQ",
+					"slug": "gedicht-und-drama-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann sprichst du von einem Zeilensprung?",
+					"concept": "Wenn ein Satz oder eine zusammengehörige Wortgruppe über das Versende hinaus weiterläuft.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=gedicht-und-drama",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wenn ein Satz oder eine zusammengehörige Wortgruppe über das Versende hinaus weiterläuft.",
+							"Wenn ein Gedicht mit einer leeren Seite beginnt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE32VQ28XM7MHPYXHTD",
+					"slug": "gedicht-und-drama-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie kann eine Regieanweisung den gesprochenen Satz ergänzen?",
+					"concept": "Sie gibt Hinweise etwa zu Haltung oder Bewegung, die dem Satz auf der Bühne eine zusätzliche Wirkung geben.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=gedicht-und-drama",
+					"sample_solution": "Sie gibt Hinweise etwa zu Haltung oder Bewegung, die dem Satz auf der Bühne eine zusätzliche Wirkung geben."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3X7C54QRKB86F23M8",
+			"atom_uri": "urn:zam:atom:01M90JCWE3X7C54QRKB86F23M8",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "jugendbuch-werkstatt",
+			"title": "Ein Jugendbuch auswählen und erschließen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=jugendbuch-werkstatt",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE33WCV9FSW2078P5C5",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3212NW8TA9EGFYB7B",
+					"slug": "jugendbuch-werkstatt-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Worauf achtest du bei einer Rezension zur Buchwahl?",
+					"concept": "Auf beschriebene Merkmale, begründete Wertungen und ihre Passung zu deinen Interessen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=jugendbuch-werkstatt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Auf beschriebene Merkmale, begründete Wertungen und ihre Passung zu deinen Interessen.",
+							"Nur auf die höchste Sternezahl."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3Q0F16ZP08NQS8ANT",
+					"slug": "jugendbuch-werkstatt-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie nutzt du einen inneren Monolog als produktive Erschließung?",
+					"concept": "Du formulierst mögliche Gedanken einer Figur passend zu einer belegbaren Szene und machst deine Deutung kreativ sichtbar.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=jugendbuch-werkstatt",
+					"sample_solution": "Du formulierst mögliche Gedanken einer Figur passend zu einer belegbaren Szene und machst deine Deutung kreativ sichtbar."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3CZRPM7GFQH3P9NBD",
+			"atom_uri": "urn:zam:atom:01M90JCWE3CZRPM7GFQH3P9NBD",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "sachtext-quellenvergleich",
+			"title": "Sachtexte vergleichen und Absichten prüfen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sachtext-quellenvergleich",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3RMD2RMJ2HYE4251N",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE399N7F7FKW8PDQNJ7",
+					"slug": "sachtext-quellenvergleich-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie prüfst du die Intention eines Sachtexts?",
+					"concept": "Untersuche Zweck, Zielgruppe und auffällige Formulierungen im Zusammenhang.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sachtext-quellenvergleich",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Untersuche Zweck, Zielgruppe und auffällige Formulierungen im Zusammenhang.",
+							"Bestimme die Textabsicht nur nach der Länge."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE37S24E47VVQQZ6RNV",
+					"slug": "sachtext-quellenvergleich-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was ist bei einem Vergleich von Text und Tabelle wichtig?",
+					"concept": "Prüfe, welche Aussagen sich auf denselben Zeitraum und dieselbe Bezugsgröße beziehen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sachtext-quellenvergleich",
+					"sample_solution": "Prüfe, welche Aussagen sich auf denselben Zeitraum und dieselbe Bezugsgröße beziehen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3XKFD7B98Y2A3W2A5",
+			"atom_uri": "urn:zam:atom:01M90JCWE3XKFD7B98Y2A3W2A5",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "storyboard-und-schnitt",
+			"title": "Schnitt, Bildausschnitt und Fiktion prüfen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=storyboard-und-schnitt",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3NMYAXRBMS1W12KRG",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE3AK6MJW784A3TPXKP",
+					"slug": "storyboard-und-schnitt-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was verändert eine Nahaufnahme vor allem?",
+					"concept": "Sie begrenzt den sichtbaren Ausschnitt und lenkt die Aufmerksamkeit auf ein Detail.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=storyboard-und-schnitt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie begrenzt den sichtbaren Ausschnitt und lenkt die Aufmerksamkeit auf ein Detail.",
+							"Sie zeigt automatisch alle Ursachen eines Ereignisses."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE386GP64BT99GXH1MX",
+					"slug": "storyboard-und-schnitt-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie kann ein Hörbuch inneren Druck anders darstellen als ein Film?",
+					"concept": "Zum Beispiel mit Sprechtempo, Pausen und Geräuschen. Der Film kann zusätzlich Blick, Bildausschnitt und Bewegung einsetzen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=storyboard-und-schnitt",
+					"sample_solution": "Zum Beispiel mit Sprechtempo, Pausen und Geräuschen. Der Film kann zusätzlich Blick, Bildausschnitt und Bewegung einsetzen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE3AEEDREJMZBY0P1T5",
+			"atom_uri": "urn:zam:atom:01M90JCWE3AEEDREJMZBY0P1T5",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "medienprotokoll-und-teilen",
+			"title": "Mediennutzung reflektieren und Beiträge prüfen",
+			"domain": "deutsch/mittelschule-9/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=medienprotokoll-und-teilen",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3CZRPM7GFQH3P9NBD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen, Literatur und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE38GH5TF8Q412RRGXD",
+					"slug": "medienprotokoll-und-teilen-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört in ein brauchbares Medienprotokoll?",
+					"concept": "Zeit, Nutzungszweck und eine beobachtete Folge.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=medienprotokoll-und-teilen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zeit, Nutzungszweck und eine beobachtete Folge.",
+							"Nur die Namen deiner Lieblingsapps."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE3Q1DAZX3F04P6Y05W",
+					"slug": "medienprotokoll-und-teilen-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum sollte man ein persönliches Medienprotokoll mit anderen Quellen vergleichen?",
+					"concept": "Einzelfälle zeigen den eigenen Alltag. Andere Erfahrungen und passende Studien helfen, die Beobachtungen einzuordnen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=medienprotokoll-und-teilen",
+					"sample_solution": "Einzelfälle zeigen den eigenen Alltag. Andere Erfahrungen und passende Studien helfen, die Beobachtungen einzuordnen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4TJ0QM6XZGF70RXGW",
+			"atom_uri": "urn:zam:atom:01M90JCWE4TJ0QM6XZGF70RXGW",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "formular-und-layout",
+			"title": "Formulare und Layout zielgerichtet nutzen",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=formular-und-layout",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE48D581K0W75PNRWDD",
+					"slug": "formular-und-layout-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du bei einem digitalen Formular zum Schluss?",
+					"concept": "Pflichtangaben, Format, Kontaktdaten und gegebenenfalls Anlagen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=formular-und-layout",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Pflichtangaben, Format, Kontaktdaten und gegebenenfalls Anlagen.",
+							"Nur die Farbe der Schaltfläche."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4KCTDCXGA793DFFPR",
+					"slug": "formular-und-layout-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann passt Fließtext besser als eine Tabelle?",
+					"concept": "Wenn du einen Zusammenhang, eine Begründung oder eine Abfolge mit ganzen Sätzen erklären willst.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=formular-und-layout",
+					"sample_solution": "Wenn du einen Zusammenhang, eine Begründung oder eine Abfolge mit ganzen Sätzen erklären willst."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE45PE1N078697W43NY",
+			"atom_uri": "urn:zam:atom:01M90JCWE45PE1N078697W43NY",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "zitieren-und-quelle",
+			"title": "Direkt zitieren und indirekt wiedergeben",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=zitieren-und-quelle",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3CZRPM7GFQH3P9NBD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE40MXZG9WTC61G1AHZ",
+					"slug": "zitieren-und-quelle-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was muss auch bei einem indirekten Zitat erkennbar sein?",
+					"concept": "Aus welcher Quelle die wiedergegebene Aussage stammt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=zitieren-und-quelle",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aus welcher Quelle die wiedergegebene Aussage stammt.",
+							"Welche Anführungszeichen den vollständigen Wortlaut markieren."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4DJ90YPEW474NRDX4",
+					"slug": "zitieren-und-quelle-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann eignet sich ein direktes Zitat besonders?",
+					"concept": "Wenn es auf die genaue Formulierung ankommt, etwa bei der Untersuchung eines Appells.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=zitieren-und-quelle",
+					"sample_solution": "Wenn es auf die genaue Formulierung ankommt, etwa bei der Untersuchung eines Appells."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4PN5GXCY1GFGXPCZN",
+			"atom_uri": "urn:zam:atom:01M90JCWE4PN5GXCY1GFGXPCZN",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "schreibplan-und-verdichten",
+			"title": "Schreibplan, Zusammenfassung und Exzerpt",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibplan-und-verdichten",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3RMD2RMJ2HYE4251N",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4AKZSCGH8HFSR9NMC",
+					"slug": "schreibplan-und-verdichten-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran richtest du einen Schreibplan zuerst aus?",
+					"concept": "Am Schreibziel und an der Leitfrage.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibplan-und-verdichten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Am Schreibziel und an der Leitfrage.",
+							"An der Reihenfolge, in der du die Informationen gefunden hast."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4ND4XRFBFR1VAGADC",
+					"slug": "schreibplan-und-verdichten-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wodurch unterscheidet sich ein Exzerpt von einer Inhaltszusammenfassung?",
+					"concept": "Ein Exzerpt zieht zur eigenen Frage passende Stellen mit Fundangaben heraus. Eine Zusammenfassung verdichtet den Gesamtgedankengang.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibplan-und-verdichten",
+					"sample_solution": "Ein Exzerpt zieht zur eigenen Frage passende Stellen mit Fundangaben heraus. Eine Zusammenfassung verdichtet den Gesamtgedankengang."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4MBM4ZMSR6FXAJ2CD",
+			"atom_uri": "urn:zam:atom:01M90JCWE4MBM4ZMSR6FXAJ2CD",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "erzaehltechnik",
+			"title": "Mit Perspektive und Stilmitteln erzählen",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=erzaehltechnik",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE33WCV9FSW2078P5C5",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4A9NY1ZBJZ4SVMRP4",
+					"slug": "erzaehltechnik-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was zeichnet eine rhetorische Frage aus?",
+					"concept": "Sie zielt auf eine Wirkung oder unterstellt eine Antwort, statt eine Auskunft einzuholen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=erzaehltechnik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie zielt auf eine Wirkung oder unterstellt eine Antwort, statt eine Auskunft einzuholen.",
+							"Sie darf kein Fragezeichen enthalten."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4RVS9CJMCXWYXF6B5",
+					"slug": "erzaehltechnik-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie unterstützt eine nahe Erzählperspektive Spannung?",
+					"concept": "Lesende erleben die begrenzte Wahrnehmung der Figur und erfahren häufig erst mit ihr, was geschieht.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=erzaehltechnik",
+					"sample_solution": "Lesende erleben die begrenzte Wahrnehmung der Figur und erfahren häufig erst mit ihr, was geschieht."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4WEKEN9CGSJZ82X9Y",
+			"atom_uri": "urn:zam:atom:01M90JCWE4WEKEN9CGSJZ82X9Y",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "schreibdenken-m9",
+			"title": "Den eigenen Standpunkt beim Schreiben klären",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibdenken-m9",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4PN5GXCY1GFGXPCZN",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4DF02Y373G9P1S613",
+					"slug": "schreibdenken-m9-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wozu dient heuristisches Schreiben vor einer Stellungnahme?",
+					"concept": "Es macht Gedanken, Fragen und Widersprüche sichtbar und hilft, eine Position zu klären.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibdenken-m9",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es macht Gedanken, Fragen und Widersprüche sichtbar und hilft, eine Position zu klären.",
+							"Es ersetzt alle Belege durch spontane Einfälle."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4R98CK4VNR6R8XJGZ",
+					"slug": "schreibdenken-m9-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie machst du aus einer Denknotiz eine prüfbare These?",
+					"concept": "Formuliere eine konkrete Position mit Bedingungen und sammle Gründe, die dafür oder dagegen sprechen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=schreibdenken-m9",
+					"sample_solution": "Formuliere eine konkrete Position mit Bedingungen und sammle Gründe, die dafür oder dagegen sprechen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4R1PTTB15H9GQGG0Z",
+			"atom_uri": "urn:zam:atom:01M90JCWE4R1PTTB15H9GQGG0Z",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "stellungnahme-abwaegen",
+			"title": "Eine Stellungnahme mit Gegenargument schreiben",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=stellungnahme-abwaegen",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4PN5GXCY1GFGXPCZN",
+					"type": "soft"
+				},
+				{
+					"atom_id": "01M90JCWE3CZRPM7GFQH3P9NBD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4XE96Y33K446EG142",
+					"slug": "stellungnahme-abwaegen-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wodurch wird aus einer Behauptung ein belastbares Argument?",
+					"concept": "Durch eine nachvollziehbare Begründung und einen passenden Beleg oder ein Beispiel.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=stellungnahme-abwaegen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Durch eine nachvollziehbare Begründung und einen passenden Beleg oder ein Beispiel.",
+							"Durch möglichst viele Ausrufezeichen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE45H1GQQ03A0C8NNAE",
+					"slug": "stellungnahme-abwaegen-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie berücksichtigst du einen berechtigten Einwand in der Schlussfolgerung?",
+					"concept": "Du kannst deine Empfehlung einschränken und eine umsetzbare Bedingung nennen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=stellungnahme-abwaegen",
+					"sample_solution": "Du kannst deine Empfehlung einschränken und eine umsetzbare Bedingung nennen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4MASVY53A1YAYXFXR",
+			"atom_uri": "urn:zam:atom:01M90JCWE4MASVY53A1YAYXFXR",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "textvergleich-und-journalismus",
+			"title": "Texte vergleichen und journalistisch schreiben",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=textvergleich-und-journalismus",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE45PE1N078697W43NY",
+					"type": "soft"
+				},
+				{
+					"atom_id": "01M90JCWE3CZRPM7GFQH3P9NBD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4X8AH1XMBY2MGKJND",
+					"slug": "textvergleich-und-journalismus-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie strukturierst du einen aufgabenbezogenen Textvergleich?",
+					"concept": "Untersuche beide Texte anhand desselben Gesichtspunkts und belege Gemeinsamkeiten oder Unterschiede.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=textvergleich-und-journalismus",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Untersuche beide Texte anhand desselben Gesichtspunkts und belege Gemeinsamkeiten oder Unterschiede.",
+							"Fasse erst alles aus A und danach alles aus B ohne Vergleichsfrage zusammen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4FBRFPBAH2EQ5QVAA",
+					"slug": "textvergleich-und-journalismus-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was unterscheidet eine begründete Kritik von einer bloßen Wertung?",
+					"concept": "Sie nennt Kriterien oder Belege, aus denen das Urteil nachvollziehbar wird.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=textvergleich-und-journalismus",
+					"sample_solution": "Sie nennt Kriterien oder Belege, aus denen das Urteil nachvollziehbar wird."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4QW70481VHHWYTV6F",
+			"atom_uri": "urn:zam:atom:01M90JCWE4QW70481VHHWYTV6F",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "projektmappe-und-bewerbung",
+			"title": "Projektmappe, Geschäftsbrief und Onlinebewerbung",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=projektmappe-und-bewerbung",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4TJ0QM6XZGF70RXGW",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE47WQ35CDE4STJV9EA",
+					"slug": "projektmappe-und-bewerbung-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Abschnitte machen eine Projektmappe nachvollziehbar?",
+					"concept": "Ziel, Arbeitsschritte, Ergebnisse mit Belegen und Rückblick.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=projektmappe-und-bewerbung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ziel, Arbeitsschritte, Ergebnisse mit Belegen und Rückblick.",
+							"Nur eine Titelseite und ein Schlusswort."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4VVT9SWAK7R836JQ4",
+					"slug": "projektmappe-und-bewerbung-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum solltest du in einer Bewerbung einen konkreten Beleg für deine Stärke nennen?",
+					"concept": "Ein Beispiel aus der Praxis macht verständlich, wo und wie du die Stärke eingesetzt hast.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=projektmappe-und-bewerbung",
+					"sample_solution": "Ein Beispiel aus der Praxis macht verständlich, wo und wie du die Stärke eingesetzt hast."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4Q5M9JE245X3QAHX3",
+			"atom_uri": "urn:zam:atom:01M90JCWE4Q5M9JE245X3QAHX3",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "texte-revidieren",
+			"title": "Texte mit Feedback gezielt überarbeiten",
+			"domain": "deutsch/mittelschule-9/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=texte-revidieren",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4PN5GXCY1GFGXPCZN",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4AK8AD75HD2VWJNBK",
+					"slug": "texte-revidieren-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Womit beginnst du eine Überarbeitung, wenn wichtige Inhalte fehlen?",
+					"concept": "Mit Zweck, Aufbau und fehlenden Angaben.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=texte-revidieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit Zweck, Aufbau und fehlenden Angaben.",
+							"Mit der letzten Kommakontrolle."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE42N3EY6E2EPNTPM9G",
+					"slug": "texte-revidieren-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie setzt du ein überprüfbares Ziel für den nächsten Schreibauftrag?",
+					"concept": "Nenne eine konkrete Handlung und ein Kriterium, an dem du erkennen kannst, ob sie gelungen ist.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=texte-revidieren",
+					"sample_solution": "Nenne eine konkrete Handlung und ein Kriterium, an dem du erkennen kannst, ob sie gelungen ist."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4C39B3RXVZM3D3MY8",
+			"atom_uri": "urn:zam:atom:01M90JCWE4C39B3RXVZM3D3MY8",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "fachwort-und-register",
+			"title": "Fachwörter und Sprachregister passend wählen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=fachwort-und-register",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4S3VNJTETNK5EXTGR",
+					"slug": "fachwort-und-register-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein Sprachregister?",
+					"concept": "Eine Sprech- oder Schreibweise, die zu einer Situation und einem Gegenüber passt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=fachwort-und-register",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine Sprech- oder Schreibweise, die zu einer Situation und einem Gegenüber passt.",
+							"Eine Liste erlaubter Wörter für alle Gespräche."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE449XS719R92VE3F49",
+					"slug": "fachwort-und-register-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum ist „Korrosion“ weiter gefasst als „Rost“?",
+					"concept": "Korrosion kann verschiedene Werkstoffe und Reaktionen betreffen. Rost bezeichnet Produkte der Korrosion von Eisen und Stahl.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=fachwort-und-register",
+					"sample_solution": "Korrosion kann verschiedene Werkstoffe und Reaktionen betreffen. Rost bezeichnet Produkte der Korrosion von Eisen und Stahl."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4GQPFMGTD4XH1QFC6",
+			"atom_uri": "urn:zam:atom:01M90JCWE4GQPFMGTD4XH1QFC6",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "sprachwandel-und-chat",
+			"title": "Sprachwandel, Sprachvergleich und Chatsprache",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sprachwandel-und-chat",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4C39B3RXVZM3D3MY8",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE45H3DG2WA8AE0S1A4",
+					"slug": "sprachwandel-und-chat-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist eine Ellipse?",
+					"concept": "Eine sprachliche Auslassung, die sich aus dem Zusammenhang ergänzen lässt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sprachwandel-und-chat",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine sprachliche Auslassung, die sich aus dem Zusammenhang ergänzen lässt.",
+							"Ein Wort, das ausschließlich aus einer Fremdsprache stammt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE461W3SYNESP8KJM55",
+					"slug": "sprachwandel-und-chat-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was ist bei einem Vergleich von Deutsch und Englisch wichtiger als Wort-für-Wort-Gleichheit?",
+					"concept": "Dass du Funktion und Bedeutung der Konstruktionen im jeweiligen Zusammenhang vergleichst.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=sprachwandel-und-chat",
+					"sample_solution": "Dass du Funktion und Bedeutung der Konstruktionen im jeweiligen Zusammenhang vergleichst."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4H6H22BH0NRJYH4CW",
+			"atom_uri": "urn:zam:atom:01M90JCWE4H6H22BH0NRJYH4CW",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "ironie-und-personifikation",
+			"title": "Ironie und Personifikation erkennen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=ironie-und-personifikation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE3Z2PCF19WTM9BHXG1",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4809HB8NPYG849Y50",
+					"slug": "ironie-und-personifikation-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hilft dir, eine ironische Äußerung zu deuten?",
+					"concept": "Ein auffälliger Gegensatz zwischen Wortlaut und Situation, oft gestützt durch Tonfall.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=ironie-und-personifikation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein auffälliger Gegensatz zwischen Wortlaut und Situation, oft gestützt durch Tonfall.",
+							"Die Zahl der Wörter im Satz."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4DXT83D89WBQC5S1A",
+					"slug": "ironie-und-personifikation-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Welche Wirkung kann eine Personifikation haben?",
+					"concept": "Sie kann Abstraktes oder Gegenstände anschaulich machen und Stimmung erzeugen.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=ironie-und-personifikation",
+					"sample_solution": "Sie kann Abstraktes oder Gegenstände anschaulich machen und Stimmung erzeugen."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+			"atom_uri": "urn:zam:atom:01M90JCWE4YVZY2WAVZ1V4KG2A",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "wortbildung-und-flexion",
+			"title": "Wortarten, Flexion und Wortbildung anwenden",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortbildung-und-flexion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE47DM70GJTMNJXV0PR",
+					"slug": "wortbildung-und-flexion-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet Flexion von Wortbildung?",
+					"concept": "Flexion verändert die grammatische Form eines Wortes. Wortbildung schafft ein neues Wort.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortbildung-und-flexion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Flexion verändert die grammatische Form eines Wortes. Wortbildung schafft ein neues Wort.",
+							"Flexion erzeugt immer ein neues Wort, Wortbildung nur einen Plural."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4ZB15QASMTZZ8B8NT",
+					"slug": "wortbildung-und-flexion-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Woran erkennst du ein zusammengesetztes Nomen wie „Radwerkstatt“?",
+					"concept": "Es verbindet mehrere Wortstämme. Der letzte Bestandteil bestimmt hier Bedeutungskern und grammatisches Geschlecht.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortbildung-und-flexion",
+					"sample_solution": "Es verbindet mehrere Wortstämme. Der letzte Bestandteil bestimmt hier Bedeutungskern und grammatisches Geschlecht."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE48C9GVSJHGJK0G36K",
+			"atom_uri": "urn:zam:atom:01M90JCWE48C9GVSJHGJK0G36K",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "satzglieder-und-attribute",
+			"title": "Satzglieder und Attribute umstellen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=satzglieder-und-attribute",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4TSCZ13MEEKNYXPSD",
+					"slug": "satzglieder-und-attribute-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie hilft die Umstellprobe beim Finden von Satzgliedern?",
+					"concept": "Zusammengehörige Wörter lassen sich oft gemeinsam an den Satzanfang verschieben.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=satzglieder-und-attribute",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zusammengehörige Wörter lassen sich oft gemeinsam an den Satzanfang verschieben.",
+							"Jedes einzelne Wort muss ohne Sinnverlust an erster Stelle stehen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4HT74P69BN1N3CSFY",
+					"slug": "satzglieder-und-attribute-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was ist der Unterschied zwischen Satzglied und Attribut?",
+					"concept": "Ein Satzglied erfüllt eine Funktion im Satz. Ein Attribut beschreibt ein Nomen und kann Teil eines Satzglieds sein.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=satzglieder-und-attribute",
+					"sample_solution": "Ein Satzglied erfüllt eine Funktion im Satz. Ein Attribut beschreibt ein Nomen und kann Teil eines Satzglieds sein."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE418CVKV4K56KAC1WM",
+			"atom_uri": "urn:zam:atom:01M90JCWE418CVKV4K56KAC1WM",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "indirekte-rede",
+			"title": "Indirekte Rede und Konjunktiv I im Bericht",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=indirekte-rede",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+					"type": "soft"
+				},
+				{
+					"atom_id": "01M90JCWE45PE1N078697W43NY",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4FPF2BNBT39P3QRZY",
+					"slug": "indirekte-rede-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wozu dient der Konjunktiv I in der indirekten Rede häufig?",
+					"concept": "Er macht sichtbar, dass du eine fremde Aussage wiedergibst.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=indirekte-rede",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er macht sichtbar, dass du eine fremde Aussage wiedergibst.",
+							"Er beweist, dass der Inhalt der Aussage falsch ist."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4J9H0E981P9D71J5G",
+					"slug": "indirekte-rede-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wann eignet sich der Konjunktiv II als Ersatzform?",
+					"concept": "Wenn die Konjunktiv-I-Form mit dem Indikativ übereinstimmt und die indirekte Rede klar markiert werden soll.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=indirekte-rede",
+					"sample_solution": "Wenn die Konjunktiv-I-Form mit dem Indikativ übereinstimmt und die indirekte Rede klar markiert werden soll."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4WH5V68HTH63GB7YY",
+			"atom_uri": "urn:zam:atom:01M90JCWE4WH5V68HTH63GB7YY",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "grossschreibung-und-titel",
+			"title": "Großschreibung bei Zahlwörtern, Namen und Titeln",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=grossschreibung-und-titel",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE498EVCZ4A8DTY5A4M",
+					"slug": "grossschreibung-und-titel-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum wird „zweite“ in „der zweite Termin“ kleingeschrieben?",
+					"concept": "Es bestimmt das nachfolgende Nomen „Termin“ näher.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=grossschreibung-und-titel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es bestimmt das nachfolgende Nomen „Termin“ näher.",
+							"Nach „der“ werden alle Wörter kleingeschrieben."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4EG81TNJE39S980T7",
+					"slug": "grossschreibung-und-titel-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Nenne ein Merkmal der Großschreibung von Werktiteln.",
+					"concept": "Das erste Wort eines Werktitels wird großgeschrieben, die übrigen Wörter folgen den üblichen Regeln.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=grossschreibung-und-titel",
+					"sample_solution": "Das erste Wort eines Werktitels wird großgeschrieben, die übrigen Wörter folgen den üblichen Regeln."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE48286M7Z0CB6DY7EC",
+			"atom_uri": "urn:zam:atom:01M90JCWE48286M7Z0CB6DY7EC",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "wortgrenzen-und-strassen",
+			"title": "Getrenntschreibung, Zusammenschreibung und Wortgrenzen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortgrenzen-und-strassen",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4VMDR9JTMA5F0VVSF",
+					"slug": "wortgrenzen-und-strassen-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie schreibst du „fertig sein“ als Verbindung mit „sein“?",
+					"concept": "Getrennt: „fertig sein“.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortgrenzen-und-strassen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Getrennt: „fertig sein“.",
+							"Zusammen: „fertigsein“."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE43ASM2D7AQDJAAX0P",
+					"slug": "wortgrenzen-und-strassen-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie gehst du mit einem Zweifelsfall der Getrennt- und Zusammenschreibung um?",
+					"concept": "Prüfe die Bedeutung im Satz und schlage den Ausdruck im amtlichen Wörterverzeichnis nach.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=wortgrenzen-und-strassen",
+					"sample_solution": "Prüfe die Bedeutung im Satz und schlage den Ausdruck im amtlichen Wörterverzeichnis nach."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4YWAFTNX20JP08M9B",
+			"atom_uri": "urn:zam:atom:01M90JCWE4YWAFTNX20JP08M9B",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "strassennamen-und-trennung",
+			"title": "Straßennamen und Worttrennung prüfen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=strassennamen-und-trennung",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE48286M7Z0CB6DY7EC",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4N5JXAGR5W8JS5KCP",
+					"slug": "strassennamen-und-trennung-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie schreibst du den Straßennamen mit der Ortsableitung „Münchner“?",
+					"concept": "„Münchner Straße“",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=strassennamen-und-trennung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"„Münchner Straße“",
+							"„Münchnerstraße“"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4JVTRHSSESTESN0CG",
+					"slug": "strassennamen-und-trennung-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Warum ist „O-fen“ am Zeilenende keine passende Trennung?",
+					"concept": "Ein einzelner Anfangsvokal wird am Zeilenende nicht vom übrigen Wort abgetrennt.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=strassennamen-und-trennung",
+					"sample_solution": "Ein einzelner Anfangsvokal wird am Zeilenende nicht vom übrigen Wort abgetrennt."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4A1H73ZAYZV48ZZ8K",
+			"atom_uri": "urn:zam:atom:01M90JCWE4A1H73ZAYZV48ZZ8K",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "rechtschreibstrategien",
+			"title": "Fremdwörter prüfen und persönliche Fehler trainieren",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=rechtschreibstrategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE4YVZY2WAVZ1V4KG2A",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4BD6SAZM8WDB7VHFG",
+					"slug": "rechtschreibstrategien-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was leistet die Verlängerungsprobe bei „Rad“?",
+					"concept": "Eine längere Form wie „Räder“ macht den Endkonsonanten deutlicher hörbar.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=rechtschreibstrategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine längere Form wie „Räder“ macht den Endkonsonanten deutlicher hörbar.",
+							"Sie entscheidet über jeden schwierigen Fremdwortvokal."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4EEW8KRCQ5SECJEVY",
+					"slug": "rechtschreibstrategien-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Wie machst du aus einer Fehlerliste ein persönliches Rechtschreibtraining?",
+					"concept": "Erkenne wiederkehrende Fehlertypen, wähle passende Strategien und überprüfe den Lernfortschritt mit neuen Wörtern.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=rechtschreibstrategien",
+					"sample_solution": "Erkenne wiederkehrende Fehlertypen, wähle passende Strategien und überprüfe den Lernfortschritt mit neuen Wörtern."
+				}
+			]
+		},
+		{
+			"id": "01M90JCWE4QWDDC9HB2QMGNTV1",
+			"atom_uri": "urn:zam:atom:01M90JCWE4QWDDC9HB2QMGNTV1",
+			"namespace": "zam-academy-deutsch-mittelschule-9",
+			"slug": "apostroph-und-gedankenstrich",
+			"title": "Apostroph, Gedankenstrich und Komma gezielt setzen",
+			"domain": "deutsch/mittelschule-9/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=apostroph-und-gedankenstrich",
+			"prerequisites": [
+				{
+					"atom_id": "01M90JCWE48C9GVSJHGJK0G36K",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-mittelschule-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprachgebrauch und Sprache"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "R",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "mittelschule",
+					"grade": 9,
+					"subject": "deutsch",
+					"track": "M",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90JCWE4TSN0DE76G2KK959B",
+					"slug": "apostroph-und-gedankenstrich-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum steht in „Wir warten, bis der Raum frei ist“ ein Komma?",
+					"concept": "Es trennt den mit „bis“ eingeleiteten Nebensatz vom Hauptsatz.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=apostroph-und-gedankenstrich",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es trennt den mit „bis“ eingeleiteten Nebensatz vom Hauptsatz.",
+							"Vor jeder Zeitangabe steht ein Komma."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M90JCWE4HY8VX192CQM35RXD",
+					"slug": "apostroph-und-gedankenstrich-recall",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Was unterscheidet einen Gedankenstrich von einem Bindestrich?",
+					"concept": "Ein Gedankenstrich gliedert oder unterbricht einen Satz. Ein Bindestrich verbindet Teile eines Wortes oder Ausdrucks.",
+					"source_link": "https://academy.zam-os.org/deutsch-mittelschule-9/#lesson=apostroph-und-gedankenstrich",
+					"sample_solution": "Ein Gedankenstrich gliedert oder unterbricht einen Satz. Ein Bindestrich verbindet Teile eines Wortes oder Ausdrucks."
+				}
+			]
+		}
+	]
+}

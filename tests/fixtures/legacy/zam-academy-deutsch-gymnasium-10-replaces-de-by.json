@@ -1,0 +1,114 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-05",
+	"source": "Thomas, Claude Code session that built the Grade 10 Gymnasium German package (zam-os/zam-academy PR 285), 2026-12-05: „Approve mapping“, his answer to the question „Do you approve the proposed card mapping (1 A, 3 C)?“, which covers the four rows of the Grade 10 cell; then „Yes, move J03“, his answer to the question „Should G8 J03 (Goethe's novella definition) move to d10-novelle-rahmen-check?“, which moves Grade 8 item J03 into this mapping.",
+	"note": "Approved: 2 A, 0 B, 6 C. Grade 10 J01 (Reihungsstil) moves its history to d10-lyrik-modern-check and Grade 8 J03 (Goethe's novella definition) to d10-novelle-rahmen-check (replaces). Grade 10 J02 to J04 stay active; the cell declares no retired_items. The Grade 8 cell is listed whole so that the migration check installs it: J01 was already transferred by the approved deutsch-gymnasium-8 mapping (2026-11-28), J02 and J04 stay active as there, and this package neither transfers nor retires them. The Grade 11 cell (Romantik, Realismus) is not taught in Grade 10 and is not taken over.",
+	"source_repository": "zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht-kvt.json",
+			"tile_id": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"version": "2026.08.1",
+			"sha256": "f4f452bbbd34c9cfa874446280e4aa68fa03ec4cd3cb1245084598eb0020fcf2"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse-kvt.json",
+			"tile_id": "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
+			"version": "2026.08.1",
+			"sha256": "4976d0ee4322130a6202cf605bfad16c86a53a2b8137c2d7274abe3b16f0689c"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"de_by_id": "01K8GAA0000000000000000J01",
+			"de_by_question": "Welches formale Stilmittel ist typisch für expressionistische Gedichte (wie Jakob van Hoddis' 'Weltende'), bei dem unzusammenhängende Sinneseindrücke unvermittelt Zeile für Zeile aneinandergereiht werden?",
+			"category": "A",
+			"academy_slug": "d10-lyrik-modern-check",
+			"action": "replace",
+			"reason": "Both prompts retrieve the name of the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. The successor drops the parenthetical gloss on simultaneity, which explains the device rather than naming it, and uses Heym's „Die Stadt“ instead of van Hoddis' „Weltende“ as the lesson text."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"de_by_id": "01K8GAA0000000000000000J02",
+			"de_by_question": "Analysiere das Epochenprofil des literarischen Expressionismus (1910–1925): 1. Historischer Kontext:   * Beschleunigung durch Industrialisierung und Verstädterung (Berlin als Moloch), Entfremdung, Vorahnung und Trauma des Ersten Weltkriegs, autoritäre wilhelminische Gesellschaft, 2. Zentrale Motive & Themen:   * Großstadt als Dämon / Moloch: Reizüberflutung, Einsamkeit in der Masse, Entmenschlichung (z. B. Georg Heym: Der Gott der Stadt).   * Ich-Dissoziation & Identitätsverlust: Zerfall des bürgerlichen Subjekts, Wahnsinn, Entfremdung.   * Apokalypse & Weltende: Untergangsvisionen als radikaler Bruch mit der erstarrten bürgerlichen Welt (z. B. Jakob van Hoddis: Weltende 1911 als Auftakt).   * Der 'Neue Mensch': Sehnsucht nach geistiger Erneuerung und revolutionärem Neuanfang, 3. Sprachliche und formale Innovationen:   * Reihungsstil: Schnittechnik, Montage disparater Einzeleindrücke (Parallele zum Stummfilm).   * Wortzertrümmerung & Dynamik: Verknappung, Telegrammstil, Neologismen, kühne Metaphern und Chiffren.   * Farbsymbolik: Bedeutungsaufgeladene Farbmetaphorik (Trakls Schwarz, Blau, Herbstfarben; Else Lasker-Schüler).   * Formspannung: Häufige Verwendung strenger traditioneller Formen (wie dem Sonett) bei gleichzeitigem radikalem inhaltlichem Tabubruch.",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The legacy synthesis is a full epoch profile of Expressionism (context, motifs, authors, forms). The LehrplanPLUS for Grade 10 names no literary epochs besides the Enlightenment; D10 teaches only the Reihungsstil and the sonnet form in one lesson. No successor retrieves the whole prompt, so the card stays active for a later package."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"de_by_id": "01K8GAA0000000000000000J03",
+			"de_by_question": "Was ist das primäre Ziel des von Bertolt Brecht entwickelten 'Verfremdungseffekts' (V-Effekt) im epischen Theater?",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Brecht's alienation effect is not part of the Grade 10 Fachlehrplan (checked 2026-12-05; neither Grade 10 nor Grade 11 names Brecht or epic theatre). D10 has no successor."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"de_by_id": "01K8GAA0000000000000000J04",
+			"de_by_question": "Vergleiche das Epische Theater nach Bertolt Brecht mit dem klassischen Aristotelischen Theater: 1. Das Aristotelische (klassische/dramatische) Theater:   * Ziel: Katharsis (Reinigung der Seele von Jammer/Mitleid [Eleos] und Schrecken/Furcht [Phobos]).   * Mittel: Perfekte Bühnenillusion, geschlossene Handlung (drei Einheiten: Ort, Zeit, Handlung), emotionale Identifikation / Einfühlung des Zuschauers mit den Helden.   * Zuschauer: Passiver Konsument, wird in die Handlung hineingezogen ('Das Schicksal ist unausweichlich'), 2. Das Epische (nicht-aristotelische) Theater nach Brecht:   * Ziel: Aufklärung, Emanzipation und gesellschaftliche Veränderung ('Die Welt ist veränderbar!').   * Mittel: Illusionsbrechung, offene Szenenfolge (Episierung), Erzählerkommentare, historisierender Gestus.   * Zuschauer: Kritisch beobachtender Partner, soll Entscheidungen reflektieren und politische Erkenntnisse in eigenes Handeln umsetzen, 3. Zentrale Instrumente des Verfremdungseffekts (V-Effekt):   * Songs & Musik: Unterbrechen die Handlung; Schauspieler tritt aus seiner Rolle heraus und kommentiert sie direkt an das Publikum gerichtet.   * Schrifttafeln / Projektionen: Verraten den Ausgang der Szene vorab (Spannung auf das Wie und Warum, nicht auf das Was).   * Sichtbare Bühnentechnik: Scheinwerfer und Umbauten bleiben für das Publikum voll sichtbar (Anti-Illusionismus).   * Schauspielstil (Zeigestus): Der Darsteller verschmilzt nicht mit der Figur, sondern zeigt sie distanziert vor ('Er spielte den Mörder, ohne selbst zu morden').",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The comparison of epic and Aristotelian theatre is not part of the Grade 10 Fachlehrplan. D10 has no successor; the card stays active for a later package."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
+			"de_by_id": "01K8G8H0000000000000000J01",
+			"de_by_question": "Aus welchen drei obligatorischen Stufen besteht ein vollständiges, überzeugendes Argument nach dem 3B-Schema?",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Already transferred by the approved deutsch-gymnasium-8 mapping (2026-11-28) to d8-argument-material-check. This package neither transfers nor retires it again; it is listed only because the whole Grade 8 cell is installed in the migration check."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
+			"de_by_id": "01K8G8H0000000000000000J02",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere Aufbau, Typen und Gliederungsstrukturen der schriftlichen Erörterung im Gymnasium: 1. Erörterungstypen:   * Lineare Erörterung: Sachverhalt ist unstrittig; Frage nach Ursachen, Folgen oder Maßnahmen ('Warum ist...? Wie kann...?'); einsträngige Argumentation.   * Dialektische (kontroverse) Erörterung: Entscheidungsfrage mit Pro und Contra ('Sollte...? Ist es sinnvoll...?'); Gegenüberstellung gegensätzlicher Standpunkte, 2. Der 3-schrittige Argumentaufbau (3B):   * Behauptung (These): Kernaussage aufstellen.   * Begründung (Argument): Logische Begründungskette (weil, da, denn).   * Beispiel / Beleg: Konkreter Realitätsbezug, Studie oder Beleg zur Veranschaulichung, 3. Gliederungsmodelle der dialektischen Erörterung:   * Sanduhr-Prinzip (Blockprinzip): Block 1: Gegenseite (vom stärksten zum schwächsten Gegenargument) "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Wendepunkt "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Block 2: Eigene Seite (vom schwächsten zum stärksten Argument für maximalen Nachhall).   * Ping-Pong-Prinzip (Reißverschlussverfahren): Direkter Wechsel von Pro und Contra zu einzelnen Themenaspekten, 4. Synthese & Schluss: Abwägendes Fazit, eigene fundierte Stellungnahme und Ausblick."
+				}
+			],
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Multi-part synthesis on linear and dialectical Erörterung, the 3B schema and outline models; it stays active as in the approved deutsch-gymnasium-8 mapping. D10 has no single successor that retrieves the whole prompt."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
+			"de_by_id": "01K8G8H0000000000000000J03",
+			"de_by_question": "Welches zentrale Gattungsmerkmal definierte Johann Wolfgang von Goethe für die literarische Gattung der 'Novelle'?",
+			"category": "A",
+			"academy_slug": "d10-novelle-rahmen-check",
+			"action": "replace",
+			"reason": "Same single retrieval: both prompts ask for Goethe's definition of the novella, and both answers are „eine sich ereignete, unerhörte Begebenheit“. The Grade 10 LehrplanPLUS teaches the novella (2.2.3), and the successor quotes the 1827 conversation with Eckermann. The old answer's gloss (Wendepunkt, Dingsymbol) explains the genre rather than the definition."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
+			"de_by_id": "01K8G8H0000000000000000J04",
+			"de_by_question": "Analysiere den Aufbau des klassischen Dramas und die Merkmale epische Kleinformen: 1. Das klassische 5-Akt-Drama (Pyramide nach Gustav Freytag):   * 1. Akt: Exposition (Einführung in Zeit, Ort, Personen und Grundkonflikt) mit erregendem Moment (Anstoß der Handlung).   * 2. Akt: Steigende Handlung (Verschärfung des Konflikts, Verflechtung der Interessen).   * 3. Akt: Höhepunkt (Klimax) & Peripetie (Wendepunkt des Schicksals).   * 4. Akt: Fallende Handlung (mit retardierendem Moment = verzögernde Scheinrettung vor dem Ende).   * 5. Akt: Katastrophe (Tragödie) oder Lösung (Komödie), 2. Figurenrede im Drama: Dialog (Gespräch), Monolog (Selbstgespräch / Offenlegung von Gefühlen), Beiseitesprechen (Aparte), 3. Die Novelle: Mittlere Länge, straffer zielgerichteter Handlungsstrang, 'unerhörte Begebenheit', Dingsymbol (konkreter Gegenstand mit leitmotivischer Bedeutung für das Schicksal, z. B. Falke bei Boccaccio, Judenbuche bei Droste-Hülshoff), 4. Die Kurzgeschichte: Unvermittelter Einstieg (In medias res), offener Schluss, alltägliche Protagonisten, Wendepunkt im Alltag, lakonische Sprache.",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Multi-part synthesis on the five-act drama, stage speech, novella conventions and short-story features; it stays active as in the approved deutsch-gymnasium-8 mapping. No single D10 card retrieves the whole prompt."
+		}
+	]
+}
