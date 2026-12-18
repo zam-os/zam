@@ -68,35 +68,38 @@ describe("temmlOptions", () => {
 });
 
 describe("isSafeMathTree", () => {
-  it("accepts Temml's output for every bundled formula", () => {
-    const dir = join(process.cwd(), "tests/fixtures/curriculum");
+  it("accepts Temml's output for bundled and archived formulas", () => {
     const refused: string[] = [];
     let checked = 0;
-    for (const file of readdirSync(dir).filter((f) =>
-      f.endsWith("-kvt.json"),
-    )) {
-      const tile = JSON.parse(readFileSync(join(dir, file), "utf-8"));
-      for (const atom of tile.atoms) {
-        for (const item of atom.practice_items) {
-          const fields: unknown[] = [
-            item.question_segments,
-            item.concept_segments,
-            item.sample_solution,
-            ...(item.fast_check?.options ?? []),
-          ];
-          for (const field of fields) {
-            if (!Array.isArray(field)) continue;
-            for (const segment of field as CardText) {
-              if (segment.type !== "math") continue;
-              checked++;
-              const tree = render(segment.tex, segment.block === true);
-              if (!isSafeMathTree(tree)) refused.push(segment.tex.slice(0, 60));
+    // Learners may still review cards from retired school cells.
+    for (const folder of ["curriculum", "legacy"]) {
+      const dir = join(process.cwd(), "tests/fixtures", folder);
+      for (const file of readdirSync(dir).filter((f) =>
+        f.endsWith("-kvt.json"),
+      )) {
+        const tile = JSON.parse(readFileSync(join(dir, file), "utf-8"));
+        for (const atom of tile.atoms) {
+          for (const item of atom.practice_items) {
+            const fields: unknown[] = [
+              item.question_segments,
+              item.concept_segments,
+              item.sample_solution,
+              ...(item.fast_check?.options ?? []),
+            ];
+            for (const field of fields) {
+              if (!Array.isArray(field)) continue;
+              for (const segment of field as CardText) {
+                if (segment.type !== "math") continue;
+                checked++;
+                const tree = render(segment.tex, segment.block === true);
+                if (!isSafeMathTree(tree))
+                  refused.push(segment.tex.slice(0, 60));
+              }
             }
           }
         }
       }
     }
-    // The bundled corpus changes when superseded cells move to legacy.
     expect(checked).toBeGreaterThan(3400);
     expect(refused).toEqual([]);
   });

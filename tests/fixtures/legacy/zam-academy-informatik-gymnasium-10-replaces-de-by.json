@@ -4,7 +4,7 @@
   "approved": null,
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
-  "neighbouring_grade_review": "See docs/informatik-gymnasium-10-coverage.md for the already-reviewed grade 8 and 9 material and the compound grade 11 items.",
+  "neighbouring_grade_review": "See docs/informatik-gymnasium-10-coverage.md for the Grade 12 transfers, the already-reviewed Grade 8 and 9 material, and the compound Grade 11 items.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume-kvt.json",
@@ -17,18 +17,9 @@
   "summary": {
     "A": 0,
     "B": 0,
-    "C": 4
+    "C": 2
   },
   "rows": [
-    {
-      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
-      "de_by_id": "01K8GA90000000000000000J01",
-      "category": "C",
-      "academy_slug": null,
-      "action": "keep-active",
-      "reason": "The old card retrieves failure of a recursive call when its base case is never reached. Grade 10 introduces arrays, references and object management and has no equivalent retrieval.",
-      "legacy_topic": "Recursive call without a reachable base case"
-    },
     {
       "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
       "de_by_id": "01K8GA90000000000000000J02",
@@ -40,21 +31,26 @@
     },
     {
       "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
-      "de_by_id": "01K8GA90000000000000000J03",
-      "category": "C",
-      "academy_slug": null,
-      "action": "keep-active",
-      "reason": "The old retrieval is LIFO stack access. Grade 10 teaches indexed arrays; that is a different data structure and retrieval.",
-      "legacy_topic": "Stack and LIFO retrieval"
-    },
-    {
-      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
       "de_by_id": "01K8GA90000000000000000J04",
       "category": "C",
       "academy_slug": null,
       "action": "keep-active",
       "reason": "The old exercise combines list, stack, queue, search trees and traversal. The new cell has no equivalent combined prompt.",
       "legacy_topic": "Lists, stack, queue, search trees and traversal"
+    }
+  ],
+  "existing_transfers": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J01",
+      "owner": "informatik-gymnasium-12",
+      "academy_slug": "inf12-rekursion-stapelueberlauf"
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J03",
+      "owner": "informatik-gymnasium-12",
+      "academy_slug": "inf12-stapel-warteschlange-lifo"
     }
   ]
 }

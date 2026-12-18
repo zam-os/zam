@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "No legacy de-by Gymnasium PuG or Sozialkunde cells in the grade 12 or 13 fixtures or bundled-cells.ts at the cited ZAM commit. History and economics cells remain with their subjects.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

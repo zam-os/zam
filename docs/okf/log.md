@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-18
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
 ## 2026-12-06
 
 - **Update** — [Token and Card Model](token-card-model.md)

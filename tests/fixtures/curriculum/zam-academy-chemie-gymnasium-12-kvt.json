@@ -1,0 +1,4048 @@
+{
+  "$schema": "https://zam-os.org/schemas/cell-v1.json",
+  "tile_id": "zam-academy:chemie-gymnasium-12",
+  "version": "0.0.1",
+  "title": "Chemie 12 Gymnasium · ZAM Academy",
+  "description": "Erkenntnisweg und Nachhaltigkeit, Quantenzahlen und Übergangsmetalle (eA Komplexe), Ionen-/Gruppenanalytik und instrumentelle Verfahren (eA), Orbitalmodell und Stoffklassen, Kohlenwasserstoffe/Thermochemie/Aromaten (eA), Reaktionskinetik, chemisches Gleichgewicht sowie Elektrochemie/Entropie/Gibbs-Helmholtz für die 12. Jahrgangsstufe am bayerischen Gymnasium (gA und eA).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-09",
+  "sources": [
+    {
+      "label": "LehrplanPLUS Bayern · Chemie 12 Gymnasium (gA)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/grundlegend"
+    },
+    {
+      "label": "LehrplanPLUS Bayern · Chemie 12 Gymnasium (eA)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/erhoeht"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9EA42EERFCBQ1RTD1WH351C",
+      "atom_uri": "urn:zam:atom:01M9EA42EERFCBQ1RTD1WH351C",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-erkenntnisweg-hypothesen",
+      "title": "Fragestellung, Hypothese und Versuchsplan",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=erkenntnisweg-hypothesen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF2EYJQVBNV9MN6GW0",
+          "slug": "c12g-falsifizierbarkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=erkenntnisweg-hypothesen",
+          "question": "Welche Eigenschaft macht eine chemische Hypothese naturwissenschaftlich prüfbar?",
+          "concept": "Sie formuliert eine klare Vorhersage, die durch ein Experiment gezielt widerlegt (falsifiziert) werden kann.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie formuliert eine klare Vorhersage, die durch ein Experiment gezielt widerlegt (falsifiziert) werden kann.",
+              "Sie klingt möglichst komplex und lässt sich prinzipiell durch keine Messung widerlegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF33K34F5B9S2Y989H",
+          "slug": "c12g-ceteris-paribus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=erkenntnisweg-hypothesen",
+          "question": "Was verlangt das Ceteris-paribus-Prinzip bei der Planung eines chemischen Experiments?",
+          "concept": "Genau eine unabhängige Variable wird gezielt verändert, während alle übrigen Kontrollvariablen konstant bleiben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genau eine unabhängige Variable wird gezielt verändert, während alle übrigen Kontrollvariablen konstant bleiben.",
+              "Alle Einflussgrößen werden gleichzeitig verändert, um schneller Ergebnisse zu erhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFZC8HTGAYB727KT8D",
+          "slug": "c12g-kontrollansatz-planen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=erkenntnisweg-hypothesen",
+          "question": "Begründe, warum beim Test eines möglichen Katalysators immer ein identischer Kontrollansatz ohne Katalysator erforderlich ist.",
+          "concept": "Ohne Kontrollansatz bleibt unklar, ob beobachtete Effekte vom Katalysator oder von einer bereits ablaufenden Eigenreaktion stammen.",
+          "materiality": "material",
+          "sample_solution": "Im Kontrollansatz herrschen identische Temperatur, Konzentrationen und Gefäßbedingungen wie im Hauptansatz, lediglich ohne Zugabe des zu prüfenden Stoffs. Nur die beobachtete Differenz belegt dann kausal die Wirkung der unabhängigen Variable."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFJGV38F61PZ275RQN",
+      "atom_uri": "urn:zam:atom:01M9EA42EFJGV38F61PZ275RQN",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-daten-modelle-simulation",
+      "title": "Messdaten auswerten, Fehlerarten und Modellgrenzen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=daten-modelle-simulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EERFCBQ1RTD1WH351C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF8QCN1WXGP7A37BM5",
+          "slug": "c12g-fehlerarten-systematisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=daten-modelle-simulation",
+          "question": "Worin liegt der Unterschied zwischen zufälligen und systematischen Messfehlern?",
+          "concept": "Zufällige Fehler streuen um den wahren Wert und sinken durch Mittelwertbildung; systematische Fehler verschieben alle Werte gleichsinnig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zufällige Fehler streuen um den wahren Wert und sinken durch Mittelwertbildung; systematische Fehler verschieben alle Werte gleichsinnig.",
+              "Systematische Fehler verschwinden automatisch durch zehnmaliges Wiederholen derselben fehlerhaften Ablesung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFZ3SK1BHMK8ENM21B",
+          "slug": "c12g-modellgrenzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=daten-modelle-simulation",
+          "question": "Welcher Grundsatz gilt beim Deuten chemischer Denk- und Simulationsmodelle?",
+          "concept": "Jedes Modell bildet nur ausgewählte Aspekte vereinfacht ab und besitzt klar definierte Gültigkeitsgrenzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jedes Modell bildet nur ausgewählte Aspekte vereinfacht ab und besitzt klar definierte Gültigkeitsgrenzen.",
+              "Ein etabliertes Modell bildet die Realität immer vollständig und ohne jede Einschränkung ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFNBVHB89DFP49ZXX7",
+          "slug": "c12g-ausreisser-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=daten-modelle-simulation",
+          "question": "Ein Messpunkt in einer fotometrischen Kalibrierreihe weicht stark von der sonst linearen Ausgleichsgeraden ab. Wie gehst du fachgerecht vor?",
+          "concept": "Ursache prüfen (z. B. grober Fehler wie verschmutzte Küvette oder Pipettierfehler), begründet dokumentieren und Messung ggf. wiederholen.",
+          "materiality": "material",
+          "sample_solution": "Man streicht Ausreißer nie stillschweigend, sondern kontrolliert das Laborprotokoll auf Fehlerquellen (Luftblase, Fingerabdruck, Fehleinwaage), wiederholt die Probe und dokumentiert die Entscheidung nachvollziehbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFPRGPEFWM1NX9A6PD",
+      "atom_uri": "urn:zam:atom:01M9EA42EFPRGPEFWM1NX9A6PD",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-fachsprache-quellen",
+      "title": "Fachsprache, Symbolschreibweise und Quellenkritik",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fachsprache-quellen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EERFCBQ1RTD1WH351C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFR3WT0ZG4G64E5YQR",
+          "slug": "c12g-stoff-vs-teilchenebene",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fachsprache-quellen",
+          "question": "Worin liegt die häufigste Verwechslung beim Wechsel zwischen Stoff- und Teilchenebene?",
+          "concept": "Stoffeigenschaften wie Sieden, Farbe oder Aggregatzustand werden einzelnen Atomen oder Molekülen zugeschrieben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stoffeigenschaften wie Sieden, Farbe oder Aggregatzustand werden einzelnen Atomen oder Molekülen zugeschrieben.",
+              "Auf Teilchenebene darf man jedem Wassermolekül genau einen Siedepunkt von 100 °C zuordnen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFJ6D5WQRC6Y0RRHEX",
+          "slug": "c12g-quellenkritik-kriterien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fachsprache-quellen",
+          "question": "Welche Kriterien prüfst du vorrangig, um die Vertrauenswürdigkeit einer chemischen Quelle im Internet zu bewerten?",
+          "concept": "Urheberschaft bzw. Fachkompetenz, nachvollziehbare Primärbelege, mögliche Interessenkonflikte und Aktualität.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Urheberschaft bzw. Fachkompetenz, nachvollziehbare Primärbelege, mögliche Interessenkonflikte und Aktualität.",
+              "Allein die Länge des Textes und die Anzahl bunter Grafiken auf der Startseite."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF0DSAY6R3JFPJZ9S1",
+          "slug": "c12g-symbolik-korrigieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fachsprache-quellen",
+          "question": "Warum ist die Formulierung „Ein Chlor-Molekül ist ein gelbgrünes, giftiges Gas“ fachsprachlich fehlerhaft, und wie lautet sie korrekt?",
+          "concept": "Farbe und Aggregatzustand gelten nur für ein Vielteilchensystem auf Stoffebene, nicht für ein einzelnes Molekül.",
+          "materiality": "material",
+          "sample_solution": "Auf der Stoffebene ist elementares Chlor (Cl₂) bei Raumtemperatur ein gelbgrünes, giftiges Gas; auf der Teilchenebene bestehen die Gasteilchen aus zweiatomigen, kovalent gebundenen Cl₂-Molekülen."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFH8CKAQRDACQD0DRR",
+      "atom_uri": "urn:zam:atom:01M9EA42EFH8CKAQRDACQD0DRR",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-bewerten-nachhaltigkeit",
+      "title": "Chemische Prozesse mehrperspektivisch bewerten",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=bewerten-nachhaltigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFPRGPEFWM1NX9A6PD"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFMXF5DR7FVKHD625Z",
+          "slug": "c12g-nachhaltigkeitsdreieck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=bewerten-nachhaltigkeit",
+          "question": "Welche drei Dimensionen verbindet eine fundierte Nachhaltigkeitsbewertung chemischer Produkte und Verfahren?",
+          "concept": "Ökologische Verträglichkeit, ökonomische Machbarkeit und soziale Auswirkungen (z. B. Arbeitsbedingungen und Gesundheit).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ökologische Verträglichkeit, ökonomische Machbarkeit und soziale Auswirkungen (z. B. Arbeitsbedingungen und Gesundheit).",
+              "Ausschließlich den Einkaufspreis der Rohstoffe am ersten Werktag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF98G3MBSWTD6PVX1M",
+          "slug": "c12g-atomeffizienz-ziel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=bewerten-nachhaltigkeit",
+          "question": "Wann gilt ein technisches Syntheseverfahren nach Prinzipien der Grünen Chemie als besonders ressourcenschonend?",
+          "concept": "Wenn möglichst viele Eduktatome im Zielprodukt landen (hohe Atomökonomie), Energie gespart wird und ungiftige Lösemittel eingesetzt werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn möglichst viele Eduktatome im Zielprodukt landen (hohe Atomökonomie), Energie gespart wird und ungiftige Lösemittel eingesetzt werden.",
+              "Wenn pro Tonne Produkt möglichst viele toxische Nebenprodukte zur Entsorgung anfallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF2CHW8FVWPY766JMX",
+          "slug": "c12g-abwaegung-prozess",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=bewerten-nachhaltigkeit",
+          "question": "Erläutere anhand eines Abwägungsprozesses, warum bei alternativen Kunststoffen oft ein Zielkonflikt zwischen ökologischen und ökonomischen Kriterien entsteht.",
+          "concept": "Bio-Kunststoffe oder chemisches Recycling sparen oft fossiles Erdöl, erfordern aber unter Umständen hohe Energiekosten, Agrarflächen oder teure Reinigungsstufen.",
+          "materiality": "material",
+          "sample_solution": "Eine sachgerechte Bewertung trennt Sachanalyse und Kriteriengewichtung: Man vergleicht den gesamten Lebenszyklus (Rohstoffgewinnung, Energieaufwand, Nutzungsdauer, Recyclingfähigkeit) gegen wirtschaftliche Kosten und belegt alle Annahmen mit seriösen Quellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFH1M4KYNAQAH44QC5",
+      "atom_uri": "urn:zam:atom:01M9EA42EFH1M4KYNAQAH44QC5",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-spektren-quantenzahlen",
+      "title": "Linienspektren, gequantelte Energien und Quantenzahlen",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spektren-quantenzahlen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFJGV38F61PZ275RQN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF8EGVZ2HC6E82ND9X",
+          "slug": "c12g-linienspektrum-ursache",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spektren-quantenzahlen",
+          "question": "Warum zeigen isolierte Gasatome im Emissionsspektrum diskrete farbige Linien statt eines lückenlosen Kontinuums?",
+          "concept": "Elektronen dürfen nur festgelegte Energieniveaus einnehmen; beim Sprung nach unten wird die genaue Energiedifferenz als Photon emittiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektronen dürfen nur festgelegte Energieniveaus einnehmen; beim Sprung nach unten wird die genaue Energiedifferenz als Photon emittiert.",
+              "Weil Elektronen kontinuierlich spiralförmig in den Atomkern stürzen und dabei jede Frequenz abstrahlen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF1J0V0DGAMZ8KM1RY",
+          "slug": "c12g-pauli-schalenkapazitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spektren-quantenzahlen",
+          "question": "Wie groß ist die maximale Elektronenzahl in der n-ten Hauptschale eines Atoms?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "N_{\\text{max}}(n) = 2 \\cdot n^{2}",
+              "speech": "N max von n gleich 2 mal n Quadrat"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "N_{\\text{max}}(n) = 2 \\cdot n^{2}",
+                  "speech": "N max von n gleich 2 mal n Quadrat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "N_{\\text{max}}(n) = n^{2}",
+                  "speech": "N max von n gleich n Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF63XNX6CTQARRVYZ6",
+          "slug": "c12g-quantenzahlen-vierer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spektren-quantenzahlen",
+          "question": "Erkläre die Bedeutung der vier Quantenzahlen n, l, m_l und m_s für die Beschreibung eines Elektrons im Atom.",
+          "concept": "n legt Schale/Größe fest, l die Unterschale/Orbitalform (s, p, d, f), m_l die räumliche Ausrichtung und m_s den Eigenspin (+½ oder −½).",
+          "materiality": "material",
+          "sample_solution": "Nach dem Pauli-Prinzip müssen sich je zwei Elektronen desselben Atoms in mindestens einer der vier Quantenzahlen unterscheiden: Je Orbital (festes Tripel n, l, m_l) haben maximal zwei Elektronen mit entgegengesetztem Spin Platz."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF8QZN2VG64J8CBB5E",
+      "atom_uri": "urn:zam:atom:01M9EA42EF8QZN2VG64J8CBB5E",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-elektronenkonfiguration-pse",
+      "title": "Elektronenkonfiguration und Bauprinzip des Periodensystems",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektronenkonfiguration-pse",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFH1M4KYNAQAH44QC5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFYECQVGA5WF2PZ3D5",
+          "slug": "c12g-hundsche-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektronenkonfiguration-pse",
+          "question": "Was besagt die Hundsche Regel beim Besetzen energiegleicher Orbitale (z. B. der drei 2p-Orbitale)?",
+          "concept": "Energiegleiche Orbitale werden zunächst einzeln mit parallelem Elektronenspin besetzt, bevor Doppelbesetzung eintritt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Energiegleiche Orbitale werden zunächst einzeln mit parallelem Elektronenspin besetzt, bevor Doppelbesetzung eintritt.",
+              "Zuerst wird ein einzelnes p-Orbital mit zwei Elektronen gefüllt, während die beiden anderen leer bleiben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFKR4YR943HP0N1RVT",
+          "slug": "c12g-ie1-sprung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektronenkonfiguration-pse",
+          "question": "Warum liegt die 1. Ionisierungsenergie von Stickstoff (2p³) höher als der allgemeine Periodentrend, während sie zu Sauerstoff (2p⁴) leicht abfällt?",
+          "concept": "Stickstoff hat eine symmetrisch halbbesetzte p³-Unterschale; bei Sauerstoff erzwingt das 4. p-Elektron Spinpaarung und damit größere interelektronische Abstoßung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stickstoff hat eine symmetrisch halbbesetzte p³-Unterschale; bei Sauerstoff erzwingt das 4. p-Elektron Spinpaarung und damit größere interelektronische Abstoßung.",
+              "Weil Sauerstoff ein Elektron mehr im 1s-Orbital enthält und dadurch größer als Cäsium ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFBX676EHRHPQP5BJ1",
+          "slug": "c12g-anomalie-cr-cu",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektronenkonfiguration-pse",
+          "question": "Begründe, warum Chrom ([Ar] 3d⁵ 4s¹) und Kupfer ([Ar] 3d¹⁰ 4s¹) vom strengen 4s²-Aufbauschema abweichen.",
+          "concept": "Eine exakt halbbesetzte (d⁵) oder vollbesetzte (d¹⁰) 3d-Unterschale ergibt durch Austauschstabilisierung und Symmetrie einen energieärmeren Gesamtzustand als 3d⁴ 4s² bzw. 3d⁹ 4s².",
+          "materiality": "material",
+          "sample_solution": "Weil 3d- und 4s-Niveau bei der ersten Übergangsreihe energetisch sehr dicht beieinanderliegen, überwiegt die besondere Stabilität einer genau halb- (3d⁵) bzw. vollbesetzten (3d¹⁰) d-Unterschale den kleinen Energieaufwand der 4s→3d-Umlagerung."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFRDA4TTRMD4W37Z6E",
+      "atom_uri": "urn:zam:atom:01M9EA42EFRDA4TTRMD4W37Z6E",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-nebengruppen-ionen",
+      "title": "Nebengruppenelemente und Übergangsmetall-Ionen",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nebengruppen-ionen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF8QZN2VG64J8CBB5E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Atombau"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFFSKEXJTXD0MXB377",
+          "slug": "c12g-uebergangsmetall-kation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nebengruppen-ionen",
+          "question": "Welche Elektronen werden bei der Kationenbildung eines 3d-Nebengruppenmetalls (z. B. Fe → Fe²⁺) zuerst abgegeben?",
+          "concept": "Stets zuerst die äußersten 4s-Elektronen und erst danach 3d-Elektronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stets zuerst die äußersten 4s-Elektronen und erst danach 3d-Elektronen.",
+              "Zuerst die innersten 1s-Elektronen direkt am Atomkern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFE9KB87A2GSQ5293Y",
+          "slug": "c12g-nebengruppen-merkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nebengruppen-ionen",
+          "question": "Welche Eigenschaften sind typisch für viele Nebengruppenelemente im Vergleich zu Hauptgruppenmetallen?",
+          "concept": "Mehrere stabile Oxidationsstufen, farbige Salze/Komplexe in Lösung, ausgeprägte Komplexbildung und häufig katalytische Aktivität.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere stabile Oxidationsstufen, farbige Salze/Komplexe in Lösung, ausgeprägte Komplexbildung und häufig katalytische Aktivität.",
+              "Strikte Beschränkung auf die einzige Oxidationszahl +I und völlige Farblosigkeit aller Verbindungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF3XHYGWG9F436DW16",
+          "slug": "c12g-eisen-oxidationsstufen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nebengruppen-ionen",
+          "question": "Leite anhand der Elektronenkonfiguration her, warum Eisen leicht zu Fe²⁺ und Fe³⁺ oxidiert wird.",
+          "concept": "Fe ([Ar] 3d⁶ 4s²) gibt zuerst die beiden 4s-Elektronen zu Fe²⁺ ([Ar] 3d⁶) und anschließend ein weiteres d-Elektron zur besonders stabilen halbbesetzten Fe³⁺-Konfiguration ([Ar] 3d⁵) ab.",
+          "materiality": "material",
+          "sample_solution": "Beim Kation sinkt das 3d-Energieniveau deutlich unter 4s ab. Die Abgabe der beiden äußeren 4s-Elektronen liefert Fe²⁺; die Abgabe eines sechsten 3d-Elektrons hebt die interelektronische Abstoßung zweier gepaarter d-Elektronen auf und erreicht die günstige 3d⁵-Halbbesetzung (Fe³⁺)."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFW8SENV25P0PXK4A5",
+      "atom_uri": "urn:zam:atom:01M9EA42EFW8SENV25P0PXK4A5",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-komplexe-koordinative-bindung",
+      "title": "Koordinative Bindung, Komplexe und Chelateffekt (eA)",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexe-koordinative-bindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFRDA4TTRMD4W37Z6E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Atombau und koordinative Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Atombau und koordinative Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFBWYTCAGGG30626S2",
+          "slug": "c12g-koordinative-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexe-koordinative-bindung",
+          "question": "Wie kommt eine koordinative Bindung in einem Metallkomplex zwischen Zentralteilchen und Ligand auf Orbitalebene zustande?",
+          "concept": "Ein Ligand stellt als Donator ein freies Elektronenpaar zur Verfügung und nutzt ein unbesetztes Orbital am Zentralatom/-ion als Akzeptor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Ligand stellt als Donator ein freies Elektronenpaar zur Verfügung und nutzt ein unbesetztes Orbital am Zentralatom/-ion als Akzeptor.",
+              "Zwei unbesetzte Orbitale ohne Elektronen stoßen einander unter Protonenabgabe ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF4BB4D7TBXW68630Q",
+          "slug": "c12g-chelateffekt-entropie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexe-koordinative-bindung",
+          "question": "Warum sind Chelatkomplexe mit mehrzähnigen Liganden (z. B. EDTA⁴⁻) thermodynamisch viel stabiler als Komplexe mit einzähnigen Liganden?",
+          "concept": "Wegen des großen Entropiegewinns (ΔS > 0), da bei der Bindung eines Chelatliganden viele einzelne Wassermoleküle freigesetzt werden.",
+          "replaces": [
+            "01K8GD60000000000000000J03"
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wegen des großen Entropiegewinns (ΔS > 0), da bei der Bindung eines Chelatliganden viele einzelne Wassermoleküle freigesetzt werden.",
+              "Weil mehrzähnige Liganden kovalente Dreifachbindungen zwischen je zwei Stickstoffkernen ausbilden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFJAFKD11D0DQ7R573",
+          "slug": "c12g-komplex-18e-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexe-koordinative-bindung",
+          "question": "Überprüfe für Hexacyanidoferrat(II) [Fe(CN)₆]⁴⁻ die 18-Elektronen-Regel und nenne zwei biologische oder analytische Porphyrin-/Chelatkomplexe.",
+          "concept": "Fe²⁺ besitzt 6 d-Elektronen plus 6 · 2 = 12 Ligandenelektronen → 18 Valenzelektronen. Bedeutende Komplexe sind Hämoglobin (Fe²⁺), Chlorophyll (Mg²⁺) und EDTA-Komplexe.",
+          "materiality": "material",
+          "sample_solution": "Eisen steht in Gruppe 8, als Fe²⁺ bleiben 8 − 2 = 6 d-Elektronen; sechs einzähnige CN⁻-Liganden steuern zwölf Elektronen bei (Summe 18, Edelgaskonfiguration). Bekannte Beispiele sind Häm im Hämoglobin (O₂-Transport an Fe²⁺), Chlorophyll (Mg²⁺ im Chlorinring) sowie [Ni(EDTA)]²⁻/Ca-EDTA in der Wasseranalytik."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF3Z6AE96YZ4M6ZP66",
+      "atom_uri": "urn:zam:atom:01M9EA42EF3Z6AE96YZ4M6ZP66",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-ionennachweise-salze",
+      "title": "Qualitative Ionennachweise an Salzen und Lösungen",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=ionennachweise-salze",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EERFCBQ1RTD1WH351C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFK5Z7D4M78KXH442D",
+          "slug": "c12g-halogenid-hno3",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=ionennachweise-salze",
+          "question": "Warum muss eine Probelösung vor dem Halogenid-Nachweis mit AgNO₃ unbedingt mit Salpetersäure (HNO₃) statt Salzsäure angesäuert werden?",
+          "concept": "HNO₃ zerstört störende Carbonat-Ionen (CO₂ ↑) ohne eigene Halogenid-Ionen einzuschleppen; HCl würde selbst AgCl fällen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "HNO₃ zerstört störende Carbonat-Ionen (CO₂ ↑) ohne eigene Halogenid-Ionen einzuschleppen; HCl würde selbst AgCl fällen.",
+              "Weil nur Salpetersäure metallisches Gold aus der Luft auflöst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFDZN5N1PXXFPDNB91",
+          "slug": "c12g-carbonat-ammonium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=ionennachweise-salze",
+          "question": "Wie weist du Carbonat-Ionen (CO₃²⁻) bzw. Ammonium-Ionen (NH₄⁺) über charakteristische Gasentwicklung nach?",
+          "concept": "CO₃²⁻ + Säure → CO₂ (trübt Kalkwasser weiß); NH₄⁺ + Lauge + Wärme → NH₃ (färbt feuchtes Indikatorpapier blau).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CO₃²⁻ + Säure → CO₂ (trübt Kalkwasser weiß); NH₄⁺ + Lauge + Wärme → NH₃ (färbt feuchtes Indikatorpapier blau).",
+              "CO₃²⁻ färbt mit NaOH feuchtes Lackmus blau; NH₄⁺ fällt mit AgNO₃ gelbes Iodid aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF650GJHW5R4DNFKX2",
+          "slug": "c12g-halogenid-trennscheide",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=ionennachweise-salze",
+          "question": "Eine salpetersaure Probelösung bildet mit AgNO₃ einen weißen bis hellgelben Niederschlag. Wie unterscheidest du eindeutig AgCl, AgBr und AgI?",
+          "concept": "Durch schrittweise Ammoniak-Zugabe sowie den Eigenfarbvergleich: AgCl ist rein weiß und löst sich schon in verdünnter NH₃-Lösung, AgBr blassgelb (nur konzentriert/kaum löslich), AgI tiefgelb und unlöslich.",
+          "materiality": "material",
+          "sample_solution": "Im feinen Niederschlag löst sich weißes AgCl durch Bildung des löslichen Diamminsilber(I)-Komplexes [Ag(NH₃)₂]⁺ bereits in verdünntem Ammoniak wieder klar auf, während gelbes AgI auch in konzentriertem NH₃ ungelöst zurückbleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF3JN9BR4QH01HMT6X",
+      "atom_uri": "urn:zam:atom:01M9EA42EF3JN9BR4QH01HMT6X",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-nachweise-funktionelle-gruppen",
+      "title": "Funktionelle Gruppen organischer Moleküle nachweisen",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nachweise-funktionelle-gruppen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF3Z6AE96YZ4M6ZP66"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFBMEF3AJSZW1GNNH8",
+          "slug": "c12g-dnph-vs-tollens",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nachweise-funktionelle-gruppen",
+          "question": "Wie trennst du analytisch zwischen einem beliebigen Carbonyl (Aldehyd/Keton) und gezielt einer Aldehydgruppe?",
+          "concept": "DNPH fällt orange Hydrazone bei beiden; Fehling (ziegelrot), Tollens (Silberspiegel) und Schiffsche Probe reagieren nur mit Aldehyden positiv.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "DNPH fällt orange Hydrazone bei beiden; Fehling (ziegelrot), Tollens (Silberspiegel) und Schiffsche Probe reagieren nur mit Aldehyden positiv.",
+              "Fehling und Tollens erfassen ausschließlich Ketone, während DNPH nur auf Carbonsäuren anspricht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFZB31TRAN1PY5CVJM",
+          "slug": "c12g-alkohol-ester-test",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nachweise-funktionelle-gruppen",
+          "question": "Welche Nachweise zeigen gezielt Hydroxygruppen (Alkohole), C=C-Doppelbindungen, Carbonsäuren und Ester an?",
+          "concept": "CAN-Test (Alkohole → rot), Bromwasser im Dunkeln (C=C → Entfärbung), Bromthymolblau (Säuren → gelb) und Rojahn-Test (Ester → Entfärbung beim Verseifen mit NaOH/Phenolphthalein).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CAN-Test (Alkohole → rot), Bromwasser im Dunkeln (C=C → Entfärbung), Bromthymolblau (Säuren → gelb) und Rojahn-Test (Ester → Entfärbung beim Verseifen mit NaOH/Phenolphthalein).",
+              "Für alle vier Stoffklassen wird ausschließlich feuchtes Kalkwasser verwendet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF370M4QEAXM6MKFJR",
+          "slug": "c12g-unbekannte-organik",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nachweise-funktionelle-gruppen",
+          "question": "Eine farblose Flüssigkeit entfärbt Bromwasser sofort, schlägt CAN von Gelb nach Rot um, gibt aber mit DNPH keinen Niederschlag. Welche Strukturelemente besitzt das Molekül?",
+          "concept": "Mindestens eine C=C-Doppelbindung und eine Hydroxygruppe (ungesättigter Alkohol), aber keine Aldehyd- oder Ketogruppe.",
+          "materiality": "material",
+          "sample_solution": "Das sofortige Entfärben von Bromwasser im Dunkeln belegt eine ungesättigte C=C-Mehrfachbindung; die Rotfärbung mit Cer(IV)-ammoniumnitrat weist auf eine OH-Gruppe (Alkohol) hin; das negative DNPH-Resultat schließt ein Carbonyl (Aldehyd/Keton) aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFCQR2JBQDXNP1XPDS",
+      "atom_uri": "urn:zam:atom:01M9EA42EFCQR2JBQDXNP1XPDS",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-validitaet-blindproben",
+      "title": "Validität von Analysen, Blind- und Vergleichsproben",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=validitaet-blindproben",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF3JN9BR4QH01HMT6X"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFY0WKQX760YWQK847",
+          "slug": "c12g-blindprobe-positivkontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=validitaet-blindproben",
+          "question": "Worin liegt die Aufgabe von Blindprobe (Negativkontrolle) und Vergleichsprobe (Positivkontrolle) beim qualitativen Nachweis?",
+          "concept": "Die Blindprobe schließt Verunreinigungen in Lösemittel/Reagenzien aus; die Vergleichsprobe beweist die grundsätzliche Funktion der Reagenzien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Blindprobe schließt Verunreinigungen in Lösemittel/Reagenzien aus; die Vergleichsprobe beweist die grundsätzliche Funktion der Reagenzien.",
+              "Beide Proben dienen ausschließlich dazu, die Hälfte des Analyten grundlos wegzukippen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFNS08JTSGHZDCZHRN",
+          "slug": "c12g-querreaktion-validitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=validitaet-blindproben",
+          "question": "Was gefährdet bei chemischen Schnelltests häufig die inhaltliche Validität?",
+          "concept": "Querreaktionen störender Begleit-Ionen oder mangelnde Spezifität ohne saubere Vorbehandlung oder Vergleichskontrolle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Querreaktionen störender Begleit-Ionen oder mangelnde Spezifität ohne saubere Vorbehandlung oder Vergleichskontrolle.",
+              "Dass man das Protokoll leserlich aufschreibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFMVTJSYW9K2091C8F",
+          "slug": "c12g-fehling-blind-analyse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=validitaet-blindproben",
+          "question": "Deine Blindprobe (nur destilliertes Wasser + Reagenz) fällt beim Nachweis unerwartet schwach positiv aus. Welche Konsequenz hat das für dein Ergebnis?",
+          "concept": "Das verwendete Reagenz oder Wasser ist verunreinigt bzw. zu heiß gekocht – das Probenergebnis ist so nicht valide und muss mit frischen Reagenzien wiederholt werden.",
+          "materiality": "material",
+          "sample_solution": "Eine positive Blindprobe belegt einen systematischen Fehler (Kontamination in Reagenz, Wasser oder Glasgerät). Daraus lässt sich für die eigentliche Analysenprobe kein gültiger Nachweis ableiten."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF8VNGXZJVRATKZ6CP",
+      "atom_uri": "urn:zam:atom:01M9EA42EF8VNGXZJVRATKZ6CP",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-chromatographie-auswertung",
+      "title": "Chromatographie (DC/HPLC): Polarität und R_f-Wert (eA)",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=chromatographie-auswertung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFCQR2JBQDXNP1XPDS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFEBMJ3HQE20330FQ0",
+          "slug": "c12-rf-wert-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=chromatographie-auswertung",
+          "question": "Wie ist der Retentionsfaktor R_f in der Dünnschichtchromatographie (DC) definiert?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "R_{\\text{f}} = \\frac{d_{\\text{Stoff}}}{d_{\\text{Laufmittel}}}",
+              "speech": "R f gleich Strecke des Stoffs durch Laufmittelstrecke"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "R_{\\text{f}} = \\frac{d_{\\text{Stoff}}}{d_{\\text{Laufmittel}}}",
+                  "speech": "R f gleich Strecke des Stoffs durch Laufmittelstrecke"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "R_{\\text{f}} = \\frac{d_{\\text{Laufmittel}}}{d_{\\text{Stoff}}}",
+                  "speech": "R f gleich Laufmittelstrecke durch Strecke des Stoffs"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFK53AD4DGMVVJS4ZM",
+          "slug": "c12g-dc-polaritaet-normalphase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=chromatographie-auswertung",
+          "question": "Welcher Stoff wandert auf einer polaren Kieselgel-Platte mit einem eher unpolaren Fließmittel (Normalphase) weiter nach oben (größerer R_f-Wert)?",
+          "concept": "Der unpolarere Stoff, weil er schwächer an das polare Kieselgel adsorbiert und sich bevorzugt im mobilen Fließmittel löst.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der unpolarere Stoff, weil er schwächer an das polare Kieselgel adsorbiert und sich bevorzugt im mobilen Fließmittel löst.",
+              "Der extrem stark polare Stoff, weil er an den Si–OH-Gruppen des Kieselgels festklebt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF7G895AMJMM1V450Y",
+          "slug": "c12g-dc-hplc-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=chromatographie-auswertung",
+          "question": "Warum misst eine HPLC (Hochleistungsflüssigkeitschromatographie) unter konstanten Bedingungen deutlich zuverlässiger als eine offene DC-Platte, und was gibt die Peakfläche an?",
+          "concept": "Die HPLC arbeitet in geschlossenen Stahlsäulen mit exakter Pumprate, Druckkontrolle und Detektor; das Integral (Peakfläche) ist proportional zur Stoffkonzentration.",
+          "materiality": "material",
+          "sample_solution": "Auf einer DC schwanken Sättigung der Kammer, Verdunstung und Auftragmenge leicht. In der HPLC bestimmt die Retentionszeit t_R die Substanz qualitativ, während die integrierte Peakfläche im Vergleich zu Kalibrierstandards direkt eine präzise quantitative Konzentrationsbestimmung ermöglicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFEM3E4V3S5H25Q9HR",
+      "atom_uri": "urn:zam:atom:01M9EA42EFEM3E4V3S5H25Q9HR",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-redox-titration-manganometrie",
+      "title": "Redox-Titration: Manganometrie und Elektronenbilanz (eA)",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=redox-titration-manganometrie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFCQR2JBQDXNP1XPDS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFKX1KVDXVJR6MKR5N",
+          "slug": "c12g-manganometrie-eigenindikator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=redox-titration-manganometrie",
+          "question": "Warum benötigt die Manganometrie mit KMnO₄ im schwefelsauren Milieu keinen zusätzlichen Farbindikator?",
+          "concept": "Tiefviolettes MnO₄⁻ wird zu nahezu farblosem Mn²⁺ reduziert; der erste überschüssige Tropfen KMnO₄ färbt die Lösung blassrosa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tiefviolettes MnO₄⁻ wird zu nahezu farblosem Mn²⁺ reduziert; der erste überschüssige Tropfen KMnO₄ färbt die Lösung blassrosa.",
+              "Weil sich sofort brauner Braunstein-Niederschlag als weißer Puffer bildet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFMSHQGQ0WTJZPWVCX",
+          "slug": "c12g-mno4-fe2-stoechiometrie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=redox-titration-manganometrie",
+          "question": "In welchem Stoffmengenverhältnis reagiert Permanganat (MnO₄⁻ → Mn²⁺) im Sauren mit Fe²⁺ (→ Fe³⁺)?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "n(\\text{Fe}^{2+}) = 5 \\cdot n(\\text{MnO}_4^{-})",
+              "speech": "Stoffmenge Eisen zwei plus gleich 5 mal Stoffmenge Permanganat"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "n(\\text{Fe}^{2+}) = 5 \\cdot n(\\text{MnO}_4^{-})",
+                  "speech": "Stoffmenge Eisen zwei plus gleich 5 mal Stoffmenge Permanganat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "n(\\text{Fe}^{2+}) = 2 \\cdot n(\\text{MnO}_4^{-})",
+                  "speech": "Stoffmenge Eisen zwei plus gleich 2 mal Stoffmenge Permanganat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFM50P4HMPJ2WFZJPK",
+          "slug": "c12g-warum-schwefelsaeure",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=redox-titration-manganometrie",
+          "question": "Warum säuert man bei der Manganometrie mit verdünnter Schwefelsäure statt Salzsäure an, und was passierte ohne Säurezusatz?",
+          "concept": "Ohne Säure entsteht unlöslicher brauner Braunstein (MnO₂), der den Endpunkt verdeckt; Salzsäure würde von MnO₄⁻ selbst zu Cl₂ oxidiert (Mehrverbrauch).",
+          "materiality": "material",
+          "sample_solution": "Permanganat braucht 8 H₃O⁺ pro MnO₄⁻ für die 5-Elektronen-Reduktion zu farblosem Mn²⁺. HCl liefert reduzierendes Chlorid (2 Cl⁻ → Cl₂ + 2 e⁻) als Störreaktion; HNO₃ ist selbst Oxidationsmittel. Daher eignet sich nur Schwefelsäure."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFDQAZ6FE8CRA2YFZA",
+      "atom_uri": "urn:zam:atom:01M9EA42EFDQAZ6FE8CRA2YFZA",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-komplexometrische-titration-edta",
+      "title": "Komplexometrische Titration mit EDTA und Wasserhärte (eA)",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexometrische-titration-edta",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFCQR2JBQDXNP1XPDS"
+        },
+        {
+          "atom_id": "01M9EA42EFW8SENV25P0PXK4A5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFTE8JF7S1V9C7YHWZ",
+          "slug": "c12g-edta-stoechiometrie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexometrische-titration-edta",
+          "question": "In welchem Stoffmengenverhältnis bindet EDTA⁴⁻ zweiwertige Kationen wie Ca²⁺ oder Mg²⁺ unabhängig von ihrer Ionenladung?",
+          "concept": "Immer exakt im Verhältnis 1 : 1, da EDTA ein sechszähniger Chelatligand ist und genau ein Metallion oktaedrisch umschließt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Immer exakt im Verhältnis 1 : 1, da EDTA ein sechszähniger Chelatligand ist und genau ein Metallion oktaedrisch umschließt.",
+              "Stets im Verhältnis 6 : 1 zugunsten von EDTA."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF28QX5BDRBWDF0TQ4",
+          "slug": "c12g-erio-t-umschlag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexometrische-titration-edta",
+          "question": "Welcher Farbumschlag von Eriochromschwarz T zeigt bei pH 10 den Äquivalenzpunkt der Wasserhärte-Titration mit EDTA an?",
+          "concept": "Von Weinrot (Mg-Indikator-Komplex) nach Reinblau (freier Indikator nach Verdrängung durch EDTA).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von Weinrot (Mg-Indikator-Komplex) nach Reinblau (freier Indikator nach Verdrängung durch EDTA).",
+              "Von Tiefblau nach Gelborange bei pH 1."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF56S7EGWCC5SMJC0Y",
+          "slug": "c12g-edta-puffer-zweck",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexometrische-titration-edta",
+          "question": "Begründe, warum vor einer komplexometrischen Wasserhärte-Titration ein NH₃/NH₄Cl-Puffer auf pH ≈ 10 eingestellt wird.",
+          "concept": "Sowohl die sechsfache Bindungsfähigkeit von EDTA (Deprotonierung zur vierfach geladenen Form) als auch der scharfe Farbumschlag von Erio T erfordern pH ≈ 10.",
+          "materiality": "material",
+          "sample_solution": "Im stark Sauren läge EDTA überwiegend protoniert vor und könnte Ca²⁺/Mg²⁺ nicht quantitativ binden; außerdem ändert Erio T seine Eigenfarbe je nach Protonierungsgrad und wechselt verlässlich nur um pH 10 von weinrotem Mg-Komplex zu reinem Blau."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFS80V3FCTH838TV2E",
+      "atom_uri": "urn:zam:atom:01M9EA42EFS80V3FCTH838TV2E",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-fotometrie-lambert-beer",
+      "title": "Fotometrie und Lambert-Beersches Gesetz (eA)",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fotometrie-lambert-beer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFJGV38F61PZ275RQN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Analytik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFTYTYS19HQ0B2GXE7",
+          "slug": "c12g-lambert-beer-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fotometrie-lambert-beer",
+          "question": "Wie lautet das Lambert-Beersche Gesetz für die gemessene Extinktion E?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E = \\varepsilon \\cdot c \\cdot d",
+              "speech": "E gleich Epsilon mal c mal d"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E = \\varepsilon \\cdot c \\cdot d",
+                  "speech": "E gleich Epsilon mal c mal d"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E = \\frac{\\varepsilon}{c \\cdot d}",
+                  "speech": "E gleich Epsilon durch Produkt aus c und d"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFYQT9HEPZ2V7DSSR1",
+          "slug": "c12g-fotometrie-wellenlaenge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fotometrie-lambert-beer",
+          "question": "Bei welcher Wellenlänge misst man bei einer Kalibriergeraden in der Fotometrie bevorzugt?",
+          "concept": "Beim Absorptionsmaximum λ_max des zu bestimmenden Farbstoffs bzw. Komplexes (höchste Empfindlichkeit und beste Linearität).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Absorptionsmaximum λ_max des zu bestimmenden Farbstoffs bzw. Komplexes (höchste Empfindlichkeit und beste Linearität).",
+              "Bei einer Wellenlänge, die vom Stoff überhaupt nicht absorbiert wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFHM7XYS69A8RB7YVV",
+          "slug": "c12g-lambert-beer-grenzen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=fotometrie-lambert-beer",
+          "question": "Erkläre, wie man mithilfe einer Verdünnungsreihe unbekannte Konzentrationen ermittelt und ab wann die Linearität des Lambert-Beerschen Gesetzes endet.",
+          "concept": "Man misst bekannte Standards gleicher Schichtdicke d, trägt E gegen c auf (Gerade durch den Ursprung) und liest die Probe ab; bei hohen Konzentrationen treten Abweichungen auf.",
+          "materiality": "material",
+          "sample_solution": "Die Kalibriergerade erlaubt durch Umkehrung (c = E ÷ (ε · d) bzw. Steigungsdivision) die Bestimmung der Probe. Zu hohe Konzentrationen (Eigenwechselwirkungen, Reflexion/Streuung oder chemische Gleichgewichtsverschiebungen) sowie nicht-monochromatisches Licht knicken die Gerade oberhalb ca. E > 1,5 ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFZD8N60EYCWPX0ZHJ",
+      "atom_uri": "urn:zam:atom:01M9EA42EFZD8N60EYCWPX0ZHJ",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-welle-teilchen-orbitale",
+      "title": "Welle-Teilchen-Dualismus, Unbestimmtheit und Orbitale",
+      "domain": "chemie/bindung",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=welle-teilchen-orbitale",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFH1M4KYNAQAH44QC5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFZGK9HCPE7BKYMQN2",
+          "slug": "c12g-psi-betragsquadrat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=welle-teilchen-orbitale",
+          "question": "Worin liegt die physikalische Bedeutung von Wellenfunktion ψ bzw. ihrem Betragsquadrat |ψ|²?",
+          "concept": "ψ trägt das Wellenvorzeichen (Phase +/−) für Überlagerungen; erst |ψ|² gibt die räumliche Aufenthaltswahrscheinlichkeitsdichte an.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ψ trägt das Wellenvorzeichen (Phase +/−) für Überlagerungen; erst |ψ|² gibt die räumliche Aufenthaltswahrscheinlichkeitsdichte an.",
+              "|ψ|² misst die exakte Temperatur des Elektrons im Inneren des Kerns."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFT2TGW2G2FA3TK8RY",
+          "slug": "c12g-heisenberg-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=welle-teilchen-orbitale",
+          "question": "Warum schließt die Heisenbergsche Unbestimmtheitsrelation feste Bohrsche Elektronenbahnen im Atom aus?",
+          "concept": "Ort und Impuls (Geschwindigkeit) eines Elektrons lassen sich nicht gleichzeitig beliebig scharf festlegen (Δx · Δp ≥ h ÷ 4π).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ort und Impuls (Geschwindigkeit) eines Elektrons lassen sich nicht gleichzeitig beliebig scharf festlegen (Δx · Δp ≥ h ÷ 4π).",
+              "Weil Elektronen überhaupt keine elektrische Ladung tragen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFAKJDD1DDBRZWF1FY",
+          "slug": "c12g-doppelspalt-elektronen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=welle-teilchen-orbitale",
+          "question": "Auch wenn Elektronen einzeln nacheinander auf einen Doppelspalt treffen, baut sich auf dem Schirm ein Interferenzmuster auf – verschwindet jedoch bei Spaltmessung. Erkläre dies.",
+          "concept": "Jedes Elektron breitet sich als Wahrscheinlichkeitswelle durch beide Spalte aus und interferiert mit sich selbst, solange keine Ortsmessung am Spalt erfolgt.",
+          "materiality": "material",
+          "sample_solution": "Ohne Detektor am Spalt überlagern sich beide Teilwellen konstruktiv und destruktiv. Eine genaue Ortsmessung am Spalt lokalisiert das Elektron als Teilchen auf einen Spalt und zerstört die Phaseninformation bzw. das Interferenzmuster."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF72M78K7MW0HB6E5P",
+      "atom_uri": "urn:zam:atom:01M9EA42EF72M78K7MW0HB6E5P",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-molekuelorbitale-lcao",
+      "title": "Molekülorbitale durch Linearkombination (LCAO)",
+      "domain": "chemie/bindung",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=molekuelorbitale-lcao",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFZD8N60EYCWPX0ZHJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFZPG61JE6CZSV2B2E",
+          "slug": "c12g-lcao-orbitalerhalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=molekuelorbitale-lcao",
+          "question": "Was entstehen im LCAO-Modell bei der Kombination von zwei energetisch und symmetrisch passenden Atomorbitalen?",
+          "concept": "Genau ein energieärmeres bindendes Molekülorbital (ohne Knotenebene zwischen den Kernen) und ein energiereicheres antibindendes MO (mit Knotenebene).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genau ein energieärmeres bindendes Molekülorbital (ohne Knotenebene zwischen den Kernen) und ein energiereicheres antibindendes MO (mit Knotenebene).",
+              "Vier völlig identische Atomorbitale ohne jede Energieaufspaltung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFCNQJS10Y22WT92YJ",
+          "slug": "c12g-sigma-vs-pi",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=molekuelorbitale-lcao",
+          "question": "Wie unterscheiden sich σ- und π-Molekülorbitale anhand ihrer Überlappung und Symmetrie?",
+          "concept": "σ-MOs sind rotationssymmetrisch entlang der Kernverbindungsachse (end-on), während π-MOs durch seitliche side-on-Überlappung mit Knotenebene in der Bindungsachse entstehen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "σ-MOs sind rotationssymmetrisch entlang der Kernverbindungsachse (end-on), während π-MOs durch seitliche side-on-Überlappung mit Knotenebene in der Bindungsachse entstehen.",
+              "π-MOs entstehen direkt auf der Kernachse aus reinen 1s-Orbitalen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF7XHD79F0Y3JM5DCV",
+          "slug": "c12g-bindung-warum-energie-sinkt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=molekuelorbitale-lcao",
+          "question": "Begründe elektrostatisch und wellenmechanisch, warum Elektronen im bindenden σ(1s)-MO die Gesamtenergie gegenüber zwei getrennten H-Atomen absenken.",
+          "concept": "Konstruktive Phasenüberlagerung erhöht die Elektronendichte zwischen den beiden positiv geladenen Kernen, schirmt deren Abstoßung ab und zieht beide Kerne an.",
+          "materiality": "material",
+          "sample_solution": "Addieren sich zwei gleichphasige Wellenfunktionen (+/+), wächst |ψ_A + ψ_B|² gerade im Bereich zwischen beiden Kernen deutlich an. Diese negative Ladungsbrücke wirkt gleichzeitig anziehend auf beide Protonen und senkt die potenzielle Energie; im antibindenden σ*-MO entsteht dagegen eine Knotenebene ohne Abschirmung."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF3FQKHKDZ71KNSY29",
+      "atom_uri": "urn:zam:atom:01M9EA42EF3FQKHKDZ71KNSY29",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-mo-schemata-zweite-periode",
+      "title": "MO-Energieniveauschemata, Bindungsordnung und O₂",
+      "domain": "chemie/bindung",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=mo-schemata-zweite-periode",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF72M78K7MW0HB6E5P"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF7719GJ9P59VEBH2K",
+          "slug": "c12g-bindungsordnung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=mo-schemata-zweite-periode",
+          "question": "Wie berechnet man im MO-Schema die formale Bindungsordnung BO aus bindenden (N_b) und antibindenden (N_a) Elektronen?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\text{BO} = \\frac{N_{\\text{b}} - N_{\\text{a}}}{2}",
+              "speech": "Bindungsordnung gleich N bindend minus N antibindend durch 2"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\text{BO} = \\frac{N_{\\text{b}} - N_{\\text{a}}}{2}",
+                  "speech": "Bindungsordnung gleich N bindend minus N antibindend durch 2"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\text{BO} = N_{\\text{b}} + N_{\\text{a}}",
+                  "speech": "Bindungsordnung gleich N bindend plus N antibindend"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFZDEQTEGGAPTMYK2A",
+          "slug": "c12g-sauerstoff-paramagnetisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=mo-schemata-zweite-periode",
+          "question": "Welches beobachtbare Phänomen von flüssigem Sauerstoff O₂ erklärt erst die MO-Theorie (und scheitert an der Lewis-Formel)?",
+          "concept": "Den Paramagnetismus von O₂: Zwei ungepaarte Elektronen besetzen gemäß der Hundschen Regel getrennt die entarteten π*(2p)-Orbitale.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Paramagnetismus von O₂: Zwei ungepaarte Elektronen besetzen gemäß der Hundschen Regel getrennt die entarteten π*(2p)-Orbitale.",
+              "Dass Sauerstoff überhaupt kein festes Molekül aus zwei Atomen bilden kann."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFJ2Q90P5MVVX7Q5SR",
+          "slug": "c12g-o2-n2-bo-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=mo-schemata-zweite-periode",
+          "question": "Vergleiche die Bindungsordnungen und Bindungsstärken von N₂, O₂ und F₂ anhand der Besetzung der Valenz-MOs.",
+          "concept": "N₂ erreicht BO = 3 (höchste Bindungsenergie), O₂ sinkt durch zwei π*-Elektronen auf BO = 2, F₂ durch zwei weitere π*-Elektronen auf BO = 1.",
+          "materiality": "material",
+          "sample_solution": "Von N₂ (10 Valenzelektronen) nach O₂ (12) und F₂ (14) treten zusätzliche Elektronen paarweise in die energetisch hochliegenden antibindenden π*-MOs ein. Dadurch fallen Bindungsordnung (3 → 2 → 1) und Bindungsdissoziationsenergie stetig ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF8JQQAZ8H703QRFR0",
+      "atom_uri": "urn:zam:atom:01M9EA42EF8JQQAZ8H703QRFR0",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-hybridisierung-molekuelbau",
+      "title": "Hybridisierung, Mehrfachbindungen und Delokalisierung",
+      "domain": "chemie/bindung",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=hybridisierung-molekuelbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF3FQKHKDZ71KNSY29"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFJ39G902GCFF6D26X",
+          "slug": "c12g-hybrid-geometrie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=hybridisierung-molekuelbau",
+          "question": "Welche idealen Bindungswinkel gehören an C-Atomen zur sp³-, sp²- und sp-Hybridisierung?",
+          "concept": "sp³: ca. 109,5° (tetraedrisch) · sp²: ca. 120° (trigonal planar) · sp: 180° (linear).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "sp³: ca. 109,5° (tetraedrisch) · sp²: ca. 120° (trigonal planar) · sp: 180° (linear).",
+              "sp³: 180° · sp²: 90° · sp: 109,5°."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF20WXJ8RGJXECNCBY",
+          "slug": "c12g-pi-bindungsarten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=hybridisierung-molekuelbau",
+          "question": "Wodurch unterscheiden sich konjugierte, isolierte und kumulierte Doppelbindungen?",
+          "concept": "Konjugiert: abwechselnd C=C–C=C (überlappende p-Orbitale); isoliert: durch sp³-CH₂ getrennt; kumuliert: direkt am selben sp-C-Atom (C=C=C).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Konjugiert: abwechselnd C=C–C=C (überlappende p-Orbitale); isoliert: durch sp³-CH₂ getrennt; kumuliert: direkt am selben sp-C-Atom (C=C=C).",
+              "Konjugierte Doppelbindungen enthalten ausschließlich sp³-C-Atome ohne p-Orbitale."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFK2R3ZE57FHF7YH1T",
+          "slug": "c12g-drehhemmung-alken",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=hybridisierung-molekuelbau",
+          "question": "Begründe mithilfe des Orbitalmodells, warum um die C=C-Doppelbindung in But-2-en im Gegensatz zu Ethan keine freie Drehbarkeit herrscht.",
+          "concept": "Eine Verdrehung um 90° hebt die seitliche p-Orbital-Überlappung der π-Bindung auf und kostet die hohe π-Bindungsenergie.",
+          "materiality": "material",
+          "sample_solution": "Die rotationssymmetrische σ-Bindung verträgt Drehungen problemlos. In der π-Bindung müssen beide unhybridisierten p-Orbitale jedoch parallel bleiben; eine Drehung um 90° zerreißt die Überlappung und erklärt die Stabilität getrennter cis/trans-Isomere."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFP9B8Z5F8M9ZX742W",
+      "atom_uri": "urn:zam:atom:01M9EA42EFP9B8Z5F8M9ZX742W",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-stoffklassen-wechselwirkungen",
+      "title": "Stoffklassen, Bindungsarten und Wechselwirkungen",
+      "domain": "chemie/bindung",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stoffklassen-wechselwirkungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF8JQQAZ8H703QRFR0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Chemische Bindung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFNQXBFV8RP7FBSDZ1",
+          "slug": "c12g-leitfaehigkeit-klassen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stoffklassen-wechselwirkungen",
+          "question": "Warum leiten Metalle bereits im festen Zustand elektrischen Strom, Salze jedoch nur geschmolzen oder in Lösung?",
+          "concept": "Metalle enthalten ein frei bewegliches Elektronengas; Salze haben erst beim Schmelzen/Lösen frei bewegliche Kationen und Anionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Metalle enthalten ein frei bewegliches Elektronengas; Salze haben erst beim Schmelzen/Lösen frei bewegliche Kationen und Anionen.",
+              "Weil Salze erst beim Erhitzen freie Protonen im Kern abspalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFASRNVDCSX92KGBMR",
+          "slug": "c12g-siedetemperatur-kraefte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stoffklassen-wechselwirkungen",
+          "question": "In welcher Reihenfolge steigen die Siedetemperaturen vergleichbar großer Moleküle nach Art ihrer zwischenmolekularen Kräfte?",
+          "concept": "London-Dispersions-Wechselwirkungen < Dipol-Dipol-Wechselwirkungen < Wasserstoffbrücken.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "London-Dispersions-Wechselwirkungen < Dipol-Dipol-Wechselwirkungen < Wasserstoffbrücken.",
+              "Wasserstoffbrücken < London-Dispersions-Wechselwirkungen < Metallbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFTVXDQ91JF0K0DM51",
+          "slug": "c12g-ethanol-vs-dimethylether",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stoffklassen-wechselwirkungen",
+          "question": "Ethanol (C₂H₅OH) und Dimethylether (CH₃OCH₃) haben dieselbe Summenformel und Molekülmasse, sieden aber bei +78 °C bzw. −24 °C. Erkläre den großen Unterschied.",
+          "concept": "Ethanol bildet starke zwischenmolekulare Wasserstoffbrücken über die O–H-Gruppe aus; Dimethylether besitzt nur Dipol-Dipol-Kräfte ohne H am Sauerstoff.",
+          "materiality": "material",
+          "sample_solution": "Wasserstoffbrücken erfordern ein an stark elektronegatives N, O oder F gebundenes H-Atom (H-Donator) sowie ein freies Elektronenpaar (H-Akzeptor). Da Dimethylether kein O–H-Wasserstoffatom besitzt, wirken zwischen seinen Molekülen keine Wasserstoffbrücken."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFM1YXE2PF9F45MKCJ",
+      "atom_uri": "urn:zam:atom:01M9EA42EFM1YXE2PF9F45MKCJ",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-rohstoffe-energietraeger",
+      "title": "Fossile und nachwachsende Rohstoffe bewerten",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=rohstoffe-energietraeger",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFH8CKAQRDACQD0DRR"
+        },
+        {
+          "atom_id": "01M9EA42EFP9B8Z5F8M9ZX742W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFSN03E41AVVQJC3V6",
+          "slug": "c12g-stofflich-vs-energetisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=rohstoffe-energietraeger",
+          "question": "Warum bezeichnet man das Verbrennen von Erdölprodukten und Altkunststoffen als besonders problematisch für die Chemieindustrie?",
+          "concept": "Der wertvolle gebundene Kohlenstoff geht direkt als CO₂ verloren, statt stofflich über Kaskadennutzung und Recycling als Grundstoff erhalten zu bleiben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der wertvolle gebundene Kohlenstoff geht direkt als CO₂ verloren, statt stofflich über Kaskadennutzung und Recycling als Grundstoff erhalten zu bleiben.",
+              "Weil beim Verbrennen von Kohlenwasserstoffen mehr Erdöl im Boden nachwächst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF6AH7E44S5VYCEHAH",
+          "slug": "c12g-ptx-stromherkunft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=rohstoffe-energietraeger",
+          "question": "Wovon hängt die reale CO₂-Bilanz strombasierter Power-to-Gas-Kraftstoffe (Methan aus H₂ + CO₂) entscheidend ab?",
+          "concept": "Von der Herkunft des Stroms für die Elektrolyse (erneuerbar vs. fossil) sowie von der Herkunft des eingesetzten CO₂.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Herkunft des Stroms für die Elektrolyse (erneuerbar vs. fossil) sowie von der Herkunft des eingesetzten CO₂.",
+              "Allein von der Farbe der Speichertanks."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFNT5EF3J8VA7SSZDE",
+          "slug": "c12g-bio-vs-fossil-abwaegung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=rohstoffe-energietraeger",
+          "question": "Bewerte Chancen und Zielkonflikte beim Ersatz fossiler Kunst- und Kraftstoffe durch nachwachsende Rohstoffe.",
+          "concept": "Pflanzliche Rohstoffe nutzen rezent gebundenes CO₂ und sind erneuerbar, konkurrieren bei Anbau im großen Maßstab aber mit Nahrungsflächen, Wasser und Biodiversität.",
+          "materiality": "material",
+          "sample_solution": "Nachwachsende Rohstoffe und Biogas schließen den Kohlenstoffkreislauf deutlich besser als fossiles Erdöl, wenn Abfall- und Reststoffe verwendet werden. Erst in Kombination mit Einsparung, Effizienzsteigerung und Recycling lassen sich die globalen Rohstoff- und Klimaziele ohne kritische Flächenkonkurrenz erreichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFQX1EFH1XATT43SD6",
+      "atom_uri": "urn:zam:atom:01M9EA42EFQX1EFH1XATT43SD6",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-systeme-energie-enthalpie",
+      "title": "Systeme, Innere Energie und Reaktionsenthalpie",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=systeme-energie-enthalpie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFM1YXE2PF9F45MKCJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF3JS584Q5338Z69N3",
+          "slug": "c12g-u-vs-h",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=systeme-energie-enthalpie",
+          "question": "Wodurch unterscheiden sich Änderung der Inneren Energie ΔrU und Reaktionsenthalpie ΔrH experimentell?",
+          "concept": "ΔrU misst die Wärme bei konstantem Volumen (ohne Volumenarbeit), ΔrH erfasst bei konstantem Druck Wärme plus Volumenarbeit (ΔrH = ΔrU + p · ΔV).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ΔrU misst die Wärme bei konstantem Volumen (ohne Volumenarbeit), ΔrH erfasst bei konstantem Druck Wärme plus Volumenarbeit (ΔrH = ΔrU + p · ΔV).",
+              "ΔrU gilt nur für Gase über 500 °C, ΔrH nur für Feststoffe im Vakuum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFHVRV6RZKVDXJZQ2D",
+          "slug": "c12g-kalorimetrie-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=systeme-energie-enthalpie",
+          "question": "Wie bestimmt man im Kalorimeter die molare Reaktionsenthalpie ΔrH aus der Erwärmung von Wasser (Masse m, c, ΔT, Umsatz n)?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta_{\\text{r}}H = -\\frac{m \\cdot c \\cdot \\Delta T}{n}",
+              "speech": "Delta r H gleich minus m mal c mal Delta T durch n"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}H = -\\frac{m \\cdot c \\cdot \\Delta T}{n}",
+                  "speech": "Delta r H gleich minus m mal c mal Delta T durch n"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}H = +m \\cdot c \\cdot \\Delta T \\cdot n",
+                  "speech": "Delta r H gleich plus m mal c mal Delta T mal n"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF9020YX4KBENYAFWR",
+          "slug": "c12g-systemtypen-abgrenzen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=systeme-energie-enthalpie",
+          "question": "Vergleiche ein offenes, ein geschlossenes und ein isoliertes System und ordne den Bindungsbegriff auf Reaktionsenthalpien an.",
+          "concept": "Offen: Energie + Stoff; geschlossen: nur Energie (Q + W); isoliert: gar kein Austausch. Bei exothermen Reaktionen (ΔrH < 0) gehen energiereiche Edukte in stabilere, energieärmere Produktbindungen über.",
+          "materiality": "material",
+          "sample_solution": "Läuft eine Verbrennung unter Volumenexpansion bei konstantem Außendruck in einem Kolben ab (geschlossenes System), verrichtet sie Volumenarbeit an der Umgebung; exakt diese erfasst die Enthalpie ΔrH gegenüber ΔrU. Stabile neue Bindungen der Produkte (wie in CO₂ und H₂O) bedingen ein tieferes Energieniveau als in den Edukten."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF873YV9ZVZ63F54XA",
+      "atom_uri": "urn:zam:atom:01M9EA42EF873YV9ZVZ63F54XA",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-satz-von-hess",
+      "title": "Satz von Hess und Standardbildungsenthalpien",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=satz-von-hess",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFQX1EFH1XATT43SD6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF5WPBF4QK99TVDVT7",
+          "slug": "c12g-hess-wegunabhaengig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=satz-von-hess",
+          "question": "Was besagt der Satz von Hess für die Reaktionsenthalpie ΔrH°?",
+          "concept": "Da Enthalpie eine Zustandsgröße ist, hängt ΔrH° nur vom Anfangs- und Endzustand ab und ist völlig unabhängig vom Reaktionsweg.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Da Enthalpie eine Zustandsgröße ist, hängt ΔrH° nur vom Anfangs- und Endzustand ab und ist völlig unabhängig vom Reaktionsweg.",
+              "Über Zwischenstufen verdoppelt sich der Enthalpieumsatz mit jedem zusätzlichen Reaktionsschritt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFEME0ET9EQZZRFD8P",
+          "slug": "c12g-hess-bildungsenthalpie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=satz-von-hess",
+          "question": "Wie berechnet man ΔrH° aus tabellierten Standardbildungsenthalpien ΔfH° (mit ΔfH°(Elemente) = 0)?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta_{\\text{r}}H^\\circ = \\sum \\nu_{\\text{P}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Prod}) - \\sum \\nu_{\\text{E}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Ed})",
+              "speech": "Delta r H null gleich Summe aller Produkte minus Summe aller Edukte mal Stöchiometriefaktoren"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}H^\\circ = \\sum \\nu_{\\text{P}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Prod}) - \\sum \\nu_{\\text{E}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Ed})",
+                  "speech": "Delta r H null gleich Summe aller Produkte minus Summe aller Edukte mal Stöchiometriefaktoren"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}H^\\circ = \\sum \\nu_{\\text{E}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Ed}) - \\sum \\nu_{\\text{P}} \\cdot \\Delta_{\\text{f}}H^\\circ(\\text{Prod})",
+                  "speech": "Delta r H null gleich Summe der Edukte minus Summe der Produkte"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFT8CQ1WRDJKTPN5RG",
+          "slug": "c12g-hess-elemente-null",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=satz-von-hess",
+          "question": "Warum ordnet man stabilsten Modifikationen reiner Elemente wie O₂(g) oder C(Graphit) den Wert ΔfH° = 0 kJ/mol zu, nicht aber Ozon O₃(g)?",
+          "concept": "Die Standardbildungsenthalpie bezieht sich auf die Bildung aus den stabilsten Elementformen bei 298 K und 1013 hPa; die Bildung von Ozon aus O₂ erfordert Energie (+142,7 kJ/mol).",
+          "materiality": "material",
+          "sample_solution": "Da ein stabilstes Element aus sich selbst ohne Reaktion hervorgeht, beträgt die Bildungsenthalpie null. Energetisch höhere Modifikationen wie Ozon oder Diamant liegen oberhalb der Referenz und tragen positive ΔfH°-Werte."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFV96DM3JVCVM12VAT",
+      "atom_uri": "urn:zam:atom:01M9EA42EFV96DM3JVCVM12VAT",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-alkane-alkene-mechanismen",
+      "title": "Reaktionen von Alkanen und Alkenen: S_R vs. A_E",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=alkane-alkene-mechanismen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF873YV9ZVZ63F54XA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFGPYC6N09VGMY743H",
+          "slug": "c12g-sr-vs-ae-beobachtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=alkane-alkene-mechanismen",
+          "question": "Woran unterscheidet man experimentell die radikalische Substitution (Alkan + Br₂ + Licht) von der elektrophilen Addition (Alken + Br₂ im Dunkeln)?",
+          "concept": "Alkan + Br₂ reagiert erst unter Licht unter HBr-Gasentwicklung; Alken + Br₂ entfärbt im Dunkeln sofort ohne HBr-Abspaltung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alkan + Br₂ reagiert erst unter Licht unter HBr-Gasentwicklung; Alken + Br₂ entfärbt im Dunkeln sofort ohne HBr-Abspaltung.",
+              "Alkene benötigen grelles UV-Licht und setzen immer H₂-Gas frei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFXWJB75R95JMNZF2N",
+          "slug": "c12g-markownikow-carbenium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=alkane-alkene-mechanismen",
+          "question": "Wie begründet man auf Teilchenebene die Markownikow-Regel bei der Addition von HBr an Propen?",
+          "concept": "Das Proton lagert sich so an das endständige C-1-Atom an, dass als Zwischenstufe das stabilere sekundäre statt des primären Carbenium-Ions entsteht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Proton lagert sich so an das endständige C-1-Atom an, dass als Zwischenstufe das stabilere sekundäre statt des primären Carbenium-Ions entsteht.",
+              "Weil Bromid-Ionen immer vor den Protonen angreifen und primäre Kationen bevorzugen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFV1M215XRNJ0AB565",
+          "slug": "c12g-homolyse-vs-heterolyse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=alkane-alkene-mechanismen",
+          "question": "Vergleiche die Bindungsspaltung von Br₂ beim Start von S_R gegenüber A_E und belege den Kettencharakter der S_R durch typische Nebenprodukte.",
+          "concept": "Bei S_R erfolgt durch UV-Licht eine symmetrische Homolyse in zwei Br·-Radikale (Kettenabbruch liefert z. B. Ethan aus 2 ·CH₃); bei A_E polarisiert die π-Bindung Br₂ heterolytisch in Ionen.",
+          "materiality": "material",
+          "sample_solution": "In der S_R-Kettenreaktion regeneriert jeder Fortpflanzungsschritt ein neues Br·-Radikal, bis zwei Radikale zum Kettenabbruch rekombinieren (Nachweis von C₂H₆ bei Methan-Chlorierung). Bei A_E bildet die π-Elektronenwolke im Dunkeln mit Br₂ direkt ein zyklisches Bromonium-Ion, das Br⁻ rückseitig öffnet."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF0FY0S1AR7HK306R6",
+      "atom_uri": "urn:zam:atom:01M9EA42EF0FY0S1AR7HK306R6",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-halogenkohlenwasserstoffe",
+      "title": "Halogenkohlenwasserstoffe (HKW) in Technik und Umwelt",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=halogenkohlenwasserstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFV96DM3JVCVM12VAT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFN286Y2PD3E0C90VY",
+          "slug": "c12g-fckw-stratospaere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=halogenkohlenwasserstoffe",
+          "question": "Warum zerstören ausgerechnet chemisch extrem stabile FCKW die stratosphärische Ozonschicht so verheerend?",
+          "concept": "Weil sie unzersetzt bis in die Stratosphäre aufsteigen und dort unter energiereicher UV-Strahlung katalytisch wirkende Cl·-Radikale abspalten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil sie unzersetzt bis in die Stratosphäre aufsteigen und dort unter energiereicher UV-Strahlung katalytisch wirkende Cl·-Radikale abspalten.",
+              "Weil FCKW sofort in Bodennähe explodieren und Sauerstoff auffressen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFDJXVVJ9HBWPR83CK",
+          "slug": "c12g-odp-vs-gwp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=halogenkohlenwasserstoffe",
+          "question": "Welcher Umwelt-Zielkonflikt zeigte sich beim Umstieg von FCKW auf viele gesättigte teilfluorierte Kältemittel (HFKW)?",
+          "concept": "HFKW haben zwar ODP = 0 (keine Chlor-Ozonzerstörung), besitzen aber durch langlebige C–F-Bindungen meist ein extrem hohes Treibhauspotential (GWP).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "HFKW haben zwar ODP = 0 (keine Chlor-Ozonzerstörung), besitzen aber durch langlebige C–F-Bindungen meist ein extrem hohes Treibhauspotential (GWP).",
+              "HFKW sind zu instabil und gefrieren bereits bei 150 °C zu Feststoffen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFBH01KEX2511J33M9",
+          "slug": "c12g-hkw-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=halogenkohlenwasserstoffe",
+          "question": "Wäge am Beispiel von Kältemitteln (FCKW, HFKW, natürliche Kältemittel wie R290/Propan) Nutzen, Risiken und Quellenprüfung ab.",
+          "concept": "Technische Stabilität muss gegen Umweltpersistenz, ODP und GWP sowie Brennbarkeit abgewogen werden – auf Basis geprüfter Behörden- oder Institutsdaten.",
+          "materiality": "material",
+          "sample_solution": "Während PTFE (C–F-Bindungen) durch hohe Inertheit im Alltag glänzt, reichern sich flüchtige halogenierte Gase in der Atmosphäre an. Moderne Anlagen weichen daher bei geprüfter Sicherheitstechnik auf kurzkettige ungesättigte HFOs oder natürliche Kältemittel wie Propan (R290, sehr kleines GWP) oder CO₂ aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EF9XWMBGEJ9701QRX7",
+      "atom_uri": "urn:zam:atom:01M9EA42EF9XWMBGEJ9701QRX7",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-aromaten-benzol-mesomerie",
+      "title": "Aromaten, Benzol, Mesomerie und Orbitalmodell (eA)",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=aromaten-benzol-mesomerie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF0FY0S1AR7HK306R6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFE2FNH5VT2Z7FP4WV",
+          "slug": "c12g-benzol-hueckel-stabil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=aromaten-benzol-mesomerie",
+          "question": "Welche Kennzeichen erklären die besondere Stabilität des Benzolrings im erweiterten Orbital- und Mesomeriemodell?",
+          "concept": "Sechs sp²-C-Atome im ebenen Sechsring tragen sechs durchgehend delokalisierte π-Elektronen (Hückel-Regel 4n + 2), mit 6 gleichen C–C-Abständen (139 pm) und ca. 152 kJ/mol Mesomerieenergie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sechs sp²-C-Atome im ebenen Sechsring tragen sechs durchgehend delokalisierte π-Elektronen (Hückel-Regel 4n + 2), mit 6 gleichen C–C-Abständen (139 pm) und ca. 152 kJ/mol Mesomerieenergie.",
+              "Drei abwechselnd hin- und herspringende reine Doppelbindungen zwischen sp³-C-Atomen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFEVM54GJ89BXHDXEC",
+          "slug": "c12g-mesomerie-kein-gg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=aromaten-benzol-mesomerie",
+          "question": "Was unterscheidet den Mesomeriepfeil (↔) grundsätzlich von einem chemischen Gleichgewichtspfeil (⇄)?",
+          "concept": "Mesomere Grenzstrukturen sind papierene Hilfskonstrukte ein und desselben realen Elektronenzustands (Hybrid), keine umklappenden Moleküle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mesomere Grenzstrukturen sind papierene Hilfskonstrukte ein und desselben realen Elektronenzustands (Hybrid), keine umklappenden Moleküle.",
+              "Beim Mesomeriepfeil wechselt Benzol jede Millisekunde zwischen zwei unterschiedlichen chemischen Stoffen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF806EB5B64YPSD1GH",
+          "slug": "c12g-hydrierungsenthalpie-benzol",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=aromaten-benzol-mesomerie",
+          "question": "Wie lässt sich die Mesomerieenergie von Benzol (≈ 152 kJ/mol) experimentell aus Hydrierungsenthalpien bestimmen?",
+          "concept": "Man vergleicht die dreifache Hydrierungsenthalpie von Cyclohexen (3 · (−120) = −360 kJ/mol) mit der real gemessenen Hydrierungsenthalpie von Benzol (−208 kJ/mol).",
+          "materiality": "material",
+          "sample_solution": "Da beide Reaktionen zum selben Produkt Cyclohexan führen, misst die Differenz von |−360 − (−208)| = 152 kJ/mol direkt, um wie viel stabiler (energieärmer) das reale delokalisierte Benzol gegenüber drei isolierten C=C-Doppelbindungen ist. Zudem gilt bei der Auswahl wahrscheinlicher Grenzformeln: volle Oktette und geringe Ladungstrennung dominieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFFZ2D2PTE4T8D6K5F",
+      "atom_uri": "urn:zam:atom:01M9EA42EFFZ2D2PTE4T8D6K5F",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-induktive-mesomere-effekte",
+      "title": "Induktive und mesomere Effekte: Acidität, Basizität, Dirigierung (eA)",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=induktive-mesomere-effekte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EF9XWMBGEJ9701QRX7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EFDB4XT8QWDH2WTZ5X",
+          "slug": "c12g-aciditaet-effekte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=induktive-mesomere-effekte",
+          "question": "Warum ist Trichloressigsäure (Cl₃C–COOH) viel saurer als Essigsäure, und Phenol viel saurer als Ethanol?",
+          "concept": "Elektronenziehende −I-Effekte (z. B. Cl) bzw. mesomere Ladungsdelokalisierung der negativen Ladung über den Benzolring (Phenolat-Ion) stabilisieren die konjugierte Base.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektronenziehende −I-Effekte (z. B. Cl) bzw. mesomere Ladungsdelokalisierung der negativen Ladung über den Benzolring (Phenolat-Ion) stabilisieren die konjugierte Base.",
+              "Weil Chloratome und Benzolringe zusätzliche Protonen aus dem Lösungsmittel abspalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFYJ2V1XC36WP1ACKW",
+          "slug": "c12g-basizitaet-anilin-dirigierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=induktive-mesomere-effekte",
+          "question": "Wie wirkt das freie Elektronenpaar der –NH₂-Gruppe bei Anilin auf dessen Basizität und bei der Zweitsubstitution?",
+          "concept": "Durch den +M-Effekt delokalisiert das Elektronenpaar teilweise in den Ring (Basizität sinkt vs. Cyclohexylamin) und dirigiert Zweitsubstituenten ortho/para.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch den +M-Effekt delokalisiert das Elektronenpaar teilweise in den Ring (Basizität sinkt vs. Cyclohexylamin) und dirigiert Zweitsubstituenten ortho/para.",
+              "Es zieht Elektronen aus dem Ring heraus und lenkt streng in die meta-Position."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFJS18P6YH03CTD8WG",
+          "slug": "c12g-zweitsubstitution-o-p-m",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=induktive-mesomere-effekte",
+          "question": "Begründe den Unterschied zwischen Toluol (+I) und Nitrobenzol (−I/−M) bei der Zweitsubstitution sowie die Sonderrolle von Chlorbenzol.",
+          "concept": "Toluol aktiviert und dirigiert ortho/para; Nitrobenzol desaktiviert und dirigiert meta; Chlor desaktiviert durch −I, lenkt aber durch seinen +M-Effekt im σ-Komplex ebenfalls ortho/para.",
+          "materiality": "material",
+          "sample_solution": "Elektronenschiebende Substituenten (+I/+M) stabilisieren gerade bei ortho- und para-Angriff die positive Ladung im σ-Komplex. Stark ziehende −M-Gruppen (–NO₂) entziehen speziell ortho/para Elektronendichte, sodass meta vergleichsweise am wenigsten ungünstig bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFPEF9HRE1HZXCTHSW",
+      "atom_uri": "urn:zam:atom:01M9EA42EFPEF9HRE1HZXCTHSW",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-elektrophile-aromatische-substitution",
+      "title": "Elektrophile aromatische Substitution (S_EAr) & SSS/KKK (eA)",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektrophile-aromatische-substitution",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFFZ2D2PTE4T8D6K5F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EF0PFXZSTETYKQ3PSD",
+          "slug": "c12g-sear-rearomatisierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektrophile-aromatische-substitution",
+          "question": "Warum verliert der σ-Komplex im letzten Schritt von Benzol + Br₂/FeBr₃ ein Proton (H⁺), statt einfach Br⁻ zu addieren?",
+          "concept": "Nur durch Abspaltung von H⁺ (Substitution) wird das energetisch extrem günstige aromatische π-Sextett (Mesomerieenergie) wiederhergestellt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur durch Abspaltung von H⁺ (Substitution) wird das energetisch extrem günstige aromatische π-Sextett (Mesomerieenergie) wiederhergestellt.",
+              "Weil Bromid-Ionen niemals mit Kohlenstoff reagieren können."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EFTFPSVQV47RB2W4FD",
+          "slug": "c12g-sss-kkk-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektrophile-aromatische-substitution",
+          "question": "Wohin lenken die Bedingungen KKK (Kälte, Katalysator) bzw. SSS (Siedehitze, Sonnenlicht) bei der Bromierung von Toluol?",
+          "concept": "KKK → Substitution im Kern (S_EAr, Bromtoluole); SSS → radikalische Substitution in der Seitenkette (S_R, Benzylbromid).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "KKK → Substitution im Kern (S_EAr, Bromtoluole); SSS → radikalische Substitution in der Seitenkette (S_R, Benzylbromid).",
+              "KKK greift ausschließlich die Methylgruppe an; SSS bromiert im Ring an Position 3."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EF5FWH9MXXJHQVMNJQ",
+          "slug": "c12g-sear-mechanismus-komplett",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=elektrophile-aromatische-substitution",
+          "question": "Beschreibe die vier Schritte der Bromierung von Benzol mit FeBr₃ und erkläre die Rolle von FeBr₃ im Energiediagramm.",
+          "concept": "1. Polarisierung/Aktivierung von Br₂ durch Lewis-Säure FeBr₃, 2. π-Komplex, 3. mesomeriestabilisierter sp³-σ-Komplex (Energieminimum), 4. H⁺-Eliminierung zur Rearomatisierung und Katalysator-Regeneration.",
+          "materiality": "material",
+          "sample_solution": "Ohne FeBr₃ reicht die Polarität von Br₂ nicht für das stabile Benzol-π-System aus. Nach Bildung des kationischen σ-Komplexes ist das angegriffene C-Atom vorübergehend sp³-hybridisiert; das Rückgewinnen von ca. 152 kJ/mol Mesomerieenergie treibt im letzten Schritt die Protonenabspaltung an."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EFANS5050CHAPS7HKC",
+      "atom_uri": "urn:zam:atom:01M9EA42EFANS5050CHAPS7HKC",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-nukleophile-substitution-aromaten",
+      "title": "Nukleophile Substitution (S_N1 / S_N2) & Aromaten im Alltag (eA)",
+      "domain": "chemie/kohlenwasserstoffe",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nukleophile-substitution-aromaten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFPEF9HRE1HZXCTHSW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGKEDQ5PWT34PBPWHH",
+          "slug": "c12g-sn2-vs-sn1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nukleophile-substitution-aromaten",
+          "question": "Worin unterscheiden sich der S_N2- und S_N1-Mechanismus bei Halogenalkanen?",
+          "concept": "S_N2 läuft einstufig über gleichzeitigen Rückseitenangriff (primäre Substrate, v ~ c(Sub)·c(Nu)); S_N1 zweistufig über ein planares Carbenium-Ion (tertiäre Substrate, v ~ c(Sub)).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "S_N2 läuft einstufig über gleichzeitigen Rückseitenangriff (primäre Substrate, v ~ c(Sub)·c(Nu)); S_N1 zweistufig über ein planares Carbenium-Ion (tertiäre Substrate, v ~ c(Sub)).",
+              "S_N1 erfolgt einstufig von der Rückseite, S_N2 bildet stets tertiäre Carbenium-Ionen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGS24C4T0EJW7MSFES",
+          "slug": "c12g-sn-donator-akzeptor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nukleophile-substitution-aromaten",
+          "question": "Wie ordnet man eine nukleophile Substitution dem Donator-Akzeptor-Prinzip zu?",
+          "concept": "Das Nukleophil wirkt mit seinem freien Elektronenpaar als Elektronenpaardonator und greift das positiv polarisierte C-Atom (Elektrophil = Elektronenpaarakzeptor) an.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Nukleophil wirkt mit seinem freien Elektronenpaar als Elektronenpaardonator und greift das positiv polarisierte C-Atom (Elektrophil = Elektronenpaarakzeptor) an.",
+              "Das Halogenid verlässt das Molekül durch Aufnahme zusätzlicher Protonen vom Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGB0KWYT69PSSZG0FB",
+          "slug": "c12g-aromaten-gesundheit-industrie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nukleophile-substitution-aromaten",
+          "question": "Vergleiche die industrielle Bedeutung und Gesundheitsproblematik wichtiger Aromaten anhand von Benzol, Styrol und Benzoesäure.",
+          "concept": "Benzol ist knochenmarksschädigend und krebserregend (stark eingeschränkt); Styrol ist zentrales Polymer-Monomer (Polystyrol, Reiz-/Schutzregeln); Benzoesäure (E 210) wird breit als Konservierungsstoff genutzt.",
+          "materiality": "material",
+          "sample_solution": "Schon der Substituent am Benzolring verändert Abbauwege im Stoffwechsel und Toxizität grundlegend. Während unsubstituiertes Benzol durch kritische Epoxid-Metabolite kanzerogen wirkt und substituiert wird, dienen funktionalisierte Aromaten gezielt als Kunststoffe, Pharmazeutika oder zugelassene Zusatzstoffe."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGN1B4N9WP98GSZS57",
+      "atom_uri": "urn:zam:atom:01M9EA42EGN1B4N9WP98GSZS57",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-reaktionsgeschwindigkeit-diagramme",
+      "title": "Mittlere und momentane Reaktionsgeschwindigkeit",
+      "domain": "chemie/kinetik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=reaktionsgeschwindigkeit-diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EFQX1EFH1XATT43SD6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGAMKDV7PP5D7QYY3F",
+          "slug": "c12g-mittlere-v-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=reaktionsgeschwindigkeit-diagramme",
+          "question": "Wie berechnet man die mittlere Reaktionsgeschwindigkeit v̄ über das Zeitintervall Δt aus gebildeter Produktkonzentration oder Gasvolumen?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\bar{v} = \\frac{\\Delta c}{\\Delta t} \\quad \\text{bzw.} \\quad \\frac{\\Delta V}{\\Delta t}",
+              "speech": "v quer gleich Delta c durch Delta t beziehungsweise Delta V durch Delta t"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\bar{v} = \\frac{\\Delta c}{\\Delta t} \\quad \\text{bzw.} \\quad \\frac{\\Delta V}{\\Delta t}",
+                  "speech": "v quer gleich Delta c durch Delta t beziehungsweise Delta V durch Delta t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\bar{v} = \\Delta c \\cdot \\Delta t",
+                  "speech": "v quer gleich Delta c mal Delta t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGG4HM1NDJFZ0VNHVH",
+          "slug": "c12g-momentan-tangente",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=reaktionsgeschwindigkeit-diagramme",
+          "question": "Wie liest man die momentane Reaktionsgeschwindigkeit v(t) aus einem c(t)- oder V(t)-Diagramm ab?",
+          "concept": "Als Steigung der angelegten Tangente im betrachteten Zeitpunkt t (meist maximal bei t = 0 s).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Steigung der angelegten Tangente im betrachteten Zeitpunkt t (meist maximal bei t = 0 s).",
+              "Als Fläche unter der Kurve zwischen zwei Messpunkten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG97C8FEW3CNQW9739",
+          "slug": "c12g-v-abnahme-verlauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=reaktionsgeschwindigkeit-diagramme",
+          "question": "Begründe auf Teilchenebene, warum die Tangentensteigung einer V(t)-Kurve bei fortschreitender Reaktion abnimmt, bis die Kurve waagerecht verläuft.",
+          "concept": "Durch den Verbrauch von Edukten sinkt deren Konzentration, sodass weniger wirksame Zusammenstöße pro Sekunde erfolgen, bis bei Verbrauch eines Edukts v = 0 wird.",
+          "materiality": "material",
+          "sample_solution": "Zu Beginn (t = 0) ist die Eduktkonzentration maximal und die Kurve am steilsten. Mit fortschreitendem Umsatz verdünnen sich die Reaktanden, die Stoßfrequenz pro Volumen sinkt stetig ab und endet bei vollständiger Umsetzung in der Waagerechten."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGNA0R7RFVZ5WKT4SA",
+      "atom_uri": "urn:zam:atom:01M9EA42EGNA0R7RFVZ5WKT4SA",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-stosstheorie-reaktionsbedingungen",
+      "title": "Stoßtheorie, RGT-Regel und Reaktionsbedingungen",
+      "domain": "chemie/kinetik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stosstheorie-reaktionsbedingungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGN1B4N9WP98GSZS57"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGJWQKRBETQ09YNCNX",
+          "slug": "c12g-stosstheorie-bedingungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stosstheorie-reaktionsbedingungen",
+          "question": "Welche beiden Voraussetzungen verlangt die Stoßtheorie für einen produktbildenden Zusammenstoß?",
+          "concept": "Eine Stoßenergie mindestens so groß wie die Aktivierungsenergie E_A sowie eine günstige räumliche Orientierung der Stoßpartner.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Stoßenergie mindestens so groß wie die Aktivierungsenergie E_A sowie eine günstige räumliche Orientierung der Stoßpartner.",
+              "Lediglich eine Temperatur oberhalb von 100 °C unabhängig von der Stoßrichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGM174S1F4D9KYRMEQ",
+          "slug": "c12g-maxwell-boltzmann-t",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stosstheorie-reaktionsbedingungen",
+          "question": "Warum steigert schon eine kleine Temperaturerhöhung (+10 K) die Reaktionsgeschwindigkeit oft um den Faktor 2 bis 3 (RGT-Regel)?",
+          "concept": "Die Maxwell-Boltzmann-Verteilung vergrößert am Hochenergie-Ende den Anteil der Teilchen mit E ≥ E_A überproportional stark.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Maxwell-Boltzmann-Verteilung vergrößert am Hochenergie-Ende den Anteil der Teilchen mit E ≥ E_A überproportional stark.",
+              "Weil sich bei +10 K die Masse jedes Teilchens verdoppelt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG2CK89744XMKD490E",
+          "slug": "c12g-einfluss-vier-faktoren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=stosstheorie-reaktionsbedingungen",
+          "question": "Erkläre mithilfe der Stoßtheorie, wie Erhöhung von Konzentration, Gasdruck und Zerteilungsgrad einerseits sowie Temperaturerhöhung andererseits die Geschwindigkeit steigern.",
+          "concept": "Konzentration, Druck (Gase) und Zerteilungsgrad (Feststoffe) vervielfachen die Häufigkeit der Zusammenstöße pro Sekunde; die Temperatur erhöht zusätzlich massiv den wirksamen Bruchteil mit E ≥ E_A.",
+          "materiality": "material",
+          "sample_solution": "Bei der Planung eines hypothesengeleiteten Experiments darf man nur einen Faktor (z. B. Zerteilungsgrad bei gleicher Masse) variieren und muss T, c und Volumen konstant halten, um den jeweiligen Stoßtheorie-Effekt sauber nachzuweisen."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGDZTPKPF88QZFZMHT",
+      "atom_uri": "urn:zam:atom:01M9EA42EGDZTPKPF88QZFZMHT",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-katalyse-abgaskatalysator",
+      "title": "Katalyse und Bewertung am Autoabgaskatalysator",
+      "domain": "chemie/kinetik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=katalyse-abgaskatalysator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGNA0R7RFVZ5WKT4SA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb6",
+          "topic_title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EG5YK50YQPJWQ44V9P",
+          "slug": "c12g-katalysator-ea-dh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=katalyse-abgaskatalysator",
+          "question": "Was verändert ein Katalysator an einer chemischen Reaktion und was bleibt zwingend unverändert?",
+          "concept": "Er eröffnet einen alternativen Reaktionsweg mit kleinerer Aktivierungsenergie E_A; die Reaktionsenthalpie ΔrH und seine eigene Masse am Ende bleiben unverändert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er eröffnet einen alternativen Reaktionsweg mit kleinerer Aktivierungsenergie E_A; die Reaktionsenthalpie ΔrH und seine eigene Masse am Ende bleiben unverändert.",
+              "Er verwandelt endotherme Reaktionen in exotherme und verbraucht sich vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGJGD9BAEZ6YYZ535Z",
+          "slug": "c12g-dreiwegekatalysator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=katalyse-abgaskatalysator",
+          "question": "Welche drei Schadstoffgruppen baut ein Dreiwege-Abgaskatalysator an seiner Pt/Pd/Rh-Oberfläche gleichzeitig ab?",
+          "concept": "CO (→ CO₂), unverbrannte Kohlenwasserstoffe C_xH_y (→ CO₂ + H₂O) und Stickoxide NO_x (→ N₂).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CO (→ CO₂), unverbrannte Kohlenwasserstoffe C_xH_y (→ CO₂ + H₂O) und Stickoxide NO_x (→ N₂).",
+              "Nur Wasserdampf und Sauerstoff zu Ozon."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGXTXW2VW7WJCF5B1M",
+          "slug": "c12g-kat-oekologisch-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=katalyse-abgaskatalysator",
+          "question": "Bewerte den Einsatz von Katalysatoren in Technik und Verkehr (Abgaskatalysator vs. Industrieprozess) unter ökologischen Gesichtspunkten.",
+          "concept": "Katalysatoren senken akut toxische Abgase und industrielle Reaktionstemperaturen drastisch; dem stehen knappe Edelmetall-Ressourcen, Kaltstartlücken und fortbestehendes CO₂ gegenüber.",
+          "materiality": "material",
+          "sample_solution": "Heterogene Katalysatoren arbeiten über Adsorption an einer großen porösen Oberfläche, die durch Katalysatorgifte (z. B. Blei) blockiert werden kann. Ökologisch sparen sie enorme Prozessenergie in der Chemieproduktion und entgiften Abgase, lösen aber bei Verbrennern die CO₂-Emission nicht und brauchen Edelmetall-Recycling."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGXSPS2DG5SAMP83NX",
+      "atom_uri": "urn:zam:atom:01M9EA42EGXSPS2DG5SAMP83NX",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-dynamisches-gleichgewicht",
+      "title": "Reversible Reaktionen und dynamisches Gleichgewicht",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=dynamisches-gleichgewicht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGDZTPKPF88QZFZMHT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGMQTM1XKKZPNN5S04",
+          "slug": "c12g-dynamisches-gleichgewicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=dynamisches-gleichgewicht",
+          "question": "Was charakterisiert ein homogenes chemisches System im dynamischen Gleichgewicht auf Teilchen- und Stoffebene?",
+          "concept": "Hin- und Rückreaktion laufen mit exakt gleicher Geschwindigkeit (v_hin = v_rück > 0), sodass alle Konzentrationen makroskopisch konstant bleiben.",
+          "replaces": [
+            "01K8GC50000000000000000J01"
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hin- und Rückreaktion laufen mit exakt gleicher Geschwindigkeit (v_hin = v_rück > 0), sodass alle Konzentrationen makroskopisch konstant bleiben.",
+              "Beide Reaktionen kommen komplett zum Stillstand (v_hin = v_rück = 0), und alle Stoffe liegen im Verhältnis 1 : 1 vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG7HNRKCCP52ZCQD5W",
+          "slug": "c12g-gg-geschlossen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=dynamisches-gleichgewicht",
+          "question": "Warum stellt sich bei Kalk + Salzsäure (CaCO₃ + 2 HCl → CO₂ ↑) im offenen Gefäß kein chemisches Gleichgewicht ein?",
+          "concept": "Weil gasförmiges CO₂ entweicht – nur in einem geschlossenen System bleibt es für die Rückreaktion verfügbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil gasförmiges CO₂ entweicht – nur in einem geschlossenen System bleibt es für die Rückreaktion verfügbar.",
+              "Weil die Temperatur unter 100 °C liegt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG44Y9GYQZX7HCEXQQ",
+          "slug": "c12g-stoff-vs-teilchen-gg",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=dynamisches-gleichgewicht",
+          "question": "Begründe anhand eines Experiments mit zwei gegensätzlichen Startzusammensetzungen (reine Edukte vs. reine Produkte), dass sich derselbe Gleichgewichtszustand einstellt.",
+          "concept": "Bei identischer Gesamtatomzahl, gleichem Volumen und gleicher Temperatur streben beide Ansätze aufeinander zu bis v_hin = v_rück – die makroskopischen Endkonzentrationen sind identisch.",
+          "materiality": "material",
+          "sample_solution": "Ob man bei einer Veresterung von Carbonsäure + Alkohol oder von reinem Ester + Wasser gleicher Stöchiometrie startet: Beide Wege erreichen bei derselben Temperatur dieselbe Gleichgewichtszusammensetzung. Die Teilchenebene bleibt aktiv (v_hin = v_rück > 0), obwohl c(t) auf Stoffebene ruht."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGN5AN9C2X6JBF8F3G",
+      "atom_uri": "urn:zam:atom:01M9EA42EGN5AN9C2X6JBF8F3G",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-prinzip-le-chatelier",
+      "title": "Prinzip von Le Chatelier (Einfluss von Außenfaktoren)",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=prinzip-le-chatelier",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGXSPS2DG5SAMP83NX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EG5J082VSF6GXVWK0R",
+          "slug": "c12g-le-chatelier-temperatur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=prinzip-le-chatelier",
+          "question": "Wie verschiebt sich die Gleichgewichtslage einer exothermen Reaktion (ΔrH < 0) bei Erhöhung der Temperatur?",
+          "concept": "Das Gleichgewicht verschiebt sich auf die Seite der Edukte, weil die wärmeaufnehmende (endotherme) Rückreaktion begünstigt wird.",
+          "replaces": [
+            "01K8GC50000000000000000J03"
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Gleichgewicht verschiebt sich auf die Seite der Edukte, weil die wärmeaufnehmende (endotherme) Rückreaktion begünstigt wird.",
+              "Das Gleichgewicht verschiebt sich stärker auf die Seite der Produkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGAMJ7GQX5APEEA2D9",
+          "slug": "c12g-le-chatelier-druck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=prinzip-le-chatelier",
+          "question": "Wie wirkt eine Druckerhöhung (Volumenverkleinerung) auf ein Gasgleichgewicht nach Le Chatelier?",
+          "concept": "Sie begünstigt die Seite mit der geringeren Anzahl an Gasmolekülen (bei gleicher Teilchenzahl links/rechts bleibt die Lage unverändert).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie begünstigt die Seite mit der geringeren Anzahl an Gasmolekülen (bei gleicher Teilchenzahl links/rechts bleibt die Lage unverändert).",
+              "Sie verschiebt immer zur Seite mit den meisten Gasmolekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGFH4X2D95RAY7GNEH",
+          "slug": "c12g-katalysator-kein-zwang",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=prinzip-le-chatelier",
+          "question": "Vergleiche die Wirkung von Konzentrationsentzug, Temperaturänderung und Katalysatorzugabe auf Lage und Einstellzeit eines Gleichgewichts.",
+          "concept": "Konzentrationsentzug und T-Änderung verschieben die Lage nach Le Chatelier; ein Katalysator beschleunigt Hin- und Rückreaktion gleichermaßen und verkürzt nur die Einstellzeit ohne Lageänderung.",
+          "materiality": "material",
+          "sample_solution": "Ständiger Produktabzug zwingt das System dauerhaft zur Nachbildung. Druckerhöhung wirkt nur bei ungleicher Gasmolzahl Δn_Gas ≠ 0; der Katalysator ändert weder Gleichgewichtslage noch Gleichgewichtskonstante."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGVX6JWNF182R58J8Z",
+      "atom_uri": "urn:zam:atom:01M9EA42EGVX6JWNF182R58J8Z",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-massenwirkungsgesetz-kc",
+      "title": "Massenwirkungsgesetz (MWG) und Reaktionsquotient Q",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=massenwirkungsgesetz-kc",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGN5AN9C2X6JBF8F3G"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGDAM6Z5D903NV52RA",
+          "slug": "c12g-mwg-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=massenwirkungsgesetz-kc",
+          "question": "Wie lautet das Massenwirkungsgesetz K_c für das homogene Gleichgewicht a A + b B ⇌ c C + d D?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "K_c = \\frac{c(\\text{C})^{c} \\cdot c(\\text{D})^{d}}{c(\\text{A})^{a} \\cdot c(\\text{B})^{b}}",
+              "speech": "K c gleich Produkt aus c von C hoch c mal c von D hoch d durch Produkt aus c von A hoch a mal c von B hoch b"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "K_c = \\frac{c(\\text{C})^{c} \\cdot c(\\text{D})^{d}}{c(\\text{A})^{a} \\cdot c(\\text{B})^{b}}",
+                  "speech": "K c gleich Produkt aus c von C hoch c mal c von D hoch d durch Produkt aus c von A hoch a mal c von B hoch b"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "K_c = \\frac{c(\\text{A})^{a} + c(\\text{B})^{b}}{c(\\text{C})^{c} + c(\\text{D})^{d}}",
+                  "speech": "K c gleich Summe der Edukte durch Summe der Produkte"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGDS76XC0TC85YQAXS",
+          "slug": "c12g-q-vs-kc",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=massenwirkungsgesetz-kc",
+          "question": "Was sagt der Vergleich des aktuellen Reaktionsquotienten Q mit K_c über den weiteren Reaktionsverlauf aus?",
+          "concept": "Ist Q < K_c, läuft netto die Hinreaktion ab; ist Q > K_c, überwiegt die Rückreaktion; bei Q = K_c herrscht Gleichgewicht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ist Q < K_c, läuft netto die Hinreaktion ab; ist Q > K_c, überwiegt die Rückreaktion; bei Q = K_c herrscht Gleichgewicht.",
+              "Nur bei Q > K_c bilden sich freiwillig weitere Produkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGSDXD3SD3W181048Z",
+          "slug": "c12g-kc-nur-temperatur",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=massenwirkungsgesetz-kc",
+          "question": "Begründe anhand von Q und K_c, warum Verdünnung, Druckänderung oder Eduktzugabe zwar Q vorübergehend verschieben, K_c jedoch nur von der Temperatur abhängt.",
+          "concept": "Durch Zugabe eines Edukts sinkt momentan Q unter K_c; Hinreaktion stellt das alte Verhältnis K_c wieder her. Erst geänderte T verschiebt das Gleichgewichtsverhältnis K_c selbst.",
+          "materiality": "material",
+          "sample_solution": "Reine Feststoffe und überschüssiges Lösungsmittel besitzen konstante Dichte/Aktivität und entfallen aus K_c. Bei exothermen Reaktionen sinkt K_c bei Temperaturerhöhung, weil sich mehr Edukte im Gleichgewicht anreichern."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EG9NW7JXEQ6ST8YZWW",
+      "atom_uri": "urn:zam:atom:01M9EA42EG9NW7JXEQ6ST8YZWW",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-haber-bosch-ozeane",
+      "title": "Gleichgewichte in Technik und Natur: Haber-Bosch & Ozeane",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=haber-bosch-ozeane",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGVX6JWNF182R58J8Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EG24T632A6566A90T0",
+          "slug": "c12g-haber-bosch-kompromiss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=haber-bosch-ozeane",
+          "question": "Warum führt das Haber-Bosch-Verfahren N₂ + 3 H₂ ⇌ 2 NH₃ (ΔrH < 0) bei ca. 450 °C durch statt bei Raumtemperatur?",
+          "concept": "Als Kompromiss zwischen Thermodynamik und Kinetik: Bei tiefen Temperaturen wäre die Aktivierungsenergie (N≡N-Bindung) trotz Eisenkatalysator zu groß und die Rate nahezu null.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Kompromiss zwischen Thermodynamik und Kinetik: Bei tiefen Temperaturen wäre die Aktivierungsenergie (N≡N-Bindung) trotz Eisenkatalysator zu groß und die Rate nahezu null.",
+              "Weil Stickstoff unterhalb von 400 °C nur noch mit Wasser zu Salpetersäure reagiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGX9NCGAT04CPBDGX0",
+          "slug": "c12g-ozeanversauerung-co2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=haber-bosch-ozeane",
+          "question": "Wie wirkt ein steigender atmosphärischer CO₂-Anteil auf das Gleichgewichtsystem in den Weltmeeren?",
+          "concept": "Mehr CO₂ löst sich im Wasser, bildet H₃O⁺-Ionen (pH-Absenkung / Ozeanversauerung) und verbraucht wichtige Carbonat-Ionen (CO₃²⁻) für Kalkschalen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr CO₂ löst sich im Wasser, bildet H₃O⁺-Ionen (pH-Absenkung / Ozeanversauerung) und verbraucht wichtige Carbonat-Ionen (CO₃²⁻) für Kalkschalen.",
+              "Der pH-Wert des Meerwassers steigt deutlich über pH 12 an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG5ABW7H9D0VEN0RH7",
+          "slug": "c12g-haber-bosch-optimierung-oekologie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=haber-bosch-ozeane",
+          "question": "Erläutere alle Optimierungsmaßnahmen des Haber-Bosch-Reaktors und bewerte die technische Ammoniaksynthese ökologisch und ökonomisch.",
+          "concept": "Hoher Druck (200–300 bar), Eisenkatalysator, ~450 °C, laufende NH₃-Verflüssigung und Kreislaufführung erzielen > 98 % Gesamtumsatz; H₂ aus Erdgas verursacht hohe CO₂-Emissionen.",
+          "materiality": "material",
+          "sample_solution": "Für die weltweite Düngemittelversorgung ist Ammoniak unersetzlich. Ökologisch steht der gewaltige Energiebedarf und die fossile Wasserstoff-Dampfreformierung im Fokus – künftige Anlagen koppeln an grünen Elektrolyse-Wasserstoff."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGD0E1JJ8B73JA4BV0",
+      "atom_uri": "urn:zam:atom:01M9EA42EGD0E1JJ8B73JA4BV0",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-loeslichkeitsprodukt-kl",
+      "title": "Löslichkeitsprodukt K_L und gleichioniger Zusatz (eA)",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=loeslichkeitsprodukt-kl",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EG9NW7JXEQ6ST8YZWW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EG80TT415KJ4QYQXPQ",
+          "slug": "c12g-kl-1zu1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=loeslichkeitsprodukt-kl",
+          "question": "Wie hängt die molare Löslichkeit c_L eines schwerlöslichen 1 : 1-Salzes (z. B. AgCl) in reinem Wasser mit K_L zusammen?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "c_{\\text{L}} = \\sqrt{K_{\\text{L}}}",
+              "speech": "c L gleich Quadratwurzel aus K L"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "c_{\\text{L}} = \\sqrt{K_{\\text{L}}}",
+                  "speech": "c L gleich Quadratwurzel aus K L"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "c_{\\text{L}} = K_{\\text{L}}^{2}",
+                  "speech": "c L gleich K L zum Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGNNWT0PGJC5J3RDHB",
+          "slug": "c12g-gleichionig-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=loeslichkeitsprodukt-kl",
+          "question": "Was bewirkt ein gleichioniger Zusatz (z. B. Zugabe von NaCl zu gesättigtem AgCl) nach Le Chatelier?",
+          "concept": "Durch hohes c(Cl⁻) wird K_L überschritten (Q_L > K_L); zusätzliches AgCl fällt aus und die Konzentration an Ag⁺-Ionen sinkt extrem stark.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch hohes c(Cl⁻) wird K_L überschritten (Q_L > K_L); zusätzliches AgCl fällt aus und die Konzentration an Ag⁺-Ionen sinkt extrem stark.",
+              "Das vorhandene Silberchlorid löst sich vollständig und klar auf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGR5PJR3E7RE9M5PQV",
+          "slug": "c12g-ql-kl-faellung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=loeslichkeitsprodukt-kl",
+          "question": "Erkläre mithilfe des Ionenprodukts Q_L und K_L, wann ein Niederschlag entsteht und warum unterschiedlich zusammengesetzte Salze (AB vs. AB₂) nicht direkt über K_L-Zahlen vergleichbar sind.",
+          "concept": "Nur bei Q_L > K_L tritt Fällung bis Q_L = K_L ein; beim Vergleich verschiedener Stöchiometrien muss stets erst c_L berechnet werden (AB: √K_L, AB₂: ∛(K_L ÷ 4)).",
+          "materiality": "material",
+          "sample_solution": "Auch am scheinbar unlöslichen Bodenkörper liegt ein dynamisches Gleichgewicht vor, in dem gleich viele Ionen in Lösung gehen wie auskristallisieren. Für fraktionierte Fällungen gleichen Typs fällt das Salz mit kleinerem K_L zuerst aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGTEM4WBP24S92JBTV",
+      "atom_uri": "urn:zam:atom:01M9EA42EGTEM4WBP24S92JBTV",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-galvanische-zelle-arbeit",
+      "title": "Galvanische Zelle und elektrische Nutzarbeit",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=galvanische-zelle-arbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGXSPS2DG5SAMP83NX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGYNNTVPK4REV49R3K",
+          "slug": "c12g-galvanische-zelle-anode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=galvanische-zelle-arbeit",
+          "question": "An welcher Elektrode eines galvanischen Elements findet stets die Oxidation statt, und welcher Pol ist sie dort?",
+          "concept": "Stets an der Anode, und diese bildet im galvanischen Element den Minuspol (z. B. Zn → Zn²⁺ + 2 e⁻).",
+          "replaces": [
+            "01K8GC70000000000000000J01"
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stets an der Anode, und diese bildet im galvanischen Element den Minuspol (z. B. Zn → Zn²⁺ + 2 e⁻).",
+              "Stets an der Kathode als Minuspol (Cu → Cu²⁺ + 2 e⁻)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG7X3GZ7EZKE4WNNTZ",
+          "slug": "c12g-elektrische-arbeit-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=galvanische-zelle-arbeit",
+          "question": "Wie berechnet man die maximal abnehmbare elektrische Arbeit W_el einer galvanischen Zelle aus Messwerten für U, I und t?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "W_{\\text{el}} = U \\cdot I \\cdot t",
+              "speech": "W elektrisch gleich U mal I mal t"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "W_{\\text{el}} = U \\cdot I \\cdot t",
+                  "speech": "W elektrisch gleich U mal I mal t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "W_{\\text{el}} = \\frac{U \\cdot I}{t}",
+                  "speech": "W elektrisch gleich U mal I durch t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGJTBTQJHV8Q72T2G2",
+          "slug": "c12g-trennung-vs-thermometer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=galvanische-zelle-arbeit",
+          "question": "Begründe, warum beim Eintauchen von Zink in Kupfersulfatlösung nur Wärme entsteht, in einer Daniell-Zelle jedoch Strom fließt – inklusive Aufgabe der Ionenbrücke.",
+          "concept": "Direktkontakt überträgt Elektronen ungeordnet als Wärme; räumliche Trennung + äußerer Draht + Ionenbrücke leiten die Elektronen über den Verbraucher und gleichen Ionenladungen im Innern aus.",
+          "materiality": "material",
+          "sample_solution": "In der getrennten Zelle geben Zinkatome Elektronen an das Metallblech ab (Anode), die durch das externe Kabel zur Kupfer-Kathode wandern. Durch die Ionenbrücke wandern Anionen Richtung Zink und Kationen Richtung Kupfer, um beide Halbräume elektrisch neutral zu halten."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGKTKBNRBVB8AY9QGR",
+      "atom_uri": "urn:zam:atom:01M9EA42EGKTKBNRBVB8AY9QGR",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-spannungsreihe-standardpotential",
+      "title": "Standardwasserstoffelektrode und Spannungsreihe",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spannungsreihe-standardpotential",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGTEM4WBP24S92JBTV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGGC6DDC6PXWFKECJ4",
+          "slug": "c12g-she-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spannungsreihe-standardpotential",
+          "question": "Wie ist der Nullpunkt E° = 0,00 V der elektrochemischen Spannungsreihe definiert?",
+          "concept": "Als Potential der Standardwasserstoffelektrode (H₃O⁺/H₂ bei c = 1,0 mol/L, p = 1013 hPa, T = 298 K an platiniertem Platin).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Potential der Standardwasserstoffelektrode (H₃O⁺/H₂ bei c = 1,0 mol/L, p = 1013 hPa, T = 298 K an platiniertem Platin).",
+              "Als Potential einer gesättigten Zink-Halbzelle bei 0 °C."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGM2GG8KE1QBTP7FB2",
+          "slug": "c12g-zellspannung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spannungsreihe-standardpotential",
+          "question": "Wie ermittelt man aus Standardpotentialen zweier kombinierter Halbzellen die erwartete Standardzellspannung U°?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "U^\\circ = E^\\circ(\\text{Kathode}) - E^\\circ(\\text{Anode})",
+              "speech": "U null gleich E null der Kathode minus E null der Anode"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "U^\\circ = E^\\circ(\\text{Kathode}) - E^\\circ(\\text{Anode})",
+                  "speech": "U null gleich E null der Kathode minus E null der Anode"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "U^\\circ = E^\\circ(\\text{Kathode}) + E^\\circ(\\text{Anode})",
+                  "speech": "U null gleich E null der Kathode plus E null der Anode"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGESY69H01V30J8MN4",
+          "slug": "c12g-spannungsreihe-vorhersage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=spannungsreihe-standardpotential",
+          "question": "Wie sagst du mithilfe der Spannungsreihe vorher, ob ein Metall mit einer Metallsalzlösung oder Salzsäure freiwillig reagiert?",
+          "concept": "Freiwillig reagiert die oxidierte Spezies des höheren Standardpotentials mit der reduzierten Spezies des tieferen Standardpotentials (U° = E°(Akz) − E°(Don) > 0).",
+          "materiality": "material",
+          "sample_solution": "Unedle Metalle mit E° < 0,00 V geben Elektronen freiwillig an H₃O⁺ ab und lösen sich unter H₂-Bildung in Säuren; edle Metalle (z. B. Cu +0,34 V) werden nur von noch edleren Paaren wie Ag⁺ (+0,80 V) oder HNO₃ oxidiert."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGJAZQS7WQ34E917GA",
+      "atom_uri": "urn:zam:atom:01M9EA42EGJAZQS7WQ34E917GA",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-nernst-konzentrationszelle",
+      "title": "Nernst-Gleichung, Le Chatelier und Konzentrationszelle (eA)",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nernst-konzentrationszelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGKTKBNRBVB8AY9QGR"
+        },
+        {
+          "atom_id": "01M9EA42EGN5AN9C2X6JBF8F3G"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGN28B03FDRMMFFHBB",
+          "slug": "c12g-nernst-25c",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nernst-konzentrationszelle",
+          "question": "Wie lautet die Nernst-Gleichung für ein Metall/Kationen-Redoxpaar Me^z+/Me bei 25 °C?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E = E^\\circ + \\frac{0{,}059\\,\\text{V}}{z} \\cdot \\lg c(\\text{Me}^{z+})",
+              "speech": "E gleich E null plus 0,059 Volt durch z mal Zehnerlogarithmus von c von Me z plus"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E = E^\\circ + \\frac{0{,}059\\,\\text{V}}{z} \\cdot \\lg c(\\text{Me}^{z+})",
+                  "speech": "E gleich E null plus 0,059 Volt durch z mal Zehnerlogarithmus von c von Me z plus"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E = E^\\circ + 0{,}059\\,\\text{V} \\cdot z \\cdot \\lg c(\\text{Me}^{z+})",
+                  "speech": "E gleich E null plus 0,059 Volt mal z mal Zehnerlogarithmus von c"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGJS11EPJNJV1GE3GF",
+          "slug": "c12g-konzentrationszelle-polung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nernst-konzentrationszelle",
+          "question": "Welche Halbzelle bildet in einer Konzentrationszelle zweier gleicher Metalle (z. B. Cu in 0,001 mol/L vs. 1,0 mol/L Cu²⁺) stets die Anode?",
+          "concept": "Die verdünntere Halbzelle: Hier löst sich Metall auf (c steigt an), bis beide Lösungen dieselbe Konzentration besitzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die verdünntere Halbzelle: Hier löst sich Metall auf (c steigt an), bis beide Lösungen dieselbe Konzentration besitzen.",
+              "Die konzentriertere Halbzelle, weil dort bereits zu viele Ionen gelöst sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGQYENT5VHDE7JZ6GT",
+          "slug": "c12g-nernst-le-chatelier",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=nernst-konzentrationszelle",
+          "question": "Erkläre, wie man die Spannung einer Daniell-Zelle durch Konzentrationsvariation nach Le Chatelier optimieren kann und warum Komplexbildner die Spannung stark verändern.",
+          "concept": "Hohe c(Cu²⁺) hebt das Kathodenpotential, niedrige c(Zn²⁺) senkt das Anodenpotential → größere Zellspannung U. Komplexbildner oder Fällung fangen freie Ionen weg und senken E drastisch.",
+          "materiality": "material",
+          "sample_solution": "Im Gleichgewicht Me ⇌ Me^z+ + z e⁻ verschiebt Verdünnung das Potential ins Negativere (pro Zehnerpotenz um 59 mV ÷ z). Durch Zugabe von NH₃ zur Cu²⁺-Halbzelle wird c_frei(Cu²⁺) winzig klein und die Daniell-Spannung bricht ein."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EG14H0SM0WN00AP9GF",
+      "atom_uri": "urn:zam:atom:01M9EA42EG14H0SM0WN00AP9GF",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-primaerzellen-brennstoffzelle",
+      "title": "Primärzellen, Brennstoffzelle und der 2. Hauptsatz",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=primaerzellen-brennstoffzelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGKTKBNRBVB8AY9QGR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EG1PVEA3WSXZ7Q8X5G",
+          "slug": "c12g-energieverlust-2hs",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=primaerzellen-brennstoffzelle",
+          "question": "Wie erklärt der 2. Hauptsatz der Thermodynamik den Alltagsbegriff „Energieverlust“ beim Betrieb einer Zelle oder Maschine?",
+          "concept": "Gesamtenergie bleibt stets erhalten (1. HS), aber Wärme lässt sich nicht verlustfrei in geordnete Arbeit überführen; stets wird Energie durch Entropiezunahme entwertet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesamtenergie bleibt stets erhalten (1. HS), aber Wärme lässt sich nicht verlustfrei in geordnete Arbeit überführen; stets wird Energie durch Entropiezunahme entwertet.",
+              "Weil chemische Energie nach 10 Minuten spurlos aus dem Universum verschwindet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGXJEZB8XQ16JX26G2",
+          "slug": "c12g-brennstoffzelle-merkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=primaerzellen-brennstoffzelle",
+          "question": "Worin liegen Funktionsprinzip und Wirkungsgrad-Vorteil einer H₂/O₂-PEM-Brennstoffzelle gegenüber einem Wärmekraftwerk?",
+          "concept": "Die Brennstoffe strömen kontinuierlich durch getrennte Elektrodenräume mit Protonenmembran und werden direkt elektrochemisch statt über die Carnot-begrenzte Verbrennungshitze gewandelt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Brennstoffe strömen kontinuierlich durch getrennte Elektrodenräume mit Protonenmembran und werden direkt elektrochemisch statt über die Carnot-begrenzte Verbrennungshitze gewandelt.",
+              "Brennstoffzellen verbrennen Wasserstoff bei 3000 °C in einer Kolben-Dampfturbine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGH2W4TZV2Q01TR898",
+          "slug": "c12g-primar-vs-brennstoff-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=primaerzellen-brennstoffzelle",
+          "question": "Vergleiche Primärzellen (z. B. Alkali-Mangan) und PEM-Brennstoffzellen anhand von Aufbau, Entsorgung und Energiewende-Nutzen.",
+          "concept": "Primärzellen enthalten abgeschlossene Vorräte (Zn/MnO₂) für Kleinverbraucher und erfordern Rohstoffrecycling; Brennstoffzellen arbeiten kontinuierlich und nutzen ggf. grünen H₂ bei hohen System- und Pt-Kosten.",
+          "materiality": "material",
+          "sample_solution": "Beide Zelltypen unterscheiden sich in Speicherung und Einsatzzweck: Für mobile Kleingeräte überzeugen Primärzellen durch geringe Selbstentladung, belasten aber als Einwegprodukt. Brennstoffzellen eignen sich für Schwerlast/Verkehr, vorausgesetzt Wasserstoff stammt aus grünem Strom und Infrastruktur steht bereit."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EGCPNVABBQSVXN838K",
+      "atom_uri": "urn:zam:atom:01M9EA42EGCPNVABBQSVXN838K",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-entropie-gibbs-qualitativ",
+      "title": "Entropie und Gibbs-Helmholtz qualitativ abschätzen",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=entropie-gibbs-qualitativ",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EG14H0SM0WN00AP9GF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGFERGXQG10C1R46Q9",
+          "slug": "c12g-entropie-abschaetzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=entropie-gibbs-qualitativ",
+          "question": "Wann steigt die Entropie ΔrS eines chemischen Systems deutlich an (ΔrS > 0)?",
+          "concept": "Wenn die Zahl frei beweglicher Teilchen wächst, geordnete Feststoffe in Flüssigkeiten übergehen oder vor allem Gase entstehen (S_Gas ≫ S_Flüssig > S_Fest).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Zahl frei beweglicher Teilchen wächst, geordnete Feststoffe in Flüssigkeiten übergehen oder vor allem Gase entstehen (S_Gas ≫ S_Flüssig > S_Fest).",
+              "Wenn aus drei Mol Gas ein einziger geordneter Salzkristall entsteht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG6MYFAR22ZVVQ4475",
+          "slug": "c12g-gibbs-vier-faelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=entropie-gibbs-qualitativ",
+          "question": "Bei welcher Vorzeichenkombination aus ΔrH und ΔrS läuft eine Reaktion erst oberhalb einer hohen Temperatur freiwillig (exergon) ab?",
+          "concept": "Bei endothermer Reaktion mit Entropiezunahme (ΔrH > 0 und ΔrS > 0), sodass −T · ΔrS bei großem T überwiegt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei endothermer Reaktion mit Entropiezunahme (ΔrH > 0 und ΔrS > 0), sodass −T · ΔrS bei großem T überwiegt.",
+              "Bei exothermer Reaktion mit Entropieabnahme (ΔrH < 0 und ΔrS < 0)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGDY7CV74KYH2KRVQS",
+          "slug": "c12g-kaeltekompresse-deuten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=entropie-gibbs-qualitativ",
+          "question": "Erkläre qualitativ anhand des Zusammenspiels von Enthalpie und Entropie, warum sich manche Salze freiwillig unter spürbarer Abkühlung lösen.",
+          "concept": "Das endotherme Gitteraufbrechen (ΔH > 0) wird durch die massive Entropiezunahme (ΔS > 0, viele frei bewegliche hydratisierte Ionen) überwogen, sodass ΔG < 0 entsteht.",
+          "materiality": "material",
+          "sample_solution": "Im qualitativen Gibbs-Helmholtz-Modell ΔrG = ΔrH − T · ΔrS entscheidet das Vorzeichen von ΔrG über freiwillig (exergon, ΔrG < 0) vs. unfreiwillig (endergon, ΔrG > 0). Ein stark positiver Entropiebeitrag kann daher einen positiven Enthalpiebedarf vollständig ausgleichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EG6X33SZERMNVP31JJ",
+      "atom_uri": "urn:zam:atom:01M9EA42EG6X33SZERMNVP31JJ",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-gibbs-helmholtz-quantitativ",
+      "title": "Gibbs-Helmholtz-Gleichung quantitativ & Kipptemperatur (eA)",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=gibbs-helmholtz-quantitativ",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGCPNVABBQSVXN838K"
+        },
+        {
+          "atom_id": "01M9EA42EGVX6JWNF182R58J8Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGB38Z6V1APK41Q8EY",
+          "slug": "c12g-gibbs-gleichung-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=gibbs-helmholtz-quantitativ",
+          "question": "Wie lautet die quantitative Gibbs-Helmholtz-Gleichung zur Bestimmung von ΔrG°?",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta_{\\text{r}}G^\\circ = \\Delta_{\\text{r}}H^\\circ - T \\cdot \\Delta_{\\text{r}}S^\\circ",
+              "speech": "Delta r G null gleich Delta r H null minus T mal Delta r S null"
+            }
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}G^\\circ = \\Delta_{\\text{r}}H^\\circ - T \\cdot \\Delta_{\\text{r}}S^\\circ",
+                  "speech": "Delta r G null gleich Delta r H null minus T mal Delta r S null"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta_{\\text{r}}G^\\circ = \\Delta_{\\text{r}}H^\\circ + T \\cdot \\Delta_{\\text{r}}S^\\circ",
+                  "speech": "Delta r G null gleich Delta r H null plus T mal Delta r S null"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG3T3AHZQEPCCK6JFM",
+          "slug": "c12g-gibbs-einheiten-kipppunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=gibbs-helmholtz-quantitativ",
+          "question": "Welche zwei Rechenschritte sichern richtige Ergebnisse bei ΔrG° = ΔrH° − T · ΔrS° und der Kipptemperatur T_kipp?",
+          "concept": "T in Kelvin einsetzen und die Entropieeinheit J/(mol · K) an kJ/mol anpassen (÷ 1000); am Kipppunkt ΔrG = 0 gilt T_kipp = ΔrH° ÷ ΔrS°.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "T in Kelvin einsetzen und die Entropieeinheit J/(mol · K) an kJ/mol anpassen (÷ 1000); am Kipppunkt ΔrG = 0 gilt T_kipp = ΔrH° ÷ ΔrS°.",
+              "Temperatur einfach in Grad Celsius lassen und ΔrS unverändert in Joule zu kJ addieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG4YPVKYN8YKM22V22",
+          "slug": "c12g-gibbs-gleichgewicht-u0",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=gibbs-helmholtz-quantitativ",
+          "question": "Verknüpfe den Zahlenwert von ΔrG° mit der Möglichkeit der Gleichgewichtseinstellung sowie mit Standardzellspannung U° und Gleichgewichtskonstante K.",
+          "concept": "ΔrG° < 0 zeigt freiwilligen Ablauf (K > 1, U° > 0 gemäß ΔrG° = −z·F·U°); am Punkt ΔrG = 0 befindet sich das System im chemischen Gleichgewicht.",
+          "materiality": "material",
+          "sample_solution": "Je stärker negativ ΔrG° ausfällt, desto größer sind sowohl Gleichgewichtskonstante K (über ΔrG° = −R·T·ln K) als auch nutzbare Standardzellspannung U°. Haben ΔrH° und ΔrS° gleiche Vorzeichen, trennt T_kipp = ΔrH° ÷ ΔrS° den exergonen und endergonen Temperaturbereich."
+        }
+      ]
+    },
+    {
+      "id": "01M9EA42EG3THNGSVP4YN12B0J",
+      "atom_uri": "urn:zam:atom:01M9EA42EG3THNGSVP4YN12B0J",
+      "namespace": "zam-academy-chemie-gymnasium-12",
+      "slug": "c12-kopplung-elektrolyse-akkus",
+      "title": "Energetische Kopplung, Elektrolyse und Sekundärzellen",
+      "domain": "chemie/elektrochemie",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=kopplung-elektrolyse-akkus",
+      "prerequisites": [
+        {
+          "atom_id": "01M9EA42EGCPNVABBQSVXN838K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-12",
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb8",
+          "topic_title": "Redoxgleichgewichte – Energetik und technische Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9EA42EGXD8VPDXD7W2MG0A1",
+          "slug": "c12g-li-ionen-interkalation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=kopplung-elektrolyse-akkus",
+          "question": "Welches Prinzip ermöglicht das wiederholte Laden und Entladen von Lithium-Ionen-Akkus ohne schnellen Strukturzerfall der Elektroden?",
+          "concept": "Die reversible Interkalation (Ein- und Auslagerung) von Li⁺-Ionen in die Schichtgitter von Graphit und Übergangsmetalloxiden.",
+          "replaces": [
+            "01K8GC70000000000000000J03"
+          ],
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die reversible Interkalation (Ein- und Auslagerung) von Li⁺-Ionen in die Schichtgitter von Graphit und Übergangsmetalloxiden.",
+              "Die vollständige Verbrennung der Elektroden zu festem Metallchlorid in jedem Zyklus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EG7GA1N8C18BTG1TZS",
+          "slug": "c12g-elektrolyse-polung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=kopplung-elektrolyse-akkus",
+          "question": "Wie verhalten sich Anode und Kathode beim Umschalten vom galvanischen Entladen auf eine erzwungene Elektrolyse (Laden)?",
+          "concept": "Oxidation bleibt stets an der Anode und Reduktion an der Kathode – beim Laden/Elektrolyse wird die Anode jedoch zum Pluspol und die Kathode zum Minuspol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Oxidation bleibt stets an der Anode und Reduktion an der Kathode – beim Laden/Elektrolyse wird die Anode jedoch zum Pluspol und die Kathode zum Minuspol.",
+              "Bei der Elektrolyse tauschen Oxidation und Reduktion einfach ihre Begriffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9EA42EGPCRHSD13KHGR4TTC",
+          "slug": "c12g-kopplung-emobilitaet-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=kopplung-elektrolyse-akkus",
+          "question": "Erkläre das Prinzip der energetischen Kopplung am Laden eines Akkus und bewerte die Elektromobilität anhand energetischer, ökonomischer und ökologischer Kriterien.",
+          "concept": "Die endergone Ladereaktion (ΔG > 0) gelingt nur durch Kopplung an externe elektrische Arbeit plus unvermeidliche Entropiewärme. E-Antriebe nutzen Strom ohne Carnot-Verbrennungsverlust, hängen ökologisch aber stark von Strommix, Rohstoffen und Recycling ab.",
+          "materiality": "material",
+          "sample_solution": "Im Gesamtsystem aus endergonem Wunschprozess und stärkerem exergonem bzw. elektrischem Antrieb gilt ΔG_ges < 0; Überspannung und Innenwiderstand erzeugen stets Entropie (Ladewärme). Bei der Bewertung von E-Mobilität stehen hohe Antriebseffizienz und Rekuperation dem Energieaufwand der Zellfertigung und kritischem Rohstoffabbau (Li, Co, Ni bzw. LFP-Alternativen) gegenüber."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5383 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-bos-13",
+  "version": "2026.12.0",
+  "title": "Informatik 13 Berufsoberschule (ZAM Academy)",
+  "description": "Datenmanagement in relationalen Datenbanken, Gesellschaft und Informatik, Technik und Netzwerke, Datenvisualisierung, Softwareentwicklung und Programmierung, Modellbildung und Simulation, Objektorientierte Analyse, ERP-Systeme und IT-Projekt nach dem Fachlehrplan Informatik 13 der Berufsoberschule (LehrplanPLUS Bayern).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-18",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/informatik/wahl-abu-s-w-gh",
+      "checked": "2026-12-18",
+      "label": "LehrplanPLUS Bayern · Informatik 13 BOS (W, IW, S, ABU, GH)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/informatik/wahl-t-iw",
+      "checked": "2026-12-18",
+      "label": "LehrplanPLUS Bayern · Informatik 13 BOS (T)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MA4JRB3QP7JSP5W7KZM2Y9QY",
+      "atom_uri": "urn:zam:atom:01MA4JRB3QP7JSP5W7KZM2Y9QY",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-formulare",
+      "title": "Formulare zur Datenverwaltung",
+      "domain": "informatik/db-management",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-formulare",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-management",
+          "topic_title": "Datenmanagement in relationalen Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3RQ7A2E0FDZ6QMBDEG",
+          "slug": "bi13-formulare-verknuepfung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-formulare",
+          "question": "Über welches Feld verknüpft man ein Hauptformular Kunde mit dem Unterformular Bestellungen?",
+          "concept": "über die Kundennummer KNr",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "über die Kundennummer KNr",
+              "über den Kundennamen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RAA9HBV82M5GG4TG4",
+          "slug": "bi13-formulare-kombinationsfeld",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-formulare",
+          "question": "Welches Steuerelement verhindert Tippfehler bei der Eingabe einer Kategorie?",
+          "concept": "ein Kombinationsfeld mit den Werten aus der Tabelle Kategorie",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein Kombinationsfeld mit den Werten aus der Tabelle Kategorie",
+              "ein freies Textfeld"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RE5CWX77N2YHG5B66",
+          "slug": "bi13-formulare-ergonomie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-formulare",
+          "question": "Nenne zwei Merkmale eines ergonomischen Eingabeformulars.",
+          "concept": "Felder in der Reihenfolge der Arbeit mit passender Tabulatorreihenfolge; Auswahllisten statt freier Eingabe.",
+          "materiality": "material",
+          "sample_solution": "Die Felder folgen dem Arbeitsablauf, die Tabulatorreihenfolge stimmt, Pflichtfelder sind erkennbar und erlaubte Werte kommen aus Kombinationsfeldern; ein Startformular führt zu den Aufgaben."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3RANRZMDFW4SMCYDSD",
+      "atom_uri": "urn:zam:atom:01MA4JRB3RANRZMDFW4SMCYDSD",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-berichte",
+      "title": "Berichte und Druckausgaben",
+      "domain": "informatik/db-management",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-berichte",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-management",
+          "topic_title": "Datenmanagement in relationalen Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Datenmanagement in relationalen Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3RFDPNFJDFANY1XZBH",
+          "slug": "bi13-berichte-gruppenfuss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-berichte",
+          "question": "In welchem Berichtsbereich steht die Summe einer einzelnen Rechnung?",
+          "concept": "im Gruppenfuß der Rechnungsnummer",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "im Gruppenfuß der Rechnungsnummer",
+              "im Seitenfuß"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RP3BVRJM1YKTNEWFA",
+          "slug": "bi13-berichte-brutto",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-berichte",
+          "question": "Wie berechnet man aus dem Nettobetrag den Bruttobetrag bei 19 % Umsatzsteuer?",
+          "concept": "Netto · 1,19",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Netto · 1,19",
+              "Netto · 0,19"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RTAM7Y39PDVNHECNF",
+          "slug": "bi13-berichte-detail",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-berichte",
+          "question": "Welches berechnete Steuerelement gehört in den Detailbereich einer Rechnung und warum?",
+          "concept": "=[Menge]*[Preis], weil der Detailbereich einmal je Position gedruckt wird.",
+          "materiality": "material",
+          "sample_solution": "Der Detailbereich erscheint für jede Rechnungsposition. Dort berechnet =[Menge]*[Preis] den Positionsbetrag; Summen gehören in Gruppen- oder Berichtsfuß."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3RSRDSM3FKABMB0B9F",
+      "atom_uri": "urn:zam:atom:01MA4JRB3RSRDSM3FKABMB0B9F",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-soziale-netzwerke",
+      "title": "Informatik in der Gesellschaft",
+      "domain": "informatik/gesellschaft",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-soziale-netzwerke",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "gesellschaft",
+          "topic_title": "Gesellschaft und Informatik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3RBM5T5G6M9QY5NNMV",
+          "slug": "bi13-soziale-netzwerke-filterblase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-soziale-netzwerke",
+          "question": "Wie heißt es, wenn ein Algorithmus vor allem Beiträge zeigt, die zu bisherigen Klicks passen?",
+          "concept": "Filterblase",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Filterblase",
+              "Netiquette"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RQNHP7Q8MM6VP4WHP",
+          "slug": "bi13-soziale-netzwerke-bcc",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-soziale-netzwerke",
+          "question": "Mit welchem Feld verschickt man eine Rundmail, ohne die Adressen offenzulegen?",
+          "concept": "BCC",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "BCC",
+              "CC"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RGMJ8S1GGAASQ4ZWB",
+          "slug": "bi13-soziale-netzwerke-desinformation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-soziale-netzwerke",
+          "question": "Ein Beitrag ruft zum sofortigen Teilen auf und nennt keine Quelle. Wie gehst du vor?",
+          "concept": "Aussage über unabhängige Quellen prüfen, erst dann teilen.",
+          "materiality": "material",
+          "sample_solution": "Starke Gefühle und fehlende Quellen sind Warnzeichen. Ich prüfe die Aussage bei unabhängigen, seriösen Quellen und teile nur, was belegt ist."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3REGVNKWEJ1091E21Z",
+      "atom_uri": "urn:zam:atom:01MA4JRB3REGVNKWEJ1091E21Z",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-urheberrecht",
+      "title": "Rechte Dritter beachten",
+      "domain": "informatik/gesellschaft",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-urheberrecht",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "gesellschaft",
+          "topic_title": "Gesellschaft und Informatik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3R9HH9ETJ33RC2V4KE",
+          "slug": "bi13-urheberrecht-entstehung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-urheberrecht",
+          "question": "Wann entsteht das Urheberrecht an einem Foto?",
+          "concept": "automatisch mit der Aufnahme",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "automatisch mit der Aufnahme",
+              "erst mit dem ©-Zeichen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RRPXD14D7BGEQWFRP",
+          "slug": "bi13-urheberrecht-nc",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-urheberrecht",
+          "question": "Was bedeutet NC in einer Creative-Commons-Lizenz?",
+          "concept": "nur nicht kommerzielle Nutzung erlaubt",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "nur nicht kommerzielle Nutzung erlaubt",
+              "keine Bearbeitung erlaubt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RX99ASR9TD8G7ZT66",
+          "slug": "bi13-urheberrecht-eigenes-bild",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-urheberrecht",
+          "question": "Darf ein Klassenfoto mit erkennbaren Personen auf die Schulhomepage? Begründe.",
+          "concept": "Nur mit Einwilligung der Abgebildeten, bei Minderjährigen in der Regel auch der Erziehungsberechtigten (Recht am eigenen Bild).",
+          "materiality": "material",
+          "sample_solution": "Nach dem Recht am eigenen Bild dürfen Fotos erkennbarer Personen nur mit deren Einwilligung veröffentlicht werden. Bei Minderjährigen braucht man in der Regel zusätzlich die Erziehungsberechtigten."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3RHMN5APWSA2R94F3Q",
+      "atom_uri": "urn:zam:atom:01MA4JRB3RHMN5APWSA2R94F3Q",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-datenschutz",
+      "title": "Private Daten schützen",
+      "domain": "informatik/gesellschaft",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenschutz",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "gesellschaft",
+          "topic_title": "Gesellschaft und Informatik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaft und Informatik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3R1PS1KGVKRGYS0ZAV",
+          "slug": "bi13-datenschutz-anzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenschutz",
+          "question": "Wie berechnet man die Anzahl möglicher Passwörter?",
+          "concept": "Zeichenvorrat hoch Länge",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zeichenvorrat hoch Länge",
+              "Zeichenvorrat mal Länge"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3R8QM68A0QAAD32MZF",
+          "slug": "bi13-datenschutz-asymmetrisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenschutz",
+          "question": "Mit welchem Schlüssel verschlüsselt man eine Nachricht an Ben asymmetrisch?",
+          "concept": "mit Bens öffentlichem Schlüssel",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit Bens öffentlichem Schlüssel",
+              "mit Bens privatem Schlüssel"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3RD9FWZZS7VFME34GT",
+          "slug": "bi13-datenschutz-laenge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenschutz",
+          "question": "Warum ist ein langes Passwort aus Kleinbuchstaben oft stärker als ein kurzes mit Sonderzeichen?",
+          "concept": "Die Länge steht im Exponenten der Anzahl Zeichenvorrat hoch Länge.",
+          "materiality": "material",
+          "sample_solution": "Die Zahl der Möglichkeiten ist Zeichenvorrat hoch Länge. Jedes zusätzliche Zeichen vervielfacht sie um den ganzen Zeichenvorrat; ein größerer Vorrat wirkt nur auf die Basis."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3RY5W8Q34A9YR0NWRE",
+      "atom_uri": "urn:zam:atom:01MA4JRB3RY5W8Q34A9YR0NWRE",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-computergeschichte",
+      "title": "Entwicklung der Computertechnik",
+      "domain": "informatik/technik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-computergeschichte",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "technik",
+          "topic_title": "Technische Grundlagen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SFX2C3QVV0HR3CYG9",
+          "slug": "bi13-computergeschichte-z3",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-computergeschichte",
+          "question": "Welchen Rechner stellte Konrad Zuse 1941 fertig?",
+          "concept": "die Z3",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Z3",
+              "den ENIAC"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SV4RQGHATM1JWA9QE",
+          "slug": "bi13-computergeschichte-moore",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-computergeschichte",
+          "question": "Was beschreibt das Moore'sche Gesetz?",
+          "concept": "Die Transistorzahl je Chip verdoppelt sich etwa alle zwei Jahre.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Transistorzahl je Chip verdoppelt sich etwa alle zwei Jahre.",
+              "Die Taktfrequenz verdoppelt sich jedes Jahr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S36P6ZMV2SXT4F7A0",
+          "slug": "bi13-computergeschichte-generationen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-computergeschichte",
+          "question": "Nenne die Bauteile der vier Rechnergenerationen in der richtigen Reihenfolge.",
+          "concept": "Röhre, Transistor, integrierter Schaltkreis, Mikroprozessor",
+          "materiality": "material",
+          "sample_solution": "1. Elektronenröhren (ENIAC), 2. Transistoren, 3. integrierte Schaltkreise, 4. Mikroprozessoren (Intel 4004, 1971)."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SFBX4212ZCKYH4BNH",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SFBX4212ZCKYH4BNH",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-rechnerarchitektur",
+      "title": "Rechnerarchitektur und Systemsoftware",
+      "domain": "informatik/technik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-rechnerarchitektur",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "technik",
+          "topic_title": "Technische Grundlagen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Technische Grundlagen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SV6P4BQMCZJWK4V5B",
+          "slug": "bi13-rechnerarchitektur-adressbus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-rechnerarchitektur",
+          "question": "Welcher Bus überträgt die Adresse einer Speicherzelle?",
+          "concept": "der Adressbus",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Adressbus",
+              "der Datenbus"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SG918E9VG205WJR27",
+          "slug": "bi13-rechnerarchitektur-treiber",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-rechnerarchitektur",
+          "question": "Welche Software vermittelt zwischen Betriebssystem und einem bestimmten Gerät?",
+          "concept": "der Treiber",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Treiber",
+              "das UEFI"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SV6WHKH0GZGSGQ2XT",
+          "slug": "bi13-rechnerarchitektur-von-neumann",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-rechnerarchitektur",
+          "question": "Nenne die Bestandteile eines Von-Neumann-Rechners.",
+          "concept": "Steuerwerk und Rechenwerk (CPU), gemeinsamer Speicher für Programm und Daten, Ein- und Ausgabe, Bussystem",
+          "materiality": "material",
+          "sample_solution": "Die CPU aus Steuerwerk und Rechenwerk, ein gemeinsamer Arbeitsspeicher für Programm und Daten, das Ein- und Ausgabewerk sowie Adress-, Daten- und Steuerbus, die alles verbinden."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SHE6BKZ264KGC695C",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SHE6BKZ264KGC695C",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-topologien",
+      "title": "Topologien, Netzwerkhardware und Planung",
+      "domain": "informatik/netze",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "netze",
+          "topic_title": "Netzwerke realisieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb8",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SXH9ZAGQNX11N1RAH",
+          "slug": "bi13-topologien-masche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+          "question": "Wie viele Leitungen braucht ein vollständig vermaschtes Netz aus n Geräten?",
+          "concept": "n · (n − 1) : 2",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "n · (n − 1) : 2",
+              "n · (n − 1)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SE37VAKKQ1N0HD8CS",
+          "slug": "bi13-topologien-router",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+          "question": "Welches Gerät verbindet verschiedene Netze, etwa das Schulnetz mit dem Internet?",
+          "concept": "der Router",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Router",
+              "der Switch"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SGA1ZYV81BDSQ4BF3",
+          "slug": "bi13-topologien-stern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+          "question": "Was passiert im Stern bei einem defekten Anschlusskabel und was bei einem defekten Switch?",
+          "concept": "Kabel: nur dieses Gerät ist getrennt. Switch: alle Geräte sind getrennt.",
+          "materiality": "material",
+          "sample_solution": "Jedes Gerät hat im Stern eine eigene Leitung zum Switch. Fällt ein Kabel aus, ist nur ein Gerät getrennt; fällt der zentrale Switch aus, erreicht kein Gerät mehr ein anderes."
+        },
+        {
+          "id": "01MA4JRB3SZ4KYEK927N70N1PP",
+          "slug": "bi13-topologien-switch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+          "question": "Welches Netzwerkgerät leitet Daten im lokalen Netz gezielt nur an das Zielgerät weiter?",
+          "concept": "der Switch",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Switch",
+              "der Hub"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SF9RJ63H0988Y6BFH",
+          "slug": "bi13-topologien-server",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-topologien",
+          "question": "Welches Gerät stellt im Netz Dienste wie Dateispeicher oder Webseiten für andere Geräte bereit?",
+          "concept": "der Server",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Server",
+              "der Access Point"
+            ],
+            "correct_index": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3S80RZJ8WM8ZMD86V7",
+      "atom_uri": "urn:zam:atom:01MA4JRB3S80RZJ8WM8ZMD86V7",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-protokolle",
+      "title": "Protokolle und IP-Adressen",
+      "domain": "informatik/netze",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-protokolle",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3SHE6BKZ264KGC695C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "netze",
+          "topic_title": "Netzwerke realisieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb8",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S9FM5FA1DZQV2MSKB",
+          "slug": "bi13-protokolle-dns",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-protokolle",
+          "question": "Welcher Dienst übersetzt Namen wie www.example.org in IP-Adressen?",
+          "concept": "DNS",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "DNS",
+              "DHCP"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SX7FP46QFA60TGGA1",
+          "slug": "bi13-protokolle-hosts24",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-protokolle",
+          "question": "Wie viele Geräteadressen bietet ein /24-Netz?",
+          "concept": "254",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "254",
+              "256"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SC4S3S1FD96Z234D3",
+          "slug": "bi13-protokolle-statisch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-protokolle",
+          "question": "Welche Bedingungen muss eine statische IP-Adresse für einen Drucker erfüllen?",
+          "concept": "Sie liegt im Netz des Routers, ist eindeutig und außerhalb des DHCP-Bereichs.",
+          "materiality": "material",
+          "sample_solution": "Der Netzanteil muss zum Netz passen, kein anderes Gerät darf die Adresse haben, und sie darf nicht im Bereich liegen, aus dem der DHCP-Server Adressen vergibt."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3S610EM5H90R2P8TY6",
+      "atom_uri": "urn:zam:atom:01MA4JRB3S610EM5H90R2P8TY6",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-netzsicherheit",
+      "title": "Schutzmaßnahmen in Netzwerken",
+      "domain": "informatik/netze",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-netzsicherheit",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3S80RZJ8WM8ZMD86V7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "netze",
+          "topic_title": "Netzwerke realisieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb8",
+          "topic_title": "Netzwerke realisieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S10ZSRS21Z9QNKFX6",
+          "slug": "bi13-netzsicherheit-firewall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-netzsicherheit",
+          "question": "Welche Grundregel macht eine Firewall am sichersten?",
+          "concept": "Alles verbieten, was nicht ausdrücklich erlaubt ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alles verbieten, was nicht ausdrücklich erlaubt ist.",
+              "Alles erlauben, was nicht ausdrücklich verboten ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SKMZ4WE00EM8T62SN",
+          "slug": "bi13-netzsicherheit-minimal",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-netzsicherheit",
+          "question": "Was besagt das Prinzip der minimalen Rechte?",
+          "concept": "Jede Rolle bekommt nur die Rechte, die sie für ihre Aufgabe braucht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jede Rolle bekommt nur die Rechte, die sie für ihre Aufgabe braucht.",
+              "Jeder Benutzer bekommt alle Rechte, aber nur kurz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SZ7C8ENB521DTS80B",
+          "slug": "bi13-netzsicherheit-gastnetz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-netzsicherheit",
+          "question": "Wie bietest du Kunden WLAN an, ohne das Firmennetz zu gefährden?",
+          "concept": "mit einem getrennten Gastnetz, das nur ins Internet führt",
+          "materiality": "material",
+          "sample_solution": "Ein eigenes Gastnetz mit Firewall-Regeln trennt Gäste vom Firmennetz; sie erreichen nur das Internet, nicht die Rechner der Buchhaltung."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SN4S5ZBTS5ZGQJ1WB",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SN4S5ZBTS5ZGQJ1WB",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-datenaufbereitung",
+      "title": "Daten für Analysen aufbereiten",
+      "domain": "informatik/visualisierung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenaufbereitung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "visualisierung",
+          "topic_title": "Visualisierung von Daten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb9",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SPGF06SWC16HP3M5H",
+          "slug": "bi13-datenaufbereitung-median",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenaufbereitung",
+          "question": "Welche Kennzahl ist robust gegen Ausreißer?",
+          "concept": "der Median",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Median",
+              "der Mittelwert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SWWWRT1JW8RGG2SJX",
+          "slug": "bi13-datenaufbereitung-bereinigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenaufbereitung",
+          "question": "Was gehört zur Datenbereinigung?",
+          "concept": "Duplikate entfernen, fehlende und unplausible Werte prüfen, Formate vereinheitlichen",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Duplikate entfernen, fehlende und unplausible Werte prüfen, Formate vereinheitlichen",
+              "Daten nach Größe sortieren"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S7TBEX2Q5J71C0MXK",
+          "slug": "bi13-datenaufbereitung-ausreisser",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datenaufbereitung",
+          "question": "Eine Umfrage enthält den Platzhalter 999. Warum muss er vor dem Mittelwert entfernt werden?",
+          "concept": "Er ist kein Messwert und würde den Mittelwert stark verfälschen.",
+          "materiality": "material",
+          "sample_solution": "999 steht für „keine Angabe“. Im Mittelwert zählt jeder Wert mit seinem Betrag; der Platzhalter würde ihn weit nach oben ziehen. Er wird vorher entfernt."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SC0Q7XWPW64RAYPXZ",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SC0Q7XWPW64RAYPXZ",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-diagramme",
+      "title": "Daten zielgruppengerecht visualisieren",
+      "domain": "informatik/visualisierung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3SN4S5ZBTS5ZGQJ1WB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "visualisierung",
+          "topic_title": "Visualisierung von Daten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb9",
+          "topic_title": "Visualisierung von Daten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S6QT6GRF5NHR4G7SH",
+          "slug": "bi13-diagramme-histogramm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-diagramme",
+          "question": "Welches Diagramm zeigt die Verteilung eines Merkmals in Klassen?",
+          "concept": "das Histogramm",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das Histogramm",
+              "das Kreisdiagramm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S7PBQE7QVFAS1QTSC",
+          "slug": "bi13-diagramme-linie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-diagramme",
+          "question": "Welches Diagramm zeigt eine Entwicklung über die Zeit?",
+          "concept": "das Liniendiagramm",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "das Liniendiagramm",
+              "das Kreisdiagramm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SJVDKJ1MTS9F9A1HD",
+          "slug": "bi13-diagramme-achse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-diagramme",
+          "question": "Warum soll die Hochachse eines Säulendiagramms bei 0 beginnen?",
+          "concept": "Sonst wirken Unterschiede größer, als sie sind.",
+          "materiality": "material",
+          "sample_solution": "Bei einer abgeschnittenen Achse entsprechen die Säulenhöhen nicht mehr den Werten; kleine Unterschiede sehen dann groß aus."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SKH8D7VBEYBBK18CH",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SKH8D7VBEYBBK18CH",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-struktogramm",
+      "title": "Probleme analysieren und Abläufe darstellen",
+      "domain": "informatik/software",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-struktogramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "software",
+          "topic_title": "Grundlagen der Softwareentwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SPQ8WJKRWHKPNZ5SV",
+          "slug": "bi13-struktogramm-raute",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-struktogramm",
+          "question": "Welches Symbol steht im Programmablaufplan für eine Verzweigung?",
+          "concept": "die Raute",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Raute",
+              "das Parallelogramm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SJY00CWQYP9YNJRKP",
+          "slug": "bi13-struktogramm-fussgesteuert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-struktogramm",
+          "question": "Welche Schleife läuft mindestens einmal?",
+          "concept": "die fußgesteuerte Schleife",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die fußgesteuerte Schleife",
+              "die kopfgesteuerte Schleife"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S6RY7FXDSPKX7WDN4",
+          "slug": "bi13-struktogramm-analyse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-struktogramm",
+          "question": "Was klärt man bei der Analyse einer Problemstellung, bevor man programmiert?",
+          "concept": "Eingaben, Verarbeitung, Ausgaben und Sonderfälle",
+          "materiality": "material",
+          "sample_solution": "Nach dem EVA-Prinzip: Welche Daten werden eingegeben, wie werden sie verarbeitet, was wird ausgegeben? Dazu kommen Sonderfälle wie ungültige Eingaben."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3S333B1HKDH0GBZY0N",
+      "atom_uri": "urn:zam:atom:01MA4JRB3S333B1HKDH0GBZY0N",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-datentypen",
+      "title": "Variablen, Datentypen und Operatoren",
+      "domain": "informatik/software",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datentypen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3SKH8D7VBEYBBK18CH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "software",
+          "topic_title": "Grundlagen der Softwareentwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S90TBEFB9N6ZQ5NDK",
+          "slug": "bi13-datentypen-ganzzahldivision",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datentypen",
+          "question": "Was ergibt 17 // 5 in Python?",
+          "concept": "3",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "3",
+              "3,4"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SSS9SZPZGMJRHNACC",
+          "slug": "bi13-datentypen-input",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datentypen",
+          "question": "Welchen Datentyp liefert input() in Python?",
+          "concept": "immer einen Text (str)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "immer einen Text (str)",
+              "immer eine ganze Zahl (int)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SG8Y9N8R645FAGHN0",
+          "slug": "bi13-datentypen-zuweisung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-datentypen",
+          "question": "Was bewirkt die Zuweisung x = x + 1?",
+          "concept": "Der alte Wert von x wird um 1 erhöht und in x gespeichert.",
+          "materiality": "material",
+          "sample_solution": "Rechts wird mit dem alten Wert von x gerechnet; das Ergebnis ersetzt den Wert in x. Es ist keine Gleichung."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3STD7C93JA8E44YDAT",
+      "atom_uri": "urn:zam:atom:01MA4JRB3STD7C93JA8E44YDAT",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-verzweigung",
+      "title": "Verzweigungen",
+      "domain": "informatik/software",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-verzweigung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3S333B1HKDH0GBZY0N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "software",
+          "topic_title": "Grundlagen der Softwareentwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SKKQJ9SP95Y4G6QG1",
+          "slug": "bi13-verzweigung-diskriminante",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-verzweigung",
+          "question": "Wie viele Lösungen hat eine quadratische Gleichung bei D < 0?",
+          "concept": "keine reelle Lösung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "keine reelle Lösung",
+              "zwei Lösungen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S0JP9D39ZVAE02G4T",
+          "slug": "bi13-verzweigung-elif",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-verzweigung",
+          "question": "Welcher Fall wird bei if … elif … else ausgeführt?",
+          "concept": "der erste, dessen Bedingung wahr ist",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der erste, dessen Bedingung wahr ist",
+              "alle, deren Bedingungen wahr sind"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SVM8RVTKJR7SSXH1E",
+          "slug": "bi13-verzweigung-sonderfall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-verzweigung",
+          "question": "Warum prüft ein Programm zur quadratischen Gleichung zuerst, ob a = 0 ist?",
+          "concept": "Sonst würde es in der Lösungsformel durch 2 · a = 0 teilen.",
+          "materiality": "material",
+          "sample_solution": "Für a = 0 ist die Gleichung nicht quadratisch, und die Lösungsformel teilt durch 2a. Der Sonderfall muss vorher abgefangen werden."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SP0ZBM1E1YAB8JB43",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SP0ZBM1E1YAB8JB43",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-schleifen",
+      "title": "Schleifen",
+      "domain": "informatik/software",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-schleifen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3STD7C93JA8E44YDAT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "software",
+          "topic_title": "Grundlagen der Softwareentwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S699W7G2K3CC67XC5",
+          "slug": "bi13-schleifen-range",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-schleifen",
+          "question": "Wie oft läuft for i in range(3, 8)?",
+          "concept": "5-mal",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "5-mal",
+              "6-mal"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SXK6RFCHHPDCKFPNG",
+          "slug": "bi13-schleifen-endlos",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-schleifen",
+          "question": "Was fehlt, wenn eine while-Schleife nie endet?",
+          "concept": "eine Anweisung im Rumpf, die die Bedingung irgendwann falsch macht",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine Anweisung im Rumpf, die die Bedingung irgendwann falsch macht",
+              "ein zweites print"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SAF1CBX1B0HW6VHJ8",
+          "slug": "bi13-schleifen-zinseszins",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-schleifen",
+          "question": "Beschreibe eine Schleife, die die Jahre bis zur Verdopplung von 1 000 € bei 5 % zählt.",
+          "concept": "while kapital < 2000: kapital = kapital * 1.05; jahre = jahre + 1",
+          "materiality": "material",
+          "sample_solution": "Kopfgesteuerte Schleife: solange kapital < 2000, kapital mit 1,05 multiplizieren und jahre um 1 erhöhen. Danach jahre ausgeben (Ergebnis 15)."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SWN27QPR2TRQBYFPN",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SWN27QPR2TRQBYFPN",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-testen",
+      "title": "Lesbarer Code und Testfälle",
+      "domain": "informatik/software",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-testen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3STD7C93JA8E44YDAT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "software",
+          "topic_title": "Grundlagen der Softwareentwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Softwareentwicklung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SZF9W854XE7NQ6F75",
+          "slug": "bi13-testen-testfall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-testen",
+          "question": "Woraus besteht ein Testfall?",
+          "concept": "Eingabe, erwartetes Ergebnis und tatsächliches Ergebnis",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eingabe, erwartetes Ergebnis und tatsächliches Ergebnis",
+              "nur aus der Eingabe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SYJH4MWGS20KV7QKV",
+          "slug": "bi13-testen-kommentar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-testen",
+          "question": "Was soll ein guter Kommentar erklären?",
+          "concept": "warum etwas so programmiert ist",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "warum etwas so programmiert ist",
+              "jede Zeile wörtlich"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S77CEM75E6SWA4DQD",
+          "slug": "bi13-testen-grenzwerte",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-testen",
+          "question": "Rabatt gibt es ab 100 €. Welche Testfälle prüfen die Grenze?",
+          "concept": "99,99 €, 100 € und 100,01 €",
+          "materiality": "material",
+          "sample_solution": "Grenzwerte von beiden Seiten und die Grenze selbst: 99,99 € (kein Rabatt), 100 € und 100,01 € (Rabatt); dazu ein Wert je Äquivalenzklasse und eine ungültige Eingabe."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3SAWTMFGEHHZ7VKWDJ",
+      "atom_uri": "urn:zam:atom:01MA4JRB3SAWTMFGEHHZ7VKWDJ",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-funktionen",
+      "title": "Teilprobleme als Funktionen",
+      "domain": "informatik/prozedural",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-funktionen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "prozedural",
+          "topic_title": "Prozedurale Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb10",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3S35A4SG0BCCAMHT51",
+          "slug": "bi13-funktionen-return",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-funktionen",
+          "question": "Wie gibt eine Funktion einen Wert an den Aufrufer zurück?",
+          "concept": "mit return",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit return",
+              "mit print"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SHC0TMP1697N4SA60",
+          "slug": "bi13-funktionen-aufruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-funktionen",
+          "question": "Welchen Wert hat f(f(3)) für f(x) = 2 · x + 1?",
+          "concept": "15",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "15",
+              "7"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3S9N1CAD9MV29RBP2F",
+          "slug": "bi13-funktionen-zerlegung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-funktionen",
+          "question": "Welche Vorteile hat die Zerlegung eines Programms in Funktionen?",
+          "concept": "bessere Übersicht, Wiederverwendung, getrenntes Testen und Arbeitsteilung",
+          "materiality": "material",
+          "sample_solution": "Jede Funktion löst ein Teilproblem; sie ist einzeln testbar, mehrfach aufrufbar und kann im Team getrennt entwickelt werden."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3S777D9EQJENVPYY4B",
+      "atom_uri": "urn:zam:atom:01MA4JRB3S777D9EQJENVPYY4B",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-gueltigkeit",
+      "title": "Lokale und globale Variablen",
+      "domain": "informatik/prozedural",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-gueltigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3SAWTMFGEHHZ7VKWDJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "prozedural",
+          "topic_title": "Prozedurale Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb7",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb10",
+          "topic_title": "Prozedurale Programmierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3SPJV8V13DV8JHCB24",
+          "slug": "bi13-gueltigkeit-lokal",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-gueltigkeit",
+          "question": "Wo ist eine lokale Variable gültig?",
+          "concept": "nur innerhalb der Funktion während des Aufrufs",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "nur innerhalb der Funktion während des Aufrufs",
+              "im ganzen Programm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3SKE96ZNR63PGNNMKG",
+          "slug": "bi13-gueltigkeit-seiteneffekt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-gueltigkeit",
+          "question": "Wie heißt es, wenn eine Funktion Daten außerhalb ihrer Parameter und Rückgabe verändert?",
+          "concept": "Seiteneffekt",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seiteneffekt",
+              "Rückgabewert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TFBKVVRYF6VSVTKEP",
+          "slug": "bi13-gueltigkeit-verifizieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-gueltigkeit",
+          "question": "Wie verifiziert man ein aus Funktionen zusammengesetztes Programm?",
+          "concept": "Funktionen einzeln testen, dann das Gesamtergebnis mit einer unabhängigen Handrechnung vergleichen.",
+          "materiality": "material",
+          "sample_solution": "Erst jede Funktion mit eigenen Testfällen prüfen, dann das zusammengesetzte Programm mit Beispielen, deren Lösung man von Hand kennt."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T7H2FY8MKN7VZFTAR",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T7H2FY8MKN7VZFTAR",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-objekte",
+      "title": "Klasse und Objekt",
+      "domain": "informatik/oop",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-objekte",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T69VFQE0272NCAFRA",
+          "slug": "bi13-objekte-instanz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-objekte",
+          "question": "Wie heißt ein konkretes Exemplar einer Klasse?",
+          "concept": "Objekt (Instanz)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Objekt (Instanz)",
+              "Methode"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TE58Y25NPHSACSCEY",
+          "slug": "bi13-objekte-aufruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-objekte",
+          "question": "Wie ruft man die Methode einzahlen mit 5 am Objekt tim auf?",
+          "concept": "tim.einzahlen(5)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "tim.einzahlen(5)",
+              "einzahlen.tim(5)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TQEMW5TN3M669W43M",
+          "slug": "bi13-objekte-zustand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-objekte",
+          "question": "Lisa und Tim haben je ein Sparschwein-Objekt. Lisa zahlt 10 € ein. Was passiert mit Tims Objekt?",
+          "concept": "nichts, jedes Objekt hat seinen eigenen Zustand",
+          "materiality": "material",
+          "sample_solution": "Objekte derselben Klasse haben getrennte Attributwerte. Die Methode einzahlen ändert nur das Objekt, an dem sie aufgerufen wird."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TA2N2TYMQFPSDCDSV",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TA2N2TYMQFPSDCDSV",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-klassen",
+      "title": "Klassen entwerfen und implementieren",
+      "domain": "informatik/oop",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-klassen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3T7H2FY8MKN7VZFTAR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T4981FERSH47ZGWBB",
+          "slug": "bi13-klassen-sichtbarkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-klassen",
+          "question": "Was bedeutet - vor einem Attribut im UML-Klassendiagramm?",
+          "concept": "privat",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "privat",
+              "öffentlich"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TKQSEXDZW5ZNSJ3Z7",
+          "slug": "bi13-klassen-konstruktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-klassen",
+          "question": "Wann wird ein Konstruktor ausgeführt?",
+          "concept": "beim Erzeugen eines Objekts",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "beim Erzeugen eines Objekts",
+              "bei jedem Methodenaufruf"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3T88RYHWYRK3G4TQDT",
+          "slug": "bi13-klassen-kapselung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-klassen",
+          "question": "Warum ist fuellstand in der Klasse Tank privat?",
+          "concept": "damit er nur über Methoden geändert wird, die die Kapazität prüfen",
+          "materiality": "material",
+          "sample_solution": "Kapselung: Von außen ist nur der Zugriff über Methoden möglich. tanken() begrenzt die Menge auf den freien Platz, sodass kein ungültiger Zustand wie 75 Liter in 60 Litern entsteht."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TZBZX0T9Z5NV9KHMA",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TZBZX0T9Z5NV9KHMA",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-vererbung",
+      "title": "Vererbung",
+      "domain": "informatik/oop",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vererbung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3TA2N2TYMQFPSDCDSV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb8",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Programmierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T5PSSS5A3QRMDND12",
+          "slug": "bi13-vererbung-ist-ein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vererbung",
+          "question": "Welche Beziehung muss für eine Vererbung gelten?",
+          "concept": "„ist ein“",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„ist ein“",
+              "„hat ein“"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TKMBJ1ZJX92S55KGP",
+          "slug": "bi13-vererbung-ueberschreiben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vererbung",
+          "question": "Wie heißt es, wenn eine Unterklasse eine geerbte Methode neu definiert?",
+          "concept": "Überschreiben",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Überschreiben",
+              "Kapseln"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3T6D7ZEE5JECM2W5NY",
+          "slug": "bi13-vererbung-basisklasse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vererbung",
+          "question": "Konto, Sparkonto und Girokonto: Wo steht kontostand und warum?",
+          "concept": "in der Basisklasse Konto, weil alle Konten ihn brauchen und erben",
+          "materiality": "material",
+          "sample_solution": "Gemeinsame Attribute gehören einmal in die Basisklasse. Sparkonto und Girokonto erben kontostand und ergänzen nur ihr Besonderes, etwa zinssatz oder dispo."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T1VWGF39AFP0VX0YJ",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T1VWGF39AFP0VX0YJ",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-ergonomie",
+      "title": "Softwareergonomie",
+      "domain": "informatik/gestaltung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ergonomie",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "gestaltung",
+          "topic_title": "Gestaltung von IT-Anwendungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb12",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TF36SYPWJ9Q29580T",
+          "slug": "bi13-ergonomie-steuerbarkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ergonomie",
+          "question": "Welcher Grundsatz ist erfüllt, wenn man einen Vorgang jederzeit abbrechen kann?",
+          "concept": "Steuerbarkeit",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Steuerbarkeit",
+              "Benutzerbindung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TPX28NT8WX75N97QN",
+          "slug": "bi13-ergonomie-selbstbeschreibung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ergonomie",
+          "question": "Welcher Grundsatz verlangt, dass man jederzeit erkennt, wo man ist und was möglich ist?",
+          "concept": "Selbstbeschreibungsfähigkeit",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Selbstbeschreibungsfähigkeit",
+              "Aufgabenangemessenheit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TMPQEFV82D6NHKES7",
+          "slug": "bi13-ergonomie-fehlermeldung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ergonomie",
+          "question": "Wie sieht eine ergonomische Fehlermeldung aus?",
+          "concept": "Sie nennt Ursache und Lösung in Klartext und bietet eine passende Aktion an.",
+          "materiality": "material",
+          "sample_solution": "Statt eines Fehlercodes erklärt sie in Klartext, was passiert ist und wie man es behebt, etwa mit einer Schaltfläche „Erneut versuchen“ und „Abbrechen“."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T4F4N95NNRWGCXQCW",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T4F4N95NNRWGCXQCW",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-barrierefreiheit",
+      "title": "Barrierefreiheit",
+      "domain": "informatik/gestaltung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-barrierefreiheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "gestaltung",
+          "topic_title": "Gestaltung von IT-Anwendungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb9",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb12",
+          "topic_title": "Gestaltung von IT-Anwendungen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TY20PF8M5ZX634ZY4",
+          "slug": "bi13-barrierefreiheit-kontrast",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-barrierefreiheit",
+          "question": "Welches Kontrastverhältnis braucht normaler Text mindestens?",
+          "concept": "4,5 : 1",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "4,5 : 1",
+              "1,5 : 1"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3THD6VCET4WS6G3EFS",
+          "slug": "bi13-barrierefreiheit-alternativtext",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-barrierefreiheit",
+          "question": "Was braucht ein Bild auf einer barrierefreien Website?",
+          "concept": "einen Alternativtext",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "einen Alternativtext",
+              "einen Rahmen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TM2PGTFH0KDJ7F37T",
+          "slug": "bi13-barrierefreiheit-farbe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-barrierefreiheit",
+          "question": "Warum darf eine Information nicht nur über Farbe vermittelt werden?",
+          "concept": "Menschen mit Farbsehschwäche erkennen sie sonst nicht.",
+          "materiality": "material",
+          "sample_solution": "Rot und Grün sind für viele Menschen schwer zu unterscheiden. Ein zusätzlicher Text oder ein Symbol macht die Information für alle wahrnehmbar."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TPA2QW77CBE6FQ4PS",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TPA2QW77CBE6FQ4PS",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-wirkungsdiagramm",
+      "title": "Vom Wortmodell zum Flussdiagramm",
+      "domain": "informatik/modellbildung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wirkungsdiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "modellbildung",
+          "topic_title": "Modellbildung und Simulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TB4SA9QSWP92K3YFV",
+          "slug": "bi13-wirkungsdiagramm-plus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wirkungsdiagramm",
+          "question": "Was bedeutet ein + am Pfeil eines Wirkungsdiagramms?",
+          "concept": "Mehr Ursache führt zu mehr Wirkung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr Ursache führt zu mehr Wirkung.",
+              "Die Größen werden addiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TQMVWHJVFP4J7Q7NZ",
+          "slug": "bi13-wirkungsdiagramm-bestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wirkungsdiagramm",
+          "question": "Welche Größe ist im Modell einer Stadt ein Bestand?",
+          "concept": "die Einwohnerzahl",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Einwohnerzahl",
+              "die Geburten pro Jahr"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TQBSA4NRYTMX01SZK",
+          "slug": "bi13-wirkungsdiagramm-rueckkopplung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wirkungsdiagramm",
+          "question": "Wann ist eine Rückkopplung ausgleichend?",
+          "concept": "wenn sie eine ungerade Zahl von Minuszeichen enthält",
+          "materiality": "material",
+          "sample_solution": "Eine geschlossene Wirkungskette mit ungerader Anzahl entgegengerichteter Wirkungen gleicht aus, z. B. Raumtemperatur (−) Heizleistung (+) Raumtemperatur."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T9M5SKGGK0E7EDE7E",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T9M5SKGGK0E7EDE7E",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-wachstum",
+      "title": "Modelltypen und Modellgleichungen",
+      "domain": "informatik/modellbildung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wachstum",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3TPA2QW77CBE6FQ4PS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "modellbildung",
+          "topic_title": "Modellbildung und Simulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T69JCFBH6SEMDG1YZ",
+          "slug": "bi13-wachstum-exponentiell",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wachstum",
+          "question": "Ein Bestand wächst jedes Jahr um 5 %. Welches Modell?",
+          "concept": "exponentielles Wachstum",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "exponentielles Wachstum",
+              "lineares Wachstum"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3T97T9B3YM3M3HEPDS",
+          "slug": "bi13-wachstum-beschraenkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wachstum",
+          "question": "Welche Modellgleichung beschreibt beschränktes Wachstum?",
+          "concept": "B(n + 1) = B(n) + p · (S − B(n))",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "B(n + 1) = B(n) + p · (S − B(n))",
+              "B(n + 1) = B(n) + p · B(n)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TDW3ZW8A0QF1M8RYB",
+          "slug": "bi13-wachstum-logistisch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-wachstum",
+          "question": "Beschreibe den typischen Verlauf des logistischen Wachstums.",
+          "concept": "eine S-Kurve: erst fast exponentiell, dann gebremst bis zur Schranke",
+          "materiality": "material",
+          "sample_solution": "Am Anfang wächst der Bestand fast exponentiell, dann bremst die Schranke das Wachstum; der Graph nähert sich S als S-Kurve."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3THXB2F7752457RH7Q",
+      "atom_uri": "urn:zam:atom:01MA4JRB3THXB2F7752457RH7Q",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-simulation",
+      "title": "Simulieren und Modelle bewerten",
+      "domain": "informatik/modellbildung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-simulation",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3T9M5SKGGK0E7EDE7E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "modellbildung",
+          "topic_title": "Modellbildung und Simulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb10",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Modellbildung und Simulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3THBSWWB06X0X7DKY7",
+          "slug": "bi13-simulation-zeitschritt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-simulation",
+          "question": "Was bewirkt ein kleinerer Zeitschritt Δt in einer Simulation?",
+          "concept": "genauere Ergebnisse bei mehr Rechenschritten",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "genauere Ergebnisse bei mehr Rechenschritten",
+              "ungenauere Ergebnisse"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TMWPSY5REHSNHDTVN",
+          "slug": "bi13-simulation-raeuber",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-simulation",
+          "question": "Wie verlaufen Räuber- und Beutepopulation im Lotka-Volterra-Modell?",
+          "concept": "Beide schwingen, die Räuber phasenverschoben hinter der Beute.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide schwingen, die Räuber phasenverschoben hinter der Beute.",
+              "Beide wachsen unbegrenzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TV4RJ82ZSXV1FSNFQ",
+          "slug": "bi13-simulation-kritik",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-simulation",
+          "question": "Nenne Gesichtspunkte, nach denen man ein Simulationsergebnis bewertet.",
+          "concept": "Vergleich mit realen Daten, Vereinfachungen, Gültigkeitsbereich, Zeitschritt",
+          "materiality": "material",
+          "sample_solution": "Man vergleicht mit Beobachtungen, prüft, ob die Vereinfachungen vertretbar sind, achtet auf den Gültigkeitsbereich und kontrolliert, ob der Zeitschritt klein genug ist."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TZQNZXV3CNHM75QNP",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TZQNZXV3CNHM75QNP",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-ooa-klassen",
+      "title": "Anforderungen objektorientiert analysieren",
+      "domain": "informatik/ooa",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ooa-klassen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "ooa",
+          "topic_title": "Objektorientierte Analyse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T95BTG7A7XY1F62RV",
+          "slug": "bi13-ooa-klassen-substantive",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ooa-klassen",
+          "question": "Welche Wortart liefert bei der Textanalyse Kandidaten für Klassen?",
+          "concept": "Substantive",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Substantive",
+              "Verben"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TJBRCDHDE1HYDYB94",
+          "slug": "bi13-ooa-klassen-multiplizitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ooa-klassen",
+          "question": "Was bedeutet die Multiplizität 0..1?",
+          "concept": "keins oder eins",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "keins oder eins",
+              "mindestens eins"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3T2YR03ECTDHMPQMXK",
+          "slug": "bi13-ooa-klassen-attribut",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-ooa-klassen",
+          "question": "Ist „Farbe“ beim Fahrradverleih eine Klasse oder ein Attribut? Begründe.",
+          "concept": "ein Attribut von Fahrrad, weil sie nur einen Wert ohne eigenes Verhalten beschreibt",
+          "materiality": "material",
+          "sample_solution": "Die Farbe hat weder eigene Eigenschaften noch eigenes Verhalten; sie beschreibt das Fahrrad. Deshalb wird sie Attribut der Klasse Fahrrad."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TD9GERTWHC3ACBCX9",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TD9GERTWHC3ACBCX9",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-uml-dynamisch",
+      "title": "Abläufe modellieren mit UML",
+      "domain": "informatik/ooa",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-uml-dynamisch",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3TZQNZXV3CNHM75QNP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "ooa",
+          "topic_title": "Objektorientierte Analyse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb11",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Analyse",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TQS2WN0XX3TA80XJ5",
+          "slug": "bi13-uml-dynamisch-include",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-uml-dynamisch",
+          "question": "Welche Use-Case-Beziehung beschreibt einen Fall, der immer mitläuft?",
+          "concept": "«include»",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "«include»",
+              "«extend»"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TCWDF9GTSWZ6NXRNV",
+          "slug": "bi13-uml-dynamisch-akteur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-uml-dynamisch",
+          "question": "Wie stellt man einen Akteur im Use-Case-Diagramm dar?",
+          "concept": "als Strichmännchen außerhalb der Systemgrenze",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "als Strichmännchen außerhalb der Systemgrenze",
+              "als Ellipse innerhalb der Systemgrenze"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TFXMDQ0ZRVN2F3KA3",
+          "slug": "bi13-uml-dynamisch-aktivitaet",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-uml-dynamisch",
+          "question": "Welche Elemente hat ein Aktivitätsdiagramm?",
+          "concept": "Startknoten, Aktionen, Entscheidungen mit Bedingungen, Endknoten, ggf. Partitionen",
+          "materiality": "material",
+          "sample_solution": "Ein gefüllter Startknoten, abgerundete Aktionen, Rauten für Entscheidungen mit Bedingungen in eckigen Klammern, der Endknoten und Partitionen für die Beteiligten."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T74P5HRTMY9MCF6H9",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T74P5HRTMY9MCF6H9",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-erp-grundlagen",
+      "title": "Integrierte Unternehmenssoftware",
+      "domain": "informatik/erp-fibu",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-grundlagen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "erp-fibu",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3T8XNDE721QWK6DW54",
+          "slug": "bi13-erp-grundlagen-debitor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-grundlagen",
+          "question": "Wie heißt ein Kunde in der Finanzbuchhaltung einer IUS?",
+          "concept": "Debitor",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Debitor",
+              "Kreditor"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TZ74FP10WNEXV66WM",
+          "slug": "bi13-erp-grundlagen-stammdaten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-grundlagen",
+          "question": "Ist die Anschrift eines Lieferanten ein Stamm- oder ein Bewegungsdatum?",
+          "concept": "ein Stammdatum",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein Stammdatum",
+              "ein Bewegungsdatum"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TV9V0E0NK4GEF5C0B",
+          "slug": "bi13-erp-grundlagen-integration",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-grundlagen",
+          "question": "Welchen betriebswirtschaftlichen Nutzen hat die integrierte Datenhaltung einer IUS?",
+          "concept": "Daten werden einmal erfasst und stehen allen Modulen aktuell und widerspruchsfrei zur Verfügung.",
+          "materiality": "material",
+          "sample_solution": "Alle Module nutzen eine gemeinsame Datenbank. Das vermeidet Doppelerfassung und widersprüchliche Daten, liefert aktuelle Auswertungen und erzeugt Buchungen automatisch."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TZ1GWQ19XGZ2J2061",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TZ1GWQ19XGZ2J2061",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-erp-fibu",
+      "title": "Geschäftsfälle mit der IUS bearbeiten",
+      "domain": "informatik/erp-fibu",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-fibu",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3T74P5HRTMY9MCF6H9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "erp-fibu",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb12",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Finanzbuchhaltung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TDMAXSCMSGA4GCX8K",
+          "slug": "bi13-erp-fibu-eingangsrechnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-fibu",
+          "question": "Welches Konto steht bei einer Eingangsrechnung im Haben?",
+          "concept": "4400 Verbindlichkeiten",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "4400 Verbindlichkeiten",
+              "2400 Forderungen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TDSMH6QF0D2FBE786",
+          "slug": "bi13-erp-fibu-op",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-fibu",
+          "question": "Was zeigt die Offene-Posten-Liste?",
+          "concept": "alle noch nicht bezahlten Rechnungen",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "alle noch nicht bezahlten Rechnungen",
+              "alle Artikel im Lager"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TZH16DCNTDP40KVWJ",
+          "slug": "bi13-erp-fibu-buchungssatz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-fibu",
+          "question": "Welchen Buchungssatz erzeugt die IUS für eine Eingangsrechnung über Rohstoffe, netto 1 000 €?",
+          "concept": "6000 AWR 1 000 € und 2600 VORST 190 € an 4400 VE 1 190 €",
+          "materiality": "material",
+          "sample_solution": "Aufwand für Rohstoffe und die Vorsteuer stehen im Soll, die Verbindlichkeit gegenüber dem Lieferanten über den Bruttobetrag im Haben: 6000 AWR 1 000 €, 2600 VORST 190 € an 4400 VE 1 190 €."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3T8J78GXPJ3FGX3P8B",
+      "atom_uri": "urn:zam:atom:01MA4JRB3T8J78GXPJ3FGX3P8B",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-erp-prozesse",
+      "title": "Beschaffung, Produktion und Absatz in der IUS",
+      "domain": "informatik/erp-material",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-prozesse",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3T74P5HRTMY9MCF6H9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "erp-material",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb14",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TC7P28656NC2FFCKG",
+          "slug": "bi13-erp-prozesse-meldebestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-prozesse",
+          "question": "Wie berechnet man den Meldebestand?",
+          "concept": "Tagesverbrauch · Lieferzeit + Mindestbestand",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tagesverbrauch · Lieferzeit + Mindestbestand",
+              "Tagesverbrauch · Lieferzeit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3T81VT2K7XQ21RFXHE",
+          "slug": "bi13-erp-prozesse-rechnungspruefung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-prozesse",
+          "question": "Was vergleicht die Rechnungsprüfung?",
+          "concept": "Bestellung, Wareneingang und Rechnung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bestellung, Wareneingang und Rechnung",
+              "nur Rechnung und Kontoauszug"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TRBT4F0KFGC741W44",
+          "slug": "bi13-erp-prozesse-beschaffung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-erp-prozesse",
+          "question": "Nenne die Schritte des Beschaffungsprozesses in einer IUS.",
+          "concept": "Bestellung, Wareneingang, Rechnungsprüfung, Eingangsrechnung buchen, Zahlung",
+          "materiality": "material",
+          "sample_solution": "Bedarf ermitteln, beim Kreditor bestellen, Wareneingang buchen (Lager steigt), Rechnung prüfen und buchen, zahlen. Jeder Schritt liefert Daten für die Finanzbuchhaltung."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TK4FPY07Z140BJY9F",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TK4FPY07Z140BJY9F",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-stueckliste",
+      "title": "Stücklisten und Produktionsaufträge",
+      "domain": "informatik/erp-material",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-stueckliste",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3T8J78GXPJ3FGX3P8B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "erp-material",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb13",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb14",
+          "topic_title": "ERP-Systeme – Material- und Produktionswirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3TXNNDSV6H7EANEG4Q",
+          "slug": "bi13-stueckliste-nettobedarf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-stueckliste",
+          "question": "Wie berechnet man den Nettobedarf?",
+          "concept": "Bruttobedarf − Lagerbestand, mindestens 0",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bruttobedarf − Lagerbestand, mindestens 0",
+              "Bruttobedarf + Lagerbestand"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TK064ZVTG01F38HNF",
+          "slug": "bi13-stueckliste-fertigungszeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-stueckliste",
+          "question": "Wie berechnet man die Fertigungszeit eines Auftrags?",
+          "concept": "Rüstzeit + Menge · Stückzeit",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rüstzeit + Menge · Stückzeit",
+              "Menge · (Rüstzeit + Stückzeit)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3TZ6K8JTH0WETS14DB",
+          "slug": "bi13-stueckliste-mehrstufig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-stueckliste",
+          "question": "Warum rechnet man bei mehrstufigen Stücklisten von oben nach unten?",
+          "concept": "Der Bedarf an Teilen hängt vom Nettobedarf der Baugruppen ab.",
+          "materiality": "material",
+          "sample_solution": "Fertige Baugruppen im Lager senken den Bedarf an ihren Teilen. Deshalb bildet man zuerst den Nettobedarf der Baugruppen und rechnet daraus den Bedarf der Teile."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3TTPZHK22VFG33PKE6",
+      "atom_uri": "urn:zam:atom:01MA4JRB3TTPZHK22VFG33PKE6",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-projektmanagement",
+      "title": "Ein IT-Projekt organisieren",
+      "domain": "informatik/projekt",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-projektmanagement",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "projekt",
+          "topic_title": "IT-Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb15",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VTGBHQ1E5GE28RQN5",
+          "slug": "bi13-projektmanagement-lastenheft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-projektmanagement",
+          "question": "Wer schreibt das Lastenheft?",
+          "concept": "der Auftraggeber",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Auftraggeber",
+              "der Auftragnehmer"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V9R4K4XTEN713455B",
+          "slug": "bi13-projektmanagement-kritischer-pfad",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-projektmanagement",
+          "question": "Was bestimmt bei der Projektplanung die Dauer eines Projekts?",
+          "concept": "der kritische Pfad",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der kritische Pfad",
+              "der kürzeste Vorgang"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V7QP7SQ2WX8QV5S1V",
+          "slug": "bi13-projektmanagement-smart",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-projektmanagement",
+          "question": "Wofür steht SMART bei der Zielformulierung?",
+          "concept": "spezifisch, messbar, attraktiv, realistisch, terminiert",
+          "materiality": "material",
+          "sample_solution": "Ein Projektziel ist spezifisch, messbar, attraktiv, realistisch und terminiert, z. B. „Bis 15. März läuft die Vereinsdatenbank mit Mitgliederverwaltung.“"
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VG2VHA0APHXJTHZKH",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VG2VHA0APHXJTHZKH",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-vorgehensmodelle",
+      "title": "Vorgehensmodelle und Projektabschluss",
+      "domain": "informatik/projekt",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vorgehensmodelle",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3TTPZHK22VFG33PKE6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "projekt",
+          "topic_title": "IT-Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "W",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "IW",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "S",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "ABU",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "GH",
+          "topic_code": "lb14",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb15",
+          "topic_title": "IT-Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VXE5WF434G1PND14D",
+          "slug": "bi13-vorgehensmodelle-retrospektive",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vorgehensmodelle",
+          "question": "In welchem Scrum-Termin reflektiert das Team seine Zusammenarbeit?",
+          "concept": "in der Retrospektive",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in der Retrospektive",
+              "im Sprint Review"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VHPPFRERHPE9AAJK5",
+          "slug": "bi13-vorgehensmodelle-v-modell",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vorgehensmodelle",
+          "question": "Welche Teststufe prüft im V-Modell die Anforderungen des Auftraggebers?",
+          "concept": "der Abnahmetest",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Abnahmetest",
+              "der Komponententest"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V2DBGYMHHYECYA206",
+          "slug": "bi13-vorgehensmodelle-wahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-vorgehensmodelle",
+          "question": "Wann passt Scrum besser als das Wasserfallmodell?",
+          "concept": "wenn die Anforderungen unklar sind oder sich ändern",
+          "materiality": "material",
+          "sample_solution": "Scrum liefert in kurzen Sprints nutzbare Ergebnisse und nimmt im Review neue Wünsche auf; das Wasserfallmodell setzt feste Anforderungen voraus."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VVMT7V1Z2YBY1TF2C",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VVMT7V1Z2YBY1TF2C",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-anomalien",
+      "title": "Von der Liste zur Datenbank",
+      "domain": "informatik/db-entwicklung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-anomalien",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-entwicklung",
+          "topic_title": "Entwicklung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Entwicklung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3V642XSN8GWM6YGKNC",
+          "slug": "bi13-anomalien-redundanz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-anomalien",
+          "question": "Wie heißt es, wenn dieselbe Information in einer Tabelle mehrfach gespeichert ist?",
+          "concept": "Redundanz",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Redundanz",
+              "Inkonsistenz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VFJSC350J6B1SZ2ZA",
+          "slug": "bi13-anomalien-ebenen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-anomalien",
+          "question": "Welche Ebene der Drei-Ebenen-Architektur zeigt einer Benutzergruppe ihre eigene Sicht auf die Daten?",
+          "concept": "die externe Ebene",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die externe Ebene",
+              "die interne Ebene"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V5T2VP9TZYHE0CPZ2",
+          "slug": "bi13-anomalien-loeschanomalie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-anomalien",
+          "question": "In einer Bestellliste verschwindet mit der einzigen Bestellung einer Kundin auch ihre Adresse. Benenne das Problem und seine Ursache.",
+          "concept": "Löschanomalie, verursacht durch Redundanz: Kunden- und Bestelldaten stehen in derselben Zeile.",
+          "materiality": "material",
+          "sample_solution": "Es ist eine Löschanomalie. Weil Kundendaten in jeder Bestellzeile stehen, gehen sie mit der letzten Zeile verloren. Getrennte Tabellen Kunde und Bestellung vermeiden das."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VXDG39165BEX2Y6Y3",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VXDG39165BEX2Y6Y3",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-er-modell",
+      "title": "Daten modellieren mit dem ER-Diagramm",
+      "domain": "informatik/db-entwicklung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-er-modell",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3VVMT7V1Z2YBY1TF2C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-entwicklung",
+          "topic_title": "Entwicklung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Entwicklung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VGERNQ0R0ZRX7CE9Y",
+          "slug": "bi13-er-modell-kardinalitaet-1n",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-er-modell",
+          "question": "Ein Kunde erteilt viele Bestellungen, jede Bestellung stammt von genau einem Kunden. Welche Kardinalität?",
+          "concept": "1:n",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1:n",
+              "n:m"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VYF5PNJ24DTX19848",
+          "slug": "bi13-er-modell-symbole",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-er-modell",
+          "question": "Wie stellt das ER-Diagramm einen Beziehungstyp dar?",
+          "concept": "als Raute",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "als Raute",
+              "als Rechteck"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VN8J0V24MTS7HHG60",
+          "slug": "bi13-er-modell-beziehungsattribut",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-er-modell",
+          "question": "Wo gehört im ER-Modell die bestellte Menge hin, wenn Bestellung und Artikel n:m verbunden sind? Begründe.",
+          "concept": "an den Beziehungstyp „enthält“, weil sie von Bestellung und Artikel zugleich abhängt.",
+          "materiality": "material",
+          "sample_solution": "Die Menge gilt für genau ein Paar aus Bestellung und Artikel. Sie ist weder Eigenschaft des Artikels noch der Bestellung allein, sondern Attribut der Beziehung."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3V0X1W34FG931XQRJ4",
+      "atom_uri": "urn:zam:atom:01MA4JRB3V0X1W34FG931XQRJ4",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-relationenmodell",
+      "title": "Relationenmodell, Schlüssel und Integrität",
+      "domain": "informatik/db-entwicklung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-relationenmodell",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3VXDG39165BEX2Y6Y3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-entwicklung",
+          "topic_title": "Entwicklung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Entwicklung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VFMKCWZE76VXWZV7H",
+          "slug": "bi13-relationenmodell-fremdschluessel-1n",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-relationenmodell",
+          "question": "In welche Tabelle kommt bei Kunde 1 — n Bestellung der Fremdschlüssel?",
+          "concept": "in die Tabelle Bestellung (KNr als Fremdschlüssel)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in die Tabelle Bestellung (KNr als Fremdschlüssel)",
+              "in die Tabelle Kunde (BNr als Fremdschlüssel)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V79V7EQNFJHZW0C8F",
+          "slug": "bi13-relationenmodell-referentielle-integritaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-relationenmodell",
+          "question": "Was verlangt die referentielle Integrität?",
+          "concept": "Jeder Fremdschlüsselwert verweist auf einen vorhandenen Datensatz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Fremdschlüsselwert verweist auf einen vorhandenen Datensatz.",
+              "Jeder Primärschlüssel ist eine Zahl."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V2X09GZD7AG38TJTQ",
+          "slug": "bi13-relationenmodell-nm-abbildung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-relationenmodell",
+          "question": "Wie bildet man die Beziehung Bestellung n — m Artikel mit dem Attribut Menge auf Tabellen ab?",
+          "concept": "durch eine Zwischentabelle Position(↑BNr, ↑ANr, Menge) mit zusammengesetztem Primärschlüssel",
+          "materiality": "material",
+          "sample_solution": "Für n:m entsteht eine eigene Tabelle. Sie enthält die Primärschlüssel beider Tabellen als Fremdschlüssel, die zusammen den Primärschlüssel bilden, und das Beziehungsattribut Menge."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VNX9FXXSDJXM07GSZ",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VNX9FXXSDJXM07GSZ",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-normalformen",
+      "title": "Normalformen 1 bis 3",
+      "domain": "informatik/db-entwicklung",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-normalformen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3V0X1W34FG931XQRJ4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-entwicklung",
+          "topic_title": "Entwicklung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Entwicklung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VHAECZWW68NF583TR",
+          "slug": "bi13-normalformen-1nf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-normalformen",
+          "question": "Welche Normalform ist verletzt, wenn ein Feld „Maus, Tastatur“ enthält?",
+          "concept": "die 1. Normalform",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die 1. Normalform",
+              "die 3. Normalform"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VFY1B4GEQG2H8SJW8",
+          "slug": "bi13-normalformen-3nf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-normalformen",
+          "question": "Mitarbeiter(PNr, Name, AbtNr, Abteilungsname): Welche Normalform ist verletzt?",
+          "concept": "die 3. Normalform (transitive Abhängigkeit)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die 3. Normalform (transitive Abhängigkeit)",
+              "die 2. Normalform (Teilabhängigkeit)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VYWFVZM5KPSG7TDWY",
+          "slug": "bi13-normalformen-2nf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-normalformen",
+          "question": "Position(BNr, ANr, Menge, Preis) hat den Schlüssel (BNr, ANr); Preis hängt nur von ANr ab. Was ist zu tun?",
+          "concept": "Preis mit ANr in eine eigene Tabelle Artikel auslagern (2. Normalform).",
+          "materiality": "material",
+          "sample_solution": "Preis hängt nur von einem Teil des Schlüssels ab: eine Teilabhängigkeit. Man lagert Artikel(ANr, Preis) aus; in Position bleiben BNr, ANr und Menge."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VNVA3A96QYP2N80GQ",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VNVA3A96QYP2N80GQ",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-sql-tabellen",
+      "title": "Tabellen anlegen und Daten eingeben",
+      "domain": "informatik/db-sql",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-tabellen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3V0X1W34FG931XQRJ4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-sql",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VF558CZ3NCSDGF50V",
+          "slug": "bi13-sql-tabellen-datentyp-geld",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-tabellen",
+          "question": "Welcher SQL-Datentyp passt für einen Preis mit Cent?",
+          "concept": "DECIMAL(6,2)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "DECIMAL(6,2)",
+              "INTEGER"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V7160BG4PTNKFD08M",
+          "slug": "bi13-sql-tabellen-plz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-tabellen",
+          "question": "Welcher Datentyp passt für die Postleitzahl 08056?",
+          "concept": "VARCHAR(5), also Text",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "VARCHAR(5), also Text",
+              "INTEGER"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VSH44HQW4DMZ69W76",
+          "slug": "bi13-sql-tabellen-reihenfolge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-tabellen",
+          "question": "Warum muss ein neuer Kunde vor seiner ersten Bestellung eingegeben werden?",
+          "concept": "Weil die referentielle Integrität eine Bestellung abweist, deren Kundennummer es noch nicht gibt.",
+          "materiality": "material",
+          "sample_solution": "Die Bestellung trägt die Kundennummer als Fremdschlüssel. Das DBMS prüft, ob es diesen Kunden gibt; existiert er noch nicht, wird die Bestellung abgewiesen."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3VSE41255P892KPNVV",
+      "atom_uri": "urn:zam:atom:01MA4JRB3VSE41255P892KPNVV",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-sql-abfragen",
+      "title": "Abfragen mit SELECT, WHERE und ORDER BY",
+      "domain": "informatik/db-sql",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-abfragen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3VNVA3A96QYP2N80GQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-sql",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3V0X6HE2ZWEHFJVTMT",
+          "slug": "bi13-sql-abfragen-where",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-abfragen",
+          "question": "Welcher Teil einer SQL-Abfrage wählt die Datensätze aus?",
+          "concept": "WHERE",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "WHERE",
+              "SELECT"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VBFD87AV7687HP9JQ",
+          "slug": "bi13-sql-abfragen-like",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-abfragen",
+          "question": "Welche Bedingung findet alle Bezeichnungen, die mit M beginnen?",
+          "concept": "Bezeichnung LIKE 'M%'",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bezeichnung LIKE 'M%'",
+              "Bezeichnung LIKE '%M'"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V99CHSXW7D24SH5MG",
+          "slug": "bi13-sql-abfragen-abfrage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-abfragen",
+          "question": "Schreibe eine Abfrage, die Bezeichnung und Preis aller Artikel unter 40 € ausgibt, billigster zuerst.",
+          "concept": "SELECT Bezeichnung, Preis FROM Artikel WHERE Preis < 40 ORDER BY Preis",
+          "materiality": "material",
+          "sample_solution": "SELECT Bezeichnung, Preis FROM Artikel WHERE Preis < 40 ORDER BY Preis; SELECT wählt die Spalten, WHERE die Datensätze, ORDER BY sortiert aufsteigend."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3V0NPCSSCD3DQ3H5GB",
+      "atom_uri": "urn:zam:atom:01MA4JRB3V0NPCSSCD3DQ3H5GB",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-sql-join",
+      "title": "Daten aus mehreren Tabellen verbinden",
+      "domain": "informatik/db-sql",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-join",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3VSE41255P892KPNVV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-sql",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VFEKJ5A4W5F9K2M4J",
+          "slug": "bi13-sql-join-kartesisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-join",
+          "question": "Wie viele Zeilen liefert SELECT * FROM A, B ohne Verbundbedingung, wenn A 5 und B 4 Zeilen hat?",
+          "concept": "20",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "20",
+              "9"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VHJCDD9E6N1Y8GRTV",
+          "slug": "bi13-sql-join-left-join",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-join",
+          "question": "Welcher Verbund zeigt auch Kunden ohne Bestellung?",
+          "concept": "Kunde LEFT JOIN Bestellung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kunde LEFT JOIN Bestellung",
+              "Kunde INNER JOIN Bestellung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V7H1MJWZ5DTJJRRH0",
+          "slug": "bi13-sql-join-verbund",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-join",
+          "question": "Wie verbindet man Kunde und Bestellung in SQL korrekt?",
+          "concept": "FROM Kunde INNER JOIN Bestellung ON Kunde.KNr = Bestellung.KNr",
+          "materiality": "material",
+          "sample_solution": "Man verbindet Primärschlüssel und Fremdschlüssel: Kunde INNER JOIN Bestellung ON Kunde.KNr = Bestellung.KNr. Ohne ON-Bedingung entstünde das kartesische Produkt."
+        }
+      ]
+    },
+    {
+      "id": "01MA4JRB3V78MK3YAGJCX76TCC",
+      "atom_uri": "urn:zam:atom:01MA4JRB3V78MK3YAGJCX76TCC",
+      "namespace": "zam-academy-informatik-bos-13",
+      "slug": "bi13-sql-gruppen",
+      "title": "Funktionen, Gruppen und Aktionsabfragen",
+      "domain": "informatik/db-sql",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-gruppen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA4JRB3V0NPCSSCD3DQ3H5GB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-bos-13",
+          "topic_code": "db-sql",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Implementierung und Nutzung relationaler Datenbanken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA4JRB3VY0BMR0D5YF1N4KFN",
+          "slug": "bi13-sql-gruppen-having",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-gruppen",
+          "question": "Wo steht eine Bedingung an Gruppen wie COUNT(*) > 2?",
+          "concept": "in HAVING nach GROUP BY",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in HAVING nach GROUP BY",
+              "in WHERE vor GROUP BY"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3V8RJP1WGMJJAG4B3M",
+          "slug": "bi13-sql-gruppen-count",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-gruppen",
+          "question": "Welche Aggregatfunktion zählt Datensätze?",
+          "concept": "COUNT(*)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "COUNT(*)",
+              "SUM(*)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA4JRB3VN1T72ZV58XD58QNK",
+          "slug": "bi13-sql-gruppen-umsatz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/informatik-bos-13/#lesson=bi13-sql-gruppen",
+          "question": "Schreibe eine Abfrage für den Umsatz je Kategorie aus Position und Artikel.",
+          "concept": "SELECT Kategorie, SUM(Menge * Preis) FROM Position INNER JOIN Artikel ON Position.ANr = Artikel.ANr GROUP BY Kategorie",
+          "materiality": "material",
+          "sample_solution": "Position und Artikel werden über ANr verbunden; SUM(Menge * Preis) berechnet den Umsatz, GROUP BY Kategorie liefert einen Wert je Kategorie."
+        }
+      ]
+    }
+  ]
+}

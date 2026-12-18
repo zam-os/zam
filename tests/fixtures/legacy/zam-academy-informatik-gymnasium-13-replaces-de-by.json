@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-12",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np-kvt.json",
+      "tile_id": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
+      "version": "2026.08.1",
+      "sha256": "ed67669bb86a1a20893d341edf10187bbbd68a6e82bb4906a9c0849f9b8c2479",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie-kvt.json",
+      "tile_id": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
+      "version": "2026.08.1",
+      "sha256": "99306ade4dcbcda8a9d3f8801406d3a9a8eba4b7663c024a7f0ee72a68187cf9",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
+      "de_by_id": "01K8GD80000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "inf13-halten-abruf",
+      "reason": "Same universal decision question about termination."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
+      "de_by_id": "01K8GD80000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The compound machine model, thesis and diagonal proof span multiple lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
+      "de_by_id": "01K8GD80000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "inf13-np-abruf",
+      "reason": "Same polynomial verification of a yes certificate versus deterministic decision."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
+      "de_by_id": "01K8GD80000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The extended prompt combines Cook-Levin, NP-complete problems and P versus NP. No single successor covers that combination."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
+      "de_by_id": "01K8GD70000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Pushdown automata and the full context-free class exceed the required boundary argument."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
+      "de_by_id": "01K8GD70000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The four levels of the Chomsky hierarchy are outside the two courses."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
+      "de_by_id": "01K8GD70000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "inf13-dea-abruf",
+      "reason": "Same five components of a deterministic finite automaton."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
+      "de_by_id": "01K8GD70000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Subset construction and a pumping lemma proof do not fit one new retrieval."
+    }
+  ],
+  "summary": {
+    "A": 3,
+    "B": 0,
+    "C": 5
+  },
+  "source": "Thomas in the Codex chat for zam-os/zam-academy PR #339 on 2026-12-12 (Europe/Berlin) wrote “Du darfst dann als Admin mergen. Die Zuordnung der Lernkarten ist freigegeben.” The three category A transfers are approved. Five category C items stay active."
+}

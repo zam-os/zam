@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein Altbestand für Politik und Gesellschaft (bzw. Sozialkunde) der Jahrgangsstufe 12 am Gymnasium in zam-os/zam (geprüft am 2026-12-09 auf Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4: keine de-by-Zelle zu Politik, Sozialkunde oder PuG in tests/fixtures/curriculum/ oder src/kernel/library/bundled-cells.ts). Thomas schrieb am 2026-12-09 in der Sitzung zu PR 320 auf die Frage nach den Totalitarismus-Karten: „Totalitarismus-Karten gerne wiederverwenden“. Die Prüfung ergab: Die Zelle de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus enthält nur vier Items zu Weimarer Republik und NS-Diktatur (J01–J04); keines fragt Wissen ab, das eine PuG-12-Lektion lehrt. Deshalb keine Zuordnung; pg12-dimensionen-herrschaft knüpft im Lektionstext an dieses Vorwissen an, die Karten bleiben für ein Geschichte-12-Paket. Weitere fachfremde Nachbarzellen mit thematischen Berührungspunkten (de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus, de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit, de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel) bleiben ihren Fächern vorbehalten und unberührt. Daher keine Ersetzungen oder Stilllegungen.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

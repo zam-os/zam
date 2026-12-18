@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-12",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie-kvt.json",
+      "tile_id": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "version": "2026.08.1",
+      "sha256": "be3d782401012580c39826430d17025ce069164b0d73dd630d2411dd3b80ad0f"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J01",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie verändert sich die Energie-Differenz "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta E",
+          "speech": "Delta E"
+        },
+        {
+          "type": "text",
+          "text": " zwischen HOMO und LUMO und die absorbierte Wellenlänge "
+        },
+        {
+          "type": "math",
+          "tex": "\\lambda",
+          "speech": "Lambda"
+        },
+        {
+          "type": "text",
+          "text": ", wenn das konjugierte "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronensystem eines Moleküls verlängert wird?"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The new spectral comparison uses three wavelengths rather than reconstructing the conjugation argument."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das quantenchemische Modell der Farbigkeit, die Mesomerie und das Chromophor-Auxochrom-Konzept: 1. Quantenmechanische Ursache der Farbigkeit:   * Lichtabsorption erfolgt, wenn die Photonenenergie exakt der Bandlücke zwischen dem höchsten besetzten Molekülorbital (HOMO) und dem niedrigsten unbesetzten Molekülorbital (LUMO) entspricht:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\Delta E = E_{\\text{LUMO}} - E_{\\text{HOMO}} = h \\cdot f = \\frac{h \\cdot c}{\\lambda}}",
+          "block": true,
+          "speech": "Delta E gleich E LUMO minus E HOMO gleich h mal f gleich h mal c durch Lambda"
+        },
+        {
+          "type": "text",
+          "text": ".   * Komplementärfarben-Prinzip: Absorbiert ein Stoff z. B. blaues Licht ("
+        },
+        {
+          "type": "math",
+          "tex": "\\approx 450\\,\\text{nm}",
+          "speech": "ungefähr 450 Nanometer"
+        },
+        {
+          "type": "text",
+          "text": "), erscheint er dem menschlichen Auge in der Mischfarbe Gelb/Orange, 2. Das Teilchen-im-Kasten-Modell für delokalisierte "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronen:   * Mit zunehmender Länge "
+        },
+        {
+          "type": "math",
+          "tex": "L",
+          "speech": "L"
+        },
+        {
+          "type": "text",
+          "text": " des Kettensystems sinkt der Abstand benachbarter Energieniveaus ("
+        },
+        {
+          "type": "math",
+          "tex": "E_n \\sim \\frac{n^2}{L^2}",
+          "speech": "E n proportional zu n Quadrat durch L Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ").   * Folge: "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta E",
+          "speech": "Delta E"
+        },
+        {
+          "type": "text",
+          "text": " sinkt "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies \\lambda",
+          "speech": "daraus folgt Lambda"
+        },
+        {
+          "type": "text",
+          "text": " steigt "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Bathochromer Effekt (Rotverschiebung) "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Absorption rückt aus dem unsichtbaren UV ins sichtbare Lichtspektrum ("
+        },
+        {
+          "type": "math",
+          "tex": "400-750\\,\\text{nm}",
+          "speech": "400 bis 750 Nanometer"
+        },
+        {
+          "type": "text",
+          "text": "), 3. Das Wittsche Farbstoffmodell (1876):   * Chromophor (Farbträger): System konjugierter Doppelbindungen mit Gruppen wie "
+        },
+        {
+          "type": "math",
+          "tex": "-N=N-",
+          "speech": "Azogruppe N doppelt gebunden an N"
+        },
+        {
+          "type": "text",
+          "text": " (Azo), "
+        },
+        {
+          "type": "math",
+          "tex": "-C=O",
+          "speech": "C doppelt gebunden an O"
+        },
+        {
+          "type": "text",
+          "text": " (Carbonyl), "
+        },
+        {
+          "type": "math",
+          "tex": "-NO_2",
+          "speech": "N O zwei"
+        },
+        {
+          "type": "text",
+          "text": " (Nitro).   * Auxochrome (Elektronendonatoren / "
+        },
+        {
+          "type": "math",
+          "tex": "+M",
+          "speech": "plus M"
+        },
+        {
+          "type": "text",
+          "text": "-Effekt): Gruppen mit freien Elektronenpaaren ("
+        },
+        {
+          "type": "math",
+          "tex": "-OH, -NH_2, -N(CH_3)_2",
+          "speech": "O H, N H zwei und N mit zwei C H drei"
+        },
+        {
+          "type": "text",
+          "text": "), die Elektronendichte ins "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-System schieben.   * Antiauxochrome (Elektronenakzeptoren / "
+        },
+        {
+          "type": "math",
+          "tex": "-M",
+          "speech": "minus M"
+        },
+        {
+          "type": "text",
+          "text": "-Effekt): Gruppen mit elektronenziehender Wirkung ("
+        },
+        {
+          "type": "math",
+          "tex": "-NO_2, -SO_3H",
+          "speech": "N O zwei und S O drei H"
+        },
+        {
+          "type": "text",
+          "text": ").   * Push-Pull-System: Kombination aus Auxochrom und Antiauxochrom verstärkt die Delokalisierung und Polarisation extrem "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " tiefere Farbigkeit."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The orbital model and chromophore effects are separate retrievals."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J03",
+      "de_by_question": "Warum muss die Diazotierung eines primären aromatischen Amins zur Herstellung von Azo-Farbstoffen bei niedrigen Temperaturen im Eisbad (0–5 °C) durchgeführt werden?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The diazotisation case identifies a reaction step and does not ask about thermal stability."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den zweistufigen Reaktionsmechanismus der Azofarbstoff-Synthese und das Phänomen der Fluoreszenz: 1. 1. Schritt: Diazotierung (Eisbad "
+        },
+        {
+          "type": "math",
+          "tex": "0-5^\\circ\\text{C}",
+          "speech": "0 bis 5 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": "):   * Ein primäres aromatisches Amin (z. B. Anilin oder Sulfanilsäure) reagiert in salzsaurer Lösung mit Natriumnitrit ("
+        },
+        {
+          "type": "math",
+          "tex": "NaNO_2 + HCl \\rightarrow HNO_2 + NaCl",
+          "speech": "N a N O zwei plus H C l reagiert zu H N O zwei plus N a C l"
+        },
+        {
+          "type": "text",
+          "text": ").   * Das entstehende elektrophile Nitrosonium-Kation ("
+        },
+        {
+          "type": "math",
+          "tex": "NO^+",
+          "speech": "N O plus"
+        },
+        {
+          "type": "text",
+          "text": ") greift die Aminogruppe an "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Wasserabspaltung "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Bildung des mesomeriestabilisierten Diazonium-Kations:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Ar}-\\text{NH}_2 + \\text{HNO}_2 + \\text{H}^+ \\longrightarrow \\text{Ar}-\\text{N}^+ \\equiv \\text{N} + 2\\,\\text{H}_2\\text{O}}",
+          "block": true,
+          "speech": "Ar N H zwei plus H N O zwei plus H plus führt zu Ar N plus dreifach gebunden an N, plus 2 H zwei O"
+        },
+        {
+          "type": "text",
+          "text": ", 2. 2. Schritt: Azo-Kupplung (Elektrophile aromatische Substitution):   * Das Diazonium-Kation fungiert als schwaches Elektrophil und greift einen stark aktivierten Aromaten (Kupplungskomponente: z. B. Phenolat im schwach alkalischen Milieu oder "
+        },
+        {
+          "type": "math",
+          "tex": "N,N",
+          "speech": "N, N"
+        },
+        {
+          "type": "text",
+          "text": "-Dimethylanilin im schwach sauren Milieu) in para-Stellung an:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Ar}-\\text{N}^+ \\equiv \\text{N} + \\text{Ar}'-\\text{OH} \\longrightarrow \\text{Ar}-\\text{N}=\\text{N}-\\text{Ar}'-\\text{OH} + \\text{H}^+}",
+          "block": true,
+          "speech": "Ar N plus dreifach gebunden an N, plus Ar Strich O H, führt zu Ar N doppelt gebunden an N Ar Strich O H, plus H plus"
+        },
+        {
+          "type": "text",
+          "text": "   * Es entsteht die charakteristische Azogruppe ("
+        },
+        {
+          "type": "math",
+          "tex": "-N=N-",
+          "speech": "Azogruppe N doppelt gebunden an N"
+        },
+        {
+          "type": "text",
+          "text": "), die beide aromatischen "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronensysteme konjugativ verknüpft, 3. Photolumineszenz (Jablonski-Diagramm):   * Fluoreszenz: Nach optischer Anregung ("
+        },
+        {
+          "type": "math",
+          "tex": "S_0 \\rightarrow S_1",
+          "speech": "S null geht über in S eins"
+        },
+        {
+          "type": "text",
+          "text": ") erfolgt strahlungslose Relaxation auf das Schwingungsgrundniveau von "
+        },
+        {
+          "type": "math",
+          "tex": "S_1",
+          "speech": "S eins"
+        },
+        {
+          "type": "text",
+          "text": ", gefolgt von spontaner Photonenemission ("
+        },
+        {
+          "type": "math",
+          "tex": "S_1 \\rightarrow S_0",
+          "speech": "S eins geht über in S null"
+        },
+        {
+          "type": "text",
+          "text": ") innerhalb von Nanosekunden (Stokes-Verschiebung: Emissionslicht ist langwelliger / energieärmer als Anregungslicht!).   * Phosphoreszenz: Intersystem Crossing (Spin-Umkehr in metastabilen Triplett-Zustand "
+        },
+        {
+          "type": "math",
+          "tex": "T_1",
+          "speech": "T eins"
+        },
+        {
+          "type": "text",
+          "text": ") "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " verbotener Übergang "
+        },
+        {
+          "type": "math",
+          "tex": "T_1 \\rightarrow S_0",
+          "speech": "T eins geht über in S null"
+        },
+        {
+          "type": "text",
+          "text": " dauert Millisekunden bis Stunden (Nachleuchten)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis cases do not preserve the whole multi-part analysis."
+    }
+  ],
+  "source": "Thomas in the Codex chat for zam-os/zam-academy#336 on 2026-12-12: „Freigabe für evtl. Kartenübernahme erteilt.“ All four dye items remain active. No transfer or retirement applies."
+}

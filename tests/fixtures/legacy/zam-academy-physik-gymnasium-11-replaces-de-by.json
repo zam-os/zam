@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "approved",
-  "approved": "2026-11-10",
-  "source": "Thomas im Claude-Code-Chat zu zam-os/zam-academy#111 am 2026-11-10, nach den drei Reviews (Stand 0928a39): „Freigabe für die Zellen erteile ich.“ Auf die Rückfrage, was genau freigegeben ist, wählte er „3 A, alle fünf Zellen“. Die Freigabe gilt der Zuordnung der 20 de-by-Karten in dieser Datei (3 A, 0 B, 17 C; keine Stilllegung).",
-  "authorization": "Thomas hat am 10. November 2026 die hier dokumentierten 20 Zuordnungen ausdrücklich freigegeben. Die drei A-Ersetzungen (Kreisbewegung J01 → ph11-zentripetalkraft-richtung, Kreisbewegung J03 → ph11-kepler-3, Wellenlehre J01 → ph11-destruktive-interferenz) erscheinen mit der ersten Veröffentlichung der Zelle; die 17 C-Karten bleiben ohne Nachfolger aktiv. Persönliche Karten und Reviewhistorien bleiben erhalten.",
-  "note": "Abgeglichen wurden die drei bisherigen Physik-11-Zellen (Themen der früheren Jahrgangsstufe 11, im LehrplanPLUS in der Qualifikationsphase) und die zwei Physik-10-Zellen zu Kreisbewegung und Wellen, deren Themen im LehrplanPLUS in Jahrgangsstufe 11 liegen. Thomas hat entschieden, dass beide Physik-10-Zellen in diesem Abgleich bleiben.",
+  "approved": "2026-12-12",
+  "source": "Thomas im Claude-Code-Chat zu zam-os/zam-academy#111 am 2026-11-10, nach den drei Reviews (Stand 0928a39): „Freigabe für die Zellen erteile ich.“ Auf die Rückfrage, was genau freigegeben ist, wählte er „3 A, alle fünf Zellen“. Die Freigabe gilt der Zuordnung der 20 de-by-Karten in dieser Datei (3 A, 0 B, 17 C; keine Stilllegung). Ergänzung: Am 2026-12-12 entschied Thomas in der Claude-Code-Desktopsitzung zu zam-os/zam-academy#337, dass Physik 11 die alte Relativitätszelle der Jahrgangsstufe 13 übernimmt („Yes, Physik 11“), und gab die Einordnung ihrer vier Karten auf die Frage, ob er sie freigibt (1 A / 0 B / 3 C, zam-os/zam-academy#338), mit „Rows approved“ frei.",
+  "authorization": "Thomas hat am 10. November 2026 die hier dokumentierten 20 Zuordnungen ausdrücklich freigegeben. Die drei A-Ersetzungen (Kreisbewegung J01 → ph11-zentripetalkraft-richtung, Kreisbewegung J03 → ph11-kepler-3, Wellenlehre J01 → ph11-destruktive-interferenz) erscheinen mit der ersten Veröffentlichung der Zelle; die 17 C-Karten bleiben ohne Nachfolger aktiv. Persönliche Karten und Reviewhistorien bleiben erhalten. Ergänzung vom 12. Dezember 2026: Auf die Frage, ob Physik 11 die alte Relativitätszelle der Jahrgangsstufe 13 übernehmen soll, antwortete Thomas „Yes, Physik 11“ (zam-os/zam-academy#337). Die Einordnung dieser vier Karten (1 A: J01 → ph11-zeitdilatation, 3 C keep-active) gab Thomas am selben Tag mit „Rows approved“ frei (zam-os/zam-academy#338). Insgesamt gilt die Freigabe damit 24 Zuordnungen: 4 A, 0 B, 20 C.",
+  "note": "Abgeglichen wurden die drei bisherigen Physik-11-Zellen (Themen der früheren Jahrgangsstufe 11, im LehrplanPLUS in der Qualifikationsphase) und die zwei Physik-10-Zellen zu Kreisbewegung und Wellen, deren Themen im LehrplanPLUS in Jahrgangsstufe 11 liegen. Thomas hat entschieden, dass beide Physik-10-Zellen in diesem Abgleich bleiben. Am 2026-12-12 entschied Thomas, dass Physik 11 auch die alte Relativitätszelle der Jahrgangsstufe 13 übernimmt, weil die spezielle Relativitätstheorie im LehrplanPLUS in Physik 11 steht (Frage in zam-os/zam-academy#337, Antwort „Yes, Physik 11“).",
   "source_repository": "zam-os/zam",
   "source_commit": "ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed",
   "sources": [
@@ -37,6 +37,12 @@
       "tile_id": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
       "version": "2026.08.1",
       "sha256": "de79c9e40083d89a0a6f05901c16b0efbc1eee5d967117e98eb912e84b926b98"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2-kvt.json",
+      "tile_id": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "version": "2026.08.1",
+      "sha256": "a4ce3aa8360e0efee8e3a8ede23d2099f077b62d9ce77c71dbfc7c4dbff7b3a8"
     }
   ],
   "rows": [
@@ -1650,6 +1656,291 @@
       "academy_slug": null,
       "action": "keep-active",
       "reason": "Lorentzkraft auf freie Ladungen, Massenspektrometer und Zyklotron gehören im LehrplanPLUS in die Qualifikationsphase, nicht zu Physik 11. Kein Nachfolger in diesem Paket; die Karte bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J01",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie verändert sich die im Laborsystem gemessene Zeitdauer "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta t",
+          "speech": "Delta t"
+        },
+        {
+          "type": "text",
+          "text": " eines bewegten Vorgangs im Vergleich zur im Ruhesystem gemessenen Eigenzeit "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta t_0",
+          "speech": "Delta t null"
+        },
+        {
+          "type": "text",
+          "text": " bei einer Geschwindigkeit "
+        },
+        {
+          "type": "math",
+          "tex": "v > 0",
+          "speech": "v größer als 0"
+        },
+        {
+          "type": "text",
+          "text": "?"
+        }
+      ],
+      "category": "A",
+      "academy_slug": "ph11-zeitdilatation",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf: Wie hängt die im Laborsystem gemessene Zeitdauer Δt mit der Eigenzeit Δt₀ eines bewegten Vorgangs zusammen? Antwort jeweils Δt = γ · Δt₀ (bewegte Uhren gehen langsamer). Lektion ew-zeitdilatation."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere die Grundlagen der Speziellen Relativitätstheorie und das atmosphärische Myonenexperiment: 1. Die zwei Postulate von Albert Einstein (1905):   * 1. Relativitätsprinzip: Die Naturgesetze haben in allen Inertialsystemen dieselbe mathematische Form. Es gibt keinen ausgezeichneten absoluten Äther-Ruhezustand.   * 2. Konstanz der Lichtgeschwindigkeit: Die Vakuumlichtgeschwindigkeit "
+        },
+        {
+          "type": "math",
+          "tex": "c \\approx 3 \\cdot 10^8\\,\\text{m/s}",
+          "speech": "c ungefähr 3 mal 10 hoch 8 Meter pro Sekunde"
+        },
+        {
+          "type": "text",
+          "text": " ist in allen Inertialsystemen exakt gleich groß – völlig unabhängig von der Bewegung von Quelle und Empfänger, 2. Der Lorentz-Faktor & Kinematische Konsequenzen:   * Lorentz-Faktor: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\gamma = \\frac{1}{\\sqrt{1 - \\frac{v^2}{c^2}}} \\ge 1}",
+          "speech": "Gamma gleich 1 durch Wurzel aus 1 minus v Quadrat durch c Quadrat, größer gleich 1"
+        },
+        {
+          "type": "text",
+          "text": ".   * Zeitdilatation: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\Delta t = \\gamma \\cdot \\Delta t_0}",
+          "speech": "Delta t gleich Gamma mal Delta t null"
+        },
+        {
+          "type": "text",
+          "text": " (Eigenzeit "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta t_0",
+          "speech": "Delta t null"
+        },
+        {
+          "type": "text",
+          "text": ": Uhr ruht am selben Ort).   * Längenkontraktion: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{L = \\frac{L_0}{\\gamma} = L_0 \\cdot \\sqrt{1 - \\frac{v^2}{c^2}}}",
+          "speech": "L gleich L null durch Gamma gleich L null mal Wurzel aus 1 minus v Quadrat durch c Quadrat"
+        },
+        {
+          "type": "text",
+          "text": " (Eigenlänge "
+        },
+        {
+          "type": "math",
+          "tex": "L_0",
+          "speech": "L null"
+        },
+        {
+          "type": "text",
+          "text": ": Maßstab ruht relativ zum Beobachter; Kontraktion tritt nur in Bewegungsrichtung auf), 3. Das Myonen-Experiment (Frisch & Smith, 1963):   * Myonen entstehen in "
+        },
+        {
+          "type": "math",
+          "tex": "h = 10\\,\\text{km}",
+          "speech": "h gleich 10 Kilometer"
+        },
+        {
+          "type": "text",
+          "text": " Höhe durch kosmische Strahlung und bewegen sich mit "
+        },
+        {
+          "type": "math",
+          "tex": "v = 0{,}998\\,c",
+          "speech": "v gleich 0,998 c"
+        },
+        {
+          "type": "text",
+          "text": " zur Erdoberfläche.   * Ihre Eigenlebensdauer im Ruhezustand beträgt nur "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta t_0 = 2{,}2\\,\\mu\\text{s}",
+          "speech": "Delta t null gleich 2,2 Mikrosekunden"
+        },
+        {
+          "type": "text",
+          "text": ".   * a) Zeige klassisch (ohne SRT), wie weit Myonen fliegen könnten ("
+        },
+        {
+          "type": "math",
+          "tex": "s = v \\cdot \\Delta t_0",
+          "speech": "s gleich v mal Delta t null"
+        },
+        {
+          "type": "text",
+          "text": ").   * b) Erkläre quantitativ, warum Myonen dennoch die Erdoberfläche erreichen – sowohl aus der Sicht eines irdischen Beobachters (Zeitdilatation) als auch aus der Sicht des mitbewegten Myons (Längenkontraktion)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu den Postulaten der speziellen Relativitätstheorie und dem Myonenexperiment; in Physik 11 liegen die Teile auf verschiedenen Karten (ph11-relativitaetsprinzip, ph11-konstanz-lichtgeschwindigkeit, ph11-myonen). Eine Geschichte darf nicht auf mehrere Karten verteilt werden; bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J03",
+      "de_by_question": "Wie lautet die berühmte Einsteinsche Masse-Energie-Äquivalenz für die Ruheenergie E_0 eines Körpers mit unveränderlicher Ruhemasse m_0?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "E₀ = m₀ · c² ist kein Abruf einer Physik-11-Karte; die Lektionen zur Relativitätstheorie behandeln Zeitdilatation und Längenkontraktion. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den relativistischen Impuls, die kinetische Energie und die Energie-Impuls-Beziehung: 1. Relativistischer Impuls:   * "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\vec{p} = \\gamma \\cdot m_0 \\cdot \\vec{v} = \\frac{m_0 \\cdot \\vec{v}}{\\sqrt{1 - \\frac{v^2}{c^2}}}}",
+          "speech": "Vektor p gleich Gamma mal m null mal Vektor v gleich m null mal Vektor v durch Wurzel aus 1 minus v Quadrat durch c Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ".   * Für "
+        },
+        {
+          "type": "math",
+          "tex": "v \\to c",
+          "speech": "v gegen c"
+        },
+        {
+          "type": "text",
+          "text": " divergiert der Impuls gegen Unendlich "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Ein massebehafteter Körper ("
+        },
+        {
+          "type": "math",
+          "tex": "m_0 > 0",
+          "speech": "m null größer als 0"
+        },
+        {
+          "type": "text",
+          "text": ") kann niemals die Lichtgeschwindigkeit "
+        },
+        {
+          "type": "math",
+          "tex": "c",
+          "speech": "c"
+        },
+        {
+          "type": "text",
+          "text": " erreichen, da unendlich viel Energie und Beschleunigungsarbeit nötig wäre, 2. Relativistische Energieformen:   * Ruheenergie: "
+        },
+        {
+          "type": "math",
+          "tex": "E_0 = m_0 \\cdot c^2",
+          "speech": "E null gleich m null mal c Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ".   * Gesamtenergie: "
+        },
+        {
+          "type": "math",
+          "tex": "E = \\gamma \\cdot m_0 \\cdot c^2",
+          "speech": "E gleich Gamma mal m null mal c Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ".   * Kinetische Energie: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{E_{\\text{kin}} = E - E_0 = (\\gamma - 1) \\cdot m_0 \\cdot c^2}",
+          "speech": "E kin gleich E minus E null gleich, Gamma minus 1, mal m null mal c Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ".   * (Grenzfall für "
+        },
+        {
+          "type": "math",
+          "tex": "v \\ll c",
+          "speech": "v sehr viel kleiner als c"
+        },
+        {
+          "type": "text",
+          "text": ": Taylorentwicklung "
+        },
+        {
+          "type": "math",
+          "tex": "\\gamma \\approx 1 + \\frac{1}{2}\\frac{v^2}{c^2} \\implies E_{\\text{kin}} \\approx \\frac{1}{2} m_0 v^2",
+          "speech": "Gamma ungefähr 1 plus ein halb v Quadrat durch c Quadrat daraus folgt E kin ungefähr ein halb m null v Quadrat"
+        },
+        {
+          "type": "text",
+          "text": "), 3. Die relativistische Energie-Impuls-Beziehung:   * Universelle Verknüpfung: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{E^2 = (p \\cdot c)^2 + (m_0 \\cdot c^2)^2}",
+          "speech": "E Quadrat gleich, p mal c, Quadrat, plus, m null mal c Quadrat, Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ".   * Für masselose Teilchen wie Photonen ("
+        },
+        {
+          "type": "math",
+          "tex": "m_0 = 0",
+          "speech": "m null gleich 0"
+        },
+        {
+          "type": "text",
+          "text": "): "
+        },
+        {
+          "type": "math",
+          "tex": "E = p \\cdot c \\implies \\mathbf{p = \\frac{E}{c} = \\frac{h}{\\lambda}}",
+          "speech": "E gleich p mal c, daraus folgt p gleich E durch c gleich h durch Lambda"
+        },
+        {
+          "type": "text",
+          "text": " (De-Broglie-Impuls)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu relativistischem Impuls und Energie-Impuls-Beziehung; keine Physik-11-Karte hält diesen Abruf. Bleibt aktiv."
     }
   ]
 }

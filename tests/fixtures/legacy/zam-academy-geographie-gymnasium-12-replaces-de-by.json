@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-11",
+  "source": "Thomas, Codex Desktop chat for PR #328 on 2026-12-11: “Freigabe erteilt. Du darfst als Admin mergen!” The approval covers the inventory of eight Category C items kept active.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "note": "All eight items stay active. No successor solicits the same complete retrieval.",
+  "neighbouring_grade_review": "The legacy Grade 12 urban cell aligns with current Grade 13 LB 5. The legacy Grade 13 climate cell contains several topics now taught in Grade 12 LB 2 or eA LB 4. Grade 10 and 11 legacy geography items already appear in the earlier Academy inventories.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt-kvt.json",
+      "tile_id": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "version": "2026.08.1",
+      "sha256": "586c2c38f242bb7770b3f0ef0e06f7ba138dbad70efef818282911705855ff1b",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen-kvt.json",
+      "tile_id": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "version": "2026.08.1",
+      "sha256": "ef274c41b464963841edf413ed2ee84cebdd34880b4aa34d1889d396e12d840d",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Athens Charter and functional separation are specific to urban development in current Grade 13 LB 5."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The synthesis combines urban structure models and historical planning paradigms in current Grade 13 LB 5."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The four-stage urban-development cycle belongs to urban development in current Grade 13 LB 5."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The synthesis combines gentrification and compact or sponge city planning, with no equivalent in Grade 12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The legacy criterion requires abruptness and irreversibility. The Grade 12 eA lesson explains a threshold range and a possible long-term state change, with uncertainty about its timing. The recall cards assess ice-core evidence and the ice-sheet height feedback."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The old card combines radiation, forcing, feedbacks and multiple tipping elements, with disputed formulations. Grade 12 distributes those concepts across lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The exact Paris Agreement temperature wording is outside the retrieval targets of Grade 12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The card mixes Paris policy, a dated carbon budget and geographically distinct resource conflicts. No successor targets that composite."
+    }
+  ]
+}

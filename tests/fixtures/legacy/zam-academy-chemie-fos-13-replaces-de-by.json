@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "No legacy de-by chemistry cell for the Fachoberschule exists in the checked inventory. The Gymnasium cells for grades 11–13 have separate mapping decisions in that school type. Topic overlap alone does not establish an equivalent retrieval or justify transferring review histories.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

@@ -302,6 +302,15 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
       from: 6,
     },
     {
+      id: "kit",
+      name: "Künstliche Intelligenz, Informatik und Technologie",
+      bereich: "informatik",
+      glyph: "KI",
+      hue: 210,
+      from: 11,
+      to: 11,
+    },
+    {
       id: "geschichte",
       name: "Geschichte",
       bereich: "gesellschaft",
@@ -345,6 +354,22 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
   ],
   fachverbunde: [
     {
+      id: "gpug-fos",
+      name: "Geschichte/Politik und Gesellschaft",
+      glyph: "GPuG",
+      school: "fos",
+      grades: [13],
+      paths: ["geschichte", "pug"],
+    },
+    {
+      id: "gpug-bos",
+      name: "Geschichte/Politik und Gesellschaft",
+      glyph: "GPuG",
+      school: "bos",
+      grades: [12, 13],
+      paths: ["geschichte", "pug"],
+    },
+    {
       id: "gpg",
       name: "Geschichte/Politik/Geographie",
       glyph: "GPG",
@@ -366,6 +391,8 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
 const SUBJECT_ALIASES: Record<string, string> = {
   it: "informatik",
   bwr: "wirtschaft",
+  bwl: "wirtschaft",
+  vwl: "wirtschaft",
   wib: "wirtschaft",
   "bwl-rechnungswesen": "wirtschaft",
   "wirtschaft-und-recht": "wirtschaft",
@@ -459,6 +486,9 @@ function inferFromTile(
       fach = firstPart;
     }
   }
+
+  // The joint course starts in Grade 12 and covers Grade 13 as well.
+  if (app === "deutsch-gymnasium-12") gradeSet.add(13);
 
   // A second-language package may bind the first language's curriculum
   // subject; its name keeps it on the second-language path.

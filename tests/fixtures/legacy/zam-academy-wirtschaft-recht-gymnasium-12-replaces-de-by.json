@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-11",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #326, 2026-12-11: “Zuordnung der Altkarten freigegeben. Du darfst als Admin mergen.”",
+  "note": "Approved: one Grade 13 recall item on the four § 1 StabG objectives moves to Grade 12. Five C items stay active. The two previously mapped items keep their approved Grade 11 successors.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen-kvt.json",
+      "sha256": "9d65f8e72a17cec28dc9c55cd84b73bc1f34ef86b3cda779fa4f64417dbf8c85",
+      "tile_id": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "sha256": "ca808533f20a1cefa48c82dd629287baa357f20be02c305009bec37e967740ac",
+      "tile_id": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "version": "2026.08.1"
+    }
+  ],
+  "previously_mapped": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J03",
+      "owner": "wirtschaft-recht-gymnasium-11",
+      "academy_slug": "wrg11-oeffentliche-gueter-merkmale"
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J03",
+      "owner": "wirtschaft-recht-gymnasium-11",
+      "academy_slug": "wrg11-kostenvorteile-komparativ"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J01",
+      "de_by_question": "Welche mathematische Gewinnmaximum-Bedingung bestimmt die gewinnoptimale Produktionsmenge eines Monopolisten (E'(x) = K'(x))?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The Grade 12 break-even lesson uses linear revenue and cost and a capacity limit. It does not retrieve the monopoly profit-maximisation condition."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J02",
+      "de_by_question": "(tier2_synthesis: perfect market versus monopoly and the Cournot point)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old comparison of perfect competition with the Cournot-point derivation has no single equivalent in Grade 12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J04",
+      "de_by_question": "(tier2_synthesis: externalities with Pigou tax and emissions trading, public goods, asymmetric information)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old synthesis combines asymmetric information, public goods, externalities and multiple instruments. The climate lesson overlaps only in policy instruments."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J01",
+      "de_by_question": "Welche 4 gesamtwirtschaftlichen Ziele verankert § 1 des deutschen Stabilitäts- und Wachstumsgesetzes (StabG von 1967) im sogenannten 'Magischen Viereck'?",
+      "category": "A",
+      "academy_slug": "wrg12-magisches-viereck-ziele",
+      "action": "replace",
+      "reason": "Same four statutory policy objectives under § 1 StabG. See WR12 LB 2.1 (gA and eA)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J02",
+      "de_by_question": "(tier2_synthesis: magic square, demand- and supply-side economic policy)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old multipart prompt combines the four goals, claims about foreign balances, and named historical schools of economic and monetary policy. Grade 12 teaches the four goals and policy comparison in separate lessons, with different qualifications."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J04",
+      "de_by_question": "(tier2_synthesis: Ricardo, free trade versus protectionism, WTO principles)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Grade 12 only uses external indicators. The old synthesis on comparative advantage, protectionism and WTO is not repeated in this package."
+    }
+  ]
+}

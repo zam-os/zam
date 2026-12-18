@@ -1,0 +1,4127 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:gpug-bos-12",
+  "version": "2026.12.0",
+  "title": "Geschichte/Politik und Gesellschaft 12 Berufsoberschule (ZAM Academy)",
+  "description": "Geschichte/Politik und Gesellschaft in der 12. Klasse der bayerischen Berufsoberschule. 43 Lektionen und 129 Lernkarten zu Quellenarbeit, Zeitgeschichte, Gesellschaft und internationaler Politik.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/gpug-bos-12/",
+      "label": "Geschichte/Politik und Gesellschaft 12 Berufsoberschule (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/gpug-fosbos",
+      "label": "ISB · LehrplanPLUS Geschichte/Politik und Gesellschaft 12 Berufsoberschule",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/14-punkte-programm",
+      "label": "LeMO · 14-Punkte-Programm",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/russische-revolution",
+      "label": "LeMO · Russische Revolution",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/pariser-friedenskonferenz",
+      "label": "LeMO · Pariser Friedenskonferenz",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/befreiung-und-besatzung/potsdamer-konferenz.html",
+      "label": "LeMO · Potsdamer Konferenz",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/marshall-plan-und-waehrungsreform.html",
+      "label": "LeMO · Marshall-Plan und Währungsreform",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/berlin-blockade-1948.html",
+      "label": "LeMO · Berlin-Blockade 1948",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-bundesrepublik-parlamentarischer-rat-und-grundgesetz.html",
+      "label": "LeMO · Parlamentarischer Rat und Grundgesetz",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-ddr-verfassung-und-fuehrungsrolle-der-sed.html",
+      "label": "LeMO · Verfassung und Führungsrolle der SED",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/nuernberger-prozesse.html",
+      "label": "LeMO · Nürnberger Prozesse",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/entnazifizierung.html",
+      "label": "LeMO · Entnazifizierung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/kalter-krieg/korea-krieg.html",
+      "label": "LeMO · Korea-Krieg",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/kalter-krieg/kuba-krise.html",
+      "label": "LeMO · Kuba-Krise",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/internationale-entwicklungen/vietnam-krieg.html",
+      "label": "LeMO · Vietnam-Krieg",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/konfrontation-und-annaeherung/ksze.html",
+      "label": "LeMO · Konferenz über Sicherheit und Zusammenarbeit in Europa",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/konfrontation-und-annaeherung/wettruesten.html",
+      "label": "LeMO · Wettrüsten",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/wandel-im-osten/glasnost-und-perestroika.html",
+      "label": "LeMO · Glasnost und Perestroika",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-westen/militaerallianzen.html",
+      "label": "LeMO · Militärallianzen",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen/soziale-marktwirtschaft.html",
+      "label": "LeMO · Soziale Marktwirtschaft",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/sozialistische-zentralplanwirtschaft.html",
+      "label": "LeMO · Sozialistische Zentralplanwirtschaft",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/17-juni-1953-volksaufstand.html",
+      "label": "LeMO · 17. Juni 1953 – Volksaufstand",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/13-august-1961-mauerbau.html",
+      "label": "LeMO · 13. August 1961: Mauerbau",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/deutsche-frage/alleinvertretungsanspruch.html",
+      "label": "LeMO · Alleinvertretungsanspruch",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/neue-ostpolitik/grundlagenvertrag.html",
+      "label": "LeMO · Grundlagenvertrag",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/bundesrepublik-im-wandel/studentenbewegung-und-apo.html",
+      "label": "LeMO · Studentenbewegung und APO",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/frauen-im-sozialismus.html",
+      "label": "LeMO · Frauen im Sozialismus",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/antifaschismus-als-legitimation.html",
+      "label": "LeMO · „Antifaschismus“ als Legitimation",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/montagsdemonstrationen.html",
+      "label": "LeMO · Montagsdemonstrationen",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/fall-der-mauer.html",
+      "label": "LeMO · Fall der Mauer",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/weg-zur-einheit/zwei-plus-vier-vertrag.html",
+      "label": "LeMO · Zwei-plus-Vier-Vertrag",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/weg-zur-einheit/wirtschafts-waehrungs-und-sozialunion.html",
+      "label": "LeMO · Währungs-, Wirtschafts- und Sozialunion",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/baustelle-deutsche-einheit/treuhand.html",
+      "label": "LeMO · Treuhand",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/eine-nation-zwei-gesellschaften/ost-west-wahrnehmungen.html",
+      "label": "LeMO · Ost-West-Wahrnehmungen",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/aufarbeitung-der-ddr-vergangenheit.html",
+      "label": "LeMO · Aufarbeitung der DDR-Vergangenheit",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/strafverfolgung-von-sed-unrecht.html",
+      "label": "LeMO · Strafverfolgung von SED-Unrecht",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/debatten-um-den-nationalsozialismus.html",
+      "label": "LeMO · Debatten um den Nationalsozialismus",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-westen/bundestagswahl-1953.html",
+      "label": "LeMO · Bundestagswahl 1953",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/flucht-und-notaufnahme.html",
+      "label": "LeMO · Flucht und Notaufnahme",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung.html",
+      "label": "LeMO · Flucht und Vertreibung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/globalisierung.html",
+      "label": "LeMO · Globalisierung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/kalter-krieg/",
+      "label": "bpb · Kalter Krieg",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutsche-teilung/",
+      "label": "bpb · Deutsche Teilung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutsche-einheit/",
+      "label": "bpb · Deutsche Einheit",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/erinnerung/geschichte-und-erinnerung/",
+      "label": "bpb · Geschichte und Erinnerung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/rechtsextremismus/",
+      "label": "bpb · Rechtsextremismus",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/klimawandel/",
+      "label": "bpb · Klimawandel",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/globalisierung/",
+      "label": "bpb · Globalisierung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/migration-integration/",
+      "label": "bpb · Migration und Integration",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/medien-journalismus/",
+      "label": "bpb · Medien und Journalismus",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/_inhalt.html",
+      "label": "Statistisches Bundesamt · Demografischer Wandel in Deutschland",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.osce.org/de/node/39501",
+      "label": "OSZE · Schlussakte von Helsinki",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/",
+      "label": "Bundesarchiv · Stasi-Unterlagen-Archiv",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.stiftung-denkmal.de/",
+      "label": "Stiftung Denkmal für die ermordeten Juden Europas",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.kz-gedenkstaette-dachau.de/",
+      "label": "KZ-Gedenkstätte Dachau",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.nsdoku.de/",
+      "label": "NS-Dokumentationszentrum München",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stgb/__130.html",
+      "label": "Gesetze im Internet · § 130 StGB",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/",
+      "label": "Gesetze im Internet · Einigungsvertrag",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/art_1.html",
+      "label": "Gesetze im Internet · Art. 1 Einigungsvertrag: Beitritt gemäß Artikel 23",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/art_4.html",
+      "label": "Gesetze im Internet · Art. 4 Einigungsvertrag: Artikel 23 wird aufgehoben",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0014_gru&object=translation&l=de",
+      "label": "1000 Schlüsseldokumente · Grundgesetz 1949 mit dem alten Artikel 23",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_23.html",
+      "label": "Gesetze im Internet · Art. 23 GG heute: Europa-Artikel, nicht die Beitrittsgrundlage von 1990",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.moedlareuth.de/",
+      "label": "Deutsch-Deutsches Museum Mödlareuth",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.chronik-der-mauer.de/",
+      "label": "Chronik der Mauer · Bau und Fall der Berliner Mauer",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Hauptseite",
+      "label": "Historisches Lexikon Bayerns",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Fl%C3%BCchtlinge_und_Vertriebene",
+      "label": "Historisches Lexikon Bayerns · Flüchtlinge und Vertriebene",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.hdbg.de/",
+      "label": "Haus der Bayerischen Geschichte",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Richard-von-Weizsaecker/Reden/1985/05/19850508_Rede.html",
+      "label": "Bundespräsident · Rede vom 8. Mai 1985",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/",
+      "label": "Bundesarchiv",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/",
+      "label": "Bundesministerium der Justiz · Grundgesetz",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_5.html",
+      "label": "Grundgesetz · Artikel 5",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://mandates.un.org/mandate/A/HRC/RES/53/19",
+      "label": "UN-Menschenrechtsrat · Menschenrechtslage in Belarus",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Lebensbedingungen-Armutsgefaehrdung/_inhalt.html",
+      "label": "Destatis · Einkommen und Lebensbedingungen, Armutsgefährdung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/_inhalt.html",
+      "label": "Destatis · Zeitverwendung",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html",
+      "label": "Destatis · Migration und Integration",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://service.destatis.de/bevoelkerungspyramide/",
+      "label": "Destatis · Bevölkerungspyramide",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.bildungsbericht.de/de/bildungsberichte-seit-2006/bildungsbericht-2024",
+      "label": "Nationaler Bildungsbericht · Bildungsbericht 2024",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.blm.de/de/wer-wir-sind/aufgaben.cfm",
+      "label": "BLM · Aufgaben",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.arts.gov/grants",
+      "label": "National Endowment for the Arts · Grants",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.ike.bayern.de/verzeichnis/",
+      "label": "Bayern · Landesverzeichnis des Immateriellen Kulturerbes",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/tvg/",
+      "label": "Tarifvertragsgesetz",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.law.cornell.edu/uscode/text/29/159",
+      "label": "U.S. Code · Representatives and elections",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.stmwi.bayern.de/wirtschaft/",
+      "label": "Bayerisches Wirtschaftsministerium · Wirtschaft",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.consilium.europa.eu/de/council-eu/decision-making/ordinary-legislative-procedure/",
+      "label": "Rat der EU · Das ordentliche Gesetzgebungsverfahren",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://main.un.org/securitycouncil/content/voting-system",
+      "label": "UN-Sicherheitsrat · Voting System",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://docs.un.org/en/S/PV.8979",
+      "label": "UN-Sicherheitsrat · Sitzungsprotokoll vom 25. Februar 2022",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+      "label": "UN-Generalversammlung · Aggression against Ukraine",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.aerzte-ohne-grenzen.de/unsere-arbeit/einsatzlaender/ukraine",
+      "label": "Ärzte ohne Grenzen · Ukraine",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/klimawandel-gesundheit/wirkungskomplex-hitze",
+      "label": "Umweltbundesamt · Hitze und Gesundheit",
+      "checked": "2026-12-13"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9QT2EHDWZBM3QB7TN1WQ5DS",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDWZBM3QB7TN1WQ5DS",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-textquellen-erschliessen",
+      "title": "Textquellen strukturiert erschließen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=textquellen-erschliessen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD67WFNCRZZN1FTTPK",
+          "slug": "gpug12-textquellen-erschliessen-quelle-darstellung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=textquellen-erschliessen",
+          "question": "Was unterscheidet eine Quelle von einer Darstellung?",
+          "concept": "Die Quelle stammt aus der untersuchten Zeit, die Darstellung deutet sie später.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Quelle stammt aus der untersuchten Zeit, die Darstellung deutet sie später.",
+              "Die Quelle ist immer ein Text, die Darstellung immer ein Bild."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD08THMY7HE1YPK3WE",
+          "slug": "gpug12-textquellen-erschliessen-drei-schritte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=textquellen-erschliessen",
+          "question": "Welche vier Schritte gliedern die Erschließung einer Textquelle?",
+          "concept": "Äußere Merkmale, Inhalt, Einordnung und Bewertung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Äußere Merkmale, Inhalt, Einordnung und Bewertung.",
+              "Lesen, Abschreiben und Auswendiglernen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDBZNA91ATWEF1T9C2",
+          "slug": "gpug12-textquellen-erschliessen-einordnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=textquellen-erschliessen",
+          "question": "Wie ordnest du eine politische Rede wie Wilsons 14 Punkte quellenkritisch ein?",
+          "concept": "Verfasser, Adressaten und Situation klären, Absicht deuten, mit späteren Befunden vergleichen.",
+          "materiality": "material",
+          "sample_solution": "Ich kläre, dass der US-Präsident am 8. Januar 1918 vor dem Kongress und der Weltöffentlichkeit sprach, deute das Programm als Friedensangebot und Kriegsmittel zugleich und vergleiche es mit der Umsetzung in den Pariser Verträgen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD2MJ98HC7HN3ET8C9",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD2MJ98HC7HN3ET8C9",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-bilder-plakate-statistiken",
+      "title": "Fotos, Wahlplakate und Statistiken einordnen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bilder-plakate-statistiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDWZBM3QB7TN1WQ5DS",
+          "type": "soft",
+          "rationale": "Die Schritte Merkmale, Inhalt und Einordnung übertragen sich von Texten auf Bilder, Plakate und Zahlen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD40WN8W11W04Q5D6C",
+          "slug": "gpug12-bilder-plakate-statistiken-reihenfolge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bilder-plakate-statistiken",
+          "question": "In welcher Reihenfolge analysierst du eine visuelle Quelle?",
+          "concept": "Erst beschreiben, dann Entstehung klären, zuletzt deuten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst beschreiben, dann Entstehung klären, zuletzt deuten.",
+              "Erst deuten, dann beschreiben, zuletzt die Entstehung klären."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDRF4GB18YXHC0ME16",
+          "slug": "gpug12-bilder-plakate-statistiken-statistik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bilder-plakate-statistiken",
+          "question": "Was prüfst du bei einer Statistik vor jeder Deutung?",
+          "concept": "Was gezählt wurde, Zeitraum, Einheit, Achsen und Herkunft der Daten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was gezählt wurde, Zeitraum, Einheit, Achsen und Herkunft der Daten.",
+              "Nur ob die Grafik übersichtlich gestaltet ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD9W24VGMTHK0SCSE7",
+          "slug": "gpug12-bilder-plakate-statistiken-wahlplakat-1953",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bilder-plakate-statistiken",
+          "question": "Was zeigt das CDU-Wahlplakat von 1953, auf dem alle Wege des Marxismus nach Moskau führen?",
+          "concept": "Wie die Union den Antikommunismus nutzte, um die SPD mit der Sowjetunion zu verbinden.",
+          "materiality": "material",
+          "sample_solution": "Das Plakat zeigt Wege zu einem Rotarmisten und belegt nicht die Ziele der SPD, sondern die Wahlkampfstrategie der CDU, die Angst vor der Sowjetunion auf den Gegner zu übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDBP3FY2JMCW845MST",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDBP3FY2JMCW845MST",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-karikaturen-deuten",
+      "title": "Karikaturen analysieren und hinterfragen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=karikaturen-deuten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD2MJ98HC7HN3ET8C9",
+          "type": "soft",
+          "rationale": "Die Karikaturanalyse baut auf dem Beschreiben und Einordnen visueller Quellen auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD41TY26FDBZSK1TRC",
+          "slug": "gpug12-karikaturen-deuten-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=karikaturen-deuten",
+          "question": "Was ist eine Karikatur?",
+          "concept": "Eine gezeichnete, zugespitzte Meinung zu einem aktuellen Anlass.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine gezeichnete, zugespitzte Meinung zu einem aktuellen Anlass.",
+              "Ein neutrales Abbild eines historischen Ereignisses."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD9F9RYVXS1PPCPF5R",
+          "slug": "gpug12-karikaturen-deuten-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=karikaturen-deuten",
+          "question": "Was formulierst du als Kernaussage einer Karikatur?",
+          "concept": "Die Meinung des Zeichners zum Anlass in einem Satz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Meinung des Zeichners zum Anlass in einem Satz.",
+              "Eine vollständige Liste aller abgebildeten Personen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDKCFFGQAX1P8NXTDW",
+          "slug": "gpug12-karikaturen-deuten-kubakrise",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=karikaturen-deuten",
+          "question": "Wie deutest du die Karikatur, in der Kennedy und Chruschtschow auf Atombomben sitzend Armdrücken?",
+          "concept": "Machtprobe, bei der jeder Sieg die gemeinsame Vernichtung bedeuten würde; Gleichsetzung beider Seiten prüfen.",
+          "materiality": "material",
+          "sample_solution": "Das Armdrücken steht für die Machtprobe der Kubakrise 1962, die Bomben für die drohende gegenseitige Vernichtung. Ich prüfe, ob die gleiche Größe beider Figuren der tatsächlichen Überlegenheit der USA gerecht wird."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD854210HQ6538PRNT",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD854210HQ6538PRNT",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-geschichtskarten-lesen",
+      "title": "Geschichtskarten zielgerichtet auswerten",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschichtskarten-lesen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDWZBM3QB7TN1WQ5DS",
+          "type": "soft",
+          "rationale": "Die Unterscheidung von Quelle und Darstellung trennt historische Karte und Geschichtskarte."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDYW09VCR6KKHYC3SY",
+          "slug": "gpug12-geschichtskarten-lesen-kartenart",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschichtskarten-lesen",
+          "question": "Was unterscheidet eine Geschichtskarte von einer historischen Karte?",
+          "concept": "Die Geschichtskarte ist eine heutige Darstellung, die historische Karte eine Quelle der Zeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Geschichtskarte ist eine heutige Darstellung, die historische Karte eine Quelle der Zeit.",
+              "Die historische Karte ist immer farbig, die Geschichtskarte nie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDKYG4M4J5X0CY18BD",
+          "slug": "gpug12-geschichtskarten-lesen-legende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschichtskarten-lesen",
+          "question": "Was liest du bei einer Geschichtskarte zuerst?",
+          "concept": "Titel, Zeitraum und Legende.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Titel, Zeitraum und Legende.",
+              "Den Namen der Druckerei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDNJ4RGB6SAC2KVPD3",
+          "slug": "gpug12-geschichtskarten-lesen-teilung-europa",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschichtskarten-lesen",
+          "question": "Welches Problem der deutschen und europäischen Geschichte zeigt eine Bündniskarte von 1955?",
+          "concept": "Die Blockgrenze verlief durch Deutschland; West-Berlin lag als verwundbare Insel im Osten.",
+          "materiality": "material",
+          "sample_solution": "Die Karte zeigt NATO und Warschauer Pakt mit der Grenze mitten durch Deutschland. Die deutsche Teilung war damit die Teilung Europas, und West-Berlin war als Insel in der DDR ein ständiger Krisenherd."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDJC26WCBB8VTTMDSN",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDJC26WCBB8VTTMDSN",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-film-und-tondokumente",
+      "title": "Ton- und Filmdokumente beurteilen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=film-und-tondokumente",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD2MJ98HC7HN3ET8C9",
+          "type": "soft",
+          "rationale": "Wer Bilder kritisch beschreibt, kann im Film Bild, Ton, Kommentar und Schnitt trennen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDGZ0VAY6KV88R272P",
+          "slug": "gpug12-film-und-tondokumente-bausteine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=film-und-tondokumente",
+          "question": "Welche Bausteine trennst du bei der Analyse eines Filmdokuments?",
+          "concept": "Bild, Ton, Kommentar und Schnitt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bild, Ton, Kommentar und Schnitt.",
+              "Länge, Farbe und Bildformat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDGTH63JMCAT9HCPM5",
+          "slug": "gpug12-film-und-tondokumente-ausschnitt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=film-und-tondokumente",
+          "question": "Warum brauchst du bei einem Filmausschnitt die vollständige Aufnahme?",
+          "concept": "Schnitt und fehlender Zusammenhang können die Aussage verändern.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schnitt und fehlender Zusammenhang können die Aussage verändern.",
+              "Weil kurze Ausschnitte grundsätzlich gefälscht sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDZ2ZMZ6V5AZF76TFB",
+          "slug": "gpug12-film-und-tondokumente-schabowski",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=film-und-tondokumente",
+          "question": "Was belegt die Aufnahme der Schabowski-Pressekonferenz vom 9. November 1989, und was nicht?",
+          "concept": "Sie belegt die überraschende Ankündigung, nicht die Ursachen des Drucks auf die SED.",
+          "materiality": "material",
+          "sample_solution": "Die Aufnahme zeigt, wie Schabowski die Reiseregelung unsicher verlas und die sofortige Geltung bestätigte. Massenflucht, Demonstrationen und den Druck auf die SED zeigt sie nicht; dafür brauche ich weitere Quellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDEWZC84S48PP5NJRE",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDEWZC84S48PP5NJRE",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-fachsprache-recherche",
+      "title": "Fachsprache sicher nutzen und gezielt recherchieren",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=fachsprache-recherche",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDWZBM3QB7TN1WQ5DS",
+          "type": "soft",
+          "rationale": "Die Quellenarbeit zeigt, dass Begriffe aus Quellen Deutungen transportieren."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDBK7WPHN05QBJQA34",
+          "slug": "gpug12-fachsprache-recherche-quellensprache",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=fachsprache-recherche",
+          "question": "Wie kennzeichnest du einen Begriff wie „antifaschistischer Schutzwall“?",
+          "concept": "In Anführungszeichen als zitierte Quellensprache.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In Anführungszeichen als zitierte Quellensprache.",
+              "Ohne Kennzeichnung als neutralen Fachbegriff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDRWF8RQ98RGFHNZHP",
+          "slug": "gpug12-fachsprache-recherche-wende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=fachsprache-recherche",
+          "question": "Auf wen geht der Begriff „Wende“ für die Ereignisse 1989 zurück?",
+          "concept": "Auf Egon Krenz und die SED-Führung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf Egon Krenz und die SED-Führung.",
+              "Auf die Bürgerbewegung Neues Forum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQG9C8132MBW8FDNE",
+          "slug": "gpug12-fachsprache-recherche-recherche",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=fachsprache-recherche",
+          "question": "Wie gehst du bei einer historischen Recherche vor?",
+          "concept": "Leitfrage, Suchbegriffe, verlässliche Angebote, Prüfung von Urheber und Belegen, Dokumentation.",
+          "materiality": "material",
+          "sample_solution": "Ich formuliere eine klare Frage, sammle Fachbegriffe und Synonyme, beginne bei verlässlichen Angeboten wie Fachlexikon, LeMO oder bpb, prüfe Urheber, Datum und Belege und notiere jede Fundstelle mit Link und Abrufdatum."
+        }
+      ]
+    },
+    {
+      "title": "Reden analysieren und widersprechen",
+      "domain": "geschichte/methoden",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDJMV6CEB4NNMZ0RX2",
+          "slug": "gpug12-reden-diskutieren-behauptung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=reden-diskutieren",
+          "question": "Was ist eine überprüfbare Behauptung in einer politischen Rede?",
+          "concept": "Eine Aussage darüber, wie etwas ist oder war, die sich anhand von Belegen prüfen lässt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Aussage darüber, wie etwas ist oder war, die sich anhand von Belegen prüfen lässt.",
+              "Eine Aufforderung an ein politisches Organ, eine Maßnahme zu beschließen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD2C4WE5QV06Y47WTG",
+          "slug": "gpug12-reden-diskutieren-forderung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=reden-diskutieren",
+          "question": "Was macht eine Aussage zu einer politischen Forderung?",
+          "concept": "Sie benennt eine Handlung, die ein politischer Akteur ergreifen soll.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie benennt eine Handlung, die ein politischer Akteur ergreifen soll.",
+              "Sie berichtet, welche Handlung in der Vergangenheit bereits erfolgt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDMJN7TC0A4THFXSC8",
+          "slug": "gpug12-reden-diskutieren-einwand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=reden-diskutieren",
+          "question": "Wie beantwortest du eine Forderung nach einem Abendbus, wenn die Nachfrage unklar ist?",
+          "concept": "Das Verkehrsproblem anerkennen und eine Prüfung der Nachfrage als Bedingung für die Entscheidung formulieren.",
+          "materiality": "material",
+          "sample_solution": "Wer nach Schichtende keinen Bus hat, braucht einen Anschluss. Eine Fahrgastzählung und ein befristeter Test können zeigen, ob und wann das Angebot genutzt wird."
+        }
+      ],
+      "id": "01M9QT2EHD32JN2SEME4PFBW6W",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD32JN2SEME4PFBW6W",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-reden-diskutieren",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=reden-diskutieren",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD78B6KQYS57GM5BSF",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD78B6KQYS57GM5BSF",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-regionalgeschichte-fragen",
+      "title": "Spuren vor der Haustür befragen",
+      "domain": "geschichte/regionalgeschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=regionalgeschichte-fragen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDWZBM3QB7TN1WQ5DS",
+          "type": "soft",
+          "rationale": "Regionale Spuren werden mit denselben Fragen nach Entstehung und Kontext zu Quellen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDGBJBTK9EGVQEEB64",
+          "slug": "gpug12-regionalgeschichte-fragen-zeitdifferenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=regionalgeschichte-fragen",
+          "question": "Was heißt es, Zeitdifferenz reflektiert wahrzunehmen?",
+          "concept": "Den Abstand zwischen damals und heute beim Urteilen zu berücksichtigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Abstand zwischen damals und heute beim Urteilen zu berücksichtigen.",
+              "Vergangene Entscheidungen konsequent mit heutigen Werten zu verurteilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQDAAS9XP3906VEKW",
+          "slug": "gpug12-regionalgeschichte-fragen-fluechtlingsgemeinden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=regionalgeschichte-fragen",
+          "question": "Worauf entstanden die bayerischen Flüchtlingsgemeinden wie Geretsried oder Waldkraiburg?",
+          "concept": "Auf ehemaligem Wehrmachtsgelände.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf ehemaligem Wehrmachtsgelände.",
+              "Auf ehemaligen Klostergütern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDHD792PYQ5X2AMP0C",
+          "slug": "gpug12-regionalgeschichte-fragen-regionale-frage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=regionalgeschichte-fragen",
+          "question": "Wie leitest du aus einer regionalen Spur eine historische Frage ab?",
+          "concept": "Spur datieren, Epoche zuordnen, nach dem Unterschied zwischen damals und heute fragen, Quelle zur Antwort nennen.",
+          "materiality": "material",
+          "sample_solution": "Ich datiere die Spur, etwa eine Siedlung auf früherem Wehrmachtsgelände nach 1945, frage, warum und wie dort Vertriebene angesiedelt wurden, und nenne Quellen wie Stadtarchiv, Fotos oder Zeitzeugenberichte."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDC2SYH5M2W52RQR3J",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDC2SYH5M2W52RQR3J",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-epochengrenzen",
+      "title": "Epochen als Ordnung und Konstrukt",
+      "domain": "geschichte/epochen",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=epochengrenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD78B6KQYS57GM5BSF",
+          "type": "soft",
+          "rationale": "Wer Spuren Epochen zuordnet, kann die Grenzen dieser Epochen hinterfragen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDSW3182EX45SSKJD3",
+          "slug": "gpug12-epochengrenzen-konstrukt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=epochengrenzen",
+          "question": "Warum sind Epochengrenzen historische Konstrukte?",
+          "concept": "Sie wurden nachträglich gesetzt und betonen je andere Entwicklungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wurden nachträglich gesetzt und betonen je andere Entwicklungen.",
+              "Die Menschen damals haben ihre Epoche selbst benannt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDR2M31KJQC22N20WW",
+          "slug": "gpug12-epochengrenzen-kurzes-20-jh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=epochengrenzen",
+          "question": "Welchen Zeitraum umfasst das „kurze 20. Jahrhundert“?",
+          "concept": "1914 bis 1991.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1914 bis 1991.",
+              "1900 bis 1999."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDYSTHDQEYE5XK98F7",
+          "slug": "gpug12-epochengrenzen-neuzeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=epochengrenzen",
+          "question": "Was betonen 1492 und 1517 als mögliche Grenzen zur Neuzeit?",
+          "concept": "1492 weltweite Verflechtung, 1517 religiösen Umbruch.",
+          "materiality": "material",
+          "sample_solution": "1492 steht für die Ankunft von Kolumbus in Amerika und den Beginn weltweiter Verflechtung, 1517 für Luthers Thesen und die Reformation. Beide Grenzen sind begründbar, betonen aber verschiedene Entwicklungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDR68TCAZECYQ8KC12",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDR68TCAZECYQ8KC12",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-neue-epoche",
+      "title": "Stehen wir am Beginn einer neuen Epoche?",
+      "domain": "geschichte/gegenwart",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=neue-epoche",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDC2SYH5M2W52RQR3J",
+          "type": "soft",
+          "rationale": "Erst wer Epochengrenzen als Konstrukte versteht, kann einen möglichen Epochenwechsel in der Gegenwart beurteilen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDXWVSK0NSNXEBC85W",
+          "slug": "gpug12-neue-epoche-kriterium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=neue-epoche",
+          "question": "Welches Kriterium spricht am stärksten für einen Epochenwechsel?",
+          "concept": "Mehrere Lebensbereiche verändern sich gleichzeitig und dauerhaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Lebensbereiche verändern sich gleichzeitig und dauerhaft.",
+              "Ein Ereignis wird in den Medien oft wiederholt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDWPMVEER9Q0DXA9SH",
+          "slug": "gpug12-neue-epoche-aktuelle-daten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=neue-epoche",
+          "question": "Woher nimmst du aktuelle Zahlen zu Herausforderungen wie dem demografischen Wandel?",
+          "concept": "Von amtlichen Stellen wie dem Statistischen Bundesamt, mit Datum.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von amtlichen Stellen wie dem Statistischen Bundesamt, mit Datum.",
+              "Aus dem Gedächtnis oder einem älteren Schulbuch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDK1JDA6PZMVBFNEX1",
+          "slug": "gpug12-neue-epoche-herausforderung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=neue-epoche",
+          "question": "Wie prüfst du, ob eine aktuelle Herausforderung eine neue Epoche einleitet?",
+          "concept": "Breite, Dauer und historische Wurzeln prüfen, mit belegten Daten urteilen.",
+          "materiality": "material",
+          "sample_solution": "Ich prüfe, wie viele Lebensbereiche die Entwicklung verändert, seit wann und wie dauerhaft sie wirkt und welche älteren Wurzeln sie hat. Mit aktuellen amtlichen Daten formuliere ich dann ein vorsichtiges Urteil."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD6GZ68CHJNNWJE8XC",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD6GZ68CHJNNWJE8XC",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-leitideen-usa",
+      "title": "Demokratie und freier Markt: Leitideen der USA",
+      "domain": "geschichte/ideologien",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=leitideen-usa",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDC2SYH5M2W52RQR3J",
+          "type": "soft",
+          "rationale": "Das kurze 20. Jahrhundert als Zeitalter der Ideologien rahmt die Leitideen der USA."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDY6YWHMX9VPZHH15R",
+          "slug": "gpug12-leitideen-usa-vierzehn-punkte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=leitideen-usa",
+          "question": "Wann legte Woodrow Wilson seine 14 Punkte vor?",
+          "concept": "Am 8. Januar 1918.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 8. Januar 1918.",
+              "Am 11. November 1918."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDKK8ZPPD1XXZN58NZ",
+          "slug": "gpug12-leitideen-usa-containment",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=leitideen-usa",
+          "question": "Was bezeichnet die Containment-Politik?",
+          "concept": "Die Eindämmung der Ausbreitung des Kommunismus durch die USA.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Eindämmung der Ausbreitung des Kommunismus durch die USA.",
+              "Die Rückkehr der USA in den außenpolitischen Rückzug."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQXJ0TX3ND9E6Z4Q4",
+          "slug": "gpug12-leitideen-usa-leitideen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=leitideen-usa",
+          "question": "Wie prägten Demokratie und Wirtschaftsliberalismus die US-Außenpolitik von 1918 bis 1947?",
+          "concept": "Von Wilsons Programm mit Freihandel und Völkerbund zu Truman-Doktrin und Marshallplan.",
+          "materiality": "material",
+          "sample_solution": "Wilson verband 1918 Selbstbestimmung, offene Diplomatie, Freihandel und einen Völkerbund. Nach dem Rückzug der Zwischenkriegszeit setzten die USA 1947 mit Truman-Doktrin und Marshallplan auf Eindämmung, Wiederaufbau und offene Märkte."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDT86Q2MEW3WPS1M6B",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDT86Q2MEW3WPS1M6B",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-marxismus-sowjetsystem",
+      "title": "Marxismus, Leninismus und Sowjetsystem",
+      "domain": "geschichte/ideologien",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marxismus-sowjetsystem",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDC2SYH5M2W52RQR3J",
+          "type": "soft",
+          "rationale": "Die Oktoberrevolution 1917 ist ein Ausgangspunkt des kurzen 20. Jahrhunderts."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDNDRYRQVF6RTT0RV5",
+          "slug": "gpug12-marxismus-sowjetsystem-lenin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marxismus-sowjetsystem",
+          "question": "Was fügte Lenin der Lehre von Marx hinzu?",
+          "concept": "Eine straff geführte Partei als Vorhut der Arbeiterklasse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine straff geführte Partei als Vorhut der Arbeiterklasse.",
+              "Freie Wahlen zwischen mehreren Parteien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD1FAVVFVHTK3EHFAY",
+          "slug": "gpug12-marxismus-sowjetsystem-oktoberrevolution",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marxismus-sowjetsystem",
+          "question": "Auf welches Datum fällt die Oktoberrevolution nach heutigem Kalender?",
+          "concept": "Auf den 7. November 1917.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf den 7. November 1917.",
+              "Auf den 25. Oktober 1918."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDKFQ4SY20F2PQ8EQ0",
+          "slug": "gpug12-marxismus-sowjetsystem-anspruch-wirklichkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marxismus-sowjetsystem",
+          "question": "Wie unterschieden sich Anspruch und Wirklichkeit des Sowjetsystems?",
+          "concept": "Versprochen war Herrschaft der Räte ohne Ausbeutung, tatsächlich herrschte die Partei mit Planwirtschaft und Terror.",
+          "materiality": "material",
+          "sample_solution": "Die Ideologie versprach eine Gesellschaft ohne Ausbeutung und die Herrschaft der Räte. Tatsächlich entschied die Parteiführung allein, die Landwirtschaft wurde zwangskollektiviert, und Millionen starben in Hungersnöten, Lagern und im Großen Terror."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDKBBXW9ZEFJAC6KNS",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDKBBXW9ZEFJAC6KNS",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-bipolare-welt",
+      "title": "Vom Bündnis zur bipolaren Welt",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bipolare-welt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD6GZ68CHJNNWJE8XC",
+          "type": "soft",
+          "rationale": "Die Truman-Doktrin und der Marshallplan sind die westliche Seite der Blockbildung."
+        },
+        {
+          "atom_id": "01M9QT2EHDT86Q2MEW3WPS1M6B",
+          "type": "soft",
+          "rationale": "Das Sowjetsystem bildet das Ordnungsmodell des östlichen Blocks."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDDXH6CSKVWP5DD1S1",
+          "slug": "gpug12-bipolare-welt-bipolar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bipolare-welt",
+          "question": "Was bedeutet „bipolare Welt“ im Kalten Krieg?",
+          "concept": "Die Weltpolitik ordnete sich um die Supermächte USA und UdSSR und ihre Bündnisse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Weltpolitik ordnete sich um die Supermächte USA und UdSSR und ihre Bündnisse.",
+              "Die Welt war in einen Nord- und einen Südteil geteilt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDPS9XPAWHGG21RR79",
+          "slug": "gpug12-bipolare-welt-nato",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bipolare-welt",
+          "question": "Wann wurde die NATO gegründet?",
+          "concept": "Im April 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im April 1949.",
+              "Im Mai 1955."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDDF73B7Z9EEM7V6EN",
+          "slug": "gpug12-bipolare-welt-zerfall-koalition",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=bipolare-welt",
+          "question": "Warum zerfiel die Anti-Hitler-Koalition nach 1945?",
+          "concept": "Gegensätzliche Ordnungsvorstellungen: Sowjetisierung Osteuropas und westliche Eindämmung.",
+          "materiality": "material",
+          "sample_solution": "Die Sowjetunion setzte in Osteuropa kommunistische Regierungen durch, die USA antworteten 1947 mit Truman-Doktrin und Marshallplan. Mit der Berlin-Blockade, der NATO 1949 und dem Warschauer Pakt 1955 entstand die bipolare Welt."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDQ2QN2B3W4W5AHRTE",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDQ2QN2B3W4W5AHRTE",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-krisen-kalter-krieg",
+      "title": "Krisen und Kriege im Kalten Krieg",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=krisen-kalter-krieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDKBBXW9ZEFJAC6KNS",
+          "type": "soft",
+          "rationale": "Erst die bipolare Ordnung erklärt, warum regionale Konflikte zu Stellvertreterkriegen wurden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD04WK81NYJGM1TP88",
+          "slug": "gpug12-krisen-kalter-krieg-stellvertreterkrieg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=krisen-kalter-krieg",
+          "question": "Was ist ein Stellvertreterkrieg?",
+          "concept": "Ein Krieg, in dem Großmächte über Verbündete statt direkt gegeneinander kämpfen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Krieg, in dem Großmächte über Verbündete statt direkt gegeneinander kämpfen.",
+              "Ein Krieg, den die Vereinten Nationen stellvertretend führen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDNE74KX4M5MQ6MDZA",
+          "slug": "gpug12-krisen-kalter-krieg-kubakrise",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=krisen-kalter-krieg",
+          "question": "Wann fand die Kubakrise statt?",
+          "concept": "Im Oktober 1962.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Oktober 1962.",
+              "Im August 1961."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDYRCP827T3Y1AE425",
+          "slug": "gpug12-krisen-kalter-krieg-kubakrise-loesung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=krisen-kalter-krieg",
+          "question": "Wie wurde die Kubakrise beendet, und was folgte daraus?",
+          "concept": "Abzug der sowjetischen Raketen gegen den Verzicht auf eine Invasion Kubas; danach heißer Draht und Teststoppvertrag 1963.",
+          "materiality": "material",
+          "sample_solution": "Chruschtschow zog die Raketen ab, Kennedy sagte zu, Kuba nicht anzugreifen, und die USA zogen später Raketen aus der Türkei ab. 1963 folgten der heiße Draht und ein Vertrag gegen Atomtests in der Atmosphäre."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDRJJJF4QDW8C8XMJY",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDRJJJF4QDW8C8XMJY",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-entspannungspolitik",
+      "title": "Erfolge und Grenzen der Entspannungspolitik",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=entspannungspolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDQ2QN2B3W4W5AHRTE",
+          "type": "soft",
+          "rationale": "Die Kubakrise machte Rüstungskontrolle und Entspannung dringlich."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDGGG1TZ0EC44HGZCC",
+          "slug": "gpug12-entspannungspolitik-ksze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=entspannungspolitik",
+          "question": "Wann wurde die KSZE-Schlussakte in Helsinki unterzeichnet?",
+          "concept": "Am 1. August 1975.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 1. August 1975.",
+              "Am 9. November 1989."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDWTCS8Z6BA1STV9VK",
+          "slug": "gpug12-entspannungspolitik-rueckschlag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=entspannungspolitik",
+          "question": "Welches Ereignis von 1979 beendete die Phase der Entspannung vorerst?",
+          "concept": "Der sowjetische Einmarsch in Afghanistan.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der sowjetische Einmarsch in Afghanistan.",
+              "Die Gründung der Gewerkschaft Solidarność."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDH0X36QNR3R51HPZR",
+          "slug": "gpug12-entspannungspolitik-helsinki-kompromiss",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=entspannungspolitik",
+          "question": "Welchen Kompromiss enthielt die KSZE-Schlussakte, und wie wirkte er langfristig?",
+          "concept": "Bestätigung der Unverletzlichkeit bestehender Grenzen und Zusage der Achtung der Menschenrechte. Oppositionelle beriefen sich auf die Menschenrechtszusagen.",
+          "materiality": "material",
+          "sample_solution": "Die Unterzeichner bestätigten die Unverletzlichkeit bestehender Grenzen und ließen friedliche Änderungen im gegenseitigen Einvernehmen zu. Sie sagten die Achtung der Menschenrechte und Grundfreiheiten zu. Bürgerrechtsgruppen wie die Charta 77 beriefen sich später darauf."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDVFF8YF36SQ2FQ9RD",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDVFF8YF36SQ2FQ9RD",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-ende-kalter-krieg",
+      "title": "Reformbewegungen und das Ende des Kalten Kriegs",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ende-kalter-krieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDRJJJF4QDW8C8XMJY",
+          "type": "soft",
+          "rationale": "Die Menschenrechtszusagen von Helsinki gaben den Reformbewegungen eine Berufungsgrundlage."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDYH3MZYWCD02H13YC",
+          "slug": "gpug12-ende-kalter-krieg-glasnost",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ende-kalter-krieg",
+          "question": "Was bedeuten Glasnost und Perestroika?",
+          "concept": "Offenheit sowie Umbau von Staat und Wirtschaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offenheit sowie Umbau von Staat und Wirtschaft.",
+              "Abschottung sowie Ausbau der Planwirtschaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDMBWHNFECPHRQ1QNZ",
+          "slug": "gpug12-ende-kalter-krieg-warschauer-pakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ende-kalter-krieg",
+          "question": "Wann wurde der Warschauer Pakt aufgelöst?",
+          "concept": "Am 1. Juli 1991.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 1. Juli 1991.",
+              "Am 3. Oktober 1990."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDC7FDBFMH44C7R4M6",
+          "slug": "gpug12-ende-kalter-krieg-ursachen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ende-kalter-krieg",
+          "question": "Welche Ursachen wirkten beim Ende des Kalten Kriegs zusammen?",
+          "concept": "Wirtschaftskrise, Reformbewegungen wie Solidarność und Gorbatschows Gewaltverzicht.",
+          "materiality": "material",
+          "sample_solution": "Die Wirtschaftskrise des Ostblocks, Reformbewegungen wie Solidarność und Bürgerrechtsgruppen sowie Gorbatschows Reformkurs mit dem Verzicht auf militärisches Eingreifen verstärkten sich gegenseitig bis zum Zerfall 1989 bis 1991."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDE9SY66CVW45QWFVW",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDE9SY66CVW45QWFVW",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-doppelte-staatsgruendung",
+      "title": "Besatzung und doppelte Staatsgründung",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=doppelte-staatsgruendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDKBBXW9ZEFJAC6KNS",
+          "type": "soft",
+          "rationale": "Die doppelte Staatsgründung ist die deutsche Folge der Blockbildung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD3XE7BT3SCRT25K7W",
+          "slug": "gpug12-doppelte-staatsgruendung-grundgesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=doppelte-staatsgruendung",
+          "question": "An welchem Tag wurde das Grundgesetz verkündet und damit die Bundesrepublik gegründet?",
+          "concept": "Am 23. Mai 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 23. Mai 1949.",
+              "Am 7. Oktober 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDTRNGA13X7HYRGRTS",
+          "slug": "gpug12-doppelte-staatsgruendung-ddr-gruendung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=doppelte-staatsgruendung",
+          "question": "Wann wurde die DDR gegründet?",
+          "concept": "Am 7. Oktober 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 7. Oktober 1949.",
+              "Am 23. Mai 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQZ8QW7EQMFPNJ1KS",
+          "slug": "gpug12-doppelte-staatsgruendung-teilung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=doppelte-staatsgruendung",
+          "question": "Welche Schritte führten von vier Besatzungszonen zu zwei deutschen Staaten?",
+          "concept": "Währungsreform 1948, Berlin-Blockade, Grundgesetz am 23. Mai 1949, DDR am 7. Oktober 1949.",
+          "materiality": "material",
+          "sample_solution": "Nach der Kapitulation 1945 teilten die Sieger Deutschland in vier Zonen. Die Währungsreform im Westen 1948 und die Berlin-Blockade vertieften die Spaltung; am 23. Mai 1949 wurde das Grundgesetz verkündet, am 7. Oktober 1949 die DDR gegründet."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDPZ6RVWGDZ20SQ85M",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDPZ6RVWGDZ20SQ85M",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-marktwirtschaft-planwirtschaft",
+      "title": "Soziale Marktwirtschaft und Planwirtschaft",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marktwirtschaft-planwirtschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDE9SY66CVW45QWFVW",
+          "type": "soft",
+          "rationale": "Die Währungsreform von 1948 trennte die Wirtschaftsräume, in denen die beiden Ordnungen entstanden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD53PG8Y2YK9Q0GP8R",
+          "slug": "gpug12-marktwirtschaft-planwirtschaft-soziale-marktwirtschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Was kennzeichnet die Soziale Marktwirtschaft?",
+          "concept": "Freie Märkte mit staatlich geschütztem Wettbewerb und sozialem Ausgleich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie Märkte mit staatlich geschütztem Wettbewerb und sozialem Ausgleich.",
+              "Eine Plankommission legt Preise und Mengen fest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD2QDBBZ5PTM7A74HH",
+          "slug": "gpug12-marktwirtschaft-planwirtschaft-planwirtschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Wer entschied in der Planwirtschaft der DDR, was produziert wurde?",
+          "concept": "Die staatliche Plankommission in Fünfjahrplänen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die staatliche Plankommission in Fünfjahrplänen.",
+              "Die Unternehmen im freien Wettbewerb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD5ZR73TQC2YHMY7M5",
+          "slug": "gpug12-marktwirtschaft-planwirtschaft-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Wie unterschieden sich Soziale Marktwirtschaft und Planwirtschaft im Alltag?",
+          "concept": "Westen: reiches Warenangebot, aber Konjunkturrisiken; Osten: billige Grundversorgung, aber Mangel bei Konsumgütern.",
+          "materiality": "material",
+          "sample_solution": "Im Westen sorgte der Markt für ein reiches Warenangebot, brachte aber Krisen und später Arbeitslosigkeit. Im Osten waren Mieten und Grundnahrungsmittel billig und Arbeit sicher, doch Autos, Wohnungen und viele Konsumgüter blieben knapp."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDDB2HF7X4JRJEZJNQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDDB2HF7X4JRJEZJNQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-politik-bundesrepublik-ddr",
+      "title": "Westbindung und SED-Herrschaft",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=politik-bundesrepublik-ddr",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDE9SY66CVW45QWFVW",
+          "type": "soft",
+          "rationale": "Die politischen Wege beider Staaten beginnen mit ihren Gründungen 1949."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD8R0AZ49HA9F0TZWR",
+          "slug": "gpug12-politik-bundesrepublik-ddr-mauerbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=politik-bundesrepublik-ddr",
+          "question": "Wann begann der Bau der Berliner Mauer?",
+          "concept": "Am 13. August 1961.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 13. August 1961.",
+              "Am 17. Juni 1953."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDFBDYWCM1BTHM0EMC",
+          "slug": "gpug12-politik-bundesrepublik-ddr-westbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=politik-bundesrepublik-ddr",
+          "question": "Was verstand man unter Adenauers Westbindung?",
+          "concept": "Die feste Einbindung der Bundesrepublik in westliche Bündnisse und Europa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die feste Einbindung der Bundesrepublik in westliche Bündnisse und Europa.",
+              "Die Neutralität der Bundesrepublik zwischen den Blöcken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDT3JWKVTGPDNVRF5K",
+          "slug": "gpug12-politik-bundesrepublik-ddr-volksaufstand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=politik-bundesrepublik-ddr",
+          "question": "Was geschah am 17. Juni 1953 in der DDR?",
+          "concept": "Volksaufstand nach Normerhöhungen, niedergeschlagen von sowjetischen Truppen.",
+          "materiality": "material",
+          "sample_solution": "Nach der Erhöhung der Arbeitsnormen streikten und demonstrierten Menschen in über 700 Orten für bessere Bedingungen und freie Wahlen. Sowjetische Panzer schlugen den Aufstand nieder."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD2S0EMPC05G0HP6SF",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD2S0EMPC05G0HP6SF",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-alltag-gesellschaft-kultur",
+      "title": "Gesellschaft, Alltag und Kultur in Ost und West",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=alltag-gesellschaft-kultur",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDDB2HF7X4JRJEZJNQ",
+          "type": "soft",
+          "rationale": "Die politischen Ordnungen prägten die Spielräume im Alltag beider Staaten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDXQM3YXH2JXFVAQ9X",
+          "slug": "gpug12-alltag-gesellschaft-kultur-anwerbeabkommen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=alltag-gesellschaft-kultur",
+          "question": "Mit welchem Land schloss die Bundesrepublik 1955 das erste Anwerbeabkommen?",
+          "concept": "Mit Italien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Italien.",
+              "Mit der Türkei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDFTYMX42R84JK0WPJ",
+          "slug": "gpug12-alltag-gesellschaft-kultur-fdj",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=alltag-gesellschaft-kultur",
+          "question": "Was war die Freie Deutsche Jugend?",
+          "concept": "Die staatliche Jugendorganisation der DDR unter Führung der SED.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die staatliche Jugendorganisation der DDR unter Führung der SED.",
+              "Eine unabhängige kirchliche Jugendgruppe in der DDR."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDNHT5K7KX9CW1WTR0",
+          "slug": "gpug12-alltag-gesellschaft-kultur-biermann",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=alltag-gesellschaft-kultur",
+          "question": "Was zeigt die Ausbürgerung Wolf Biermanns 1976 über die DDR?",
+          "concept": "Die SED duldete keine offene Kritik; die Proteste danach zeigen den Konflikt mit Künstlern.",
+          "materiality": "material",
+          "sample_solution": "Die DDR verweigerte dem kritischen Liedermacher nach einem Konzert in Köln die Rückkehr. Das zeigt die Grenzen der Meinungsfreiheit; viele Künstlerinnen und Künstler protestierten, und manche verließen danach die DDR."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD5CW0GHD22VA1GFE3",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD5CW0GHD22VA1GFE3",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-deutsche-frage",
+      "title": "Das deutsch-deutsche Verhältnis und die deutsche Frage",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutsche-frage",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDDB2HF7X4JRJEZJNQ",
+          "type": "soft",
+          "rationale": "Westbindung und Mauerbau bilden den Hintergrund für den Wandel der Deutschlandpolitik."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDKNKJ6CEJVCH9SKDE",
+          "slug": "gpug12-deutsche-frage-hallstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutsche-frage",
+          "question": "Was besagte die Hallstein-Doktrin?",
+          "concept": "Die Bundesrepublik brach Beziehungen zu Staaten ab, die die DDR anerkannten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bundesrepublik brach Beziehungen zu Staaten ab, die die DDR anerkannten.",
+              "Die Bundesrepublik erkannte die DDR als Ausland an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDHRPGVWPTNK7WXXW3",
+          "slug": "gpug12-deutsche-frage-wandel-annaeherung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutsche-frage",
+          "question": "Welcher Leitgedanke prägte Brandts Neue Ostpolitik?",
+          "concept": "„Wandel durch Annäherung“.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„Wandel durch Annäherung“.",
+              "„Freiheit statt Sozialismus“."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDCER5F2R8K3SCGJ8Y",
+          "slug": "gpug12-deutsche-frage-grundlagenvertrag",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutsche-frage",
+          "question": "Was regelte der Grundlagenvertrag von 1972, und warum war er umstritten?",
+          "concept": "Gutnachbarliche Beziehungen und Ständige Vertretungen; Kritiker fürchteten die Festschreibung der Teilung.",
+          "materiality": "material",
+          "sample_solution": "Der Vertrag regelte gutnachbarliche Beziehungen und den Austausch Ständiger Vertretungen. Die Union und die Bayerische Staatsregierung, die klagte, fürchteten die Festschreibung der Teilung; das Bundesverfassungsgericht billigte ihn 1973 und hielt am Ziel der Einheit fest."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDK4Z69ZMWJCG8YZGQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDK4Z69ZMWJCG8YZGQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-deutungen-west-ost",
+      "title": "Gleiche Ereignisse, gegensätzliche Deutungen",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutungen-west-ost",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDDB2HF7X4JRJEZJNQ",
+          "type": "soft",
+          "rationale": "Der 17. Juni 1953 und der Mauerbau sind die Ereignisse, deren Deutungen verglichen werden."
+        },
+        {
+          "atom_id": "01M9QT2EHDEWZC84S48PP5NJRE",
+          "type": "soft",
+          "rationale": "Die Unterscheidung von Fachbegriff und Quellensprache macht Deutungen sichtbar."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDWJ7ZGY1EFJK9W311",
+          "slug": "gpug12-deutungen-west-ost-juni-sed",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutungen-west-ost",
+          "question": "Wie deutete die SED den 17. Juni 1953?",
+          "concept": "Als vom Westen gesteuerten faschistischen Putschversuch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als vom Westen gesteuerten faschistischen Putschversuch.",
+              "Als Volksaufstand für Freiheit und Einheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD53Z056EFTEHX1CHR",
+          "slug": "gpug12-deutungen-west-ost-juni-brd",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutungen-west-ost",
+          "question": "Welchen Status hatte der 17. Juni in der Bundesrepublik bis 1990?",
+          "concept": "Er war als Tag der deutschen Einheit gesetzlicher Feiertag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er war als Tag der deutschen Einheit gesetzlicher Feiertag.",
+              "Er war ein Gedenktag nur in West-Berlin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDRV04D4D33JX6MAXM",
+          "slug": "gpug12-deutungen-west-ost-interessen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutungen-west-ost",
+          "question": "Welche Interessen standen hinter den gegensätzlichen Deutungen des 17. Juni?",
+          "concept": "Die SED musste den Arbeiterprotest leugnen, die Bundesrepublik betonte ihren Anspruch auf Einheit.",
+          "materiality": "material",
+          "sample_solution": "Die SED verstand sich als Staat der Arbeiter und konnte einen Arbeiteraufstand nicht zugeben, deshalb sprach sie von einem Putsch. Die Bundesrepublik stellte das Einheitsziel heraus, das ihrem eigenen Anspruch entsprach."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDRJXGK0X40K96940Q",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDRJXGK0X40K96940Q",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-friedliche-revolution-einheit",
+      "title": "Friedliche Revolution und Wiedervereinigung",
+      "domain": "geschichte/deutsche-einheit",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=friedliche-revolution-einheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD5CW0GHD22VA1GFE3",
+          "type": "soft",
+          "rationale": "Die offene deutsche Frage war die Voraussetzung für die Einheit 1990."
+        },
+        {
+          "atom_id": "01M9QT2EHDVFF8YF36SQ2FQ9RD",
+          "type": "soft",
+          "rationale": "Gorbatschows Reformkurs entzog der SED die sowjetische Rückendeckung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD5VYQWNJAYS64D8MV",
+          "slug": "gpug12-friedliche-revolution-einheit-beitritt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=friedliche-revolution-einheit",
+          "question": "Auf welcher Grundlage traten die ostdeutschen Länder am 3. Oktober 1990 bei, und welcher Vertrag regelte die äußere Souveränität?",
+          "concept": "Beitritt nach Art. 23 GG (alte Fassung); äußere Aspekte im Zwei-plus-Vier-Vertrag vom 12. September 1990.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beitritt nach Art. 23 GG (alte Fassung); äußere Aspekte im Zwei-plus-Vier-Vertrag vom 12. September 1990.",
+              "Beitritt nach Art. 146 GG; äußere Aspekte im Grundlagenvertrag von 1972."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD1QR7W02TBAH2Z9XB",
+          "slug": "gpug12-friedliche-revolution-einheit-leipzig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=friedliche-revolution-einheit",
+          "question": "Warum gilt der 9. Oktober 1989 in Leipzig als Wendepunkt?",
+          "concept": "Zehntausende demonstrierten, und die bewaffneten Kräfte griffen nicht ein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zehntausende demonstrierten, und die bewaffneten Kräfte griffen nicht ein.",
+              "An diesem Tag öffnete die DDR die Berliner Mauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD2QHV10JDCAPXDAZ9",
+          "slug": "gpug12-friedliche-revolution-einheit-weg-zur-einheit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=friedliche-revolution-einheit",
+          "question": "Welche Schritte führten 1990 zur staatlichen Einheit?",
+          "concept": "Freie Volkskammerwahl, Währungsunion, Einigungsvertrag, Zwei-plus-Vier-Vertrag, Beitritt am 3. Oktober.",
+          "materiality": "material",
+          "sample_solution": "Nach der ersten freien Volkskammerwahl am 18. März 1990 kam am 1. Juli die Währungs-, Wirtschafts- und Sozialunion. Der Einigungsvertrag vom 31. August regelte die innere, der Zwei-plus-Vier-Vertrag vom 12. September die äußere Einheit; am 3. Oktober folgte der Beitritt nach Art. 23 GG in seiner damaligen Fassung."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDYRS7M6GHCYA2E9VC",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDYRS7M6GHCYA2E9VC",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-deutschland-seit-1990",
+      "title": "Chancen und Herausforderungen seit 1990",
+      "domain": "geschichte/deutsche-einheit",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutschland-seit-1990",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDRJXGK0X40K96940Q",
+          "type": "soft",
+          "rationale": "Die Verträge von 1990 setzten den Rahmen für den Umbau nach der Einheit."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDE50RX0F59X9CQA4V",
+          "slug": "gpug12-deutschland-seit-1990-treuhand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutschland-seit-1990",
+          "question": "Welche Aufgabe hatte die Treuhandanstalt?",
+          "concept": "Volkseigene Betriebe zu privatisieren, zu sanieren oder zu schließen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Volkseigene Betriebe zu privatisieren, zu sanieren oder zu schließen.",
+              "Die ersten freien Wahlen in der DDR zu organisieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD712D1D6TDG5EFTPK",
+          "slug": "gpug12-deutschland-seit-1990-moedlareuth",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutschland-seit-1990",
+          "question": "Wofür steht das Dorf Mödlareuth an der Grenze zwischen Bayern und Thüringen?",
+          "concept": "Für die Teilung eines Dorfes durch die innerdeutsche Grenze.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für die Teilung eines Dorfes durch die innerdeutsche Grenze.",
+              "Für den Ort der Unterzeichnung des Einigungsvertrags."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDYT6PH254JK8M53JC",
+          "slug": "gpug12-deutschland-seit-1990-bilanz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=deutschland-seit-1990",
+          "question": "Welche Chancen und Herausforderungen brachte die Einheit nach 1990?",
+          "concept": "Freiheit und Aufbau, aber Deindustrialisierung, Arbeitslosigkeit, Abwanderung, Enttäuschung und rechtsextreme Gewalt.",
+          "materiality": "material",
+          "sample_solution": "Die Ostdeutschen erhielten Grundrechte, freie Wahlen und Reisefreiheit, Städte und Infrastruktur wurden erneuert. Zugleich führten Betriebsschließungen zu Massenarbeitslosigkeit und Abwanderung, und rechtsextreme Gewalt in Ost und West stellte die Gesellschaft vor neue Aufgaben."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHD14VD9H0D1RVH6FFQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD14VD9H0D1RVH6FFQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-ns-aufarbeitung-bundesrepublik",
+      "title": "Phasen der Auseinandersetzung mit dem Nationalsozialismus in der Bundesrepublik",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-aufarbeitung-bundesrepublik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDE9SY66CVW45QWFVW",
+          "type": "soft",
+          "rationale": "Entnazifizierung und Prozesse gehören in die Besatzungszeit vor der Staatsgründung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDBY1WN4T1RZYQPTEB",
+          "slug": "gpug12-ns-aufarbeitung-bundesrepublik-auschwitz-prozess",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wann fand der Frankfurter Auschwitz-Prozess statt?",
+          "concept": "Von 1963 bis 1965.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von 1963 bis 1965.",
+              "Von 1945 bis 1946."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDYFDK26302X033QJ4",
+          "slug": "gpug12-ns-aufarbeitung-bundesrepublik-weizsaecker",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wie nannte Bundespräsident Weizsäcker den 8. Mai 1945 in seiner Rede von 1985?",
+          "concept": "Einen Tag der Befreiung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Tag der Befreiung.",
+              "Einen Tag der Niederlage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDDGJBKHJ86V4TXSW5",
+          "slug": "gpug12-ns-aufarbeitung-bundesrepublik-phasen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wie veränderte sich die Auseinandersetzung mit dem Nationalsozialismus in der Bundesrepublik?",
+          "concept": "Alliierte Prozesse, Schlussstrich-Wunsch der 1950er-Jahre, Aufklärung ab 1958, Generationenkonflikt, Shoa im Zentrum der Erinnerung.",
+          "materiality": "material",
+          "sample_solution": "Nach Nürnberger Prozess und Entnazifizierung wollten viele in den 1950er-Jahren einen Schlussstrich. Ab 1958 führten die Zentrale Stelle und der Auschwitz-Prozess zu Aufklärung; seit den späten 1960er-Jahren und der Serie „Holocaust“ 1979 steht die Shoa im Zentrum."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDDTS89EG3QKETRJA1",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDDTS89EG3QKETRJA1",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-ns-erinnerung-ddr",
+      "title": "Antifaschismus als Staatsdoktrin der DDR",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-erinnerung-ddr",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD14VD9H0D1RVH6FFQ",
+          "type": "soft",
+          "rationale": "Der Vergleich mit der Bundesrepublik zeigt die Besonderheiten der DDR-Erinnerung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD7VSJPZEWXDKA7Z0C",
+          "slug": "gpug12-ns-erinnerung-ddr-fokus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-erinnerung-ddr",
+          "question": "Wen stellte die offizielle Erinnerung der DDR in den Mittelpunkt?",
+          "concept": "Den kommunistischen Widerstand.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den kommunistischen Widerstand.",
+              "Die ermordeten Jüdinnen und Juden Europas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDPS113J5EYZ1EG9TZ",
+          "slug": "gpug12-ns-erinnerung-ddr-buchenwald",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-erinnerung-ddr",
+          "question": "Welche Gedenkstätte weihte die DDR 1958 als zentralen Ort ihres Antifaschismus ein?",
+          "concept": "Die Nationale Mahn- und Gedenkstätte Buchenwald.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nationale Mahn- und Gedenkstätte Buchenwald.",
+              "Die KZ-Gedenkstätte Dachau."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD5HMFDAKY79RD9Z5H",
+          "slug": "gpug12-ns-erinnerung-ddr-funktion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ns-erinnerung-ddr",
+          "question": "Welche Funktionen erfüllte der Antifaschismus als Staatsdoktrin der DDR?",
+          "concept": "Legitimation der SED, Entlastung der Bevölkerung, Abgrenzung vom Westen; die Shoa blieb am Rand.",
+          "materiality": "material",
+          "sample_solution": "Die SED leitete ihren Führungsanspruch aus dem Widerstand ab, erklärte die Bevölkerung zu Siegern der Geschichte und verlagerte den Faschismus in den Westen. Die Ermordung der Jüdinnen und Juden trat dahinter zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDCCKJCYP5VEM0F3SQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDCCKJCYP5VEM0F3SQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-erinnerung-gegenwart",
+      "title": "Erinnerung an den Nationalsozialismus heute",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=erinnerung-gegenwart",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHD14VD9H0D1RVH6FFQ",
+          "type": "soft",
+          "rationale": "Die heutige Erinnerungskultur ist das Ergebnis der früheren Phasen der Auseinandersetzung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDP5Z68JKTQKRD51F0",
+          "slug": "gpug12-erinnerung-gegenwart-gedenktag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=erinnerung-gegenwart",
+          "question": "Woran erinnert der Gedenktag am 27. Januar?",
+          "concept": "An die Opfer des Nationalsozialismus, am Tag der Befreiung von Auschwitz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An die Opfer des Nationalsozialismus, am Tag der Befreiung von Auschwitz.",
+              "An den Fall der Berliner Mauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDZAFF2ETC23Z0284T",
+          "slug": "gpug12-erinnerung-gegenwart-stolperstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=erinnerung-gegenwart",
+          "question": "Was leistet ein Stolperstein?",
+          "concept": "Er erinnert an einen einzelnen Verfolgten vor seinem früheren Wohnort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er erinnert an einen einzelnen Verfolgten vor seinem früheren Wohnort.",
+              "Er ersetzt den Besuch einer Gedenkstätte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDYDEH8W3ZWS32SMKZ",
+          "slug": "gpug12-erinnerung-gegenwart-funktionen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=erinnerung-gegenwart",
+          "question": "Welche Funktionen hat Erinnerung an den Nationalsozialismus heute?",
+          "concept": "Opfer würdigen, aufklären und demokratische Werte stärken.",
+          "materiality": "material",
+          "sample_solution": "Erinnerung gibt Opfern Namen und Geschichte zurück, etwa mit Stolpersteinen, klärt über Ursachen auf, etwa im NS-Dokumentationszentrum München, und stärkt Werte wie die Menschenwürde nach Artikel 1 des Grundgesetzes."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDTM8G3T2R7ZCFDR0M",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDTM8G3T2R7ZCFDR0M",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-ddr-aufarbeitung",
+      "title": "Aufarbeitung der DDR: Akten, Gerichte und „Ostalgie“",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ddr-aufarbeitung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDRJXGK0X40K96940Q",
+          "type": "soft",
+          "rationale": "Die Aufarbeitung beginnt mit der Besetzung der Stasi-Dienststellen in der Friedlichen Revolution."
+        },
+        {
+          "atom_id": "01M9QT2EHDDTS89EG3QKETRJA1",
+          "type": "soft",
+          "rationale": "Der Vergleich der beiden Diktaturen gehört zum Kern des Lernbereichs."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDA2XREYKRV6T4AKPH",
+          "slug": "gpug12-ddr-aufarbeitung-stug",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ddr-aufarbeitung",
+          "question": "Was ermöglichte das Stasi-Unterlagen-Gesetz von 1991 den Betroffenen?",
+          "concept": "Die Einsicht in die eigene Stasi-Akte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Einsicht in die eigene Stasi-Akte.",
+              "Die Vernichtung aller Stasi-Akten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDXQZM647V6M2WP3HZ",
+          "slug": "gpug12-ddr-aufarbeitung-ostalgie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ddr-aufarbeitung",
+          "question": "Was bezeichnet der Begriff „Ostalgie“?",
+          "concept": "Die nostalgische Erinnerung an Alltag und Produkte der DDR.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die nostalgische Erinnerung an Alltag und Produkte der DDR.",
+              "Die strafrechtliche Verfolgung von SED-Unrecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDJ7XP6SD5T6Q7FNYN",
+          "slug": "gpug12-ddr-aufarbeitung-wege",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ddr-aufarbeitung",
+          "question": "Auf welchen Wegen wurde die SED-Diktatur aufgearbeitet?",
+          "concept": "Akteneinsicht, Strafprozesse, Rehabilitierung, Enquete-Kommissionen, Gedenkstätten und öffentliche Debatten.",
+          "materiality": "material",
+          "sample_solution": "Betroffene sahen ihre Stasi-Akten ein, Gerichte verhandelten über die Schüsse an der Grenze, Opfer wurden rehabilitiert, der Bundestag untersuchte die Diktatur, und Gedenkstätten wie Hohenschönhausen halten die Erfahrungen der Verfolgten wach."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDB4XM7R0FN2TR7ZFN",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDB4XM7R0FN2TR7ZFN",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-revisionismus-pruefen",
+      "title": "Geschichtsrevisionistische Thesen prüfen",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=revisionismus-pruefen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDCCKJCYP5VEM0F3SQ",
+          "type": "soft",
+          "rationale": "Revisionistische Thesen greifen die Erinnerungskultur der Gegenwart an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDZ6FPA4SKRCB36JKX",
+          "slug": "gpug12-revisionismus-pruefen-triftigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=revisionismus-pruefen",
+          "question": "Was prüfst du mit der Frage nach der Triftigkeit einer These?",
+          "concept": "Ob die angeführten Belege die Aussage tatsächlich tragen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob die angeführten Belege die Aussage tatsächlich tragen.",
+              "Ob die These oft geteilt wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDJ4JB247W69PZVSES",
+          "slug": "gpug12-revisionismus-pruefen-paragraf-130",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=revisionismus-pruefen",
+          "question": "Welche Vorschrift stellt die Leugnung des Holocaust in Deutschland unter Strafe?",
+          "concept": "§ 130 des Strafgesetzbuchs.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 130 des Strafgesetzbuchs.",
+              "Artikel 5 des Grundgesetzes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDETXM7EB1BQFPC03T",
+          "slug": "gpug12-revisionismus-pruefen-autobahnthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=revisionismus-pruefen",
+          "question": "Wie entkräftest du die These, Hitler habe mit den Autobahnen die Arbeitslosigkeit beseitigt?",
+          "concept": "Pläne gab es schon vorher; Arbeitslosigkeit sank durch schuldenfinanzierte Aufrüstung und Ausgrenzung; die Politik diente dem Krieg.",
+          "materiality": "material",
+          "sample_solution": "Autobahnpläne gab es bereits in der Weimarer Republik. Die Arbeitslosigkeit sank vor allem durch Aufrüstung mit verdeckten Schulden und den Ausschluss von Frauen und Verfolgten. Die These lässt aus, dass diese Politik dem Krieg diente und mit Entrechtung und Zwangsarbeit verbunden war."
+        }
+      ]
+    },
+    {
+      "id": "01M9QT2EHDT20N31H8N3FJ398N",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDT20N31H8N3FJ398N",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-diskurs-und-demokratie",
+      "title": "Geschichtsdebatten in der freiheitlichen Demokratie",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=diskurs-und-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QT2EHDB4XM7R0FN2TR7ZFN",
+          "type": "soft",
+          "rationale": "Wer Thesen prüft, kann offene Debatten von der Leugnung belegter Verbrechen unterscheiden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDE5GHGAEJ6KSJ13RY",
+          "slug": "gpug12-diskurs-und-demokratie-historikerstreit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=diskurs-und-demokratie",
+          "question": "Worum ging es im Historikerstreit 1986?",
+          "concept": "Um die Vergleichbarkeit der NS-Verbrechen und ihre Bedeutung für das Selbstverständnis der Deutschen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um die Vergleichbarkeit der NS-Verbrechen und ihre Bedeutung für das Selbstverständnis der Deutschen.",
+              "Um die Frage, wann das Mittelalter endete."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDA58N6FR5PW38S8AE",
+          "slug": "gpug12-diskurs-und-demokratie-wehrmachtsausstellung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=diskurs-und-demokratie",
+          "question": "Was zeigte die Debatte um die Wehrmachtsausstellung?",
+          "concept": "Fehler wurden geprüft und korrigiert, der Kernbefund zu Verbrechen der Wehrmacht blieb bestätigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fehler wurden geprüft und korrigiert, der Kernbefund zu Verbrechen der Wehrmacht blieb bestätigt.",
+              "Die Ausstellung wurde wegen Kritik dauerhaft verboten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDD5DPSGT4GWTEE840",
+          "slug": "gpug12-diskurs-und-demokratie-diskurs",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=diskurs-und-demokratie",
+          "question": "Warum stärkt eine diskursive Auseinandersetzung mit Geschichte die Demokratie?",
+          "concept": "Offener Streit mit Belegen verhindert verordnete Deutungen und übt Kritikfähigkeit; Grenze ist die Menschenwürde.",
+          "materiality": "material",
+          "sample_solution": "In der Demokratie streiten Wissenschaft, Medien und Öffentlichkeit offen und mit Belegen über Deutungen, Fehler werden korrigiert statt verschwiegen. Das übt Kritikfähigkeit und verhindert eine verordnete Geschichte; die Leugnung belegter Verbrechen ist dagegen kein Diskursbeitrag."
+        }
+      ]
+    },
+    {
+      "title": "Pluralismus und gleiche Rechte",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD7CJ5G4ASPVXF1ZQW",
+          "slug": "gpug12-pluralismus-organisation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=pluralismus",
+          "question": "Was bedeutet Pluralismus im politischen Zusammenleben?",
+          "concept": "Unterschiedliche Interessen und Überzeugungen können sich öffentlich ausdrücken und organisieren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unterschiedliche Interessen und Überzeugungen können sich öffentlich ausdrücken und organisieren.",
+              "Eine Behörde legt die gemeinsame politische Sicht fest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDNPGXFQER3A547QGA",
+          "slug": "gpug12-pluralismus-schutz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=pluralismus",
+          "question": "Warum ist gerichtliche Kontrolle für den Schutz einer Minderheit wichtig?",
+          "concept": "Sie ermöglicht die Überprüfung staatlicher Eingriffe in die Rechte der Minderheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ermöglicht die Überprüfung staatlicher Eingriffe in die Rechte der Minderheit.",
+              "Sie garantiert der Minderheit eine Mehrheit bei jeder Abstimmung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDPC0C83C3Y89TWGGS",
+          "slug": "gpug12-pluralismus-teilhabe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=pluralismus",
+          "question": "Wie kann trotz Versammlungsfreiheit der Zugang zu einer Initiative begrenzt bleiben?",
+          "concept": "Konkrete Zeit-, Kosten- oder Sprachhürden können die Teilnahme erschweren.",
+          "materiality": "material",
+          "sample_solution": "Für eine Initiative können alle frei werben. Treffen während einer Arbeitsschicht schließen dennoch bestimmte Beschäftigte praktisch aus."
+        }
+      ],
+      "id": "01M9QT2EHDHAW4M4SFCSNZF4N4",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDHAW4M4SFCSNZF4N4",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-pluralismus",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=pluralismus",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Ungleichheit und Lebensplanung",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDW8EHQBCZS8VY5638",
+          "slug": "gpug12-soziale-ungleichheit-einkommen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=soziale-ungleichheit",
+          "question": "Was misst die Armutsgefährdungsquote?",
+          "concept": "Den Anteil der Menschen unter einer relativen Schwelle des bedarfsgewichteten Einkommens.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Anteil der Menschen unter einer relativen Schwelle des bedarfsgewichteten Einkommens.",
+              "Den Anteil der Menschen ohne Vermögen oder Berufsausbildung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDFAQEVDM3V90EC813",
+          "slug": "gpug12-soziale-ungleichheit-modelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=soziale-ungleichheit",
+          "question": "Welche zusätzlichen Merkmale berücksichtigen soziale Milieumodelle typischerweise?",
+          "concept": "Werthaltungen und Lebensstile.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Werthaltungen und Lebensstile.",
+              "Ausschließlich den gesetzlichen Mindestlohn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDNFDH12J1CJ22HZEM",
+          "slug": "gpug12-soziale-ungleichheit-huerden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=soziale-ungleichheit",
+          "question": "Warum kann die Ausbildungswahl bei gleicher Qualifikation unterschiedlich ausfallen?",
+          "concept": "Kosten, Zeit oder Verkehrsverbindungen verändern die praktisch erreichbaren Möglichkeiten.",
+          "materiality": "material",
+          "sample_solution": "Wer morgens keinen Bus zum Betrieb hat, kann eine früh beginnende Schicht trotz passender Qualifikation kaum erreichen. Ein günstiges Ticket hilft nur, wenn auch eine passende Verbindung fährt."
+        }
+      ],
+      "id": "01M9QT2EHD7F2CJF8S95M8KDCC",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD7F2CJF8S95M8KDCC",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-soziale-ungleichheit",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=soziale-ungleichheit",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Geschlechterrollen und Arbeit",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDAG5B61RR8XQDNEWH",
+          "slug": "gpug12-geschlechterrollen-erwartung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschlechterrollen",
+          "question": "Was bezeichnet eine Geschlechterrolle?",
+          "concept": "Gesellschaftliche Erwartungen an das Verhalten von Menschen aufgrund ihres Geschlechts.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesellschaftliche Erwartungen an das Verhalten von Menschen aufgrund ihres Geschlechts.",
+              "Die individuelle sexuelle Orientierung einer Person."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD01PNM00TXM4SG396",
+          "slug": "gpug12-geschlechterrollen-messwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschlechterrollen",
+          "question": "Was zeigt eine gemessene Zeitdifferenz bei Sorgearbeit unmittelbar?",
+          "concept": "Ein unterschiedliches zeitliches Muster in den untersuchten Gruppen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein unterschiedliches zeitliches Muster in den untersuchten Gruppen.",
+              "Die genaue Ursache der Sorgearbeitsverteilung in jedem einzelnen Haushalt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDE3DXPQ3ZR1R97WEM",
+          "slug": "gpug12-geschlechterrollen-erklaerung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschlechterrollen",
+          "question": "Wie prüfst du, ob unplanbare Schichten zur Verteilung von Sorgearbeit beitragen?",
+          "concept": "Ähnliche Haushalte mit unterschiedlichen Schichtbedingungen vergleichen und weitere Einflussfaktoren berücksichtigen.",
+          "materiality": "material",
+          "sample_solution": "Ich erhebe Schichtvorlauf, Betreuungsangebote und Zeitaufwand in ähnlichen Haushalten. So lässt sich prüfen, ob der Unterschied bei knapper Planungszeit größer ist."
+        }
+      ],
+      "id": "01M9QT2EHDJHVWH40RARK3K299",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDJHVWH40RARK3K299",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-geschlechterrollen",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=geschlechterrollen",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Migration und Teilhabe vor Ort",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD7MM90GXM5XJJ5J9Q",
+          "slug": "gpug12-migration-teilhabe-saldo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=migration-teilhabe",
+          "question": "Wie berechnest du den Wanderungssaldo?",
+          "concept": "Zuzüge minus Fortzüge im gleichen Zeitraum.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuzüge minus Fortzüge im gleichen Zeitraum.",
+              "Zuzüge plus Einwohnerzahl am Ende des Zeitraums."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD5R1EAJ1A9K5Q4E2M",
+          "slug": "gpug12-migration-teilhabe-bestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=migration-teilhabe",
+          "question": "Was misst eine Bevölkerungsbestandszahl?",
+          "concept": "Die Zahl der betreffenden Personen zu einem bestimmten Stichtag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der betreffenden Personen zu einem bestimmten Stichtag.",
+              "Die Summe aller Zu- und Fortzüge während eines Jahres."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQNHGHAJSB3EENAB0",
+          "slug": "gpug12-migration-teilhabe-zugang",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=migration-teilhabe",
+          "question": "Welche Daten helfen, die Wirkung einer Berufsberatung zur Anerkennung zu prüfen?",
+          "concept": "Erfolgreiche Anerkennungen und Hindernisse nach der Beratung erfassen.",
+          "materiality": "material",
+          "sample_solution": "Ein ausgebuchter Termin zeigt Nachfrage. Für die Wirkung verfolge ich, wie viele Ratsuchende das Anerkennungsverfahren abschließen und an welchen Hürden andere scheitern."
+        }
+      ],
+      "id": "01M9QT2EHDYYN6FQTAJEEWD81X",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDYYN6FQTAJEEWD81X",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-migration-teilhabe",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=migration-teilhabe",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Lebensalter und Erwerbsbiografie",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDRABMV3TQRRWHWAF3",
+          "slug": "gpug12-lebensalter-struktur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=lebensalter",
+          "question": "Was zeigt eine Bevölkerungspyramide zum gewählten Stichtag?",
+          "concept": "Die Größe der dargestellten Altersgruppen der Bevölkerung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Größe der dargestellten Altersgruppen der Bevölkerung.",
+              "Die exakte Anzahl künftiger Pflegefälle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD6N6EYR9NGDKDHYSN",
+          "slug": "gpug12-lebensalter-lebensphase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=lebensalter",
+          "question": "Warum unterscheiden sich Erwerbsverläufe bei gleichem Lebensalter?",
+          "concept": "Ausbildungszeiten, Sorgephasen und berufliche Übergänge verlaufen verschieden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausbildungszeiten, Sorgephasen und berufliche Übergänge verlaufen verschieden.",
+              "Das Lebensalter gibt für alle einen einheitlichen Beginn jeder Erwerbsphase vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDZY7D80XR4KBTNB6J",
+          "slug": "gpug12-lebensalter-rufbus",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=lebensalter",
+          "question": "Welche Informationen brauchst du zusätzlich zur Altersstruktur, um einen Rufbus zu planen?",
+          "concept": "Angaben zu Mobilität, Zielen, Fahrzeiten oder Barrierefreiheit der Zielgruppe.",
+          "materiality": "material",
+          "sample_solution": "Für die Streckenplanung prüfe ich, wann Menschen ohne Auto Praxen und Geschäfte erreichen müssen. Altersdaten allein zeigen weder Fahrziele noch verfügbare Alternativen."
+        }
+      ],
+      "id": "01M9QT2EHDS30P83B9212A1AXN",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDS30P83B9212A1AXN",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-lebensalter",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=lebensalter",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Sozialisation und Bildungszugänge",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD96HFQ31HH84D3R4B",
+          "slug": "gpug12-sozialisation-bildung-sozialisation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=sozialisation-bildung",
+          "question": "Was bedeutet Sozialisation?",
+          "concept": "Menschen erwerben und gestalten im Zusammenleben Normen, Fähigkeiten und Deutungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen erwerben und gestalten im Zusammenleben Normen, Fähigkeiten und Deutungen.",
+              "Menschen erwerben ausschließlich Fachwissen in der Schule."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD3WB9BHNXSRM41DK0",
+          "slug": "gpug12-sozialisation-bildung-bildung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=sozialisation-bildung",
+          "question": "Welche Ressource erleichtert eine Weiterbildung neben der Arbeit unmittelbar?",
+          "concept": "Verlässlich eingeplante Lernzeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verlässlich eingeplante Lernzeit.",
+              "Ein höheres Durchschnittsalter aller Mitarbeitenden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDGD3W7WNF9WYE9336",
+          "slug": "gpug12-sozialisation-bildung-weiterbildung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=sozialisation-bildung",
+          "question": "Wie untersuchst du, ob Schichten zu Abbrüchen eines Abendkurses beitragen?",
+          "concept": "Arbeitszeiten von Teilnehmenden und Ausgestiegenen vergleichen und den Zeitpunkt der Abbrüche berücksichtigen.",
+          "materiality": "material",
+          "sample_solution": "Ich frage auch Personen, die den Kurs verlassen haben, nach ihren Schichten. Häufen sich Abbrüche unmittelbar nach Schichtwechseln, prüfe ich eine alternative Kurszeit."
+        }
+      ],
+      "id": "01M9QT2EHDV8A72M4WD5MZW8KQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDV8A72M4WD5MZW8KQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-sozialisation-bildung",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=sozialisation-bildung",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb6",
+          "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Medien, Staat und Öffentlichkeit",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDK771BPAHF4KV7AAA",
+          "slug": "gpug12-medien-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=medien",
+          "question": "Wie können Medien eine Regierung kontrollieren?",
+          "concept": "Sie prüfen Entscheidungen anhand von Quellen und machen Befunde öffentlich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie prüfen Entscheidungen anhand von Quellen und machen Befunde öffentlich.",
+              "Sie übernehmen die Entscheidungskompetenz staatlicher Organe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDE3EJVFJNRK4S0D79",
+          "slug": "gpug12-medien-aufsicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=medien",
+          "question": "Welcher Maßstab hilft, rechtliche Medienaufsicht von politischer Unterdrückung zu unterscheiden?",
+          "concept": "Rechtsgrundlage, Zweck und unabhängige Überprüfbarkeit des Eingriffs.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechtsgrundlage, Zweck und unabhängige Überprüfbarkeit des Eingriffs.",
+              "Die Platzierung der Medienmarke auf einer Beliebtheitsskala."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD0S1QBTQD112SXTQ3",
+          "slug": "gpug12-medien-einordnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=medien",
+          "question": "Wie prüfst du, ob die Berichterstattung über einen Bauentscheid einseitig ist?",
+          "concept": "Die ausgewählten Stimmen, belegten Tatsachen und fehlenden Perspektiven vergleichen.",
+          "materiality": "material",
+          "sample_solution": "Ich prüfe das Sitzungsprotokoll und untersuche, ob Verwaltung, Antragsteller und betroffene Anwohner zu Wort kommen. So wird die Themen- und Stimmenauswahl sichtbar."
+        }
+      ],
+      "id": "01M9QT2EHDP1T51S34KMPB023X",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDP1T51S34KMPB023X",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-medien",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=medien",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb7.1",
+          "topic_title": "Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften (optional)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb7.1",
+          "topic_title": "Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften (optional)",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Kunstfreiheit und Kultur im Alltag",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDB17JACH2VA9Y3DHF",
+          "slug": "gpug12-kunst-kultur-freiheit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=kunst-kultur",
+          "question": "Welches Grundrecht schützt in Deutschland den künstlerischen Ausdruck?",
+          "concept": "Die Kunstfreiheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kunstfreiheit.",
+              "Die Freizügigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDHMPW3CCXW6M0R49X",
+          "slug": "gpug12-kunst-kultur-zugang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=kunst-kultur",
+          "question": "Wie kann Kulturförderung die Teilhabe unmittelbar erweitern?",
+          "concept": "Praktische Hürden wie Eintrittskosten oder fehlende Räume senken.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Praktische Hürden wie Eintrittskosten oder fehlende Räume senken.",
+              "Die inhaltliche Zustimmung aller Zuschauer voraussetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDG253075CVNYNE5HX",
+          "slug": "gpug12-kunst-kultur-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=kunst-kultur",
+          "question": "Wie vergleichst du zwei Förderprogramme aus Sicht eines kleinen Theaterkollektivs?",
+          "concept": "Antragsrechte, Eigenmittel und Transparenz prüfen und Folgen für die Gruppe beurteilen.",
+          "materiality": "material",
+          "sample_solution": "Ich vergleiche, ob sich eine unabhängige Gruppe bewerben kann und welche Eigenmittel sie braucht. Transparente Kriterien helfen ihr, Aufwand und Erfolgsaussichten einzuschätzen."
+        }
+      ],
+      "id": "01M9QT2EHD1WZVNHJM70KABGPQ",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD1WZVNHJM70KABGPQ",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-kunst-kultur",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=kunst-kultur",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb7.2",
+          "topic_title": "Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften (optional)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb7.2",
+          "topic_title": "Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften (optional)",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftsordnung und Arbeitswelt",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDRBV5XPS93ZE2EFEH",
+          "slug": "gpug12-wirtschaft-arbeitswelt-tarif",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=wirtschaft-arbeitswelt",
+          "question": "Wer handelt in Deutschland einen Tarifvertrag aus?",
+          "concept": "Gewerkschaften und Arbeitgeber oder Arbeitgeberverbände.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gewerkschaften und Arbeitgeber oder Arbeitgeberverbände.",
+              "Betriebe und einzelne Beschäftigte bei jeder Einstellung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD2SB1X4EVJGM4MC7Z",
+          "slug": "gpug12-wirtschaft-arbeitswelt-wandel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=wirtschaft-arbeitswelt",
+          "question": "Wie kann technologischer Strukturwandel berufliche Anforderungen verändern?",
+          "concept": "Er verändert Produkte und Verfahren, sodass andere Fähigkeiten gebraucht werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er verändert Produkte und Verfahren, sodass andere Fähigkeiten gebraucht werden.",
+              "Er verändert ausschließlich die Eigentumsform aller beteiligten Betriebe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDHFAP8ASDFR4DV7X8",
+          "slug": "gpug12-wirtschaft-arbeitswelt-qualifizierung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=wirtschaft-arbeitswelt",
+          "question": "Wie beurteilst du ein Umschulungsangebot in einem Zulieferbetrieb?",
+          "concept": "Zugang der Beschäftigten und Übereinstimmung der vermittelten Fähigkeiten mit den neuen Tätigkeiten prüfen.",
+          "materiality": "material",
+          "sample_solution": "Kann die Schulung während planbarer Arbeitszeit besucht werden und lehrt sie die Prüfung neuer Bauteile, kann sie einen Wechsel in die neue Fertigung erleichtern."
+        }
+      ],
+      "id": "01M9QT2EHD3ZV52PW7TR4JKRW5",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD3ZV52PW7TR4JKRW5",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-wirtschaft-arbeitswelt",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=wirtschaft-arbeitswelt",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb7.3",
+          "topic_title": "Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften (optional)"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb7.3",
+          "topic_title": "Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften (optional)",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Wie Deutschland in der EU mitentscheidet",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHD9PGTE7TTV819BND3",
+          "slug": "gpug12-eu-entscheidungen-vorschlag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=eu-entscheidungen",
+          "question": "Welches EU-Organ legt im ordentlichen Verfahren üblicherweise einen Gesetzgebungsvorschlag vor?",
+          "concept": "Die Europäische Kommission.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Europäische Kommission.",
+              "Der Europäische Gerichtshof."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD832RKQ0RNE7XCV8B",
+          "slug": "gpug12-eu-entscheidungen-einigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=eu-entscheidungen",
+          "question": "Wer beschließt im ordentlichen Gesetzgebungsverfahren einen gemeinsamen Text?",
+          "concept": "Das Europäische Parlament und der Rat der Europäischen Union.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Europäische Parlament und der Rat der Europäischen Union.",
+              "Der Europäische Rat und der Rat der Europäischen Union."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD0ZF6FRPHN67X940Y",
+          "slug": "gpug12-eu-entscheidungen-einfluss",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=eu-entscheidungen",
+          "question": "Wie kann die Bundesregierung auf einen EU-Gesetzestext im ordentlichen Verfahren einwirken?",
+          "concept": "Im Rat für eine Position werben und Mehrheiten oder Kompromisse mit anderen Regierungen suchen.",
+          "materiality": "material",
+          "sample_solution": "Die Bundesregierung kann sich im Rat für einen praxistauglichen Übergangszeitraum einsetzen. Ein gemeinsamer Text setzt auch die Zustimmung des Europäischen Parlaments voraus."
+        }
+      ],
+      "id": "01M9QT2EHDGFFWX7SACFQ5JGS9",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDGFFWX7SACFQ5JGS9",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-eu-entscheidungen",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=eu-entscheidungen",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "UN-Sicherheitsrat und Vetorecht",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDRG0VY4XZN53A4S6K",
+          "slug": "gpug12-un-sicherheitsrat-veto",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=un-sicherheitsrat",
+          "question": "Was ist ein Veto bei einer Sachentscheidung des UN-Sicherheitsrats?",
+          "concept": "Die Nein-Stimme eines ständigen Mitglieds, die die Entscheidung blockiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nein-Stimme eines ständigen Mitglieds, die die Entscheidung blockiert.",
+              "Die Enthaltung jedes beliebigen Mitglieds."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDMKHQAABPCQH5ZKZG",
+          "slug": "gpug12-un-sicherheitsrat-stimmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=un-sicherheitsrat",
+          "question": "Wie viele Ja-Stimmen braucht eine Sachentscheidung im UN-Sicherheitsrat ohne Veto mindestens?",
+          "concept": "Neun Ja-Stimmen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Neun Ja-Stimmen.",
+              "Nur acht Ja-Stimmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDVHV95EDHSWWZG1M0",
+          "slug": "gpug12-un-sicherheitsrat-wirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=un-sicherheitsrat",
+          "question": "Warum können genügend Ja-Stimmen im Sicherheitsrat bei einer Sachfrage trotzdem zu keinem Beschluss führen?",
+          "concept": "Das Nein eines ständigen Mitglieds blockiert die Sachentscheidung auch bei erreichter Mindestzahl.",
+          "materiality": "material",
+          "sample_solution": "Zehn Ja-Stimmen erfüllen die Mindestzahl. Wenn zugleich ein ständiges Mitglied mit Nein stimmt, wird der Entwurf wegen des Vetos trotzdem nicht angenommen."
+        }
+      ],
+      "id": "01M9QT2EHDHR5Y3WB4KJNYYDFV",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDHR5Y3WB4KJNYYDFV",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-un-sicherheitsrat",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=un-sicherheitsrat",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Was humanitäre NGOs leisten können",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDQRDRAANTSR3XAK2G",
+          "slug": "gpug12-ngos-humanitaere-hilfe-mandat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ngos-humanitaere-hilfe",
+          "question": "Wodurch unterscheidet sich eine humanitäre NGO von einer UN-Organisation?",
+          "concept": "Sie ist außerhalb zwischenstaatlicher Institutionen organisiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ist außerhalb zwischenstaatlicher Institutionen organisiert.",
+              "Sie handelt immer als Organ der Generalversammlung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDWKRRXPHTDXRHBG40",
+          "slug": "gpug12-ngos-humanitaere-hilfe-neutralitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ngos-humanitaere-hilfe",
+          "question": "Was bedeutet Neutralität bei humanitärer Hilfe in einem Konflikt?",
+          "concept": "Gegenüber den Konfliktparteien keine Seite ergreifen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegenüber den Konfliktparteien keine Seite ergreifen.",
+              "Allen Parteien gleich viele Hilfsgüter unabhängig vom Bedarf liefern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDQQ73TVYN4DVY9W7T",
+          "slug": "gpug12-ngos-humanitaere-hilfe-reichweite",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ngos-humanitaere-hilfe",
+          "question": "Warum sagen gleiche Lieferzahlen noch wenig über die Wirkung zweier Hilfsprogramme?",
+          "concept": "Bedarf, erreichte Personen, Zugang und Verwendung können sich trotz gleicher Lieferzahlen unterscheiden.",
+          "materiality": "material",
+          "sample_solution": "Ein Programm liefert rechtzeitig an schwer erreichbare Orte, das andere erreicht nur gut versorgte Gebiete. Unabhängige Angaben zur Nutzung helfen, die Wirkung zu vergleichen."
+        }
+      ],
+      "id": "01M9QT2EHD26JXYHP7VS3FKE9R",
+      "atom_uri": "urn:zam:atom:01M9QT2EHD26JXYHP7VS3FKE9R",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-ngos-humanitaere-hilfe",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=ngos-humanitaere-hilfe",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+          "exam_relevant": false
+        }
+      ]
+    },
+    {
+      "title": "Klimawandel und Handlungsebenen",
+      "domain": "politik-gesellschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9QT2EHDQE2G0TC7BE8SXN4M",
+          "slug": "gpug12-klima-handeln-anpassung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=klima-handeln",
+          "question": "Welches Ziel hat Klimaanpassung?",
+          "concept": "Schäden und Risiken durch Klimafolgen verringern.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schäden und Risiken durch Klimafolgen verringern.",
+              "Allein die weltweiten Treibhausgaskonzentrationen senken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHDBMPC43RAAHNNP2PR",
+          "slug": "gpug12-klima-handeln-exposition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=klima-handeln",
+          "question": "Was bedeutet Exposition bei einem lokalen Hitzerisiko?",
+          "concept": "Wie stark oder wie lange Menschen der Hitze ausgesetzt sind.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie stark oder wie lange Menschen der Hitze ausgesetzt sind.",
+              "Wie hoch ein weltweites Emissionsziel angesetzt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QT2EHD34NT3KSSSFKMZCNP",
+          "slug": "gpug12-klima-handeln-hitze",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=klima-handeln",
+          "question": "Warum können Schatten vor Ort und Emissionsminderung gleichzeitig sinnvoll sein?",
+          "concept": "Schatten senkt die unmittelbare Belastung, während Emissionsminderung langfristig die Erwärmung begrenzt.",
+          "materiality": "material",
+          "sample_solution": "Ein Sonnensegel schützt Wartende bereits am nächsten Hitzetag. Weniger fossile Energie trägt auf längerer Zeitskala dazu bei, weitere Erwärmung zu begrenzen."
+        }
+      ],
+      "id": "01M9QT2EHDC1PPBDFV40T9D240",
+      "atom_uri": "urn:zam:atom:01M9QT2EHDC1PPBDFV40T9D240",
+      "namespace": "zam-academy-gpug-bos-12",
+      "slug": "gpug12-klima-handeln",
+      "source_link": "https://academy.zam-os.org/gpug-bos-12/#lesson=klima-handeln",
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpug-bos-12",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "gpug-bos",
+          "topic_code": "lb8",
+          "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+          "exam_relevant": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5023 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:chemie-bos-12",
+  "version": "2026.12.0",
+  "title": "Chemie 12 Berufsoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Chemie 12 an der Berufsoberschule (Bayern, LehrplanPLUS) geübt hast: Arbeitsweisen, Atombau, Salze und Redoxreaktionen, Moleküle und zwischenmolekulare Wechselwirkungen, Säure-Base-Reaktionen, funktionelle Gruppen, je nach Ausbildungsrichtung Lösungsmittel, Erdöl und Ester (Technik, ABU) oder Biomoleküle (Gesundheit) sowie Reaktionsgeschwindigkeit, chemisches Gleichgewicht, Säurekonstanten und pH-Berechnung (ABU). Jede Karte verlinkt die Lektion mit Modell und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-13T14:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/chemie-bos-12/",
+      "checked": "2026-12-13",
+      "label": "ZAM Academy · Chemie 12 Berufsoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/t",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS · Chemie 12 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/abu",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS · Chemie 12 (ABU)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/gh",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS · Chemie 12 (GH)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9QWM6AVRGRC3B6DFGGHQZK5",
+      "atom_uri": "urn:zam:atom:01M9QWM6AVRGRC3B6DFGGHQZK5",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-gefahrstoffe-laborregeln",
+      "title": "Gefahrstoffe kennzeichnen und entsorgen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=gefahrstoffe-laborregeln",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6AWSAFGRD4BQG8W1XM9",
+          "slug": "c12b-ghs05-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Wovor warnt das GHS-Piktogramm GHS05?",
+          "concept": "Vor Stoffen, die Haut und Augen verätzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor Stoffen, die Haut und Augen verätzen.",
+              "Vor entzündbaren Stoffen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6AXG8PKK093Q7RNJS33",
+          "slug": "c12b-signalwort-gefahr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Was zeigt das Signalwort „Gefahr“ im Vergleich zu „Achtung“?",
+          "concept": "Eine schwerere Gefahrenkategorie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine schwerere Gefahrenkategorie.",
+              "Eine leichtere Gefahrenkategorie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6AYBT1PJ67D9KTRJ9A3",
+          "slug": "c12b-entsorgung-schwermetall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Wohin gehören Reste einer Kupfersulfat-Lösung, und warum?",
+          "concept": "In den Sammelbehälter für schwermetallhaltige Abfälle, nicht in den Ausguss.",
+          "materiality": "material",
+          "sample_solution": "Kupfer-Ionen sind umweltgefährlich (GHS09) und schädigen Wasserorganismen. Deshalb werden sie getrennt gesammelt; der Entsorgungsweg steht im Sicherheitsdatenblatt und wird von der Lehrkraft vorgegeben."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6AZ7HJDNFQRFMF6J574",
+      "atom_uri": "urn:zam:atom:01M9QWM6AZ7HJDNFQRFMF6J574",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-erkenntnisweg-fehler",
+      "title": "Erkenntnisweg und Messfehler",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erkenntnisweg-fehler",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6AVRGRC3B6DFGGHQZK5",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6B0VYF2YVCJERSH17XC",
+          "slug": "c12b-hypothese-form",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Welche Form hat eine prüfbare Hypothese?",
+          "concept": "Wenn …, dann …, weil …",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn …, dann …, weil …",
+              "Ich finde, dass …"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6B1FXKC5MH286M15MPF",
+          "slug": "c12b-fehler-mitteln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Gegen welche Fehlerart hilft das Mitteln mehrerer Messwerte?",
+          "concept": "Gegen zufällige Fehler.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen zufällige Fehler.",
+              "Gegen systematische Fehler."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6B2B9A1SPZB14FSNGSP",
+          "slug": "c12b-variable-kontrolle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Warum verändert ein sauberes Experiment nur eine Größe?",
+          "concept": "Nur so lässt sich die beobachtete Wirkung eindeutig dieser Ursache zuordnen.",
+          "materiality": "material",
+          "sample_solution": "Werden zwei Größen gleichzeitig verändert, vermischen sich ihre Wirkungen. Alle anderen Bedingungen bleiben konstant, die unabhängige Variable wird gezielt verändert und die abhängige gemessen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6B31SVG7DA7Z01TJMSJ",
+      "atom_uri": "urn:zam:atom:01M9QWM6B31SVG7DA7Z01TJMSJ",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-stoff-teilchen-modelle",
+      "title": "Stoffebene, Teilchenebene und Modelle",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoff-teilchen-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6AZ7HJDNFQRFMF6J574",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6B43S28A2QG0E280G9B",
+          "slug": "c12b-ebene-farbe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Ist „Kupfer ist rotbraun“ eine Aussage auf der Stoff- oder der Teilchenebene?",
+          "concept": "Auf der Stoffebene.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Stoffebene.",
+              "Auf der Teilchenebene."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6B5ZJ1A7NVZF05RAMDQ",
+          "slug": "c12b-salz-teilchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Aus welchen Teilchen ist Kochsalz aufgebaut?",
+          "concept": "Aus Natrium-Ionen und Chlorid-Ionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Natrium-Ionen und Chlorid-Ionen.",
+              "Aus Natriumchlorid-Molekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6B6645BAR84JFRP7HGW",
+          "slug": "c12b-modellgrenze",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Was zeigt das Kugelmodell eines Moleküls, und was zeigt es nicht?",
+          "concept": "Es zeigt Art, Zahl und Anordnung der Atome, aber nicht die Verteilung der Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Ein Modell erklärt einen Ausschnitt der Wirklichkeit. Für Bindungspolarität braucht man ein erweitertes Modell mit Elektronendichteverteilung; die Eignung eines Modells hängt von der Frage ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6B7W7BV65RR51ZF6Q37",
+      "atom_uri": "urn:zam:atom:01M9QWM6B7W7BV65RR51ZF6Q37",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-formelsprache-darstellung",
+      "title": "Formelsprache und Darstellungsformen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=formelsprache-darstellung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6B31SVG7DA7Z01TJMSJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6B86GKPC35DXQ3H2KFD",
+          "slug": "c12b-skelettformel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=formelsprache-darstellung",
+          "question": "Wofür steht in einer Skelettformel jede unbeschriftete Ecke?",
+          "concept": "Für ein C-Atom.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für ein C-Atom.",
+              "Für ein H-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6B94GH94BX607MHRHFF",
+          "slug": "c12b-keilstrich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=formelsprache-darstellung",
+          "question": "Was zeigt ein Keil in der Keilstrichformel?",
+          "concept": "Eine Bindung, die zum Betrachter zeigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Bindung, die zum Betrachter zeigt.",
+              "Eine Doppelbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BA5HREX9BCBGH207WX",
+          "slug": "c12b-ladungsarten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=formelsprache-darstellung",
+          "question": "Unterscheide Ionenladung, Partialladung und Formalladung.",
+          "concept": "Ionenladung: ganze Ladung eines Ions; Partialladung δ+/δ−: Teilladung an polarer Bindung; Formalladung: Ladungsbuchhaltung an einem Atom der Valenzstrichformel.",
+          "materiality": "material",
+          "sample_solution": "Na⁺ trägt eine Ionenladung; in H–Cl trägt Cl die Partialladung δ−; im NH₄⁺ trägt das N-Atom die Formalladung +1."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BB6A0NHGTPPHJDQPRP",
+      "atom_uri": "urn:zam:atom:01M9QWM6BB6A0NHGTPPHJDQPRP",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-reaktionen-bewerten",
+      "title": "Reaktionsbedingungen, Quellen und Bewertung",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionen-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6B7W7BV65RR51ZF6Q37",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6BC5M8MNFJF670EX2DA",
+          "slug": "c12b-reaktionsbedingungen-steuer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Stellgrößen beeinflussen chemische Reaktionen in Labor und Anlagen?",
+          "concept": "Temperatur, Konzentration, Zerteilungsgrad, Katalysator und Systemart.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Temperatur, Konzentration, Zerteilungsgrad, Katalysator und Systemart.",
+              "Ausschließlich die Ausgangsmasse und die Gefäßform."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionen-bewerten"
+        },
+        {
+          "id": "01M9QWM6BDTSHF1Q062C1192K6",
+          "slug": "c12b-bewertungsmatrix-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was macht eine gewichtete Bewertungsmatrix bei Umwelt- und Technikfragen sichtbar?",
+          "concept": "Welche Kriterien wie stark in das Urteil eingehen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welche Kriterien wie stark in das Urteil eingehen.",
+              "Dass es nur eine einzige richtige Wertentscheidung gibt."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionen-bewerten"
+        },
+        {
+          "id": "01M9QWM6BE49W0TRNYJGC6AGNQ",
+          "slug": "c12b-quellen-nachhaltigkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist die Angabe „50 % weniger Schadstoff“ ohne weitere Daten nicht prüfbar?",
+          "concept": "Es fehlt die Bezugsgröße und die Methode der Messung.",
+          "materiality": "material",
+          "sample_solution": "Ohne Vergleichsprodukt, Bezugseinheit und nachvollziehbare Messquelle lässt sich eine relative Prozentangabe fachlich nicht überprüfen.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionen-bewerten"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BFMMZP5AYXV8CYTF11",
+      "atom_uri": "urn:zam:atom:01M9QWM6BFMMZP5AYXV8CYTF11",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-atombau-isotope",
+      "title": "Atombau und Isotope",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=atombau-isotope",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6B31SVG7DA7Z01TJMSJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6BGY9E74S7GJWREJHHH",
+          "slug": "c12b-neutronenzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=atombau-isotope",
+          "question": "Wie berechnest du die Neutronenzahl aus Nukleonenzahl A und Kernladungszahl Z?",
+          "concept": "N = A − Z",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "N = A − Z",
+              "N = A + Z"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BHCJVTB61BPERQXSMP",
+          "slug": "c12b-isotop-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=atombau-isotope",
+          "question": "Worin unterscheiden sich Isotope eines Elements?",
+          "concept": "In der Zahl der Neutronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Zahl der Neutronen.",
+              "In der Zahl der Protonen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BJ1T6009JECRWY2MM5",
+          "slug": "c12b-cl37",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=atombau-isotope",
+          "question": "Wie viele Protonen, Neutronen und Elektronen hat ein neutrales Atom Chlor-37 (Z = 17)?",
+          "concept": "17 Protonen, 20 Neutronen, 17 Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Z = 17 legt Protonen und im neutralen Atom Elektronen fest; N = A − Z = 37 − 17 = 20."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BK00C0JXDHK3VA8G4Y",
+      "atom_uri": "urn:zam:atom:01M9QWM6BK00C0JXDHK3VA8G4Y",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-energiestufen-pse",
+      "title": "Energiestufenmodell und Periodensystem",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=energiestufen-pse",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BFMMZP5AYXV8CYTF11",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6BM6Y5KXJ8FP9GEDSYD",
+          "slug": "c12b-hauptgruppe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=energiestufen-pse",
+          "question": "Was gibt die Hauptgruppennummer an?",
+          "concept": "Die Zahl der Valenzelektronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der Valenzelektronen.",
+              "Die Zahl der Energiestufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BNM4JPNSSYMJ6K73VF",
+          "slug": "c12b-periode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=energiestufen-pse",
+          "question": "Was gibt die Periodennummer an?",
+          "concept": "Die Zahl der besetzten Energiestufen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der besetzten Energiestufen.",
+              "Die Zahl der Valenzelektronen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BPB2MJ6D8H0MNYR4BF",
+          "slug": "c12b-schwefel-besetzung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=energiestufen-pse",
+          "question": "Verteile die Elektronen des Schwefels (Z = 16) auf die Energiestufen und ordne ihn ins Periodensystem ein.",
+          "concept": "2 · 8 · 6: 3. Periode, VI. Hauptgruppe, 6 Valenzelektronen.",
+          "materiality": "material",
+          "sample_solution": "Die erste Stufe fasst 2, die zweite 8 Elektronen; die restlichen 6 stehen auf der dritten Stufe. Drei Stufen ergeben die 3. Periode, sechs Valenzelektronen die VI. Hauptgruppe."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BQHG8MD6C7WC75Y2K7",
+      "atom_uri": "urn:zam:atom:01M9QWM6BQHG8MD6C7WC75Y2K7",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-orbitale-kaestchen",
+      "title": "Orbitalmodell und Kästchenschreibweise",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=orbitale-kaestchen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BK00C0JXDHK3VA8G4Y",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6BR88CGAG71T22HF2GC",
+          "slug": "c12b-pauli",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=orbitale-kaestchen",
+          "question": "Wie viele Elektronen fasst ein Orbital höchstens?",
+          "concept": "Zwei, mit entgegengesetztem Spin.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei, mit entgegengesetztem Spin.",
+              "Acht, mit gleichem Spin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BSTVANA2E58F5KKC1V",
+          "slug": "c12b-hund",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=orbitale-kaestchen",
+          "question": "Wie werden gleichwertige p-Orbitale nach der Hund'schen Regel besetzt?",
+          "concept": "Erst einzeln mit parallelem Spin, dann gepaart.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst einzeln mit parallelem Spin, dann gepaart.",
+              "Erst paarweise, dann einzeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BTYMSF6ZQYD93CS46H",
+          "slug": "c12b-stickstoff-config",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=orbitale-kaestchen",
+          "question": "Gib die Elektronenkonfiguration von Stickstoff an und nenne die Zahl der ungepaarten Elektronen.",
+          "concept": "1s² 2s² 2p³ mit drei ungepaarten Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Nach dem Energieprinzip werden 1s, 2s und dann 2p besetzt. Die drei 2p-Elektronen verteilen sich nach Hund einzeln auf die drei p-Orbitale; deshalb bildet Stickstoff drei Bindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BV7VE00J032GW069F4",
+      "atom_uri": "urn:zam:atom:01M9QWM6BV7VE00J032GW069F4",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-edelgas-ionenladung",
+      "title": "Edelgaskonfiguration und Ionenladung",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=edelgas-ionenladung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BK00C0JXDHK3VA8G4Y",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6BW6VBFKZ1RETJ58J32",
+          "slug": "c12b-ion-gruppe2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=edelgas-ionenladung",
+          "question": "Welche Ladung hat das Ion eines Elements der II. Hauptgruppe?",
+          "concept": "2+",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2+",
+              "2−"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BX89ABB9NNPDWV2137",
+          "slug": "c12b-ion-gruppe6",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=edelgas-ionenladung",
+          "question": "Welche Ladung hat das Ion eines Elements der VI. Hauptgruppe?",
+          "concept": "2−",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2−",
+              "6+"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6BYJF905G1GWKT3N6XN",
+          "slug": "c12b-aluminium-ion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=edelgas-ionenladung",
+          "question": "Erkläre, warum Aluminium das Ion Al³⁺ bildet.",
+          "concept": "Aluminium gibt seine drei Valenzelektronen ab und erreicht die Edelgaskonfiguration des Neons.",
+          "materiality": "material",
+          "sample_solution": "Besetzung 2 · 8 · 3: Nach Abgabe der drei äußeren Elektronen bleibt 2 · 8. 13 Protonen und 10 Elektronen ergeben die Ladung 3+."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6BZ7HAWHZHNH6SRT8EC",
+      "atom_uri": "urn:zam:atom:01M9QWM6BZ7HAWHZHNH6SRT8EC",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-reaktionsgleichungen",
+      "title": "Reaktionsgleichungen ausgleichen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgleichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6B7W7BV65RR51ZF6Q37",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6C0H742CHECN63Z3FTS",
+          "slug": "c12b-formel-aendern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgleichungen",
+          "question": "Was änderst du beim Ausgleichen einer Reaktionsgleichung?",
+          "concept": "Nur die Koeffizienten vor den Formeln.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die Koeffizienten vor den Formeln.",
+              "Die Indizes in den Formeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6C1VGSEMX6NR9V7TT4Y",
+          "slug": "c12b-sauerstoff-o2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgleichungen",
+          "question": "Wie schreibst du elementaren Sauerstoff in einer Reaktionsgleichung?",
+          "concept": "O₂",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "O₂",
+              "O"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6C2X3YSWHQ8YCRKP1XT",
+          "slug": "c12b-aluminiumoxid",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgleichungen",
+          "question": "Gleiche aus: Aluminium + Sauerstoff → Aluminiumoxid.",
+          "concept": "4 Al + 3 O₂ → 2 Al₂O₃",
+          "materiality": "material",
+          "sample_solution": "Sauerstoff: links 2, rechts 3, kgV 6, also 3 O₂ und 2 Al₂O₃. Rechts stehen dann 4 Al, also 4 Al links."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6C3EQ9ZRPC7ZQXYRM9F",
+      "atom_uri": "urn:zam:atom:01M9QWM6C3EQ9ZRPC7ZQXYRM9F",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-kennzeichen-energie",
+      "title": "Kennzeichen chemischer Reaktionen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kennzeichen-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BZ7HAWHZHNH6SRT8EC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6C48GQ4JT7W7B63E277",
+          "slug": "c12b-kennzeichen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kennzeichen-energie",
+          "question": "Welche zwei Kennzeichen hat eine chemische Reaktion?",
+          "concept": "Stoffumwandlung und Energieumsatz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stoffumwandlung und Energieumsatz.",
+              "Farbänderung und Gasbildung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6C5C35N6D0EMEN32WSM",
+          "slug": "c12b-exotherm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kennzeichen-energie",
+          "question": "Wie heißt eine Reaktion, die Energie an die Umgebung abgibt?",
+          "concept": "Exotherm.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Exotherm.",
+              "Endotherm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6C62VG195P5CTTJVSBA",
+          "slug": "c12b-aktivierungsenergie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kennzeichen-energie",
+          "question": "Warum muss man ein Gemisch aus Eisen und Schwefel erst erhitzen, obwohl die Reaktion danach von selbst weiterglüht?",
+          "concept": "Die Reaktion braucht die Aktivierungsenergie als Anstoß; danach liefert die exotherme Reaktion selbst genug Energie.",
+          "materiality": "material",
+          "sample_solution": "Im Energiediagramm liegt zwischen Ausgangsstoffen und Produkten ein Energieberg. Ist er überwunden, gibt die Reaktion mehr Energie ab, als sie zum Weiterlaufen braucht."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6C79H9FYC5RWZWXRQHX",
+      "atom_uri": "urn:zam:atom:01M9QWM6C79H9FYC5RWZWXRQHX",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-salzbildung-redox",
+      "title": "Salzbildung als Redoxreaktion",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=salzbildung-redox",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BV7VE00J032GW069F4",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6BZ7HAWHZHNH6SRT8EC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6C8WAMHQGCPC868G5H3",
+          "slug": "c12b-oxidation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=salzbildung-redox",
+          "question": "Was ist eine Oxidation im Sinne der Elektronenübertragung?",
+          "concept": "Eine Elektronenabgabe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Elektronenabgabe.",
+              "Eine Elektronenaufnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6C9GM0TMAZTW44AADPN",
+          "slug": "c12b-oxidationsmittel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=salzbildung-redox",
+          "question": "Welche Rolle hat das Oxidationsmittel?",
+          "concept": "Es nimmt Elektronen auf (Elektronenakzeptor).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es nimmt Elektronen auf (Elektronenakzeptor).",
+              "Es gibt Elektronen ab (Elektronendonator)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CAZ18K7VF0FQBWNYNJ",
+          "slug": "c12b-mgo-teilgleichungen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=salzbildung-redox",
+          "question": "Formuliere die Teilgleichungen der Bildung von Magnesiumoxid aus den Elementen.",
+          "concept": "Oxidation: 2 Mg → 2 Mg²⁺ + 4 e⁻; Reduktion: O₂ + 4 e⁻ → 2 O²⁻.",
+          "materiality": "material",
+          "sample_solution": "Magnesium ist das Reduktionsmittel, Sauerstoff das Oxidationsmittel. Addiert ergeben die Teilgleichungen 2 Mg + O₂ → 2 MgO; vier Elektronen werden übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CBYGVRBC7C5BKFNKKR",
+      "atom_uri": "urn:zam:atom:01M9QWM6CBYGVRBC7C5BKFNKKR",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-verhaeltnisformeln",
+      "title": "Verhältnisformeln von Salzen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=verhaeltnisformeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6C79H9FYC5RWZWXRQHX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6CCR1BVFZD9A170SW2K",
+          "slug": "c12b-sulfat-ion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=verhaeltnisformeln",
+          "question": "Welche Formel und Ladung hat das Sulfat-Ion?",
+          "concept": "SO₄²⁻",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "SO₄²⁻",
+              "SO₃²⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CD8RRXJ2DJY0SFFEHN",
+          "slug": "c12b-ammonium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=verhaeltnisformeln",
+          "question": "Welche Formel hat das Ammonium-Ion?",
+          "concept": "NH₄⁺",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NH₄⁺",
+              "NH₃⁺"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CEHM2183284SNX279Y",
+          "slug": "c12b-calciumphosphat",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=verhaeltnisformeln",
+          "question": "Stelle die Verhältnisformel von Calciumphosphat auf und begründe sie.",
+          "concept": "Ca₃(PO₄)₂",
+          "materiality": "material",
+          "sample_solution": "Ca²⁺ und PO₄³⁻: Das kleinste gemeinsame Vielfache von 2 und 3 ist 6, also drei Ca²⁺ (+6) und zwei PO₄³⁻ (−6). Das Molekül-Ion steht in Klammern."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CFDF6BD8Z20ZF190DX",
+      "atom_uri": "urn:zam:atom:01M9QWM6CFDF6BD8Z20ZF190DX",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-ionengitter-eigenschaften",
+      "title": "Ionengitter und Eigenschaften der Salze",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionengitter-eigenschaften",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CBYGVRBC7C5BKFNKKR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6CGS95XZEAAG1ANW7WQ",
+          "slug": "c12b-salz-leitet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionengitter-eigenschaften",
+          "question": "Wann leitet ein Salz den elektrischen Strom?",
+          "concept": "Als Schmelze oder Lösung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Schmelze oder Lösung.",
+              "Als fester Kristall."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CHNFJY7EXRHQDKFRAY",
+          "slug": "c12b-ionenbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionengitter-eigenschaften",
+          "question": "Was hält ein Ionengitter zusammen?",
+          "concept": "Die Anziehung zwischen entgegengesetzt geladenen Ionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anziehung zwischen entgegengesetzt geladenen Ionen.",
+              "Gemeinsame Elektronenpaare."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CJF3H6X42E4GRJKCXS",
+          "slug": "c12b-sproedigkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionengitter-eigenschaften",
+          "question": "Erkläre, warum ein Salzkristall spröde ist.",
+          "concept": "Verschiebt eine Kraft eine Ionenschicht, liegen gleich geladene Ionen nebeneinander und stoßen sich ab; der Kristall bricht.",
+          "materiality": "material",
+          "sample_solution": "Im Gitter ist jedes Ion von Gegenionen umgeben. Schon eine Verschiebung um eine Ionenlage kehrt Anziehung in Abstoßung um."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CKK4V2QSJKFJKE6VCB",
+      "atom_uri": "urn:zam:atom:01M9QWM6CKK4V2QSJKFJKE6VCB",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-elektrolyse-akku",
+      "title": "Elektrolyse und Akku",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektrolyse-akku",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6C79H9FYC5RWZWXRQHX",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6CFDF6BD8Z20ZF190DX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6CMZN295P44SYG9J20G",
+          "slug": "c12b-elektrolyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektrolyse-akku",
+          "question": "Was ist eine Elektrolyse?",
+          "concept": "Eine durch elektrische Energie erzwungene Redoxreaktion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine durch elektrische Energie erzwungene Redoxreaktion.",
+              "Eine freiwillig ablaufende Neutralisation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CN0KJY0QTXPMCVGFB8",
+          "slug": "c12b-kathode-zn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektrolyse-akku",
+          "question": "Was geschieht bei der Elektrolyse von Zinkiodid-Lösung am Minuspol?",
+          "concept": "Zn²⁺ + 2 e⁻ → Zn",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zn²⁺ + 2 e⁻ → Zn",
+              "2 I⁻ → I₂ + 2 e⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CP3WKS3BJZB6Q7X1H6",
+          "slug": "c12b-akku-laden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektrolyse-akku",
+          "question": "Beschreibe Laden und Entladen eines Akkus mit den Begriffen freiwillig und erzwungen.",
+          "concept": "Laden ist eine erzwungene Redoxreaktion (Elektrolyse), Entladen die freiwillige Rückreaktion.",
+          "materiality": "material",
+          "sample_solution": "Beim Laden wird elektrische in chemische Energie umgewandelt; beim Entladen läuft die Reaktion freiwillig und liefert elektrische Energie. Redoxreaktionen sind umkehrbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CQE6GH92FJ2N5KNWB5",
+      "atom_uri": "urn:zam:atom:01M9QWM6CQE6GH92FJ2N5KNWB5",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-elektronenpaarbindung",
+      "title": "Elektronenpaarbindung",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektronenpaarbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BV7VE00J032GW069F4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6CRJBZ1ZDW71ENCPBMC",
+          "slug": "c12b-stickstoff-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektronenpaarbindung",
+          "question": "Welche Bindung verbindet die Atome im N₂-Molekül?",
+          "concept": "Eine Dreifachbindung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Dreifachbindung.",
+              "Eine Doppelbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CSR6T79C97E9P6FBDQ",
+          "slug": "c12b-bindigkeit-o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektronenpaarbindung",
+          "question": "Wie viele Bindungen geht ein Sauerstoff-Atom meist ein?",
+          "concept": "Zwei.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei.",
+              "Sechs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CTZKSBR2ZXSB05DH50",
+          "slug": "c12b-edelgasregel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=elektronenpaarbindung",
+          "question": "Erkläre, wie zwei Chlor-Atome durch eine Elektronenpaarbindung die Edelgaskonfiguration erreichen.",
+          "concept": "Jedes Atom steuert ein ungepaartes Elektron bei; das gemeinsame Paar zählt für beide, sodass jedes Atom acht Elektronen um sich hat.",
+          "materiality": "material",
+          "sample_solution": "Chlor hat sieben Valenzelektronen. Mit dem gemeinsamen Elektronenpaar und drei freien Paaren hat jedes Cl-Atom acht Elektronen wie Argon."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CVZCD4XTQ8PW5A2GRC",
+      "atom_uri": "urn:zam:atom:01M9QWM6CVZCD4XTQ8PW5A2GRC",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-valenzstrichformeln",
+      "title": "Valenzstrichformeln, Formalladung, Mesomerie",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=valenzstrichformeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CQE6GH92FJ2N5KNWB5",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6CWM2WTS4S1DS6JKMXN",
+          "slug": "c12b-vale-h3o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=valenzstrichformeln",
+          "question": "Wie viele Valenzelektronen hat das Oxonium-Ion H₃O⁺?",
+          "concept": "8",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "8",
+              "9"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CXPE8TM425RD70MDYT",
+          "slug": "c12b-formalladung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=valenzstrichformeln",
+          "question": "Wie berechnest du die Formalladung eines Atoms in einer Valenzstrichformel?",
+          "concept": "Valenzelektronen minus freie Elektronen minus Bindungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Valenzelektronen minus freie Elektronen minus Bindungen.",
+              "Valenzelektronen plus Bindungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6CYBY5QDZZW71SW2GGG",
+          "slug": "c12b-co2-formel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=valenzstrichformeln",
+          "question": "Leite die Valenzstrichformel von CO₂ her.",
+          "concept": "O=C=O mit zwei freien Elektronenpaaren an jedem O-Atom.",
+          "materiality": "material",
+          "sample_solution": "4 + 2 · 6 = 16 Valenzelektronen, also 8 Paare. Mit Einfachbindungen hätte C nur 4 Elektronen; je ein freies Paar jedes O-Atoms wird zur Bindung, sodass alle Atome acht Elektronen haben."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6CZ2GWW8ZZ7CTEMSGJB",
+      "atom_uri": "urn:zam:atom:01M9QWM6CZ2GWW8ZZ7CTEMSGJB",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-molekuele-benennen",
+      "title": "Anorganische Moleküle benennen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=molekuele-benennen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CVZCD4XTQ8PW5A2GRC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6D00W8WK7DSHBAS094A",
+          "slug": "c12b-n2o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=molekuele-benennen",
+          "question": "Wie heißt N₂O systematisch?",
+          "concept": "Distickstoffmonooxid",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Distickstoffmonooxid",
+              "Stickstoffdioxid"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6D16T2GWWHX19KDPNBJ",
+          "slug": "c12b-tetra",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=molekuele-benennen",
+          "question": "Welche Zahl bedeutet das Zahlwort tetra?",
+          "concept": "Vier.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier.",
+              "Drei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6D29HZJ7RMDKS6G5B4B",
+          "slug": "c12b-pcl5",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=molekuele-benennen",
+          "question": "Gib Formel und Bauprinzip des Namens Phosphorpentachlorid an.",
+          "concept": "PCl₅: ein Phosphor-Atom und fünf Chlor-Atome.",
+          "materiality": "material",
+          "sample_solution": "Das erste Element steht ohne Zahlwort (mono entfällt), das zweite erhält das Zahlwort penta und die Endung -id."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6D3VPYV727XR5Q9ST5H",
+      "atom_uri": "urn:zam:atom:01M9QWM6D3VPYV727XR5Q9ST5H",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-kohlenwasserstoffe-iupac",
+      "title": "Alkane, Alkene und Alkine nach IUPAC",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenwasserstoffe-iupac",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CVZCD4XTQ8PW5A2GRC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6D46H83YW888VJYEGND",
+          "slug": "c12b-alken-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Welche allgemeine Formel haben Alkene mit einer Doppelbindung?",
+          "concept": "CₙH₂ₙ",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CₙH₂ₙ",
+              "CₙH₂ₙ₊₂"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6D5YD1R13E9R5AS7AQ5",
+          "slug": "c12b-propin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Welche Summenformel hat Propin?",
+          "concept": "C₃H₄",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "C₃H₄",
+              "C₃H₆"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6D6WEE0WX8FHMS223KP",
+          "slug": "c12b-lokant",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Benenne CH₃–CH=CH–CH₂–CH₃ und begründe den Lokanten.",
+          "concept": "Pent-2-en.",
+          "materiality": "material",
+          "sample_solution": "Die Kette hat fünf C-Atome; sie wird so nummeriert, dass die Doppelbindung den kleinsten Lokanten bekommt: von links beginnt sie an C 2."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6D7QZ0H0G5AX1X8C5HZ",
+      "atom_uri": "urn:zam:atom:01M9QWM6D7QZ0H0G5AX1X8C5HZ",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-alkohole",
+      "title": "Alkohole und Hydroxygruppe",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=alkohole",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6D3VPYV727XR5Q9ST5H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6D82M9XX7GFWSBEH92G",
+          "slug": "c12b-funktionelle-gruppe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=alkohole",
+          "question": "Wie heißt die funktionelle Gruppe der Alkohole?",
+          "concept": "Hydroxygruppe –OH.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hydroxygruppe –OH.",
+              "Carboxygruppe –COOH."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6D90HXBMVAH5CTVH0EP",
+          "slug": "c12b-propan2ol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=alkohole",
+          "question": "Wie heißt CH₃–CH(OH)–CH₃?",
+          "concept": "Propan-2-ol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Propan-2-ol",
+              "Propan-1-ol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DAEG3D9VE7X5RPR5WB",
+          "slug": "c12b-kein-hydroxid",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=alkohole",
+          "question": "Warum ist eine Ethanol-Lösung nicht basisch, obwohl Ethanol eine OH-Gruppe hat?",
+          "concept": "Die Hydroxygruppe ist kovalent gebunden und spaltet keine Hydroxid-Ionen ab.",
+          "materiality": "material",
+          "sample_solution": "Basische Lösungen enthalten OH⁻-Ionen, etwa aus Natriumhydroxid. Im Alkohol ist die OH-Gruppe Teil des Moleküls; Universalindikator bleibt grün."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DB7G99DMN82B4BH4MC",
+      "atom_uri": "urn:zam:atom:01M9QWM6DB7G99DMN82B4BH4MC",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-epa-raeumlicher-bau",
+      "title": "Räumlicher Bau nach dem EPA-Modell",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=epa-raeumlicher-bau",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CVZCD4XTQ8PW5A2GRC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6DC34BY2B75HM842EKG",
+          "slug": "c12b-methan-gestalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=epa-raeumlicher-bau",
+          "question": "Welche Gestalt hat das Methan-Molekül?",
+          "concept": "Tetraedrisch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tetraedrisch.",
+              "Quadratisch-planar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DDHXE31QB52B9F1RT8",
+          "slug": "c12b-co2-gestalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=epa-raeumlicher-bau",
+          "question": "Welche Gestalt hat das CO₂-Molekül?",
+          "concept": "Linear.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Linear.",
+              "Gewinkelt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DEVXCK3R3QEDXC38QT",
+          "slug": "c12b-wasser-gewinkelt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=epa-raeumlicher-bau",
+          "question": "Erkläre mit dem EPA-Modell, warum das Wasser-Molekül gewinkelt ist.",
+          "concept": "Am O-Atom sitzen zwei Bindungen und zwei freie Elektronenpaare; die vier Paare stoßen sich ab und stehen ungefähr tetraedrisch, sichtbar sind nur die zwei Bindungen.",
+          "materiality": "material",
+          "sample_solution": "Die freien Elektronenpaare brauchen mehr Platz und drücken den H–O–H-Winkel auf etwa 104,5°."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DFJHQMB8DZEA8J6906",
+      "atom_uri": "urn:zam:atom:01M9QWM6DFJHQMB8DZEA8J6906",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-polaritaet-dipol",
+      "title": "Elektronegativität und Dipolmoleküle",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=polaritaet-dipol",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DB7G99DMN82B4BH4MC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6DGN806P1YVDDYRMJ32",
+          "slug": "c12b-delta-en-oh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=polaritaet-dipol",
+          "question": "Wie groß ist ΔEN für die O–H-Bindung (EN O 3,5, H 2,1)?",
+          "concept": "1,4",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1,4",
+              "5,6"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DHTV035TNY7S2EH9DM",
+          "slug": "c12b-co2-dipol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=polaritaet-dipol",
+          "question": "Ist CO₂ ein Dipolmolekül?",
+          "concept": "Nein, die linearen polaren Bindungen heben sich auf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, die linearen polaren Bindungen heben sich auf.",
+              "Ja, weil die C=O-Bindungen polar sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DJG6TTKWBQPFK21AT8",
+          "slug": "c12b-wasserstrahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=polaritaet-dipol",
+          "question": "Erkläre die Ablenkung eines Wasserstrahls durch einen geladenen Stab.",
+          "concept": "Wasser-Moleküle sind Dipole; sie richten sich im elektrischen Feld aus und werden zum Stab gezogen.",
+          "materiality": "material",
+          "sample_solution": "Die O–H-Bindungen sind polar und das Molekül ist gewinkelt, daher fallen die Ladungsschwerpunkte nicht zusammen. Heptan hat praktisch unpolare Bindungen und wird nicht abgelenkt."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DKXGR0KTKETGF8J98H",
+      "atom_uri": "urn:zam:atom:01M9QWM6DKXGR0KTKETGF8J98H",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-zwischenmolekulare-wechselwirkungen",
+      "title": "Zwischenmolekulare Wechselwirkungen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=zwischenmolekulare-wechselwirkungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DFJHQMB8DZEA8J6906",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6DMWKFVB9E97SC4HHBW",
+          "slug": "c12b-london",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Zwischen welchen Molekülen wirken London-Wechselwirkungen?",
+          "concept": "Zwischen allen Molekülen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwischen allen Molekülen.",
+              "Nur zwischen Dipolmolekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DNKCTGV1M78AAKMEV5",
+          "slug": "c12b-h-bruecke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Welche Voraussetzung braucht eine Wasserstoffbrücke?",
+          "concept": "Ein H-Atom an N, O oder F und ein freies Elektronenpaar am Nachbarmolekül.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein H-Atom an N, O oder F und ein freies Elektronenpaar am Nachbarmolekül.",
+              "Ein H-Atom an einem C-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DPTFWDYM3A9ZHJEK7M",
+          "slug": "c12b-ethanol-propan",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Warum siedet Ethanol (78 °C) viel höher als das ähnlich schwere Propan (−42 °C)?",
+          "concept": "Ethanol-Moleküle bilden Wasserstoffbrücken; Propan-Moleküle wechselwirken nur über schwache London-Kräfte.",
+          "materiality": "material",
+          "sample_solution": "Die OH-Gruppe macht den Unterschied: Wasserstoffbrücken sind deutlich stärker als London-Wechselwirkungen, zum Trennen der Moleküle braucht es mehr Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DQDCW8T4DT29JEYR6R",
+      "atom_uri": "urn:zam:atom:01M9QWM6DQDCW8T4DT29JEYR6R",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-loeslichkeit",
+      "title": "Löslichkeit nach der Polarität",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loeslichkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DKXGR0KTKETGF8J98H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6DRWR3M1R29NA3J0DG8",
+          "slug": "c12b-aehnliches",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loeslichkeit",
+          "question": "Nach welcher Faustregel löst sich ein Stoff in einem anderen?",
+          "concept": "Gleiches löst sich in Gleichem.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleiches löst sich in Gleichem.",
+              "Gegensätze ziehen sich an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DSX013NS1MAZ1KCC9G",
+          "slug": "c12b-butanol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loeslichkeit",
+          "question": "Welcher Alkohol mischt sich als erster nicht mehr in jedem Verhältnis mit Wasser?",
+          "concept": "Butan-1-ol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Butan-1-ol.",
+              "Ethanol."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DTYW16GBBN9WM9W4T9",
+          "slug": "c12b-kettenlaenge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loeslichkeit",
+          "question": "Erkläre, warum die Wasserlöslichkeit der Alkohole mit der Kettenlänge sinkt.",
+          "concept": "Der lipophile Alkylrest wächst, die eine hydrophile OH-Gruppe bleibt; ab einer gewissen Länge überwiegt der lipophile Teil.",
+          "materiality": "material",
+          "sample_solution": "Die OH-Gruppe bildet Wasserstoffbrücken zum Wasser, die Kette nur London-Wechselwirkungen. Langkettige Alkohole lösen sich deshalb gut in Heptan, kaum in Wasser."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DVB4FTT19PVYBWP8W4",
+      "atom_uri": "urn:zam:atom:01M9QWM6DVB4FTT19PVYBWP8W4",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-destillation",
+      "title": "Destillation eines Ethanol-Wasser-Gemischs",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=destillation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DKXGR0KTKETGF8J98H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6DWBFBKFMTMCQHDNFSH",
+          "slug": "c12b-siedetemperaturen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=destillation",
+          "question": "Bei welcher Temperatur siedet reines Ethanol?",
+          "concept": "78 °C",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "78 °C",
+              "100 °C"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DXQADED3FPE2BM6H4Q",
+          "slug": "c12b-destillat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=destillation",
+          "question": "Wie ist das Destillat einer Maische zusammengesetzt?",
+          "concept": "Ethanolreicher als die Maische.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ethanolreicher als die Maische.",
+              "Genauso wie die Maische."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6DY7TY7EY136HTNAKP5",
+          "slug": "c12b-grund",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=destillation",
+          "question": "Warum verdampft Ethanol leichter als Wasser?",
+          "concept": "Ethanol-Moleküle bilden weniger Wasserstoffbrücken als Wasser-Moleküle und halten schwächer zusammen.",
+          "materiality": "material",
+          "sample_solution": "Ein Wasser-Molekül hat zwei H-Atome und zwei freie Elektronenpaare für Wasserstoffbrücken, ein Ethanol-Molekül nur eine OH-Gruppe. Deshalb siedet Ethanol schon bei 78 °C."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6DZGWY5PW2023SDR39W",
+      "atom_uri": "urn:zam:atom:01M9QWM6DZGWY5PW2023SDR39W",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-schmier-loesemittel",
+      "title": "Schmiermittel und Lösungsmittel auswählen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=schmier-loesemittel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DQDCW8T4DT29JEYR6R",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6E0DXV47E0YW5G0AXAM",
+          "slug": "c12b-grafit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=schmier-loesemittel",
+          "question": "Warum eignet sich Grafit als Schmiermittel?",
+          "concept": "Seine Kohlenstoffschichten gleiten aufeinander.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seine Kohlenstoffschichten gleiten aufeinander.",
+              "Es schmilzt bei Reibung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6E13T5FHFJWNM60YTH8",
+          "slug": "c12b-lsm-salz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=schmier-loesemittel",
+          "question": "Welches Lösungsmittel eignet sich für ein Düngersalz?",
+          "concept": "Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasser.",
+              "Waschbenzin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6E2Y7J5FHZJ8PBXPWTX",
+          "slug": "c12b-paraffinoel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=schmier-loesemittel",
+          "question": "Begründe, warum langkettige Alkane als Schmiermittel für eine Fahrradkette taugen.",
+          "concept": "Lange unpolare Ketten haben starke London-Wechselwirkungen: Das Öl ist zähflüssig, schwer flüchtig und wird von Wasser nicht abgewaschen.",
+          "materiality": "material",
+          "sample_solution": "Kurzkettige Alkane wären dünnflüssig und verdunsteten, Wasser würde verdunsten und Rost fördern."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6E3CBG9VD8VXRMPYZPE",
+      "atom_uri": "urn:zam:atom:01M9QWM6E3CBG9VD8VXRMPYZPE",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-saure-basische-loesungen",
+      "title": "Saure und basische Lösungen",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saure-basische-loesungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CFDF6BD8Z20ZF190DX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6E4YZ6K4E99D72SQ2JG",
+          "slug": "c12b-metall-saure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saure-basische-loesungen",
+          "question": "Welches Gas entsteht, wenn ein unedles Metall mit einer sauren Lösung reagiert?",
+          "concept": "Wasserstoff.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasserstoff.",
+              "Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6E5J1EMC2E551J52PC3",
+          "slug": "c12b-teilchen-saure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saure-basische-loesungen",
+          "question": "Welche Ionen enthalten alle sauren Lösungen?",
+          "concept": "Oxonium-Ionen H₃O⁺.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Oxonium-Ionen H₃O⁺.",
+              "Hydroxid-Ionen OH⁻."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6E62469EWQW3DC0ATMF",
+          "slug": "c12b-eigenschaften",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saure-basische-loesungen",
+          "question": "Nenne drei Eigenschaften, die saure und basische Lösungen gemeinsam haben.",
+          "concept": "Sie leiten den elektrischen Strom, wirken ätzend und verändern die Farbe von Indikatoren.",
+          "materiality": "material",
+          "sample_solution": "Beide enthalten bewegliche Ionen. Saure Lösungen reagieren zusätzlich mit unedlen Metallen und Kalk, basische fühlen sich seifig an und lösen Fett."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6E7BS5KFWG8M174YP3G",
+      "atom_uri": "urn:zam:atom:01M9QWM6E7BS5KFWG8M174YP3G",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-indikatoren-ph",
+      "title": "Indikatoren und pH-Skala",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=indikatoren-ph",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6E3CBG9VD8VXRMPYZPE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6E8R14TKTZ4MSA911PY",
+          "slug": "c12b-ph-neutral",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=indikatoren-ph",
+          "question": "Welchen pH-Wert hat eine neutrale Lösung bei Raumtemperatur?",
+          "concept": "7",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "7",
+              "0"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6E920TT23GRXY9MV815",
+          "slug": "c12b-rotkohl-basisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=indikatoren-ph",
+          "question": "Welche Farbe zeigt Rotkohlsaft in einer stark basischen Lösung?",
+          "concept": "Gelb.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelb.",
+              "Rot."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6EA0GBWWY6PHH3VS613",
+          "slug": "c12b-ph-einordnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=indikatoren-ph",
+          "question": "Ordne pH 2, pH 6 und pH 13 ein.",
+          "concept": "pH 2: stark sauer; pH 6: schwach sauer; pH 13: stark basisch.",
+          "materiality": "material",
+          "sample_solution": "Unter 7 sauer, über 7 basisch; je weiter vom Wert 7 entfernt, desto stärker sauer bzw. basisch."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EBKAJ9YE3ARCHRWDK3",
+      "atom_uri": "urn:zam:atom:01M9QWM6EBKAJ9YE3ARCHRWDK3",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-broensted-saeuren-basen",
+      "title": "Säuren und Basen nach Brönsted",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=broensted-saeuren-basen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6CVZCD4XTQ8PW5A2GRC",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6DFJHQMB8DZEA8J6906",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6ECNCTAD6XEF369JXPE",
+          "slug": "c12b-saeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=broensted-saeuren-basen",
+          "question": "Was ist eine Säure nach Brönsted?",
+          "concept": "Ein Protonendonator.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Protonendonator.",
+              "Ein Elektronendonator."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6ED7RGGT77Y9BT507P0",
+          "slug": "c12b-base-voraussetzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=broensted-saeuren-basen",
+          "question": "Welche Voraussetzung braucht ein Teilchen, um als Base zu wirken?",
+          "concept": "Ein freies Elektronenpaar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein freies Elektronenpaar.",
+              "Ein acides H-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6EE8Y0KDRXG3TF6VEGE",
+          "slug": "c12b-methan-weder",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=broensted-saeuren-basen",
+          "question": "Begründe, warum Methan weder Säure noch Base ist.",
+          "concept": "Seine C–H-Bindungen sind kaum polar und es hat kein freies Elektronenpaar.",
+          "materiality": "material",
+          "sample_solution": "Eine Säure braucht ein polar gebundenes, acides H-Atom, eine Base ein freies Elektronenpaar. Beides fehlt beim CH₄."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EF3B86HKYVAM1VBSM4",
+      "atom_uri": "urn:zam:atom:01M9QWM6EF3B86HKYVAM1VBSM4",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-saeure-saure-loesung",
+      "title": "Säure und saure Lösung",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-saure-loesung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EBKAJ9YE3ARCHRWDK3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6EGGCHR9Y15GSDZ14YW",
+          "slug": "c12b-hcl-wasser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-saure-loesung",
+          "question": "Was entsteht, wenn Chlorwasserstoff mit Wasser reagiert?",
+          "concept": "H₃O⁺ und Cl⁻",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "H₃O⁺ und Cl⁻",
+              "H₂ und Cl₂"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6EH25VPYD6Q5BCABMQ7",
+          "slug": "c12b-ampholyt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-saure-loesung",
+          "question": "Warum ist Wasser ein Ampholyt?",
+          "concept": "Es kann Protonen aufnehmen und abgeben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kann Protonen aufnehmen und abgeben.",
+              "Es kann nur Protonen aufnehmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6EJMQYBGWYFPNM8JQNZ",
+          "slug": "c12b-saeure-loesung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-saure-loesung",
+          "question": "Unterscheide die Begriffe Säure und saure Lösung.",
+          "concept": "Eine Säure ist ein Teilchen, das Protonen abgibt; eine saure Lösung entsteht erst durch Reaktion mit Wasser und enthält Oxonium-Ionen.",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Das Gas Chlorwasserstoff ist die Säure; Salzsäure ist die saure Lösung mit H₃O⁺ und Cl⁻."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EKDKYVTX2FZBAF8CJD",
+      "atom_uri": "urn:zam:atom:01M9QWM6EKDKYVTX2FZBAF8CJD",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-korrespondierende-paare",
+      "title": "Korrespondierende Säure-Base-Paare",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=korrespondierende-paare",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EF3B86HKYVAM1VBSM4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6EMF9XV8Y1PPZST3FJW",
+          "slug": "c12b-paar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=korrespondierende-paare",
+          "question": "Welches ist ein korrespondierendes Säure-Base-Paar?",
+          "concept": "NH₄⁺/NH₃",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NH₄⁺/NH₃",
+              "NH₄⁺/OH⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6ENR5QGR5RH6DA9G603",
+          "slug": "c12b-thermolyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=korrespondierende-paare",
+          "question": "Was zeigt die Thermolyse von Ammoniumchlorid?",
+          "concept": "Der Protonenübergang ist umkehrbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Protonenübergang ist umkehrbar.",
+              "Ammoniumchlorid verdampft unverändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6EP8F1RYJAS87RD00DD",
+          "slug": "c12b-zwei-paare",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=korrespondierende-paare",
+          "question": "Kennzeichne die korrespondierenden Paare in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.",
+          "concept": "NH₄⁺/NH₃ und H₂O/OH⁻.",
+          "materiality": "material",
+          "sample_solution": "Die Partner eines Paares unterscheiden sich um genau ein Proton; Wasser gibt in der Hinreaktion ein Proton ab, Ammonium in der Rückreaktion."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EQR38CE1933Z911JFN",
+      "atom_uri": "urn:zam:atom:01M9QWM6EQR38CE1933Z911JFN",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-neutralisation",
+      "title": "Neutralisation",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=neutralisation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EF3B86HKYVAM1VBSM4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6ERFTAQ2KX3DR0ZWN33",
+          "slug": "c12b-gleichung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=neutralisation",
+          "question": "Welche Teilchen reagieren bei der Neutralisation?",
+          "concept": "H₃O⁺ + OH⁻ → 2 H₂O",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "H₃O⁺ + OH⁻ → 2 H₂O",
+              "Na⁺ + Cl⁻ → NaCl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6ES52S4Z1XDSEQM1DEM",
+          "slug": "c12b-schwefelsaeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=neutralisation",
+          "question": "Wie viel mol NaOH neutralisieren 1 mol H₂SO₄?",
+          "concept": "2 mol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2 mol",
+              "1 mol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QWM6ETQNVE4N8FE0A25JXS",
+          "slug": "c12b-entsorgung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=neutralisation",
+          "question": "Wie entsorgst du einen sauren Laborrest umweltgerecht?",
+          "concept": "Unter Indikatorkontrolle mit Lauge neutralisieren und nach Anweisung entsorgen.",
+          "materiality": "material",
+          "sample_solution": "Bei der Neutralisation reagieren Oxonium- und Hydroxid-Ionen zu Wasser; es bleibt eine Salzlösung. Schwermetallhaltige Reste kommen trotzdem in den Sammelbehälter."
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EV2FKWCWTMJ3KFRZX7",
+      "atom_uri": "urn:zam:atom:01M9QWM6EV2FKWCWTMJ3KFRZX7",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-funktionelle-gruppen",
+      "title": "Funktionelle Gruppen und Stoffklassen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=funktionelle-gruppen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6D7QZ0H0G5AX1X8C5HZ",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6DKXGR0KTKETGF8J98H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6EW1TSNN43XSV6AKN33",
+          "slug": "c12b-fg-carboxy",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche funktionelle Gruppe kennzeichnet jede Carbonsäure?",
+          "concept": "Die Carboxygruppe (–COOH).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Carboxygruppe (–COOH).",
+              "Die Estergruppe (–COO–)."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=funktionelle-gruppen"
+        },
+        {
+          "id": "01M9QWM6EXZAEQNDARTT29JCC0",
+          "slug": "c12b-fg-aldehyd-keton",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheidet sich ein Aldehyd von einem Keton?",
+          "concept": "Beim Aldehyd steht die Carbonylgruppe endständig, beim Keton innenständig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Aldehyd steht die Carbonylgruppe endständig, beim Keton innenständig.",
+              "Ketone enthalten keinen Sauerstoff."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=funktionelle-gruppen"
+        },
+        {
+          "id": "01M9QWM6EYMA8BF9JMBF4ENWTF",
+          "slug": "c12b-fg-siedepunkt-ester",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum siedet Ethansäureethylester deutlich niedriger als Ethansäure?",
+          "concept": "Ester-Moleküle bilden untereinander keine Wasserstoffbrücken.",
+          "materiality": "material",
+          "sample_solution": "Ethansäure besitzt eine polare O–H-Gruppe und bildet starke Wasserstoffbrücken-Dimere. Estern fehlt ein an Sauerstoff gebundenes H-Atom, sodass zwischen ihnen nur schwächere Dipol-Dipol- und London-Kräfte wirken.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=funktionelle-gruppen"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6EZZFXTBS2Z2086HRR5",
+      "atom_uri": "urn:zam:atom:01M9QWM6EZZFXTBS2Z2086HRR5",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-organik-nomenklatur",
+      "title": "IUPAC-Nomenklatur organischer Stoffklassen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=organik-nomenklatur",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EV2FKWCWTMJ3KFRZX7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6F0BVFHK8DCNNBW0Q9D",
+          "slug": "c12b-iupac-endungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche IUPAC-Endungen gehören zu Aldehyd, Keton und Carbonsäure?",
+          "concept": "−al, −on und −säure.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "−al, −on und −säure.",
+              "−en, −in und −ol."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=organik-nomenklatur"
+        },
+        {
+          "id": "01M9QWM6F1HFZG98XPNXV47KNA",
+          "slug": "c12b-iupac-propanon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lautet der systematische IUPAC-Name von Aceton (CH₃–CO–CH₃)?",
+          "concept": "Propanon.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Propanon.",
+              "Propanal."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=organik-nomenklatur"
+        },
+        {
+          "id": "01M9QWM6F2FQDCGE1Y1PCT2CQB",
+          "slug": "c12b-iupac-ester-regel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bildest du den IUPAC-Namen für CH₃–CH₂–COO–CH₃?",
+          "concept": "Propansäuremethylester.",
+          "materiality": "material",
+          "sample_solution": "Der Säureteil CH₃–CH₂–COO– hat drei C-Atome (Propansäure), der über Sauerstoff gebundene Alkoholrest –CH₃ ein C-Atom (methyl); zusammen ergibt das Propansäuremethylester.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=organik-nomenklatur"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6F3HA5YSF4G695ZWXNC",
+      "atom_uri": "urn:zam:atom:01M9QWM6F3HA5YSF4G695ZWXNC",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-loesungsmittel-organik",
+      "title": "Organische Lösungsmittel: hydrophil, hydrophob, amphiphil",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loesungsmittel-organik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6DQDCW8T4DT29JEYR6R",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6EV2FKWCWTMJ3KFRZX7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6F40DQYPY2TT00BYD32",
+          "slug": "c12b-lm-amphiphil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum bezeichnet man Ethanol als amphiphiles Lösungsmittel?",
+          "concept": "Es hat eine polare, hydrophile OH-Gruppe und einen unpolaren, hydrophoben Ethylrest.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hat eine polare, hydrophile OH-Gruppe und einen unpolaren, hydrophoben Ethylrest.",
+              "Es besteht ausschließlich aus Ionen."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loesungsmittel-organik"
+        },
+        {
+          "id": "01M9QWM6F5NAJ1HHQMXJ8N6QZV",
+          "slug": "c12b-lm-benzin-fett",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum löst Benzin Fette und Öle gut, Wasser aber kaum?",
+          "concept": "Benzin und Fette sind unpolar und wechselwirken über London-Kräfte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Benzin und Fette sind unpolar und wechselwirken über London-Kräfte.",
+              "Benzin bildet starke Wasserstoffbrücken zu Fetten."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loesungsmittel-organik"
+        },
+        {
+          "id": "01M9QWM6F6PH0NKHKHZSPSNEM6",
+          "slug": "c12b-lm-kettenlaenge-alkohol",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, warum die Wasserlöslichkeit von Ethanol zu Octan-1-ol stark abnimmt.",
+          "concept": "Der unpolare, hydrophobe Kohlenwasserstoffrest überwiegt zunehmend die einzelne OH-Gruppe.",
+          "materiality": "material",
+          "sample_solution": "Die polare Hydroxygruppe bleibt gleich, während die unpolare Alkylkette wächst. Ab Butan-1-ol reichen die Wasserstoffbrücken der einen OH-Gruppe nicht mehr aus, um die langen hydrophoben Ketten in Wasser zu lösen.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=loesungsmittel-organik"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6F7D227PNJWA9SSFWCY",
+      "atom_uri": "urn:zam:atom:01M9QWM6F7D227PNJWA9SSFWCY",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-erdoel-produkte",
+      "title": "Erdölverarbeitung, Einsatzbereiche und Umweltfolgen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erdoel-produkte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6D3VPYV727XR5Q9ST5H",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6DVB4FTT19PVYBWP8W4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6F8ZDCA03GY2SKKFMQK",
+          "slug": "c12b-erdoel-destillation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Nach welcher Eigenschaft trennt die fraktionierte Destillation Rohöl?",
+          "concept": "Nach den mit der Kettenlänge steigenden Siedetemperaturen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach den mit der Kettenlänge steigenden Siedetemperaturen.",
+              "Nach der elektrischen Leitfähigkeit der Fraktionen."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erdoel-produkte"
+        },
+        {
+          "id": "01M9QWM6F9E2805BF8CYYSB4FE",
+          "slug": "c12b-erdoel-cracken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geschieht beim Cracken langkettiger Alkane in der Raffinerie?",
+          "concept": "Lange Alkanketten werden in kürzere Alkane und Alkene gespalten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lange Alkanketten werden in kürzere Alkane und Alkene gespalten.",
+              "Kleine Gase werden zu Bitumen verknüpft."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erdoel-produkte"
+        },
+        {
+          "id": "01M9QWM6FAZ20CWAYHQK1SSRC4",
+          "slug": "c12b-erdoel-co2-masse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum entstehen beim Verbrennen von 1 L Benzin (ca. 0,74 kg) über 2,2 kg CO₂?",
+          "concept": "Jedes Kohlenstoff-Atom bindet zwei schwere Sauerstoff-Atome aus der Luft.",
+          "materiality": "material",
+          "sample_solution": "Bei der Verbrennung reagieren die Kohlenstoff-Atome des Benzins mit Luftsauerstoff zu CO₂ (M = 44 g/mol gegenüber 12 g/mol für C). Die Masse des aufgenommenen Sauerstoffs macht den größten Teil der CO₂-Masse aus.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=erdoel-produkte"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FB6X09MDXBSBXJJ0WN",
+      "atom_uri": "urn:zam:atom:01M9QWM6FB6X09MDXBSBXJJ0WN",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-esterkondensation",
+      "title": "Säurekatalysierte Esterkondensation",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterkondensation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EZZFXTBS2Z2086HRR5",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6EBKAJ9YE3ARCHRWDK3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6FC9PTADNE4GV5S8J5S",
+          "slug": "c12b-ester-gleichung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Stoffklassen reagieren bei der Esterkondensation miteinander?",
+          "concept": "Eine Carbonsäure und ein Alkohol (unter Abspaltung von Wasser).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Carbonsäure und ein Alkohol (unter Abspaltung von Wasser).",
+              "Ein Alkan und ein Alkohol (unter Abspaltung von Wasserstoff)."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterkondensation"
+        },
+        {
+          "id": "01M9QWM6FDBP2S0Q4NHTN8CZ21",
+          "slug": "c12b-ester-katalysator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe hat konzentrierte Schwefelsäure bei der Esterkondensation?",
+          "concept": "Sie liefert H⁺-Ionen als Katalysator und beschleunigt die Reaktion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie liefert H⁺-Ionen als Katalysator und beschleunigt die Reaktion.",
+              "Sie wird als Hauptbestandteil in den Ester eingebaut."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterkondensation"
+        },
+        {
+          "id": "01M9QWM6FET25MA2DW97N2X0NK",
+          "slug": "c12b-ester-eigenschaften",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Begründe mit der Teilchenstruktur, warum Ethansäureethylester fruchtig riecht und auf Wasser schwimmt.",
+          "concept": "Keine eigenen Wasserstoffbrücken (flüchtig) und überwiegend unpolare Reste (kaum wasserlöslich).",
+          "materiality": "material",
+          "sample_solution": "Ester-Moleküle besitzen keine O–H-Gruppe, verdunsten deshalb leicht und riechen intensiv. Weil die unpolaren Alkylreste überwiegen, mischen sie sich kaum mit Wasser und bilden wegen geringerer Dichte eine obere Schicht.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterkondensation"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FFYPHC02ABDA1EXRRT",
+      "atom_uri": "urn:zam:atom:01M9QWM6FFYPHC02ABDA1EXRRT",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-esterhydrolyse-verseifung",
+      "title": "Esterhydrolyse und Verseifung",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterhydrolyse-verseifung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6FB6X09MDXBSBXJJ0WN",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6FG6R64EQV0J25KF53H",
+          "slug": "c12b-verseifung-produkte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Produkte entstehen bei der baseninduzierten Esterhydrolyse mit Natronlauge?",
+          "concept": "Ein Carboxylat-Salz (Seife bei Fetten) und ein Alkohol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Carboxylat-Salz (Seife bei Fetten) und ein Alkohol.",
+              "Ein Alkan und Kohlensäure."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterhydrolyse-verseifung"
+        },
+        {
+          "id": "01M9QWM6FHX1ZGA5YYJQA1RK9V",
+          "slug": "c12b-saeurehydrolyse-reversibel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheidet sich die säurekatalysierte Esterhydrolyse von der Verseifung?",
+          "concept": "Die Säurehydrolyse ist reversibel, die Verseifung läuft praktisch vollständig ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Säurehydrolyse ist reversibel, die Verseifung läuft praktisch vollständig ab.",
+              "Bei der Verseifung entsteht kein Alkohol."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterhydrolyse-verseifung"
+        },
+        {
+          "id": "01M9QWM6FJV4M8XR60VGYSGJGY",
+          "slug": "c12b-verseifung-irreversibel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, warum die baseninduzierte Esterhydrolyse (Verseifung) nicht rückläufig ist.",
+          "concept": "Hydroxid-Ionen deprotonieren die Carbonsäure sofort zum Carboxylat-Ion.",
+          "materiality": "material",
+          "sample_solution": "Das negativ geladene Carboxylat-Anion reagiert nicht wieder mit dem Alkohol zurück zum Ester. So wird die Säure dem Gleichgewicht entzogen und der Ester vollständig gespalten.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=esterhydrolyse-verseifung"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FK3FQTQNGW3TEDMHMY",
+      "atom_uri": "urn:zam:atom:01M9QWM6FK3FQTQNGW3TEDMHMY",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-kondensation-fette",
+      "title": "Kondensation und Fettmoleküle",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kondensation-fette",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6EV2FKWCWTMJ3KFRZX7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6FMPRNWG36PN8MRG1MA",
+          "slug": "c12b-fett-bausteine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus welchen Bausteinen ist ein Fettmolekül (Triglycerid) aufgebaut?",
+          "concept": "Aus einem Glycerin-Baustein und drei Fettsäuren über Esterbindungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einem Glycerin-Baustein und drei Fettsäuren über Esterbindungen.",
+              "Aus Aminosäuren über Peptidbindungen."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kondensation-fette"
+        },
+        {
+          "id": "01M9QWM6FNSB519JJ06B03KNAB",
+          "slug": "c12b-fett-schmelzpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wirken sich cis-Doppelbindungen in Fettsäuren auf die Schmelztemperatur aus?",
+          "concept": "Knicke schwächen die London-Kräfte und senken die Schmelztemperatur.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Knicke schwächen die London-Kräfte und senken die Schmelztemperatur.",
+              "Sie erhöhen die Schmelztemperatur stark."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kondensation-fette"
+        },
+        {
+          "id": "01M9QWM6FPC0SBVF7C4YMHTMG5",
+          "slug": "c12b-fett-kondensation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Woran erkennst du ein Fettmolekül in der Strukturformel, und wie viele H₂O entstehen bei seiner Bildung?",
+          "concept": "An drei Estergruppen (–COO–) am Glycerin-Gerüst; es werden drei H₂O abgespalten.",
+          "materiality": "material",
+          "sample_solution": "Glycerin besitzt drei Hydroxygruppen, die in einer dreifachen Kondensation mit drei Fettsäuren drei Esterbindungen unter Abspaltung von insgesamt drei Wasser-Molekülen bilden.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kondensation-fette"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FQ2VW3D0JVSVXG2SG7",
+      "atom_uri": "urn:zam:atom:01M9QWM6FQ2VW3D0JVSVXG2SG7",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-proteine-peptidbindung",
+      "title": "Proteine und Peptidbindung",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=proteine-peptidbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6FK3FQTQNGW3TEDMHMY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6FRVGYTYGRG4722PRMD",
+          "slug": "c12b-peptid-merkmal",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Strukturmerkmal kennzeichnet alle Peptide und Proteine?",
+          "concept": "Die Peptidbindung (–CO–NH–) zwischen Aminosäuren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Peptidbindung (–CO–NH–) zwischen Aminosäuren.",
+              "Die glykosidische Bindung zwischen Zuckerringen."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=proteine-peptidbindung"
+        },
+        {
+          "id": "01M9QWM6FS3KQCQYQZBY7VN1QG",
+          "slug": "c12b-peptid-wasser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viele Wasser-Moleküle entstehen bei der Kondensation von fünf Aminosäuren zu einer Kette?",
+          "concept": "Vier Wasser-Moleküle (bei vier Peptidbindungen).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier Wasser-Moleküle (bei vier Peptidbindungen).",
+              "Fünf Wasser-Moleküle."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=proteine-peptidbindung"
+        },
+        {
+          "id": "01M9QWM6FT2P5EJKPMY8EQ8A1G",
+          "slug": "c12b-protein-denaturierung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was geschieht bei der Denaturierung eines Proteins durch Hitze oder Säure?",
+          "concept": "Die räumliche Faltung bricht zusammen; die Peptidbindungen bleiben erhalten.",
+          "materiality": "material",
+          "sample_solution": "Hitze, starke Säuren oder Schwermetall-Ionen lösen die schwächeren Wechselwirkungen der Raumstruktur, sodass das Protein seine biologische Funktion verliert, während die kovalente Aminosäurekette intakt bleibt.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=proteine-peptidbindung"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FVWYMSV7BB3NDXZNBS",
+      "atom_uri": "urn:zam:atom:01M9QWM6FVWYMSV7BB3NDXZNBS",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-kohlenhydrate-zucker",
+      "title": "Mono-, Di- und Polysaccharide",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenhydrate-zucker",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6FK3FQTQNGW3TEDMHMY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6FW9MDFK0TGH1KCD2DA",
+          "slug": "c12b-zucker-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bindung verknüpft die Zuckerringe in Disacchariden wie Maltose und in Stärke?",
+          "concept": "Die glykosidische Bindung (–O–-Brücke).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die glykosidische Bindung (–O–-Brücke).",
+              "Die Peptidbindung."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenhydrate-zucker"
+        },
+        {
+          "id": "01M9QWM6FX8Q24XQ82GKD77GQB",
+          "slug": "c12b-zucker-maltose-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lautet die Summenformel des Disaccharids Maltose aus zwei Glucose-Molekülen?",
+          "concept": "C₁₂H₂₂O₁₁ (zwei Glucose minus ein H₂O).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "C₁₂H₂₂O₁₁ (zwei Glucose minus ein H₂O).",
+              "C₁₂H₂₄O₁₂."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenhydrate-zucker"
+        },
+        {
+          "id": "01M9QWM6FYS6YH7KCPQ3TCM1V6",
+          "slug": "c12b-zucker-loeslichkeit-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche Glucose und Stärke hinsichtlich Aufbau und Wasserlöslichkeit.",
+          "concept": "Glucose ist ein kleines Monosaccharid mit fünf OH-Gruppen (sehr gut löslich); Stärke ist ein riesiges Polysaccharid (kaum löslich).",
+          "materiality": "material",
+          "sample_solution": "Beide bestehen aus Glucose-Ringen, doch bei Stärke sind hunderte bis tausende Bausteine über glykosidische Bindungen zu Makromolekülen verknüpft, die sich in kaltem Wasser nicht molekulardispers lösen.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=kohlenhydrate-zucker"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6FZ4KWFX1GRZM0F1208",
+      "atom_uri": "urn:zam:atom:01M9QWM6FZ4KWFX1GRZM0F1208",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-ernaehrung-biomolekuele",
+      "title": "Ernährungsphysiologische Bedeutung von Biomolekülen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ernaehrung-biomolekuele",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6FK3FQTQNGW3TEDMHMY",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6FQ2VW3D0JVSVXG2SG7",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6FVWYMSV7BB3NDXZNBS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen, Ester und Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "GH",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6G0MSFWAHWJ22ZYDQFP",
+          "slug": "c12b-lmiv-faktoren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie groß sind die physiologischen Brennwerte von Kohlenhydraten, Proteinen und Fetten?",
+          "concept": "Kohlenhydrate und Proteine je 17 kJ/g, Fette 37 kJ/g.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kohlenhydrate und Proteine je 17 kJ/g, Fette 37 kJ/g.",
+              "Alle drei liefern genau 20 kJ/g."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ernaehrung-biomolekuele"
+        },
+        {
+          "id": "01M9QWM6G1XPMVYRZHN1XSY21T",
+          "slug": "c12b-naehrstoff-aufgaben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Hauptaufgabe erfüllen Proteine im Vergleich zu Fetten und Kohlenhydraten?",
+          "concept": "Sie liefern Aminosäuren als Baustoffe für Zellen, Muskeln und Enzyme.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie liefern Aminosäuren als Baustoffe für Zellen, Muskeln und Enzyme.",
+              "Sie dienen ausschließlich als kurzfristiger Blutzucker."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ernaehrung-biomolekuele"
+        },
+        {
+          "id": "01M9QWM6G2VKK67QYQPH1AT76G",
+          "slug": "c12b-fett-vitamine-anteil",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum weicht der Energieanteil von Fett in einem Lebensmittel stark vom Massenanteil ab?",
+          "concept": "Weil 1 g Fett mit 37 kJ mehr als doppelt so viel Energie liefert wie 1 g Kohlenhydrat oder Protein.",
+          "materiality": "material",
+          "sample_solution": "Hat ein Snack 30 % Massenanteil Fett und 50 % Kohlenhydrate, liefert das Fett 30 · 37 = 1110 kJ gegenüber 50 · 17 = 850 kJ und damit über die Hälfte der Energie; zugleich sind Fette für fettlösliche Vitamine (A, D, E, K) nötig.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ernaehrung-biomolekuele"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6G34CSXDPGCGEQZYQQ5",
+      "atom_uri": "urn:zam:atom:01M9QWM6G34CSXDPGCGEQZYQQ5",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-stoffmenge-konzentration",
+      "title": "Stoffmenge, Gasvolumen und Konzentration",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoffmenge-konzentration",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6BZ7HAWHZHNH6SRT8EC",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6CBYGVRBC7C5BKFNKKR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6G4W7QMNESWDZA3FKMT",
+          "slug": "c12b-stoffmenge-formeln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie rechnest du Masse m und Gasvolumen V in die Stoffmenge n um?",
+          "concept": "n = m / M und n = V / Vₘ.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "n = m / M und n = V / Vₘ.",
+              "n = m · M und n = V · Vₘ."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoffmenge-konzentration"
+        },
+        {
+          "id": "01M9QWM6G5X49PZJZ1KVP9RC4N",
+          "slug": "c12b-konzentration-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie ist die Stoffmengenkonzentration c einer Lösung definiert?",
+          "concept": "c = n / V (Stoffmenge n in mol geteilt durch Lösungsvolumen V in L).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "c = n / V (Stoffmenge n in mol geteilt durch Lösungsvolumen V in L).",
+              "c = m · V."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoffmenge-konzentration"
+        },
+        {
+          "id": "01M9QWM6G6NZ68ASDRSP7WBJQC",
+          "slug": "c12b-konzentration-beispiel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Berechne c einer Lösung aus 20 g NaOH (M = 40 g/mol) in 500 mL Lösung.",
+          "concept": "c = 1,0 mol/L.",
+          "materiality": "material",
+          "sample_solution": "Zuerst n = 20 g ÷ 40 g/mol = 0,50 mol. Dann das Volumen in Liter umrechnen: V = 500 mL = 0,50 L. Schließlich c = 0,50 mol ÷ 0,50 L = 1,0 mol/L.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoffmenge-konzentration"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6G7Q0MC7ZNXMQRHSZ2P",
+      "atom_uri": "urn:zam:atom:01M9QWM6G7Q0MC7ZNXMQRHSZ2P",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-reaktionsgeschwindigkeit",
+      "title": "Reaktionsgeschwindigkeit und c(t)-Diagramme",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgeschwindigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6G34CSXDPGCGEQZYQQ5",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6G8RP9H0CPHZXAKJ6RB",
+          "slug": "c12b-rate-def",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie ist die mittlere Reaktionsgeschwindigkeit v̄ über die Konzentration definiert?",
+          "concept": "v̄ = |Δc| / Δt (in mol/(L·s)).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "v̄ = |Δc| / Δt (in mol/(L·s)).",
+              "v̄ = Δc · Δt."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgeschwindigkeit"
+        },
+        {
+          "id": "01M9QWM6G9TB5VCC89MCZNCJ7G",
+          "slug": "c12b-rate-sekante",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du die mittlere Reaktionsgeschwindigkeit im Zeit-Konzentrations-Diagramm?",
+          "concept": "Am Betrag der Sekantensteigung zwischen (t₁|c₁) und (t₂|c₂).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Betrag der Sekantensteigung zwischen (t₁|c₁) und (t₂|c₂).",
+              "An der Fläche unter der Kurve."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgeschwindigkeit"
+        },
+        {
+          "id": "01M9QWM6GADEKCVR09AZ8BSW5F",
+          "slug": "c12b-rate-abflachen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum nimmt die Reaktionsgeschwindigkeit im Verlauf einer Reaktion meistens ab?",
+          "concept": "Die Eduktkonzentration sinkt, sodass pro Sekunde weniger wirksame Zusammenstöße stattfinden.",
+          "materiality": "material",
+          "sample_solution": "Zu Beginn stehen viele Eduktteilchen pro Volumen bereit (steile Kurve, hohes v̄). Mit fortschreitendem Umsatz sinkt c(Edukt), die Teilchen treffen seltener aufeinander und die Kurve flacht ab.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=reaktionsgeschwindigkeit"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6GBDH8MX690JCHYMGBK",
+      "atom_uri": "urn:zam:atom:01M9QWM6GBDH8MX690JCHYMGBK",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-stoss-temperatur-katalysator",
+      "title": "Stoßtheorie, Maxwell-Boltzmann und Katalysator",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoss-temperatur-katalysator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6G7Q0MC7ZNXMQRHSZ2P",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6GC093S6KFQRW1YAXX8",
+          "slug": "c12b-stoss-bedingungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Voraussetzungen braucht ein wirksamer Zusammenstoß nach der Stoßtheorie?",
+          "concept": "Zusammenstoß, günstige Orientierung und Energie mindestens gleich Eₐ.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zusammenstoß, günstige Orientierung und Energie mindestens gleich Eₐ.",
+              "Hohe Teilchenzahl ohne Rücksicht auf Energie und Orientierung."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoss-temperatur-katalysator"
+        },
+        {
+          "id": "01M9QWM6GD75YNRQ72Q7TB3X30",
+          "slug": "c12b-rgt-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was besagt die RGT-Regel für eine Temperaturerhöhung um 10 K?",
+          "concept": "Die Reaktionsgeschwindigkeit steigt etwa um den Faktor 2 bis 4.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reaktionsgeschwindigkeit steigt etwa um den Faktor 2 bis 4.",
+              "Die Reaktionsgeschwindigkeit bleibt unverändert."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoss-temperatur-katalysator"
+        },
+        {
+          "id": "01M9QWM6GEH5JY2BQE61N01X3T",
+          "slug": "c12b-katalysator-mb",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre mithilfe der Maxwell-Boltzmann-Verteilung, wie ein Katalysator eine Reaktion beschleunigt.",
+          "concept": "Er senkt die Aktivierungsenergie Eₐ, sodass bei gleicher Temperatur viel mehr Teilchen E ≥ Eₐ erreichen.",
+          "materiality": "material",
+          "sample_solution": "Die Energieverteilungskurve bei fester Temperatur bleibt unverändert, doch der Katalysator eröffnet einen Reaktionsweg mit kleinerer Schwelle Eₐ. Die Grenze wandert nach links, die Fläche der reaktionsfähigen Teilchen wächst stark.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=stoss-temperatur-katalysator"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6GFMTZYSBWAX1FE745F",
+      "atom_uri": "urn:zam:atom:01M9QWM6GFMTZYSBWAX1FE745F",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-chemisches-gleichgewicht",
+      "title": "Dynamisches chemisches Gleichgewicht",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=chemisches-gleichgewicht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6GBDH8MX690JCHYMGBK",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6FFYPHC02ABDA1EXRRT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6GGWYCG4KJYHSNPRV0H",
+          "slug": "c12b-ggw-bedingung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gilt im chemischen Gleichgewicht für Hin- und Rückreaktionsgeschwindigkeit?",
+          "concept": "v_hin = v_rück > 0 (dynamisches Gleichgewicht).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "v_hin = v_rück > 0 (dynamisches Gleichgewicht).",
+              "v_hin = v_rück = 0 (Reaktion stoppt völlig)."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=chemisches-gleichgewicht"
+        },
+        {
+          "id": "01M9QWM6GHPMNSTJCK0RD0ZXRN",
+          "slug": "c12b-ggw-system",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche äußere Voraussetzung braucht die Einstellung eines chemischen Gleichgewichts?",
+          "concept": "Eine reversible Reaktion in einem geschlossenen System.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine reversible Reaktion in einem geschlossenen System.",
+              "Ein offenes Gefäß, aus dem alle Gase entweichen."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=chemisches-gleichgewicht"
+        },
+        {
+          "id": "01M9QWM6GJ7KN8W9QE3BQ9FMD2",
+          "slug": "c12b-ggw-ebenen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Grenze Stoffebene und Teilchenebene im chemischen Gleichgewicht sauber voneinander ab.",
+          "concept": "Stoffebene statisch (Konzentrationen konstant, v_netto = 0), Teilchenebene dynamisch (v_hin = v_rück > 0).",
+          "materiality": "material",
+          "sample_solution": "Makroskopisch bleiben Konzentrationen, Farbe und Druck unverändert, sodass scheinbar nichts geschieht. Submikroskopisch werden pro Sekunde genauso viele Produktteilchen gebildet wie zu Edukten zurückgespalten.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=chemisches-gleichgewicht"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6GKMXTX20M38ACSRETM",
+      "atom_uri": "urn:zam:atom:01M9QWM6GKMXTX20M38ACSRETM",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-massenwirkungsgesetz",
+      "title": "Massenwirkungsgesetz und K_c",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=massenwirkungsgesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6GFMTZYSBWAX1FE745F",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6GMBCV2CR8WD679RASJ",
+          "slug": "c12b-mwg-aufbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was steht im Massenwirkungsgesetz im Zähler und was im Nenner?",
+          "concept": "Im Zähler die Produkte, im Nenner die Edukte (Koeffizienten als Exponenten).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Zähler die Produkte, im Nenner die Edukte (Koeffizienten als Exponenten).",
+              "Im Zähler die Edukte, im Nenner die Produkte."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=massenwirkungsgesetz"
+        },
+        {
+          "id": "01M9QWM6GNXPG8R9RAQJAJ18ND",
+          "slug": "c12b-mwg-lage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet ein sehr großer Wert K_c ≫ 1 für die Gleichgewichtslage?",
+          "concept": "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
+              "Es entstehen fast keine Produkte."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=massenwirkungsgesetz"
+        },
+        {
+          "id": "01M9QWM6GPCGZDHF1ZJAYYBMS1",
+          "slug": "c12b-mwg-konstanz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum erhöht ein Überschuss an Ethanol die Esterausbeute, obwohl K_c konstant bleibt?",
+          "concept": "Weil das System mehr Ester und Wasser bilden muss, damit der Quotient gleich K_c bleibt.",
+          "materiality": "material",
+          "sample_solution": "K_c hängt nur von der Temperatur ab. Vergrößert man den Nenner durch zusätzliches Ethanol, wird der Reaktionsquotient kleiner als K_c; die Hinreaktion überwiegt, bis mehr Ester entstanden ist und wieder Q_c = K_c gilt.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=massenwirkungsgesetz"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6GQ2F8506GN6PSNG1PY",
+      "atom_uri": "urn:zam:atom:01M9QWM6GQ2F8506GN6PSNG1PY",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-saeure-basen-konstanten",
+      "title": "Säurekonstante K_S und Basenkonstante K_B",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-basen-konstanten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6GKMXTX20M38ACSRETM",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6EKDKYVTX2FZBAF8CJD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6GRKGN49HDHM6BW32P9",
+          "slug": "c12b-ks-herleitung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie entsteht die Säurekonstante K_S aus dem Massenwirkungsgesetz der Protolyse?",
+          "concept": "K_S = K_c · c(H₂O) = (c(H₃O⁺) · c(A⁻)) / c(HA).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "K_S = K_c · c(H₂O) = (c(H₃O⁺) · c(A⁻)) / c(HA).",
+              "K_S = c(HA) / c(H₂O)."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-basen-konstanten"
+        },
+        {
+          "id": "01M9QWM6GSX88QXPF2VHBZBR60",
+          "slug": "c12b-pks-staerke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du am pK_S-Wert die stärkere von zwei Säuren?",
+          "concept": "Am kleineren pK_S-Wert (entspricht einem größeren K_S-Wert).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am kleineren pK_S-Wert (entspricht einem größeren K_S-Wert).",
+              "Am größeren pK_S-Wert."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-basen-konstanten"
+        },
+        {
+          "id": "01M9QWM6GT7TKH5PS8MZS66KEW",
+          "slug": "c12b-ks-aetzend-alltag",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, warum 0,1 mol/L Salzsäure viel stärker ätzt als 0,1 mol/L Essigsäure (pK_S = 4,75).",
+          "concept": "Salzsäure protolysiert vollständig und liefert rund 75-mal so viele H₃O⁺-Ionen.",
+          "materiality": "material",
+          "sample_solution": "Essigsäure ist eine schwache Säure mit kleinem K_S, sodass nur ein kleiner Teil der Moleküle Protonen an Wasser abgibt. Für die ätzende Wirkung zählt die tatsächliche Konzentration an H₃O⁺-Ionen.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-basen-konstanten"
+        }
+      ]
+    },
+    {
+      "id": "01M9QWM6GVPSPQMZNK1QB96Y54",
+      "atom_uri": "urn:zam:atom:01M9QWM6GVPSPQMZNK1QB96Y54",
+      "namespace": "zam-academy-chemie-bos-12",
+      "slug": "c12b-ionenprodukt-ph-berechnung",
+      "title": "Ionenprodukt des Wassers, pH und pOH",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionenprodukt-ph-berechnung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QWM6GQ2F8506GN6PSNG1PY",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QWM6E7BS5KFWG8M174YP3G",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-bos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QWM6GWAX486FYY431K4EET",
+          "slug": "c12b-kw-neutral",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie begründet das Ionenprodukt K_W = 10⁻¹⁴ mol²/L² den pH-Wert 7 von reinem Wasser?",
+          "concept": "Bei c(H₃O⁺) = c(OH⁻) gilt c(H₃O⁺) = 10⁻⁷ mol/L → pH = −lg(10⁻⁷) = 7.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei c(H₃O⁺) = c(OH⁻) gilt c(H₃O⁺) = 10⁻⁷ mol/L → pH = −lg(10⁻⁷) = 7.",
+              "Weil Wasser im neutralen Zustand sieben Valenzelektronen besitzt."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionenprodukt-ph-berechnung"
+        },
+        {
+          "id": "01M9QWM6GX1ASV0WA7X22XGNRR",
+          "slug": "c12b-ph-poh-summe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Zusammenhang gilt bei 25 °C für jede wässrige Lösung zwischen pH und pOH?",
+          "concept": "pH + pOH = 14.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pH + pOH = 14.",
+              "pH · pOH = 14."
+            ],
+            "correct_index": 0
+          },
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionenprodukt-ph-berechnung"
+        },
+        {
+          "id": "01M9QWM6GYYBS3Z478WP63E7EA",
+          "slug": "c12b-ph-schwach-rechnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Berechne mit der Näherungsformel den pH-Wert von 0,10 mol/L Essigsäure (pK_S = 4,75).",
+          "concept": "pH = 2,88.",
+          "materiality": "material",
+          "sample_solution": "Für eine schwache einprotonige Säure gilt pH = ½ · (pK_S − lg(c₀)). Mit −lg(0,10) = 1 folgt pH = ½ · (4,75 + 1) = 2,875 ≈ 2,88.",
+          "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=ionenprodukt-ph-berechnung"
+        }
+      ]
+    }
+  ]
+}

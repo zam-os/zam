@@ -206,6 +206,11 @@ describe("bundled tiles carry clean card text (ADR 2026-10-14b)", () => {
     // no prior plain-text wording whose change needs classification (`kvt-attach`
     // defaults absent `materiality` to `"material"`).
     const BORN_SEGMENTED = new Set([
+      "zam-academy-biologie-gymnasium-12-kvt.json 01M9MGE0VN2XZSNRDFXD1DHJAS",
+      "zam-academy-deutsch-gymnasium-12-kvt.json 01M9GRYE6EX71P089N3KT4GAAJ",
+      "zam-academy-deutsch-gymnasium-12-kvt.json 01M9GRYE6EX71P089N3KT4GAAV",
+      "zam-academy-deutsch-gymnasium-12-kvt.json 01M9GRYE6EX71P089N3KT4GAAY",
+      "zam-academy-deutsch-gymnasium-12-kvt.json 01M9GRYE6EX71P089N3KT4GABA",
       "zam-academy-biologie-gymnasium-11-kvt.json 01M724F0PYEXCZD2CVYC6T98KB",
       "zam-academy-nt-mittelschule-6-kvt.json 01M7D7XM5RCCFT06YDPZCXEVBK",
       "zam-academy-franzoesisch-gymnasium-10-kvt.json 01M919Q5BV4BJBCEA0PVGB64HV",

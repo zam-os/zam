@@ -1,0 +1,3037 @@
+{
+ "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+ "tile_id": "zam-academy:politik-fos-12",
+ "version": "2026.12.0",
+ "title": "Politik und Gesellschaft 12 FOS (ZAM Academy)",
+ "description": "Politik und Gesellschaft 12 an der bayerischen Fachoberschule (alle Ausbildungsrichtungen, LehrplanPLUS). 42 Lektionen zu Methodenkompetenzen, Grundgesetz und politischem System, Gesellschaftsstruktur, Medien, Kultur und Wirtschaft sowie internationalen Herausforderungen, mit 84 Karten.",
+ "publisher": "ZAM Academy",
+ "sources": [
+  {
+   "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/pug",
+   "label": "LehrplanPLUS · Fachoberschule · Politik und Gesellschaft 12",
+   "checked": "2026-12-13"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "01M9QRWGJ856ANW9W86079H67D",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ856ANW9W86079H67D",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-textquellen",
+   "title": "Wissenschaftliche Textquellen erschließen",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-textquellen",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ918RVKJBE38T1748B",
+     "slug": "pf12-textquellen-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was gehört bei einer Textquelle zur formalen Einordnung?",
+     "concept": "Verfasser, Herausgeber, Datum, Textsorte und Adressaten feststellen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-textquellen",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Verfasser, Herausgeber, Datum, Textsorte und Adressaten feststellen.",
+       "Die These des Textes kritisch bewerten und eine Gegenposition formulieren."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die These des Textes kritisch bewerten und eine Gegenposition formulieren.",
+       "reason": "Bewertung kommt erst im letzten Schritt, nach Einordnung und Analyse."
+      },
+      {
+       "text": "Die wichtigsten Fachbegriffe im Text farbig markieren und auswendig lernen.",
+       "reason": "Markieren ist eine Lesetechnik, keine formale Einordnung der Quelle."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ950C4M78S0DM6YBDV",
+     "slug": "pf12-textquellen-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Warum ist eine Studie eines interessengeleiteten Instituts nicht automatisch falsch?",
+     "concept": "Seriös ist nicht dasselbe wie neutral: Auch ein interessengeleitetes Institut kann sorgfältig arbeiten. Ich prüfe deshalb Methode, Datenbasis und Schlussfolgerungen besonders genau, statt die Studie pauschal zu verwerfen.",
+     "sample_solution": "Seriös ist nicht dasselbe wie neutral: Auch ein interessengeleitetes Institut kann sorgfältig arbeiten. Ich prüfe deshalb Methode, Datenbasis und Schlussfolgerungen besonders genau, statt die Studie pauschal zu verwerfen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-textquellen"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ88WR02T5KPT3MD3JW",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ88WR02T5KPT3MD3JW",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-visuell",
+   "title": "Schaubilder, Statistiken und Wahlplakate durchschauen",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-visuell",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9FJQBQEWN38KHKD21",
+     "slug": "pf12-visuell-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum täuscht ein Säulendiagramm, dessen y-Achse nicht bei null beginnt?",
+     "concept": "Kleine Unterschiede wirken groß, weil nur die Spitzen der Säulen sichtbar sind.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-visuell",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Kleine Unterschiede wirken groß, weil nur die Spitzen der Säulen sichtbar sind.",
+       "Prozentwerte dürfen in Säulendiagrammen grundsätzlich nicht dargestellt werden."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Prozentwerte dürfen in Säulendiagrammen grundsätzlich nicht dargestellt werden.",
+       "reason": "Prozentwerte sind erlaubt; das Problem ist der Achsenbeginn."
+      },
+      {
+       "text": "Die Zahlen an den Säulen werden dadurch automatisch falsch berechnet.",
+       "reason": "Die Werte bleiben richtig; verzerrt wird nur der optische Eindruck."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9J0QH8WBSAZ84ZCAE",
+     "slug": "pf12-visuell-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie kannst du einer manipulativen Grafik auf einem Wahlplakat sachlich begegnen?",
+     "concept": "Ich frage nach Quelle, Einheit, Zeitraum und Bezugsgröße, prüfe Achsen und Klassen und stelle wenn möglich die amtlichen Zahlen daneben. So kritisiere ich die Darstellung, nicht die Person.",
+     "sample_solution": "Ich frage nach Quelle, Einheit, Zeitraum und Bezugsgröße, prüfe Achsen und Klassen und stelle wenn möglich die amtlichen Zahlen daneben. So kritisiere ich die Darstellung, nicht die Person.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-visuell"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8JWFZHEC9GM2YXVTP",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8JWFZHEC9GM2YXVTP",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-karikatur",
+   "title": "Politische Karikaturen beurteilen",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karikatur",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9HAKXXS58NARBW2BM",
+     "slug": "pf12-karikatur-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "In welcher Reihenfolge interpretierst du eine Karikatur?",
+     "concept": "Beschreiben, Symbole und Anlass deuten, Aussage formulieren, dann beurteilen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karikatur",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Beschreiben, Symbole und Anlass deuten, Aussage formulieren, dann beurteilen.",
+       "Zuerst beurteilen, dann beschreiben, zum Schluss den Zeichner recherchieren."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Zuerst beurteilen, dann beschreiben, zum Schluss den Zeichner recherchieren.",
+       "reason": "Wer zuerst urteilt, liest die eigene Meinung in das Bild hinein."
+      },
+      {
+       "text": "Nur die Bildunterschrift lesen, weil sie die ganze Aussage enthält.",
+       "reason": "Karikaturen sagen ihre Botschaft meist über Bild und Symbole, nicht wörtlich."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9P45Q6Y70DEJH77E3",
+     "slug": "pf12-karikatur-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was bedeutet es, die Aussage einer Karikatur zu beurteilen?",
+     "concept": "Ich prüfe, ob die zugespitzte Kritik einen wahren Kern trifft, welche Gesichtspunkte die Übertreibung ausblendet, und vertrete dazu begründet eine eigene Position.",
+     "sample_solution": "Ich prüfe, ob die zugespitzte Kritik einen wahren Kern trifft, welche Gesichtspunkte die Übertreibung ausblendet, und vertrete dazu begründet eine eigene Position.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karikatur"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8TGKYQ69NXNTGKA50",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8TGKYQ69NXNTGKA50",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-karten",
+   "title": "Karten zu aktuellen Themen analysieren",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karten",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ88WR02T5KPT3MD3JW",
+     "reason": "Baut auf „Schaubilder, Statistiken und Wahlplakate durchschauen“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9R0QF3E0K6856STGV",
+     "slug": "pf12-karten-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum können zwei Choroplethenkarten mit denselben Daten ganz unterschiedlich wirken?",
+     "concept": "Sie verwenden unterschiedliche Klassengrenzen für die Farbstufen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karten",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Sie verwenden unterschiedliche Klassengrenzen für die Farbstufen.",
+       "Eine der beiden Karten muss zwangsläufig falsche Zahlen enthalten."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Eine der beiden Karten muss zwangsläufig falsche Zahlen enthalten.",
+       "reason": "Die Werte können identisch sein; die Klasseneinteilung ändert den Eindruck."
+      },
+      {
+       "text": "Thematische Karten zeigen immer nur die Fläche, nie Daten zur Bevölkerung.",
+       "reason": "Choroplethenkarten stellen gerade Daten wie Wahlbeteiligung pro Fläche dar."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9936MPN2BQ4QG92SX",
+     "slug": "pf12-karten-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was prüfst du, bevor du mit einer thematischen Karte argumentierst?",
+     "concept": "Titel, Quelle, Datum, Legende und Klassengrenzen; außerdem, ob große, dünn besiedelte Flächen das Bild verzerren. Dann beschreibe, erkläre und beurteile ich die Verteilung.",
+     "sample_solution": "Titel, Quelle, Datum, Legende und Klassengrenzen; außerdem, ob große, dünn besiedelte Flächen das Bild verzerren. Dann beschreibe, erkläre und beurteile ich die Verteilung.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-karten"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ80S93MZXM5C0A6P5N",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ80S93MZXM5C0A6P5N",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-nachrichten",
+   "title": "Film-, Ton- und Nachrichtenquellen beurteilen",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-nachrichten",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9R1D31PZXZ15C0P4Q",
+     "slug": "pf12-nachrichten-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was ist der verlässlichste Prüfschritt bei einem überraschenden politischen Video?",
+     "concept": "Herkunft prüfen und nach Bestätigung durch unabhängige seriöse Redaktionen suchen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-nachrichten",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Herkunft prüfen und nach Bestätigung durch unabhängige seriöse Redaktionen suchen.",
+       "Auf die Zahl der Aufrufe achten, weil viele Aufrufe für Echtheit sprechen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Auf die Zahl der Aufrufe achten, weil viele Aufrufe für Echtheit sprechen.",
+       "reason": "Reichweite belegt nichts; Falschmeldungen verbreiten sich oft schneller."
+      },
+      {
+       "text": "Auf Bildfehler achten, denn ohne sichtbare Fehler ist ein Video sicher echt.",
+       "reason": "Gute Deepfakes zeigen keine sichtbaren Fehler."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9BGVQBVFW5SGE9XZB",
+     "slug": "pf12-nachrichten-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nach welchen drei Kriterien beurteilst du eine Film-, Ton- oder Nachrichtenquelle?",
+     "concept": "Nach ihrer Intention, also ob sie informieren, meinen, verkaufen oder lenken will, nach ihrer Glaubwürdigkeit, also Herkunft und unabhängige Bestätigung, und nach ihrem Informationsgehalt an überprüfbaren Fakten.",
+     "sample_solution": "Nach ihrer Intention, also ob sie informieren, meinen, verkaufen oder lenken will, nach ihrer Glaubwürdigkeit, also Herkunft und unabhängige Bestätigung, und nach ihrem Informationsgehalt an überprüfbaren Fakten.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-nachrichten"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8NH1YR1CPP2F2VH9S",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8NH1YR1CPP2F2VH9S",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-reden",
+   "title": "Politische Reden beurteilen und selbst mitdiskutieren",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-reden",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9N8XH7RM4TFESW1DG",
+     "slug": "pf12-reden-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was kennzeichnet ein Scheinargument in einer politischen Debatte?",
+     "concept": "Es lenkt von der Sache ab, etwa durch Angriffe auf die Person oder falsche Alternativen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-reden",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Es lenkt von der Sache ab, etwa durch Angriffe auf die Person oder falsche Alternativen.",
+       "Es stützt eine Behauptung mit einer überprüfbaren Quelle und einem Beispiel."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Es stützt eine Behauptung mit einer überprüfbaren Quelle und einem Beispiel.",
+       "reason": "Das beschreibt ein Sachargument, nicht ein Scheinargument."
+      },
+      {
+       "text": "Es verwendet ein rhetorisches Mittel wie die Wir-Form oder eine Dreierfigur.",
+       "reason": "Rhetorische Mittel sind erlaubt; Scheinargumente ersetzen die Begründung."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9543DMK1738REMKVD",
+     "slug": "pf12-reden-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie baust du einen überzeugenden Diskussionsbeitrag auf?",
+     "concept": "Mit Behauptung, Begründung, Beispiel und Folgerung. Dabei beziehe ich mich auf das Gesagte, trenne Person und Sache und gehe fair auf das stärkste Gegenargument ein.",
+     "sample_solution": "Mit Behauptung, Begründung, Beispiel und Folgerung. Dabei beziehe ich mich auf das Gesagte, trenne Person und Sache und gehe fair auf das stärkste Gegenargument ein.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-reden"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ89A7BDWKXQRRQX0KS",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ89A7BDWKXQRRQX0KS",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-recherche",
+   "title": "Informationen recherchieren und bewerten",
+   "domain": "pug/lb1",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-recherche",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb1",
+     "topic_title": "Methodenkompetenzen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9MZC94SHGR04N4Y44",
+     "slug": "pf12-recherche-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was bedeutet seitliches Lesen bei einer unbekannten Internetquelle?",
+     "concept": "In neuen Tabs prüfen, was unabhängige Quellen über den Anbieter sagen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-recherche",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "In neuen Tabs prüfen, was unabhängige Quellen über den Anbieter sagen.",
+       "Die Seite besonders gründlich von oben bis unten lesen, bevor man urteilt."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die Seite besonders gründlich von oben bis unten lesen, bevor man urteilt.",
+       "reason": "Faktenprüfer verlassen unbekannte Seiten schnell und prüfen sie von außen."
+      },
+      {
+       "text": "Nur die Überschriften der Seite überfliegen, um Zeit zu sparen.",
+       "reason": "Überfliegen sagt nichts über Zuverlässigkeit und Interessen des Anbieters."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9QTQJD2F512B4W41V",
+     "slug": "pf12-recherche-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie gehst du mit Zahlen aus einer KI-Antwort für ein Referat um?",
+     "concept": "KI-Antworten können Fakten und Quellen erfinden. Ich nutze sie höchstens als Ideengeber und belege jede Zahl mit einer selbst geprüften Quelle, möglichst einer Primärquelle.",
+     "sample_solution": "KI-Antworten können Fakten und Quellen erfinden. Ich nutze sie höchstens als Ideengeber und belege jede Zahl mit einer selbst geprüften Quelle, möglichst einer Primärquelle.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-recherche"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8ZA6AYJPTVGZ5FB8R",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8ZA6AYJPTVGZ5FB8R",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-menschenbild",
+   "title": "Menschenbild und Wertgebundenheit des Grundgesetzes",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-menschenbild",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9S1421RR47ZRAVD0K",
+     "slug": "pf12-menschenbild-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welche Grundsätze schützt Artikel 79 Absatz 3 GG vor jeder Verfassungsänderung?",
+     "concept": "Die Grundsätze der Artikel 1 und 20, etwa Menschenwürde, Demokratie und Rechtsstaat.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-menschenbild",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die Grundsätze der Artikel 1 und 20, etwa Menschenwürde, Demokratie und Rechtsstaat.",
+       "Alle Artikel des Grundgesetzes, sodass es überhaupt nicht geändert werden kann."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Alle Artikel des Grundgesetzes, sodass es überhaupt nicht geändert werden kann.",
+       "reason": "Das Grundgesetz ist mit Zweidrittelmehrheit änderbar, nur sein Kern nicht."
+      },
+      {
+       "text": "Nur die Wahlperiode des Bundestages von vier Jahren und die Hauptstadt Berlin.",
+       "reason": "Diese Regeln sind änderbar; geschützt ist der Kern der Verfassungsordnung."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9BSZKVPPSBFP8SXJF",
+     "slug": "pf12-menschenbild-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was versteht man unter dem Menschenbild des Grundgesetzes?",
+     "concept": "Der Mensch ist eine eigenverantwortliche Person mit unantastbarer Würde, die aber gemeinschaftsbezogen und gemeinschaftsgebunden lebt. Daraus folgen Freiheitsrechte und zugleich Pflichten gegenüber der Gemeinschaft.",
+     "sample_solution": "Der Mensch ist eine eigenverantwortliche Person mit unantastbarer Würde, die aber gemeinschaftsbezogen und gemeinschaftsgebunden lebt. Daraus folgen Freiheitsrechte und zugleich Pflichten gegenüber der Gemeinschaft.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-menschenbild"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ81RZVYWHCZ42Q9N6D",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ81RZVYWHCZ42Q9N6D",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-wehrhaft",
+   "title": "Wehrhafte Demokratie: Wirksamkeit und Grenzen",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wehrhaft",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ8ZA6AYJPTVGZ5FB8R",
+     "reason": "Baut auf „Menschenbild und Wertgebundenheit des Grundgesetzes“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9E6BVN4RZB0SQB9Q0",
+     "slug": "pf12-wehrhaft-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welches Merkmal fehlte 2017 für ein Verbot der NPD?",
+     "concept": "Die Potentialität: Anhaltspunkte von Gewicht, dass sie ihre Ziele erreichen kann.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wehrhaft",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die Potentialität: Anhaltspunkte von Gewicht, dass sie ihre Ziele erreichen kann.",
+       "Verfassungsfeindliche Ziele, denn das Gericht hielt ihre Ziele für unbedenklich."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Verfassungsfeindliche Ziele, denn das Gericht hielt ihre Ziele für unbedenklich.",
+       "reason": "Das Gericht stellte verfassungsfeindliche Ziele ausdrücklich fest."
+      },
+      {
+       "text": "Ein Antrag, denn weder Bundesrat noch Bundestag hatten ein Verbot beantragt.",
+       "reason": "Der Bundesrat hatte den Antrag gestellt; es fehlte am Gewicht der Partei."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9JMAWKNZYWZBJRWFT",
+     "slug": "pf12-wehrhaft-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was regelt Artikel 21 Absatz 3 GG, und warum wurde er 2017 eingeführt?",
+     "concept": "Verfassungsfeindliche Parteien können von der staatlichen Finanzierung ausgeschlossen werden, ohne dass es auf ihre Erfolgsaussichten ankommt. So wurde die Lücke geschlossen, die das NPD-Urteil von 2017 offenbarte; 2024 traf der Ausschluss die Partei Die Heimat.",
+     "sample_solution": "Verfassungsfeindliche Parteien können von der staatlichen Finanzierung ausgeschlossen werden, ohne dass es auf ihre Erfolgsaussichten ankommt. So wurde die Lücke geschlossen, die das NPD-Urteil von 2017 offenbarte; 2024 traf der Ausschluss die Partei Die Heimat.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wehrhaft"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ83K1Y7FY0PGZ4VJMV",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ83K1Y7FY0PGZ4VJMV",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-prinzipien",
+   "title": "Verfassungsprinzipien und Grundrechte im Alltag",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-prinzipien",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9CNN01JZ76PP2W2MW",
+     "slug": "pf12-prinzipien-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welches Verfassungsprinzip garantiert, dass du gegen einen Bescheid einer Behörde klagen kannst?",
+     "concept": "Das Rechtsstaatsprinzip mit der Rechtsweggarantie nach Artikel 19 Absatz 4.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-prinzipien",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Das Rechtsstaatsprinzip mit der Rechtsweggarantie nach Artikel 19 Absatz 4.",
+       "Das Sozialstaatsprinzip, weil es um deine soziale Lage geht."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Das Sozialstaatsprinzip, weil es um deine soziale Lage geht.",
+       "reason": "Der Sozialstaat sichert gegen Lebensrisiken ab, nicht den Rechtsweg."
+      },
+      {
+       "text": "Das Bundesstaatsprinzip, weil Behörden meist Landesbehörden sind.",
+       "reason": "Der Föderalismus regelt Zuständigkeiten, nicht den Rechtsschutz."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9EZTNDWE1J05HGPYX",
+     "slug": "pf12-prinzipien-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nenne die vier Verfassungsprinzipien aus Artikel 20 GG mit je einem Alltagsbeispiel.",
+     "concept": "Demokratie: Ich wähle den Landtag. Rechtsstaat: Ich kann gegen einen Bescheid klagen. Sozialstaat: BAföG oder Krankenversicherung sichern mich ab. Bundesstaat: Schule ist Ländersache, deshalb unterscheiden sich die Ferien.",
+     "sample_solution": "Demokratie: Ich wähle den Landtag. Rechtsstaat: Ich kann gegen einen Bescheid klagen. Sozialstaat: BAföG oder Krankenversicherung sichern mich ab. Bundesstaat: Schule ist Ländersache, deshalb unterscheiden sich die Ferien.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-prinzipien"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ84H8F9V0GRFT9G6NS",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ84H8F9V0GRFT9G6NS",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-weimar",
+   "title": "Grundgesetz und Weimarer Reichsverfassung im Vergleich",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-weimar",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ83K1Y7FY0PGZ4VJMV",
+     "reason": "Baut auf „Verfassungsprinzipien und Grundrechte im Alltag“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ91JH672QCK3EMKZFC",
+     "slug": "pf12-weimar-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was regelt das konstruktive Misstrauensvotum nach Artikel 67 GG?",
+     "concept": "Der Bundestag kann den Kanzler nur abwählen, indem er zugleich einen Nachfolger wählt.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-weimar",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Der Bundestag kann den Kanzler nur abwählen, indem er zugleich einen Nachfolger wählt.",
+       "Der Bundespräsident kann den Kanzler jederzeit ohne Zustimmung des Bundestages entlassen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Der Bundespräsident kann den Kanzler jederzeit ohne Zustimmung des Bundestages entlassen.",
+       "reason": "Gerade eine solche Macht des Staatsoberhaupts wollte das Grundgesetz vermeiden."
+      },
+      {
+       "text": "Jede Fraktion kann den Kanzler mit einfacher Mehrheit abwählen, ohne Nachfolger.",
+       "reason": "So ähnlich war es in Weimar; das Grundgesetz verlangt eine positive Mehrheit."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9X62JC475G7Q08109",
+     "slug": "pf12-weimar-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Schwäche der Weimarer Reichsverfassung zeigt Artikel 48, und wie antwortet das Grundgesetz?",
+     "concept": "Mit Artikel 48 konnte der Reichspräsident Notverordnungen erlassen und Grundrechte aussetzen; ab 1930 regierten Präsidialkabinette so am Parlament vorbei. Der Bundespräsident hat keine solche Macht, und die Grundrechte binden alle Staatsgewalt.",
+     "sample_solution": "Mit Artikel 48 konnte der Reichspräsident Notverordnungen erlassen und Grundrechte aussetzen; ab 1930 regierten Präsidialkabinette so am Parlament vorbei. Der Bundespräsident hat keine solche Macht, und die Grundrechte binden alle Staatsgewalt.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-weimar"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8KCDA7RYCZWKYZZXC",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8KCDA7RYCZWKYZZXC",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-usa",
+   "title": "Grundgesetz und Verfassung der USA im Vergleich",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-usa",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ83K1Y7FY0PGZ4VJMV",
+     "reason": "Baut auf „Verfassungsprinzipien und Grundrechte im Alltag“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9Q72EV2GTWPVB9H79",
+     "slug": "pf12-usa-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welches Verfassungsprinzip des Grundgesetzes kennt die US-Verfassung nicht?",
+     "concept": "Das Sozialstaatsprinzip, das den Staat auf soziale Sicherheit verpflichtet.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-usa",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Das Sozialstaatsprinzip, das den Staat auf soziale Sicherheit verpflichtet.",
+       "Den Föderalismus, weil die USA ein zentral regierter Einheitsstaat sind."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Den Föderalismus, weil die USA ein zentral regierter Einheitsstaat sind.",
+       "reason": "Die USA sind ein Bundesstaat mit starken Einzelstaaten."
+      },
+      {
+       "text": "Die Gewaltenteilung, weil der Präsident auch die Gesetze beschließt.",
+       "reason": "Die US-Verfassung trennt die Gewalten streng und kennt Checks and Balances."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9XHN2NTZ1XFYSJ5KX",
+     "slug": "pf12-usa-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie unterscheidet sich das Verständnis von Meinungsfreiheit in Deutschland und den USA?",
+     "concept": "In den USA schützt die Redefreiheit auch Hassrede weitgehend vor staatlichen Eingriffen. In Deutschland findet sie ihre Grenze an der Würde anderer; Volksverhetzung ist strafbar.",
+     "sample_solution": "In den USA schützt die Redefreiheit auch Hassrede weitgehend vor staatlichen Eingriffen. In Deutschland findet sie ihre Grenze an der Würde anderer; Volksverhetzung ist strafbar.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-usa"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ875C9JMHRMST90F2B",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ875C9JMHRMST90F2B",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-organe",
+   "title": "Verfassungsorgane und ihr Zusammenspiel",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-organe",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9X4GTWZ55WYCP6SXN",
+     "slug": "pf12-organe-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Wie werden die Richterinnen und Richter des Bundesverfassungsgerichts gewählt?",
+     "concept": "Je zur Hälfte von Bundestag und Bundesrat, jeweils mit Zweidrittelmehrheit.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-organe",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Je zur Hälfte von Bundestag und Bundesrat, jeweils mit Zweidrittelmehrheit.",
+       "Vom Bundeskanzler, der sie nach parteipolitischer Eignung ernennt."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Vom Bundeskanzler, der sie nach parteipolitischer Eignung ernennt.",
+       "reason": "Dann könnte eine Regierung das Gericht allein besetzen."
+      },
+      {
+       "text": "Direkt vom Volk bei der Bundestagswahl für vier Jahre.",
+       "reason": "Richter werden nicht vom Volk gewählt; ihre Amtszeit beträgt zwölf Jahre."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9XRG5BEZQJ7MQPHGM",
+     "slug": "pf12-organe-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Warum verläuft die wichtigste Kontrolllinie im parlamentarischen System zwischen Regierungsmehrheit und Opposition?",
+     "concept": "Die Mehrheit im Bundestag wählt und trägt die Regierung und hat wenig Interesse, sie bloßzustellen. Deshalb kontrolliert vor allem die Opposition, unterstützt durch Bundesrat, Gerichte und Medien.",
+     "sample_solution": "Die Mehrheit im Bundestag wählt und trägt die Regierung und hat wenig Interesse, sie bloßzustellen. Deshalb kontrolliert vor allem die Opposition, unterstützt durch Bundesrat, Gerichte und Medien.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-organe"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8GH2JRBE6CCCET1C3",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8GH2JRBE6CCCET1C3",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-gesetzgebung",
+   "title": "Wie ein Bundesgesetz entsteht",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesetzgebung",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ875C9JMHRMST90F2B",
+     "reason": "Baut auf „Verfassungsorgane und ihr Zusammenspiel“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9CGVXNYX0K8E4ZNKD",
+     "slug": "pf12-gesetzgebung-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was kann der Bundesrat bei einem Zustimmungsgesetz bewirken?",
+     "concept": "Er kann das Gesetz endgültig verhindern, indem er nicht zustimmt.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesetzgebung",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Er kann das Gesetz endgültig verhindern, indem er nicht zustimmt.",
+       "Er kann nur Einspruch einlegen, den der Bundestag immer überstimmen kann."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Er kann nur Einspruch einlegen, den der Bundestag immer überstimmen kann.",
+       "reason": "Das gilt für Einspruchsgesetze, nicht für Zustimmungsgesetze."
+      },
+      {
+       "text": "Er kann das Gesetz lediglich um zwei Wochen verzögern.",
+       "reason": "Bei Zustimmungsgesetzen hat der Bundesrat ein absolutes Veto."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9PTTN9K6DQ804F868",
+     "slug": "pf12-gesetzgebung-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie weist der Bundestag einen Einspruch des Bundesrates zurück?",
+     "concept": "Mit der Mehrheit seiner Mitglieder, wenn der Bundesrat mit Mehrheit Einspruch eingelegt hat. Hat der Bundesrat mit Zweidrittelmehrheit Einspruch eingelegt, braucht der Bundestag zwei Drittel der Abstimmenden, mindestens die Mehrheit seiner Mitglieder.",
+     "sample_solution": "Mit der Mehrheit seiner Mitglieder, wenn der Bundesrat mit Mehrheit Einspruch eingelegt hat. Hat der Bundesrat mit Zweidrittelmehrheit Einspruch eingelegt, braucht der Bundestag zwei Drittel der Abstimmenden, mindestens die Mehrheit seiner Mitglieder.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesetzgebung"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8N2CSZJ8RXJMC7B8F",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8N2CSZJ8RXJMC7B8F",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-kontrolle",
+   "title": "Kontrolle der Regierung: Opposition, Gerichte, Öffentlichkeit",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kontrolle",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ875C9JMHRMST90F2B",
+     "reason": "Baut auf „Verfassungsorgane und ihr Zusammenspiel“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9J2707RB34CMK5YC6",
+     "slug": "pf12-kontrolle-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welcher Teil der Bundestagsmitglieder kann einen Untersuchungsausschuss erzwingen?",
+     "concept": "Ein Viertel der Mitglieder, bei 630 Abgeordneten also 158.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kontrolle",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Ein Viertel der Mitglieder, bei 630 Abgeordneten also 158.",
+       "Die absolute Mehrheit der Mitglieder, bei 630 Abgeordneten also 316."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die absolute Mehrheit der Mitglieder, bei 630 Abgeordneten also 316.",
+       "reason": "Dann könnte die Regierungsmehrheit jede Aufklärung verhindern."
+      },
+      {
+       "text": "Jede einzelne Abgeordnete und jeder einzelne Abgeordnete allein.",
+       "reason": "Einzelne können Fragen stellen, aber keinen Ausschuss erzwingen."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ97JCF2W0DYD0MVMNV",
+     "slug": "pf12-kontrolle-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Minderheitenrechte hat die Opposition im Bundestag?",
+     "concept": "In Fraktionsstärke kann sie Große und Kleine Anfragen stellen. Ein Viertel der Mitglieder kann einen Untersuchungsausschuss und eine abstrakte Normenkontrolle erzwingen, ein Drittel die Einberufung des Bundestages.",
+     "sample_solution": "In Fraktionsstärke kann sie Große und Kleine Anfragen stellen. Ein Viertel der Mitglieder kann einen Untersuchungsausschuss und eine abstrakte Normenkontrolle erzwingen, ein Drittel die Einberufung des Bundestages.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kontrolle"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8BT6PVS8YCD0FC180",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8BT6PVS8YCD0FC180",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-parteien",
+   "title": "Parteien vergleichen und eigene Standpunkte entwickeln",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-parteien",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ95JP4ZR32X25H36GZ",
+     "slug": "pf12-parteien-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum ist das Ergebnis eines Wahl-O-Mat keine Wahlempfehlung?",
+     "concept": "Er gewichtet alle Thesen gleich und lässt Glaubwürdigkeit und Koalitionen außer Acht.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-parteien",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Er gewichtet alle Thesen gleich und lässt Glaubwürdigkeit und Koalitionen außer Acht.",
+       "Weil die Thesen heimlich von einer einzelnen Partei formuliert werden."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Weil die Thesen heimlich von einer einzelnen Partei formuliert werden.",
+       "reason": "Die bpb erstellt die Thesen mit Jungwählern; alle Parteien antworten selbst."
+      },
+      {
+       "text": "Weil er nur für Landtagswahlen in Bayern angeboten wird.",
+       "reason": "Den Wahl-O-Mat gibt es auch für Bundestags- und Europawahlen."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9E56QYKQ5ZHET6VTJ",
+     "slug": "pf12-parteien-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nenne zwei Funktionen von Parteien nach Artikel 21 GG und dem Parteiengesetz.",
+     "concept": "Parteien bündeln Interessen zu politischen Programmen und wählen Personal für Parlamente und Regierung aus. Außerdem beteiligen sie Bürger am politischen Leben und tragen Verantwortung in Regierung oder Opposition.",
+     "sample_solution": "Parteien bündeln Interessen zu politischen Programmen und wählen Personal für Parlamente und Regierung aus. Außerdem beteiligen sie Bürger am politischen Leben und tragen Verantwortung in Regierung oder Opposition.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-parteien"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ83M3QP8YEYPM86XR5",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ83M3QP8YEYPM86XR5",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-wahlen",
+   "title": "Das Wahlrecht zum Bundestag seit 2023",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wahlen",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ83K1Y7FY0PGZ4VJMV",
+     "reason": "Baut auf „Verfassungsprinzipien und Grundrechte im Alltag“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9WFC4D40QTGREJ5D9",
+     "slug": "pf12-wahlen-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was gilt seit der Wahlrechtsreform 2023 für einen Wahlkreissieger?",
+     "concept": "Er erhält nur einen Sitz, wenn die Zweitstimmen seiner Partei ihn decken.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wahlen",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Er erhält nur einen Sitz, wenn die Zweitstimmen seiner Partei ihn decken.",
+       "Er erhält immer einen Sitz, notfalls als Überhangmandat mit Ausgleich."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Er erhält immer einen Sitz, notfalls als Überhangmandat mit Ausgleich.",
+       "reason": "Überhang- und Ausgleichsmandate gibt es seit der Reform nicht mehr."
+      },
+      {
+       "text": "Er erhält nur dann einen Sitz, wenn er auch auf der Landesliste steht.",
+       "reason": "Entscheidend ist die Zweitstimmendeckung, nicht der Listenplatz."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ92VVFW8CKXP1Y55ZE",
+     "slug": "pf12-wahlen-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie werden die Sitze einer Partei in einem Land seit 2023 vergeben?",
+     "concept": "Die Zweitstimmen bestimmen die Zahl der Sitze. Zuerst erhalten die Wahlkreissieger der Partei Sitze, geordnet nach ihrem Erststimmenanteil; übrige Sitze gehen an die Landesliste. Reichen die Sitze nicht, bleiben die schwächsten Wahlkreissieger ohne Mandat, 2025 waren es 23.",
+     "sample_solution": "Die Zweitstimmen bestimmen die Zahl der Sitze. Zuerst erhalten die Wahlkreissieger der Partei Sitze, geordnet nach ihrem Erststimmenanteil; übrige Sitze gehen an die Landesliste. Reichen die Sitze nicht, bleiben die schwächsten Wahlkreissieger ohne Mandat, 2025 waren es 23.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wahlen"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8CCQCM9Y165AEB3FP",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8CCQCM9Y165AEB3FP",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-volksentscheid",
+   "title": "Volksbegehren und Volksentscheid in Bayern",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-volksentscheid",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ83M3QP8YEYPM86XR5",
+     "reason": "Baut auf „Das Wahlrecht zum Bundestag seit 2023“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9YXGK6MCBF37PNHJ4",
+     "slug": "pf12-volksentscheid-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Wie viele Stimmberechtigte müssen sich in Bayern für ein erfolgreiches Volksbegehren eintragen?",
+     "concept": "Mindestens zehn Prozent innerhalb von 14 Tagen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-volksentscheid",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Mindestens zehn Prozent innerhalb von 14 Tagen.",
+       "Mindestens die Hälfte innerhalb eines Jahres."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Mindestens die Hälfte innerhalb eines Jahres.",
+       "reason": "Die Hürde liegt bei einem Zehntel in einer kurzen Eintragungsfrist."
+      },
+      {
+       "text": "25 000 Menschen, ohne zeitliche Frist.",
+       "reason": "25 000 Unterschriften braucht nur der Zulassungsantrag."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ93G1X01HEB9N2126D",
+     "slug": "pf12-volksentscheid-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Beschreibe den Weg vom Volksbegehren zum Volksentscheid in Bayern.",
+     "concept": "25 000 Stimmberechtigte beantragen die Zulassung mit einem begründeten Gesetzentwurf. Tragen sich dann binnen 14 Tagen 10 % ein, berät der Landtag. Nimmt er den Entwurf an, wird er Gesetz; sonst entscheidet das Volk, bei Verfassungsänderungen mit einem Zustimmungsquorum von 25 %.",
+     "sample_solution": "25 000 Stimmberechtigte beantragen die Zulassung mit einem begründeten Gesetzentwurf. Tragen sich dann binnen 14 Tagen 10 % ein, berät der Landtag. Nimmt er den Entwurf an, wird er Gesetz; sonst entscheidet das Volk, bei Verfassungsänderungen mit einem Zustimmungsquorum von 25 %.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-volksentscheid"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8P3HTVNKBCH9VE5MC",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8P3HTVNKBCH9VE5MC",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-verbaende",
+   "title": "Interessenverbände, Lobbyismus und das freie Mandat",
+   "domain": "pug/lb2",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-verbaende",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb2",
+     "topic_title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ940HTXQFQBZ41FAHT",
+     "slug": "pf12-verbaende-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was bedeutet das freie Mandat nach Artikel 38 Absatz 1 GG?",
+     "concept": "Abgeordnete sind an Weisungen nicht gebunden und nur ihrem Gewissen unterworfen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-verbaende",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Abgeordnete sind an Weisungen nicht gebunden und nur ihrem Gewissen unterworfen.",
+       "Abgeordnete müssen abstimmen, wie es die Verbände ihres Wahlkreises verlangen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Abgeordnete müssen abstimmen, wie es die Verbände ihres Wahlkreises verlangen.",
+       "reason": "Gerade solche Aufträge schließt das freie Mandat aus."
+      },
+      {
+       "text": "Abgeordnete dürfen sich von niemandem, auch nicht von Fachleuten, beraten lassen.",
+       "reason": "Beratung ist erlaubt; verboten sind bindende Aufträge."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ92J4GECMMPYN2D6M9",
+     "slug": "pf12-verbaende-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Chancen und Gefahren bringen Interessenverbände für die repräsentative Demokratie?",
+     "concept": "Sie bringen Fachwissen ein und machen Interessen sichtbar. Gefährlich wird Einfluss, wenn er ungleich verteilt oder verdeckt ist; Lobbyregister und Transparenzregeln sollen das begrenzen.",
+     "sample_solution": "Sie bringen Fachwissen ein und machen Interessen sichtbar. Gefährlich wird Einfluss, wenn er ungleich verteilt oder verdeckt ist; Lobbyregister und Transparenzregeln sollen das begrenzen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-verbaende"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ88EWBF2S2PPSJQJPG",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ88EWBF2S2PPSJQJPG",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-gesellschaftsmodelle",
+   "title": "Modelle zur Erfassung der Gesellschaft",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesellschaftsmodelle",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ91M4ZX5XF39TXHTQ6",
+     "slug": "pf12-gesellschaftsmodelle-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was verbinden Milieumodelle wie die Sinus-Milieus?",
+     "concept": "Die soziale Lage mit Grundorientierungen, Werten und Lebensstilen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesellschaftsmodelle",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die soziale Lage mit Grundorientierungen, Werten und Lebensstilen.",
+       "Nur Einkommen und Vermögen zu einer Stufenleiter von oben nach unten."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Nur Einkommen und Vermögen zu einer Stufenleiter von oben nach unten.",
+       "reason": "Das beschreibt ein Schichtmodell; Milieus ergänzen Werte."
+      },
+      {
+       "text": "Den Besitz an Produktionsmitteln mit dem Gegensatz der Klasseninteressen.",
+       "reason": "Das ist der Kern des Klassenmodells von Marx."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9NH2MFWD47F728D1K",
+     "slug": "pf12-gesellschaftsmodelle-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wofür eignen sich Schicht- und Milieumodelle jeweils?",
+     "concept": "Schichtmodelle zeigen übersichtlich die ungleiche Verteilung von Einkommen, Bildung und Berufsprestige. Milieumodelle erklären eher Verhalten und Einstellungen, etwa Wahlentscheidungen oder Konsum, weil sie Werte und Lebensstile einbeziehen.",
+     "sample_solution": "Schichtmodelle zeigen übersichtlich die ungleiche Verteilung von Einkommen, Bildung und Berufsprestige. Milieumodelle erklären eher Verhalten und Einstellungen, etwa Wahlentscheidungen oder Konsum, weil sie Werte und Lebensstile einbeziehen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-gesellschaftsmodelle"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8NRZ46GEV8N8H04YT",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8NRZ46GEV8N8H04YT",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-ungleichheit",
+   "title": "Soziale Ungleichheit messen und bewerten",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ungleichheit",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ88EWBF2S2PPSJQJPG",
+     "reason": "Baut auf „Modelle zur Erfassung der Gesellschaft“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9R4C10R7SDDRWS2G2",
+     "slug": "pf12-ungleichheit-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Wer gilt in der EU als armutsgefährdet?",
+     "concept": "Wer weniger als 60 % des Medians des Nettoäquivalenzeinkommens hat.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ungleichheit",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Wer weniger als 60 % des Medians des Nettoäquivalenzeinkommens hat.",
+       "Wer weniger als 60 % des arithmetischen Mittels aller Vermögen besitzt."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Wer weniger als 60 % des arithmetischen Mittels aller Vermögen besitzt.",
+       "reason": "Gemessen wird am Einkommen und am Median, nicht am Mittelwert der Vermögen."
+      },
+      {
+       "text": "Wer kein eigenes Erwerbseinkommen aus einer Vollzeitstelle bezieht.",
+       "reason": "Entscheidend ist das Haushaltseinkommen, nicht die Art der Beschäftigung."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ95HJ55ZPCZ6D2Z5MZ",
+     "slug": "pf12-ungleichheit-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Warum wird die Armutsgefährdungsschwelle am Median und nicht am Mittelwert gemessen?",
+     "concept": "Der Median teilt die Bevölkerung in zwei Hälften und reagiert kaum auf sehr hohe Einkommen. Steigen nur Spitzeneinkommen, würde der Mittelwert und damit die Schwelle steigen, obwohl sich an der Lage der Mitte nichts ändert.",
+     "sample_solution": "Der Median teilt die Bevölkerung in zwei Hälften und reagiert kaum auf sehr hohe Einkommen. Steigen nur Spitzeneinkommen, würde der Mittelwert und damit die Schwelle steigen, obwohl sich an der Lage der Mitte nichts ändert.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ungleichheit"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8RFX01R2TC612M0ZA",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8RFX01R2TC612M0ZA",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-pluralismus",
+   "title": "Pluralismus, Individualismus und die Freiheit, mitzugestalten",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-pluralismus",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9C7D02C403GYJ52HA",
+     "slug": "pf12-pluralismus-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was bedeutet Individualisierung nach Ulrich Beck?",
+     "concept": "Menschen lösen sich aus vorgegebenen Rollen und müssen ihr Leben stärker selbst verantworten.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-pluralismus",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Menschen lösen sich aus vorgegebenen Rollen und müssen ihr Leben stärker selbst verantworten.",
+       "Menschen ziehen sich vollständig aus allen Gemeinschaften zurück und leben allein."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Menschen ziehen sich vollständig aus allen Gemeinschaften zurück und leben allein.",
+       "reason": "Individualisierung meint Wahlfreiheit, nicht zwingend Vereinsamung."
+      },
+      {
+       "text": "Der Staat schreibt jedem Menschen einen individuellen Lebensweg genau vor.",
+       "reason": "Gerade umgekehrt: Vorgaben verlieren an Bedeutung."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9NJ2WCQP4AV9EEV77",
+     "slug": "pf12-pluralismus-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie unterscheiden sich die Gestaltungsmöglichkeiten des Einzelnen in Deutschland und in einem autoritären Staat wie Russland?",
+     "concept": "In Deutschland schützen Meinungs-, Versammlungs- und Vereinigungsfreiheit Initiativen, Vereine und Proteste. In Russland werden Organisationen als ausländische Agenten gebrandmarkt, Oppositionelle von Wahlen ausgeschlossen und selbst Einzelproteste bestraft.",
+     "sample_solution": "In Deutschland schützen Meinungs-, Versammlungs- und Vereinigungsfreiheit Initiativen, Vereine und Proteste. In Russland werden Organisationen als ausländische Agenten gebrandmarkt, Oppositionelle von Wahlen ausgeschlossen und selbst Einzelproteste bestraft.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-pluralismus"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8EMEE5E7J0TB2F83E",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8EMEE5E7J0TB2F83E",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-lebensplanung",
+   "title": "Chancen und Grenzen der eigenen Lebensplanung",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensplanung",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ8NRZ46GEV8N8H04YT",
+     "reason": "Baut auf „Soziale Ungleichheit messen und bewerten“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9PAB8W0QRK7DKTWGT",
+     "slug": "pf12-lebensplanung-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welcher Abschluss ist an der bayerischen Fachoberschule nach der 12. Klasse möglich?",
+     "concept": "Die Fachhochschulreife.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensplanung",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die Fachhochschulreife.",
+       "Die allgemeine Hochschulreife."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die allgemeine Hochschulreife.",
+       "reason": "Sie setzt die 13. Klasse und eine zweite Fremdsprache voraus."
+      },
+      {
+       "text": "Der mittlere Schulabschluss.",
+       "reason": "Er ist Voraussetzung für die FOS, nicht ihr Abschluss."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ96H4K7DD34TKC7YYZ",
+     "slug": "pf12-lebensplanung-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nenne je zwei Chancen und Grenzen der Lebensplanung in einem freiheitlichen, sozialen Staat.",
+     "concept": "Chancen: freie Berufswahl nach Artikel 12 GG und ein durchlässiges Bildungssystem mit Förderung wie BAföG. Grenzen: Der Bildungserfolg hängt stark von der sozialen Herkunft ab, und Wohnkosten, Krankheit oder Krisen können Pläne durchkreuzen.",
+     "sample_solution": "Chancen: freie Berufswahl nach Artikel 12 GG und ein durchlässiges Bildungssystem mit Förderung wie BAföG. Grenzen: Der Bildungserfolg hängt stark von der sozialen Herkunft ab, und Wohnkosten, Krankheit oder Krisen können Pläne durchkreuzen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensplanung"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8E9EEEVGJ8AM89PYE",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8E9EEEVGJ8AM89PYE",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-wandel",
+   "title": "Gesellschaftlicher Wandel als Kennzeichen moderner Gesellschaften",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wandel",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ90NA3HCKXK4NSA699",
+     "slug": "pf12-wandel-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was beschreibt Ronald Inglehart mit Postmaterialismus?",
+     "concept": "Wer in Wohlstand aufwächst, gewichtet Selbstverwirklichung höher als materielle Sicherheit.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wandel",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Wer in Wohlstand aufwächst, gewichtet Selbstverwirklichung höher als materielle Sicherheit.",
+       "In reichen Ländern verzichten die Menschen vollständig auf Konsum und Eigentum."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "In reichen Ländern verzichten die Menschen vollständig auf Konsum und Eigentum.",
+       "reason": "Postmaterialismus ist eine Verschiebung der Prioritäten, kein Konsumverzicht."
+      },
+      {
+       "text": "In Krisenzeiten werden materielle Werte für alle Menschen immer unwichtiger.",
+       "reason": "In Krisen gewinnen materielle Werte eher wieder an Gewicht."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9APVBA36MPH8XKQYF",
+     "slug": "pf12-wandel-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nenne drei Formen gesellschaftlichen Wandels in Deutschland mit je einem Beispiel.",
+     "concept": "Wertewandel: Junge Beschäftigte fragen nach Sinn und flexiblen Arbeitszeiten. Demografischer Wandel: Auf einen Rentner kommen weniger Erwerbstätige. Wandel der Lebensformen: Patchwork- und Regenbogenfamilien werden selbstverständlicher.",
+     "sample_solution": "Wertewandel: Junge Beschäftigte fragen nach Sinn und flexiblen Arbeitszeiten. Demografischer Wandel: Auf einen Rentner kommen weniger Erwerbstätige. Wandel der Lebensformen: Patchwork- und Regenbogenfamilien werden selbstverständlicher.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wandel"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ818J0CGHPFY6KER15",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ818J0CGHPFY6KER15",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-geschlechterrollen",
+   "title": "Vielfalt der Geschlechterrollen",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-geschlechterrollen",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9A75DVT761FPEB788",
+     "slug": "pf12-geschlechterrollen-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was wurde 1994 in Artikel 3 Absatz 2 GG ergänzt?",
+     "concept": "Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-geschlechterrollen",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung.",
+       "Frauen dürfen erstmals ohne Zustimmung des Ehemanns wählen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Frauen dürfen erstmals ohne Zustimmung des Ehemanns wählen.",
+       "reason": "Das Frauenwahlrecht gibt es seit 1918; mit dem Ehemann hat es nichts zu tun."
+      },
+      {
+       "text": "Gleichgeschlechtliche Paare dürfen erstmals standesamtlich heiraten.",
+       "reason": "Die Ehe für alle wurde 2017 im BGB eingeführt."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9KB4GAA8Y8A6SPCBP",
+     "slug": "pf12-geschlechterrollen-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie hat sich das Selbstverständnis von Frauen und Männern seit den 1970er-Jahren verändert?",
+     "concept": "Frauen machen häufiger Abitur und sind viel öfter erwerbstätig, wenn auch oft in Teilzeit. Männer verstehen sich zunehmend als aktive Väter; seit 2007 fördern Partnermonate beim Elterngeld die Elternzeit von Vätern.",
+     "sample_solution": "Frauen machen häufiger Abitur und sind viel öfter erwerbstätig, wenn auch oft in Teilzeit. Männer verstehen sich zunehmend als aktive Väter; seit 2007 fördern Partnermonate beim Elterngeld die Elternzeit von Vätern.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-geschlechterrollen"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ83BVZAFDMMZYD5571",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ83BVZAFDMMZYD5571",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-migration",
+   "title": "Migration und Integration in der eigenen Lebenswelt",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-migration",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ92W1GQ1ENNSMVW1V3",
+     "slug": "pf12-migration-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was änderte die Reform des Staatsangehörigkeitsrechts 2024 bei der Einbürgerung?",
+     "concept": "Die bisherige Staatsangehörigkeit muss grundsätzlich nicht mehr aufgegeben werden.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-migration",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die bisherige Staatsangehörigkeit muss grundsätzlich nicht mehr aufgegeben werden.",
+       "Eine Einbürgerung ist nur noch für Menschen aus EU-Staaten möglich."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Eine Einbürgerung ist nur noch für Menschen aus EU-Staaten möglich.",
+       "reason": "Die Reform hat die Einbürgerung nicht auf EU-Bürger beschränkt."
+      },
+      {
+       "text": "Wer ein Jahr in Deutschland lebt, wird automatisch eingebürgert.",
+       "reason": "Eine automatische Einbürgerung nach einem Jahr gibt es nicht."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ92DS7XB57TP4Q79HE",
+     "slug": "pf12-migration-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Woran zeigt sich gelungene Integration, und was erschwert sie?",
+     "concept": "Gelungen ist Integration, wenn Zugewanderte gleichberechtigt an Bildung, Arbeit und Politik teilhaben, etwa Abschlüsse machen oder sich engagieren. Erschwert wird sie durch Sprachbarrieren, fehlende Anerkennung von Abschlüssen und Diskriminierung.",
+     "sample_solution": "Gelungen ist Integration, wenn Zugewanderte gleichberechtigt an Bildung, Arbeit und Politik teilhaben, etwa Abschlüsse machen oder sich engagieren. Erschwert wird sie durch Sprachbarrieren, fehlende Anerkennung von Abschlüssen und Diskriminierung.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-migration"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8308ST1YGQWV654WE",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8308ST1YGQWV654WE",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-lebensalter",
+   "title": "Kindheit, Erwerbsleben, Alter: Lebensphasen im Wandel",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensalter",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9T0NWF08C5W2Y1CR2",
+     "slug": "pf12-lebensalter-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Auf welches Alter steigt die Regelaltersgrenze der Rente bis 2031?",
+     "concept": "Auf 67 Jahre.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensalter",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Auf 67 Jahre.",
+       "Auf 70 Jahre."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Auf 70 Jahre.",
+       "reason": "Eine Anhebung über 67 hinaus ist nicht beschlossen."
+      },
+      {
+       "text": "Auf 63 Jahre.",
+       "reason": "Mit 63 ist nur unter Bedingungen eine vorgezogene Rente möglich."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9KWT4SFJQJEP1VEK8",
+     "slug": "pf12-lebensalter-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie haben sich Jugend, Erwerbsbiografie und Alter verändert?",
+     "concept": "Die Jugend dauert durch längere Bildungswege länger. Erwerbsbiografien werden vielfältiger, mit Wechseln, Weiterbildung und Brüchen. Das Alter dauert dank höherer Lebenserwartung länger und ist oft lange aktiv.",
+     "sample_solution": "Die Jugend dauert durch längere Bildungswege länger. Erwerbsbiografien werden vielfältiger, mit Wechseln, Weiterbildung und Brüchen. Das Alter dauert dank höherer Lebenserwartung länger und ist oft lange aktiv.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-lebensalter"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8BG9EARZRTCXHTP3Z",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8BG9EARZRTCXHTP3Z",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-sozialisation",
+   "title": "Sozialisation, Familie und lebenslanges Lernen",
+   "domain": "pug/lb3",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-sozialisation",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb3",
+     "topic_title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9GH3SMB3CDY55W3KH",
+     "slug": "pf12-sozialisation-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was unterscheidet primäre und sekundäre Sozialisation?",
+     "concept": "Die primäre geschieht vor allem in der Familie, die sekundäre in Kita, Schule und Beruf.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-sozialisation",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die primäre geschieht vor allem in der Familie, die sekundäre in Kita, Schule und Beruf.",
+       "Die primäre geschieht in der Schule, die sekundäre erst im Ruhestand."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die primäre geschieht in der Schule, die sekundäre erst im Ruhestand.",
+       "reason": "Die Familie ist die erste und prägendste Instanz."
+      },
+      {
+       "text": "Die primäre betrifft nur Jungen, die sekundäre nur Mädchen.",
+       "reason": "Sozialisationsphasen gelten für alle Menschen gleich."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9SQT5NMM8G1E97GNR",
+     "slug": "pf12-sozialisation-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Warum gilt frühe Förderung in Kita und Ganztag als Mittel für mehr Chancengleichheit?",
+     "concept": "Sie gibt Kindern aus Familien mit wenig Bildung oder anderer Familiensprache früh sprachliche Anregung und Unterstützung, die zu Hause fehlen kann. Das wirkt nur mit genügend qualifiziertem Personal.",
+     "sample_solution": "Sie gibt Kindern aus Familien mit wenig Bildung oder anderer Familiensprache früh sprachliche Anregung und Unterstützung, die zu Hause fehlen kann. Das wirkt nur mit genügend qualifiziertem Personal.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-sozialisation"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ8KBW3XQNHVYKKH5NH",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ8KBW3XQNHVYKKH5NH",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-medienfunktionen",
+   "title": "Funktionen der Medien im Vergleich",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienfunktionen",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.1",
+     "topic_title": "Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9X16GFCY9EH7A5Y38",
+     "slug": "pf12-medienfunktionen-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum werden Medien in Demokratien als vierte Gewalt bezeichnet?",
+     "concept": "Weil sie Regierung, Parlament und Justiz durch Recherche und Öffentlichkeit kontrollieren.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienfunktionen",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Weil sie Regierung, Parlament und Justiz durch Recherche und Öffentlichkeit kontrollieren.",
+       "Weil sie im Grundgesetz als viertes Verfassungsorgan ausdrücklich genannt werden."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Weil sie im Grundgesetz als viertes Verfassungsorgan ausdrücklich genannt werden.",
+       "reason": "Medien sind kein Verfassungsorgan; die Bezeichnung ist bildlich."
+      },
+      {
+       "text": "Weil sie Gesetze erlassen dürfen, wenn das Parlament untätig bleibt.",
+       "reason": "Medien haben keine staatliche Gewalt."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9QD5QTSYJSZM4NNXN",
+     "slug": "pf12-medienfunktionen-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie unterscheidet sich die Funktion der Medien in Deutschland und in China?",
+     "concept": "In Deutschland informieren Medien, ermöglichen Meinungsbildung und kontrollieren den Staat. In China kontrolliert die Kommunistische Partei die Medien, sperrt ausländische Plattformen und lässt Kritik löschen; Medien sollen Zustimmung erzeugen.",
+     "sample_solution": "In Deutschland informieren Medien, ermöglichen Meinungsbildung und kontrollieren den Staat. In China kontrolliert die Kommunistische Partei die Medien, sperrt ausländische Plattformen und lässt Kritik löschen; Medien sollen Zustimmung erzeugen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienfunktionen"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ936Q8DJNR62GT152V",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ936Q8DJNR62GT152V",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-medienordnung",
+   "title": "Medienordnung, Staat und Medienstandort Bayern",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienordnung",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ8KBW3XQNHVYKKH5NH",
+     "reason": "Baut auf „Funktionen der Medien im Vergleich“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.1",
+     "topic_title": "Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9024PMAH7551EZ873",
+     "slug": "pf12-medienordnung-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was ist die Besonderheit des Rundfunks in Bayern?",
+     "concept": "Auch private Programme laufen unter öffentlich-rechtlicher Trägerschaft der BLM.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienordnung",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Auch private Programme laufen unter öffentlich-rechtlicher Trägerschaft der BLM.",
+       "In Bayern gibt es keinerlei privaten Rundfunk, nur den Bayerischen Rundfunk."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "In Bayern gibt es keinerlei privaten Rundfunk, nur den Bayerischen Rundfunk.",
+       "reason": "Private Sender gibt es, aber unter dem Dach der Landeszentrale."
+      },
+      {
+       "text": "Die Staatsregierung leitet den Bayerischen Rundfunk direkt.",
+       "reason": "Das widerspräche der Rundfunkfreiheit und dem Gebot der Staatsferne."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9CX2B04JNTSTXW0CA",
+     "slug": "pf12-medienordnung-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was bedeutet das duale Rundfunksystem, und was verlangt das Gebot der Staatsferne?",
+     "concept": "Beitragsfinanzierte öffentlich-rechtliche Sender mit Programmauftrag bestehen neben werbefinanzierten privaten Sendern. Der Staat setzt nur den Rahmen; in den Aufsichtsgremien darf der Anteil staatsnaher Mitglieder ein Drittel nicht übersteigen.",
+     "sample_solution": "Beitragsfinanzierte öffentlich-rechtliche Sender mit Programmauftrag bestehen neben werbefinanzierten privaten Sendern. Der Staat setzt nur den Rahmen; in den Aufsichtsgremien darf der Anteil staatsnaher Mitglieder ein Drittel nicht übersteigen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-medienordnung"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ95MHP0HYM5MRWYQWF",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ95MHP0HYM5MRWYQWF",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-kultur",
+   "title": "Was ist Kultur? Alltagskultur und Regionalkultur in Bayern",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kultur",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.2",
+     "topic_title": "Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ99SXH839FQKSHVPGB",
+     "slug": "pf12-kultur-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was umfasst der weite Kulturbegriff?",
+     "concept": "Alle von Menschen gestalteten Lebensweisen wie Sprache, Werte, Bräuche und Kleidung.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kultur",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Alle von Menschen gestalteten Lebensweisen wie Sprache, Werte, Bräuche und Kleidung.",
+       "Nur Kunstwerke, die in Museen, Opern und Theatern gezeigt werden."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Nur Kunstwerke, die in Museen, Opern und Theatern gezeigt werden.",
+       "reason": "Das ist der enge Kulturbegriff der Hochkultur."
+      },
+      {
+       "text": "Nur Traditionen, die mindestens hundert Jahre alt sind.",
+       "reason": "Auch neue Alltags- und Jugendkulturen gehören dazu."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ96RSPZDXPZW7TW5VB",
+     "slug": "pf12-kultur-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie stiften Alltags- und Regionalkultur Identität?",
+     "concept": "Gemeinsame Zeichen, Rituale und Ausdrucksformen schaffen Zugehörigkeit, etwa in Jugendkulturen, im Sportverein oder bei regionalen Bräuchen wie Kirchweih und Maibaum. In Bayern zeigen Regionalkulturen dabei Kontinuität und Wandel zugleich.",
+     "sample_solution": "Gemeinsame Zeichen, Rituale und Ausdrucksformen schaffen Zugehörigkeit, etwa in Jugendkulturen, im Sportverein oder bei regionalen Bräuchen wie Kirchweih und Maibaum. In Bayern zeigen Regionalkulturen dabei Kontinuität und Wandel zugleich.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kultur"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ95RF99N3MRQGMBQ6X",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ95RF99N3MRQGMBQ6X",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-kunstfreiheit",
+   "title": "Kunstfreiheit und Kulturpolitik im Vergleich",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kunstfreiheit",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ95MHP0HYM5MRWYQWF",
+     "reason": "Baut auf „Was ist Kultur? Alltagskultur und Regionalkultur in Bayern“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.2",
+     "topic_title": "Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9T18Q12NQ8XN7VNWA",
+     "slug": "pf12-kunstfreiheit-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was bedeutet es, dass die Kunstfreiheit ohne Gesetzesvorbehalt gilt?",
+     "concept": "Sie kann nur durch andere Werte der Verfassung begrenzt werden, nicht durch einfaches Gesetz.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kunstfreiheit",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Sie kann nur durch andere Werte der Verfassung begrenzt werden, nicht durch einfaches Gesetz.",
+       "Kunst darf nie eingeschränkt werden, auch nicht zum Schutz anderer Menschen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Kunst darf nie eingeschränkt werden, auch nicht zum Schutz anderer Menschen.",
+       "reason": "Andere Verfassungswerte wie das Persönlichkeitsrecht können sie begrenzen."
+      },
+      {
+       "text": "Der Bundestag darf sie jederzeit mit einfacher Mehrheit einschränken.",
+       "reason": "Gerade das schließt der fehlende Gesetzesvorbehalt aus."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9SDZA2AP5EZNCC0SH",
+     "slug": "pf12-kunstfreiheit-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie wirken sich Entscheidungen über Kunst in Deutschland und in Russland auf Künstler aus?",
+     "concept": "In Deutschland ist auch provozierende Kunst geschützt, und unabhängige Jurys vergeben Fördergeld. In Russland drohen für regierungskritische Kunst Haft und Verfolgung, wie die Verurteilung von Pussy Riot 2012 zeigt.",
+     "sample_solution": "In Deutschland ist auch provozierende Kunst geschützt, und unabhängige Jurys vergeben Fördergeld. In Russland drohen für regierungskritische Kunst Haft und Verfolgung, wie die Verurteilung von Pussy Riot 2012 zeigt.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-kunstfreiheit"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ985S4JNS1V9ZJ0Q8C",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ985S4JNS1V9ZJ0Q8C",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-wirtschaftssysteme",
+   "title": "Wirtschaftssysteme als Bedingung der Lebensgestaltung",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wirtschaftssysteme",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.3",
+     "topic_title": "Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9J6Y73QZVZWG57YZZ",
+     "slug": "pf12-wirtschaftssysteme-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was unterscheidet die Soziale Marktwirtschaft von der freien Marktwirtschaft?",
+     "concept": "Der Staat sichert den Wettbewerb und sorgt für sozialen Ausgleich.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wirtschaftssysteme",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Der Staat sichert den Wettbewerb und sorgt für sozialen Ausgleich.",
+       "Der Staat legt in der Sozialen Marktwirtschaft alle Preise fest."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Der Staat legt in der Sozialen Marktwirtschaft alle Preise fest.",
+       "reason": "Preise bilden sich am Markt; Preisplanung kennzeichnet die Planwirtschaft."
+      },
+      {
+       "text": "In der Sozialen Marktwirtschaft gibt es kein privates Eigentum.",
+       "reason": "Privateigentum ist ihre Grundlage."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ90TKTMSNEMEQESWFH",
+     "slug": "pf12-wirtschaftssysteme-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie beeinflusst das Wirtschaftssystem die Lebensgestaltung des Einzelnen?",
+     "concept": "Es bestimmt, wie frei man Beruf, Konsum und Unternehmensgründung wählt und wie gut man gegen Krankheit, Arbeitslosigkeit und Alter abgesichert ist. Die Soziale Marktwirtschaft verbindet Freiheit mit Absicherung, die USA betonen Freiheit, China staatliche Lenkung.",
+     "sample_solution": "Es bestimmt, wie frei man Beruf, Konsum und Unternehmensgründung wählt und wie gut man gegen Krankheit, Arbeitslosigkeit und Alter abgesichert ist. Die Soziale Marktwirtschaft verbindet Freiheit mit Absicherung, die USA betonen Freiheit, China staatliche Lenkung.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-wirtschaftssysteme"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9V0J5SYG6MSAZW7S5",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9V0J5SYG6MSAZW7S5",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-arbeitswelt",
+   "title": "Arbeitsmarkt im Wandel: Globalisierung, Tarifpartner, Standort Bayern",
+   "domain": "pug/lb4",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-arbeitswelt",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ985S4JNS1V9ZJ0Q8C",
+     "reason": "Baut auf „Wirtschaftssysteme als Bedingung der Lebensgestaltung“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb4",
+     "topic_title": "Einflussfaktoren auf die Lebenswirklichkeit"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb4.3",
+     "topic_title": "Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9FRYHQMBV5RDVCC7R",
+     "slug": "pf12-arbeitswelt-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was bedeutet Tarifautonomie nach Artikel 9 Absatz 3 GG?",
+     "concept": "Gewerkschaften und Arbeitgeberverbände regeln Löhne selbst, ohne staatliche Vorgaben.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-arbeitswelt",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Gewerkschaften und Arbeitgeberverbände regeln Löhne selbst, ohne staatliche Vorgaben.",
+       "Der Staat legt für jede Branche die Löhne in einem Gesetz fest."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Der Staat legt für jede Branche die Löhne in einem Gesetz fest.",
+       "reason": "Der Staat setzt nur Untergrenzen wie den Mindestlohn."
+      },
+      {
+       "text": "Jeder Beschäftigte muss seinen Lohn ausschließlich allein aushandeln.",
+       "reason": "Tarifverträge gelten kollektiv für viele Beschäftigte."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ908DYPJ5S7ZWE68TH",
+     "slug": "pf12-arbeitswelt-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Rahmenbedingungen prägen den Arbeitsmarkt in Bayern?",
+     "concept": "Globalisierung schafft Exportarbeitsplätze und Abhängigkeiten. Strukturwandel durch Digitalisierung und Elektromobilität verändert Berufe. Tarifpartner und der Mindestlohn von 13,90 € seit 2026 setzen Löhne und Untergrenzen.",
+     "sample_solution": "Globalisierung schafft Exportarbeitsplätze und Abhängigkeiten. Strukturwandel durch Digitalisierung und Elektromobilität verändert Berufe. Tarifpartner und der Mindestlohn von 13,90 € seit 2026 setzen Löhne und Untergrenzen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-arbeitswelt"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ91V72ECKX6YXXC2JC",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ91V72ECKX6YXXC2JC",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-konfliktfelder",
+   "title": "Internationale Konflikte analysieren",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-konfliktfelder",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9DMX3SPQHV4JKSAR1",
+     "slug": "pf12-konfliktfelder-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum konnte der UN-Sicherheitsrat 2022 den russischen Angriff auf die Ukraine nicht verurteilen?",
+     "concept": "Russland ist ständiges Mitglied und legte sein Veto ein.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-konfliktfelder",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Russland ist ständiges Mitglied und legte sein Veto ein.",
+       "Die Ukraine ist kein Mitglied der Vereinten Nationen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die Ukraine ist kein Mitglied der Vereinten Nationen.",
+       "reason": "Die Ukraine ist Gründungsmitglied der Vereinten Nationen."
+      },
+      {
+       "text": "Der Sicherheitsrat befasst sich nicht mit Konflikten in Europa.",
+       "reason": "Er ist für Frieden und Sicherheit weltweit zuständig."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ92RJ2YDS5QS1F7KPC",
+     "slug": "pf12-konfliktfelder-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Nach welchen Schritten analysierst du einen internationalen Konflikt?",
+     "concept": "Konfliktgegenstand bestimmen, Akteure in einer Konfliktkarte darstellen, ihre Interessen und Machtmittel herausarbeiten, Ursachen und Verlauf beschreiben und zuletzt Lösungsansätze und die Rolle internationaler Organisationen beurteilen.",
+     "sample_solution": "Konfliktgegenstand bestimmen, Akteure in einer Konfliktkarte darstellen, ihre Interessen und Machtmittel herausarbeiten, Ursachen und Verlauf beschreiben und zuletzt Lösungsansätze und die Rolle internationaler Organisationen beurteilen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-konfliktfelder"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ94Z1DW1VTHYJBEJWE",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ94Z1DW1VTHYJBEJWE",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-eu-akteur",
+   "title": "Die EU als internationaler Akteur",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-eu-akteur",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ91V72ECKX6YXXC2JC",
+     "reason": "Baut auf „Internationale Konflikte analysieren“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9Q06B5D5D10EJJ697",
+     "slug": "pf12-eu-akteur-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum kann ein einzelner Staat Sanktionsbeschlüsse der EU verzögern?",
+     "concept": "Beschlüsse der Gemeinsamen Außen- und Sicherheitspolitik fallen meist einstimmig.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-eu-akteur",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Beschlüsse der Gemeinsamen Außen- und Sicherheitspolitik fallen meist einstimmig.",
+       "Das Europäische Parlament muss jeden Sanktionsbeschluss einzeln genehmigen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Das Europäische Parlament muss jeden Sanktionsbeschluss einzeln genehmigen.",
+       "reason": "In der GASP entscheidet der Rat, nicht das Parlament."
+      },
+      {
+       "text": "Sanktionen der EU treten nur mit Zustimmung der Vereinten Nationen in Kraft.",
+       "reason": "Die EU kann eigenständig Sanktionen beschließen."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9CSMB1HGZW5S3K42D",
+     "slug": "pf12-eu-akteur-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wo ist die EU international stark, und wo stößt sie an Grenzen?",
+     "concept": "Als Handelsmacht spricht sie mit einer Stimme und setzt weltweit Standards. In der Außen- und Sicherheitspolitik braucht sie meist Einstimmigkeit, hat keine eigene Armee und ist auf die Einigkeit ihrer Mitglieder angewiesen.",
+     "sample_solution": "Als Handelsmacht spricht sie mit einer Stimme und setzt weltweit Standards. In der Außen- und Sicherheitspolitik braucht sie meist Einstimmigkeit, hat keine eigene Armee und ist auf die Einigkeit ihrer Mitglieder angewiesen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-eu-akteur"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9RFCZP3DG05J2J8E9",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9RFCZP3DG05J2J8E9",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-uno",
+   "title": "Die Vereinten Nationen: Anspruch und Grenzen",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-uno",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ91V72ECKX6YXXC2JC",
+     "reason": "Baut auf „Internationale Konflikte analysieren“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9HYMM09W2EKKQEKQQ",
+     "slug": "pf12-uno-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Wann ist ein Beschluss des UN-Sicherheitsrats in einer Sachfrage angenommen?",
+     "concept": "Bei mindestens neun Ja-Stimmen ohne Gegenstimme eines ständigen Mitglieds.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-uno",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Bei mindestens neun Ja-Stimmen ohne Gegenstimme eines ständigen Mitglieds.",
+       "Bei einfacher Mehrheit der 193 Mitglieder der Generalversammlung."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Bei einfacher Mehrheit der 193 Mitglieder der Generalversammlung.",
+       "reason": "Die Generalversammlung beschließt nur Empfehlungen."
+      },
+      {
+       "text": "Nur wenn alle fünfzehn Mitglieder ausdrücklich zustimmen.",
+       "reason": "Neun Ja-Stimmen genügen; Enthaltungen blockieren nicht."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9194XWJ897T3FT3ZT",
+     "slug": "pf12-uno-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Was begrenzt die Wirksamkeit der Vereinten Nationen?",
+     "concept": "Das Veto der fünf ständigen Mitglieder blockiert den Sicherheitsrat, wenn sie oder Verbündete betroffen sind. Die UNO hat keine eigenen Truppen, hängt von Beiträgen ab, und ihre Zusammensetzung spiegelt die Welt von 1945.",
+     "sample_solution": "Das Veto der fünf ständigen Mitglieder blockiert den Sicherheitsrat, wenn sie oder Verbündete betroffen sind. Die UNO hat keine eigenen Truppen, hängt von Beiträgen ab, und ihre Zusammensetzung spiegelt die Welt von 1945.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-uno"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9Y40A2H4RHZH73DV4",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9Y40A2H4RHZH73DV4",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-ngos",
+   "title": "Nichtregierungsorganisationen in der internationalen Politik",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ngos",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9WXRWJCN7RT1X3WP9",
+     "slug": "pf12-ngos-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Worauf beruht die Legitimität einer internationalen NGO?",
+     "concept": "Auf Unabhängigkeit, Transparenz über Finanzierung und Ziele sowie Fachkompetenz.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ngos",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Auf Unabhängigkeit, Transparenz über Finanzierung und Ziele sowie Fachkompetenz.",
+       "Auf einem Wahlmandat der Bevölkerung, das alle vier Jahre erneuert wird."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Auf einem Wahlmandat der Bevölkerung, das alle vier Jahre erneuert wird.",
+       "reason": "NGOs werden nicht gewählt; sie vertreten Anliegen, nicht das Volk."
+      },
+      {
+       "text": "Auf der Zahl ihrer Anhängerinnen und Anhänger in sozialen Netzwerken.",
+       "reason": "Reichweite ersetzt weder Unabhängigkeit noch Sachkunde."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ90KSF96SR1KVSG2CH",
+     "slug": "pf12-ngos-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Funktionen erfüllen NGOs in der internationalen Politik?",
+     "concept": "Sie setzen Themen auf die Tagesordnung, kontrollieren Staaten als Watchdog, leisten Hilfe vor Ort und bringen Fachwissen in Verhandlungen ein. Die Kampagne gegen Atomwaffen erhielt dafür 2017 den Friedensnobelpreis.",
+     "sample_solution": "Sie setzen Themen auf die Tagesordnung, kontrollieren Staaten als Watchdog, leisten Hilfe vor Ort und bringen Fachwissen in Verhandlungen ein. Die Kampagne gegen Atomwaffen erhielt dafür 2017 den Friedensnobelpreis.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-ngos"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ95KZC1ZJWG7100V44",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ95KZC1ZJWG7100V44",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-deutschland-rolle",
+   "title": "Deutschlands Rolle in der internationalen Politik",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-deutschland-rolle",
+   "prerequisites": [
+    {
+     "atom_id": "01M9QRWGJ9RFCZP3DG05J2J8E9",
+     "reason": "Baut auf „Die Vereinten Nationen: Anspruch und Grenzen“ auf."
+    }
+   ],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ93TG3PQH8NAZE13SG",
+     "slug": "pf12-deutschland-rolle-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was beschlossen die NATO-Staaten 2025 in Den Haag?",
+     "concept": "Bis 2035 jährlich 5 % der Wirtschaftsleistung für Verteidigung und Sicherheit.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-deutschland-rolle",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Bis 2035 jährlich 5 % der Wirtschaftsleistung für Verteidigung und Sicherheit.",
+       "Die Auflösung der NATO zugunsten einer gemeinsamen EU-Armee bis 2035."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die Auflösung der NATO zugunsten einer gemeinsamen EU-Armee bis 2035.",
+       "reason": "Die NATO besteht fort; beschlossen wurde ein neues Ausgabenziel."
+      },
+      {
+       "text": "Eine Obergrenze der Verteidigungsausgaben von 1 % der Wirtschaftsleistung.",
+       "reason": "Das Ziel wurde erhöht, nicht begrenzt."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9QZ8KWNYFQ9NNNV8J",
+     "slug": "pf12-deutschland-rolle-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wo zeigt sich bei Deutschlands internationaler Rolle eine Spannung zwischen Anspruch und Umsetzbarkeit?",
+     "concept": "Deutschland bekennt sich etwa zum Ziel, 0,7 % des Bruttonationaleinkommens für Entwicklungszusammenarbeit auszugeben, hat es aber nur zeitweise erreicht. Auch ein ständiger Sitz im Sicherheitsrat hängt von der Zustimmung anderer ab.",
+     "sample_solution": "Deutschland bekennt sich etwa zum Ziel, 0,7 % des Bruttonationaleinkommens für Entwicklungszusammenarbeit auszugeben, hat es aber nur zeitweise erreicht. Auch ein ständiger Sitz im Sicherheitsrat hängt von der Zustimmung anderer ab.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-deutschland-rolle"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9TYH3AWCYN8VAPZRY",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9TYH3AWCYN8VAPZRY",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-globalisierung",
+   "title": "Globalisierung versus Regionalisierung",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-globalisierung",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ97M5B78T2H2MEHFQM",
+     "slug": "pf12-globalisierung-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Was ist ein zentrales Ziel der Regionalisierung von Lieferketten?",
+     "concept": "Abhängigkeiten verringern und die Versorgung in Krisen sichern.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-globalisierung",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Abhängigkeiten verringern und die Versorgung in Krisen sichern.",
+       "Den Handel mit allen anderen Ländern vollständig einstellen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Den Handel mit allen anderen Ländern vollständig einstellen.",
+       "reason": "Regionalisierung streut Risiken, sie beendet den Welthandel nicht."
+      },
+      {
+       "text": "Produkte immer am billigsten Standort der Welt herstellen.",
+       "reason": "Das ist die Logik weltweiter Arbeitsteilung, nicht der Regionalisierung."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9GAGQ9SH3W8R7R244",
+     "slug": "pf12-globalisierung-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Welche Risiken globaler Abhängigkeiten zeigten die Krisen seit 2020?",
+     "concept": "In der Pandemie fehlten Masken und Medikamente aus Asien, nach dem Angriff auf die Ukraine stiegen die Energiepreise wegen der Abhängigkeit von russischem Gas, und 2025 trafen höhere US-Zölle bayerische Exporteure.",
+     "sample_solution": "In der Pandemie fehlten Masken und Medikamente aus Asien, nach dem Angriff auf die Ukraine stiegen die Energiepreise wegen der Abhängigkeit von russischem Gas, und 2025 trafen höhere US-Zölle bayerische Exporteure.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-globalisierung"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9J4DJE12S1X0F8VMK",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9J4DJE12S1X0F8VMK",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-oekologie",
+   "title": "Klimawandel als globale Herausforderung",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-oekologie",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ935453X0931KPEJ24",
+     "slug": "pf12-oekologie-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Welches Ziel setzt das Pariser Abkommen von 2015?",
+     "concept": "Die Erwärmung deutlich unter 2 °C halten und möglichst auf 1,5 °C begrenzen.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-oekologie",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die Erwärmung deutlich unter 2 °C halten und möglichst auf 1,5 °C begrenzen.",
+       "Die Erwärmung bis 2030 vollständig rückgängig machen."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die Erwärmung bis 2030 vollständig rückgängig machen.",
+       "reason": "Bereits eingetretene Erwärmung lässt sich so schnell nicht umkehren."
+      },
+      {
+       "text": "Den Ausstoß von Treibhausgasen ab 2015 sofort weltweit verbieten.",
+       "reason": "Das Abkommen setzt nationale Ziele, kein sofortiges Verbot."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9YQB2QPKJ5YA5MX8C",
+     "slug": "pf12-oekologie-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Warum hat das Bundesverfassungsgericht 2021 Klimaschutz mit Generationengerechtigkeit verbunden?",
+     "concept": "Das damalige Gesetz verschob die Last der Emissionsminderung zu sehr auf die Zeit nach 2030. Damit drohten jungen Menschen später drastische Einschränkungen ihrer Freiheit; der Gesetzgeber musste nachbessern.",
+     "sample_solution": "Das damalige Gesetz verschob die Last der Emissionsminderung zu sehr auf die Zeit nach 2030. Damit drohten jungen Menschen später drastische Einschränkungen ihrer Freiheit; der Gesetzgeber musste nachbessern.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-oekologie"
+    }
+   ]
+  },
+  {
+   "id": "01M9QRWGJ9Y3AF16VW0GNZTW19",
+   "atom_uri": "urn:zam:atom:01M9QRWGJ9Y3AF16VW0GNZTW19",
+   "namespace": "zam-academy-politik-fos-12",
+   "slug": "pf12-bevoelkerung",
+   "title": "Globale Bevölkerungsentwicklung",
+   "domain": "pug/lb5",
+   "reduction": "formal",
+   "typical_age_min": 17,
+   "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-bevoelkerung",
+   "prerequisites": [],
+   "curricula": [
+    {
+     "provider": "zam-academy",
+     "subject": "politik-fos-12",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+    },
+    {
+     "provider": "lehrplanplus-bayern",
+     "school_type": "fos",
+     "grade": 12,
+     "subject": "pug",
+     "topic_code": "lb5",
+     "topic_title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+     "exam_relevant": false
+    }
+   ],
+   "practice_items": [
+    {
+     "id": "01M9QRWGJ9H3Y18R1JR5QS6D9W",
+     "slug": "pf12-bevoelkerung-check",
+     "language": "de",
+     "tier": "tier1_fast",
+     "bloom_level": 1,
+     "question": "Warum wächst eine Bevölkerung in der zweiten Phase des demografischen Übergangs schnell?",
+     "concept": "Die Sterberate sinkt bereits, während die Geburtenrate noch hoch bleibt.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-bevoelkerung",
+     "fast_check": {
+      "type": "binary_choice",
+      "options": [
+       "Die Sterberate sinkt bereits, während die Geburtenrate noch hoch bleibt.",
+       "Die Geburtenrate sinkt stark, während die Sterberate deutlich steigt."
+      ],
+      "correct_index": 0
+     },
+     "choice_distractors": [
+      {
+       "text": "Die Geburtenrate sinkt stark, während die Sterberate deutlich steigt.",
+       "reason": "Das würde die Bevölkerung schrumpfen lassen."
+      },
+      {
+       "text": "In dieser Phase wandern besonders viele Menschen ein.",
+       "reason": "Das Modell beschreibt natürliche Bevölkerungsbewegung ohne Wanderungen."
+      }
+     ]
+    },
+    {
+     "id": "01M9QRWGJ9BK364DZ91C7MC8DX",
+     "slug": "pf12-bevoelkerung-recall",
+     "language": "de",
+     "tier": "tier2_synthesis",
+     "bloom_level": 2,
+     "question": "Wie hat sich die natürliche Bevölkerungsentwicklung in Deutschland seit 1972 entwickelt?",
+     "concept": "Seit 1972 sterben in Deutschland jedes Jahr mehr Menschen, als geboren werden. Die Bevölkerung altert und wächst nur, wenn die Zuwanderung diesen Sterbeüberschuss ausgleicht; Mitte der 1980er-Jahre und von 2003 bis 2010 sank sie.",
+     "sample_solution": "Seit 1972 sterben in Deutschland jedes Jahr mehr Menschen, als geboren werden. Die Bevölkerung altert und wächst nur, wenn die Zuwanderung diesen Sterbeüberschuss ausgleicht; Mitte der 1980er-Jahre und von 2003 bis 2010 sank sie.",
+     "source_link": "https://academy.zam-os.org/politik-fos-12/#lesson=pf12-bevoelkerung"
+    }
+   ]
+  }
+ ]
+}

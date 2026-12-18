@@ -1,0 +1,3828 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-fos-11",
+	"version": "2026.12.2",
+	"title": "Deutsch 11 Fachoberschule (ZAM Academy)",
+	"description": "59 Lektionen und 118 Wiederholungsfragen für Deutsch in Jahrgangsstufe 11 an der Fachoberschule in Bayern (Vorklasse, alle Ausbildungsrichtungen).",
+	"publisher": "ZAM Academy",
+	"published_at": "2026-12-07T12:00:00Z",
+	"sources": [
+		{
+			"uri": "https://academy.zam-os.org/deutsch-fos-11/",
+			"label": "ZAM Academy · Deutsch 11 Fachoberschule",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/deutsch/gueltig_ab_26_27",
+			"label": "LehrplanPLUS · Deutsch 11, Fachoberschule (gültig ab Schuljahr 2026/27)",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_Verwandlung",
+			"label": "Franz Kafka · Die Verwandlung (1915) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Vor_dem_Gesetz",
+			"label": "Franz Kafka · Vor dem Gesetz (1915) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Ein_Hungerkünstler",
+			"label": "Franz Kafka · Ein Hungerkünstler (1922) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/An_Anna_Blume",
+			"label": "Kurt Schwitters · An Anna Blume (1919) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Weltende",
+			"label": "Jakob van Hoddis · Weltende (1911) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Grodek",
+			"label": "Georg Trakl · Grodek (1914) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Ratschläge_für_einen_schlechten_Redner",
+			"label": "Kurt Tucholsky · Ratschläge für einen schlechten Redner (1930) · Wikisource",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"checked": "2026-12-07"
+		},
+		{
+			"uri": "https://www.dwds.de/",
+			"label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+			"checked": "2026-12-07"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M992HDNHDJACFGZR84VMD6DV",
+			"atom_uri": "urn:zam:atom:01M992HDNHDJACFGZR84VMD6DV",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-zuhoeren-mitschrift",
+			"title": "Zuhören, mitschreiben, zurückmelden",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zuhoeren-mitschrift",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNH89N1XMY741KE6FTN",
+					"slug": "dfos11-zuhoeren-mitschrift-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welchen ersten Schritt verlangt verstehendes Zuhören vor dem eigenen Einwand?",
+					"concept": "Aussage, Intention und Argumentation genau wiedergeben",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zuhoeren-mitschrift",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aussage, Intention und Argumentation genau wiedergeben",
+							"Die eigene Gegenposition möglichst früh einbringen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHRPX5XNT75ZQ1G1CS",
+					"slug": "dfos11-zuhoeren-mitschrift-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Ebenen hältst du beim aufmerksamen Zuhören eines längeren Beitrags auseinander?",
+					"concept": "Aussage, Intention und Argumentation",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zuhoeren-mitschrift",
+					"sample_solution": "Ich erfasse zuerst die zentrale Behauptung (Aussage), erkenne das verfolgte Ziel (Intention) und prüfe die Begründungen oder Beispiele (Argumentation), bevor ich wertschätzend und sachlich antworte."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNH5QN4NNFE7V5BQQW1",
+			"atom_uri": "urn:zam:atom:01M992HDNH5QN4NNFE7V5BQQW1",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-hoertext-position",
+			"title": "Hörtexte zusammenfassen und Position beziehen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-hoertext-position",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHDJACFGZR84VMD6DV"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHFE16C3QK0RGTQG70",
+					"slug": "dfos11-hoertext-position-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Schritte brauchst du nach dem Zuhören eines komplexeren Beitrags?",
+					"concept": "Inhalt fassen, Intention klären, eigene Position entwickeln",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-hoertext-position",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Inhalt fassen, Intention klären, eigene Position entwickeln",
+							"Die eigene Meinung sofort sagen und die Begründung des Beitrags prüfen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHS3G6QP2BNEJR5D02",
+					"slug": "dfos11-hoertext-position-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie unterscheidet sich deine eigene Position von der Position der sprechenden Person?",
+					"concept": "Eigene Position ist eigenständig begründet und vom Gehörten abgegrenzt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-hoertext-position",
+					"sample_solution": "Im Beispiel stützt Ilka die Geräte mit einem Leihmodell und will Akzeptanz schaffen. Meine Position teilt diesen Vorschlag, ergänzt ihn aber um gemeinsam vereinbarte Regeln und begründet das mit dem Argument, dass von oben verordnete Regeln schneller umgangen werden."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHN0V28154ACTMV2QM",
+			"atom_uri": "urn:zam:atom:01M992HDNHN0V28154ACTMV2QM",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-vortragen-sinngestaltend",
+			"title": "Texte formgerecht und sinngestaltend vortragen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortragen-sinngestaltend",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNH5QN4NNFE7V5BQQW1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHGNH0BYXN9Q9C7H6R",
+					"slug": "dfos11-vortragen-sinngestaltend-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran unterscheidet sich sinngestaltendes Vorlesen vom bloßen Ablesen?",
+					"concept": "Pausen, Betonung und Tempo setzt du bewusst nach deinem Textverständnis",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortragen-sinngestaltend",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Pausen, Betonung und Tempo setzt du bewusst nach deinem Textverständnis",
+							"Schneller sprechen, damit die Zeit für alle im Raum reicht"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHP64N22D2CJ2D5F9Y",
+					"slug": "dfos11-vortragen-sinngestaltend-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum kann das Vortragen dein Verständnis eines Textes vertiefen?",
+					"concept": "Beim Üben werden Verständnislücken als stockende Stelle sichtbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortragen-sinngestaltend",
+					"sample_solution": "An einer Stelle, an der ich stocke oder falsch betone, kenne ich die Bedeutung noch nicht. Im Beispiel zeigt sich das an der Zeile mit dem Motor: Erst durch die Pause davor wird deutlich, dass Nele die vergessenen Handschuhe erst dort bemerkt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHMEA39GYC3KQN2J2E",
+			"atom_uri": "urn:zam:atom:01M992HDNHMEA39GYC3KQN2J2E",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-frei-sprechen-struktur",
+			"title": "Frei, strukturiert und adressatenorientiert sprechen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-frei-sprechen-struktur",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHN0V28154ACTMV2QM"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHHABKKS0JGY06A733",
+					"slug": "dfos11-frei-sprechen-struktur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Schritte braucht ein freier Vortrag mindestens, damit er strukturiert wirkt?",
+					"concept": "Einstieg, Position, Begründung, Gegenargument und Fazit",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-frei-sprechen-struktur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einstieg, Position, Begründung, Gegenargument und Fazit",
+							"Nur eine starke Behauptung mit vielen Beispielen ohne angekündigte Reihenfolge"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHCFHJ4FGA68B3WEXN",
+					"slug": "dfos11-frei-sprechen-struktur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran merkst du, dass dein Vortrag adressatenorientiert ist?",
+					"concept": "Fachbegriffe sind erklärt und auf den Alltag der Zuhörenden bezogen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-frei-sprechen-struktur",
+					"sample_solution": "In meinem Vortrag über Lernstrategien erkläre ich den Begriff an einer Alltagserfahrung der Kursgruppe und nenne zwei Argumente mit je einem Beispiel. Eine Lehrkraft kann das Vorgehen in der Klasse prüfen, deshalb endet mein Vortrag mit einer Empfehlung, über die wir abstimmen können."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHAXXB780DJ5AN44HP",
+			"atom_uri": "urn:zam:atom:01M992HDNHAXXB780DJ5AN44HP",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-referieren-medien",
+			"title": "Referieren mit Materialien und Medien",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-referieren-medien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHMEA39GYC3KQN2J2E"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHM77QR18XBS3P0KZ7",
+					"slug": "dfos11-referieren-medien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Angaben brauchst du zu jedem Medium im Referat?",
+					"concept": "Was es zeigt, wozu es dient und woher es stammt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-referieren-medien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Was es zeigt, wozu es dient und woher es stammt",
+							"Wie viele Folien du zeigst und wie lange jede eingeblendet bleibt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHQZ1M3VRS8R4XCXC1",
+					"slug": "dfos11-referieren-medien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ist ein Ankersatz für jedes Medium sinnvoll?",
+					"concept": "Er bindet das Medium an deine Aussage und verhindert Ablenkung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-referieren-medien",
+					"sample_solution": "Wenn ich sage, dass die Karte die Gliederung zeigt und der Auszug aus dem Artikel die Aussage stützt, weiß die Gruppe, was sie sehen soll. Das Handout am Ende nenne ich als Material für die Nacharbeit, damit es nicht als Lücke im Vortrag wirkt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHJTNAQTPVNJ3AXJY2",
+			"atom_uri": "urn:zam:atom:01M992HDNHJTNAQTPVNJ3AXJY2",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-vortrag-wirkung",
+			"title": "Sprache, Stimme und Körpersprache gezielt einsetzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortrag-wirkung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHAXXB780DJ5AN44HP"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHPE5SVXX5T44CD964",
+					"slug": "dfos11-vortrag-wirkung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Ebenen bestimmen die Wirkung eines Vortrags?",
+					"concept": "Sprachliche, paraverbale und nonverbale Mittel",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortrag-wirkung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sprachliche, paraverbale und nonverbale Mittel",
+							"Inhalt, Gliederung und die Schriftgröße auf den Folien"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHCMZP4JFMDSHTR74G",
+					"slug": "dfos11-vortrag-wirkung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie setzt du paraverbale Mittel gezielt ein?",
+					"concept": "Du setzt Stimme, Tempo und Pause passend zur gewünschten Wirkung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-vortrag-wirkung",
+					"sample_solution": "Bei Nils’ Einstieg senke ich die Stimme am Ende der Frage und mache eine kurze Pause, damit die Zuhörenden nachdenken. In der sachlichen Variante spreche ich dagegen gleichmäßig weiter. Der Wortlaut bleibt gleich, nur Stimme, Pause und Körperhaltung verändern die Wirkung."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHNY545RDVBG1GQYG6",
+			"atom_uri": "urn:zam:atom:01M992HDNHNY545RDVBG1GQYG6",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-debatte-argumentation",
+			"title": "Debattieren: Argumente aufbauen und entkräften",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-debatte-argumentation",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHJTNAQTPVNJ3AXJY2"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHRB6HB02T04F06SKJ",
+					"slug": "dfos11-debatte-argumentation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Womit beginnt eine überzeugende Erwiderung in einer Debatte?",
+					"concept": "Mit dem Aufgreifen des Arguments der Gegenseite",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-debatte-argumentation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit dem Aufgreifen des Arguments der Gegenseite",
+							"Mit einem lauten Widerspruch, damit alle deine Position hören"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNH7T7FYXEGCEZWAFC9",
+					"slug": "dfos11-debatte-argumentation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du ein Gegenargument, ohne die Debatte zu blockieren?",
+					"concept": "Du fragst nach der Begründung und stützt deine Antwort mit einem Beispiel",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-debatte-argumentation",
+					"sample_solution": "Wenn Tim sagt, digitale Aufgaben seien einseitig, frage ich, welche Aufgaben er meint, und antworte danach mit einem Gegenbeispiel zum Rechnen auf Papier. So bleibt seine Aussage prüfbar, und die Debatte kommt zu einem engeren Vorschlag, ohne dass jemand abgewürgt wird."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHZ0D2XWWN0F32RR54",
+			"atom_uri": "urn:zam:atom:01M992HDNHZ0D2XWWN0F32RR54",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-diskussionsregeln-strategien",
+			"title": "Diskussionsregeln und Argumentationsstrategien prüfen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-diskussionsregeln-strategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHNY545RDVBG1GQYG6"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNH7AEDQ5DVJ3P5MZV5",
+					"slug": "dfos11-diskussionsregeln-strategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie reagiert die Moderation, wenn ein Beitrag die Personen statt der Sache angreift?",
+					"concept": "Sie greift die Form auf und fordert eine sachliche Formulierung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-diskussionsregeln-strategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie greift die Form auf und fordert eine sachliche Formulierung",
+							"Sie beendet die Diskussion, weil eine Regel gebrochen wurde"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHDP1V220T254EQ6TB",
+					"slug": "dfos11-diskussionsregeln-strategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Argumentationsstrategie führt eine Diskussion zu einem überprüfbaren Ergebnis?",
+					"concept": "Einen Vorschlag entwerfen, der später ausgewertet werden kann",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-diskussionsregeln-strategien",
+					"sample_solution": "In der Diskussion über Smartphones endet die Runde mit einer klaren Regel, die einen Monat lang getestet wird. Der Vorschlag ist überprüfbar, weil alle denselben Zeitraum und dieselbe Frage nennen, an der sich die Wirkung ablesen lässt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHW8Z70ZCC7PS83S35",
+			"atom_uri": "urn:zam:atom:01M992HDNHW8Z70ZCC7PS83S35",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-lesestrategien-ziel",
+			"title": "Lesestrategien passend zum Leseziel wählen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lesestrategien-ziel",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHEWV0JKYQ3SE7JMQW",
+					"slug": "dfos11-lesestrategien-ziel-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Lesestrategie passt, wenn du nur den Überblick über einen langen Text brauchst?",
+					"concept": "Orientierendes Lesen von Titel und Überschriften",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lesestrategien-ziel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Orientierendes Lesen von Titel und Überschriften",
+							"Analytisches Lesen mit einer vollständigen Figurenanalyse"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHEVNN0ZHW7P8ZB31R",
+					"slug": "dfos11-lesestrategien-ziel-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wählst du die Lesestrategie passend zu einem Leseziel?",
+					"concept": "Erst das Leseziel bestimmen, dann die Strategie wählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lesestrategien-ziel",
+					"sample_solution": "Ich frage zuerst, was ich wissen will, und wähle dann die passende Strategie: für den Überblick orientierendes Lesen, für eine einzelne Information selektives, für das Verständnis intensives und für die Deutung analytisches Lesen. So lese ich gezielt statt vollständig und kann am Ende sagen, welche Stellen ich geprüft habe."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNH476F73K3YRSC0BRH",
+			"atom_uri": "urn:zam:atom:01M992HDNH476F73K3YRSC0BRH",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-digitale-texte-multimodal",
+			"title": "Digitale Texte und multiple Dokumente erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-texte-multimodal",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHW8Z70ZCC7PS83S35"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHV3ZM7D48H6G2YDWB",
+					"slug": "dfos11-digitale-texte-multimodal-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was solltest du bei einer Seite mit mehreren verlinkten Dokumenten zuerst festlegen?",
+					"concept": "Die Fragestellung und die Reihenfolge der Dokumente",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-texte-multimodal",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Fragestellung und die Reihenfolge der Dokumente",
+							"Das Dokument mit den meisten Bildern"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHG71KMHWXSSGYVAGX",
+					"slug": "dfos11-digitale-texte-multimodal-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie arbeitest du dich effektiv durch eine digitale Seite mit mehreren Dokumenten?",
+					"concept": "Leitfrage setzen, Dokumente linear abarbeiten, Herkunft notieren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-texte-multimodal",
+					"sample_solution": "Ich notiere zuerst meine Leitfrage, teile sie in Teilfragen und öffne die Dokumente in einer festen Reihenfolge. Zu jedem Dokument halte ich Kernaussage, Herkunft und offene Fragen fest, damit ich später weiß, welche Aussage woher stammt und wo die Materialien schweigen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHR7GM2CEGX4BRJDTW",
+			"atom_uri": "urn:zam:atom:01M992HDNHR7GM2CEGX4BRJDTW",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-textverstaendnis-dokumentieren",
+			"title": "Textverständnis dokumentieren: Glossar und Figurenporträt",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textverstaendnis-dokumentieren",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNH476F73K3YRSC0BRH"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHAGQNRZS796AKJ8FN",
+					"slug": "dfos11-textverstaendnis-dokumentieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was muss ein Glossar zu einem Text zusätzlich enthalten, damit es überprüfbar ist?",
+					"concept": "Eine eigene Erklärung und die Belegstelle je Begriff",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textverstaendnis-dokumentieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine eigene Erklärung und die Belegstelle je Begriff",
+							"Eine Inhaltsangabe des ganzen Kapitels"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNH5V9ZH6R177J4SJW7",
+					"slug": "dfos11-textverstaendnis-dokumentieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Formen nutzt du, um dein Textverständnis zu dokumentieren?",
+					"concept": "Glossar, Visualisierung und Figurenporträt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textverstaendnis-dokumentieren",
+					"sample_solution": "Im Glossar erkläre ich schwierige Begriffe mit einer eigenen Formulierung und nenne die Stelle im Text. In der Visualisierung zeige ich Figuren, Beziehungen und Ablauf. Im Figurenporträt gebe ich einer Figur eine eigene Form, in der ihre Haltung sichtbar wird. Alle drei Formen arbeiten mit Belegstellen, damit andere meine Notizen prüfen können."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHXZ03G5BYAQ48ZD7H",
+			"atom_uri": "urn:zam:atom:01M992HDNHXZ03G5BYAQ48ZD7H",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-schwerpunkte-texte-verknuepfen",
+			"title": "Umfangreiche Texte nach Schwerpunkten erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schwerpunkte-texte-verknuepfen",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHR7GM2CEGX4BRJDTW"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHFPP8YD8DT2YD0TVG",
+					"slug": "dfos11-schwerpunkte-texte-verknuepfen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist der Vorteil eines vorgegebenen Schwerpunkts beim Lesen eines langen Textes?",
+					"concept": "Er lenkt die Aufmerksamkeit auf die tragenden Stellen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schwerpunkte-texte-verknuepfen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er lenkt die Aufmerksamkeit auf die tragenden Stellen",
+							"Er ersetzt das vollständige Lesen durch eine Zusammenfassung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHWR7ZKRVH59H2FBNM",
+					"slug": "dfos11-schwerpunkte-texte-verknuepfen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie setzt du zwei Texte mit gleichem Thema sinnvoll in Beziehung?",
+					"concept": "Über Vergleichsachsen wie Zeitbezug, Haltung und Textsorte",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schwerpunkte-texte-verknuepfen",
+					"sample_solution": "Ich lege zuerst zwei oder drei Achsen fest, zum Beispiel das Verhältnis zur Regel, den Zeitbezug und die Erzählhaltung. Zu jeder Achse sammle ich aus beiden Texten gleich viele Belege. Danach formuliere ich einen Befund, der Gemeinsamkeit und Unterschied nennt, statt nur das Thema zu wiederholen, und prüfe meine Beobachtung an einer Stelle des Textes."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHE1ENK957MN3AQ20D",
+			"atom_uri": "urn:zam:atom:01M992HDNHE1ENK957MN3AQ20D",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-deutungshypothese-kontext",
+			"title": "Deutungshypothesen entwickeln und kontextualisieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-deutungshypothese-kontext",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHXZ03G5BYAQ48ZD7H"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHYGBC0CXRG0JCEGCA",
+					"slug": "dfos11-deutungshypothese-kontext-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran erkennst du, dass eine Deutungshypothese gut ist?",
+					"concept": "Sie ist überprüfbar formuliert und am Text testbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-deutungshypothese-kontext",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie ist überprüfbar formuliert und am Text testbar",
+							"Sie steht fest und wird beim Lesen nicht mehr verändert"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHVZZPJ31BQTZ3JV01",
+					"slug": "dfos11-deutungshypothese-kontext-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie arbeitest du mit einer Deutungshypothese während des Lesens?",
+					"concept": "Annahme formulieren, Zusatzinformation holen, am Text prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-deutungshypothese-kontext",
+					"sample_solution": "Ich formuliere beim Lesen eine überprüfbare Annahme und notiere, welche Stelle dafür sprechen müsste. Danach hole ich passende Zusatzinformation, zum Beispiel zur Entstehungszeit, und kehre an die markierten Stellen zurück. Bleibt die Annahme nicht haltbar, präzisiere oder verwerfe ich sie, statt sie als Ergebnis festzuhalten."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNH4Z686ZHVXB760F02",
+			"atom_uri": "urn:zam:atom:01M992HDNH4Z686ZHVXB760F02",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-literatur-begegnung-mehrdeutigkeit",
+			"title": "Literatur als Begegnung mit anderen Welten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-begegnung-mehrdeutigkeit",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHE1ENK957MN3AQ20D"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNH6YDMC5SHBGMJM1KQ",
+					"slug": "dfos11-literatur-begegnung-mehrdeutigkeit-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bedeutet Mehrdeutigkeit bei einem literarischen Text?",
+					"concept": "Mehrere Deutungen sind im Text gleichermaßen begründet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-begegnung-mehrdeutigkeit",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mehrere Deutungen sind im Text gleichermaßen begründet",
+							"Der Text ist unklar geschrieben und deshalb schlecht"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHH4S62VRSPQKX7BQ3",
+					"slug": "dfos11-literatur-begegnung-mehrdeutigkeit-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie trägst du deine Wertvorstellungen in eine literarische Diskussion ein?",
+					"concept": "Begründet mit einer Stelle und offen für die fremde Deutung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-begegnung-mehrdeutigkeit",
+					"sample_solution": "Ich benenne meine Haltung, statt sie als allein gültige Deutung durchzusetzen, und belege sie mit einer Stelle aus dem Text. Die Deutung einer anderen Person prüfe ich mit derselben Stelle. Im Gespräch notiere ich beide Lesarten, um sichtbar zu machen, welche Werte in der Diskussion eine Rolle spielen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNHX8E9D0X226XPNJ51",
+			"atom_uri": "urn:zam:atom:01M992HDNHX8E9D0X226XPNJ51",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-epik-analyse-figuren",
+			"title": "Epische Texte analysieren: Figuren, Raum und Zeit",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-epik-analyse-figuren",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNH4Z686ZHVXB760F02"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNH4A1XV3ZEQSE0KJWX",
+					"slug": "dfos11-epik-analyse-figuren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woraus leitet man die Haltung einer Figur in einem epischen Text ab?",
+					"concept": "Aus Rede, Handlung und Erzählerkommentar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-epik-analyse-figuren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aus Rede, Handlung und Erzählerkommentar",
+							"Aus dem Alter und dem Beruf der Figur"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHQB2HX6PTQMS2VVRS",
+					"slug": "dfos11-epik-analyse-figuren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie analysierst du eine epische Erzählung mit Figuren, Raum und Zeit?",
+					"concept": "Getrennt beschreiben, belegen und in einer Haltungsthese verbinden",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-epik-analyse-figuren",
+					"sample_solution": "Ich beschreibe zuerst die Figuren und ihre Beziehungen, dann den Ort mit seinen Grenzen, dann den Ablauf mit Rücksprüngen und Pausen, zuletzt die Erzählhaltung. Jeden Schritt belege ich mit einer Stelle. Aus dem Zusammenspiel formuliere ich eine Haltungsthese, die auch einer ersten Erwartung widersprechen darf, und prüfe sie an einer weiteren Stelle."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNH07DTN4PQKVAJK683",
+			"atom_uri": "urn:zam:atom:01M992HDNH07DTN4PQKVAJK683",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-drama-szenisch",
+			"title": "Szenisch-dialogische Texte erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-drama-szenisch",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNHX8E9D0X226XPNJ51"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNHVX0594NMB07TV614",
+					"slug": "dfos11-drama-szenisch-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was steht im gedruckten Dramentext außer den gesprochenen Zeilen?",
+					"concept": "Regieanweisungen zu Raum, Bewegung und Pause",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-drama-szenisch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Regieanweisungen zu Raum, Bewegung und Pause",
+							"Nur die Namen der auftretenden Figuren"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNHA6HX6FXHSNERV2DJ",
+					"slug": "dfos11-drama-szenisch-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie erschließt du eine Szene für eine eigene Inszenierung?",
+					"concept": "Figuren, Raum, Regieanweisungen und Pausen erfassen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-drama-szenisch",
+					"sample_solution": "Ich trenne zuerst, was gesagt wird, von dem, was auf der Bühne zu sehen ist. Dann notiere ich zu jeder Regieanweisung ihre Wirkung, etwa was eine Pause oder ein gleichbleibender Ton bewirkt. Beim Vortrag halte ich die Pausen länger als beim Sprechen und prüfe meine Wirkung, indem ich die Szene zweimal aufnehme und vergleiche."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ969T59W8119BP9RQ",
+			"atom_uri": "urn:zam:atom:01M992HDNJ969T59W8119BP9RQ",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-lyrik-analyse",
+			"title": "Lyrische Texte analysieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lyrik-analyse",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNH07DTN4PQKVAJK683"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ6D46FSB9F1P0WPZY",
+					"slug": "dfos11-lyrik-analyse-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum gehört die Versform zur Analyse eines Gedichts?",
+					"concept": "Weil sie Rhythmus, Spannung und Stimmung mitgestaltet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lyrik-analyse",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weil sie Rhythmus, Spannung und Stimmung mitgestaltet",
+							"Weil sie den Inhalt des Gedichts kürzer macht"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJMW5F53C5W50NZ3T9",
+					"slug": "dfos11-lyrik-analyse-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du bei der Analyse eines Gedichts vor?",
+					"concept": "Befund, Wirkung und Deutung in klaren Schritten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-lyrik-analyse",
+					"sample_solution": "Ich beginne mit Thema und Sprecher, beschreibe dann Versaufbau, Reim und Rhythmus, untersuche die sprachlichen Bilder und zuletzt die Syntax. Jeden Befund verbinde ich mit einer Wirkung, die sich am Text zeigen lässt. Erst aus der Summe der Wirkungen leite ich die Stimmung ab, statt sie mit einem Adjektiv zu behaupten."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJVJE1W9S7SNCECDSE",
+			"atom_uri": "urn:zam:atom:01M992HDNJVJE1W9S7SNCECDSE",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-literatur-bewerten",
+			"title": "Literarische Texte kriteriengeleitet bewerten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-bewerten",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ969T59W8119BP9RQ"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJBN94KKF2AYS0TZQS",
+					"slug": "dfos11-literatur-bewerten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht eine literarische Bewertung kriteriengeleitet?",
+					"concept": "Ein Kriterium wird benannt und am Text belegt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-bewerten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Kriterium wird benannt und am Text belegt",
+							"Eine Bewertung ist nur die Angabe, ob der Text gefällt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ4Y40B3M1S10MKZ1D",
+					"slug": "dfos11-literatur-bewerten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie bildest du dir ein reflektiertes eigenes Urteil über einen Text?",
+					"concept": "Kriterien, Belege, Austausch und eine mögliche Revision",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-literatur-bewerten",
+					"sample_solution": "Ich wähle aus einem Kriterienkatalog zwei oder drei Kriterien, etwa Ironie, Verständlichkeit oder zeitgenössische Bedeutsamkeit, und belege sie mit konkreten Stellen. Im Austausch mit anderen notiere ich deren Belege, auch wenn sie mich nicht überzeugen. Am Ende formuliere ich ein Urteil, das ich nach der Diskussion begründet ändern kann, und benenne, welcher Punkt für mich offen bleibt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJVA4RXSJR0JS92ZXY",
+			"atom_uri": "urn:zam:atom:01M992HDNJVA4RXSJR0JS92ZXY",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-handlungsorientiert-lesetagebuch",
+			"title": "Handlungs- und produktionsorientiert lesen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-handlungsorientiert-lesetagebuch",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJVJE1W9S7SNCECDSE"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJS7ZKK611P4HWHR01",
+					"slug": "dfos11-handlungsorientiert-lesetagebuch-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht ein Lesetagebuch für die Lektüre wertvoll?",
+					"concept": "Es hält Stellen, Lesarten, Fragen und nächste Schritte fest",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-handlungsorientiert-lesetagebuch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es hält Stellen, Lesarten, Fragen und nächste Schritte fest",
+							"Es enthält die vollständige Zusammenfassung des Textes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ3WFV12E34XSRZ8DZ",
+					"slug": "dfos11-handlungsorientiert-lesetagebuch-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie verändert produktives Schreiben dein Textverständnis?",
+					"concept": "Es zeigt eigene Lücken, Annahmen und offene Fragen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-handlungsorientiert-lesetagebuch",
+					"sample_solution": "Wenn ich aus einer Figur heraus schreibe, merke ich, welche Angaben der Text hergibt und welche ich selbst ergänze. Beim Vergleich mit dem Text sehe ich, wo meine Deutung zu weit geht, und welche Frage der Text offen lässt. Das Schreiben macht also sichtbar, was ich verstanden habe und was nur zu vermuten ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ0CAW5NKHT6ATKTEZ",
+			"atom_uri": "urn:zam:atom:01M992HDNJ0CAW5NKHT6ATKTEZ",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-gegenwartsliteratur-leitideen",
+			"title": "Texte des 20. und 21. Jahrhunderts erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gegenwartsliteratur-leitideen",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJVA4RXSJR0JS92ZXY"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ95PFJ1NWHMKHKEVG",
+					"slug": "dfos11-gegenwartsliteratur-leitideen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet eine Leitidee von einem Thema?",
+					"concept": "Die Leitidee ist die durchgehende Grundfrage oder Haltung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gegenwartsliteratur-leitideen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Leitidee ist die durchgehende Grundfrage oder Haltung",
+							"Die Leitidee ist das Wort im Titel des Textes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJRYGEF2YSV7H5P3Q0",
+					"slug": "dfos11-gegenwartsliteratur-leitideen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie ordnest du literarische Texte des 20. und 21. Jahrhunderts ein?",
+					"concept": "Über Zeitbezug, Leitidee und wiederkehrende Motive",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gegenwartsliteratur-leitideen",
+					"sample_solution": "Ich kläre zuerst den Zeitbezug, also wann der Text entstanden ist und was die Lesenden damals erwarten konnten. Dann bestimme ich die Leitidee als durchgehende Grundfrage und suche wiederkehrende Motive, etwa Türen, Wege oder Arbeit. Wenn ich dasselbe Motiv in mehreren Texten wiederfinde, kann ich zeigen, wie ein Thema über Jahrzehnte hinweg unterschiedlich gestaltet wird."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ74BS4KAZJX3FPMJF",
+			"atom_uri": "urn:zam:atom:01M992HDNJ74BS4KAZJX3FPMJF",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-ganzschrift-lektuere",
+			"title": "Eine Ganzschrift lesen und reflektieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ganzschrift-lektuere",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ0CAW5NKHT6ATKTEZ"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJTEB01VG5HSSRCGNY",
+					"slug": "dfos11-ganzschrift-lektuere-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist beim Lesen einer Ganzschrift gegenüber Auszügen besonders wichtig?",
+					"concept": "Du liest das Werk vollständig und planst die Etappen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ganzschrift-lektuere",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Du liest das Werk vollständig und planst die Etappen",
+							"Du liest nur die Kapitel mit den wichtigsten Szenen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJNVYP467FQC7EY5M8",
+					"slug": "dfos11-ganzschrift-lektuere-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie planst und reflektierst du das Lesen einer Ganzschrift?",
+					"concept": "Mit Etappen, Lesestand, Notizen und einer Abschlussreflexion",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ganzschrift-lektuere",
+					"sample_solution": "Ich teile die Ganzschrift in wöchentliche Etappen mit festem Lesestand und notiere zu jeder Etappe eine Frage. Neben dem Text führe ich eine Mappe mit Stellen und Lesarten. Nach dem letzten Kapitel formuliere ich eine Abschlussreflexion mit Bezug zur eigenen Lebenswelt, einer kritischen Frage und meiner Haltung, die ich im Kurs vertreten will."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ982DCQKVGYSTT5QE",
+			"atom_uri": "urn:zam:atom:01M992HDNJ982DCQKVGYSTT5QE",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-sachtexte-auswerten",
+			"title": "Pragmatische Texte und Diagramme kritisch auswerten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-auswerten",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ74BS4KAZJX3FPMJF"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJQHBGJ9PK1FK97J4X",
+					"slug": "dfos11-sachtexte-auswerten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du bei einem Diagramm zuerst, bevor du eine Aussage daraus ableitest?",
+					"concept": "Grundgesamtheit, Zeitraum und Skala",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-auswerten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Grundgesamtheit, Zeitraum und Skala",
+							"Ob die Balkenfarben logisch sortiert sind"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJZFJP9KA89TPQ0E4H",
+					"slug": "dfos11-sachtexte-auswerten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie trennst du in einem eigenen Text, was eine Erhebung belegt und was nur Deutung ist?",
+					"concept": "Angabe und Deutung trennen, Lücken ausdrücklich benennen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-auswerten",
+					"sample_solution": "Ich formuliere zuerst nur das, was die Daten zeigen, zum Beispiel welche Gruppe in dieser Stichprobe am häufigsten genannt wurde. Danach benenne ich die fehlenden Angaben zu Zeitraum, Auswahl und Gründen der Antwort und schließe jede Verallgemeinerung aus, die diese Lücke nicht trägt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJV09F7TSJ2JSYYMC0",
+			"atom_uri": "urn:zam:atom:01M992HDNJV09F7TSJ2JSYYMC0",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-sachtext-analyse-argumentation",
+			"title": "Sachtexte analysieren: Intention, Adressatenbezug, Struktur",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtext-analyse-argumentation",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ982DCQKVGYSTT5QE"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJZ0NSBQ33PS9C7095",
+					"slug": "dfos11-sachtext-analyse-argumentation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche vier Analyseschritte führt man an einem Sachttext durch?",
+					"concept": "Intention, Kernaussagen, Adressatenbezug, Gedankenstruktur",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtext-analyse-argumentation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Intention, Kernaussagen, Adressatenbezug, Gedankenstruktur",
+							"Verlag, Erscheinungsjahr, Seitenzahl und Rubrik"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJHBP2YHBMAZ65YMBG",
+					"slug": "dfos11-sachtext-analyse-argumentation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie arbeitest du die argumentative Strategie eines Sachtexts heraus?",
+					"concept": "An Mustern wie Autorität, Zahlen, Beispiel, Regel und Gefühl",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtext-analyse-argumentation",
+					"sample_solution": "Ich markiere zuerst die Behauptung und suche dann die Belegmuster daneben: Verweise auf Autorität, Zahlen, ein Beispiel, eine allgemeine Regel oder ein Gefühl. Anschließend prüfe ich, ob der Adressatenbezug stimmt und ob eine Gegenstimme beantwortet oder einfach übergangen wird."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJV4FJ2KCT2NGYAEC0",
+			"atom_uri": "urn:zam:atom:01M992HDNJV4FJ2KCT2NGYAEC0",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-sachtexte-vergleichen",
+			"title": "Themengleiche Sachtexte vergleichen und beurteilen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-vergleichen",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJV09F7TSJ2JSYYMC0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJRQ87GYDWT40413C0",
+					"slug": "dfos11-sachtexte-vergleichen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wonach vergleichst du zwei themengleiche Sachtexte, statt sie nach Gefühl zu bewerten?",
+					"concept": "Nach festen Aspekten wie Intention, Struktur und Adressatenbezug",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-vergleichen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nach festen Aspekten wie Intention, Struktur und Adressatenbezug",
+							"Nach Länge, Absatzzahl und Überschriftenzahl"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ3EJN92NS4934N5MC",
+					"slug": "dfos11-sachtexte-vergleichen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie begründest du ein Urteil über zwei Sachtexte, das einer Prüfung standhält?",
+					"concept": "Mit Belegstellen und mit benannten Werthaltungen der Texte",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-sachtexte-vergleichen",
+					"sample_solution": "Ich lege die Aspekte vorher fest und belege für jeden Aspekt beide Texte mit einer Stelle. Danach benenne ich, welche Werthaltung jeder Text transportiert, etwa Nachvollziehbarkeit oder Eigenverantwortung, und entscheide erst dann, welcher Text für welche Lesergruppe überzeugender ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJBGND4PCK2SMTM9TC",
+			"atom_uri": "urn:zam:atom:01M992HDNJBGND4PCK2SMTM9TC",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-medien-informationsgewinn",
+			"title": "Medien verantwortlich zum Informationsgewinn nutzen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-informationsgewinn",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJV4FJ2KCT2NGYAEC0"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJV03B68SEPYBF95DD",
+					"slug": "dfos11-medien-informationsgewinn-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum ist die Zahl der Klicks kein Qualitätsmaß für eine Information?",
+					"concept": "Reichweite zeigt Sichtbarkeit, nicht geprüfte Quellenlage",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-informationsgewinn",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Reichweite zeigt Sichtbarkeit, nicht geprüfte Quellenlage",
+							"Weil Klicks ausschließlich von bezahlter Werbung stammen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJPE3S84YBCYDZ11J7",
+					"slug": "dfos11-medien-informationsgewinn-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du ein Medium auf die Objectivität seiner Darstellung?",
+					"concept": "An Urheber, fehlenden Angaben, Gegenstimmen und lenkenden Mitteln",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-informationsgewinn",
+					"sample_solution": "Ich frage, wer das Medium produziert hat und welches Interesse dahintersteht, welche eigenen Angaben der Text macht und welche weglässt, ob Gegenstimmen vorkommen und ob Bildsprache, Zahlen oder Tempo meine Aufmerksamkeit lenken. Fehlt eine Antwort, suche ich eine zweite Quelle."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJZ377ABV0VVCHDWPT",
+			"atom_uri": "urn:zam:atom:01M992HDNJZ377ABV0VVCHDWPT",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-medien-selbstinszenierung",
+			"title": "Selbstinszenierung, Filterblasen und KI-Einfluss",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-selbstinszenierung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJBGND4PCK2SMTM9TC"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJENE9QSPGZJNA9VHS",
+					"slug": "dfos11-medien-selbstinszenierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet Selbstinszenierung in sozialen Medien von einem echten Porträt?",
+					"concept": "Die Auswahl des Gezeigten und das Weglassen des Übrigen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-selbstinszenierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Auswahl des Gezeigten und das Weglassen des Übrigen",
+							"Nur die Frage, ob die Fotos technisch gut aufgenommen sind"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ41WCA14F0ETCVAD9",
+					"slug": "dfos11-medien-selbstinszenierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wirken soziale Beweisführung und FOMO auf das Verhalten der Lesenden?",
+					"concept": "Sie erzeugen Druck durch Vergleich und Angst, etwas zu verpassen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medien-selbstinszenierung",
+					"sample_solution": "Die soziale Beweisführung macht aus vielen anderen Stimmen einen Beleg für die eigene Sache, obwohl nur eine Meinung wiederholt wird. FOMO erzeugt den Druck, mitzumachen, solange ein Erfolg noch möglich scheint. Beides führt dazu, dass Inhalte nach Sichtbarkeit und nicht nach Prüfung ausgewählt werden."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJWXF2GJ5GQH9XDJTW",
+			"atom_uri": "urn:zam:atom:01M992HDNJWXF2GJ5GQH9XDJTW",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-medienprodukt-gestalten",
+			"title": "Medienprodukte adressatengerecht gestalten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienprodukt-gestalten",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJZ377ABV0VVCHDWPT"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ61SJKAFNWWV52W7G",
+					"slug": "dfos11-medienprodukt-gestalten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bestimmt die Wahl des Formats für dein Medienprodukt?",
+					"concept": "Zweck und Zielgruppe bestimmen das Format",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienprodukt-gestalten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zweck und Zielgruppe bestimmen das Format",
+							"Welche Bildbearbeitung am schnellsten zum Ergebnis führt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJVKQENM17GC5W4SCE",
+					"slug": "dfos11-medienprodukt-gestalten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie begründest du die Formatwahl deines Medienprodukts gegenüber der Lehrkraft?",
+					"concept": "Mit Nutzungssituation, Zielgruppe und bewusst Weggelassenem",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienprodukt-gestalten",
+					"sample_solution": "Ich begründe das Format mit der Situation, in der die Zielgruppe es sieht, und mit dem Zweck, den es erreichen soll. Dazu sage ich, welches medienspezifische Mittel ich deshalb eingesetzt habe und was ich weggelassen habe, weil es in dieser Situation nichts trägt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ5FHR6Y1407KWX7QW",
+			"atom_uri": "urn:zam:atom:01M992HDNJ5FHR6Y1407KWX7QW",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-medienbeitraege-wirkung",
+			"title": "Medienbeiträge auf Wirkungsabsichten untersuchen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienbeitraege-wirkung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJWXF2GJ5GQH9XDJTW"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen und Medien",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ183SBQ7K9GGN75JB",
+					"slug": "dfos11-medienbeitraege-wirkung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht die Analyse eines Medienbeitrags auf seine Wirkungsabsicht überhaupt möglich?",
+					"concept": "Die medienspezifischen Mittel wie Schnitt, Klang, Schrift und Bild",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienbeitraege-wirkung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die medienspezifischen Mittel wie Schnitt, Klang, Schrift und Bild",
+							"Die Anzahl der Kommentare unter dem Beitrag"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ0JNMG3PRN2K8T5N5",
+					"slug": "dfos11-medienbeitraege-wirkung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du mit einem Beitrag um, in dem Eigenwerbung nicht offengelegt wird?",
+					"concept": "Absicht benennen, Wirkung prüfen, Belege anfordern",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-medienbeitraege-wirkung",
+					"sample_solution": "Ich benenne zuerst die Mittel, mit denen der Beitrag wirkt, etwa Schnittfolge, Musik oder die Schrift im Bild, und leite daraus die Absicht ab. Weil die Zusammenarbeit mit einem Partner verschwiegen bleibt, behandle ich die Empfehlung nicht als freiwillige Meinung und prüfe die Behauptung an einer unabhängigen Quelle."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ1WZPTBG10Y37SNRT",
+			"atom_uri": "urn:zam:atom:01M992HDNJ1WZPTBG10Y37SNRT",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-mitschreiben-exzerpt",
+			"title": "Mit- und Herausschreiben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-mitschreiben-exzerpt",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ70MRK901MTCFTMET",
+					"slug": "dfos11-mitschreiben-exzerpt-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet das Mitschreiben vom Herausschreiben?",
+					"concept": "Mitschreiben hält Gehörtes in Stichworten fest, Herausschreiben übernimmt Stellen aus einem Text.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-mitschreiben-exzerpt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mitschreiben hält Gehörtes in Stichworten fest, Herausschreiben übernimmt Stellen aus einem Text.",
+							"Mitschreiben hält eine Textstelle wörtlich fest, Herausschreiben die eigene Deutung."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJZFYPZT32KC0429G3",
+					"slug": "dfos11-mitschreiben-exzerpt-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du beim Herausschreiben vor, um einen komplexen Text zu erschließen?",
+					"concept": "Stellen zur Arbeitsfrage mit Fundstelle herausschreiben, Deutung getrennt notieren.",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-mitschreiben-exzerpt",
+					"sample_solution": "Ich lese den Text mit einer Arbeitsfrage und schreibe nur die Stellen heraus, die sie beantworten: wörtlich in Anführungszeichen oder in eigenen Worten, immer mit Fundstelle. Meine Deutung und offene Fragen notiere ich getrennt, etwa in einer Kommentarspalte. Am Ende ordne ich die Stellen nach ihrer Funktion für meinen Text: Kernaussage, Belege, offene Fragen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJWJ1JSM21A21VAYNX",
+			"atom_uri": "urn:zam:atom:01M992HDNJWJ1JSM21A21VAYNX",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-schreiben-gedanken-identitaet",
+			"title": "Schreiben, um Gedanken und eigene Positionen zu entwickeln",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-gedanken-identitaet",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ1WZPTBG10Y37SNRT"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJKWCPR7ETWKP0S9YB",
+					"slug": "dfos11-schreiben-gedanken-identitaet-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Stufen durchläuft ein Gedanke, den du eigenständig entwickelst?",
+					"concept": "Idee festhalten, Gedanken entwickeln, Haltung klären",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-gedanken-identitaet",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Idee festhalten, Gedanken entwickeln, Haltung klären",
+							"Thema wählen, Argumente sammeln, Abgabe abschicken"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJK3EFPCNQ7G7RPDM6",
+					"slug": "dfos11-schreiben-gedanken-identitaet-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie findest du heraus, welche Haltung hinter deinem Text steht?",
+					"concept": "Am stärksten Satz den Wert und die Erfahrung prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-gedanken-identitaet",
+					"sample_solution": "Ich suche den Satz, der meine Position am klarsten trägt, und frage mich, welcher Wert und welche Erfahrung darin mitklingen. Diese Antwort wird zum Kern der Begründung, und die Frage, die dabei offen bleibt, nehme ich als Auftrag für die nächste Fassung mit."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJVHZF5CT5QGA58GHJ",
+			"atom_uri": "urn:zam:atom:01M992HDNJVHZF5CT5QGA58GHJ",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-schreiben-reflexion-perspektive",
+			"title": "Schreiben als Reflexion und Perspektivwechsel",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-reflexion-perspektive",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJWJ1JSM21A21VAYNX"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJXE6ND53MNHS46G3A",
+					"slug": "dfos11-schreiben-reflexion-perspektive-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was tust du, bevor du eine fremde Sicht in deiner Reflexion darstellst?",
+					"concept": "Die eigene Szene erst ohne Urteil beschreiben",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-reflexion-perspektive",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die eigene Szene erst ohne Urteil beschreiben",
+							"Die fremde Sicht sofort widerlegen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJH8GGVB4965ECBAT3",
+					"slug": "dfos11-schreiben-reflexion-perspektive-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du einen eigenen Gedanken mit dem Perspektivwechsel?",
+					"concept": "Den Gedanken halten, der die andere Sicht übersteht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreiben-reflexion-perspektive",
+					"sample_solution": "Ich beschreibe die Situation aus den Augen der beteiligten Person und frage mich danach, welche meiner Annahmen noch tragen. Überlebt ein Gedanke diese Prüfung, bleibt er stehen; überlebt er sie nicht, halte ich fest, warum er mir wichtig war, und begründe die neue Sicht."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJQK4JS6JRWDPB4TY4",
+			"atom_uri": "urn:zam:atom:01M992HDNJQK4JS6JRWDPB4TY4",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-kollaboratives-schreiben",
+			"title": "Kooperativ und kollaborativ schreiben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-kollaboratives-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJVHZF5CT5QGA58GHJ"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ4A572ZYFYP2D76XC",
+					"slug": "dfos11-kollaboratives-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Worin liegt der Unterschied zwischen kooperativem und kollaborativem Schreiben?",
+					"concept": "Aufteilung der Aufgabe gegen gemeinsames Arbeiten am selben Text",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-kollaboratives-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aufteilung der Aufgabe gegen gemeinsames Arbeiten am selben Text",
+							"Der Unterschied liegt nur in der Größe der Gruppe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJRF935Y1W99BQ4BAQ",
+					"slug": "dfos11-kollaboratives-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie setzt du dich mit einem fremden Beitrag konstruktiv auseinander?",
+					"concept": "Leistung benennen, Lücke nennen, Vorschlag machen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-kollaboratives-schreiben",
+					"sample_solution": "Ich benenne zuerst, was der Beitrag leistet, sage dann konkret, was mir für den gemeinsamen Text noch fehlt, und mache einen kleinen umsetzbaren Vorschlag. So bleibt die Auseinandersetzung beim Text, und die Gruppe kann entscheiden, ohne dass jemand abgewertet wird."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ29CN9GATNCM29HKK",
+			"atom_uri": "urn:zam:atom:01M992HDNJ29CN9GATNCM29HKK",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-ki-schreibhilfe-kritisch",
+			"title": "KI als Schreibhilfe kritisch prüfen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-schreibhilfe-kritisch",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJQK4JS6JRWDPB4TY4"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ7T7S4TPD45PPH9JE",
+					"slug": "dfos11-ki-schreibhilfe-kritisch-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du zuerst an einer KI-Antwort, bevor du sie verwendest?",
+					"concept": "Ob die genannten Quellen wirklich auffindbar und passend sind",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-schreibhilfe-kritisch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ob die genannten Quellen wirklich auffindbar und passend sind",
+							"Ob die Antwort sprachlich elegant formuliert ist"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJBMJF1VPR5NTG7MHJ",
+					"slug": "dfos11-ki-schreibhilfe-kritisch-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du mit einer KI-Antwort um, die gut klingt, aber nicht belegbar ist?",
+					"concept": "Nicht übernehmen, sondern mit einem eigenen Beleg ersetzen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-schreibhilfe-kritisch",
+					"sample_solution": "Ich streiche die Passage und suche in meinen eigenen Materialien nach einem Beleg, der die Aussage trägt. Fehlt mir dieser, formuliere ich die Aussage vorsichtiger oder lasse sie weg, und ich vermerke die KI-Nutzung im Text oder Anhang."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJSP5SEXHSK17ERQQ7",
+			"atom_uri": "urn:zam:atom:01M992HDNJSP5SEXHSK17ERQQ7",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-schreibauftrag-zielsetzung",
+			"title": "Aus dem Schreibauftrag eine Zielsetzung entwickeln",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibauftrag-zielsetzung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ29CN9GATNCM29HKK"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJS7QFNDKBQCA2RECB",
+					"slug": "dfos11-schreibauftrag-zielsetzung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche vier Angaben braucht deine Zielsetzung für einen Text?",
+					"concept": "Gegenstand, Adressat, Zweck und Schwerpunkt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibauftrag-zielsetzung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gegenstand, Adressat, Zweck und Schwerpunkt",
+							"Textart, Umfang, Frist und Punktzahl"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJGPF17GMMBSZ3DAX8",
+					"slug": "dfos11-schreibauftrag-zielsetzung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du, ob deine Zielsetzung zu allgemein ist?",
+					"concept": "Prüfen, ob ein ganz anderer Text auch passen würde",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibauftrag-zielsetzung",
+					"sample_solution": "Ich lese meine Zielsetzung und frage mich, ob ein Text mit völlig anderer Absicht sie ebenfalls erfüllen könnte. Wenn ja, fehlt der Adressat oder der Schwerpunkt, und ich schärfe beide nach, bis aus meiner Formulierung ein eigener, überprüfbarer Textauftrag entsteht."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ7ZR8PEC7AD0JFSD2",
+			"atom_uri": "urn:zam:atom:01M992HDNJ7ZR8PEC7AD0JFSD2",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-stoffsammlung-material",
+			"title": "Stoff sammeln und Materialien auswerten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stoffsammlung-material",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJSP5SEXHSK17ERQQ7"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ1MGYM6T3MANPJWN5",
+					"slug": "dfos11-stoffsammlung-material-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Angaben gehören auf jede Materialkarte?",
+					"concept": "Herkunft, Kernaussage und Verwendbarkeit",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stoffsammlung-material",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Herkunft, Kernaussage und Verwendbarkeit",
+							"Länge, Schriftart und Lesedauer"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ61F58TNRNQPTMJN4",
+					"slug": "dfos11-stoffsammlung-material-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie entscheidest du, ob ein gesammeltes Material in deinen Text gehört?",
+					"concept": "Herkunft, Aussagekraft und Passung zum Schwerpunkt prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stoffsammlung-material",
+					"sample_solution": "Ich frage zuerst, woher das Material stammt und was es behauptet, dann, ob es meine Aussage stützt, nur veranschaulicht oder lediglich einordnet. Was den Schwerpunkt nicht trägt, lege ich in die Reserve, statt es wegzulassen oder ungeprüft zu übernehmen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ7D3CNNV96KWW25CP",
+			"atom_uri": "urn:zam:atom:01M992HDNJ7D3CNNV96KWW25CP",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-schreibstrategien",
+			"title": "Schreibstrategien kennen und nutzen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibstrategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ7ZR8PEC7AD0JFSD2"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJMW1V3WD2DWJ4JT2E",
+					"slug": "dfos11-schreibstrategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Schreibstrategie erzeugt vor allem Material statt eines fertigen Textes?",
+					"concept": "Das assoziative Schreiben ohne Pause und ohne Korrektur",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibstrategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das assoziative Schreiben ohne Pause und ohne Korrektur",
+							"Das geplante Schreiben mit vorher festgelegter Gliederung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJVCASC566WEF4WJKP",
+					"slug": "dfos11-schreibstrategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ist es sinnvoll, mehrere Schreibstrategien zu vergleichen?",
+					"concept": "Weil jede Strategie den Ton und die Ordnung des Textes prägt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-schreibstrategien",
+					"sample_solution": "Ich schreibe denselben Anfang mit zwei Strategien und vergleiche, wie sich Material, Ton und Argumentation verändern. Daraus sehe ich, welche Strategie zu meinem Anlass und meinen Lesenden passt, und kann diese Wahl im Deutschunterricht begründen, statt sie zufällig zu treffen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJWR6DPYGBTV7JQS9F",
+			"atom_uri": "urn:zam:atom:01M992HDNJWR6DPYGBTV7JQS9F",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-gliederung-struktur",
+			"title": "Texte gliedern und die Gliederung dokumentieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gliederung-struktur",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ7D3CNNV96KWW25CP"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ8D7HGDKWYVMNRNGS",
+					"slug": "dfos11-gliederung-struktur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran prüfst du, ob ein Gliederungspunkt zu groß ist?",
+					"concept": "An seiner Aufgabe, die du in einem Satz benennen kannst",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gliederung-struktur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An seiner Aufgabe, die du in einem Satz benennen kannst",
+							"An der Zahl der Wörter, die du dafür vorsiehst"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJQ4CCZ4GPWHT84DH6",
+					"slug": "dfos11-gliederung-struktur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie nutzt du eine Gliederung, um einen begonnenen Text zu überarbeiten?",
+					"concept": "Abweichungen zwischen Gliederung und Text markieren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gliederung-struktur",
+					"sample_solution": "Ich lege Gliederung und Entwurf nebeneinander und markiere jede Stelle, an der der Text die Aufgabe des Abschnitts verfehlt. Für jede Markierung notiere ich die konkrete Änderung und arbeite die Änderungen nach Aufwand ab, von der schnellen Umstellung bis zum neuen Abschnitt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJCTTXZZ5JHTSGSZKP",
+			"atom_uri": "urn:zam:atom:01M992HDNJCTTXZZ5JHTSGSZKP",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-formulieren-adressaten",
+			"title": "Ziel- und adressatengemäß formulieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-formulieren-adressaten",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJWR6DPYGBTV7JQS9F"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJWF9CR6T999JV4SY2",
+					"slug": "dfos11-formulieren-adressaten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Worauf achtest du, wenn du für die Lehrkraft statt für die Zeitung formulierst?",
+					"concept": "Auf präzise Angaben, Fachsprache und einen überprüfbaren Vorschlag",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-formulieren-adressaten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Auf präzise Angaben, Fachsprache und einen überprüfbaren Vorschlag",
+							"Auf möglichst viele Wörter aus der Alltagssprache"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJSMR4373DQZ96VEJY",
+					"slug": "dfos11-formulieren-adressaten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie erprobst du eine adressatengerechte Formulierung?",
+					"concept": "Mehrere Fassungen schreiben und ihre Wirkung vergleichen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-formulieren-adressaten",
+					"sample_solution": "Ich schreibe denselben Satz in einer sachlichen, einer anschaulichen und einer direkten Fassung und notiere zu jeder, was sie beim Lesenden auslöst. Dann entscheide ich mich nach Empfänger und Textart und kann im Unterricht begründen, warum gerade diese Fassung in den Text gehört."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJHXEP8XQWZ06WCSE8",
+			"atom_uri": "urn:zam:atom:01M992HDNJHXEP8XQWZ06WCSE8",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-zitieren-belege",
+			"title": "Fremde Aussagen belegen, zitieren und Quellen angeben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zitieren-belege",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJCTTXZZ5JHTSGSZKP"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ8B3KPCNC3SDHQBEF",
+					"slug": "dfos11-zitieren-belege-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was brauchst du zu jeder fremden Aussage in deinem Text?",
+					"concept": "Einen Verweis auf die Quelle im Text und im Verzeichnis",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zitieren-belege",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einen Verweis auf die Quelle im Text und im Verzeichnis",
+							"Nur die Angabe, dass die Aussage von jemandem stammt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJSPW5JF9TPACNSQCB",
+					"slug": "dfos11-zitieren-belege-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie trennst du im Text die Quelle von deiner eigenen Deutung?",
+					"concept": "Quelle in Anführungszeichen, eigene Deutung außerhalb",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-zitieren-belege",
+					"sample_solution": "Ich übernehme die Formulierung der Quelle in Anführungszeichen und schreibe meine Einschätzung in einen eigenen Satz. Im Quellenverzeichnis stehen Urheber, Titel, Ort und Datum, und eine KI-Nutzung nenne ich zusätzlich. So erkennt jede Leserin und jeder Leser, was belegt und was meine Deutung ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ2RXSG4K0Y9A2F1HD",
+			"atom_uri": "urn:zam:atom:01M992HDNJ2RXSG4K0Y9A2F1HD",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-feedback-geben",
+			"title": "Kriteriengeleitet Feedback geben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-geben",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJHXEP8XQWZ06WCSE8"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJRMS3SAGD00J8JACD",
+					"slug": "dfos11-feedback-geben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Aus welchen drei Teilen besteht wirksames Feedback?",
+					"concept": "Befund, Wirkung und Vorschlag",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-geben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Befund, Wirkung und Vorschlag",
+							"Eindruck, Note und Bewertung der Person"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJJM2CPEZ4N5KQM268",
+					"slug": "dfos11-feedback-geben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gibst du Feedback, ohne die Person zu treffen?",
+					"concept": "Über die Stelle im Text sprechen, nicht über die Person",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-geben",
+					"sample_solution": "Ich benenne die konkrete Stelle im Text, beschreibe, was ich dort beobachte, und sage, welche Wirkung das für die Lesenden hat. Dazu kommen ein machbarer Vorschlag und eine Rückfrage, damit ich die Absicht der schreibenden Person wirklich verstehe."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ7WK1FHQ4BYVMVM62",
+			"atom_uri": "urn:zam:atom:01M992HDNJ7WK1FHQ4BYVMVM62",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-feedback-einholen",
+			"title": "Feedback einholen und Überarbeitungsziele ableiten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-einholen",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ2RXSG4K0Y9A2F1HD"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ2E6459YEZWMZ93A3",
+					"slug": "dfos11-feedback-einholen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was notierst du zu jeder Rückmeldung außer dem Text der Rückmeldung?",
+					"concept": "Herkunft, Textstelle, gemeinten Sachverhalt und eigene Bewertung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-einholen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Herkunft, Textstelle, gemeinten Sachverhalt und eigene Bewertung",
+							"Nur ein Daumen hoch oder Daumen runter"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ5J9FY8CP6QQ3ZNV3",
+					"slug": "dfos11-feedback-einholen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wird aus einer Rückmeldung ein Überarbeitungsziel?",
+					"concept": "Aus einer geprüften Rückmeldung mit Stelle, Änderung und Kriterium",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-feedback-einholen",
+					"sample_solution": "Ich prüfe, ob die rückmeldende Person die Stelle richtig verstanden hat und ob der Vorschlag zu meiner Zielsetzung passt. Dann formuliere ich ein Ziel, das Stelle, Änderung und Kriterium nennt, damit ich am Ende selbst kontrollieren kann, ob es erfüllt ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJEDEMKQB6KV8Z9R5C",
+			"atom_uri": "urn:zam:atom:01M992HDNJEDEMKQB6KV8Z9R5C",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-ueberarbeiten-entwicklung",
+			"title": "Überarbeiten und Entwicklungsschwerpunkte verfolgen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ueberarbeiten-entwicklung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ7WK1FHQ4BYVMVM62"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJXVA9GJNJCD4V3SHQ",
+					"slug": "dfos11-ueberarbeiten-entwicklung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört in deine erste Überarbeitungsrunde?",
+					"concept": "Inhalt und Belege zuerst, Sprache erst zuletzt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ueberarbeiten-entwicklung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Inhalt und Belege zuerst, Sprache erst zuletzt",
+							"Die Sprache zuerst, weil sie am schnellsten zu bearbeiten ist"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJXQ7VF40RK82Y78A9",
+					"slug": "dfos11-ueberarbeiten-entwicklung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie findest du deinen Entwicklungsschwerpunkt für die nächsten Wochen?",
+					"concept": "Durch Auszählen der Fehler in mehreren eigenen Texten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ueberarbeiten-entwicklung",
+					"sample_solution": "Ich zähle nach jedem Text die Fehler nach Arten aus und vergleiche die Zahlen über mehrere Texte. Die Art, die am häufigsten vorkommt, wird mein Entwicklungsschwerpunkt. Dazu wähle ich eine passende Strategie, zum Beispiel einen Korrekturgang mit Kriterienliste, und prüfe nach der nächsten Runde, ob die Zahl gesunken ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJPWDZ12PP7KG0W6CE",
+			"atom_uri": "urn:zam:atom:01M992HDNJPWDZ12PP7KG0W6CE",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-stellungnahme-dialektisch",
+			"title": "Argumentative Beiträge schreiben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stellungnahme-dialektisch",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJEDEMKQB6KV8Z9R5C"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJA0A8WFFRAXV8E315",
+					"slug": "dfos11-stellungnahme-dialektisch-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht einen argumentativen Beitrag zu einer Stellungnahme?",
+					"concept": "Er bezieht Position, begründet sie und wägt Gegenargumente ab",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stellungnahme-dialektisch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er bezieht Position, begründet sie und wägt Gegenargumente ab",
+							"Er zählt alle Argumente ohne eigene Haltung auf"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJPR68JXTV7DBA9TKK",
+					"slug": "dfos11-stellungnahme-dialektisch-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie entwickelst du in einer Stellungnahme deinen Standpunkt?",
+					"concept": "Position nennen, Gegenargument prüfen, Begründung gewichten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stellungnahme-dialektisch",
+					"sample_solution": "Ich beginne mit einer klaren Position, wäge die Argumente des Materials gegeneinander ab, beantworte das stärkste Gegenargument und ende mit einem Fazit oder einem Vorschlag."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJTN5B6C6N2XCAQV0A",
+			"atom_uri": "urn:zam:atom:01M992HDNJTN5B6C6N2XCAQV0A",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-informieren-materialien",
+			"title": "Auf Basis von Materialien informieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-materialien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJPWDZ12PP7KG0W6CE"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJX602XJV6JVGYQXDH",
+					"slug": "dfos11-informieren-materialien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was musst du beim Informieren mit mehreren Materialien zuerst leisten?",
+					"concept": "Jede Quelle einzeln auswerten und ihre Kernaussage belegen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-materialien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Jede Quelle einzeln auswerten und ihre Kernaussage belegen",
+							"Die längste Quelle zum Haupttext deines Überblicks machen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJTNFK7KN059D2WQ8J",
+					"slug": "dfos11-informieren-materialien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gibst du mehrere Materialien in einem Informationstext wieder?",
+					"concept": "Kernaussagen vergleichen, Unterschiede ordnen, nicht bewerten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-materialien",
+					"sample_solution": "Ich werte jedes Dokument einzeln aus, vergleiche die Kernaussagen, ordne die Angaben nach ihrer Bedeutung für den Auftrag und bleibe bei dem, was belegt ist, ohne eine Empfehlung zu ergänzen."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ4SB3ERFTCS73A3BB",
+			"atom_uri": "urn:zam:atom:01M992HDNJ4SB3ERFTCS73A3BB",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-informieren-pragmatisch",
+			"title": "Über pragmatische Texte informieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-pragmatisch",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJTN5B6C6N2XCAQV0A"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJHFY0Q0QFC4W22KS6",
+					"slug": "dfos11-informieren-pragmatisch-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran erkennst du die Intention eines pragmatischen Textes?",
+					"concept": "An Hinweisen, die über den Inhalt hinausweisen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-pragmatisch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An Hinweisen, die über den Inhalt hinausweisen",
+							"An der Länge des Textes und an der Zahl der Absätze"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJZPFJ7M3D3NNPH35C",
+					"slug": "dfos11-informieren-pragmatisch-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gehst du mit mehreren Kernaussagen in einem pragmatischen Text um?",
+					"concept": "Du gewichtest sie nach dem Schreibauftrag",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-pragmatisch",
+					"sample_solution": "Ich ordne die Kernaussagen nach ihrer Bedeutung für den Auftrag, behandle die für die Lesenden wichtigste ausführlich und führe die Werbeabsicht als beabsichtigte Nebenlinie des Textes ein."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJRZ4W6SSA0S0RH73M",
+			"atom_uri": "urn:zam:atom:01M992HDNJRZ4W6SSA0S0RH73M",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-interpretieren-charakterhypothese",
+			"title": "Literarische Texte interpretieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-interpretieren-charakterhypothese",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ4SB3ERFTCS73A3BB"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ21AANQH6XFSJBG0R",
+					"slug": "dfos11-interpretieren-charakterhypothese-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran prüfst du eine Charakterhypothese am Text?",
+					"concept": "Sie sagt voraus, wie die Figur handeln würde",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-interpretieren-charakterhypothese",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie sagt voraus, wie die Figur handeln würde",
+							"An der Anzahl der Stellen, an denen die Figur vorkommt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJSFNHNY2M5114001S",
+					"slug": "dfos11-interpretieren-charakterhypothese-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie entwickelst du eine begründete Charakterhypothese?",
+					"concept": "Hinweise sammeln, zwei Hypothesen prüfen, die tragfähigere wählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-interpretieren-charakterhypothese",
+					"sample_solution": "Ich sammle Hinweise auf Verhalten, Rede und Situation, formuliere zwei gegensätzliche Deutungen und entscheide mich für die, die mehr Textstellen erklärt und zur Anlage des Textes passt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJFE2BCD5H58RY7P4H",
+			"atom_uri": "urn:zam:atom:01M992HDNJFE2BCD5H58RY7P4H",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-informieren-epik",
+			"title": "Über epische Texte informieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-epik",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJRZ4W6SSA0S0RH73M"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ9FQ19E6CTYNF70BR",
+					"slug": "dfos11-informieren-epik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet die innere von der äußeren Handlung?",
+					"concept": "Innere Handlung zeigt Denken und Bewerten, äußere zeigt Tun",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-epik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Innere Handlung zeigt Denken und Bewerten, äußere zeigt Tun",
+							"Die innere Handlung steht immer im ersten Absatz des Textes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ20ADV3DBXH57AZVM",
+					"slug": "dfos11-informieren-epik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was verlangt die Abstraktion beim Informieren über einen epischen Text?",
+					"concept": "Nur das für das Verstehen Nötige, mit Thema und Gestaltungsmerkmalen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-informieren-epik",
+					"sample_solution": "Ich fasse den Inhalt in wenigen Sätzen zusammen, benenne das Thema, trenne äußere von innerer Handlung und nenne ein Gestaltungsmerkmal, das die Wirkung trägt, statt den Ablauf auszuschreiben."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJHDX7APASSAK4JF1X",
+			"atom_uri": "urn:zam:atom:01M992HDNJHDX7APASSAK4JF1X",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-figurenanalyse-gesamtdeutung",
+			"title": "Figuren analysieren und zur Gesamtdeutung gelangen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-figurenanalyse-gesamtdeutung",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJFE2BCD5H58RY7P4H"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJZ7DN9G3W3C80J2A3",
+					"slug": "dfos11-figurenanalyse-gesamtdeutung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum ist die Sprache einer Figur ein wichtiger Analysepunkt?",
+					"concept": "Weil sie zeigt, wie die Figur zum Sachverhalt steht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-figurenanalyse-gesamtdeutung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weil sie zeigt, wie die Figur zum Sachverhalt steht",
+							"Weil sie die Länge des Textes und die Zahl der Sätze verrät"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJE06JC810AEY8MYPV",
+					"slug": "dfos11-figurenanalyse-gesamtdeutung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gelangst du von der Figurenanalyse zur Gesamtdeutung?",
+					"concept": "Einzelbeobachtungen mit eigenem Schwerpunkt zu einem Sinn verbinden",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-figurenanalyse-gesamtdeutung",
+					"sample_solution": "Ich sammle zu Figuren, Beziehungen und sprachlichen Mitteln Beobachtungen, wähle einen Schwerpunkt und zeige am Text, wovon der Text handelt und wie die Gestaltung diesen Sinn trägt."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ0TF2S7JJSVXPWRT5",
+			"atom_uri": "urn:zam:atom:01M992HDNJ0TF2S7JJSVXPWRT5",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-produktiv-szenisch-schreiben",
+			"title": "Produktiv schreiben: Leerstellen stimmig füllen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-produktiv-szenisch-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJHDX7APASSAK4JF1X"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJACTZDTVNCGGEBMDG",
+					"slug": "dfos11-produktiv-szenisch-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wodurch wird eine Leerstelle für das produktive Schreiben nutzbar?",
+					"concept": "Die Vorgaben des Originals setzen den Maßstab",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-produktiv-szenisch-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Vorgaben des Originals setzen den Maßstab",
+							"Die Länge der Stelle bestimmt die Länge der Ergänzung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJDNJ8QNWQ0T01BBGY",
+					"slug": "dfos11-produktiv-szenisch-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran prüfst du, ob deine Ergänzung stimmig ist?",
+					"concept": "Widerspruch zu Figuren, Zeit, Ort und Motiven des Originals",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-produktiv-szenisch-schreiben",
+					"sample_solution": "Ich prüfe, ob die Ergänzung zu dem passt, was vorher geschehen ist, ob die Figuren in ihrer Rolle bleiben und ob der Ton des Textes gewahrt bleibt; nur dann gehört sie in den Text."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJHZBA29Y8V6FX097Q",
+			"atom_uri": "urn:zam:atom:01M992HDNJHZBA29Y8V6FX097Q",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-stilebenen-zugehoerigkeit",
+			"title": "Sprach- und Stilebenen: Zugehörigkeit und Ausgrenzung",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stilebenen-zugehoerigkeit",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ46TMMVWVJW54YXAR",
+					"slug": "dfos11-stilebenen-zugehoerigkeit-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche soziale Funktion haben Jugendsprache und Dialekt in einer Gruppe?",
+					"concept": "Sie schaffen Zugehörigkeit und grenzen zugleich andere aus",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stilebenen-zugehoerigkeit",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie schaffen Zugehörigkeit und grenzen zugleich andere aus",
+							"Sie zeigen immer mangelnde Kenntnisse der Standardsprache"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJJYTZHY7PGM77V098",
+					"slug": "dfos11-stilebenen-zugehoerigkeit-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wovon hängt es ab, ob eine Stilebene in einer Situation angemessen ist?",
+					"concept": "Von Adressatengruppe, Situation und Zweck des Textes",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stilebenen-zugehoerigkeit",
+					"sample_solution": "Ich prüfe, wen ich vor mir habe, in welcher Beziehung die Person zu mir steht und was ich mit dem Text bewirken will. Dieselbe Formulierung, die in der Gruppe Nähe schafft, kann gegenüber einer Lehrkraft unfreundlich wirken, während der förmliche Brief in einer ungeschützten Gruppe Distanz schafft."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJKSATACJ349Z96VYC",
+			"atom_uri": "urn:zam:atom:01M992HDNJKSATACJ349Z96VYC",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-digitale-sprachstrategien",
+			"title": "Sprachliche Strategien digitaler Medienformate",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-sprachstrategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJHZBA29Y8V6FX097Q"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJWTA40ZZZNV18VXRW",
+					"slug": "dfos11-digitale-sprachstrategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet das Storytelling in digitalen Formaten von einem Beweis?",
+					"concept": "Die Geschichte bindet über Miterleben, nicht über Belege",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-sprachstrategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Geschichte bindet über Miterleben, nicht über Belege",
+							"Das Storytelling verzichtet vollständig auf Emotionen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJ8A8V3BV71HSAR32J",
+					"slug": "dfos11-digitale-sprachstrategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie erkennst du in einem digitalen Beitrag Eigenwerbung und wie gehst du damit um?",
+					"concept": "An der offengelegten Zusammenarbeit und an der werblichen Zuspitzung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-digitale-sprachstrategien",
+					"sample_solution": "Ich suche die Stelle, an der der Beitrag ein Produkt, einen Dienst oder einen Partner nennt, und prüfe, ob das offengelegt wird. Ist es verschwiegen, kann ich die Aussage nicht als Empfehlung werten, sondern prüfe die Behauptung anhand der genannten Fakten und einer zweiten Quelle."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ48TNGQGQJ7BZ147A",
+			"atom_uri": "urn:zam:atom:01M992HDNJ48TNGQGQJ7BZ147A",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-gespraechsverhalten-kommunikation",
+			"title": "Gesprächsverhalten beobachten und Kommunikation reflektieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gespraechsverhalten-kommunikation",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJKSATACJ349Z96VYC"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ2RR2661S93NP3NA9",
+					"slug": "dfos11-gespraechsverhalten-kommunikation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Zu welcher Ebene gehört die Aussage einer Person über ihren eigenen Erfolg?",
+					"concept": "Zur verbalen Ebene, also zum Inhalt der Äußerung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gespraechsverhalten-kommunikation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zur verbalen Ebene, also zum Inhalt der Äußerung",
+							"Zur nonverbalen Ebene, weil sich Erfolg am Gesicht ablesen lässt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJWE6VKVDNY7Q1C9BV",
+					"slug": "dfos11-gespraechsverhalten-kommunikation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie beobachtest du ein Gespräch, ohne die Beteiligten zu verurteilen?",
+					"concept": "Mit Beschreibungen auf verbaler, paraverbaler und nonverbaler Ebene",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-gespraechsverhalten-kommunikation",
+					"sample_solution": "Ich notiere für jeden Beitrag getrennt, was gesagt wurde, wie es klang und was der Körper tat. Formulierungen wie die Stimme wurde lauter oder der Blick ging zum Tisch beschreiben das Gespräch, ohne eine Person zu bewerten. Aus diesen Beobachtungen leite ich eine konkrete Veränderung für das nächste Gespräch ab."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJJZD1TG6D5PE99MHS",
+			"atom_uri": "urn:zam:atom:01M992HDNJJZD1TG6D5PE99MHS",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-textkohaerenz-prozeduren",
+			"title": "Textprozeduren und Textkohärenz",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textkohaerenz-prozeduren",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ48TNGQGQJ7BZ147A"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJGRPETNY57Y3J87DE",
+					"slug": "dfos11-textkohaerenz-prozeduren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woran erkennst du in einem Text, dass die Bezüge eindeutig sind?",
+					"concept": "An Verweiswörtern, Pronomen und markierten Themenwechseln",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textkohaerenz-prozeduren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An Verweiswörtern, Pronomen und markierten Themenwechseln",
+							"An der Zahl der Absätze im Text"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJVC8M79DRFJ8SGVSR",
+					"slug": "dfos11-textkohaerenz-prozeduren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du die Textkohärenz eines eigenen Textes?",
+					"concept": "Verweise, Themenwechsel und die gewählte Prozedur prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-textkohaerenz-prozeduren",
+					"sample_solution": "Ich markiere alle Pronomen und Verweiswörter und notiere, worauf sie sich beziehen. Fehlende oder unsichere Bezüge schreibe ich um. Danach prüfe ich, ob die gewählte Textprozedur zum Ziel passt, und kündige jeden Themenwechsel an."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJNF8RDQVP4V787GAS",
+			"atom_uri": "urn:zam:atom:01M992HDNJNF8RDQVP4V787GAS",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-grammatik-semantik-kontext",
+			"title": "Grammatik und Semantik in Kontexten analysieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-grammatik-semantik-kontext",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJJZD1TG6D5PE99MHS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJZ12ZFSEDWKGAEVWC",
+					"slug": "dfos11-grammatik-semantik-kontext-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bewirkt der Wechsel vom Aktiv zum Passiv in einer Betriebsnachricht?",
+					"concept": "Die handelnde Person tritt zurück, die Pflicht bleibt bestehen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-grammatik-semantik-kontext",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die handelnde Person tritt zurück, die Pflicht bleibt bestehen",
+							"Der Inhalt wird präziser, weil die Zeitform genauer benannt ist"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJGSEHJ2Y003VMHW0T",
+					"slug": "dfos11-grammatik-semantik-kontext-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie analysierst du die Bedeutung eines Satzes im Kontext?",
+					"concept": "Form, Modalität, Aktiv oder Passiv und Situation gemeinsam prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-grammatik-semantik-kontext",
+					"sample_solution": "Ich prüfe zuerst die grammatische Form, etwa Tempus, Modalität und Passiv, und frage dann, was der Satz im Text tut. Erst der Kontext zeigt, ob eine Aussage verbindlich ist, ob die Verantwortung sichtbar bleibt oder ob eine Formulierung ironisch gemeint ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ7Z7HQH7VHYCWY8ZF",
+			"atom_uri": "urn:zam:atom:01M992HDNJ7Z7HQH7VHYCWY8ZF",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-wortschatz-strategien",
+			"title": "Wortschatz erweitern: Wortfelder und Bedeutungsklärung",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-wortschatz-strategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJNF8RDQVP4V787GAS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJFJT9MP0GCBPT26YM",
+					"slug": "dfos11-wortschatz-strategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört dazu, damit du ein neues Wort sicher anwendest?",
+					"concept": "Bedeutung geklärt, im Wortfeld eingeordnet, im eigenen Satz benutzt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-wortschatz-strategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Bedeutung geklärt, im Wortfeld eingeordnet, im eigenen Satz benutzt",
+							"Das Wort ordentlich in eine Wortliste im Heft eintragen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJZZPKSEHKGD2SXMWJ",
+					"slug": "dfos11-wortschatz-strategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Worin unterscheiden sich ähnliche Wörter wie Reklamation, Beanstandung und Mangel?",
+					"concept": "Sie bezeichnen Sache, Vorgang und Aussage unterschiedlich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-wortschatz-strategien",
+					"sample_solution": "Der Mangel ist die Sache selbst, die Reklamation ist der Vorgang, mit dem ich den Mangel anzeige, und die Beanstandung ist meine Aussage an den Betrieb. Wer diese Rollen trennt, fordert das Richtige und kann im Gespräch präzise bleiben."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ2VZP0BGR94RHZYWG",
+			"atom_uri": "urn:zam:atom:01M992HDNJ2VZP0BGR94RHZYWG",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-rechtschreibung-wert",
+			"title": "Wert korrekten und angemessenen Schreibens",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-rechtschreibung-wert",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ7Z7HQH7VHYCWY8ZF"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJG5DCTFBDGMS9KH9V",
+					"slug": "dfos11-rechtschreibung-wert-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bewirkt ein fehlendes Komma in einer Nachricht an einen Betrieb?",
+					"concept": "Der Satz kann missverständlich werden und die Aussage schwächen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-rechtschreibung-wert",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Der Satz kann missverständlich werden und die Aussage schwächen",
+							"Nichts, solange der Inhalt im Großen verständlich bleibt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJXA9NE4QPD6B418WV",
+					"slug": "dfos11-rechtschreibung-wert-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wodurch unterscheidet sich angemessen schreiben von bloß korrekt schreiben?",
+					"concept": "Ton und Form passen zu Anlass, Empfänger und Medium",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-rechtschreibung-wert",
+					"sample_solution": "Korrekt schreiben hält die Normen der Rechtschreibung ein. Angemessen schreiben achtet zusätzlich darauf, ob Anrede, Ton und Aufbau zum Anlass und zum Verhältnis zwischen Absender und Empfänger passen. Eine zu förmliche Nachricht kann dabei ebenso unpassend wirken wie eine zu lockere."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ57NZA4QT6ST6D1WD",
+			"atom_uri": "urn:zam:atom:01M992HDNJ57NZA4QT6ST6D1WD",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-fehleranalyse-strategien",
+			"title": "Rechtschreibstrategien und Fehleranalyse",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-fehleranalyse-strategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ2VZP0BGR94RHZYWG"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJMJV1TMWZCK79WJXN",
+					"slug": "dfos11-fehleranalyse-strategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Fehlerart bearbeitest du in deiner ersten Korrekturrunde?",
+					"concept": "Die Art, die in deiner eigenen Auszählung am häufigsten vorkommt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-fehleranalyse-strategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Art, die in deiner eigenen Auszählung am häufigsten vorkommt",
+							"Die Art, die im Unterricht zuletzt behandelt wurde"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJEZ0CV84RM2NVH5SS",
+					"slug": "dfos11-fehleranalyse-strategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie gewinnst du aus deinen Fehlern eine eigene Rechtschreibstrategie?",
+					"concept": "Fehler nach Arten zählen, Muster erkennen, passende Strategie wählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-fehleranalyse-strategien",
+					"sample_solution": "Ich zähle meine Fehler nach Arten, zum Beispiel Kleinschreibung, Satzzeichen oder Wortstellung. Wenn dieselbe Art mehrfach vorkommt, suche ich eine Strategie, die genau diese Art bearbeitet, etwa das laute Lesen der Satzanfänge. Nach der Runde zähle ich erneut und prüfe, ob die Zahl gesunken ist."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJ1RG2K21A5NYS3VCC",
+			"atom_uri": "urn:zam:atom:01M992HDNJ1RG2K21A5NYS3VCC",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-stil-wortwahl",
+			"title": "Stilistisch treffend formulieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stil-wortwahl",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ57NZA4QT6ST6D1WD"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJ8X69E86CE83CMC8R",
+					"slug": "dfos11-stil-wortwahl-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht den Nominalstil für die Lesenden oft schwer?",
+					"concept": "Er verteilt die Information auf viele Nominalphrasen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stil-wortwahl",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er verteilt die Information auf viele Nominalphrasen",
+							"Er ist immer sachlicher und deshalb immer besser"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJEQHDAR42ZJHEBBSA",
+					"slug": "dfos11-stil-wortwahl-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wählst du die Formulierung für einen vorgegebenen Empfänger?",
+					"concept": "Wirkung bestimmen, dann Satzform, Verb und Angaben wählen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-stil-wortwahl",
+					"sample_solution": "Ich frage zuerst, was der Empfänger verstehen und tun soll, und wähle dann die Mittel: Aktiv statt Passiv, Verbalsatz statt Nominalstil, genaue Angaben statt Floskeln. So bleibt die Nachricht verständlich, respektvoll und überprüfbar."
+				}
+			]
+		},
+		{
+			"id": "01M992HDNJVN8QDJZ50BAKA3GB",
+			"atom_uri": "urn:zam:atom:01M992HDNJVN8QDJZ50BAKA3GB",
+			"namespace": "zam-academy-deutsch-fos-11",
+			"slug": "dfos11-ki-fehlerschwerpunkte",
+			"title": "KI-gestützt an Fehlerschwerpunkten arbeiten",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-fehlerschwerpunkte",
+			"prerequisites": [
+				{
+					"atom_id": "01M992HDNJ1RG2K21A5NYS3VCC"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-fos-11",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprache und Rechtschreibung",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M992HDNJBCCG3M8396QFKRP5",
+					"slug": "dfos11-ki-fehlerschwerpunkte-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du zuerst an einer Antwort einer KI-Anwendung?",
+					"concept": "Ob Ort und Begründung zum Text und zum Regelwerk passen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-fehlerschwerpunkte",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ob Ort und Begründung zum Text und zum Regelwerk passen",
+							"Ob die Antwort schneller vorliegt als deine eigene Prüfung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M992HDNJN6HVJN4A4XXWZFKK",
+					"slug": "dfos11-ki-fehlerschwerpunkte-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie arbeitest du mit einer KI-Anwendung an deinem Fehlerschwerpunkt?",
+					"concept": "Fehlerart bestimmen, gezielt fragen, Vorschläge selbst prüfen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-ki-fehlerschwerpunkte",
+					"sample_solution": "Ich zähle zuerst meine Fehler und wähle die häufigste Art. Dann markiere ich die betroffenen Stellen und frage die Anwendung nach genau dieser Art mit Ort und Regel zu jedem Fund. Anschließend prüfe ich jeden Vorschlag am Text und am amtlichen Regelwerk und übernehme nur, was ich bestätigt habe."
+				}
+			]
+		}
+	]
+}

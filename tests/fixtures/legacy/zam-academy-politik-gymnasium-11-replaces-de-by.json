@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein Altbestand für Politik und Gesellschaft (bzw. Sozialkunde) am Gymnasium in zam-os/zam (geprüft auf Commit d1fcaaa1a391c7945f55c7808a6e68bd382706df: keine de-by-gymnasium-Politik/Sozialkunde-Zelle in tests/fixtures/curriculum/ oder src/kernel/library/bundled-cells.ts). Fachfremde Nachbarzellen mit thematischen Berührungspunkten (de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte, de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten, de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente, de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen, de-by:gymnasium-11-geschichte-reichsgruendung-bismarck-imperialismus-erster-weltkrieg und de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik) bleiben ihren jeweiligen Fächern vorbehalten und unberührt. Daher keine Ersetzungen oder Stilllegungen.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [],
+  "rows": []
+}

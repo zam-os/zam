@@ -1,0 +1,1953 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-gymnasium-13",
+  "version": "2026.12.0",
+  "title": "Geschichte 13 Gymnasium (ZAM Academy)",
+  "description": "Weltpolitik, Demokratie und europäische Einigung. Quellenwerkstätten für gA und eA.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-gymnasium-13/",
+      "label": "Geschichte 13 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geschichte/grundlegend",
+      "label": "ISB · LehrplanPLUS Geschichte 13 (gA)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geschichte/erhoeht",
+      "label": "ISB · LehrplanPLUS Geschichte 13 (eA)",
+      "checked": "2026-12-13"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9QB4E6G8CP3VQQFQMX57ZH4",
+      "atom_uri": "urn:zam:atom:01M9QB4E6G8CP3VQQFQMX57ZH4",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-diaspora",
+      "title": "Jüdisches Leben und die Idee eines eigenen Staates",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=diaspora",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6GF5JHWG7MK3M9DYG2",
+          "slug": "g13-diaspora-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=diaspora",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet den politischen Zionismus des späten 19. Jahrhunderts?",
+          "concept": "Das Streben nach einer gesicherten jüdischen Heimstätte in Palästina.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Streben nach einer gesicherten jüdischen Heimstätte in Palästina.",
+              "Die Gesamtheit aller jüdischen Gemeinden außerhalb Israels."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6GEHJ5BVNAREG4TBBC",
+          "slug": "g13-diaspora-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=diaspora",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre, weshalb Diaspora und Zionismus unterschiedlich alt sind.",
+          "concept": "Die antike Diaspora ging dem politischen Zionismus des 19. Jahrhunderts lange voraus.",
+          "sample_solution": "Jüdische Gemeinden außerhalb des Landes Israel bestanden bereits in der Antike. Der politische Zionismus reagierte im 19. Jahrhundert auch auf fortdauernden Antisemitismus."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6G4275C26Z6FQCBH60",
+      "atom_uri": "urn:zam:atom:01M9QB4E6G4275C26Z6FQCBH60",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-mandat",
+      "title": "Wer spricht für Palästina?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandat",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6G8CP3VQQFQMX57ZH4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6G531BK81JRJE781RD",
+          "slug": "g13-mandat-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandat",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche politische Zusage machte die britische Regierung in der Balfour-Erklärung von 1917?",
+          "concept": "Unterstützung für eine nationale Heimstätte für das jüdische Volk in Palästina.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unterstützung für eine nationale Heimstätte für das jüdische Volk in Palästina.",
+              "Die sofortige Gründung Israels in festgelegten Grenzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6G3WR36400H8TFN9QJ",
+          "slug": "g13-mandat-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandat",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Welche nationalen und individuellen Rechte unterscheidet die Balfour-Erklärung von 1917?",
+          "concept": "Der Brief benennt ein jüdisches nationales Ziel und für andere Gemeinschaften bürgerliche und religiöse Rechte.",
+          "sample_solution": "Der Brief bezeichnet das jüdische Volk als Träger eines nationalen Projekts. Die arabische Mehrheit erscheint unter der Sammelbezeichnung nichtjüdischer Gemeinschaften mit bürgerlichen und religiösen Rechten."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6GKNP40AW7V8QYES1C",
+      "atom_uri": "urn:zam:atom:01M9QB4E6GKNP40AW7V8QYES1C",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-teilung",
+      "title": "Staatsgründung, Flucht und Besatzung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=teilung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6G4275C26Z6FQCBH60",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6GRWYSX57VCZHWJ0T7",
+          "slug": "g13-teilung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=teilung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet die Grüne Linie von 1949?",
+          "concept": "Die Waffenstillstandslinien zwischen Israel und seinen Nachbarn.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Waffenstillstandslinien zwischen Israel und seinen Nachbarn.",
+              "Die im UN-Teilungsplan empfohlenen Grenzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6G7XGXRT3J2BETS26N",
+          "slug": "g13-teilung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=teilung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie unterschied sich Jerusalems Status im Teilungsplan 1947 von seiner Lage 1949?",
+          "concept": "Die internationale Sonderstellung blieb ein Vorschlag. 1949 war Jerusalem geteilt.",
+          "sample_solution": "1947 empfahl die UNO eine internationale Verwaltung Jerusalems. Nach dem Krieg war die Stadt faktisch geteilt. Jordanien kontrollierte den Osten, den Israel 1967 besetzte."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6GF6FG77NHK3GYES38",
+      "atom_uri": "urn:zam:atom:01M9QB4E6GF6FG77NHK3GYES38",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-oslo",
+      "title": "Wie tragfähig war der Weg von Oslo?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=oslo",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6GKNP40AW7V8QYES1C",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6HKAF3DWKJMA0QH2DN",
+          "slug": "g13-oslo-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=oslo",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worauf verständigten sich die Parteien 1993 in Oslo?",
+          "concept": "Auf einen Übergang mit begrenzter palästinensischer Selbstverwaltung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf einen Übergang mit begrenzter palästinensischer Selbstverwaltung.",
+              "Auf endgültige Grenzen und den Status Jerusalems."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6HTBBN6MK1RX955NN1",
+          "slug": "g13-oslo-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=oslo",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie erleichterte Artikel V der Osloer Prinzipienerklärung von 1993 die Zusammenarbeit?",
+          "concept": "Der Aufschub von Endstatusfragen erlaubte erste Schritte zur Selbstverwaltung.",
+          "sample_solution": "Die Parteien konnten eine begrenzte Selbstverwaltung aufbauen, während die Zukunft Jerusalems strittig blieb. So wurde Zusammenarbeit vor der endgültigen Einigung möglich."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JWAYPR27BEEF9CDXP",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JWAYPR27BEEF9CDXP",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-truman",
+      "title": "Führung durch Hilfe und Bündnisse",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=truman",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JFG1Z4BN6RVX41FFT",
+          "slug": "g13-truman-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=truman",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was sollte Containment erreichen?",
+          "concept": "Die weitere Ausbreitung kommunistischer Macht eindämmen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die weitere Ausbreitung kommunistischer Macht eindämmen.",
+              "Die Sowjetunion in die NATO aufnehmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6J73R4HNC314J8GR9A",
+          "slug": "g13-truman-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=truman",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre die Verbindung von Wirtschaftshilfe und Containment.",
+          "concept": "Wiederaufbau sollte den politischen Rückhalt kommunistischer Bewegungen mindern.",
+          "sample_solution": "Wiederaufbau sollte Arbeitsplätze und Vertrauen in demokratische Regierungen schaffen. Washington hoffte so, die Anziehungskraft kommunistischer Parteien zu verringern."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6J8QN6NBXQPYXKB1T7",
+      "atom_uri": "urn:zam:atom:01M9QB4E6J8QN6NBXQPYXKB1T7",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-pazifik",
+      "title": "Vom Antiterrorkurs zum Pazifik",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=pazifik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6JWAYPR27BEEF9CDXP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6J4DNY04SMH3XYF8E7",
+          "slug": "g13-pazifik-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=pazifik",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche außenpolitische Priorität betonte Obama 2011 in Canberra?",
+          "concept": "Der asiatisch-pazifische Raum erhielt größeres strategisches Gewicht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der asiatisch-pazifische Raum erhielt größeres strategisches Gewicht.",
+              "Die USA kündigten den Nordatlantikvertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6JQVJ8F6G72CMYT3DF",
+          "slug": "g13-pazifik-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=pazifik",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Welches Signal sandte Obama mit seiner Rede 2011 an Australien?",
+          "concept": "Die Zusage langfristiger Präsenz sollte das Vertrauen eines pazifischen Verbündeten stärken.",
+          "sample_solution": "Obama versprach vor dem australischen Parlament anhaltendes Engagement in der Region. Damit konnte er Zweifel eines Verbündeten an der Zuverlässigkeit der USA abschwächen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JPWJR2GV72WB3104Z",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JPWJR2GV72WB3104Z",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-stalin",
+      "title": "Stalins Herrschaft und der Ostblock",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=stalin",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6JWAYPR27BEEF9CDXP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JWRT0ZXG3MY95C5NA",
+          "slug": "g13-stalin-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=stalin",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt Ungarn 1956 über die Entstalinisierung?",
+          "concept": "Moskaus Vorrang blieb trotz Kritik am Personenkult bestehen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Moskaus Vorrang blieb trotz Kritik am Personenkult bestehen.",
+              "Ungarn konnte das Bündnis damals ungehindert verlassen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6J4GJAGNAEH2KPQYNM",
+          "slug": "g13-stalin-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=stalin",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre zwei Mittel stalinistischer Herrschaft.",
+          "concept": "Planvorgaben lenkten die Produktion, Terror unterdrückte Widerspruch.",
+          "sample_solution": "Parteiführung und Behörden lenkten die Produktion durch Pläne. Terror gegen vermeintliche Gegner schüchterte auch Unbeteiligte ein und erschwerte offenen Widerspruch."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JX6KNVK9V9BCASXN3",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JX6KNVK9V9BCASXN3",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-russland",
+      "title": "Von der Reform zum Zerfall der Sowjetunion",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=russland",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6JWAYPR27BEEF9CDXP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JCA8Q2R6SZ0PHQBVH",
+          "slug": "g13-russland-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=russland",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterschied Glasnost von Perestroika?",
+          "concept": "Glasnost erweiterte die öffentliche Debatte, Perestroika zielte auf Umbau.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Glasnost erweiterte die öffentliche Debatte, Perestroika zielte auf Umbau.",
+              "Glasnost bezeichnete die Auflösung der Sowjetunion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6JY410J91G53KRCQ4V",
+          "slug": "g13-russland-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=russland",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre eine unbeabsichtigte Wirkung von Glasnost.",
+          "concept": "Öffentliche Kritik erleichterte auch die Mobilisierung für nationale Unabhängigkeit.",
+          "sample_solution": "Öffentliche Kritik sollte Missstände sichtbar und Reformen möglich machen. Auch Unabhängigkeitsbewegungen konnten sich artikulieren und dadurch die Bindung an die Union lockern."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JK5VP6R3X30T5X5V3",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JK5VP6R3X30T5X5V3",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-mao",
+      "title": "Revolution von oben und Mobilisierung von unten",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mao",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JDJ2M838BBGMPKEGQ",
+          "slug": "g13-mao-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mao",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum waren Erfolgsmeldungen beim Großen Sprung nach vorn in China problematisch?",
+          "concept": "Angst vor Sanktionen begünstigte überhöhte Angaben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Angst vor Sanktionen begünstigte überhöhte Angaben.",
+              "Die Zahlen stammten ausschließlich aus freien Wahlen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6JCVXG65RXP60SWG7S",
+          "slug": "g13-mao-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mao",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie konnten Erntemeldungen beim Großen Sprung nach vorn die Hungersnot verschärfen?",
+          "concept": "Unter Zwang übertriebene Erntezahlen konnten zu überhöhten Abgaben führen.",
+          "sample_solution": "Funktionäre konnten aus Angst zu hohe Erträge melden. Richteten sich staatliche Entnahmen danach, blieb den Dörfern zu wenig Nahrung. Der Meldeanreiz verschärfte die Krise."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JYS38230758T68XV9",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JYS38230758T68XV9",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-china",
+      "title": "Marktöffnung unter Parteiherrschaft",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=china",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JRNE9PJGKMW9FDTXX",
+          "slug": "g13-china-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=china",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt das Beispiel Shenzhen?",
+          "concept": "Begrenzte Marktöffnung war mit dem Machtmonopol der Partei vereinbar.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Begrenzte Marktöffnung war mit dem Machtmonopol der Partei vereinbar.",
+              "Ganz China führte 1980 gleichzeitig dieselben Regeln ein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6JJGJYHMBTR44JCJA5",
+          "slug": "g13-china-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=china",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre an Shenzhen, wie eine lokale Reform internationale Wirkung hatte.",
+          "concept": "Erleichterte Investitionen verbanden die Sonderzone mit globalen Lieferketten.",
+          "sample_solution": "Sonderregeln erleichterten ausländische Investitionen. Betriebe in Shenzhen produzierten für den Export und banden die Region in internationale Lieferketten ein."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6JWTWP0YVR7BZV11JE",
+      "atom_uri": "urn:zam:atom:01M9QB4E6JWTWP0YVR7BZV11JE",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-sicherheitsrat",
+      "title": "Dasselbe Gremium, zwei Ergebnisse",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=sicherheitsrat",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6JWAYPR27BEEF9CDXP",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6JX6KNVK9V9BCASXN3",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6JYS38230758T68XV9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "USA, Russland und China im 20. und 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6JG6BWS6RQKWXJPQHM",
+          "slug": "g13-sicherheitsrat-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=sicherheitsrat",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum scheiterte der Syrien-Entwurf am 4. Oktober 2011?",
+          "concept": "Russland und China legten trotz neun Ja-Stimmen Vetos ein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Russland und China legten trotz neun Ja-Stimmen Vetos ein.",
+              "Neun Ja-Stimmen lagen unter der erforderlichen Mehrheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6JZZNVV6RWWZRN1A5X",
+          "slug": "g13-sicherheitsrat-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=sicherheitsrat",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie stimmten die USA, Russland und China im UN-Sicherheitsrat zu Libyen im März und zu Syrien im Oktober 2011 ab?",
+          "concept": "Die USA stimmten beide Male zu. Russland und China wechselten von Enthaltung zu Veto.",
+          "sample_solution": "Die USA unterstützten beide Vorlagen. Russland und China wechselten von Enthaltung zu Veto. So konnte der Rat im März entscheiden, während der Oktoberentwurf trotz neun Ja-Stimmen scheiterte."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6K66BQDB8YC2XD4C23",
+      "atom_uri": "urn:zam:atom:01M9QB4E6K66BQDB8YC2XD4C23",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-mandatsraum",
+      "title": "Wer zog die Grenzen nach dem Weltkrieg?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandatsraum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6G4275C26Z6FQCBH60",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KB63JJC0XMBT0M98S",
+          "slug": "g13-mandatsraum-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandatsraum",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was dokumentiert Sykes-Picot?",
+          "concept": "Britische und französische Pläne für Einflussgebiete.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Britische und französische Pläne für Einflussgebiete.",
+              "Die endgültigen Grenzen aller heutigen Staaten der Region."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KFHYHY2ARNCZH7TT8",
+          "slug": "g13-mandatsraum-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=mandatsraum",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum reicht das Sykes-Picot-Abkommen von 1916 zur Erklärung der späteren Staatsgrenzen nicht aus?",
+          "concept": "Einflusspläne von 1916 legten weder die endgültigen Grenzen noch die spätere Eigenstaatlichkeit fest.",
+          "sample_solution": "Zwei europäische Mächte planten ihre Einflusszonen. Mandatsgrenzen und die spätere Unabhängigkeit des Irak ergaben sich erst aus weiteren Entscheidungen und lokalen Auseinandersetzungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6KS65SWY1BPZ7J256Q",
+      "atom_uri": "urn:zam:atom:01M9QB4E6KS65SWY1BPZ7J256Q",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-kalter-krieg",
+      "title": "Regionale Ziele im Kalten Krieg",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=kalter-krieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6GKNP40AW7V8QYES1C",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6K66BQDB8YC2XD4C23",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KG5052AH8QNFJH9JX",
+          "slug": "g13-kalter-krieg-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=kalter-krieg",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was widerspricht einer starren Zweiteilung des Nahen Ostens im Kalten Krieg?",
+          "concept": "In der Suezkrise drängten beide Supermächte auf Rückzug der Angreifer.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Suezkrise drängten beide Supermächte auf Rückzug der Angreifer.",
+              "Der Iran trat 1979 dem Warschauer Pakt bei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KK0WK4BWES1YMP0E6",
+          "slug": "g13-kalter-krieg-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=kalter-krieg",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Vergleiche die Rolle der Supermächte bei Suez und in Afghanistan.",
+          "concept": "In Suez drängten beide auf Rückzug, in Afghanistan stützten sie gegnerische Seiten.",
+          "sample_solution": "1956 forderten beide Mächte den Rückzug der Angreifer aus Ägypten. In Afghanistan stützte Moskau die Regierung, während Washington Gegner dieser Regierung förderte."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6K584QGFZEZTJZWNXJ",
+      "atom_uri": "urn:zam:atom:01M9QB4E6K584QGFZEZTJZWNXJ",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-einfluss",
+      "title": "Bündnisse, Handel und regionale Macht",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einfluss",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KS65SWY1BPZ7J256Q",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6JWTWP0YVR7BZV11JE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KEAQVC4RZ5MGF38QR",
+          "slug": "g13-einfluss-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einfluss",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran lässt sich bei einem Hafenprojekt der Neuen Seidenstraße wirtschaftliche Abhängigkeit prüfen?",
+          "concept": "An Kreditbedingungen, Laufzeiten und Betriebsrechten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An Kreditbedingungen, Laufzeiten und Betriebsrechten.",
+              "Allein an der Länge der Route."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KYJZ4S6KZSK9Q9SD5",
+          "slug": "g13-einfluss-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einfluss",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre einen Interessengegensatz zwischen zwei NATO-Partnern in Syrien.",
+          "concept": "Washingtons kurdische Partner im Kampf gegen den IS galten Ankara als Bedrohung.",
+          "sample_solution": "Washington arbeitete gegen den IS mit kurdisch geführten Kräften. Ankara sah in deren territorialer Stärke eine Gefahr. Das gemeinsame Bündnis beseitigte den regionalen Interessenkonflikt nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6KYW0PH2WJFE3026P7",
+      "atom_uri": "urn:zam:atom:01M9QB4E6KYW0PH2WJFE3026P7",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-athen",
+      "title": "Eine Stimme auf der Pnyx",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=athen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KDVEJPB9J2V9GMSV0",
+          "slug": "g13-athen-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=athen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer konnte in der Volksversammlung Athens abstimmen?",
+          "concept": "Anwesende erwachsene männliche Vollbürger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anwesende erwachsene männliche Vollbürger.",
+              "Alle freien Einwohner Attikas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6K62YHX622D657CFYE",
+          "slug": "g13-athen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=athen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was bedeutete exklusive Gleichheit in der attischen Demokratie?",
+          "concept": "Politische Gleichheit galt für männliche Vollbürger, während etwa Metöken ausgeschlossen blieben.",
+          "sample_solution": "Ein armer männlicher Vollbürger konnte wie ein reicher Bürger abstimmen. Ein wohlhabender Metöke blieb trotz wirtschaftlicher Bedeutung ausgeschlossen. Gleichheit galt innerhalb einer begrenzten Gruppe."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6KJHSHCRT2KKPCQXJV",
+      "atom_uri": "urn:zam:atom:01M9QB4E6KJHSHCRT2KKPCQXJV",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-rom",
+      "title": "Ein Rechtsfall in der Provinz",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=rom",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KYW0PH2WJFE3026P7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KZ49PQ3JYHGNYM0XS",
+          "slug": "g13-rom-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=rom",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was änderte die Bürgerrechtsverleihung von 212?",
+          "concept": "Fast alle freien Reichsbewohner erhielten das römische Bürgerrecht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fast alle freien Reichsbewohner erhielten das römische Bürgerrecht.",
+              "Alle Einwohner wählten nun den Kaiser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KS4T0HD6NDGS0J6M5",
+          "slug": "g13-rom-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=rom",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie teilten sich Statthalter und Stadtgemeinden im Römischen Reich die Verwaltung?",
+          "concept": "Stadtgemeinden übernahmen lokale Aufgaben, Statthalter vertraten die Reichsgewalt.",
+          "sample_solution": "Städtische Eliten erledigten örtliche Verwaltungsaufgaben. Der Statthalter vertrat die römische Herrschaft und übte Gerichtsbarkeit aus. Rom konnte so lokale Strukturen nutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6KZTDA07G5EKQ6FE9V",
+      "atom_uri": "urn:zam:atom:01M9QB4E6KZTDA07G5EKQ6FE9V",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-reich",
+      "title": "Kaiser, Fürsten und Städte teilen Macht",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=reich",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KYW0PH2WJFE3026P7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KVNZDDXMD58HYB0JM",
+          "slug": "g13-reich-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=reich",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verbindet Reichsverfassung und modernen Föderalismus strukturell?",
+          "concept": "Territoriale Einheiten wirken an übergeordneten Entscheidungen mit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Territoriale Einheiten wirken an übergeordneten Entscheidungen mit.",
+              "Alle Reichsstände gingen aus gleichen Wahlen hervor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6K4HVH9BC7K1ERTWQX",
+          "slug": "g13-reich-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=reich",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum war im Investiturstreit die Einsetzung von Bischöfen so umstritten?",
+          "concept": "Geistliche Leitungsaufgaben und weltliche Herrschaft waren in einem Amt verbunden.",
+          "sample_solution": "Bischöfe übten kirchliche und weltliche Macht aus. Das Wormser Konkordat unterschied die kirchliche Amtsübertragung von der Verleihung weltlicher Rechte und ermöglichte so einen Kompromiss."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6K7ZEWY4G4GC3BRSGR",
+      "atom_uri": "urn:zam:atom:01M9QB4E6K7ZEWY4G4GC3BRSGR",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-koenigswahl",
+      "title": "Sieben Stimmen für einen König",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=koenigswahl",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KJHSHCRT2KKPCQXJV",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6KZTDA07G5EKQ6FE9V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6KBXGBXQ4CTDFZQM69",
+          "slug": "g13-koenigswahl-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=koenigswahl",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was regelte die Goldene Bulle für die Königswahl?",
+          "concept": "Die Entscheidung durch eine Mehrheit der sieben Kurfürsten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Entscheidung durch eine Mehrheit der sieben Kurfürsten.",
+              "Die Erbfolge des jeweils ältesten Kaisersohns."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KJNPAKG3195418N72",
+          "slug": "g13-koenigswahl-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=koenigswahl",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Welchen Vorteil bot die Mehrheitsregel der Goldenen Bulle von 1356 bei der Königswahl?",
+          "concept": "Vier von sieben Stimmen genügten. Das begrenzte Blockaden durch eine Minderheit.",
+          "sample_solution": "Vier Stimmen bilden eine Mehrheit. Wenn die Beteiligten die Regel anerkennen, kann eine Minderheit den Beschluss nicht durch bloße Verweigerung von Einstimmigkeit aufhalten."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6KG4QANJ3QYK19KT22",
+      "atom_uri": "urn:zam:atom:01M9QB4E6KG4QANJ3QYK19KT22",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-aufklaerung",
+      "title": "Wie bindet man Staatsgewalt an Rechte?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=aufklaerung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KZTDA07G5EKQ6FE9V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6K9BAMW31NCFXBX0XX",
+          "slug": "g13-aufklaerung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=aufklaerung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe hat horizontale Gewaltenteilung?",
+          "concept": "Staatliche Funktionen verteilen und Macht kontrollieren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Staatliche Funktionen verteilen und Macht kontrollieren.",
+              "Hoheitsrechte zwischen Bund und Ländern aufteilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6KE89Z1FC945RGCB00",
+          "slug": "g13-aufklaerung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=aufklaerung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was verbindet Artikel 16 der französischen Menschenrechtserklärung mit Artikel 20 des Grundgesetzes?",
+          "concept": "Beide Texte verlangen die Verteilung und Begrenzung staatlicher Macht.",
+          "sample_solution": "Beide verlangen eine Bindung von Macht. Artikel 16 der französischen Erklärung fordert Gewaltenteilung. Das Grundgesetz benennt die drei Funktionen und bindet die Verwaltung an Gesetz und Recht."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6MJ54KQ7QGK78TRXZ9",
+      "atom_uri": "urn:zam:atom:01M9QB4E6MJ54KQ7QGK78TRXZ9",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-nation",
+      "title": "Wer gehört zur Nation?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=nation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6KG4QANJ3QYK19KT22",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6MB2SF8V97R966MEQ7",
+          "slug": "g13-nation-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=nation",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Idee stellte 1789 ständische Vorrechte infrage?",
+          "concept": "Die Nation als Gemeinschaft rechtlich gleicher Bürger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nation als Gemeinschaft rechtlich gleicher Bürger.",
+              "Die Nation als Zusammenschluss privilegierter Adelsfamilien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6MHEE01F9ND66P16QX",
+          "slug": "g13-nation-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=nation",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Erkläre die Attraktivität der Kulturnation um 1800 in Deutschland.",
+          "concept": "Gemeinsame Sprache und Geschichte versprachen Zusammenhalt über Staatsgrenzen hinweg.",
+          "sample_solution": "Die deutschen Territorien bildeten keinen Nationalstaat. Die Vorstellung einer gemeinsamen Sprache und Geschichte stiftete über politische Grenzen hinweg Zugehörigkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6MH5BYQZRRK8T7AE96",
+      "atom_uri": "urn:zam:atom:01M9QB4E6MH5BYQZRRK8T7AE96",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-einigung",
+      "title": "Wer gründet den Nationalstaat?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einigung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6MJ54KQ7QGK78TRXZ9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6M1XRS40EKBRBSRNPV",
+          "slug": "g13-einigung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einigung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet die kleindeutsche Lösung?",
+          "concept": "Die deutsche Einigung ohne Österreich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die deutsche Einigung ohne Österreich.",
+              "Einen ausschließlich süddeutschen Staatenbund."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6M6NW69WV30369Q1FD",
+          "slug": "g13-einigung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=einigung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Vergleiche die Rolle des preußischen Königtums 1849 und 1871.",
+          "concept": "1849 lehnte der König die angebotene Krone ab. 1871 stand das preußische Königtum an der Spitze der Einigung.",
+          "sample_solution": "1849 scheiterte die parlamentarische Initiative auch an der Ablehnung durch Friedrich Wilhelm IV. 1871 übernahm Wilhelm I. die Kaiserwürde im Rahmen einer von Preußen geführten Einigung."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6MSZM2EVJ9XT0QG1TW",
+      "atom_uri": "urn:zam:atom:01M9QB4E6MSZM2EVJ9XT0QG1TW",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-polen",
+      "title": "Eine Nation ohne eigenen Staat?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=polen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6MJ54KQ7QGK78TRXZ9",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9QB4E6MH5BYQZRRK8T7AE96",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6MY8G3AY0K4F9W0TJZ",
+          "slug": "g13-polen-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=polen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ermöglichte 1918 die Wiedererrichtung Polens?",
+          "concept": "Der Zusammenbruch oder die Schwächung der Teilungsmächte im Weltkrieg.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Zusammenbruch oder die Schwächung der Teilungsmächte im Weltkrieg.",
+              "Der Beitritt Polens zum Deutschen Bund."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6MWVDHT42H2SRGC8HK",
+          "slug": "g13-polen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=polen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie blieb eine polnische Nationalbewegung nach 1795 ohne eigenen Staat möglich?",
+          "concept": "Literatur und Erinnerung an frühere Staatlichkeit verbanden Menschen über die Teilungsgrenzen hinweg.",
+          "sample_solution": "Die Teilung zerstörte die Eigenstaatlichkeit. Literatur und Erinnerung an frühere Unabhängigkeit verbanden Menschen über die neuen Grenzen hinweg und konnten Widerstand motivieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6M9CHTRQSDCWG223G2",
+      "atom_uri": "urn:zam:atom:01M9QB4E6M9CHTRQSDCWG223G2",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-feindbilder",
+      "title": "Wie aus Nachbarn „Erbfeinde“ wurden",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=feindbilder",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6MH5BYQZRRK8T7AE96",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6MZ13A02X4ZJJREHQY",
+          "slug": "g13-feindbilder-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=feindbilder",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was macht die Rede von einer deutsch-französischen „Erbfeindschaft“ problematisch?",
+          "concept": "Sie stellt historisch veränderbare Beziehungen als naturgegeben dar.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie stellt historisch veränderbare Beziehungen als naturgegeben dar.",
+              "Sie berücksichtigt besonders die Kooperation in Locarno."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6MZJSM5BMDXJ1TYQ29",
+          "slug": "g13-feindbilder-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=feindbilder",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was symbolisiert Versailles in der deutschen und französischen Erinnerung an 1871 und 1919?",
+          "concept": "1871 stand der Ort für die französische, 1919 für die deutsche Niederlage.",
+          "sample_solution": "1871 feierten Fürsten im französischen Schloss die deutsche Reichsgründung nach französischer Niederlage. 1919 stand dort Deutschland als besiegter Staat vor den Friedensbedingungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6MXWFKX3N6REP66VB4",
+      "atom_uri": "urn:zam:atom:01M9QB4E6MXWFKX3N6REP66VB4",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-besatzung",
+      "title": "Polen unter deutscher Besatzung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=besatzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6MSZM2EVJ9XT0QG1TW",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6MSSKTQ012YAH574D6",
+          "slug": "g13-besatzung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=besatzung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet Treblinka II historisch präzise?",
+          "concept": "Ein deutsches Vernichtungslager im besetzten Polen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein deutsches Vernichtungslager im besetzten Polen.",
+              "Ein von der polnischen Regierung verwaltetes Lager."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6MS3CQG4H97T437RBF",
+          "slug": "g13-besatzung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=besatzung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Welche Folgen hatte die antisemitische NS-Ideologie für jüdische Familien im besetzten Warschau?",
+          "concept": "Antisemitische Politik führte zu erzwungener Isolation und schließlich zur Deportation in den Tod.",
+          "sample_solution": "Antisemitische Ausgrenzung führte zur erzwungenen Isolation jüdischer Familien. Ab 1942 deportierten deutsche Besatzer viele aus dem Ghetto nach Treblinka, wo sie ermordet wurden."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6MGZ57Z86AYQM8B5D0",
+      "atom_uri": "urn:zam:atom:01M9QB4E6MGZ57Z86AYQM8B5D0",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-warschau",
+      "title": "Eine Geste und drei Verträge",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=warschau",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6MXWFKX3N6REP66VB4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6M3E5EY7715N1A9XGY",
+          "slug": "g13-warschau-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=warschau",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was leistete der Nachbarschaftsvertrag von 1991?",
+          "concept": "Er schuf einen Rahmen für Zusammenarbeit und Begegnung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er schuf einen Rahmen für Zusammenarbeit und Begegnung.",
+              "Er regelte erstmals die Westverschiebung Polens."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6MG8GQG26GW0V16MAY",
+          "slug": "g13-warschau-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=warschau",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie unterschieden sich Brandts Kniefall und der Warschauer Vertrag von 1970 in ihrer Wirkung?",
+          "concept": "Die Geste drückte Schuldbewusstsein aus, der Vertrag bestätigte die Unverletzlichkeit der Grenze.",
+          "sample_solution": "Der Vertrag bestätigte die Unverletzlichkeit der Grenze. Brandts Kniefall konnte Trauer und Anerkennung deutscher Schuld vermitteln. Seine Bedeutung musste von den Betrachtenden erschlossen werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9QB4E6M4K57G6AG4ARS925V",
+      "atom_uri": "urn:zam:atom:01M9QB4E6M4K57G6AG4ARS925V",
+      "namespace": "zam-academy-geschichte-gymnasium-13",
+      "slug": "g13-europa",
+      "title": "Frieden durch gemeinsame Regeln?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=europa",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QB4E6M9CHTRQSDCWG223G2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-13",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QB4E6MEFHWYM0FFG6S4A0Q",
+          "slug": "g13-europa-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=europa",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie sollte der Schuman-Plan Vertrauen schaffen?",
+          "concept": "Durch gemeinsame Kontrolle zentraler Industrien.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch gemeinsame Kontrolle zentraler Industrien.",
+              "Durch die sofortige Einführung einer gemeinsamen Währung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QB4E6M1H8NE8K81WETA0AN",
+          "slug": "g13-europa-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-13/#lesson=europa",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Weshalb sollte der Schuman-Plan von 1950 Misstrauen zwischen Deutschland und Frankreich verringern?",
+          "concept": "Gemeinsame Aufsicht über Schlüsselindustrien sollte Vertrauen und wechselseitige Vorteile schaffen.",
+          "sample_solution": "Kohle und Stahl waren für Wiederaufbau und militärische Produktion wichtig. Gemeinsame Aufsicht sollte einseitige Vorbereitung erschweren und Vorteile der Zusammenarbeit sichtbar machen."
+        }
+      ]
+    }
+  ]
+}

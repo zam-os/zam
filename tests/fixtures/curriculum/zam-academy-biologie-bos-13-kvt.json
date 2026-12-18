@@ -1,0 +1,4047 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-bos-13",
+  "version": "2026.12.0",
+  "title": "Biologie 13 Berufsoberschule (ZAM Academy)",
+  "description": "Biologie 13 Berufsoberschule Bayern (Ausbildungsrichtungen ABU, GH und S, LehrplanPLUS): Denk- und Arbeitsweisen, Neuro- und Muskelphysiologie, Hormonsystem und Stress, Evolution, Angewandte Genetik, Immunologie sowie Ökologie.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-17T06:00:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/abu",
+      "label": "ISB · LehrplanPLUS Biologie 13 BOS (ABU)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/g",
+      "label": "ISB · LehrplanPLUS Biologie 13 BOS (GH)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/s",
+      "label": "ISB · LehrplanPLUS Biologie 13 BOS (S)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/bos/biologie",
+      "label": "ISB · Fachprofil Biologie BOS",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.dasgehirn.info/",
+      "label": "dasGehirn.info · Neurowissenschaften",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.drugcom.de/",
+      "label": "BIÖG · drugcom.de (Substanzen und Sucht)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/wie-funktioniert-das-auge.html",
+      "label": "IQWiG · Wie funktioniert das Auge?",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/wie-funktioniert-die-schilddruese.html",
+      "label": "IQWiG · Wie funktioniert die Schilddrüse?",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.diabinfo.de/",
+      "label": "Helmholtz Munich · diabinfo.de (Diabetes)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.familienplanung.de/",
+      "label": "BIÖG · familienplanung.de (Zyklus & Verhütung)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Hardy-Weinberg-Gleichgewicht",
+      "label": "Wikipedia · Hardy-Weinberg-Gleichgewicht",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.bvl.bund.de/DE/Arbeitsbereiche/06_Gentechnik/gentechnik_node.html",
+      "label": "BVL · Gentechnik",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gentg/",
+      "label": "BMJ · Gentechnikgesetz (GenTG)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gendg/",
+      "label": "BMJ · Gendiagnostikgesetz (GenDG)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Polymerase-Kettenreaktion",
+      "label": "Wikipedia · Polymerase-Kettenreaktion",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.ethikrat.org/",
+      "label": "Deutscher Ethikrat · Bioethische Stellungnahmen",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Epigenetik",
+      "label": "Wikipedia · Epigenetik",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/infektionskrankheiten-node.html",
+      "label": "RKI · Infektionskrankheiten",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Antibiotikaresistenz/antibiotikaresistenz-node.html",
+      "label": "RKI · Antibiotikaresistenz",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/impfen-node.html",
+      "label": "RKI · Impfen und STIKO-Empfehlungen",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.pei.de/DE/arzneimittel/impfstoffe/impfstoffe-node.html",
+      "label": "Paul-Ehrlich-Institut · Impfstoffe",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.infektionsschutz.de/",
+      "label": "BIÖG · infektionsschutz.de",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.allergieinformationsdienst.de/",
+      "label": "Helmholtz Munich · Allergieinformationsdienst",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/hiv-aids/",
+      "label": "BIÖG · HIV und AIDS (liebesleben.de)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lwf.bayern.de/",
+      "label": "LWF Bayern · Wald und Forstwirtschaft",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-fckw",
+      "label": "Umweltbundesamt · Fluorierte Treibhausgase und FCKW",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/wasser/fluesse",
+      "label": "Umweltbundesamt · Flüsse und Gewässergüte",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lfu.bayern.de/wasser/index.htm",
+      "label": "LfU Bayern · Wasserwirtschaft",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/whg_2009/",
+      "label": "BMJ · Wasserhaushaltsgesetz (WHG)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen",
+      "label": "Umweltbundesamt · Bodenbelastungen",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.oekolandbau.de/",
+      "label": "BLE · Informationsportal oekolandbau.de",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.lfl.bayern.de/",
+      "label": "LfL Bayern · Landesanstalt für Landwirtschaft",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://neobiota.bfn.de/",
+      "label": "BfN · Neobiota in Deutschland",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://www.floraweb.de/",
+      "label": "BfN · FloraWeb (Pflanzen und Zeigerwerte)",
+      "checked": "2026-12-17"
+    },
+    {
+      "uri": "https://jamanetwork.com/journals/jama/fullarticle/2441261",
+      "label": "He et al. · Zeit im Freien und Kurzsichtigkeit (JAMA 2015, englisch)",
+      "checked": "2026-12-17"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MA2RMW0W085C6CESZN1GWKWR",
+      "atom_uri": "urn:zam:atom:01MA2RMW0W085C6CESZN1GWKWR",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-modelle-erkenntnisweg",
+      "title": "Ideelle Modelle, Erkenntnisweg und Grenzen der Wissenschaft",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-modelle-erkenntnisweg",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2FW",
+          "slug": "bb13-modelle-erkenntnisweg-falsifizierbarkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-modelle-erkenntnisweg",
+          "question": "Wodurch wird eine biologische Hypothese wissenschaftlich prüfbar?",
+          "concept": "Durch Falsifizierbarkeit anhand empirischer Beobachtungen oder Messdaten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Falsifizierbarkeit anhand empirischer Beobachtungen oder Messdaten.",
+              "Durch eine einmalige Mehrheitsabstimmung ohne empirischen Test."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2FX",
+          "slug": "bb13-modelle-erkenntnisweg-modellgrenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-modelle-erkenntnisweg",
+          "question": "Warum hat jedes ideelle biologische Modell grundsätzliche Grenzen?",
+          "concept": "Es vereinfacht gezielt bestimmte Zusammenhänge und blendet Nebeneffekte aus.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es vereinfacht gezielt bestimmte Zusammenhänge und blendet Nebeneffekte aus.",
+              "Es bildet immer jede atomare Einzelbewegung im Maßstab 1 zu 1 ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2FY",
+          "slug": "bb13-modelle-erkenntnisweg-fakten-werte",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-modelle-erkenntnisweg",
+          "question": "Warum reichen naturwissenschaftliche Messdaten allein bei medizinischen oder biotechnologischen Entscheidungen nicht aus?",
+          "concept": "Fakten klären Mechanismen und Wahrscheinlichkeiten, aber Werturteile brauchen ethische Kriterien.",
+          "materiality": "material",
+          "sample_solution": "Naturwissenschaftliche Methoden bestimmen Wirkmechanismen, Risiken und statistische Wahrscheinlichkeiten, bleiben dabei aber vorläufig. Wie Nutzen, Nebenwirkungen, Kosten und Menschenwürde gewichtet werden, ist eine normative Wertfrage, die erst durch ethische und gesellschaftliche Abwägung beantwortet wird."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2FZ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2FZ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-experiment-quellen-daten",
+      "title": "Untersuchungsdesign, Fehlerquellen und Quellenkritik",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-experiment-quellen-daten",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0W085C6CESZN1GWKWR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G0",
+          "slug": "bb13-experiment-quellen-daten-systematischer-fehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-experiment-quellen-daten",
+          "question": "Woran erkennst du einen systematischen Messfehler?",
+          "concept": "Er verschiebt alle Messwerte konstant in dieselbe Richtung (z. B. Kalibrierfehler).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er verschiebt alle Messwerte konstant in dieselbe Richtung (z. B. Kalibrierfehler).",
+              "Er schwankt zufällig nach oben und unten und hebt sich durch Mittelwertbildung auf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G1",
+          "slug": "bb13-experiment-quellen-daten-variablenkontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-experiment-quellen-daten",
+          "question": "Was verlangt eine saubere Variablenkontrolle im Experiment?",
+          "concept": "Genau eine unabhängige Variable verändern, Störgrößen konstant halten und kontrollieren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genau eine unabhängige Variable verändern, Störgrößen konstant halten und kontrollieren.",
+              "Alle Einflussfaktoren gleichzeitig erhöhen, um möglichst große Ausschläge zu sehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G2",
+          "slug": "bb13-experiment-quellen-daten-quellenbewertung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-experiment-quellen-daten",
+          "question": "Nach welchen Kriterien prüfst du eine biologische Internetquelle auf Zuverlässigkeit?",
+          "concept": "Autorschaft/Institution, Aktualität, Methodik, Primärbelege und mögliche Eigeninteressen.",
+          "materiality": "material",
+          "sample_solution": "Eine belastbare Quelle nennt eine fachkundige Autorin oder unabhängige Institution (z. B. RKI, UBA, IQWiG), Veröffentlichungsdatum, Stichproben bzw. Methodik sowie prüfbare Originalstudien und trennt sachliche Befunde sauber von kommerziellen Interessen oder Werbung."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2G3",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2G3",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-ethik-bewertung-praxis",
+      "title": "Bioethische Entscheidungsfindung, Gesellschaft und Praxisbezug",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ethik-bewertung-praxis",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0W085C6CESZN1GWKWR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G4",
+          "slug": "bb13-ethik-bewertung-praxis-dilemma-start",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ethik-bewertung-praxis",
+          "question": "Welcher Schritt steht am Beginn einer systematischen bioethischen Entscheidungsfindung?",
+          "concept": "Die Klärung der gesicherten biologischen und medizinischen Fakten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Klärung der gesicherten biologischen und medizinischen Fakten.",
+              "Das sofortige Festlegen einer moralischen Position ohne Sachanalyse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G5",
+          "slug": "bb13-ethik-bewertung-praxis-perspektivenwechsel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ethik-bewertung-praxis",
+          "question": "Welchen Zweck erfüllt der Perspektivenwechsel in einer Dilemma-Analyse?",
+          "concept": "Er macht Folgen und Werte aus Sicht verschiedener Betroffener sichtbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er macht Folgen und Werte aus Sicht verschiedener Betroffener sichtbar.",
+              "Er ersetzt alle gesetzlichen Regelungen durch persönliche Vorlieben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G6",
+          "slug": "bb13-ethik-bewertung-praxis-urteil-begruenden",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ethik-bewertung-praxis",
+          "question": "Wie gehst du strukturiert vor, um ein bioethisches Dilemma aus Medizin oder Landwirtschaft zu bewerten?",
+          "concept": "Fakten klären, Wertekonflikt benennen, Perspektiven wechseln, abwägen und begründet urteilen.",
+          "materiality": "material",
+          "sample_solution": "Zunächst werden gesicherte naturwissenschaftliche Fakten und Risiken von Meinungen getrennt. Danach werden das Dilemma und die betroffenen Werte benannt, Folgen aus verschiedenen Rollen (z. B. Betroffene, Betrieb, Umwelt, Gesellschaft) geprüft, gesetzliche Rahmenbedingungen einbezogen und abschließend ein transparent begründetes eigenes Urteil formuliert."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2G7",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2G7",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-sinne-reiz-reaktion",
+      "title": "Reiz-Reaktions-Schema, Sinnesorgane und adäquate Reize",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sinne-reiz-reaktion",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0W085C6CESZN1GWKWR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G8",
+          "slug": "bb13-sinne-reiz-reaktion-adaequater-reiz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sinne-reiz-reaktion",
+          "question": "Was bezeichnet man als adäquaten Reiz eines Sinnesorgans?",
+          "concept": "Die Reizform, für die der Rezeptor spezialisiert ist und die niedrigste Schwelle besitzt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reizform, für die der Rezeptor spezialisiert ist und die niedrigste Schwelle besitzt.",
+              "Jeden mechanischen Schlag, der Gewebe schädigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2G9",
+          "slug": "bb13-sinne-reiz-reaktion-afferenz-efferenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sinne-reiz-reaktion",
+          "question": "In welcher Richtung leiten afferente bzw. efferente Nervenfasern?",
+          "concept": "Afferenzen leiten vom Rezeptor zum ZNS, Efferenzen vom ZNS zum Effektor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Afferenzen leiten vom Rezeptor zum ZNS, Efferenzen vom ZNS zum Effektor.",
+              "Afferenzen leiten vom Gehirn zum Muskel, Efferenzen vom Muskel zum Sinnesorgan."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GA",
+          "slug": "bb13-sinne-reiz-reaktion-reflex-willkuer",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sinne-reiz-reaktion",
+          "question": "Vergleiche einen einfachen Reflex (z. B. Kniesehnenreflex) mit einer willkürlichen Bewegung.",
+          "concept": "Reflexe laufen extrem schnell über Rückenmark/Hirnstamm; Willkürbewegungen sind über das Großhirn flexibel.",
+          "materiality": "material",
+          "sample_solution": "Beim monosynaptischen Kniesehnenreflex schaltet die afferente Faser im Rückenmark direkt auf das Motoneuron um — die Reaktion erfolgt binnen Millisekunden stereotyp zum Schutz und zur Haltungsstabilisierung. Willkürbewegungen binden die Großhirnrinde ein, dauern länger, passen sich aber flexibel an neue Situationen an."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GB",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GB",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-neuron-ruhepotenzial",
+      "title": "Bau eines Neurons und Entstehung des Ruhepotenzials",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neuron-ruhepotenzial",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GC",
+          "slug": "bb13-neuron-ruhepotenzial-ruhepotenzial-wert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neuron-ruhepotenzial",
+          "question": "Wie groß ist das typische Ruhepotenzial einer Nervenzelle und welches Ion bestimmt es primär?",
+          "concept": "Etwa −70 mV (innen negativ), primär bestimmt durch den K⁺-Ausstrom über Leckkanäle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa −70 mV (innen negativ), primär bestimmt durch den K⁺-Ausstrom über Leckkanäle.",
+              "Etwa +30 mV (innen positiv), primär bestimmt durch den Einstrom von Chlorid-Ionen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GD",
+          "slug": "bb13-neuron-ruhepotenzial-na-k-pumpe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neuron-ruhepotenzial",
+          "question": "Welche Ionen transportiert die Na⁺/K⁺-Pumpe pro gespaltenem ATP-Molekül?",
+          "concept": "Aktiv 3 Na⁺-Ionen nach außen und 2 K⁺-Ionen nach innen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktiv 3 Na⁺-Ionen nach außen und 2 K⁺-Ionen nach innen.",
+              "Passiv 3 K⁺-Ionen nach außen und 2 Na⁺-Ionen nach innen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GE",
+          "slug": "bb13-neuron-ruhepotenzial-atp-ruhepotenzial",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neuron-ruhepotenzial",
+          "question": "Begründe, warum ein unerregtes Neuron dauerhaft ATP zur Aufrechterhaltung des Ruhepotenzials benötigt.",
+          "concept": "Die aktive Na⁺/K⁺-Pumpe muss den ständigen passiven Na⁺-Leckstrom gegen das Gefälle ausgleichen.",
+          "materiality": "material",
+          "sample_solution": "Da die Ruhemembran für Na⁺-Ionen nicht vollkommen undurchlässig ist, strömen ständig kleine Mengen Na⁺ entlang des chemischen und elektrischen Gefälles ins Zellinnere ein. Ohne die ATP-betriebene Na⁺/K⁺-Pumpe (3 Na⁺ raus, 2 K⁺ rein) würden sich die Konzentrationsgradienten langfristig abbauen und das Ruhepotenzial gegen 0 mV zusammenbrechen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GF",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GF",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-aktionspotenzial-codierung",
+      "title": "Aktionspotenzial, Refraktärphase und Frequenzcodierung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-aktionspotenzial-codierung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GG",
+          "slug": "bb13-aktionspotenzial-codierung-alles-oder-nichts",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-aktionspotenzial-codierung",
+          "question": "Was besagt das Alles-oder-nichts-Prinzip beim Aktionspotenzial?",
+          "concept": "Ab dem Schwellenwert (ca. −50 mV) entsteht stets ein gleich hohes AP (ca. +30 mV), darunter keines.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ab dem Schwellenwert (ca. −50 mV) entsteht stets ein gleich hohes AP (ca. +30 mV), darunter keines.",
+              "Je stärker der Reiz ist, desto höher steigt die Spannungsspitze bis über +150 mV."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GH",
+          "slug": "bb13-aktionspotenzial-codierung-frequenzcodierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-aktionspotenzial-codierung",
+          "question": "Wie codiert ein Axon eine höhere Reizintensität?",
+          "concept": "Durch eine höhere Frequenz von Aktionspotenzialen pro Sekunde.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch eine höhere Frequenz von Aktionspotenzialen pro Sekunde.",
+              "Durch eine deutlich größere Amplitude der einzelnen Aktionspotenziale."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GJ",
+          "slug": "bb13-aktionspotenzial-codierung-refraktaerphase",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-aktionspotenzial-codierung",
+          "question": "Erkläre Ursache und biologische Bedeutung der absoluten Refraktärphase.",
+          "concept": "Inaktivierte Na⁺-Kanäle verhindern Rückwärtsleitung und begrenzen die Maximalfrequenz.",
+          "materiality": "material",
+          "sample_solution": "Unmittelbar nach dem Aufstrich des Aktionspotenzials gehen die spannungsgesteuerten Na⁺-Kanäle in einen inaktivierten Zustand über und lassen sich kurzzeitig nicht erneut öffnen. Dadurch kann die Erregung nicht rückwärts in den gerade erregten Abschnitt laufen (gerichtete Einbahnleitung), und einzelne Impulse bleiben sauber voneinander getrennt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GK",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GK",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-erregungsleitung",
+      "title": "Kontinuierliche und saltatorische Erregungsleitung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-erregungsleitung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GM",
+          "slug": "bb13-erregungsleitung-saltatorisch-ort",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-erregungsleitung",
+          "question": "Wo entstehen bei der saltatorischen Erregungsleitung neue Aktionspotenziale?",
+          "concept": "Ausschließlich an den myelin-freien Ranvier-Schnürringen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausschließlich an den myelin-freien Ranvier-Schnürringen.",
+              "Gleichmäßig auf jedem Mikrometer unter der isolierenden Myelinscheide."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GN",
+          "slug": "bb13-erregungsleitung-myelin-vorteil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-erregungsleitung",
+          "question": "Welchen doppelten Vorteil bietet die Myelinscheide gegenüber einem marklosen Riesenaxon?",
+          "concept": "Höhere Geschwindigkeit (bis 120 m/s) bei winzigem Durchmesser und stark reduziertem ATP-Bedarf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Höhere Geschwindigkeit (bis 120 m/s) bei winzigem Durchmesser und stark reduziertem ATP-Bedarf.",
+              "Langsamere Weiterleitung bei zehnfachem Durchmesser und höherem Energiebedarf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GP",
+          "slug": "bb13-erregungsleitung-ms-leitung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-erregungsleitung",
+          "question": "Erkläre zellulär, warum der Abbau von Myelinscheiden (wie bei Multipler Sklerose) Nervenimpulse verlangsamt oder blockiert.",
+          "concept": "Ohne elektrische Isolation gehen Ausgleichsströme verloren; unter dem Myelin fehlen dichte Na⁺-Kanäle.",
+          "materiality": "material",
+          "sample_solution": "Wird die isolierende Myelinscheide geschädigt, fließen elektrische Ausgleichsströme vorzeitig über die freiliegende Membran ab. Da dort nur wenige spannungsgesteuerte Na⁺-Kanäle sitzen, reicht die Depolarisation am nächsten Schnürring oft nicht mehr oder erst verzögert für den Schwellenwert — Signale werden verlangsamt oder unterbrochen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GQ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GQ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-synapse-verrechnung",
+      "title": "Chemische Synapse, neuromuskuläre Übertragung und Verrechnung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synapse-verrechnung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GR",
+          "slug": "bb13-synapse-verrechnung-ca-exocytose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synapse-verrechnung",
+          "question": "Welches Ion löst im synaptischen Endknöpfchen die Exozytose der Neurotransmitter-Vesikel aus?",
+          "concept": "Einströmende Ca²⁺-Ionen durch spannungsgesteuerte Calciumkanäle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einströmende Ca²⁺-Ionen durch spannungsgesteuerte Calciumkanäle.",
+              "Ausströmende Cl⁻-Ionen durch hemmende Chloridkanäle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GS",
+          "slug": "bb13-synapse-verrechnung-ipsp-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synapse-verrechnung",
+          "question": "Wie verändert eine hemmende Synapse (IPSP) das postsynaptische Membranpotenzial?",
+          "concept": "Sie hyperpolarisiert die Membran durch Cl⁻-Einstrom oder K⁺-Ausstrom.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie hyperpolarisiert die Membran durch Cl⁻-Einstrom oder K⁺-Ausstrom.",
+              "Sie depolarisiert die Membran durch massenhaften Na⁺-Einstrom über −50 mV."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GT",
+          "slug": "bb13-synapse-verrechnung-summation-axonhuegel",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synapse-verrechnung",
+          "question": "Erkläre den Unterschied zwischen zeitlicher und räumlicher Summation am Axonhügel.",
+          "concept": "Zeitlich: schnelle Folge an einer Synapse; räumlich: gleichzeitige Eingänge mehrerer Synapsen.",
+          "materiality": "material",
+          "sample_solution": "Bei der zeitlichen Summation überlagern sich rasch hintereinander eintreffende Potenziale derselben Synapse; bei der räumlichen Summation werden gleichzeitig eintreffende EPSP und IPSP verschiedener Synapsen addiert. Nur wenn das Gesamtpotenzial am Axonhügel den Schwellenwert (ca. −50 mV) erreicht, entsteht ein neues Aktionspotenzial."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GV",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GV",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-neurotoxine-sucht",
+      "title": "Synapsengifte, Medikamente und Neurobiologie der Sucht",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neurotoxine-sucht",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GW",
+          "slug": "bb13-neurotoxine-sucht-curare-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neurotoxine-sucht",
+          "question": "Wie wirkt Curare an der neuromuskulären Synapse?",
+          "concept": "Es blockiert kompetitiv die postsynaptischen ACh-Rezeptoren (schlaffe Lähmung).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es blockiert kompetitiv die postsynaptischen ACh-Rezeptoren (schlaffe Lähmung).",
+              "Es blockiert die Acetylcholinesterase im Spalt (krampfartige Dauererregung)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GX",
+          "slug": "bb13-neurotoxine-sucht-toleranz-sucht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neurotoxine-sucht",
+          "question": "Wie entsteht neurobiologisch eine Toleranz gegenüber Suchtmitteln im Belohnungssystem?",
+          "concept": "Durch Rezeptorabbau (Down-Regulation) infolge unnatürlich hoher Dopaminkonzentrationen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Rezeptorabbau (Down-Regulation) infolge unnatürlich hoher Dopaminkonzentrationen.",
+              "Durch dauerhafte Vermehrung von Acetylcholin-Vesikeln in den Skelettmuskeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2GY",
+          "slug": "bb13-neurotoxine-sucht-synapsengifte-vergleich",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neurotoxine-sucht",
+          "question": "Vergleiche die molekularen Angriffspunkte und Lähmungsformen von Botulinumtoxin und einem Acetylcholinesterase-Hemmer.",
+          "concept": "Botulinumtoxin stoppt ACh-Freisetzung (schlaffe Lähmung); AChE-Hemmer verhindert Abbau (Krampf).",
+          "materiality": "material",
+          "sample_solution": "Botulinumtoxin blockiert präsynaptisch die Vesikelverschmelzung, sodass kein Acetylcholin in den Spalt gelangt und der Muskel schlaff gelähmt bleibt. Ein Acetylcholinesterase-Hemmer blockiert dagegen den Abbau im Spalt: ACh hält die postsynaptischen Na⁺-Kanäle dauerhaft offen, was zu anhaltender Depolarisation und spastischen Dauerkrämpfen führt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2GZ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2GZ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-skelettmuskel-sarkomer",
+      "title": "Skelettmuskel, Sarkomer und Gleitfilamenttheorie",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-skelettmuskel-sarkomer",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H0",
+          "slug": "bb13-skelettmuskel-sarkomer-gleitfilament",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-skelettmuskel-sarkomer",
+          "question": "Was passiert während der Muskelkontraktion mit der Länge der einzelnen Aktin- und Myosinfilamente?",
+          "concept": "Beide Filamente behalten ihre Länge konstant und gleiten teleskopartig tiefer ineinander.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide Filamente behalten ihre Länge konstant und gleiten teleskopartig tiefer ineinander.",
+              "Die Aktinfilamente schrumpfen auf die Hälfte ihrer Moleküllänge zusammen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H1",
+          "slug": "bb13-skelettmuskel-sarkomer-atp-weichmacher",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-skelettmuskel-sarkomer",
+          "question": "Welche unmittelbare Aufgabe hat ein neu bindendes ATP-Molekül am Ende des Kraftschlags?",
+          "concept": "Es löst die Querbrücke zwischen Myosinkopf und Aktinfilament (Weichmacherwirkung).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es löst die Querbrücke zwischen Myosinkopf und Aktinfilament (Weichmacherwirkung).",
+              "Es öffnet die Calciumkanäle des sarkoplasmatischen Retikulums."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H2",
+          "slug": "bb13-skelettmuskel-sarkomer-totenstarre",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-skelettmuskel-sarkomer",
+          "question": "Erkläre die Entstehung der Totenstarre (Rigor mortis) anhand von Ca²⁺ und ATP im Querbrückenzyklus.",
+          "concept": "Ca²⁺ strömt aus und erlaubt Querbrücken, doch ohne neues ATP lösen sich Myosinköpfchen nicht mehr.",
+          "materiality": "material",
+          "sample_solution": "Nach Ausfall der Zellatmung wird kein neues ATP mehr gebildet. Durch versagende Ca²⁺-Pumpen strömt Ca²⁺ aus dem sarkoplasmatischen Retikulum aus und legt die Aktin-Bindungsstellen frei. Myosinköpfchen bilden Querbrücken, können sich aber mangels ATP nicht wieder lösen — die Skelettmuskulatur versteift, bis später enzymatischer Proteinabbau einsetzt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2H3",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2H3",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-nervensystem-gliederung",
+      "title": "Aufbau, Gliederung und Evolution des Nervensystems",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-nervensystem-gliederung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G7"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Neuro- und Muskelphysiologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H4",
+          "slug": "bb13-nervensystem-gliederung-sympathikus-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-nervensystem-gliederung",
+          "question": "Welche typische Wirkung hat der Sympathikus auf Herz und Verdauungstrakt?",
+          "concept": "Er steigert die Herzfrequenz und hemmt die Verdauungstätigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er steigert die Herzfrequenz und hemmt die Verdauungstätigkeit.",
+              "Er senkt den Herzschlag stark ab und beschleunigt die Darmperistaltik."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H5",
+          "slug": "bb13-nervensystem-gliederung-kleinhirn-nachhirn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-nervensystem-gliederung",
+          "question": "Welche Hauptaufgaben erfüllen Kleinhirn und Nachhirn (verlängertes Mark)?",
+          "concept": "Kleinhirn: Gleichgewicht und Feinmotorik; Nachhirn: Atmung und Herz-Kreislauf-Steuerung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kleinhirn: Gleichgewicht und Feinmotorik; Nachhirn: Atmung und Herz-Kreislauf-Steuerung.",
+              "Kleinhirn: bewusstes Sprachzentrum; Nachhirn: ausschließliche Farbverarbeitung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H6",
+          "slug": "bb13-nervensystem-gliederung-evolution-ns",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-nervensystem-gliederung",
+          "question": "Erläutere den evolutionären Trend vom Nervennetz zum menschlichen Gehirn.",
+          "concept": "Fortschreitende Zentralisation, Kopfbildung (Cephalisation) und Faltung der Großhirnrinde.",
+          "materiality": "material",
+          "sample_solution": "Vom diffusen Nervennetz der Hohltiere über das Strickleiternervensystem mit Ganglien bis zum geschützten Neuralrohr der Wirbeltiere konzentrieren sich Sinnesorgane und Schaltzellen am Vorderende (Cephalisation). Die starke Faltung der menschlichen Großhirnrinde vergrößert die Verarbeitungsfläche enorm im begrenzten Schädelraum und ermöglicht Sprache und komplexe Planung."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2H7",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2H7",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-auge-phototransduktion",
+      "title": "Bau des Auges, Netzhaut, Phototransduktion und Kontrastverstärkung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-auge-phototransduktion",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G7"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2GQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H8",
+          "slug": "bb13-auge-phototransduktion-phototransduktion-potenzial",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-auge-phototransduktion",
+          "question": "Wie reagiert das Membranpotenzial eines Stäbchens auf Lichteinfall?",
+          "concept": "Es hyperpolarisiert, weil cGMP abgebaut wird und Na⁺-Kanäle schließen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hyperpolarisiert, weil cGMP abgebaut wird und Na⁺-Kanäle schließen.",
+              "Es depolarisiert schlagartig auf +30 mV durch Öffnen spannungsgesteuerter Na⁺-Kanäle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2H9",
+          "slug": "bb13-auge-phototransduktion-staebchen-zapfen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-auge-phototransduktion",
+          "question": "Worin unterscheiden sich Stäbchen und Zapfen in der menschlichen Netzhaut?",
+          "concept": "Stäbchen: lichtempfindliches Hell-Dunkel-Sehen (Konvergenz); Zapfen: scharfes Farbsehen in der Sehgrube.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stäbchen: lichtempfindliches Hell-Dunkel-Sehen (Konvergenz); Zapfen: scharfes Farbsehen in der Sehgrube.",
+              "Stäbchen liegen ausschließlich im blinden Fleck; Zapfen dienen nur dem Nachtsehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HA",
+          "slug": "bb13-auge-phototransduktion-laterale-hemmung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-auge-phototransduktion",
+          "question": "Erkläre, wie die laterale Hemmung in der Netzhaut den Kantenkontrast beim Sehen verstärkt.",
+          "concept": "Stark belichtete Rezeptoren hemmen Nachbarn über Horizontalzellen; Kanten erhalten weniger Gegenhemmung.",
+          "materiality": "material",
+          "sample_solution": "Über quer laufende Horizontalzellen hemmen belichtete Rezeptoren ihre unmittelbaren Nachbarn. Zellen direkt auf der hellen Seite einer Hell-Dunkel-Grenze erhalten von der dunklen Seite weniger seitliche Hemmung als Zellen mitten im hellen Feld — ihre Ganglienzellen feuern stärker, sodass die Kante für das Gehirn schärfer hervortritt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HB",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HB",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-sehstoerungen-augenmedizin",
+      "title": "Sehminderungen, Augenerkrankungen und medizinische Studien",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sehstoerungen-augenmedizin",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2H7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuro- & Muskelphysiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HC",
+          "slug": "bb13-sehstoerungen-augenmedizin-myopie-korrektur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sehstoerungen-augenmedizin",
+          "question": "Wie entsteht Kurzsichtigkeit (Myopie) und welche Linse korrigiert sie?",
+          "concept": "Der Augapfel ist zu lang (Brennpunkt vor der Netzhaut); eine konkave Zerstreuungslinse korrigiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Augapfel ist zu lang (Brennpunkt vor der Netzhaut); eine konkave Zerstreuungslinse korrigiert.",
+              "Der Augapfel ist zu kurz (Brennpunkt hinter der Netzhaut); eine konvexe Sammellinse korrigiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HD",
+          "slug": "bb13-sehstoerungen-augenmedizin-glaukom-katarakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sehstoerungen-augenmedizin",
+          "question": "Was unterscheidet das Glaukom (Grüner Star) von der Katarakt (Grauer Star)?",
+          "concept": "Glaukom schädigt meist durch hohen Augeninnendruck den Sehnerv; Katarakt trübt die Linse ein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Glaukom schädigt meist durch hohen Augeninnendruck den Sehnerv; Katarakt trübt die Linse ein.",
+              "Glaukom ist eine harmlose Alterssichtigkeit; Katarakt betrifft nur die Hornhaut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HE",
+          "slug": "bb13-sehstoerungen-augenmedizin-myopie-studien",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-sehstoerungen-augenmedizin",
+          "question": "Was lässt sich aus einem Schulversuch zur Vorbeugung von Kurzsichtigkeit über andere Altersgruppen ableiten?",
+          "concept": "Mehr Zeit im Freien senkte bei den untersuchten Grundschulkindern das Risiko. Die Effektgröße für Jugendliche bleibt offen.",
+          "materiality": "material",
+          "sample_solution": "In der Studie von He und seinem Team entwickelten mit zusätzlicher Zeit im Freien weniger Grundschulkinder eine Kurzsichtigkeit. Der Vergleich stützt eine vorbeugende Wirkung in dieser Altersgruppe. Für Jugendliche müssten vergleichbare Daten erhoben werden."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HF",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HF",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-hormone-hierarchie",
+      "title": "Hormondrüsen, zelluläre Wirkmechanismen und Hierarchie",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hormone-hierarchie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2H3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb3",
+          "topic_title": "Hormonsystem & Stress"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HG",
+          "slug": "bb13-hormone-hierarchie-hormon-spezifitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hormone-hierarchie",
+          "question": "Wie erreichen Hormone trotz Verteilung über das gesamte Blut nur bestimmte Zielzellen?",
+          "concept": "Nur Zielzellen besitzen passende Rezeptoren nach dem Schlüssel-Schloss-Prinzip.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur Zielzellen besitzen passende Rezeptoren nach dem Schlüssel-Schloss-Prinzip.",
+              "Hormone bewegen sich ausschließlich durch geschlossene Nervenaxone zur Zieldrüse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HH",
+          "slug": "bb13-hormone-hierarchie-peptid-steroid",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hormone-hierarchie",
+          "question": "Worin unterscheiden sich Peptid- und Steroidhormone an der Zielzelle?",
+          "concept": "Peptidhormone wirken über Membranrezeptor und Second Messenger; Steroidhormone intrazellulär im Zellkern.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Peptidhormone wirken über Membranrezeptor und Second Messenger; Steroidhormone intrazellulär im Zellkern.",
+              "Steroidhormone können keine Biomembran durchqueren; Peptidhormone binden direkt an DNA."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HJ",
+          "slug": "bb13-hormone-hierarchie-hierarchie-hormone",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hormone-hierarchie",
+          "question": "Beschreibe die hierarchische Gliederung des Hormonsystems und nenne ein Beispiel für ein Pflanzenhormon.",
+          "concept": "Hypothalamus (Releasing-Hormone) → Hypophyse (Steuerungshormone) → Zieldrüse; Pflanze: Ethen.",
+          "materiality": "material",
+          "sample_solution": "Im Zwischenhirn verknüpft der Hypothalamus neuronale Signale mit dem Hormonsystem, indem er Releasing-Hormone (z. B. TRH) an den Hypophysenvorderlappen abgibt. Dieser steuert per glandotropem Hormon (z. B. TSH) die Zieldrüse (Schilddrüse), die das Effektorhormon ins Blut abgibt. Auch Pflanzen nutzen Hormone — etwa das gasförmige Ethen zur Beschleunigung der Fruchtreifung."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HK",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HK",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-blutzucker-schilddruese",
+      "title": "Negative Rückkopplung: Blutzucker, Diabetes und Schilddrüse",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-blutzucker-schilddruese",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2HF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb3",
+          "topic_title": "Hormonsystem & Stress"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HM",
+          "slug": "bb13-blutzucker-schilddruese-insulin-glukagon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-blutzucker-schilddruese",
+          "question": "Wie wirken Insulin und Glukagon als Gegenspieler auf den Blutzuckerspiegel?",
+          "concept": "Insulin senkt den Blutzucker (Aufnahme/Glykogenspeicherung); Glukagon erhöht ihn (Glykogenabbau).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Insulin senkt den Blutzucker (Aufnahme/Glykogenspeicherung); Glukagon erhöht ihn (Glykogenabbau).",
+              "Insulin spaltet Glykogen in der Leber zu Glukose; Glukagon blockiert alle Glukosetransporter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HN",
+          "slug": "bb13-blutzucker-schilddruese-diabetes-typen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-blutzucker-schilddruese",
+          "question": "Was unterscheidet Diabetes Typ 1 und Typ 2 grundlegend?",
+          "concept": "Typ 1: Autoimmunzerstörung der β-Zellen (absoluter Mangel); Typ 2: Insulinresistenz der Zielzellen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Typ 1: Autoimmunzerstörung der β-Zellen (absoluter Mangel); Typ 2: Insulinresistenz der Zielzellen.",
+              "Typ 1 entsteht allein durch Bewegungsmangel; Typ 2 durch Iodmangel der Schilddrüse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HP",
+          "slug": "bb13-blutzucker-schilddruese-iodmangel-kropf",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-blutzucker-schilddruese",
+          "question": "Erkläre mithilfe der negativen Rückkopplung, wie bei chronischem Iodmangel ein Kropf (Struma) entsteht.",
+          "concept": "Zu wenig Thyroxin hebt die Hemmung der Hypophyse auf; dauerhaft hohes TSH lässt die Schilddrüse wachsen.",
+          "materiality": "material",
+          "sample_solution": "Ohne ausreichend Iod bildet die Schilddrüse zu wenig Thyroxin (T3/T4). Dadurch fällt die negative Rückkopplung auf Hypothalamus und Hypophyse weg, sodass dauerhaft erhöhte Mengen TSH ausgeschüttet werden. Das anhaltende Wachstumssignal TSH vergrößert das Schilddrüsengewebe zu einem Kropf."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HQ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HQ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-weiblicher-zyklus",
+      "title": "Hormonelle Steuerung des weiblichen Zyklus und Familienplanung",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-weiblicher-zyklus",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2HF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb3",
+          "topic_title": "Hormonsystem & Stress"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HR",
+          "slug": "bb13-weiblicher-zyklus-lh-peak",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-weiblicher-zyklus",
+          "question": "Welches Hormonsignal löst im weiblichen Zyklus den Eisprung (Ovulation) aus?",
+          "concept": "Der steile LH-Peak infolge kurzzeitiger positiver Rückkopplung bei hohem Östrogenspiegel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der steile LH-Peak infolge kurzzeitiger positiver Rückkopplung bei hohem Östrogenspiegel.",
+              "Das vollständige Verschwinden von FSH während der Monatsblutung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HS",
+          "slug": "bb13-weiblicher-zyklus-progesteron-aufgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-weiblicher-zyklus",
+          "question": "Welche Aufgaben hat Progesteron aus dem Gelbkörper in der zweiten Zyklushälfte?",
+          "concept": "Es bereitet die Gebärmutterschleimhaut auf eine Einnistung vor und hemmt FSH/LH negativ rückkoppelnd.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es bereitet die Gebärmutterschleimhaut auf eine Einnistung vor und hemmt FSH/LH negativ rückkoppelnd.",
+              "Es stößt die Schleimhaut ab und löst sofort einen zweiten Eisprung aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HT",
+          "slug": "bb13-weiblicher-zyklus-zyklus-verhuetung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-weiblicher-zyklus",
+          "question": "Erkläre, warum das fruchtbare Fenster 5–6 Tage dauert und wie die Kombinationspille eine Schwangerschaft verhindert.",
+          "concept": "Spermien überleben 3–5 Tage; die Pille hemmt per negativer Rückkopplung FSH und LH-Peak.",
+          "materiality": "material",
+          "sample_solution": "Obwohl die Eizelle nur rund 12–24 Stunden befruchtungsfähig bleibt, überleben Spermien im fruchtbaren Zervixschleim 3–5 Tage, sodass das fruchtbare Fenster etwa 5–6 Tage umfasst. Die Kombinationspille führt konstant Östrogene und Gestagene zu, die über negative Rückkopplung den LH-Peak und damit den Eisprung unterdrücken."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HV",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HV",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-disstress-regulation",
+      "title": "Disstress im Zusammenspiel von Nerven- und Hormonsystem",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-disstress-regulation",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2H3"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2HF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb3",
+          "topic_title": "Hormonsystem & Stress"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Informations- und Steuerungssysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HW",
+          "slug": "bb13-disstress-regulation-stress-achsen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-disstress-regulation",
+          "question": "Welche beiden Hormonsysteme werden bei einer Stressreaktion nacheinander aktiviert?",
+          "concept": "Zuerst Sympathikus/Nebennierenmark (Adrenalin), dann Hypothalamus-Hypophysen-Nebennierenrinde (Cortisol).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst Sympathikus/Nebennierenmark (Adrenalin), dann Hypothalamus-Hypophysen-Nebennierenrinde (Cortisol).",
+              "Zuerst Parasympathikus (Insulin), dann Schilddrüse (Ethen)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HX",
+          "slug": "bb13-disstress-regulation-cortisol-immun",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-disstress-regulation",
+          "question": "Welche Folge hat ein dauerhaft erhöhter Cortisolspiegel bei chronischem Disstress für die Abwehr?",
+          "concept": "Er dämpft Entzündungs- und Lymphozytenreaktionen und erhöht die Infektanfälligkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er dämpft Entzündungs- und Lymphozytenreaktionen und erhöht die Infektanfälligkeit.",
+              "Er verdoppelt dauerhaft die Antikörperbildung und schützt sicher vor allen Viren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2HY",
+          "slug": "bb13-disstress-regulation-disstress-praevention",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-disstress-regulation",
+          "question": "Erkläre den Übergang von Eustress zu Disstress und begründe zwei biologisch wirksame Präventionsmaßnahmen.",
+          "concept": "Ohne parasympathische Erholung schaden Dauer-Adrenalin und Cortisol; Sport und Schlaf bauen sie ab.",
+          "materiality": "material",
+          "sample_solution": "Kurzfristiger Eustress steigert Wachheit und Leistung, doch ohne Erholungsphasen halten Dauerstressoren Adrenalin und Cortisol permanent hoch — Bluthochdruck, Schlafstörungen, Konzentrationsverlust und Infektanfälligkeit folgen. Moderater Ausdauersport baut Stresshormone physiologisch ab, während ausreichender Schlaf, Pausen und Entspannung gezielt den Parasympathikus aktivieren."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2HZ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2HZ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-systematik-theorien",
+      "title": "Systematik, historische Evolutionstheorien und Forschungsweise",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-systematik-theorien",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0W085C6CESZN1GWKWR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Mechanismen und Belege der Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J0",
+          "slug": "bb13-systematik-theorien-lamarck-darwin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-systematik-theorien",
+          "question": "Worin unterscheiden sich Lamarcks und Darwins Vorstellung vom Artwandel?",
+          "concept": "Lamarck: Vererbung erworbener Merkmale; Darwin: ungerichtete Variabilität plus natürliche Selektion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lamarck: Vererbung erworbener Merkmale; Darwin: ungerichtete Variabilität plus natürliche Selektion.",
+              "Lamarck: zufällige Mutationen; Darwin: Unveränderlichkeit aller Arten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J1",
+          "slug": "bb13-systematik-theorien-endosymbiose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-systematik-theorien",
+          "question": "Welche Indizien stützen die Endosymbiontentheorie für Mitochondrien und Chloroplasten?",
+          "concept": "Doppelmembran, eigene ringförmige DNA und bakterienähnliche 70S-Ribosomen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Doppelmembran, eigene ringförmige DNA und bakterienähnliche 70S-Ribosomen.",
+              "Fehlende Membranen und identischer Aufbau mit menschlichen Zellkernen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J2",
+          "slug": "bb13-systematik-theorien-forschungsweise-evo",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-systematik-theorien",
+          "question": "Begründe, warum Evolutionsbiologen mit Hypothesen, Modellen und indirekten Belegen arbeiten müssen.",
+          "concept": "Historische Makroevolution ist weder wiederholbar noch im Einzelnen vorhersehbar.",
+          "materiality": "material",
+          "sample_solution": "Da stammesgeschichtliche Entwicklungen über Millionen Jahre ablaufen und von historischen Zufällen abhängen, lassen sie sich nicht wie Laborversuche beliebig wiederholen. Forschende leiten daher aus Hypothesen prüfbare Vorhersagen ab und sichern sie durch konvergierende Belege aus Paläontologie, Anatomie, Zellbiologie und Genetik."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2J3",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2J3",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-evolutionsbelege-anatomie",
+      "title": "Evolutionsbelege: Anatomie, Morphologie, Fossilien und Embryologie",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolutionsbelege-anatomie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2HZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Mechanismen und Belege der Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J4",
+          "slug": "bb13-evolutionsbelege-anatomie-homologie-analogie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolutionsbelege-anatomie",
+          "question": "Wie grenzt man homologe und analoge Organe voneinander ab?",
+          "concept": "Homolog: gleicher Grundbauplan durch gemeinsame Abstammung; analog: gleiche Funktion durch Konvergenz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Homolog: gleicher Grundbauplan durch gemeinsame Abstammung; analog: gleiche Funktion durch Konvergenz.",
+              "Homolog: gleiche Funktion bei verschiedenem Bauplan; analog: gleicher Knochenbau."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J5",
+          "slug": "bb13-evolutionsbelege-anatomie-homologiekriterien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolutionsbelege-anatomie",
+          "question": "Wie heißen die drei Homologiekriterien nach Remane?",
+          "concept": "Kriterium der Lage, Kriterium der spezifischen Qualität und Kriterium der Stetigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kriterium der Lage, Kriterium der spezifischen Qualität und Kriterium der Stetigkeit.",
+              "Kriterium der Größe, Kriterium der Geschwindigkeit und Kriterium der Farbe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J6",
+          "slug": "bb13-evolutionsbelege-anatomie-archaeopteryx-rudiment",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolutionsbelege-anatomie",
+          "question": "Erläutere anhand von Archaeopteryx und Wal-Beckenknochen, wie Paläontologie und Anatomie Evolution belegen.",
+          "concept": "Archaeopteryx vereint Reptilien- und Vogelmerkmale (Mosaikform); Wal-Beckenknochen sind Rudimente von Landvorfahren.",
+          "materiality": "material",
+          "sample_solution": "Das fossile Brückentier Archaeopteryx zeigt gleichzeitig Reptilienmerkmale (bezahnte Kiefer, knöcherner Schwanz, Flügelkrallen) und Vogelmerkmale (Schwungfedern, Gabelbein) und belegt den Übergang zwischen beiden Gruppen. Funktionslose Beckenknochenreste (Rudimente) in Walen verweisen unabhängig davon auf vierbeinige landlebende Vorfahren."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2J7",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2J7",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-molekulare-stammbaeume",
+      "title": "Molekularbiologische Verwandtschaftsanalyse und Stammbäume",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-molekulare-stammbaeume",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2J3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Mechanismen und Belege der Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J8",
+          "slug": "bb13-molekulare-stammbaeume-code-universal",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-molekulare-stammbaeume",
+          "question": "Was belegt die nahezu vollständige Universalität des genetischen Codes?",
+          "concept": "Einen gemeinsamen stammesgeschichtlichen Ursprung aller heutigen Lebewesen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen gemeinsamen stammesgeschichtlichen Ursprung aller heutigen Lebewesen.",
+              "Dass jede Tier- und Pflanzenart unabhängig voneinander neu entstanden ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2J9",
+          "slug": "bb13-molekulare-stammbaeume-hybridisierung-temp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-molekulare-stammbaeume",
+          "question": "Was zeigt eine höhere Schmelztemperatur bei der DNA-DNA-Hybridisierung zweier Arten an?",
+          "concept": "Mehr komplementäre Basenpaarungen und damit eine engere evolutionäre Verwandtschaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr komplementäre Basenpaarungen und damit eine engere evolutionäre Verwandtschaft.",
+              "Größere genetische Unterschiede und eine sehr ferne Verwandtschaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JA",
+          "slug": "bb13-molekulare-stammbaeume-molekular-vorteil",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-molekulare-stammbaeume",
+          "question": "Begründe den Vorteil molekularbiologischer Sequenzvergleiche gegenüber rein morphologischen Vergleichen beim Stammbaumbau.",
+          "concept": "Sequenzdaten sind quantitativ, entlarven Konvergenzen und gelten auch bei völlig umgebauten Körperplänen.",
+          "materiality": "material",
+          "sample_solution": "Äußere Ähnlichkeiten können durch konvergente Anpassung an ähnliche Lebensräume täuschen (z. B. Delfin und Hai). DNA- und Proteinsequenzvergleiche (wie Cytochrom c) erfassen direkt vererbte Basenunterschiede, erlauben die Konstruktion präziser Kladogramme und ordnen selbst stark abgewandelte Arten eindeutig ihren Schwestergruppen zu."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JB",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JB",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-synthetische-artbildung",
+      "title": "Erweiterte Evolutionstheorie, Isolation, Artbildung und Aussterben",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synthetische-artbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2HZ"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2J3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Mechanismen und Belege der Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JC",
+          "slug": "bb13-synthetische-artbildung-gendrift-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synthetische-artbildung",
+          "question": "Wie wirkt Gendrift im Unterschied zur natürlichen Selektion auf den Genpool?",
+          "concept": "Rein zufällig — besonders stark in kleinen Populationen (Flaschenhals- und Gründereffekt).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rein zufällig — besonders stark in kleinen Populationen (Flaschenhals- und Gründereffekt).",
+              "Streng gerichtet zugunsten der am besten angepassten Phänotypen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JD",
+          "slug": "bb13-synthetische-artbildung-biologischer-artbegriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synthetische-artbildung",
+          "question": "Wie definiert der biologische Artbegriff eine Art?",
+          "concept": "Individuen, die sich unter natürlichen Bedingungen paaren und fruchtbare Nachkommen zeugen können.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Individuen, die sich unter natürlichen Bedingungen paaren und fruchtbare Nachkommen zeugen können.",
+              "Alle Lebewesen, die im selben Lebensraum dieselbe Nahrung fressen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JE",
+          "slug": "bb13-synthetische-artbildung-allopatrische-artbildung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-synthetische-artbildung",
+          "question": "Erkläre den Ablauf einer allopatrischen Artbildung und nenne die Rolle der adaptiven Radiation.",
+          "concept": "Geografische Barriere stoppt Genfluss; getrennte Evolution führt zu reproduktiver Isolation; freie Nischen fördern Radiation.",
+          "materiality": "material",
+          "sample_solution": "Trennt eine geografische Barriere eine Population, ist der Genfluss unterbrochen. Durch unabhängige Mutationen, Gendrift und unterschiedliche Selektionsdrücke entfernen sich die Genpools so weit, dass reproduktive Isolationsmechanismen entstehen. Besiedelt eine Gründerart viele unbesetzte Nischen (z. B. Darwinfinken), spaltet sie sich durch adaptive Radiation rasch in mehrere Arten auf."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JF",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JF",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-hardy-weinberg",
+      "title": "Hardy-Weinberg-Gesetz: Ideale und reale Populationen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hardy-weinberg",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JG",
+          "slug": "bb13-hardy-weinberg-hw-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hardy-weinberg",
+          "question": "Wie lauten die beiden Gleichungen des Hardy-Weinberg-Gesetzes für ein Gen mit zwei Allelen A (p) und a (q)?",
+          "concept": "p + q = 1 und p² + 2 · p · q + q² = 1.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "p + q = 1 und p² + 2 · p · q + q² = 1.",
+              "p · q = 1 und p² − q² = 1."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JH",
+          "slug": "bb13-hardy-weinberg-hw-rechnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hardy-weinberg",
+          "question": "In einer idealen Population zeigen 9 % das rezessive Merkmal (aa). Wie groß ist q und wie groß 2 · p · q?",
+          "concept": "q = 0,3 (p = 0,7) und der Anteil Heterozygoter (2 · p · q) beträgt 42 %.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "q = 0,3 (p = 0,7) und der Anteil Heterozygoter (2 · p · q) beträgt 42 %.",
+              "q = 0,09 und der Anteil Heterozygoter beträgt 9 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JJ",
+          "slug": "bb13-hardy-weinberg-hw-ideal-real",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-hardy-weinberg",
+          "question": "Nenne die fünf Idealbedingungen des Hardy-Weinberg-Gleichgewichts und erkläre seinen Nutzen für reale Populationen.",
+          "concept": "Große Population, Panmixie, keine Mutation, Migration oder Selektion. Abweichungen erfordern eine Prüfung.",
+          "materiality": "material",
+          "sample_solution": "In einer sehr großen Population mit Zufallspaarung ohne Mutation, Migration und Selektion bleiben die Allelhäufigkeiten konstant. Das Modell liefert erwartete Genotypanteile. Unterschiede können auch durch Stichprobenzufall oder Messfehler entstehen. Prüfe deshalb die Daten und die Modellannahmen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JK",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JK",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-verhalten-soziobiologie",
+      "title": "Verhaltensbiologie, Soziobiologie, Mimikry und Tierhaltung",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-verhalten-soziobiologie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JM",
+          "slug": "bb13-verhalten-soziobiologie-proximat-ultimat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-verhalten-soziobiologie",
+          "question": "Wie unterscheiden sich proximate und ultimate Erklärungen tierischen Verhaltens?",
+          "concept": "Proximat fragt nach Auslösern und Physiologie (Wie?); ultimat nach dem Fitness-Anpassungswert (Wozu?).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Proximat fragt nach Auslösern und Physiologie (Wie?); ultimat nach dem Fitness-Anpassungswert (Wozu?).",
+              "Proximat gilt nur für Pflanzen; ultimat beschreibt ausschließlich gelernte Kunststücke."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JN",
+          "slug": "bb13-verhalten-soziobiologie-mimikry-mimese",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-verhalten-soziobiologie",
+          "question": "Worin unterscheidet sich Mimikry von Mimese?",
+          "concept": "Mimikry ahmt eine wehrhafte Warntracht nach (Schwebfliege/Wespe); Mimese tarnt als Umweltteil (Zweig).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mimikry ahmt eine wehrhafte Warntracht nach (Schwebfliege/Wespe); Mimese tarnt als Umweltteil (Zweig).",
+              "Mimese ahmt Wespen nach; Mimikry bedeutet den Einsatz von Pheromonfallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JP",
+          "slug": "bb13-verhalten-soziobiologie-altruismus-bienen",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-verhalten-soziobiologie",
+          "question": "Erkläre den scheinbaren Altruismus steriler Arbeitsbienen soziobiologisch und leite ein Kriterium für artgerechte Tierhaltung ab.",
+          "concept": "Verwandtenselektion (75 % gemeinsame Gene) steigert indirekte Fitness; Tierhaltung braucht Raum und Sozialstruktur.",
+          "materiality": "material",
+          "sample_solution": "Durch die Haplodiploidie im Bienenstaat teilen Vollschwestern im Schnitt 75 % ihrer Gene — mehr als mit eigenen Nachkommen (50 %). Indem Arbeiterinnen die Brut ihrer Königin aufziehen, steigern sie ihre indirekte Gesamtfitness. Für Nutz- und Wildtiere folgt aus der Verhaltensbiologie, dass artgerechte Haltung ausreichend Platz, Rückzugsstrukturen und funktionierende Sozialgruppen für natürliche Aggressionskontrolle bieten muss."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JQ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JQ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-evolution-mensch",
+      "title": "Evolution des Menschen: Aufrechter Gang und kulturelle Evolution",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolution-mensch",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2J3"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2J7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Evolution",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JR",
+          "slug": "bb13-evolution-mensch-bipedie-merkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolution-mensch",
+          "question": "Welche Skelettmerkmale kennzeichnen den aufrechten Gang des Menschen?",
+          "concept": "Doppelt S-förmige Wirbelsäule, Schüsselbecken, zentrales Hinterhauptsloch und gewölbter Standfuß.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Doppelt S-förmige Wirbelsäule, Schüsselbecken, zentrales Hinterhauptsloch und gewölbter Standfuß.",
+              "C-förmige Wirbelsäule, schmales langes Becken, hinteres Hinterhauptsloch und Greiffuß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JS",
+          "slug": "bb13-evolution-mensch-australopithecus-mosaik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolution-mensch",
+          "question": "Was belegt das Mosaik aus Skelett und Hirnvolumen bei Australopithecus (~450 cm³)?",
+          "concept": "Der dauerhaft aufrechte Gang entstand Millionen Jahre vor der starken Gehirnvergrößerung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der dauerhaft aufrechte Gang entstand Millionen Jahre vor der starken Gehirnvergrößerung.",
+              "Das menschliche Großhirn entstand lange bevor die Vorfahren aufrecht gingen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JT",
+          "slug": "bb13-evolution-mensch-kulturelle-evolution",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-evolution-mensch",
+          "question": "Grenze kulturelle Evolution von biologischer Evolution ab und begründe, warum der Mensch weiter biologisch evolviert.",
+          "concept": "Kulturelle Evolution gibt Wissen nicht-genetisch durch Lernen weiter; biologische Mutation/Selektion läuft parallel weiter.",
+          "materiality": "material",
+          "sample_solution": "Kulturelle Evolution überträgt Sprache, Werkzeuggebrauch, Landwirtschaft und Medizin durch Lernen und Tradition innerhalb einer Generation — weit schneller als genetischer Wandel. Dennoch bleibt der Mensch Teil der Natur: Neue Mutationen treten fortlaufend auf, und jüngere Anpassungen wie Laktosetoleranz im Erwachsenenalter belegen aktive biologische Evolution."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JV",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JV",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-gentechnik-verfahren",
+      "title": "Werkzeuge der Gentechnik, Vektoren und transgene Organismen",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gentechnik-verfahren",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Angewandte Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JW",
+          "slug": "bb13-gentechnik-verfahren-cdna-grund",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gentechnik-verfahren",
+          "question": "Warum nutzen Forschende für die Insulinproduktion in E. coli meist cDNA aus mRNA?",
+          "concept": "Weil Bakterien keine Introns spleißen können und reife mRNA bereits intronfrei ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Bakterien keine Introns spleißen können und reife mRNA bereits intronfrei ist.",
+              "Weil Bakterien ausschließlich RNA- statt DNA-Plasmide vervielfältigen können."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JX",
+          "slug": "bb13-gentechnik-verfahren-agrobacterium-genkanone",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gentechnik-verfahren",
+          "question": "Wozu dienen Agrobacterium tumefaciens und die Genkanone in der Gentechnik?",
+          "concept": "Zum Einschleusen fremder Gene (Gentransfer) in Pflanzenzellen durch die Zellwand hindurch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum Einschleusen fremder Gene (Gentransfer) in Pflanzenzellen durch die Zellwand hindurch.",
+              "Zum Auftrennen von DNA-Fragmenten im elektrischen Feld nach ihrer Länge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2JY",
+          "slug": "bb13-gentechnik-verfahren-gvo-bewertung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gentechnik-verfahren",
+          "question": "Bewerte Chancen und Risiken transgener Organismen am Beispiel Humaninsulin und herbizidresistenter Nutzpflanzen unter dem GenTG.",
+          "concept": "Humaninsulin bietet klaren medizinischen Nutzen; grüne GVO erfordern Abwägung von Ökorisiken, Abhängigkeit und GenTG.",
+          "materiality": "material",
+          "sample_solution": "Humaninsulin hat einen medizinischen Nutzen. Eine herbizidtolerante Sorte kann Arbeit sparen, aber einseitiger Herbizideinsatz begünstigt resistente Beikräuter. Lizenzkosten können die Ersparnis aufzehren. Der Vorsorgegedanke des GenTG verlangt eine Bewertung möglicher Gefahren für Mensch und Umwelt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2JZ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2JZ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-pcr-gelelektrophorese",
+      "title": "PCR, Gelelektrophorese und genetischer Fingerabdruck",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-pcr-gelelektrophorese",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Angewandte Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K0",
+          "slug": "bb13-pcr-gelelektrophorese-bandenlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-pcr-gelelektrophorese",
+          "question": "Welche Aussage erlaubt gleiche Bandenhöhe bei linearen DNA-Fragmenten im selben Gel?",
+          "concept": "Die Fragmente haben eine ähnliche Länge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Fragmente haben eine ähnliche Länge.",
+              "Die Fragmente haben dieselbe Basensequenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K1",
+          "slug": "bb13-pcr-gelelektrophorese-gel-richtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-pcr-gelelektrophorese",
+          "question": "In welche Richtung wandern DNA-Fragmente in der Gelelektrophorese und welche laufen am weitesten?",
+          "concept": "Zur positiv geladenen Anode (+); die kürzesten Fragmente laufen am weitesten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zur positiv geladenen Anode (+); die kürzesten Fragmente laufen am weitesten.",
+              "Zur negativ geladenen Kathode (−); die längsten Fragmente laufen am weitesten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K2",
+          "slug": "bb13-pcr-gelelektrophorese-pcr-vs-replikation",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-pcr-gelelektrophorese",
+          "question": "Vergleiche die PCR im Thermocycler mit der natürlichen DNA-Replikation in einer Zelle.",
+          "concept": "Hitze statt Helicase, DNA- statt RNA-Primer, Taq-Polymerase und gezielter Abschnitt statt Gesamtgenom.",
+          "materiality": "material",
+          "sample_solution": "Beide Verfahren synthetisieren DNA semikonservativ in 5'→3'-Richtung aus freien DNA-Nukleotiden. Doch ersetzt die PCR das Enzym Helicase durch Wärme, nutzt künstliche DNA-Primer statt RNA-Primern der Primase, verwendet thermostabile Taq-Polymerase und vervielfältigt exponentiell (2ⁿ) nur einen kurzen Zielabschnitt statt des gesamten Chromosoms."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2K3",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2K3",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-dna-analytik-diagnostik",
+      "title": "DNA-Analytik, Pränatal- und Präimplantationsdiagnostik und GenDG",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-dna-analytik-diagnostik",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JZ"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Angewandte Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K4",
+          "slug": "bb13-dna-analytik-diagnostik-nipt-invasiv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-dna-analytik-diagnostik",
+          "question": "Worin liegt der Hauptvorteil nicht-invasiver Pränataltests (NIPT) gegenüber der Amniozentese?",
+          "concept": "Der NIPT untersucht mütterliches Blut ohne eingriffsbedingtes Fehlgeburtsrisiko für den Fetus.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der NIPT untersucht mütterliches Blut ohne eingriffsbedingtes Fehlgeburtsrisiko für den Fetus.",
+              "Der NIPT erfordert eine Fruchtwasserpunktion und findet stets alle monogenen Krankheiten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K5",
+          "slug": "bb13-dna-analytik-diagnostik-gendg-recht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-dna-analytik-diagnostik",
+          "question": "Welches zentrale Grundrecht schützt das Gendiagnostikgesetz (GenDG) neben Beratung und Datenschutz?",
+          "concept": "Das Recht auf Nichtwissen sowie das Verbot von Gentest-Zwang durch Arbeitgeber oder Versicherer.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Recht auf Nichtwissen sowie das Verbot von Gentest-Zwang durch Arbeitgeber oder Versicherer.",
+              "Die Pflicht aller Bürgerinnen und Bürger, ihr Genom beim Arbeitgeber zu hinterlegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K6",
+          "slug": "bb13-dna-analytik-diagnostik-pnd-pid-bewertung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-dna-analytik-diagnostik",
+          "question": "Vergleiche Pränataldiagnostik (PND) und Präimplantationsdiagnostik (PID) medizinisch und ethisch.",
+          "concept": "PND prüft während der Schwangerschaft; PID prüft IVF-Embryonen vor dem Einsetzen unter strenger Ethikauflage.",
+          "materiality": "material",
+          "sample_solution": "Die PND untersucht den Fetus in einer bestehenden Schwangerschaft (nicht-invasiv per Ultraschall/NIPT oder invasiv per Chorionzottenbiopsie/Amniozentese) und kann zu einem schweren Konflikt um einen Schwangerschaftsabbruch führen. Die PID prüft frühe IVF-Embryonen vor der Übertragung, ist in Deutschland aber zum Schutz embryonalen Lebens streng auf schwere erbliche Risiken nach Ethikkommissionsprüfung begrenzt."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2K7",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2K7",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-stammzellen-gentherapie",
+      "title": "Stammzellen, Gentherapie und bioethische Bewertung",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-stammzellen-gentherapie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JV"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2G3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Angewandte Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K8",
+          "slug": "bb13-stammzellen-gentherapie-ips-vorteil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-stammzellen-gentherapie",
+          "question": "Was sind induzierte pluripotente Stammzellen (iPS-Zellen)?",
+          "concept": "Reprogrammierte patienteneigene Körperzellen mit Pluripotenz — ohne Embryonenverbrauch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reprogrammierte patienteneigene Körperzellen mit Pluripotenz — ohne Embryonenverbrauch.",
+              "Befruchtete Eizellen im 4-Zell-Stadium mit Totipotenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2K9",
+          "slug": "bb13-stammzellen-gentherapie-somatisch-keimbahn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-stammzellen-gentherapie",
+          "question": "Worin unterscheiden sich somatische Gentherapie und Keimbahntherapie?",
+          "concept": "Somatische betrifft nur Körperzellen eines Patienten; Keimbahn verändert vererbbar alle Nachkommen (verboten).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Somatische betrifft nur Körperzellen eines Patienten; Keimbahn verändert vererbbar alle Nachkommen (verboten).",
+              "Somatische Gentherapie verändert stets Eizellen; Keimbahntherapie wirkt nur auf Hautzellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KA",
+          "slug": "bb13-stammzellen-gentherapie-stammzellen-ethik",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-stammzellen-gentherapie",
+          "question": "Vergleiche embryonale, adulte und iPS-Stammzellen hinsichtlich Potenzial und ethischer Vertretbarkeit.",
+          "concept": "ES sind pluripotent aber zerstören Embryonen; adulte sind multipotent und iPS pluripotent ohne Embryonenverbrauch.",
+          "materiality": "material",
+          "sample_solution": "Embryonale Stammzellen sind zwar pluripotent, doch erfordert ihre Gewinnung die Zerstörung früher menschlicher Embryonen, was dem Embryonenschutz (SKIP-Argumente) widerspricht und in Deutschland verboten ist. Adulte Stammzellen (z. B. Knochenmarkspende) sind multipotent, etabliert und ethisch unbedenklich; iPS-Zellen verbinden Pluripotenz mit Patientenverträglichkeit ohne Embryonenzerstörung."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KB",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KB",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-epigenetik",
+      "title": "Epigenetik: DNA-Methylierung, Histone und Evolution",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-epigenetik",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JV"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Angewandte Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KC",
+          "slug": "bb13-epigenetik-epigenetik-def",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-epigenetik",
+          "question": "Was bleibt bei einer epigenetischen Veränderung der Genaktivität stets unverändert?",
+          "concept": "Die eigentliche Basensequenz (Abfolge von A, T, C, G) der DNA.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die eigentliche Basensequenz (Abfolge von A, T, C, G) der DNA.",
+              "Die Verpackungsdichte des Chromatins im Zellkern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KD",
+          "slug": "bb13-epigenetik-methyl-acetyl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-epigenetik",
+          "question": "Wie wirken Promotor-Methylierung und Histon-Acetylierung typischerweise auf die Transkription?",
+          "concept": "Promotor-Methylierung legt Gene still (Heterochromatin); Histon-Acetylierung aktiviert sie (Euchromatin).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Promotor-Methylierung legt Gene still (Heterochromatin); Histon-Acetylierung aktiviert sie (Euchromatin).",
+              "Promotor-Methylierung öffnet das Chromatin maximal; Acetylierung mutiert Cytosin zu Thymin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KE",
+          "slug": "bb13-epigenetik-epigenetik-zwillinge-evo",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-epigenetik",
+          "question": "Erkläre den Befund aus der Zwillingsforschung und ordne ein, warum Epigenetik keine Rückkehr zu Lamarck ist.",
+          "concept": "Umwelt prägt Methylierung lebenslang; Keimbahn-Reprogrammierung und unveränderte DNA trennen sie von Lamarck.",
+          "materiality": "material",
+          "sample_solution": "Eineiige Zwillinge starten mit identischer DNA, entwickeln aber durch Ernährung, Stress und Lebensweise im Alter zunehmend unterschiedliche Methylierungsmuster. Da fast alle epigenetischen Marken bei der Keimzellbildung wieder gelöscht werden (Reprogrammierung), reversibel sind und die DNA-Sequenz unverändert bleibt, ersetzt Epigenetik nicht Mutation und Selektion, sondern ergänzt sie als flexiblen Kurzzeitmechanismus."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KF",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KF",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-infektion-antibiotika",
+      "title": "Krankheitserreger, Infektionsschutz und Antibiotikaresistenz",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-infektion-antibiotika",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2JB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb6",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Immunologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KG",
+          "slug": "bb13-infektion-antibiotika-antibiotika-virus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-infektion-antibiotika",
+          "question": "Warum helfen Antibiotika nicht gegen virale Infektionskrankheiten wie Influenza?",
+          "concept": "Viren besitzen weder bakterielle Murein-Zellwand noch 70S-Ribosomen oder eigenen Stoffwechsel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Viren besitzen weder bakterielle Murein-Zellwand noch 70S-Ribosomen oder eigenen Stoffwechsel.",
+              "Viren vermehren sich schneller, als Antibiotika durch das Blut diffundieren können."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KH",
+          "slug": "bb13-infektion-antibiotika-resistenz-selektion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-infektion-antibiotika",
+          "question": "Wie kann der Anteil resistenter Bakterien unter einem Antibiotikum steigen?",
+          "concept": "Bereits resistente Varianten sind weniger betroffen als empfindliche.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bereits resistente Varianten sind weniger betroffen als empfindliche.",
+              "Alle Bakterien passen ihr Erbgut gezielt an das Medikament an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KJ",
+          "slug": "bb13-infektion-antibiotika-erreger-schutz",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-infektion-antibiotika",
+          "question": "Ordne den vier Erregergruppen (Bakterien, Viren, Pilze, Parasiten) je ein Merkmal zu und begründe verantwortlichen Antibiotikaeinsatz.",
+          "concept": "Antibiotika greifen bakterielle Strukturen an. Ärztliche Verordnung und Hygiene helfen, unnötigen Einsatz zu vermeiden.",
+          "materiality": "material",
+          "sample_solution": "Viele Bakterien besitzen eine Mureinwand. Viren haben keinen eigenen Stoffwechsel, Pilze eine Chitinwand und Parasiten wie Bandwürmer leben auf Kosten eines Wirts. Gegen Viren fehlen Antibiotika die Angriffspunkte. Unnötiger Einsatz kann resistente Bakterien begünstigen. Dosis und Dauer richten sich nach ärztlicher Verordnung."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KK",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KK",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-immunabwehr-spezifisch",
+      "title": "Unspezifische und spezifische Immunabwehr, Antigene und Antikörper",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-immunabwehr-spezifisch",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb6",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Immunologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KM",
+          "slug": "bb13-immunabwehr-spezifisch-plasmazellen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-immunabwehr-spezifisch",
+          "question": "Welche Zellen produzieren in der spezifischen Immunantwort große Mengen Antikörper?",
+          "concept": "Plasmazellen, die aus aktivierten B-Lymphozyten hervorgegangen sind.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Plasmazellen, die aus aktivierten B-Lymphozyten hervorgegangen sind.",
+              "Zytotoxische T-Killerzellen nach dem Kontakt mit Erythrozyten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KN",
+          "slug": "bb13-immunabwehr-spezifisch-agglutination",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-immunabwehr-spezifisch",
+          "question": "Wie schaltet die Antigen-Antikörper-Reaktion (Agglutination) freie Erreger aus?",
+          "concept": "Zweiarmige Y-Antikörper vernetzen Antigene nach dem Schlüssel-Schloss-Prinzip zu Klumpen für Fresszellen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zweiarmige Y-Antikörper vernetzen Antigene nach dem Schlüssel-Schloss-Prinzip zu Klumpen für Fresszellen.",
+              "Antikörper spalten Bakterien direkt mithilfe von Magensäure im Blut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KP",
+          "slug": "bb13-immunabwehr-spezifisch-humoral-zellulaer",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-immunabwehr-spezifisch",
+          "question": "Erkläre, warum bei Virusinfektionen humorale und zelluläre Immunabwehr zusammenarbeiten müssen.",
+          "concept": "Antikörper fangen freie Viren ab; T-Killerzellen schalten bereits infizierte Wirtszellen per Apoptose aus.",
+          "materiality": "material",
+          "sample_solution": "In der humoralen Abwehr neutralisieren und verklumpen Antikörper aus Plasmazellen frei zirkulierende Viren im Blut und verhindern die Infektion neuer Zellen. Bereits befallene Körperzellen sind für Antikörper jedoch unerreichbar — erst T-Killerzellen der zellulären Abwehr erkennen dort präsentierte Fremdantigene (MHC-I) und lösen den programmierten Zelltod aus."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KQ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KQ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-impfschutz-fehlreaktionen",
+      "title": "Immunisierung, Herdenimmunität und Immunfehlreaktionen",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-impfschutz-fehlreaktionen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb6",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Immunologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KR",
+          "slug": "bb13-impfschutz-fehlreaktionen-aktiv-passiv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-impfschutz-fehlreaktionen",
+          "question": "Worin unterscheiden sich aktive und passive Immunisierung bei Schutzdauer und Gedächtniszellen?",
+          "concept": "Aktiv bildet eigene Gedächtniszellen (langfristig); passiv liefert fertige Antikörper (Sofortschutz, kurzfristig).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktiv bildet eigene Gedächtniszellen (langfristig); passiv liefert fertige Antikörper (Sofortschutz, kurzfristig).",
+              "Passiv schützt lebenslang durch Gedächtniszellen; aktiv wirkt nur wenige Stunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KS",
+          "slug": "bb13-impfschutz-fehlreaktionen-allergie-autoimmun",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-impfschutz-fehlreaktionen",
+          "question": "Was unterscheidet eine Allergie von einer Autoimmunerkrankung wie Multipler Sklerose?",
+          "concept": "Allergie: Überreaktion auf harmlose Fremdstoffe (IgE/Histamin); Autoimmun: Angriff auf körpereigenes Gewebe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Allergie: Überreaktion auf harmlose Fremdstoffe (IgE/Histamin); Autoimmun: Angriff auf körpereigenes Gewebe.",
+              "Allergie greift stets Myelinscheiden an; Autoimmunerkrankungen entstehen durch Pollenkontakt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KT",
+          "slug": "bb13-impfschutz-fehlreaktionen-herdenimmunitaet-toleranz",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-impfschutz-fehlreaktionen",
+          "question": "Begründe die gesellschaftliche Bedeutung der Herdenimmunität und kläre über Ansteckungsängste bei MS und behandelter HIV-Infektion auf.",
+          "concept": "Gemeinschaftsschutz verringert Risiken. MS ist nicht ansteckend. Dauerhaft nicht nachweisbares HIV wird sexuell nicht übertragen.",
+          "materiality": "material",
+          "sample_solution": "Hohe Impfquoten können Infektionsketten unterbrechen und Menschen schützen, die nicht geimpft werden können. MS ist eine nicht ansteckende Autoimmunerkrankung. HIV wird durch alltägliche Kontakte nicht übertragen. Bleibt die Viruslast unter Therapie dauerhaft unter der Nachweisgrenze, ist eine sexuelle Übertragung ausgeschlossen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KV",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KV",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-assimilation-abiotik",
+      "title": "Assimilation, Fotosynthese-Außenfaktoren und abiotische Umweltfaktoren",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-assimilation-abiotik",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2FZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KW",
+          "slug": "bb13-assimilation-abiotik-fotosynthese-gleichung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-assimilation-abiotik",
+          "question": "Wie lautet die Bruttogleichung der Fotosynthese (Assimilation)?",
+          "concept": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (unter Lichtenergie).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (unter Lichtenergie).",
+              "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KX",
+          "slug": "bb13-assimilation-abiotik-stenoek-indikator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-assimilation-abiotik",
+          "question": "Warum sind stenöke Arten besonders aussagekräftige Bioindikatoren?",
+          "concept": "Ihr enger Toleranzbereich erlaubt präzise Rückschlüsse auf einen Standortfaktor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihr enger Toleranzbereich erlaubt präzise Rückschlüsse auf einen Standortfaktor.",
+              "Sie überleben nahezu jede Extremtemperatur und jeden pH-Wert gleichermaßen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2KY",
+          "slug": "bb13-assimilation-abiotik-minimumfaktor-fs",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-assimilation-abiotik",
+          "question": "Erkläre an der Lichtabhängigkeitskurve der Fotosynthese den Lichtkompensationspunkt und das Gesetz des Minimums.",
+          "concept": "Am Kompensationspunkt gilt Fotosynthese = Zellatmung; ab Lichtsättigung begrenzt der knappste andere Faktor (CO₂/Temp.).",
+          "materiality": "material",
+          "sample_solution": "Am Lichtkompensationspunkt gleichen sich Sauerstoffproduktion der Fotosynthese und Sauerstoffverbrauch der Zellatmung aus (Netto-Ausbeute 0). Steigt das Licht weiter, erreicht die Kurve die Lichtsättigung: Nun begrenzt ein anderer Außenfaktor — meist die geringe atmosphärische CO₂-Konzentration (0,04 %) oder die Temperatur — als Minimumfaktor die Rate."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2KZ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2KZ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-biotik-parasiten",
+      "title": "Biotische Wechselwirkungen, Populationswachstum und Parasiten",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-biotik-parasiten",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M0",
+          "slug": "bb13-biotik-parasiten-lotka-volterra-3",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-biotik-parasiten",
+          "question": "Was besagt die 3. Lotka-Volterra-Regel bei gleich starker prozentualer Verminderung von Räuber und Beute?",
+          "concept": "Die Beutepopulation erholt sich zunächst schneller als die Räuberpopulation.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Beutepopulation erholt sich zunächst schneller als die Räuberpopulation.",
+              "Die Räuberpopulation rottet die Beute sofort vollständig aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M1",
+          "slug": "bb13-biotik-parasiten-r-k-strategen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-biotik-parasiten",
+          "question": "Wie unterscheiden sich r-Strategen und K-Strategen in ihrer Fortpflanzung?",
+          "concept": "r-Strategen: viele Nachkommen, rasche Reife, kaum Brutpflege; K-Strategen: wenige Nachkommen, intensive Pflege.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "r-Strategen: viele Nachkommen, rasche Reife, kaum Brutpflege; K-Strategen: wenige Nachkommen, intensive Pflege.",
+              "r-Strategen haben kaum Nachkommen und leben sehr lange; K-Strategen vermehren sich explosionsartig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M2",
+          "slug": "bb13-biotik-parasiten-malaria-schutz",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-biotik-parasiten",
+          "question": "Beschreibe den Wirtswechsel von Plasmodium (Malaria) und leite wirksame Schutzmaßnahmen ab.",
+          "concept": "Wechsel zwischen Anopheles-Mücke (Hauptwirt) und Mensch (Leber/Erythrozyten); Schutz durch Netze, Repellent, Prophylaxe.",
+          "materiality": "material",
+          "sample_solution": "Die weibliche dämmerungsaktive Anopheles-Stechmücke überträgt Plasmodium ins menschliche Blut, wo sich der Einzeller zunächst in Leberzellen und dann periodisch in Erythrozyten vermehrt (Fieberschübe). Wirksamer Selbstschutz unterbricht den Stich durch imprägnierte Moskitonetze, lange Kleidung, Repellents ab Dämmerung sowie ärztlich beratene Malariaprophylaxe."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2M3",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2M3",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-suesswassersee-kreislaeufe",
+      "title": "Ökosystem Süßwassersee, Energiefluss und Stoffkreisläufe",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-suesswassersee-kreislaeufe",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KV"
+        },
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M4",
+          "slug": "bb13-suesswassersee-kreislaeufe-energiefluss-10",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-suesswassersee-kreislaeufe",
+          "question": "Warum sind Nahrungsketten in Ökosystemen wie dem Süßwassersee meist auf vier bis fünf Glieder begrenzt?",
+          "concept": "Pro Trophieebene gehen ca. 90 % der Energie (v. a. Atmungswärme) verloren; nur ~10 % werden Biomasse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Pro Trophieebene gehen ca. 90 % der Energie (v. a. Atmungswärme) verloren; nur ~10 % werden Biomasse.",
+              "Destruenten vernichten alle Kohlenstoffatome bereits auf der zweiten Trophieebene."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M5",
+          "slug": "bb13-suesswassersee-kreislaeufe-konkurrenzausschluss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-suesswassersee-kreislaeufe",
+          "question": "Was besagt das Konkurrenzausschlussprinzip in Bezug auf die ökologische Nische?",
+          "concept": "Zwei Arten mit identischer ökologischer Nische können nicht dauerhaft nebeneinander existieren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei Arten mit identischer ökologischer Nische können nicht dauerhaft nebeneinander existieren.",
+              "Arten mit völlig verschiedenen Nischen verdrängen sich immer sofort gegenseitig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M6",
+          "slug": "bb13-suesswassersee-kreislaeufe-stoff-vs-energie",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-suesswassersee-kreislaeufe",
+          "question": "Erkläre den grundlegenden Unterschied zwischen Stoffkreisläufen und Energiefluss im Ökosystem Süßwassersee.",
+          "concept": "Elemente (C, N, H₂O) zirkulieren über Destruenten im Kreis; Energie fließt offen durch und entweicht als Wärme.",
+          "materiality": "material",
+          "sample_solution": "Produzenten binden anorganische Nährstoffe (CO₂, Nitrat, Phosphat) in Biomasse, Konsumenten geben sie weiter und Destruenten mineralisieren tote Reste wieder zu Nährsalzen — Stoffe bleiben im Kreislauf. Sonnenenergie hingegen durchläuft die Trophieebenen nur einmalig, geht bei jeder Zellatmung größtenteils als Wärme verloren und muss ständig neu nachgeliefert werden."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2M7",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2M7",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-waldnutzung-ellenberg",
+      "title": "Waldnutzung, Zeigerwerte nach Ellenberg und Waldschäden",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-waldnutzung-ellenberg",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2FZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M8",
+          "slug": "bb13-waldnutzung-ellenberg-plenterwald-vorteil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-waldnutzung-ellenberg",
+          "question": "Welchen ökologischen Vorteil hat ein Dauer- bzw. Plenterwald gegenüber einer Fichten-Monokultur?",
+          "concept": "Gemischte Baumarten und Altersstufen fördern Mullboden, Artenvielfalt, Tiefenwurzelung und Sturm-/Käferresistenz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gemischte Baumarten und Altersstufen fördern Mullboden, Artenvielfalt, Tiefenwurzelung und Sturm-/Käferresistenz.",
+              "Regelmäßige Kahlschläge erzeugen reinen Rohhumus und verhindern schattige Naturverjüngung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2M9",
+          "slug": "bb13-waldnutzung-ellenberg-ellenberg-werte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-waldnutzung-ellenberg",
+          "question": "Wozu dienen die Zeigerwerte nach Ellenberg (L, T, F, R, N) in der Forstwirtschaft?",
+          "concept": "Sie beschreiben Standortansprüche von Pflanzen und helfen bei der standortgerechten Baumartenwahl.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie beschreiben Standortansprüche von Pflanzen und helfen bei der standortgerechten Baumartenwahl.",
+              "Sie messen ausschließlich den Holzpreis pro Festmeter am Weltmarkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MA",
+          "slug": "bb13-waldnutzung-ellenberg-waldschaeden-ursachen",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-waldnutzung-ellenberg",
+          "question": "Verknüpfe typische Waldschadensbilder (Lamettasyndrom, Storchennest) mit Immissionen, Wilddichte und Borkenkäferkalamitäten.",
+          "concept": "Immissionen/Trockenheit schwächen Kronen; hohe Wilddichte entmischt Mischbäume; gestresste Reinbestände fördern Käfer.",
+          "materiality": "material",
+          "sample_solution": "Schadstoffimmissionen, Bodenversauerung und Trockenstress zeigen sich als Kronenverlichtung, abgeflachte Weißtannenkronen (Storchennest) und schlaffe Fichtenzweige (Lamettasyndrom). Überhöhte Wilddichten verbeißen selektiv junge Tannen, Eichen und Buchen und verhindern Mischwälder, während trockengestresste Fichten-Monokulturen Massenvermehrungen des Borkenkäfers begünstigen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2MB",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2MB",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-ozonschicht-luftschadstoffe",
+      "title": "Stratosphärische Ozonschicht, Luftschadstoffe und Immissionen",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ozonschicht-luftschadstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2FZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Ökologie",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MC",
+          "slug": "bb13-ozonschicht-luftschadstoffe-fckw-katalyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ozonschicht-luftschadstoffe",
+          "question": "Warum zerstören kleine Mengen FCKW sehr große Mengen stratosphärischen Ozons?",
+          "concept": "UV spaltet Chlorradikale (Cl·) ab, die in einer katalytischen Kettenreaktion tausende O₃-Moleküle spalten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "UV spaltet Chlorradikale (Cl·) ab, die in einer katalytischen Kettenreaktion tausende O₃-Moleküle spalten.",
+              "Jedes FCKW-Molekül verbraucht genau ein einziges O₃-Molekül und zerfällt sofort zu Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MD",
+          "slug": "bb13-ozonschicht-luftschadstoffe-ozon-zwei-schichten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ozonschicht-luftschadstoffe",
+          "question": "Warum ist Ozon in der Stratosphäre nützlich, am Erdboden (Troposphäre) aber schädlich?",
+          "concept": "In 20–30 km Höhe filtert es UV-B-Strahlung; am Boden wirkt es als giftiges Reizgas für Lunge und Pflanzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In 20–30 km Höhe filtert es UV-B-Strahlung; am Boden wirkt es als giftiges Reizgas für Lunge und Pflanzen.",
+              "In der Stratosphäre blockiert es Hämoglobin; am Boden schützt es vor Hautkrebs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2ME",
+          "slug": "bb13-ozonschicht-luftschadstoffe-ozon-immissionen",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-ozonschicht-luftschadstoffe",
+          "question": "Stelle den katalytischen Ozonabbau durch FCKW dem bodennahen Sommersmog gegenüber und nenne wirksame Schutzstrategien.",
+          "concept": "FCKW-Cl· baut Schutz-O₃ ab (UV-B ↑); NOₓ + Sonne bilden Reizgas-O₃ am Boden; Montreal-Protokoll und Emissionsminderung helfen.",
+          "materiality": "material",
+          "sample_solution": "In der Stratosphäre zerlegen UV-freigesetzte Chlorradikale aus FCKW das schützende O₃ (Cl· + O₃ → ClO· + O₂; ClO· + O → Cl· + O₂), was Hautkrebs-, DNA- und Planktonschäden erhöht — das Montreal-Protokoll stoppte diese Emissionen. Am Boden entsteht Ozon dagegen aus Verkehrs-NOₓ und flüchtigen organischen Stoffen unter Sommersonne; Abgasfilter, Verkehrswende und erneuerbare Energien senken diese Immissionen."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2MF",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2MF",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-gewaesserguete-saprobien",
+      "title": "Gewässerqualität, BSB₅, Saprobienindex und Eutrophierung",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gewaesserguete-saprobien",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2FZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Ökologie",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MG",
+          "slug": "bb13-gewaesserguete-saprobien-egw-berechnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gewaesserguete-saprobien",
+          "question": "Welcher täglichen organischen Schmutzfracht entspricht 1 Einwohnergleichwert (EGW)?",
+          "concept": "60 g BSB₅ pro Tag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "60 g BSB₅ pro Tag.",
+              "600 g Nitrat pro Jahr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MH",
+          "slug": "bb13-gewaesserguete-saprobien-saprobien-klassen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gewaesserguete-saprobien",
+          "question": "Welche Bioindikatoren kennzeichnen ein sehr sauberes (Klasse I) bzw. stark belastetes Fließgewässer (Klasse IV)?",
+          "concept": "Klasse I: Steinfliegenlarven; Klasse IV: Schlammröhrenwürmer (Tubifex) und rote Zuckmückenlarven.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Klasse I: Steinfliegenlarven; Klasse IV: Schlammröhrenwürmer (Tubifex) und rote Zuckmückenlarven.",
+              "Klasse I: Schlammröhrenwürmer; Klasse IV: sauerstoffbedürftige Steinfliegenlarven."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MJ",
+          "slug": "bb13-gewaesserguete-saprobien-eutrophierung-klaerung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-gewaesserguete-saprobien",
+          "question": "Erkläre den Ablauf einer Eutrophierung und wie eine 3-stufige Kläranlage Fließgewässer davor schützt.",
+          "concept": "Nährstoffüberschuss → Algenblüte → O₂-Zehrung durch Destruenten → H₂S; 3-stufige Klärung entfernt Feststoffe, BSB₅ und Phosphat.",
+          "materiality": "material",
+          "sample_solution": "Gelangen überschüssiges Phosphat und Nitrat ins Gewässer, wachsen Algen explosionsartig, sterben ab und werden von aeroben Bakterien unter starkem Sauerstoffverbrauch zersetzt; bei O₂-Mangel erzeugen anaerobe Bakterien giftiges H₂S. Moderne Kläranlagen entlasten Flüsse durch mechanische (Rechen/Sandfang), biologische (Belebtschlamm gegen BSB₅) und chemische Reinigung (Phosphatfällung)."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2MK",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2MK",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-landbau-gewaesserschutz",
+      "title": "Ökologischer vs. konventioneller Landbau und Gewässerschutz",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-landbau-gewaesserschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2MF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MM",
+          "slug": "bb13-landbau-gewaesserschutz-leguminosen-nutzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-landbau-gewaesserschutz",
+          "question": "Welche Rolle spielen Leguminosen (z. B. Klee, Erbsen) im ökologischen Landbau?",
+          "concept": "Ihre Knöllchenbakterien fixieren Luftstickstoff (N₂) biologisch zu pflanzenverfügbarem Dünger.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Knöllchenbakterien fixieren Luftstickstoff (N₂) biologisch zu pflanzenverfügbarem Dünger.",
+              "Sie verhindern durch Giftstoffe jedes Wachstum von Regenwürmern und Bodenmikroben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MN",
+          "slug": "bb13-landbau-gewaesserschutz-nitrat-grenzwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-landbau-gewaesserschutz",
+          "question": "Wie hoch liegt der Trinkwassergrenzwert für Nitrat und wodurch wird er auf Äckern überschritten?",
+          "concept": "50 mg/L; Überschreitung durch Überdüngung und fehlenden Bewuchs, weil Nitrat leicht ausgewaschen wird.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "50 mg/L; Überschreitung durch Überdüngung und fehlenden Bewuchs, weil Nitrat leicht ausgewaschen wird.",
+              "500 mg/L; Überschreitung allein durch den natürlichen Regenfall über Wäldern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MP",
+          "slug": "bb13-landbau-gewaesserschutz-landbau-gesetze",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-landbau-gewaesserschutz",
+          "question": "Nenne drei ackerbauliche Vorbeugemaßnahmen zum Gewässerschutz und ordne sie WHG und Düngeverordnung (DüV) zu.",
+          "concept": "Bedarfsdüngung (Nₘᵢₙ), Zwischenfrüchte/Randstreifen und Schleppschlauch; rechtlich verankert in DüV und WHG.",
+          "materiality": "material",
+          "sample_solution": "Um Nitrat-Auswaschung ins Grundwasser und Phosphat-Abschwemmung zu verhindern, wirken bedarfsgerechte Düngung nach Bodenanalyse (Nₘᵢₙ), begrünte Zwischenfrüchte und Gewässerrandstreifen sowie bodennahe Gülleausbringung (Schleppschlauch) in der Wachstumszeit. Rechtlich sichern die Düngeverordnung (Sperrfristen, Obergrenzen, rote Gebiete) und das Wasserhaushaltsgesetz (Wasserschutzgebiete, Randstreifen) diesen Schutz verbindlich ab."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2MQ",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2MQ",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-neobiota-lebensraeume",
+      "title": "Anthropogene Lebensräume, Biodiversität und invasive Arten (Neobiota)",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neobiota-lebensraeume",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2MF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Angewandte Ökologie",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MR",
+          "slug": "bb13-neobiota-lebensraeume-feuchtwiese-pflege",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neobiota-lebensraeume",
+          "question": "Warum bleiben extensiv genutzte Feuchtwiesen nur bei regelmäßiger, düngerfreier Mahd artenreich?",
+          "concept": "Ohne Mahd verbuschen sie durch Sukzession; Düngung lässt wenige Starkzehrer seltene Arten verdrängen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ohne Mahd verbuschen sie durch Sukzession; Düngung lässt wenige Starkzehrer seltene Arten verdrängen.",
+              "Weil seltene Orchideen ausschließlich unter dichtem Fichtenschatten nach starker Gülledüngung wachsen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MS",
+          "slug": "bb13-neobiota-lebensraeume-kamberkrebs-gefahr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neobiota-lebensraeume",
+          "question": "Wodurch verdrängt der eingeschleppte Kamberkrebs den heimischen Edelkrebs besonders dramatisch?",
+          "concept": "Durch Konkurrenz und die Übertragung des für heimische Krebse tödlichen Krebspest-Erregers.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Konkurrenz und die Übertragung des für heimische Krebse tödlichen Krebspest-Erregers.",
+              "Durch das Abmähen geschützter Streuobstwiesen im Hochsommer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MT",
+          "slug": "bb13-neobiota-lebensraeume-neobiota-bewertung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-neobiota-lebensraeume",
+          "question": "Erkläre am Beispiel des Drüsigen Springkrauts, wodurch invasive Neophyten Ökosysteme verändern und worauf bei der Bekämpfung zu achten ist.",
+          "concept": "Massenhafte Schleudersamen, starke Beschattung und Winter-Ufererosion; Bekämpfung muss im Oberlauf vor Samenreife starten.",
+          "materiality": "material",
+          "sample_solution": "Das Drüsige Springkraut wächst über 2 m hoch, schleudert tausende Samen aktiv ins fließende Wasser, beschattet heimische Uferpflanzen und hinterlässt im Winter kahle, leicht erodierende Böschungen. Effektives Management beginnt koordiniert flussaufwärts vor der Samenreife und verbindet dies mit Prävention gegen illegal entsorgte Gartenabfälle."
+        }
+      ]
+    },
+    {
+      "id": "01MA2RMW0XYZC2ABAGSAT4R2MV",
+      "atom_uri": "urn:zam:atom:01MA2RMW0XYZC2ABAGSAT4R2MV",
+      "namespace": "zam-academy-biologie-bos-13",
+      "slug": "bb13-heilpflanzen-systematik",
+      "title": "Systematik, Standorte und Anwendung heimischer Heilpflanzen",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-heilpflanzen-systematik",
+      "prerequisites": [
+        {
+          "atom_id": "01MA2RMW0XYZC2ABAGSAT4R2KV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-bos-13",
+          "topic_code": "lb7",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 13,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MW",
+          "slug": "bb13-heilpflanzen-systematik-lamiaceae-merkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-heilpflanzen-systematik",
+          "question": "Woran erkennst du Vertreter der Lippenblütengewächse (z. B. Thymian, Salbei, Melisse, Taubnessel)?",
+          "concept": "Vierkantiger Stängel, kreuzgegenständige Blätter und zweilippige Blüten (oft mit ätherischen Ölen).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vierkantiger Stängel, kreuzgegenständige Blätter und zweilippige Blüten (oft mit ätherischen Ölen).",
+              "Hohle, knotige Halme mit parallelen Blattadern und windbestäubten Spelzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MX",
+          "slug": "bb13-heilpflanzen-systematik-fingerhut-risiko",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-heilpflanzen-systematik",
+          "question": "Warum ist der Rote Fingerhut (Digitalis purpurea) trotz medizinischen Nutzens für die Selbstsammlung tabu?",
+          "concept": "Seine Herzglykoside haben eine enge therapeutische Breite und sind schon in geringer Dosis tödlich giftig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seine Herzglykoside haben eine enge therapeutische Breite und sind schon in geringer Dosis tödlich giftig.",
+              "Er enthält überhaupt keine wirksamen sekundären Pflanzenstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA2RMW0XYZC2ABAGSAT4R2MY",
+          "slug": "bb13-heilpflanzen-systematik-heilpflanzen-zuordnung",
+          "language": "de",
+          "tier": "tier2_applied",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-bos-13/#lesson=bb13-heilpflanzen-systematik",
+          "question": "Ordne Kamille, Thymian und Brennnessel jeweils ihrer Pflanzenfamilie, einem typischen Standort und ihrer Wirkung zu.",
+          "concept": "Kamille (Asteraceae, Acker, entzündungshemmend), Thymian (Lamiaceae, Magerrasen, Husten), Brennnessel (Stickstoffzeiger, harntreibend).",
+          "materiality": "material",
+          "sample_solution": "Die Echte Kamille (Asteraceae) wächst auf sonnigen Äckern und wirkt durch ätherische Öle und Flavonoide entzündungshemmend bei Magen-Darm-Reizungen. Thymian (Lamiaceae) bevorzugt trockene, sonnige Magerrasen und wirkt mit Thymol schleimlösend bei Husten. Die Brennnessel zeigt stickstoffreiche Wegränder an und wird harntreibend eingesetzt; bei allen Doldenblütlern ist wegen giftiger Doppelgänger äußerste Bestimmungssorgfalt nötig."
+        }
+      ]
+    }
+  ]
+}

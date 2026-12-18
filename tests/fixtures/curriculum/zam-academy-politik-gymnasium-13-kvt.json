@@ -1,0 +1,3351 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:politik-gymnasium-13",
+  "version": "2026.12.0",
+  "title": "Politik und Gesellschaft 13 Gymnasium (ZAM Academy)",
+  "description": "Politik und Gesellschaft 13 Gymnasium Bayern (gA und eA). 39 Lektionen über gesellschaftlichen Wandel, soziale Ungleichheit, den Sozialstaat und internationale Konfliktbearbeitung mit dem Völkerrecht. 23 gemeinsame Lektionen und 16 Vertiefungen für das eA mit 78 Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/grundlegend",
+      "label": "LehrplanPLUS · PuG 13 gA",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/erhoeht",
+      "label": "LehrplanPLUS · PuG 13 eA",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug",
+      "label": "LehrplanPLUS - Gymnasium - Politik und Gesellschaft - Fachprofile",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Dialektik_der_Aufkl%C3%A4rung",
+      "label": "Dialektik der Aufklärung – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Max_Weber",
+      "label": "Max Weber – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Familie",
+      "label": "Familie – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Individualisierung",
+      "label": "Individualisierung – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "label": "Art 3 GG - Einzelnorm",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_20.html",
+      "label": "Art 20 GG - Einzelnorm",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Verdienste-GenderPayGap/_inhalt.html",
+      "label": "Gender Pay Gap - Statistisches Bundesamt",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Soziale_Differenzierung",
+      "label": "Soziale Differenzierung – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_9.html",
+      "label": "Art 9 GG - Einzelnorm",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Modernisierung_(Soziologie)",
+      "label": "Modernisierung (Soziologie) – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/betrvg/__80.html",
+      "label": "§ 80 BetrVG - Einzelnorm",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Sozialstaat",
+      "label": "Sozialstaat – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Soziale_Mobilit%C3%A4t",
+      "label": "Soziale Mobilität – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.nato.int/en/what-we-do/operations-and-missions/natos-role-in-kosovo",
+      "label": "NATO's role in Kosovo | NATO Topic",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.sinus-institut.de/sinus-milieus/sinus-milieus-deutschland",
+      "label": "Sinus-Milieus Deutschland | SINUS-Institut",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/2023/kw38-de-kinderzukunftsprogramm-966482",
+      "label": "Vorschlag für ein Kinderzukunftsprogramm beraten - Deutscher Bundestag",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.worldvaluessurvey.org/WVSContents.jsp",
+      "label": "WVS Database",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Soziale_Ungleichheit",
+      "label": "Soziale Ungleichheit – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.un.org/en/about-us/un-charter/full-text",
+      "label": "United Nations Charter (full text) | United Nations",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "label": "Universal Declaration of Human Rights | United Nations",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.icc-cpi.int/about/how-the-court-works",
+      "label": "How the Court works",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.montreuxdocument.org/",
+      "label": "Montreux Document Forum",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/2021/kw04-de-elterngeld-818724",
+      "label": "Elterngeld bei Frühgeburten wird gestaffelt verlängert - Deutscher Bundestag",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Internationaler_Strafgerichtshof",
+      "label": "Internationaler Strafgerichtshof – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/KFOR",
+      "label": "KFOR – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Arbeit_4.0",
+      "label": "Arbeit 4.0 – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.unicef.org/press-releases/hundreds-children-released-armed-groups-south-sudan-unicef",
+      "label": "Hundreds of children released from armed groups in South Sudan - UNICEF",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Grand-Ethiopian-Renaissance-Talsperre",
+      "label": "Grand-Ethiopian-Renaissance-Talsperre – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris",
+      "label": "Übereinkommen von Paris – Wikipedia",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries",
+      "label": "The Geneva Conventions and their Commentaries | ICRC",
+      "checked": "2026-12-12"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9NHE8C4Q95JB8EGZCN0ZMGG",
+      "atom_uri": "urn:zam:atom:01M9NHE8C4Q95JB8EGZCN0ZMGG",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-theorie",
+      "title": "Was erklärt eine soziologische Theorie?",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-theorie",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C4G5ZAY0BGTM6XD3C6",
+          "slug": "pg13-theorie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was macht eine Hypothese empirisch prüfbar?",
+          "concept": "Man kann einen möglichen Gegenbefund angeben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-theorie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Man kann einen möglichen Gegenbefund angeben.",
+              "Sie erklärt jeden denkbaren Ausgang."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie erklärt jeden denkbaren Ausgang.",
+              "reason": "Eine Erklärung, die jedes Ergebnis zulässt, kann an keiner Beobachtung scheitern."
+            },
+            {
+              "text": "Sie entspricht der Erfahrung der Mehrheit.",
+              "reason": "Mehrheitsmeinungen ersetzen keine prüfbare Vorhersage."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C468TQDF7YKKY5363Z",
+          "slug": "pg13-theorie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum belegt die Berufswahl eines Kindes noch keinen Einfluss der Eltern?",
+          "concept": "Ein Einzelfall zeigt eine Entscheidung. Um einen Einfluss abzuschätzen, brauche ich Vergleichsfälle und muss etwa gemeinsame Interessen berücksichtigen.",
+          "sample_solution": "Ein Einzelfall zeigt eine Entscheidung. Um einen Einfluss abzuschätzen, brauche ich Vergleichsfälle und muss etwa gemeinsame Interessen berücksichtigen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-theorie"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C4APBJ5EZ77DAYVVDP",
+      "atom_uri": "urn:zam:atom:01M9NHE8C4APBJ5EZ77DAYVVDP",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-modernisierung",
+      "title": "Vier Dimensionen der Modernisierung",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modernisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4Q95JB8EGZCN0ZMGG",
+          "reason": "Baut auf „Was erklärt eine soziologische Theorie?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C4F6K2D9A1ET3J768C",
+          "slug": "pg13-modernisierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet Differenzierung in der Modernisierungstheorie?",
+          "concept": "Aufgaben verteilen sich auf spezialisierte Bereiche.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modernisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufgaben verteilen sich auf spezialisierte Bereiche.",
+              "Lebenswege werden stärker selbst gewählt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Lebenswege werden stärker selbst gewählt.",
+              "reason": "Eigene Lebensentscheidungen beschreiben Individualisierung."
+            },
+            {
+              "text": "Technik erhöht die Verfügung über Natur.",
+              "reason": "Naturverfügung gehört zur Domestizierung."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C4V1KVQARRRQXNQX5D",
+          "slug": "pg13-modernisierung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Rationalisierung und Domestizierung am Beispiel Landwirtschaft?",
+          "concept": "Eine Bewässerungsanlage verringert die Abhängigkeit vom Regen. Wer die Kosten verschiedener Anlagen je Hektar vergleicht, rationalisiert die Entscheidung.",
+          "sample_solution": "Eine Bewässerungsanlage verringert die Abhängigkeit vom Regen. Wer die Kosten verschiedener Anlagen je Hektar vergleicht, rationalisiert die Entscheidung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modernisierung"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5SX2G33TV36CSX6Y1",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5SX2G33TV36CSX6Y1",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-vorlesung",
+      "title": "Eine Hochschulvorlesung erschließen",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-vorlesung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4Q95JB8EGZCN0ZMGG",
+          "reason": "Baut auf „Was erklärt eine soziologische Theorie?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C55579Q6NVV6R913AE",
+          "slug": "pg13-vorlesung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient eine Zeitmarke beim Auswerten eines Vortrags?",
+          "concept": "Sie macht die Passage im Kontext auffindbar.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-vorlesung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie macht die Passage im Kontext auffindbar.",
+              "Sie garantiert die Qualität der erhobenen Daten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie garantiert die Qualität der erhobenen Daten.",
+              "reason": "Eine Fundstelle sagt nichts über die Güte der Methode."
+            },
+            {
+              "text": "Sie ersetzt die Angabe der Urheberschaft.",
+              "reason": "Die Zeitangabe verrät nicht, wer die These vertritt."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5XGBPM1JV817PKGRY",
+          "slug": "pg13-vorlesung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist ein Beispiel in einer Vorlesung kein allgemeiner Nachweis?",
+          "concept": "Ein Fall illustriert einen Mechanismus. Ob er sich auf andere Fälle übertragen lässt, hängt von Auswahl und Vergleich ab.",
+          "sample_solution": "Ein Fall illustriert einen Mechanismus. Ob er sich auf andere Fälle übertragen lässt, hängt von Auswahl und Vergleich ab.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-vorlesung"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5M588GFZYAABJ5DK6",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5M588GFZYAABJ5DK6",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-beck",
+      "title": "Ulrich Beck und die Wahlbiografie",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-beck",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4APBJ5EZ77DAYVVDP",
+          "reason": "Baut auf „Vier Dimensionen der Modernisierung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C59A8F2G859GAJZRBF",
+          "slug": "pg13-beck-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was meint Individualisierung bei Beck?",
+          "concept": "Mehr Entscheidungsdruck und neue Bindungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-beck",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr Entscheidungsdruck und neue Bindungen.",
+              "Unabhängigkeit von sozialen Institutionen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Unabhängigkeit von sozialen Institutionen.",
+              "reason": "Auch selbst gewählte Wege hängen von Bildung und Arbeitsmarkt ab."
+            },
+            {
+              "text": "Rückzug aller Menschen aus Gemeinschaften.",
+              "reason": "Individuelle Entscheidungen können neue Gemeinschaften entstehen lassen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5R5JQ5EBRZ6FYKCA6",
+          "slug": "pg13-beck-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann Individualisierung die Pluralisierung von Lebensformen fördern?",
+          "concept": "Schwächere Rollenvorgaben öffnen Wege etwa zu getrennten Haushalten oder gemeinschaftlichem Wohnen. Ressourcen begrenzen die tatsächlich erreichbaren Optionen.",
+          "sample_solution": "Schwächere Rollenvorgaben öffnen Wege etwa zu getrennten Haushalten oder gemeinschaftlichem Wohnen. Ressourcen begrenzen die tatsächlich erreichbaren Optionen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-beck"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5Z6EHKRABPTPVDNAS",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5Z6EHKRABPTPVDNAS",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-weber",
+      "title": "Wenn die Uhr die Arbeit regelt",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-weber",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4APBJ5EZ77DAYVVDP",
+          "reason": "Baut auf „Vier Dimensionen der Modernisierung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C5SJPMBPTJE2YNQDBD",
+          "slug": "pg13-weber-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet zweckrationales Handeln bei Weber?",
+          "concept": "Mittel werden im Hinblick auf Ziele und Folgen abgewogen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-weber",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mittel werden im Hinblick auf Ziele und Folgen abgewogen.",
+              "Eine Tradition wird aus Gewohnheit fortgeführt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Tradition wird aus Gewohnheit fortgeführt.",
+              "reason": "Gewohnheit kennzeichnet traditionales Handeln."
+            },
+            {
+              "text": "Eine Pflicht wird unabhängig vom Erfolg erfüllt.",
+              "reason": "Hier ist die Pflicht selbst der Maßstab, wie beim wertrationalen Handeln."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5E02SVP25VVR8PZJR",
+          "slug": "pg13-weber-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein einheitliches Zeitbudget Pflege zugleich erleichtern und erschweren?",
+          "concept": "Es erleichtert die Einsatzplanung, blendet aber unterschiedliche Bedürfnisse aus. Gerade ein Gespräch in einer Krise braucht Spielraum.",
+          "sample_solution": "Es erleichtert die Einsatzplanung, blendet aber unterschiedliche Bedürfnisse aus. Gerade ein Gespräch in einer Krise braucht Spielraum.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-weber"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C58SHXZ5YK7H4ZZMMA",
+      "atom_uri": "urn:zam:atom:01M9NHE8C58SHXZ5YK7H4ZZMMA",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-differenzierung",
+      "title": "Arbeitsteilung und Zusammenhalt",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-differenzierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4APBJ5EZ77DAYVVDP",
+          "reason": "Baut auf „Vier Dimensionen der Modernisierung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C5FRWZ36ZPKTKVBTG2",
+          "slug": "pg13-differenzierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum erhöht Spezialisierung oft den Koordinationsbedarf?",
+          "concept": "Getrennte Zuständigkeiten schaffen Schnittstellen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-differenzierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Getrennte Zuständigkeiten schaffen Schnittstellen.",
+              "Die Fachbereiche verwenden automatisch dieselben Maßstäbe."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Fachbereiche verwenden automatisch dieselben Maßstäbe.",
+              "reason": "Spezialisierte Bereiche können unterschiedliche Ziele verfolgen."
+            },
+            {
+              "text": "Jede Teilaufgabe umfasst nun den gesamten Prozess.",
+              "reason": "Bei Arbeitsteilung decken einzelne Aufgaben nur einen Ausschnitt ab."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5VAREVY4E31H70FP1",
+          "slug": "pg13-differenzierung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie können soziale Unterschiede durch Differenzierung fragmentiert werden?",
+          "concept": "Berufliches Ansehen, Einkommen und Einfluss können auseinanderfallen. Eine angesehene Fachkraft kann wenig verdienen und geringe Entscheidungsmacht haben.",
+          "sample_solution": "Berufliches Ansehen, Einkommen und Einfluss können auseinanderfallen. Eine angesehene Fachkraft kann wenig verdienen und geringe Entscheidungsmacht haben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-differenzierung"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5TPCFF84792T4YXFN",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5TPCFF84792T4YXFN",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-natur",
+      "title": "Natur beherrschen oder mit ihr leben?",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-natur",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C4APBJ5EZ77DAYVVDP",
+          "reason": "Baut auf „Vier Dimensionen der Modernisierung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C5YDC994SB3FXP7VTH",
+          "slug": "pg13-natur-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kritisiert der Begriff instrumentelle Vernunft im Umgang mit Natur?",
+          "concept": "Eine Verengung auf Verwertbarkeit für gesetzte Zwecke.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-natur",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Verengung auf Verwertbarkeit für gesetzte Zwecke.",
+              "Jede Form wissenschaftlicher Untersuchung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jede Form wissenschaftlicher Untersuchung.",
+              "reason": "Die Kritik gilt der Reduktion auf Nutzen, nicht dem Forschen an sich."
+            },
+            {
+              "text": "Die Beteiligung Betroffener an Entscheidungen.",
+              "reason": "Beteiligung kann gerade helfen, die gesetzten Zwecke kritisch zu prüfen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C588T6W14ZF65KGVKA",
+          "slug": "pg13-natur-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann technische Naturbeherrschung neue Abhängigkeiten schaffen?",
+          "concept": "Hinter einem Deich entstehen Siedlungen, deren Schutz fortan von dessen Pflege abhängt. Der kurzfristige Gewinn bindet künftige Entscheidungen.",
+          "sample_solution": "Hinter einem Deich entstehen Siedlungen, deren Schutz fortan von dessen Pflege abhängt. Der kurzfristige Gewinn bindet künftige Entscheidungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-natur"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5B6M9BVARFYFHKJTT",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5B6M9BVARFYFHKJTT",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-pluralitaet",
+      "title": "Vielfalt im Alltag untersuchen",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-pluralitaet",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C5YGCRDSKNN4GKQN0Q",
+          "slug": "pg13-pluralitaet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet eine Deutung von einer Beobachtung?",
+          "concept": "Sie schreibt einem Befund Bedeutung oder Ursachen zu.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-pluralitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie schreibt einem Befund Bedeutung oder Ursachen zu.",
+              "Sie enthält ausschließlich überprüfte Messwerte."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie enthält ausschließlich überprüfte Messwerte.",
+              "reason": "Messwerte liefern Befunde, deren Bedeutung erst erschlossen wird."
+            },
+            {
+              "text": "Sie wertet zwangsläufig eine Gruppe ab.",
+              "reason": "Eine Erklärung kann ohne pauschale Abwertung auskommen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5ZFE8E2JN9MJ2RJEA",
+          "slug": "pg13-pluralitaet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lässt sich ein Wunsch nach festen Schichten vorurteilsfrei besprechen?",
+          "concept": "Ich frage nach verfügbaren Zeiten und prüfe gemeinsame Spielregeln. Private Gründe müssen die Betroffenen dabei nicht offenlegen.",
+          "sample_solution": "Ich frage nach verfügbaren Zeiten und prüfe gemeinsame Spielregeln. Private Gründe müssen die Betroffenen dabei nicht offenlegen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-pluralitaet"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C5QTG9NNCF16R40VJE",
+      "atom_uri": "urn:zam:atom:01M9NHE8C5QTG9NNCF16R40VJE",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-familie",
+      "title": "Wer gehört zur Familie?",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-familie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C5B6M9BVARFYFHKJTT",
+          "reason": "Baut auf „Vielfalt im Alltag untersuchen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C5SG2Y36D7MPK539KY",
+          "slug": "pg13-familie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum können sich Patchwork- und Regenbogenfamilie überschneiden?",
+          "concept": "Die Begriffe beschreiben verschiedene Merkmale.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-familie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Begriffe beschreiben verschiedene Merkmale.",
+              "Beide setzen zwei Wohnsitze des Kindes voraus."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beide setzen zwei Wohnsitze des Kindes voraus.",
+              "reason": "Haushaltszahl und Beziehungsform sind getrennte Merkmale."
+            },
+            {
+              "text": "Beide verlangen eine erneute Eheschließung.",
+              "reason": "Keine der beiden Bezeichnungen setzt eine Hochzeit voraus."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5W22RBFXD1EAGDZFX",
+          "slug": "pg13-familie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hängen Familienformen und die Verteilung von Sorgearbeit zusammen?",
+          "concept": "Ein alleinerziehender Elternteil kann Betreuung mit einer Kita teilen. Verlässliche Betreuung eröffnet Erwerbsmöglichkeiten, die wiederum Nachfrage nach längeren Öffnungszeiten erzeugen.",
+          "sample_solution": "Ein alleinerziehender Elternteil kann Betreuung mit einer Kita teilen. Verlässliche Betreuung eröffnet Erwerbsmöglichkeiten, die wiederum Nachfrage nach längeren Öffnungszeiten erzeugen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-familie"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C552VXZ6WV2RSN7XQ5",
+      "atom_uri": "urn:zam:atom:01M9NHE8C552VXZ6WV2RSN7XQ5",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-elterngeld",
+      "title": "Elterngeld im politischen Streit",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-elterngeld",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C5QTG9NNCF16R40VJE",
+          "reason": "Baut auf „Wer gehört zur Familie?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C55PMP16GXY61GNV5K",
+          "slug": "pg13-elterngeld-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet Elterngeld von Elternzeit?",
+          "concept": "Elterngeld ersetzt Einkommen, Elternzeit stellt frei.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-elterngeld",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elterngeld ersetzt Einkommen, Elternzeit stellt frei.",
+              "Beides bezeichnet dieselbe Lohnfortzahlung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beides bezeichnet dieselbe Lohnfortzahlung.",
+              "reason": "Eine Freistellung garantiert keine Lohnfortzahlung."
+            },
+            {
+              "text": "Elternzeit ist ein Zuschlag zum Elterngeld.",
+              "reason": "Elternzeit betrifft das Arbeitsverhältnis und ist keine Geldleistung."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C5W11NSSM02KM4QNMP",
+          "slug": "pg13-elterngeld-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich die Ziele von Flexibilisierung und geringerer Anrechnung beim Elterngeld?",
+          "concept": "Flexiblere Stunden erleichtern die Organisation von Betreuung und Erwerbsarbeit. Eine geringere Anrechnung soll das verfügbare Einkommen ärmerer Haushalte erhöhen.",
+          "sample_solution": "Flexiblere Stunden erleichtern die Organisation von Betreuung und Erwerbsarbeit. Eine geringere Anrechnung soll das verfügbare Einkommen ärmerer Haushalte erhöhen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-elterngeld"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C6KPSTEDT7YDASZ29C",
+      "atom_uri": "urn:zam:atom:01M9NHE8C6KPSTEDT7YDASZ29C",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-wirkung",
+      "title": "Erreicht Familienpolitik ihr Ziel?",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-wirkung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C552VXZ6WV2RSN7XQ5",
+          "reason": "Baut auf „Elterngeld im politischen Streit“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6N7P2754MQ03Z6H6F",
+          "slug": "pg13-wirkung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum braucht eine Wirkungsevaluation einen Vergleich?",
+          "concept": "Sie muss abschätzen, was ohne Maßnahme geschehen wäre.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-wirkung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie muss abschätzen, was ohne Maßnahme geschehen wäre.",
+              "Sie muss die Kosten beider Orte gleichsetzen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie muss die Kosten beider Orte gleichsetzen.",
+              "reason": "Entscheidend ist eine plausible Vergleichsentwicklung, nicht Kostengleichheit."
+            },
+            {
+              "text": "Sie muss nur die Zahl der Anträge zählen.",
+              "reason": "Anträge messen Nachfrage, noch keine Verhaltensänderung."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C6FE2Y62WMM8YG8FWW",
+          "slug": "pg13-wirkung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was unterscheidet die Erfolgsindikatoren für Kita-Ausbau und Partnermonate?",
+          "concept": "Beim Ausbau kann die mögliche Erwerbszeit steigen. Bei Partnermonaten interessiert die Verteilung der Sorgezeit. Beides verlangt mehr als eine Zählung bewilligter Plätze oder Anträge.",
+          "sample_solution": "Beim Ausbau kann die mögliche Erwerbszeit steigen. Bei Partnermonaten interessiert die Verteilung der Sorgezeit. Beides verlangt mehr als eine Zählung bewilligter Plätze oder Anträge.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-wirkung"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C60GZJGM4MHWKYVB0V",
+      "atom_uri": "urn:zam:atom:01M9NHE8C60GZJGM4MHWKYVB0V",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-rollen",
+      "title": "Geschlechterrollen im Werbespot",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rollen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C5B6M9BVARFYFHKJTT",
+          "reason": "Baut auf „Vielfalt im Alltag untersuchen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C68CQ3WY2NXY32REZ9",
+          "slug": "pg13-rollen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine Geschlechterrolle?",
+          "concept": "Eine gesellschaftliche Erwartung an Verhalten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rollen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine gesellschaftliche Erwartung an Verhalten.",
+              "Eine angeborene berufliche Fähigkeit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine angeborene berufliche Fähigkeit.",
+              "reason": "Ein gesellschaftliches Rollenbild legt keine Begabung fest."
+            },
+            {
+              "text": "Ein amtlicher Registereintrag.",
+              "reason": "Ein Eintrag sagt wenig über soziale Erwartungen aus."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C67Y886T9C216N7SPC",
+          "slug": "pg13-rollen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann Werbung zugleich Rollen verändern und festigen?",
+          "concept": "Ein kochender Vater kann zur Nachahmung anregen. Bleibt die Mutter für alle Entscheidungen zuständig, bestätigt der Spot zugleich eine alte Hierarchie.",
+          "sample_solution": "Ein kochender Vater kann zur Nachahmung anregen. Bleibt die Mutter für alle Entscheidungen zuständig, bestätigt der Spot zugleich eine alte Hierarchie.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rollen"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C6A80R7DPZ55CYG9H7",
+      "atom_uri": "urn:zam:atom:01M9NHE8C6A80R7DPZ55CYG9H7",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-lohn",
+      "title": "Sexismus und die Lohnlücke",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-lohn",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C60GZJGM4MHWKYVB0V",
+          "reason": "Baut auf „Geschlechterrollen im Werbespot“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6PZF0A1EM2A257YFE",
+          "slug": "pg13-lohn-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bezugsgröße nutzt der unbereinigte Gender Pay Gap in Deutschland?",
+          "concept": "Den durchschnittlichen Bruttostundenverdienst der Männer.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-lohn",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den durchschnittlichen Bruttostundenverdienst der Männer.",
+              "Den durchschnittlichen Monatsnettolohn der Frauen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Den durchschnittlichen Monatsnettolohn der Frauen.",
+              "reason": "Die amtliche Kennzahl vergleicht Stundenverdienste vor Abzügen."
+            },
+            {
+              "text": "Den Median des monatlichen Haushaltseinkommens.",
+              "reason": "Haushaltseinkommen vermischt mehrere Einkommensquellen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C673WK9A8D81S43ZN9",
+          "slug": "pg13-lohn-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum lässt sich die bereinigte Lohnlücke nicht direkt als Maß für Sexismus lesen?",
+          "concept": "Unbeobachtete Merkmale können die Restlücke beeinflussen. Gleichzeitig können bereits berücksichtigte Faktoren wie die berufliche Position durch Benachteiligung entstanden sein.",
+          "sample_solution": "Unbeobachtete Merkmale können die Restlücke beeinflussen. Gleichzeitig können bereits berücksichtigte Faktoren wie die berufliche Position durch Benachteiligung entstanden sein.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-lohn"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C61YTB4D343BA9B8VG",
+      "atom_uri": "urn:zam:atom:01M9NHE8C61YTB4D343BA9B8VG",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-werte",
+      "title": "Wertewandel zwischen Sicherheit und Mitsprache",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-werte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C5B6M9BVARFYFHKJTT",
+          "reason": "Baut auf „Vielfalt im Alltag untersuchen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6XWEVRGTKYZJJV9QE",
+          "slug": "pg13-werte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was besagt Ingleharts Mangelhypothese?",
+          "concept": "Knapp erlebte Güter erhalten hohe Priorität.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-werte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Knapp erlebte Güter erhalten hohe Priorität.",
+              "Jüngere Menschen bevorzugen stets Mitsprache."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jüngere Menschen bevorzugen stets Mitsprache.",
+              "reason": "Die Theorie beschreibt Tendenzen und keine feste Altersregel."
+            },
+            {
+              "text": "Werte bleiben von Lebensbedingungen unabhängig.",
+              "reason": "Knappheit ist gerade eine Bedingung für die Gewichtung von Zielen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C64163CX2PC2SG7FMA",
+          "slug": "pg13-werte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum belegt ein Altersunterschied in einer Umfrage noch keinen dauerhaften Wertewandel?",
+          "concept": "Eine Momentaufnahme vermischt Alter und Geburtsjahrgang. Erst wiederholte Befragungen zeigen, ob Unterschiede mit den Jahrgängen bestehen bleiben.",
+          "sample_solution": "Eine Momentaufnahme vermischt Alter und Geburtsjahrgang. Erst wiederholte Befragungen zeigen, ob Unterschiede mit den Jahrgängen bestehen bleiben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-werte"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C6BWSC41GGQ9ENGYDV",
+      "atom_uri": "urn:zam:atom:01M9NHE8C6BWSC41GGQ9ENGYDV",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-digital",
+      "title": "Arbeiten ohne feste Grenzen",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-digital",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C5B6M9BVARFYFHKJTT",
+          "reason": "Baut auf „Vielfalt im Alltag untersuchen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6Q2WVN07SAZDDB8DV",
+          "slug": "pg13-digital-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann stärkt zeitliche Flexibilität die Autonomie?",
+          "concept": "Wenn Beschäftigte ihre Zeiten mitbestimmen können.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-digital",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn Beschäftigte ihre Zeiten mitbestimmen können.",
+              "Wenn ein Algorithmus Schichten kurzfristig zuteilt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Wenn ein Algorithmus Schichten kurzfristig zuteilt.",
+              "reason": "Die Software entscheidet hier anstelle der Beschäftigten."
+            },
+            {
+              "text": "Wenn Erreichbarkeit rund um die Uhr erwartet wird.",
+              "reason": "Dauernde Verfügbarkeit kann eigene Planung erschweren."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C6H6Y522TMBSFPEPS6",
+          "slug": "pg13-digital-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann mobiles Arbeiten soziale Ungleichheit verstärken?",
+          "concept": "Unterschiedliche Wohnbedingungen beeinflussen die Konzentration. Zudem bleiben ortsgebundene Berufe von manchen Zeitgewinnen ausgeschlossen.",
+          "sample_solution": "Unterschiedliche Wohnbedingungen beeinflussen die Konzentration. Zudem bleiben ortsgebundene Berufe von manchen Zeitgewinnen ausgeschlossen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-digital"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C66HR86YXXKQN4RY3B",
+      "atom_uri": "urn:zam:atom:01M9NHE8C66HR86YXXKQN4RY3B",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-ki",
+      "title": "Wer verantwortet die KI-Auswahl?",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ki",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6BWSC41GGQ9ENGYDV",
+          "reason": "Baut auf „Arbeiten ohne feste Grenzen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6FZKJZREZEPHXVN12",
+          "slug": "pg13-ki-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum kann KI trotz fehlender Geschlechtsangabe benachteiligen?",
+          "concept": "Andere Merkmale können mit Geschlecht zusammenhängen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ki",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Andere Merkmale können mit Geschlecht zusammenhängen.",
+              "Ohne die Angabe sind Ergebnisse zwangsläufig neutral."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ohne die Angabe sind Ergebnisse zwangsläufig neutral.",
+              "reason": "Andere Angaben können indirekt dieselbe Information transportieren."
+            },
+            {
+              "text": "Nur ein absichtlich programmiertes Verbot kann benachteiligen.",
+              "reason": "Auch unbeabsichtigt gelernte Muster können ausschließen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C6T6D4BM5ZJRCKB8ZV",
+          "slug": "pg13-ki-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie stärkt sachverständige Beratung die Rolle des Betriebsrats bei KI?",
+          "concept": "Sie hilft, Auswahlkriterien und Fehler zu prüfen. Die Beratung allein erzwingt noch keine Korrektur einzelner Entscheidungen.",
+          "sample_solution": "Sie hilft, Auswahlkriterien und Fehler zu prüfen. Die Beratung allein erzwingt noch keine Korrektur einzelner Entscheidungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ki"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C653H0Y518GVSZSCFV",
+      "atom_uri": "urn:zam:atom:01M9NHE8C653H0Y518GVSZSCFV",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-tarif",
+      "title": "Wer vertritt Beschäftigte im Wandel?",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-tarif",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6BWSC41GGQ9ENGYDV",
+          "reason": "Baut auf „Arbeiten ohne feste Grenzen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C63PKPEJBVWW75XPFW",
+          "slug": "pg13-tarif-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer kann auf Arbeitnehmerseite einen Tarifvertrag abschließen?",
+          "concept": "Eine tariffähige Gewerkschaft.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-tarif",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine tariffähige Gewerkschaft.",
+              "Der Betriebsrat als solcher."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Betriebsrat als solcher.",
+              "reason": "Der Betriebsrat schließt Betriebsvereinbarungen und ist keine Tarifpartei."
+            },
+            {
+              "text": "Eine einzelne Abteilungsleitung.",
+              "reason": "Die Abteilungsleitung vertritt keine Gewerkschaft."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C60VK42DDCH5FBT880",
+          "slug": "pg13-tarif-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist ein Tarifvertrag zur Weiterbildung bei Automatisierung interessant?",
+          "concept": "Er kann Lernzeit verbindlich regeln und so individuelle Verhandlungslücken verringern. Entscheidend bleibt, für welche Betriebe und Personen er gilt.",
+          "sample_solution": "Er kann Lernzeit verbindlich regeln und so individuelle Verhandlungslücken verringern. Entscheidend bleibt, für welche Betriebe und Personen er gilt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-tarif"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C6G881DPCNQ37TA7Y4",
+      "atom_uri": "urn:zam:atom:01M9NHE8C6G881DPCNQ37TA7Y4",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-ungleichheit",
+      "title": "Wann werden Unterschiede zu Ungleichheit?",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ungleichheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6PX71G579CAQM454M",
+          "slug": "pg13-ungleichheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann spricht man von Statusinkonsistenz?",
+          "concept": "Bei uneinheitlichen Statusrängen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ungleichheit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei uneinheitlichen Statusrängen.",
+              "Bei jedem Wechsel des Wohnorts."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bei jedem Wechsel des Wohnorts.",
+              "reason": "Ein Umzug ist zunächst räumliche Mobilität."
+            },
+            {
+              "text": "Wenn alle Rangmerkmale übereinstimmen.",
+              "reason": "Übereinstimmende Ränge wären Statuskonsistenz."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C6H1BRMYQ1BZKXPCH4",
+          "slug": "pg13-ungleichheit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht Einkommen allein zur Beurteilung von Lebenschancen nicht aus?",
+          "concept": "Zwei Personen mit gleichem Lohn können sehr unterschiedliche Rücklagen und Bildungszugänge haben. Dadurch können sie Krisen oder unbezahlte Lernzeiten unterschiedlich gut überbrücken.",
+          "sample_solution": "Zwei Personen mit gleichem Lohn können sehr unterschiedliche Rücklagen und Bildungszugänge haben. Dadurch können sie Krisen oder unbezahlte Lernzeiten unterschiedlich gut überbrücken.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-ungleichheit"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C65SZQ39BNP23GEMV8",
+      "atom_uri": "urn:zam:atom:01M9NHE8C65SZQ39BNP23GEMV8",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-chancen",
+      "title": "Wie entstehen Bildungsbarrieren?",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-chancen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6G881DPCNQ37TA7Y4",
+          "reason": "Baut auf „Wann werden Unterschiede zu Ungleichheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C6JQCS2CZS9K0YE9JY",
+          "slug": "pg13-chancen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie können Bildungsbarrieren kumulieren?",
+          "concept": "Mehrere Nachteile können sich gegenseitig verstärken.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-chancen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Nachteile können sich gegenseitig verstärken.",
+              "Jede Barriere wirkt unabhängig von anderen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jede Barriere wirkt unabhängig von anderen.",
+              "reason": "Ein Nachteil kann den Zugang zu weiteren Ressourcen erschweren."
+            },
+            {
+              "text": "Ein gleicher Abschluss beseitigt alle Startunterschiede.",
+              "reason": "Gleiche Zeugnisse bedeuten noch keine gleichen Netzwerke."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C6EQ9JMGCSWHP1384Y",
+          "slug": "pg13-chancen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann fehlendes Geld über Kontakte die Berufschancen beeinflussen?",
+          "concept": "Wer ein unbezahltes Praktikum nicht finanzieren kann, verpasst neben Erfahrung möglicherweise auch Kontakte zu späteren Arbeitgebern.",
+          "sample_solution": "Wer ein unbezahltes Praktikum nicht finanzieren kann, verpasst neben Erfahrung möglicherweise auch Kontakte zu späteren Arbeitgebern.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-chancen"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C6W2XA706TZGXE4NTW",
+      "atom_uri": "urn:zam:atom:01M9NHE8C6W2XA706TZGXE4NTW",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-milieus",
+      "title": "Schicht oder Milieu?",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-milieus",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6G881DPCNQ37TA7Y4",
+          "reason": "Baut auf „Wann werden Unterschiede zu Ungleichheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7VVVNHBQSHPFPQX9V",
+          "slug": "pg13-milieus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ergänzt das Milieumodell gegenüber einer reinen Schichtung?",
+          "concept": "Wertorientierungen und Lebensstile.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-milieus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wertorientierungen und Lebensstile.",
+              "Nur eine feinere Einkommensskala."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur eine feinere Einkommensskala.",
+              "reason": "Eine feinere Skala bleibt bei derselben vertikalen Dimension."
+            },
+            {
+              "text": "Eine feste Rangfolge politischer Meinungen.",
+              "reason": "Wertorientierungen ergeben keine eindeutige Rangfolge von Meinungen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7XQZTFFJS6PFACS61",
+          "slug": "pg13-milieus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum eignet sich ein Milieu nicht zur sicheren Vorhersage einer Wahlentscheidung?",
+          "concept": "Milieus bündeln typische Merkmale. Innerhalb einer Gruppe gibt es Unterschiede und einzelne Entscheidungen hängen auch von konkreten Themen ab.",
+          "sample_solution": "Milieus bündeln typische Merkmale. Innerhalb einer Gruppe gibt es Unterschiede und einzelne Entscheidungen hängen auch von konkreten Themen ab.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-milieus"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7Z6JY6QDXAFXE78BP",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7Z6JY6QDXAFXE78BP",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-mobilitaet",
+      "title": "Aufstieg in zwei Generationen",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-mobilitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6G881DPCNQ37TA7Y4",
+          "reason": "Baut auf „Wann werden Unterschiede zu Ungleichheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7XMDPPT8KX1TEF08P",
+          "slug": "pg13-mobilitaet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was misst intergenerationale Mobilität?",
+          "concept": "Statusunterschiede zwischen Eltern- und Kindergeneration.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-mobilitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Statusunterschiede zwischen Eltern- und Kindergeneration.",
+              "Berufswechsel während eines Erwerbslebens."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Berufswechsel während eines Erwerbslebens.",
+              "reason": "Der Vergleich eines einzigen Lebenslaufs ist intragenerational."
+            },
+            {
+              "text": "Die Entfernung zwischen zwei Wohnorten.",
+              "reason": "Kilometer beschreiben räumliche Distanz und keinen Generationenvergleich."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7NFQGAFXGPYF2BN1T",
+          "slug": "pg13-mobilitaet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann ein Wechsel zugleich vertikal und intragenerational sein?",
+          "concept": "Eine Auszubildende wird im Laufe ihres Berufslebens Betriebsleiterin. Der Rang steigt und beide Positionen gehören zu derselben Biografie.",
+          "sample_solution": "Eine Auszubildende wird im Laufe ihres Berufslebens Betriebsleiterin. Der Rang steigt und beide Positionen gehören zu derselben Biografie.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-mobilitaet"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C76ZEYD5RFT3AGRX39",
+      "atom_uri": "urn:zam:atom:01M9NHE8C76ZEYD5RFT3AGRX39",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-sozialstaat",
+      "title": "Warum braucht Demokratie soziale Sicherheit?",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-sozialstaat",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C6G881DPCNQ37TA7Y4",
+          "reason": "Baut auf „Wann werden Unterschiede zu Ungleichheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7TCQZK1DFBF351XHA",
+          "slug": "pg13-sozialstaat-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was legt das Sozialstaatsgebot im Grundgesetz fest?",
+          "concept": "Einen verbindlichen Gestaltungsauftrag für soziale Sicherung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-sozialstaat",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen verbindlichen Gestaltungsauftrag für soziale Sicherung.",
+              "Eine unveränderliche Höhe jeder Sozialleistung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine unveränderliche Höhe jeder Sozialleistung.",
+              "reason": "Der Gesetzgeber gestaltet die konkrete Leistungshöhe."
+            },
+            {
+              "text": "Die ausschließliche Finanzierung durch Beiträge.",
+              "reason": "Auch steuerfinanzierte Sicherung ist möglich."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7GYYHA5ZV9GP4BA3J",
+          "slug": "pg13-sozialstaat-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann soziale Sicherung demokratische Stabilität fördern?",
+          "concept": "Sie begrenzt existenzielle Not und erleichtert Teilhabe. Nachvollziehbare Verfahren können das Vertrauen in gemeinsame Institutionen stärken.",
+          "sample_solution": "Sie begrenzt existenzielle Not und erleichtert Teilhabe. Nachvollziehbare Verfahren können das Vertrauen in gemeinsame Institutionen stärken.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-sozialstaat"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7384N05Z87KKVYKAX",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7384N05Z87KKVYKAX",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-prinzipien",
+      "title": "Fünf Prinzipien der sozialen Sicherung",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-prinzipien",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C76ZEYD5RFT3AGRX39",
+          "reason": "Baut auf „Warum braucht Demokratie soziale Sicherheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C78TKEVSPTD9WJ7QVP",
+          "slug": "pg13-prinzipien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet Fürsorge von einer beitragsbezogenen Versicherung?",
+          "concept": "Bedürftigkeit kann ohne frühere Beiträge Hilfe begründen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-prinzipien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bedürftigkeit kann ohne frühere Beiträge Hilfe begründen.",
+              "Die Höhe der Hilfe hängt immer vom früheren Lohn ab."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Höhe der Hilfe hängt immer vom früheren Lohn ab.",
+              "reason": "Der frühere Lohn bestimmt den aktuellen Bedarf nicht allein."
+            },
+            {
+              "text": "Nur freiwillige Spenden finanzieren Fürsorge.",
+              "reason": "Öffentliche Fürsorge wird typischerweise aus Steuern finanziert."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7863F2ZQZ10JHAXCZ",
+          "slug": "pg13-prinzipien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verbindet die gesetzliche Krankenversicherung Versicherung und Solidarität?",
+          "concept": "Beiträge sichern das Krankheitsrisiko ab. Unterschiedlich hohe einkommensabhängige Beiträge führen bei gleichem medizinischem Bedarf grundsätzlich zu vergleichbarer Versorgung.",
+          "sample_solution": "Beiträge sichern das Krankheitsrisiko ab. Unterschiedlich hohe einkommensabhängige Beiträge führen bei gleichem medizinischem Bedarf grundsätzlich zu vergleichbarer Versorgung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-prinzipien"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7RZH76D8DKDKG6F9F",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7RZH76D8DKDKG6F9F",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-rente",
+      "title": "Der Generationenvertrag unter Druck",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rente",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7384N05Z87KKVYKAX",
+          "reason": "Baut auf „Fünf Prinzipien der sozialen Sicherung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7FBX73W7WH3JXZAES",
+          "slug": "pg13-rente-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet das Umlageverfahren?",
+          "concept": "Laufende Einnahmen finanzieren gegenwärtige Leistungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rente",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Laufende Einnahmen finanzieren gegenwärtige Leistungen.",
+              "Jeder spart nur einen persönlichen Kapitalstock an."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jeder spart nur einen persönlichen Kapitalstock an.",
+              "reason": "Individuelle Vermögensbildung gehört zur Kapitaldeckung."
+            },
+            {
+              "text": "Die Geburtenzahl legt die Rentenhöhe allein fest.",
+              "reason": "Auch Löhne, Beschäftigung und politische Entscheidungen beeinflussen die Finanzierung."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7HB807W2D37HFVY91",
+          "slug": "pg13-rente-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum entlastet ein Steuerzuschuss die Beitragszahlenden nur zum Teil?",
+          "concept": "Er senkt den unmittelbaren Beitragsbedarf. Viele Versicherte zahlen aber auch Steuern und das Geld fehlt für andere Aufgaben.",
+          "sample_solution": "Er senkt den unmittelbaren Beitragsbedarf. Viele Versicherte zahlen aber auch Steuern und das Geld fehlt für andere Aufgaben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-rente"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7RBGZSC8PKWE0Y7XP",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7RBGZSC8PKWE0Y7XP",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-modelle",
+      "title": "Drei Wohlfahrtsstaaten im Vergleich",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7384N05Z87KKVYKAX",
+          "reason": "Baut auf „Fünf Prinzipien der sozialen Sicherung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7S0AQQSZ23EDTJAFF",
+          "slug": "pg13-modelle-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum gelten Wohlfahrtsstaaten als Mischformen?",
+          "concept": "Sie kombinieren Elemente verschiedener Idealtypen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kombinieren Elemente verschiedener Idealtypen.",
+              "Die Typen bezeichnen aufeinanderfolgende Regierungsperioden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Typen bezeichnen aufeinanderfolgende Regierungsperioden.",
+              "reason": "Idealtypen ordnen Strukturen, keine zeitliche Abfolge."
+            },
+            {
+              "text": "Jedes Land hat ausschließlich ein Sicherungsprinzip.",
+              "reason": "Mehrere Sicherungsprinzipien können gleichzeitig gelten."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7KWX3HVG3FHT5X5YG",
+          "slug": "pg13-modelle-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum wird Deutschland oft dem konservativ-korporatistischen Modell zugeordnet?",
+          "concept": "Berufsbezogene Sozialversicherung und die Anknüpfung mancher Leistungen an den Verdienst prägen die Absicherung. Fürsorge ergänzt sie bei Bedarf.",
+          "sample_solution": "Berufsbezogene Sozialversicherung und die Anknüpfung mancher Leistungen an den Verdienst prägen die Absicherung. Fürsorge ergänzt sie bei Bedarf.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-modelle"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7VQ6NR3JY1NFY5DVV",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7VQ6NR3JY1NFY5DVV",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-reform",
+      "title": "Einen Sozialreformvorschlag prüfen",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-reform",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7384N05Z87KKVYKAX",
+          "reason": "Baut auf „Fünf Prinzipien der sozialen Sicherung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7RZ06RCNE00KZWKGS",
+          "slug": "pg13-reform-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was heißt Nichtinanspruchnahme einer Sozialleistung?",
+          "concept": "Berechtigte nutzen eine ihnen zustehende Leistung nicht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-reform",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Berechtigte nutzen eine ihnen zustehende Leistung nicht.",
+              "Ein Parlament lehnt einen Gesetzentwurf ab."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein Parlament lehnt einen Gesetzentwurf ab.",
+              "reason": "Ein abgelehnter Entwurf begründet keinen Leistungsanspruch."
+            },
+            {
+              "text": "Ein Haushalt erfüllt die Anspruchsvoraussetzungen nicht.",
+              "reason": "Nichtinanspruchnahme setzt einen bestehenden Anspruch voraus."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7GXRTQJ1CC5YY0P73",
+          "slug": "pg13-reform-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann die Bündelung von Familienleistungen Teilhabe fördern?",
+          "concept": "Weniger Anlaufstellen und verständliche Anträge können mehr Berechtigte erreichen. Erst die tatsächliche Nutzung ermöglicht etwa die Finanzierung von Schulangeboten.",
+          "sample_solution": "Weniger Anlaufstellen und verständliche Anträge können mehr Berechtigte erreichen. Erst die tatsächliche Nutzung ermöglicht etwa die Finanzierung von Schulangeboten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-reform"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C79MJ18E27HM5SDER6",
+      "atom_uri": "urn:zam:atom:01M9NHE8C79MJ18E27HM5SDER6",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-gerechtigkeit",
+      "title": "Was heißt gerecht bei Kinderarmut?",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-gerechtigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C76ZEYD5RFT3AGRX39",
+          "reason": "Baut auf „Warum braucht Demokratie soziale Sicherheit?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7NXZRZVDR6GRRP5D6",
+          "slug": "pg13-gerechtigkeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum können zwei Parteien trotz desselben Gerechtigkeitsziels streiten?",
+          "concept": "Sie können die Wirkung verschiedener Mittel unterschiedlich beurteilen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-gerechtigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie können die Wirkung verschiedener Mittel unterschiedlich beurteilen.",
+              "Jedes Ziel schreibt genau eine Maßnahme vor."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jedes Ziel schreibt genau eine Maßnahme vor.",
+              "reason": "Für ein politisches Ziel kommen mehrere Instrumente infrage."
+            },
+            {
+              "text": "Gerechtigkeit lässt sich allein am Gesamtbudget ablesen.",
+              "reason": "Die Verteilung der Mittel bleibt bei dieser Betrachtung offen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7SXCC5YJ3AGK1RASM",
+          "slug": "pg13-gerechtigkeit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Chancen- und Bedarfsgerechtigkeit beim Schulessen?",
+          "concept": "Eine Mahlzeit deckt konkreten Ernährungsbedarf. Zugleich verbessert sie die Chance, konzentriert am Unterricht teilzunehmen.",
+          "sample_solution": "Eine Mahlzeit deckt konkreten Ernährungsbedarf. Zugleich verbessert sie die Chance, konzentriert am Unterricht teilzunehmen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-gerechtigkeit"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7YFAQ87SQX3TWBKZ4",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7YFAQ87SQX3TWBKZ4",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-konflikt",
+      "title": "Wann wird ein Interessengegensatz zum Konflikt?",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-konflikt",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7GR6J66NC220NZBNJ",
+          "slug": "pg13-konflikt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum trennt Konfliktanalyse Position und Interesse?",
+          "concept": "Verschiedene Lösungen können dasselbe Bedürfnis erfüllen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-konflikt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verschiedene Lösungen können dasselbe Bedürfnis erfüllen.",
+              "Nur die öffentliche Forderung ist ein Interesse."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur die öffentliche Forderung ist ein Interesse.",
+              "reason": "Eine Forderung kann mehrere dahinterliegende Interessen verdecken."
+            },
+            {
+              "text": "Interessen sind immer rechtlich bindend.",
+              "reason": "Ein Motiv begründet für sich keine Rechtspflicht."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7CRQNTV9NZMRB73J3",
+          "slug": "pg13-konflikt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann ein Vertrag bei einem Nutzungskonflikt helfen und wo liegt die Grenze?",
+          "concept": "Ein Vertrag kann Verfahren und gegenseitige Pflichten festlegen. Fehlen Kooperation und wirksame Streitbeilegung, bleibt die Durchsetzung schwierig.",
+          "sample_solution": "Ein Vertrag kann Verfahren und gegenseitige Pflichten festlegen. Fehlen Kooperation und wirksame Streitbeilegung, bleibt die Durchsetzung schwierig.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-konflikt"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C723B72DE30ZW05635",
+      "atom_uri": "urn:zam:atom:01M9NHE8C723B72DE30ZW05635",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-nil",
+      "title": "Konfliktkarte zum Blauen Nil",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nil",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7YFAQ87SQX3TWBKZ4",
+          "reason": "Baut auf „Wann wird ein Interessengegensatz zum Konflikt?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7198ESPB4X234GBW2",
+          "slug": "pg13-nil-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeigt die Lage eines Staudamms am Oberlauf über Macht?",
+          "concept": "Der Betreiber kann den Zeitpunkt des Abflusses beeinflussen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Betreiber kann den Zeitpunkt des Abflusses beeinflussen.",
+              "Der Betreiber erhält alleinige Rechtshoheit über den gesamten Fluss."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Betreiber erhält alleinige Rechtshoheit über den gesamten Fluss.",
+              "reason": "Geografische Lage verleiht keine Herrschaft über fremdes Staatsgebiet."
+            },
+            {
+              "text": "Unterlieger verlieren jeden diplomatischen Einfluss.",
+              "reason": "Unterlieger können Bündnisse und Verhandlungen nutzen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7P3MYXGZGVCAPSSMC",
+          "slug": "pg13-nil-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann Sudan im Nilkonflikt zugleich Chancen und Risiken sehen?",
+          "concept": "Gleichmäßigere Abflüsse können Planung erleichtern. Ohne abgestimmte Informationen über den Betrieb entstehen jedoch Unsicherheiten für eigene Anlagen und Landwirtschaft.",
+          "sample_solution": "Gleichmäßigere Abflüsse können Planung erleichtern. Ohne abgestimmte Informationen über den Betrieb entstehen jedoch Unsicherheiten für eigene Anlagen und Landwirtschaft.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nil"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7K1XXJGHN63W3AJQA",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7K1XXJGHN63W3AJQA",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-akteure",
+      "title": "Wer handelt jenseits der Grenzen?",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-akteure",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7YFAQ87SQX3TWBKZ4",
+          "reason": "Baut auf „Wann wird ein Interessengegensatz zum Konflikt?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C77630A97Q4C5W1VG1",
+          "slug": "pg13-akteure-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet eine IGO von einer NGO?",
+          "concept": "Eine IGO wird von Staaten auf zwischenstaatlicher Grundlage geschaffen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-akteure",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine IGO wird von Staaten auf zwischenstaatlicher Grundlage geschaffen.",
+              "Nur NGOs können grenzüberschreitend arbeiten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur NGOs können grenzüberschreitend arbeiten.",
+              "reason": "Auch Staatenverbünde und Unternehmen handeln über Grenzen hinweg."
+            },
+            {
+              "text": "Jede IGO darf unmittelbar nationale Gesetze ändern.",
+              "reason": "Zwischenstaatliche Zusammenarbeit verleiht keine allgemeine Gesetzgebungsbefugnis."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C7Q9ANAJQ4VZM9Z02N",
+          "slug": "pg13-akteure-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich die Einflussmittel einer NGO und eines Unternehmens?",
+          "concept": "Eine NGO kann durch dokumentierte Missstände öffentliche Aufmerksamkeit erzeugen. Eine Firma kann über Investitionsentscheidungen Druck ausüben. Beide können Fachwissen anbieten.",
+          "sample_solution": "Eine NGO kann durch dokumentierte Missstände öffentliche Aufmerksamkeit erzeugen. Eine Firma kann über Investitionsentscheidungen Druck ausüben. Beide können Fachwissen anbieten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-akteure"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C78G6ESBQ91BQEWW1F",
+      "atom_uri": "urn:zam:atom:01M9NHE8C78G6ESBQ91BQEWW1F",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-governance",
+      "title": "Global Governance am Beispiel Klima",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-governance",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7K1XXJGHN63W3AJQA",
+          "reason": "Baut auf „Wer handelt jenseits der Grenzen?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C7FZGKXYWZP0G1MN44",
+          "slug": "pg13-governance-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet Global Governance?",
+          "concept": "Verschiedene Ebenen koordinieren grenzüberschreitende Aufgaben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-governance",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verschiedene Ebenen koordinieren grenzüberschreitende Aufgaben.",
+              "Eine Weltregierung erlässt alle nationalen Gesetze."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Weltregierung erlässt alle nationalen Gesetze.",
+              "reason": "Die Koordination erfolgt ohne zentrale Weltregierung."
+            },
+            {
+              "text": "Staaten verlieren jede Bedeutung für die Umsetzung.",
+              "reason": "Staaten bleiben wichtige Träger vereinbarter Maßnahmen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C73979F4MQVPD7WYN1",
+          "slug": "pg13-governance-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann Transparenz in der Klimapolitik Kooperation erleichtern?",
+          "concept": "Vergleichbare Berichte machen Beiträge sichtbar. Das erleichtert gegenseitige Erwartungen und Kritik, kann aber unzureichende Ziele nicht selbst erhöhen.",
+          "sample_solution": "Vergleichbare Berichte machen Beiträge sichtbar. Das erleichtert gegenseitige Erwartungen und Kritik, kann aber unzureichende Ziele nicht selbst erhöhen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-governance"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C7PFFQCMB92TZZHJV6",
+      "atom_uri": "urn:zam:atom:01M9NHE8C7PFFQCMB92TZZHJV6",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-medien",
+      "title": "Vom Nachrichtenbild zur politischen Agenda",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-medien",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7K1XXJGHN63W3AJQA",
+          "reason": "Baut auf „Wer handelt jenseits der Grenzen?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8XRANE1W16S6PWDY5",
+          "slug": "pg13-medien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was meint Framing in der Berichterstattung?",
+          "concept": "Auswahl und Gewichtung legen eine Deutung nahe.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-medien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auswahl und Gewichtung legen eine Deutung nahe.",
+              "Häufigkeit allein bestimmt die Lesart."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Häufigkeit allein bestimmt die Lesart.",
+              "reason": "Die Häufigkeit beeinflusst vor allem die Aufmerksamkeit für ein Thema."
+            },
+            {
+              "text": "Jede Rahmung ist eine erfundene Meldung.",
+              "reason": "Auch wahre Informationen lassen sich unterschiedlich rahmen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8Z8TDA69CMX20TJK2",
+          "slug": "pg13-medien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann Berichterstattung internationale Kooperation beeinflussen?",
+          "concept": "Sichtbare Folgen können öffentlichen Druck für Hilfszusagen erzeugen. Ein Kostenfokus kann dagegen Widerstand mobilisieren. Den Beschluss treffen politische Organe.",
+          "sample_solution": "Sichtbare Folgen können öffentlichen Druck für Hilfszusagen erzeugen. Ein Kostenfokus kann dagegen Widerstand mobilisieren. Den Beschluss treffen politische Organe.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-medien"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C8QCSFQ99BNRR0D43Q",
+      "atom_uri": "urn:zam:atom:01M9NHE8C8QCSFQ99BNRR0D43Q",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-nato",
+      "title": "KFOR und das Selbstverständnis der NATO",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nato",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7K1XXJGHN63W3AJQA",
+          "reason": "Baut auf „Wer handelt jenseits der Grenzen?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8TGNDQPS24EA7TYSY",
+          "slug": "pg13-nato-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie fasst der Nordatlantikrat Beschlüsse?",
+          "concept": "Durch Konsens aller beteiligten Mitgliedstaaten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nato",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Konsens aller beteiligten Mitgliedstaaten.",
+              "Durch gewichtete Mehrheitswahl nach Bevölkerung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch gewichtete Mehrheitswahl nach Bevölkerung.",
+              "reason": "Einwohnerzahlen bestimmen keine Stimmengewichte im Nordatlantikrat."
+            },
+            {
+              "text": "Durch alleinige Entscheidung des Generalsekretärs.",
+              "reason": "Der Vorsitz vermittelt zwischen den Mitgliedern."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8BFX3C69JBWBXN8A7",
+          "slug": "pg13-nato-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist KFOR kein Beispiel für einen NATO-Bündnisfall?",
+          "concept": "Der Auftrag stützt sich auf Resolution 1244 des Sicherheitsrats und dient der Stabilisierung im Kosovo. Sein Anlass war keine Beistandspflicht nach einem Angriff auf ein Mitglied.",
+          "sample_solution": "Der Auftrag stützt sich auf Resolution 1244 des Sicherheitsrats und dient der Stabilisierung im Kosovo. Sein Anlass war keine Beistandspflicht nach einem Angriff auf ein Mitglied.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-nato"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C83B0M1VC4174Y6N2C",
+      "atom_uri": "urn:zam:atom:01M9NHE8C83B0M1VC4174Y6N2C",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-voelkerrecht",
+      "title": "Wie bindet Recht souveräne Staaten?",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-voelkerrecht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C7YFAQ87SQX3TWBKZ4",
+          "reason": "Baut auf „Wann wird ein Interessengegensatz zum Konflikt?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8MVXFA68YTVPDGA0R",
+          "slug": "pg13-voelkerrecht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zur Entstehung von Völkergewohnheitsrecht?",
+          "concept": "Allgemeine Staatenpraxis und Rechtsüberzeugung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-voelkerrecht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Allgemeine Staatenpraxis und Rechtsüberzeugung.",
+              "Bloße Wiederholung aus Höflichkeit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bloße Wiederholung aus Höflichkeit.",
+              "reason": "Höflichkeit allein enthält keine Überzeugung rechtlicher Verpflichtung."
+            },
+            {
+              "text": "Ein einstimmiges Urteil aller nationalen Gerichte.",
+              "reason": "Gerichtsurteile können Hinweise liefern, Einstimmigkeit ist keine Voraussetzung."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8Z49EJXG5XZYJ26D4",
+          "slug": "pg13-voelkerrecht-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann Soft Law trotz fehlender Bindung wirken?",
+          "concept": "Gemeinsame Standards erleichtern Abstimmung und öffentliche Kritik. Sie können spätere Verträge vorbereiten, ohne deren Verbindlichkeit bereits zu besitzen.",
+          "sample_solution": "Gemeinsame Standards erleichtern Abstimmung und öffentliche Kritik. Sie können spätere Verträge vorbereiten, ohne deren Verbindlichkeit bereits zu besitzen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-voelkerrecht"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C88EWWC8MYQJEH1C01",
+      "atom_uri": "urn:zam:atom:01M9NHE8C88EWWC8MYQJEH1C01",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-schutzrecht",
+      "title": "Drei Entwicklungslinien des internationalen Schutzes",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-schutzrecht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C83B0M1VC4174Y6N2C",
+          "reason": "Baut auf „Wie bindet Recht souveräne Staaten?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8259J1TDJ5X0AWS5A",
+          "slug": "pg13-schutzrecht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum gilt humanitäres Völkerrecht auch für die angegriffene Seite?",
+          "concept": "Schutzpflichten gelten unabhängig von der Kriegsschuld.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-schutzrecht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schutzpflichten gelten unabhängig von der Kriegsschuld.",
+              "Nur die angreifende Seite ist an Schutzpflichten gebunden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur die angreifende Seite ist an Schutzpflichten gebunden.",
+              "reason": "Auch die angegriffene Seite muss geschützte Personen achten."
+            },
+            {
+              "text": "Das Gewaltverbot hebt alle anderen Pflichten auf.",
+              "reason": "Das Gewaltverbot und die Schutzregeln gelten auf unterschiedlichen Ebenen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8313HP37B7PPFAYTR",
+          "slug": "pg13-schutzrecht-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Menschenrechtserklärung und Menschenrechtspakte rechtlich?",
+          "concept": "Die Erklärung von 1948 setzt einen gemeinsamen Maßstab. Die Pakte von 1966 sind Verträge und begründen nach ihrem Inkrafttreten Pflichten für ihre Vertragsstaaten.",
+          "sample_solution": "Die Erklärung von 1948 setzt einen gemeinsamen Maßstab. Die Pakte von 1966 sind Verträge und begründen nach ihrem Inkrafttreten Pflichten für ihre Vertragsstaaten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-schutzrecht"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C8PQ9MH1EB7S9NFERY",
+      "atom_uri": "urn:zam:atom:01M9NHE8C8PQ9MH1EB7S9NFERY",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-privat",
+      "title": "Wenn Staaten Aufgaben auslagern",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-privat",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C83B0M1VC4174Y6N2C",
+          "reason": "Baut auf „Wie bindet Recht souveräne Staaten?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C88Q211BQVFK3MVJEQ",
+          "slug": "pg13-privat-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Rechtscharakter hat das Montreux-Dokument?",
+          "concept": "Es fasst bestehende Pflichten und Empfehlungen zusammen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-privat",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es fasst bestehende Pflichten und Empfehlungen zusammen.",
+              "Es errichtet einen neuen internationalen Strafgerichtshof."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es errichtet einen neuen internationalen Strafgerichtshof.",
+              "reason": "Das Dokument richtet keine eigene Strafgerichtsbarkeit ein."
+            },
+            {
+              "text": "Es überträgt sämtliche Staatspflichten auf Firmen.",
+              "reason": "Eine Auslagerung beendet die staatlichen Pflichten nicht."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8EZZS9P5NVDARM040",
+          "slug": "pg13-privat-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum beendet ein privater Vertrag staatliche Verantwortung nicht?",
+          "concept": "Ein Staat behält seine eigenen völkerrechtlichen Pflichten. Er muss etwa die Einhaltung einschlägiger Regeln gewährleisten und Hinweisen auf Rechtsverletzungen nachgehen.",
+          "sample_solution": "Ein Staat behält seine eigenen völkerrechtlichen Pflichten. Er muss etwa die Einhaltung einschlägiger Regeln gewährleisten und Hinweisen auf Rechtsverletzungen nachgehen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-privat"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C868TTPD745HD9KGG8",
+      "atom_uri": "urn:zam:atom:01M9NHE8C868TTPD745HD9KGG8",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-istgh",
+      "title": "Wann darf der Internationale Strafgerichtshof handeln?",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-istgh",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C83B0M1VC4174Y6N2C",
+          "reason": "Baut auf „Wie bindet Recht souveräne Staaten?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8G4DNWMHB3M94RVZP",
+          "slug": "pg13-istgh-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet Komplementarität beim IStGH?",
+          "concept": "Er greift bei fehlender echter nationaler Strafverfolgung ein.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-istgh",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er greift bei fehlender echter nationaler Strafverfolgung ein.",
+              "Er ist eine allgemeine Berufungsinstanz über nationalen Gerichten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er ist eine allgemeine Berufungsinstanz über nationalen Gerichten.",
+              "reason": "Der IStGH prüft keine gewöhnlichen Rechtsmittel gegen nationale Urteile."
+            },
+            {
+              "text": "Er entscheidet ausschließlich über Streit zwischen Staaten.",
+              "reason": "Die Strafverfahren betreffen Personen und keine zwischenstaatlichen Klagen."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C83CR1BN2C37HGWXVV",
+          "slug": "pg13-istgh-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich IStGH und Internationaler Gerichtshof?",
+          "concept": "Der IStGH beurteilt individuelle strafrechtliche Verantwortung. Der Internationale Gerichtshof entscheidet unter anderem Rechtsstreitigkeiten zwischen Staaten im Rahmen seiner Zuständigkeit.",
+          "sample_solution": "Der IStGH beurteilt individuelle strafrechtliche Verantwortung. Der Internationale Gerichtshof entscheidet unter anderem Rechtsstreitigkeiten zwischen Staaten im Rahmen seiner Zuständigkeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-istgh"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C8NBY8BR5B5G4536BB",
+      "atom_uri": "urn:zam:atom:01M9NHE8C8NBY8BR5B5G4536BB",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-kinder",
+      "title": "Nach der Freilassung zurück in die Schule",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-kinder",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C88EWWC8MYQJEH1C01",
+          "reason": "Baut auf „Drei Entwicklungslinien des internationalen Schutzes“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8CZBKN76TK31R6NSP",
+          "slug": "pg13-kinder-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum braucht Kinderschutz nach einer Freilassung weitere Maßnahmen?",
+          "concept": "Gesundheit, Beziehungen und Bildungswege müssen oft wieder aufgebaut werden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-kinder",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesundheit, Beziehungen und Bildungswege müssen oft wieder aufgebaut werden.",
+              "Eine Freilassung garantiert automatisch gesellschaftliche Aufnahme."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Freilassung garantiert automatisch gesellschaftliche Aufnahme.",
+              "reason": "Ausgrenzung kann nach der Freilassung fortbestehen."
+            },
+            {
+              "text": "Öffentliche Namenslisten sichern die Rückkehr in den Alltag.",
+              "reason": "Öffentliche Namenslisten können Betroffene zusätzlich gefährden."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8D50VG6AQZZ8E8WCN",
+          "slug": "pg13-kinder-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann eine Schule zur Reintegration nach einem bewaffneten Konflikt beitragen?",
+          "concept": "Sie kann Lernlücken mit Übergangskursen schließen, vertrauliche Begleitung anbieten und Ausgrenzung begegnen, ohne Einzelne öffentlich zu kennzeichnen.",
+          "sample_solution": "Sie kann Lernlücken mit Übergangskursen schließen, vertrauliche Begleitung anbieten und Ausgrenzung begegnen, ohne Einzelne öffentlich zu kennzeichnen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-kinder"
+        }
+      ]
+    },
+    {
+      "id": "01M9NHE8C8YHXPNAKXDA1WQAG7",
+      "atom_uri": "urn:zam:atom:01M9NHE8C8YHXPNAKXDA1WQAG7",
+      "namespace": "zam-academy-politik-gymnasium-13",
+      "slug": "pg13-projekt",
+      "title": "Projektwerkstatt für eine Konfliktkonferenz",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-projekt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NHE8C723B72DE30ZW05635",
+          "reason": "Baut auf „Konfliktkarte zum Blauen Nil“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "pug",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NHE8C8G0J72JT2W8GEZEAD",
+          "slug": "pg13-projekt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient die Gegenprüfung einer Konfliktquelle?",
+          "concept": "Sie trennt bestätigte Vorgänge von strittigen Deutungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-projekt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie trennt bestätigte Vorgänge von strittigen Deutungen.",
+              "Sie macht die aktuellste Meldung automatisch wahr."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie macht die aktuellste Meldung automatisch wahr.",
+              "reason": "Aktualität ist kein Nachweis der Richtigkeit."
+            },
+            {
+              "text": "Sie gibt jeder Behauptung dasselbe Gewicht.",
+              "reason": "Die Aussagekraft hängt von Unabhängigkeit und Qualität der Belege ab."
+            }
+          ]
+        },
+        {
+          "id": "01M9NHE8C8B6T5R6DBQQ9Z7G3H",
+          "slug": "pg13-projekt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum sollte ein Kooperationsvorschlag auch die Kosten für jede Seite nennen?",
+          "concept": "Vorteile insgesamt sichern noch keine Zustimmung. Einzelne Beteiligte können Einfluss verlieren oder unverhältnismäßige Kosten tragen und deshalb blockieren.",
+          "sample_solution": "Vorteile insgesamt sichern noch keine Zustimmung. Einzelne Beteiligte können Einfluss verlieren oder unverhältnismäßige Kosten tragen und deshalb blockieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-projekt"
+        }
+      ]
+    }
+  ]
+}

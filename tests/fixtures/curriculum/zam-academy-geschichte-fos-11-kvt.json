@@ -1,0 +1,2899 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-fos-11",
+  "version": "2026.12.0",
+  "title": "Geschichte 11 Fachoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Geschichte 11 an der Fachoberschule (Bayern, LehrplanPLUS) geübt hast: Methoden der Quellenarbeit, Epochen und Gegenwart, Ideen und Ideologien im Kalten Krieg, Deutschland seit 1945 bis zur Einheit und den Umgang mit beiden deutschen Diktaturen. 29 Lektionen, 87 Lernkarten; jede Karte verlinkt ihre Lektion.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-fos-11/",
+      "label": "Geschichte 11 Fachoberschule (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/geschichte",
+      "label": "ISB · LehrplanPLUS Geschichte 11 Fachoberschule",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/14-punkte-programm",
+      "label": "LeMO · 14-Punkte-Programm",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/russische-revolution",
+      "label": "LeMO · Russische Revolution",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/pariser-friedenskonferenz",
+      "label": "LeMO · Pariser Friedenskonferenz",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/befreiung-und-besatzung/potsdamer-konferenz.html",
+      "label": "LeMO · Potsdamer Konferenz",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/marshall-plan-und-waehrungsreform.html",
+      "label": "LeMO · Marshall-Plan und Währungsreform",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/berlin-blockade-1948.html",
+      "label": "LeMO · Berlin-Blockade 1948",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-bundesrepublik-parlamentarischer-rat-und-grundgesetz.html",
+      "label": "LeMO · Parlamentarischer Rat und Grundgesetz",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-ddr-verfassung-und-fuehrungsrolle-der-sed.html",
+      "label": "LeMO · Verfassung und Führungsrolle der SED",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/nuernberger-prozesse.html",
+      "label": "LeMO · Nürnberger Prozesse",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/entnazifizierung.html",
+      "label": "LeMO · Entnazifizierung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/kalter-krieg/korea-krieg.html",
+      "label": "LeMO · Korea-Krieg",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/kalter-krieg/kuba-krise.html",
+      "label": "LeMO · Kuba-Krise",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/internationale-entwicklungen/vietnam-krieg.html",
+      "label": "LeMO · Vietnam-Krieg",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/konfrontation-und-annaeherung/ksze.html",
+      "label": "LeMO · Konferenz über Sicherheit und Zusammenarbeit in Europa",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/konfrontation-und-annaeherung/wettruesten.html",
+      "label": "LeMO · Wettrüsten",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/wandel-im-osten/glasnost-und-perestroika.html",
+      "label": "LeMO · Glasnost und Perestroika",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-westen/militaerallianzen.html",
+      "label": "LeMO · Militärallianzen",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen/soziale-marktwirtschaft.html",
+      "label": "LeMO · Soziale Marktwirtschaft",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/sozialistische-zentralplanwirtschaft.html",
+      "label": "LeMO · Sozialistische Zentralplanwirtschaft",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/17-juni-1953-volksaufstand.html",
+      "label": "LeMO · 17. Juni 1953 – Volksaufstand",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/13-august-1961-mauerbau.html",
+      "label": "LeMO · 13. August 1961: Mauerbau",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/deutsche-frage/alleinvertretungsanspruch.html",
+      "label": "LeMO · Alleinvertretungsanspruch",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/neue-ostpolitik/grundlagenvertrag.html",
+      "label": "LeMO · Grundlagenvertrag",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/bundesrepublik-im-wandel/studentenbewegung-und-apo.html",
+      "label": "LeMO · Studentenbewegung und APO",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/frauen-im-sozialismus.html",
+      "label": "LeMO · Frauen im Sozialismus",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/antifaschismus-als-legitimation.html",
+      "label": "LeMO · „Antifaschismus“ als Legitimation",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/montagsdemonstrationen.html",
+      "label": "LeMO · Montagsdemonstrationen",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/fall-der-mauer.html",
+      "label": "LeMO · Fall der Mauer",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/weg-zur-einheit/zwei-plus-vier-vertrag.html",
+      "label": "LeMO · Zwei-plus-Vier-Vertrag",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/weg-zur-einheit/wirtschafts-waehrungs-und-sozialunion.html",
+      "label": "LeMO · Währungs-, Wirtschafts- und Sozialunion",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/baustelle-deutsche-einheit/treuhand.html",
+      "label": "LeMO · Treuhand",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/eine-nation-zwei-gesellschaften/ost-west-wahrnehmungen.html",
+      "label": "LeMO · Ost-West-Wahrnehmungen",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/aufarbeitung-der-ddr-vergangenheit.html",
+      "label": "LeMO · Aufarbeitung der DDR-Vergangenheit",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/strafverfolgung-von-sed-unrecht.html",
+      "label": "LeMO · Strafverfolgung von SED-Unrecht",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/aufarbeitung-des-sed-staates-und-rechtsextremismus/debatten-um-den-nationalsozialismus.html",
+      "label": "LeMO · Debatten um den Nationalsozialismus",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-westen/bundestagswahl-1953.html",
+      "label": "LeMO · Bundestagswahl 1953",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/flucht-und-notaufnahme.html",
+      "label": "LeMO · Flucht und Notaufnahme",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung.html",
+      "label": "LeMO · Flucht und Vertreibung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/globalisierung.html",
+      "label": "LeMO · Globalisierung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/kalter-krieg/",
+      "label": "bpb · Kalter Krieg",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutsche-teilung/",
+      "label": "bpb · Deutsche Teilung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutsche-einheit/",
+      "label": "bpb · Deutsche Einheit",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/erinnerung/geschichte-und-erinnerung/",
+      "label": "bpb · Geschichte und Erinnerung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/rechtsextremismus/",
+      "label": "bpb · Rechtsextremismus",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/klimawandel/",
+      "label": "bpb · Klimawandel",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/globalisierung/",
+      "label": "bpb · Globalisierung",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/migration-integration/",
+      "label": "bpb · Migration und Integration",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/medien-journalismus/",
+      "label": "bpb · Medien und Journalismus",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/_inhalt.html",
+      "label": "Statistisches Bundesamt · Demografischer Wandel in Deutschland",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.osce.org/de/node/39501",
+      "label": "OSZE · Schlussakte von Helsinki",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/",
+      "label": "Bundesarchiv · Stasi-Unterlagen-Archiv",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.stiftung-denkmal.de/",
+      "label": "Stiftung Denkmal für die ermordeten Juden Europas",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.kz-gedenkstaette-dachau.de/",
+      "label": "KZ-Gedenkstätte Dachau",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.nsdoku.de/",
+      "label": "NS-Dokumentationszentrum München",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stgb/__130.html",
+      "label": "Gesetze im Internet · § 130 StGB",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/",
+      "label": "Gesetze im Internet · Einigungsvertrag",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/art_1.html",
+      "label": "Gesetze im Internet · Art. 1 Einigungsvertrag: Beitritt gemäß Artikel 23",
+      "checked": "2026-12-08"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/einigvtr/art_4.html",
+      "label": "Gesetze im Internet · Art. 4 Einigungsvertrag: Artikel 23 wird aufgehoben",
+      "checked": "2026-12-08"
+    },
+    {
+      "uri": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0014_gru&object=translation&l=de",
+      "label": "1000 Schlüsseldokumente · Grundgesetz 1949 mit dem alten Artikel 23",
+      "checked": "2026-12-08"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_23.html",
+      "label": "Gesetze im Internet · Art. 23 GG heute: Europa-Artikel, nicht die Beitrittsgrundlage von 1990",
+      "checked": "2026-12-08"
+    },
+    {
+      "uri": "https://www.moedlareuth.de/",
+      "label": "Deutsch-Deutsches Museum Mödlareuth",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.chronik-der-mauer.de/",
+      "label": "Chronik der Mauer · Bau und Fall der Berliner Mauer",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Hauptseite",
+      "label": "Historisches Lexikon Bayerns",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Fl%C3%BCchtlinge_und_Vertriebene",
+      "label": "Historisches Lexikon Bayerns · Flüchtlinge und Vertriebene",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.hdbg.de/",
+      "label": "Haus der Bayerischen Geschichte",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Richard-von-Weizsaecker/Reden/1985/05/19850508_Rede.html",
+      "label": "Bundespräsident · Rede vom 8. Mai 1985",
+      "checked": "2026-12-07"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/",
+      "label": "Bundesarchiv",
+      "checked": "2026-12-07"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2PH",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2PH",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-textquellen-erschliessen",
+      "title": "Textquellen strukturiert erschließen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=textquellen-erschliessen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PJ",
+          "slug": "g11f-textquellen-erschliessen-quelle-darstellung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=textquellen-erschliessen",
+          "question": "Was unterscheidet eine Quelle von einer Darstellung?",
+          "concept": "Die Quelle stammt aus der untersuchten Zeit, die Darstellung deutet sie später.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Quelle stammt aus der untersuchten Zeit, die Darstellung deutet sie später.",
+              "Die Quelle ist immer ein Text, die Darstellung immer ein Bild."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PK",
+          "slug": "g11f-textquellen-erschliessen-drei-schritte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=textquellen-erschliessen",
+          "question": "Welche drei Schritte gliedern die Erschließung einer Textquelle?",
+          "concept": "Äußere Merkmale, Inhalt, Einordnung und Bewertung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Äußere Merkmale, Inhalt, Einordnung und Bewertung.",
+              "Lesen, Abschreiben und Auswendiglernen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PM",
+          "slug": "g11f-textquellen-erschliessen-einordnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=textquellen-erschliessen",
+          "question": "Wie ordnest du eine politische Rede wie Wilsons 14 Punkte quellenkritisch ein?",
+          "concept": "Verfasser, Adressaten und Situation klären, Absicht deuten, mit späteren Befunden vergleichen.",
+          "materiality": "material",
+          "sample_solution": "Ich kläre, dass der US-Präsident am 8. Januar 1918 vor dem Kongress und der Weltöffentlichkeit sprach, deute das Programm als Friedensangebot und Kriegsmittel zugleich und vergleiche es mit der Umsetzung in den Pariser Verträgen."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2PN",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2PN",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-bilder-plakate-statistiken",
+      "title": "Fotos, Wahlplakate und Statistiken einordnen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bilder-plakate-statistiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PH",
+          "type": "soft",
+          "rationale": "Die Schritte Merkmale, Inhalt und Einordnung übertragen sich von Texten auf Bilder, Plakate und Zahlen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PP",
+          "slug": "g11f-bilder-plakate-statistiken-reihenfolge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bilder-plakate-statistiken",
+          "question": "In welcher Reihenfolge analysierst du eine visuelle Quelle?",
+          "concept": "Erst beschreiben, dann Entstehung klären, zuletzt deuten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst beschreiben, dann Entstehung klären, zuletzt deuten.",
+              "Erst deuten, dann beschreiben, zuletzt die Entstehung klären."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PQ",
+          "slug": "g11f-bilder-plakate-statistiken-statistik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bilder-plakate-statistiken",
+          "question": "Was prüfst du bei einer Statistik vor jeder Deutung?",
+          "concept": "Was gezählt wurde, Zeitraum, Einheit, Achsen und Herkunft der Daten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was gezählt wurde, Zeitraum, Einheit, Achsen und Herkunft der Daten.",
+              "Nur ob die Grafik übersichtlich gestaltet ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PR",
+          "slug": "g11f-bilder-plakate-statistiken-wahlplakat-1953",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bilder-plakate-statistiken",
+          "question": "Was zeigt das CDU-Wahlplakat von 1953, auf dem alle Wege des Marxismus nach Moskau führen?",
+          "concept": "Wie die Union den Antikommunismus nutzte, um die SPD mit der Sowjetunion zu verbinden.",
+          "materiality": "material",
+          "sample_solution": "Das Plakat zeigt Wege zu einem Rotarmisten und belegt nicht die Ziele der SPD, sondern die Wahlkampfstrategie der CDU, die Angst vor der Sowjetunion auf den Gegner zu übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2PS",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2PS",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-karikaturen-deuten",
+      "title": "Karikaturen analysieren und hinterfragen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=karikaturen-deuten",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PN",
+          "type": "soft",
+          "rationale": "Die Karikaturanalyse baut auf dem Beschreiben und Einordnen visueller Quellen auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PT",
+          "slug": "g11f-karikaturen-deuten-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=karikaturen-deuten",
+          "question": "Was ist eine Karikatur?",
+          "concept": "Eine gezeichnete, zugespitzte Meinung zu einem aktuellen Anlass.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine gezeichnete, zugespitzte Meinung zu einem aktuellen Anlass.",
+              "Ein neutrales Abbild eines historischen Ereignisses."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PV",
+          "slug": "g11f-karikaturen-deuten-kernaussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=karikaturen-deuten",
+          "question": "Was formulierst du als Kernaussage einer Karikatur?",
+          "concept": "Die Meinung des Zeichners zum Anlass in einem Satz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Meinung des Zeichners zum Anlass in einem Satz.",
+              "Eine vollständige Liste aller abgebildeten Personen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PW",
+          "slug": "g11f-karikaturen-deuten-kubakrise",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=karikaturen-deuten",
+          "question": "Wie deutest du die Karikatur, in der Kennedy und Chruschtschow auf Atombomben sitzend Armdrücken?",
+          "concept": "Machtprobe, bei der jeder Sieg die gemeinsame Vernichtung bedeuten würde; Gleichsetzung beider Seiten prüfen.",
+          "materiality": "material",
+          "sample_solution": "Das Armdrücken steht für die Machtprobe der Kubakrise 1962, die Bomben für die drohende gegenseitige Vernichtung. Ich prüfe, ob die gleiche Größe beider Figuren der tatsächlichen Überlegenheit der USA gerecht wird."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2PX",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2PX",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-geschichtskarten-lesen",
+      "title": "Geschichtskarten zielgerichtet auswerten",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=geschichtskarten-lesen",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PH",
+          "type": "soft",
+          "rationale": "Die Unterscheidung von Quelle und Darstellung trennt historische Karte und Geschichtskarte."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PY",
+          "slug": "g11f-geschichtskarten-lesen-kartenart",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=geschichtskarten-lesen",
+          "question": "Was unterscheidet eine Geschichtskarte von einer historischen Karte?",
+          "concept": "Die Geschichtskarte ist eine heutige Darstellung, die historische Karte eine Quelle der Zeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Geschichtskarte ist eine heutige Darstellung, die historische Karte eine Quelle der Zeit.",
+              "Die historische Karte ist immer farbig, die Geschichtskarte nie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2PZ",
+          "slug": "g11f-geschichtskarten-lesen-legende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=geschichtskarten-lesen",
+          "question": "Was liest du bei einer Geschichtskarte zuerst?",
+          "concept": "Titel, Zeitraum und Legende.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Titel, Zeitraum und Legende.",
+              "Den Namen der Druckerei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q0",
+          "slug": "g11f-geschichtskarten-lesen-teilung-europa",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=geschichtskarten-lesen",
+          "question": "Welches Problem der deutschen und europäischen Geschichte zeigt eine Bündniskarte von 1955?",
+          "concept": "Die Blockgrenze verlief durch Deutschland; West-Berlin lag als verwundbare Insel im Osten.",
+          "materiality": "material",
+          "sample_solution": "Die Karte zeigt NATO und Warschauer Pakt mit der Grenze mitten durch Deutschland. Die deutsche Teilung war damit die Teilung Europas, und West-Berlin war als Insel in der DDR ein ständiger Krisenherd."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2Q1",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2Q1",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-film-und-tondokumente",
+      "title": "Ton- und Filmdokumente beurteilen",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=film-und-tondokumente",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PN",
+          "type": "soft",
+          "rationale": "Wer Bilder kritisch beschreibt, kann im Film Bild, Ton, Kommentar und Schnitt trennen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q2",
+          "slug": "g11f-film-und-tondokumente-bausteine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=film-und-tondokumente",
+          "question": "Welche Bausteine trennst du bei der Analyse eines Filmdokuments?",
+          "concept": "Bild, Ton, Kommentar und Schnitt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bild, Ton, Kommentar und Schnitt.",
+              "Länge, Farbe und Bildformat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q3",
+          "slug": "g11f-film-und-tondokumente-ausschnitt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=film-und-tondokumente",
+          "question": "Warum brauchst du bei einem Filmausschnitt die vollständige Aufnahme?",
+          "concept": "Schnitt und fehlender Zusammenhang können die Aussage verändern.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schnitt und fehlender Zusammenhang können die Aussage verändern.",
+              "Weil kurze Ausschnitte grundsätzlich gefälscht sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q4",
+          "slug": "g11f-film-und-tondokumente-schabowski",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=film-und-tondokumente",
+          "question": "Was belegt die Aufnahme der Schabowski-Pressekonferenz vom 9. November 1989, und was nicht?",
+          "concept": "Sie belegt die überraschende Ankündigung, nicht die Ursachen des Drucks auf die SED.",
+          "materiality": "material",
+          "sample_solution": "Die Aufnahme zeigt, wie Schabowski die Reiseregelung unsicher verlas und die sofortige Geltung bestätigte. Massenflucht, Demonstrationen und den Druck auf die SED zeigt sie nicht; dafür brauche ich weitere Quellen."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2Q5",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2Q5",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-fachsprache-recherche",
+      "title": "Fachsprache sicher nutzen und gezielt recherchieren",
+      "domain": "geschichte/methoden",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=fachsprache-recherche",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PH",
+          "type": "soft",
+          "rationale": "Die Quellenarbeit zeigt, dass Begriffe aus Quellen Deutungen transportieren."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "methoden",
+          "topic_title": "Methodenkompetenzen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Methodenkompetenzen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q6",
+          "slug": "g11f-fachsprache-recherche-quellensprache",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=fachsprache-recherche",
+          "question": "Wie kennzeichnest du einen Begriff wie „antifaschistischer Schutzwall“?",
+          "concept": "In Anführungszeichen als zitierte Quellensprache.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In Anführungszeichen als zitierte Quellensprache.",
+              "Ohne Kennzeichnung als neutralen Fachbegriff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q7",
+          "slug": "g11f-fachsprache-recherche-wende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=fachsprache-recherche",
+          "question": "Auf wen geht der Begriff „Wende“ für die Ereignisse 1989 zurück?",
+          "concept": "Auf Egon Krenz und die SED-Führung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf Egon Krenz und die SED-Führung.",
+              "Auf die Bürgerbewegung Neues Forum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2Q8",
+          "slug": "g11f-fachsprache-recherche-recherche",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=fachsprache-recherche",
+          "question": "Wie gehst du bei einer historischen Recherche vor?",
+          "concept": "Leitfrage, Suchbegriffe, verlässliche Angebote, Prüfung von Urheber und Belegen, Dokumentation.",
+          "materiality": "material",
+          "sample_solution": "Ich formuliere eine klare Frage, sammle Fachbegriffe und Synonyme, beginne bei verlässlichen Angeboten wie Fachlexikon, LeMO oder bpb, prüfe Urheber, Datum und Belege und notiere jede Fundstelle mit Link und Abrufdatum."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2Q9",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2Q9",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-regionalgeschichte-fragen",
+      "title": "Spuren vor der Haustür befragen",
+      "domain": "geschichte/regionalgeschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=regionalgeschichte-fragen",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2PH",
+          "type": "soft",
+          "rationale": "Regionale Spuren werden mit denselben Fragen nach Entstehung und Kontext zu Quellen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "epoche",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QA",
+          "slug": "g11f-regionalgeschichte-fragen-zeitdifferenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=regionalgeschichte-fragen",
+          "question": "Was heißt es, Zeitdifferenz reflektiert wahrzunehmen?",
+          "concept": "Den Abstand zwischen damals und heute beim Urteilen zu berücksichtigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Abstand zwischen damals und heute beim Urteilen zu berücksichtigen.",
+              "Vergangene Entscheidungen konsequent mit heutigen Werten zu verurteilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QB",
+          "slug": "g11f-regionalgeschichte-fragen-fluechtlingsgemeinden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=regionalgeschichte-fragen",
+          "question": "Worauf entstanden die bayerischen Flüchtlingsgemeinden wie Geretsried oder Waldkraiburg?",
+          "concept": "Auf ehemaligem Wehrmachtsgelände.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf ehemaligem Wehrmachtsgelände.",
+              "Auf ehemaligen Klostergütern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QC",
+          "slug": "g11f-regionalgeschichte-fragen-regionale-frage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=regionalgeschichte-fragen",
+          "question": "Wie leitest du aus einer regionalen Spur eine historische Frage ab?",
+          "concept": "Spur datieren, Epoche zuordnen, nach dem Unterschied zwischen damals und heute fragen, Quelle zur Antwort nennen.",
+          "materiality": "material",
+          "sample_solution": "Ich datiere die Spur, etwa eine Siedlung auf früherem Wehrmachtsgelände nach 1945, frage, warum und wie dort Vertriebene angesiedelt wurden, und nenne Quellen wie Stadtarchiv, Fotos oder Zeitzeugenberichte."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2QD",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2QD",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-epochengrenzen",
+      "title": "Epochen als Ordnung und Konstrukt",
+      "domain": "geschichte/epochen",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=epochengrenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2Q9",
+          "type": "soft",
+          "rationale": "Wer Spuren Epochen zuordnet, kann die Grenzen dieser Epochen hinterfragen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "epoche",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QE",
+          "slug": "g11f-epochengrenzen-konstrukt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=epochengrenzen",
+          "question": "Warum sind Epochengrenzen historische Konstrukte?",
+          "concept": "Sie wurden nachträglich gesetzt und betonen je andere Entwicklungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wurden nachträglich gesetzt und betonen je andere Entwicklungen.",
+              "Die Menschen damals haben ihre Epoche selbst benannt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QF",
+          "slug": "g11f-epochengrenzen-kurzes-20-jh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=epochengrenzen",
+          "question": "Welchen Zeitraum umfasst das „kurze 20. Jahrhundert“?",
+          "concept": "1914 bis 1991.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1914 bis 1991.",
+              "1900 bis 1999."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QG",
+          "slug": "g11f-epochengrenzen-neuzeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=epochengrenzen",
+          "question": "Was betonen 1492 und 1517 als mögliche Grenzen zur Neuzeit?",
+          "concept": "1492 weltweite Verflechtung, 1517 religiösen Umbruch.",
+          "materiality": "material",
+          "sample_solution": "1492 steht für die Ankunft von Kolumbus in Amerika und den Beginn weltweiter Verflechtung, 1517 für Luthers Thesen und die Reformation. Beide Grenzen sind begründbar, betonen aber verschiedene Entwicklungen."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2QH",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2QH",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-neue-epoche",
+      "title": "Stehen wir am Beginn einer neuen Epoche?",
+      "domain": "geschichte/gegenwart",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=neue-epoche",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QD",
+          "type": "soft",
+          "rationale": "Erst wer Epochengrenzen als Konstrukte versteht, kann einen möglichen Epochenwechsel in der Gegenwart beurteilen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "epoche",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Historische und aktuelle Lebenswirklichkeiten: Stehen wir am Beginn einer neuen Epoche?",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QJ",
+          "slug": "g11f-neue-epoche-kriterium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=neue-epoche",
+          "question": "Welches Kriterium spricht am stärksten für einen Epochenwechsel?",
+          "concept": "Mehrere Lebensbereiche verändern sich gleichzeitig und dauerhaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Lebensbereiche verändern sich gleichzeitig und dauerhaft.",
+              "Ein Ereignis wird in den Medien oft wiederholt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QK",
+          "slug": "g11f-neue-epoche-aktuelle-daten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=neue-epoche",
+          "question": "Woher nimmst du aktuelle Zahlen zu Herausforderungen wie dem demografischen Wandel?",
+          "concept": "Von amtlichen Stellen wie dem Statistischen Bundesamt, mit Datum.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von amtlichen Stellen wie dem Statistischen Bundesamt, mit Datum.",
+              "Aus dem Gedächtnis oder einem älteren Schulbuch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QM",
+          "slug": "g11f-neue-epoche-herausforderung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=neue-epoche",
+          "question": "Wie prüfst du, ob eine aktuelle Herausforderung eine neue Epoche einleitet?",
+          "concept": "Breite, Dauer und historische Wurzeln prüfen, mit belegten Daten urteilen.",
+          "materiality": "material",
+          "sample_solution": "Ich prüfe, wie viele Lebensbereiche die Entwicklung verändert, seit wann und wie dauerhaft sie wirkt und welche älteren Wurzeln sie hat. Mit aktuellen amtlichen Daten formuliere ich dann ein vorsichtiges Urteil."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2QN",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2QN",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-leitideen-usa",
+      "title": "Demokratie und freier Markt: Leitideen der USA",
+      "domain": "geschichte/ideologien",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=leitideen-usa",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QD",
+          "type": "soft",
+          "rationale": "Das kurze 20. Jahrhundert als Zeitalter der Ideologien rahmt die Leitideen der USA."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QP",
+          "slug": "g11f-leitideen-usa-vierzehn-punkte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=leitideen-usa",
+          "question": "Wann legte Woodrow Wilson seine 14 Punkte vor?",
+          "concept": "Am 8. Januar 1918.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 8. Januar 1918.",
+              "Am 11. November 1918."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QQ",
+          "slug": "g11f-leitideen-usa-containment",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=leitideen-usa",
+          "question": "Was bezeichnet die Containment-Politik?",
+          "concept": "Die Eindämmung der Ausbreitung des Kommunismus durch die USA.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Eindämmung der Ausbreitung des Kommunismus durch die USA.",
+              "Die Rückkehr der USA in den außenpolitischen Rückzug."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QR",
+          "slug": "g11f-leitideen-usa-leitideen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=leitideen-usa",
+          "question": "Wie prägten Demokratie und Wirtschaftsliberalismus die US-Außenpolitik von 1918 bis 1947?",
+          "concept": "Von Wilsons Programm mit Freihandel und Völkerbund zu Truman-Doktrin und Marshallplan.",
+          "materiality": "material",
+          "sample_solution": "Wilson verband 1918 Selbstbestimmung, offene Diplomatie, Freihandel und einen Völkerbund. Nach dem Rückzug der Zwischenkriegszeit setzten die USA 1947 mit Truman-Doktrin und Marshallplan auf Eindämmung, Wiederaufbau und offene Märkte."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2QS",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2QS",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-marxismus-sowjetsystem",
+      "title": "Marxismus, Leninismus und Sowjetsystem",
+      "domain": "geschichte/ideologien",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marxismus-sowjetsystem",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QD",
+          "type": "soft",
+          "rationale": "Die Oktoberrevolution 1917 ist ein Ausgangspunkt des kurzen 20. Jahrhunderts."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QT",
+          "slug": "g11f-marxismus-sowjetsystem-lenin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marxismus-sowjetsystem",
+          "question": "Was fügte Lenin der Lehre von Marx hinzu?",
+          "concept": "Eine straff geführte Partei als Vorhut der Arbeiterklasse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine straff geführte Partei als Vorhut der Arbeiterklasse.",
+              "Freie Wahlen zwischen mehreren Parteien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QV",
+          "slug": "g11f-marxismus-sowjetsystem-oktoberrevolution",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marxismus-sowjetsystem",
+          "question": "Auf welches Datum fällt die Oktoberrevolution nach heutigem Kalender?",
+          "concept": "Auf den 7. November 1917.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf den 7. November 1917.",
+              "Auf den 25. Oktober 1918."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QW",
+          "slug": "g11f-marxismus-sowjetsystem-anspruch-wirklichkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marxismus-sowjetsystem",
+          "question": "Wie unterschieden sich Anspruch und Wirklichkeit des Sowjetsystems?",
+          "concept": "Versprochen war Herrschaft der Räte ohne Ausbeutung, tatsächlich herrschte die Partei mit Planwirtschaft und Terror.",
+          "materiality": "material",
+          "sample_solution": "Die Ideologie versprach eine Gesellschaft ohne Ausbeutung und die Herrschaft der Räte. Tatsächlich entschied die Parteiführung allein, die Landwirtschaft wurde zwangskollektiviert, und Millionen starben in Hungersnöten, Lagern und im Großen Terror."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2QX",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2QX",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-bipolare-welt",
+      "title": "Vom Bündnis zur bipolaren Welt",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bipolare-welt",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QN",
+          "type": "soft",
+          "rationale": "Die Truman-Doktrin und der Marshallplan sind die westliche Seite der Blockbildung."
+        },
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QS",
+          "type": "soft",
+          "rationale": "Das Sowjetsystem bildet das Ordnungsmodell des östlichen Blocks."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QY",
+          "slug": "g11f-bipolare-welt-bipolar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bipolare-welt",
+          "question": "Was bedeutet „bipolare Welt“ im Kalten Krieg?",
+          "concept": "Die Weltpolitik ordnete sich um die Supermächte USA und UdSSR und ihre Bündnisse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Weltpolitik ordnete sich um die Supermächte USA und UdSSR und ihre Bündnisse.",
+              "Die Welt war in einen Nord- und einen Südteil geteilt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2QZ",
+          "slug": "g11f-bipolare-welt-nato",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bipolare-welt",
+          "question": "Wann wurde die NATO gegründet?",
+          "concept": "Im April 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im April 1949.",
+              "Im Mai 1955."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R0",
+          "slug": "g11f-bipolare-welt-zerfall-koalition",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=bipolare-welt",
+          "question": "Warum zerfiel die Anti-Hitler-Koalition nach 1945?",
+          "concept": "Gegensätzliche Ordnungsvorstellungen: Sowjetisierung Osteuropas und westliche Eindämmung.",
+          "materiality": "material",
+          "sample_solution": "Die Sowjetunion setzte in Osteuropa kommunistische Regierungen durch, die USA antworteten 1947 mit Truman-Doktrin und Marshallplan. Mit der Berlin-Blockade, der NATO 1949 und dem Warschauer Pakt 1955 entstand die bipolare Welt."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2R1",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2R1",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-krisen-kalter-krieg",
+      "title": "Krisen und Kriege im Kalten Krieg",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=krisen-kalter-krieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QX",
+          "type": "soft",
+          "rationale": "Erst die bipolare Ordnung erklärt, warum regionale Konflikte zu Stellvertreterkriegen wurden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R2",
+          "slug": "g11f-krisen-kalter-krieg-stellvertreterkrieg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=krisen-kalter-krieg",
+          "question": "Was ist ein Stellvertreterkrieg?",
+          "concept": "Ein Krieg, in dem Großmächte über Verbündete statt direkt gegeneinander kämpfen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Krieg, in dem Großmächte über Verbündete statt direkt gegeneinander kämpfen.",
+              "Ein Krieg, den die Vereinten Nationen stellvertretend führen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R3",
+          "slug": "g11f-krisen-kalter-krieg-kubakrise",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=krisen-kalter-krieg",
+          "question": "Wann fand die Kubakrise statt?",
+          "concept": "Im Oktober 1962.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Oktober 1962.",
+              "Im August 1961."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R4",
+          "slug": "g11f-krisen-kalter-krieg-kubakrise-loesung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=krisen-kalter-krieg",
+          "question": "Wie wurde die Kubakrise beendet, und was folgte daraus?",
+          "concept": "Abzug der sowjetischen Raketen gegen den Verzicht auf eine Invasion Kubas; danach heißer Draht und Teststoppvertrag 1963.",
+          "materiality": "material",
+          "sample_solution": "Chruschtschow zog die Raketen ab, Kennedy sagte zu, Kuba nicht anzugreifen, und die USA zogen später Raketen aus der Türkei ab. 1963 folgten der heiße Draht und ein Vertrag gegen Atomtests in der Atmosphäre."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2R5",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2R5",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-entspannungspolitik",
+      "title": "Erfolge und Grenzen der Entspannungspolitik",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=entspannungspolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2R1",
+          "type": "soft",
+          "rationale": "Die Kubakrise machte Rüstungskontrolle und Entspannung dringlich."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R6",
+          "slug": "g11f-entspannungspolitik-ksze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=entspannungspolitik",
+          "question": "Wann wurde die KSZE-Schlussakte in Helsinki unterzeichnet?",
+          "concept": "Am 1. August 1975.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 1. August 1975.",
+              "Am 9. November 1989."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R7",
+          "slug": "g11f-entspannungspolitik-rueckschlag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=entspannungspolitik",
+          "question": "Welches Ereignis von 1979 beendete die Phase der Entspannung vorerst?",
+          "concept": "Der sowjetische Einmarsch in Afghanistan.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der sowjetische Einmarsch in Afghanistan.",
+              "Die Gründung der Gewerkschaft Solidarność."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2R8",
+          "slug": "g11f-entspannungspolitik-helsinki-kompromiss",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=entspannungspolitik",
+          "question": "Welchen Kompromiss enthielt die KSZE-Schlussakte, und wie wirkte er langfristig?",
+          "concept": "Anerkennung der Grenzen für den Osten, Menschenrechtszusagen für den Westen; Oppositionelle beriefen sich darauf.",
+          "materiality": "material",
+          "sample_solution": "Der Osten erhielt die Bestätigung der Grenzen von 1945, der Westen die Zusage, Menschenrechte und Grundfreiheiten zu achten. Bürgerrechtsgruppen wie die Charta 77 beriefen sich später darauf."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2R9",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2R9",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-ende-kalter-krieg",
+      "title": "Reformbewegungen und das Ende des Kalten Kriegs",
+      "domain": "geschichte/kalter-krieg",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ende-kalter-krieg",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2R5",
+          "type": "soft",
+          "rationale": "Die Menschenrechtszusagen von Helsinki gaben den Reformbewegungen eine Berufungsgrundlage."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "ideologien",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb3",
+          "topic_title": "Einflüsse auf die Lebenswirklichkeit: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RA",
+          "slug": "g11f-ende-kalter-krieg-glasnost",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ende-kalter-krieg",
+          "question": "Was bedeuten Glasnost und Perestroika?",
+          "concept": "Offenheit sowie Umbau von Staat und Wirtschaft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offenheit sowie Umbau von Staat und Wirtschaft.",
+              "Abschottung sowie Ausbau der Planwirtschaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RB",
+          "slug": "g11f-ende-kalter-krieg-warschauer-pakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ende-kalter-krieg",
+          "question": "Wann wurde der Warschauer Pakt aufgelöst?",
+          "concept": "Am 1. Juli 1991.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 1. Juli 1991.",
+              "Am 3. Oktober 1990."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RC",
+          "slug": "g11f-ende-kalter-krieg-ursachen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ende-kalter-krieg",
+          "question": "Welche Ursachen wirkten beim Ende des Kalten Kriegs zusammen?",
+          "concept": "Wirtschaftskrise, Reformbewegungen wie Solidarność und Gorbatschows Gewaltverzicht.",
+          "materiality": "material",
+          "sample_solution": "Die Wirtschaftskrise des Ostblocks, Reformbewegungen wie Solidarność und Bürgerrechtsgruppen sowie Gorbatschows Reformkurs mit dem Verzicht auf militärisches Eingreifen verstärkten sich gegenseitig bis zum Zerfall 1989 bis 1991."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2RD",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2RD",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-doppelte-staatsgruendung",
+      "title": "Besatzung und doppelte Staatsgründung",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=doppelte-staatsgruendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2QX",
+          "type": "soft",
+          "rationale": "Die doppelte Staatsgründung ist die deutsche Folge der Blockbildung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RE",
+          "slug": "g11f-doppelte-staatsgruendung-grundgesetz",
+          "replaces": [
+            "01K8GDG0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=doppelte-staatsgruendung",
+          "question": "An welchem Tag wurde das Grundgesetz verkündet und damit die Bundesrepublik gegründet?",
+          "concept": "Am 23. Mai 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 23. Mai 1949.",
+              "Am 7. Oktober 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RF",
+          "slug": "g11f-doppelte-staatsgruendung-ddr-gruendung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=doppelte-staatsgruendung",
+          "question": "Wann wurde die DDR gegründet?",
+          "concept": "Am 7. Oktober 1949.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 7. Oktober 1949.",
+              "Am 23. Mai 1949."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RG",
+          "slug": "g11f-doppelte-staatsgruendung-teilung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=doppelte-staatsgruendung",
+          "question": "Welche Schritte führten von vier Besatzungszonen zu zwei deutschen Staaten?",
+          "concept": "Währungsreform 1948, Berlin-Blockade, Grundgesetz am 23. Mai 1949, DDR am 7. Oktober 1949.",
+          "materiality": "material",
+          "sample_solution": "Nach der Kapitulation 1945 teilten die Sieger Deutschland in vier Zonen. Die Währungsreform im Westen 1948 und die Berlin-Blockade vertieften die Spaltung; am 23. Mai 1949 wurde das Grundgesetz verkündet, am 7. Oktober 1949 die DDR gegründet."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2RH",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2RH",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-marktwirtschaft-planwirtschaft",
+      "title": "Soziale Marktwirtschaft und Planwirtschaft",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marktwirtschaft-planwirtschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RD",
+          "type": "soft",
+          "rationale": "Die Währungsreform von 1948 trennte die Wirtschaftsräume, in denen die beiden Ordnungen entstanden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RJ",
+          "slug": "g11f-marktwirtschaft-planwirtschaft-soziale-marktwirtschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Was kennzeichnet die Soziale Marktwirtschaft?",
+          "concept": "Freie Märkte mit staatlich geschütztem Wettbewerb und sozialem Ausgleich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie Märkte mit staatlich geschütztem Wettbewerb und sozialem Ausgleich.",
+              "Eine Plankommission legt Preise und Mengen fest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RK",
+          "slug": "g11f-marktwirtschaft-planwirtschaft-planwirtschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Wer entschied in der Planwirtschaft der DDR, was produziert wurde?",
+          "concept": "Die staatliche Plankommission in Fünfjahrplänen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die staatliche Plankommission in Fünfjahrplänen.",
+              "Die Unternehmen im freien Wettbewerb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RM",
+          "slug": "g11f-marktwirtschaft-planwirtschaft-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=marktwirtschaft-planwirtschaft",
+          "question": "Wie unterschieden sich Soziale Marktwirtschaft und Planwirtschaft im Alltag?",
+          "concept": "Westen: reiches Warenangebot, aber Konjunkturrisiken; Osten: billige Grundversorgung, aber Mangel bei Konsumgütern.",
+          "materiality": "material",
+          "sample_solution": "Im Westen sorgte der Markt für ein reiches Warenangebot, brachte aber Krisen und später Arbeitslosigkeit. Im Osten waren Mieten und Grundnahrungsmittel billig und Arbeit sicher, doch Autos, Wohnungen und viele Konsumgüter blieben knapp."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2RN",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2RN",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-politik-bundesrepublik-ddr",
+      "title": "Westbindung und SED-Herrschaft",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=politik-bundesrepublik-ddr",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RD",
+          "type": "soft",
+          "rationale": "Die politischen Wege beider Staaten beginnen mit ihren Gründungen 1949."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RP",
+          "slug": "g11f-politik-bundesrepublik-ddr-mauerbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=politik-bundesrepublik-ddr",
+          "question": "Wann begann der Bau der Berliner Mauer?",
+          "concept": "Am 13. August 1961.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 13. August 1961.",
+              "Am 17. Juni 1953."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RQ",
+          "slug": "g11f-politik-bundesrepublik-ddr-westbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=politik-bundesrepublik-ddr",
+          "question": "Was verstand man unter Adenauers Westbindung?",
+          "concept": "Die feste Einbindung der Bundesrepublik in westliche Bündnisse und Europa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die feste Einbindung der Bundesrepublik in westliche Bündnisse und Europa.",
+              "Die Neutralität der Bundesrepublik zwischen den Blöcken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RR",
+          "slug": "g11f-politik-bundesrepublik-ddr-volksaufstand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=politik-bundesrepublik-ddr",
+          "question": "Was geschah am 17. Juni 1953 in der DDR?",
+          "concept": "Volksaufstand nach Normerhöhungen, niedergeschlagen von sowjetischen Truppen.",
+          "materiality": "material",
+          "sample_solution": "Nach der Erhöhung der Arbeitsnormen streikten und demonstrierten Menschen in über 700 Orten für bessere Bedingungen und freie Wahlen. Sowjetische Panzer schlugen den Aufstand nieder."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2RS",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2RS",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-alltag-gesellschaft-kultur",
+      "title": "Gesellschaft, Alltag und Kultur in Ost und West",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=alltag-gesellschaft-kultur",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RN",
+          "type": "soft",
+          "rationale": "Die politischen Ordnungen prägten die Spielräume im Alltag beider Staaten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RT",
+          "slug": "g11f-alltag-gesellschaft-kultur-anwerbeabkommen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=alltag-gesellschaft-kultur",
+          "question": "Mit welchem Land schloss die Bundesrepublik 1955 das erste Anwerbeabkommen?",
+          "concept": "Mit Italien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Italien.",
+              "Mit der Türkei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RV",
+          "slug": "g11f-alltag-gesellschaft-kultur-fdj",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=alltag-gesellschaft-kultur",
+          "question": "Was war die Freie Deutsche Jugend?",
+          "concept": "Die staatliche Jugendorganisation der DDR unter Führung der SED.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die staatliche Jugendorganisation der DDR unter Führung der SED.",
+              "Eine unabhängige kirchliche Jugendgruppe in der DDR."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RW",
+          "slug": "g11f-alltag-gesellschaft-kultur-biermann",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=alltag-gesellschaft-kultur",
+          "question": "Was zeigt die Ausbürgerung Wolf Biermanns 1976 über die DDR?",
+          "concept": "Die SED duldete keine offene Kritik; die Proteste danach zeigen den Konflikt mit Künstlern.",
+          "materiality": "material",
+          "sample_solution": "Die DDR verweigerte dem kritischen Liedermacher nach einem Konzert in Köln die Rückkehr. Das zeigt die Grenzen der Meinungsfreiheit; viele Künstlerinnen und Künstler protestierten, und manche verließen danach die DDR."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2RX",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2RX",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-deutsche-frage",
+      "title": "Das deutsch-deutsche Verhältnis und die deutsche Frage",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutsche-frage",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RN",
+          "type": "soft",
+          "rationale": "Westbindung und Mauerbau bilden den Hintergrund für den Wandel der Deutschlandpolitik."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RY",
+          "slug": "g11f-deutsche-frage-hallstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutsche-frage",
+          "question": "Was besagte die Hallstein-Doktrin?",
+          "concept": "Die Bundesrepublik brach Beziehungen zu Staaten ab, die die DDR anerkannten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bundesrepublik brach Beziehungen zu Staaten ab, die die DDR anerkannten.",
+              "Die Bundesrepublik erkannte die DDR als Ausland an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2RZ",
+          "slug": "g11f-deutsche-frage-wandel-annaeherung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutsche-frage",
+          "question": "Welcher Leitgedanke prägte Brandts Neue Ostpolitik?",
+          "concept": "„Wandel durch Annäherung“.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„Wandel durch Annäherung“.",
+              "„Freiheit statt Sozialismus“."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S0",
+          "slug": "g11f-deutsche-frage-grundlagenvertrag",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutsche-frage",
+          "question": "Was regelte der Grundlagenvertrag von 1972, und warum war er umstritten?",
+          "concept": "Gutnachbarliche Beziehungen und Ständige Vertretungen; Kritiker fürchteten die Festschreibung der Teilung.",
+          "materiality": "material",
+          "sample_solution": "Der Vertrag regelte gutnachbarliche Beziehungen und den Austausch Ständiger Vertretungen. Die Union und die Bayerische Staatsregierung, die klagte, fürchteten die Festschreibung der Teilung; das Bundesverfassungsgericht billigte ihn 1973 und hielt am Ziel der Einheit fest."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2S1",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2S1",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-deutungen-west-ost",
+      "title": "Gleiche Ereignisse, gegensätzliche Deutungen",
+      "domain": "geschichte/deutschland-nach-1945",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutungen-west-ost",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RN",
+          "type": "soft",
+          "rationale": "Der 17. Juni 1953 und der Mauerbau sind die Ereignisse, deren Deutungen verglichen werden."
+        },
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2Q5",
+          "type": "soft",
+          "rationale": "Die Unterscheidung von Fachbegriff und Quellensprache macht Deutungen sichtbar."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S2",
+          "slug": "g11f-deutungen-west-ost-juni-sed",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutungen-west-ost",
+          "question": "Wie deutete die SED den 17. Juni 1953?",
+          "concept": "Als vom Westen gesteuerten faschistischen Putschversuch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als vom Westen gesteuerten faschistischen Putschversuch.",
+              "Als Volksaufstand für Freiheit und Einheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S3",
+          "slug": "g11f-deutungen-west-ost-juni-brd",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutungen-west-ost",
+          "question": "Welchen Status hatte der 17. Juni in der Bundesrepublik bis 1990?",
+          "concept": "Er war als Tag der deutschen Einheit gesetzlicher Feiertag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er war als Tag der deutschen Einheit gesetzlicher Feiertag.",
+              "Er war ein Gedenktag nur in West-Berlin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S4",
+          "slug": "g11f-deutungen-west-ost-interessen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutungen-west-ost",
+          "question": "Welche Interessen standen hinter den gegensätzlichen Deutungen des 17. Juni?",
+          "concept": "Die SED musste den Arbeiterprotest leugnen, die Bundesrepublik betonte ihren Anspruch auf Einheit.",
+          "materiality": "material",
+          "sample_solution": "Die SED verstand sich als Staat der Arbeiter und konnte einen Arbeiteraufstand nicht zugeben, deshalb sprach sie von einem Putsch. Die Bundesrepublik stellte das Einheitsziel heraus, das ihrem eigenen Anspruch entsprach."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2S5",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2S5",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-friedliche-revolution-einheit",
+      "title": "Friedliche Revolution und Wiedervereinigung",
+      "domain": "geschichte/deutsche-einheit",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=friedliche-revolution-einheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RX",
+          "type": "soft",
+          "rationale": "Die offene deutsche Frage war die Voraussetzung für die Einheit 1990."
+        },
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2R9",
+          "type": "soft",
+          "rationale": "Gorbatschows Reformkurs entzog der SED die sowjetische Rückendeckung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S6",
+          "slug": "g11f-friedliche-revolution-einheit-beitritt",
+          "replaces": [
+            "01K8GDG0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=friedliche-revolution-einheit",
+          "question": "Auf welcher Grundlage traten die ostdeutschen Länder am 3. Oktober 1990 bei, und welcher Vertrag regelte die äußere Souveränität?",
+          "concept": "Beitritt nach Art. 23 GG (alte Fassung); äußere Aspekte im Zwei-plus-Vier-Vertrag vom 12. September 1990.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beitritt nach Art. 23 GG (alte Fassung); äußere Aspekte im Zwei-plus-Vier-Vertrag vom 12. September 1990.",
+              "Beitritt nach Art. 146 GG; äußere Aspekte im Grundlagenvertrag von 1972."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S7",
+          "slug": "g11f-friedliche-revolution-einheit-leipzig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=friedliche-revolution-einheit",
+          "question": "Warum gilt der 9. Oktober 1989 in Leipzig als Wendepunkt?",
+          "concept": "Zehntausende demonstrierten, und die bewaffneten Kräfte griffen nicht ein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zehntausende demonstrierten, und die bewaffneten Kräfte griffen nicht ein.",
+              "An diesem Tag öffnete die DDR die Berliner Mauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2S8",
+          "slug": "g11f-friedliche-revolution-einheit-weg-zur-einheit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=friedliche-revolution-einheit",
+          "question": "Welche Schritte führten 1990 zur staatlichen Einheit?",
+          "concept": "Freie Volkskammerwahl, Währungsunion, Einigungsvertrag, Zwei-plus-Vier-Vertrag, Beitritt am 3. Oktober.",
+          "materiality": "material",
+          "sample_solution": "Nach der ersten freien Volkskammerwahl am 18. März 1990 kam am 1. Juli die Währungs-, Wirtschafts- und Sozialunion. Der Einigungsvertrag vom 31. August regelte die innere, der Zwei-plus-Vier-Vertrag vom 12. September die äußere Einheit; am 3. Oktober folgte der Beitritt nach Art. 23 GG in seiner damaligen Fassung."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2S9",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2S9",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-deutschland-seit-1990",
+      "title": "Chancen und Herausforderungen seit 1990",
+      "domain": "geschichte/deutsche-einheit",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutschland-seit-1990",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2S5",
+          "type": "soft",
+          "rationale": "Die Verträge von 1990 setzten den Rahmen für den Umbau nach der Einheit."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "deutschland",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb4",
+          "topic_title": "Historische Lebenswirklichkeiten in Deutschland: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SA",
+          "slug": "g11f-deutschland-seit-1990-treuhand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutschland-seit-1990",
+          "question": "Welche Aufgabe hatte die Treuhandanstalt?",
+          "concept": "Volkseigene Betriebe zu privatisieren, zu sanieren oder zu schließen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Volkseigene Betriebe zu privatisieren, zu sanieren oder zu schließen.",
+              "Die ersten freien Wahlen in der DDR zu organisieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SB",
+          "slug": "g11f-deutschland-seit-1990-moedlareuth",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutschland-seit-1990",
+          "question": "Wofür steht das Dorf Mödlareuth an der Grenze zwischen Bayern und Thüringen?",
+          "concept": "Für die Teilung eines Dorfes durch die innerdeutsche Grenze.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für die Teilung eines Dorfes durch die innerdeutsche Grenze.",
+              "Für den Ort der Unterzeichnung des Einigungsvertrags."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SC",
+          "slug": "g11f-deutschland-seit-1990-bilanz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=deutschland-seit-1990",
+          "question": "Welche Chancen und Herausforderungen brachte die Einheit nach 1990?",
+          "concept": "Freiheit und Aufbau, aber Deindustrialisierung, Arbeitslosigkeit, Abwanderung, Enttäuschung und rechtsextreme Gewalt.",
+          "materiality": "material",
+          "sample_solution": "Die Ostdeutschen erhielten Grundrechte, freie Wahlen und Reisefreiheit, Städte und Infrastruktur wurden erneuert. Zugleich führten Betriebsschließungen zu Massenarbeitslosigkeit und Abwanderung, und rechtsextreme Gewalt in Ost und West stellte die Gesellschaft vor neue Aufgaben."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2SD",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2SD",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-ns-aufarbeitung-bundesrepublik",
+      "title": "Phasen der Auseinandersetzung mit dem Nationalsozialismus in der Bundesrepublik",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-aufarbeitung-bundesrepublik",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2RD",
+          "type": "soft",
+          "rationale": "Entnazifizierung und Prozesse gehören in die Besatzungszeit vor der Staatsgründung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SE",
+          "slug": "g11f-ns-aufarbeitung-bundesrepublik-auschwitz-prozess",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wann fand der Frankfurter Auschwitz-Prozess statt?",
+          "concept": "Von 1963 bis 1965.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von 1963 bis 1965.",
+              "Von 1945 bis 1946."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SF",
+          "slug": "g11f-ns-aufarbeitung-bundesrepublik-weizsaecker",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wie nannte Bundespräsident Weizsäcker den 8. Mai 1945 in seiner Rede von 1985?",
+          "concept": "Einen Tag der Befreiung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Tag der Befreiung.",
+              "Einen Tag der Niederlage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SG",
+          "slug": "g11f-ns-aufarbeitung-bundesrepublik-phasen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-aufarbeitung-bundesrepublik",
+          "question": "Wie veränderte sich die Auseinandersetzung mit dem Nationalsozialismus in der Bundesrepublik?",
+          "concept": "Alliierte Prozesse, Schlussstrich-Wunsch der 1950er-Jahre, Aufklärung ab 1958, Generationenkonflikt, Shoa im Zentrum der Erinnerung.",
+          "materiality": "material",
+          "sample_solution": "Nach Nürnberger Prozess und Entnazifizierung wollten viele in den 1950er-Jahren einen Schlussstrich. Ab 1958 führten die Zentrale Stelle und der Auschwitz-Prozess zu Aufklärung; seit den späten 1960er-Jahren und der Serie „Holocaust“ 1979 steht die Shoa im Zentrum."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2SH",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2SH",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-ns-erinnerung-ddr",
+      "title": "Antifaschismus als Staatsdoktrin der DDR",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-erinnerung-ddr",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2SD",
+          "type": "soft",
+          "rationale": "Der Vergleich mit der Bundesrepublik zeigt die Besonderheiten der DDR-Erinnerung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SJ",
+          "slug": "g11f-ns-erinnerung-ddr-fokus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-erinnerung-ddr",
+          "question": "Wen stellte die offizielle Erinnerung der DDR in den Mittelpunkt?",
+          "concept": "Den kommunistischen Widerstand.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den kommunistischen Widerstand.",
+              "Die ermordeten Jüdinnen und Juden Europas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SK",
+          "slug": "g11f-ns-erinnerung-ddr-buchenwald",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-erinnerung-ddr",
+          "question": "Welche Gedenkstätte weihte die DDR 1958 als zentralen Ort ihres Antifaschismus ein?",
+          "concept": "Die Nationale Mahn- und Gedenkstätte Buchenwald.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nationale Mahn- und Gedenkstätte Buchenwald.",
+              "Die KZ-Gedenkstätte Dachau."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SM",
+          "slug": "g11f-ns-erinnerung-ddr-funktion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ns-erinnerung-ddr",
+          "question": "Welche Funktionen erfüllte der Antifaschismus als Staatsdoktrin der DDR?",
+          "concept": "Legitimation der SED, Entlastung der Bevölkerung, Abgrenzung vom Westen; die Shoa blieb am Rand.",
+          "materiality": "material",
+          "sample_solution": "Die SED leitete ihren Führungsanspruch aus dem Widerstand ab, erklärte die Bevölkerung zu Siegern der Geschichte und verlagerte den Faschismus in den Westen. Die Ermordung der Jüdinnen und Juden trat dahinter zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2SN",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2SN",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-erinnerung-gegenwart",
+      "title": "Erinnerung an den Nationalsozialismus heute",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=erinnerung-gegenwart",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2SD",
+          "type": "soft",
+          "rationale": "Die heutige Erinnerungskultur ist das Ergebnis der früheren Phasen der Auseinandersetzung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SP",
+          "slug": "g11f-erinnerung-gegenwart-gedenktag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=erinnerung-gegenwart",
+          "question": "Woran erinnert der Gedenktag am 27. Januar?",
+          "concept": "An die Opfer des Nationalsozialismus, am Tag der Befreiung von Auschwitz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An die Opfer des Nationalsozialismus, am Tag der Befreiung von Auschwitz.",
+              "An den Fall der Berliner Mauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SQ",
+          "slug": "g11f-erinnerung-gegenwart-stolperstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=erinnerung-gegenwart",
+          "question": "Was leistet ein Stolperstein?",
+          "concept": "Er erinnert an einen einzelnen Verfolgten vor seinem früheren Wohnort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er erinnert an einen einzelnen Verfolgten vor seinem früheren Wohnort.",
+              "Er ersetzt den Besuch einer Gedenkstätte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SR",
+          "slug": "g11f-erinnerung-gegenwart-funktionen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=erinnerung-gegenwart",
+          "question": "Welche Funktionen hat Erinnerung an den Nationalsozialismus heute?",
+          "concept": "Opfer würdigen, aufklären und demokratische Werte stärken.",
+          "materiality": "material",
+          "sample_solution": "Erinnerung gibt Opfern Namen und Geschichte zurück, etwa mit Stolpersteinen, klärt über Ursachen auf, etwa im NS-Dokumentationszentrum München, und stärkt Werte wie die Menschenwürde nach Artikel 1 des Grundgesetzes."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2SS",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2SS",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-ddr-aufarbeitung",
+      "title": "Aufarbeitung der DDR: Akten, Gerichte und „Ostalgie“",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ddr-aufarbeitung",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2S5",
+          "type": "soft",
+          "rationale": "Die Aufarbeitung beginnt mit der Besetzung der Stasi-Dienststellen in der Friedlichen Revolution."
+        },
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2SH",
+          "type": "soft",
+          "rationale": "Der Vergleich der beiden Diktaturen gehört zum Kern des Lernbereichs."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2ST",
+          "slug": "g11f-ddr-aufarbeitung-stug",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ddr-aufarbeitung",
+          "question": "Was ermöglichte das Stasi-Unterlagen-Gesetz von 1991 den Betroffenen?",
+          "concept": "Die Einsicht in die eigene Stasi-Akte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Einsicht in die eigene Stasi-Akte.",
+              "Die Vernichtung aller Stasi-Akten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SV",
+          "slug": "g11f-ddr-aufarbeitung-ostalgie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ddr-aufarbeitung",
+          "question": "Was bezeichnet der Begriff „Ostalgie“?",
+          "concept": "Die nostalgische Erinnerung an Alltag und Produkte der DDR.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die nostalgische Erinnerung an Alltag und Produkte der DDR.",
+              "Die strafrechtliche Verfolgung von SED-Unrecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SW",
+          "slug": "g11f-ddr-aufarbeitung-wege",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=ddr-aufarbeitung",
+          "question": "Auf welchen Wegen wurde die SED-Diktatur aufgearbeitet?",
+          "concept": "Akteneinsicht, Strafprozesse, Rehabilitierung, Enquete-Kommissionen, Gedenkstätten und öffentliche Debatten.",
+          "materiality": "material",
+          "sample_solution": "Betroffene sahen ihre Stasi-Akten ein, Gerichte verhandelten über die Schüsse an der Grenze, Opfer wurden rehabilitiert, der Bundestag untersuchte die Diktatur, und Gedenkstätten wie Hohenschönhausen halten die Erfahrungen der Verfolgten wach."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2SX",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2SX",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-revisionismus-pruefen",
+      "title": "Geschichtsrevisionistische Thesen prüfen",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=revisionismus-pruefen",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2SN",
+          "type": "soft",
+          "rationale": "Revisionistische Thesen greifen die Erinnerungskultur der Gegenwart an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SY",
+          "slug": "g11f-revisionismus-pruefen-triftigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=revisionismus-pruefen",
+          "question": "Was prüfst du mit der Frage nach der Triftigkeit einer These?",
+          "concept": "Ob die angeführten Belege die Aussage tatsächlich tragen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob die angeführten Belege die Aussage tatsächlich tragen.",
+              "Ob die These oft geteilt wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2SZ",
+          "slug": "g11f-revisionismus-pruefen-paragraf-130",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=revisionismus-pruefen",
+          "question": "Welche Vorschrift stellt die Leugnung des Holocaust in Deutschland unter Strafe?",
+          "concept": "§ 130 des Strafgesetzbuchs.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 130 des Strafgesetzbuchs.",
+              "Artikel 5 des Grundgesetzes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2T0",
+          "slug": "g11f-revisionismus-pruefen-autobahnthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=revisionismus-pruefen",
+          "question": "Wie entkräftest du die These, Hitler habe mit den Autobahnen die Arbeitslosigkeit beseitigt?",
+          "concept": "Pläne gab es schon vorher; Arbeitslosigkeit sank durch schuldenfinanzierte Aufrüstung und Ausgrenzung; die Politik diente dem Krieg.",
+          "materiality": "material",
+          "sample_solution": "Autobahnpläne gab es bereits in der Weimarer Republik. Die Arbeitslosigkeit sank vor allem durch Aufrüstung mit verdeckten Schulden und den Ausschluss von Frauen und Verfolgten. Die These lässt aus, dass diese Politik dem Krieg diente und mit Entrechtung und Zwangsarbeit verbunden war."
+        }
+      ]
+    },
+    {
+      "id": "01M997Z600TMM697Y1YEFGG2T1",
+      "atom_uri": "urn:zam:atom:01M997Z600TMM697Y1YEFGG2T1",
+      "namespace": "zam-academy-geschichte-fos-11",
+      "slug": "g11f-diskurs-und-demokratie",
+      "title": "Geschichtsdebatten in der freiheitlichen Demokratie",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=diskurs-und-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M997Z600TMM697Y1YEFGG2SX",
+          "type": "soft",
+          "rationale": "Wer Thesen prüft, kann offene Debatten von der Leugnung belegter Verbrechen unterscheiden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-fos-11",
+          "topic_code": "diktaturen",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb5",
+          "topic_title": "Die Auseinandersetzung mit historischen Lebenswirklichkeiten: Der Umgang mit Diktaturen in Deutschland",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2T2",
+          "slug": "g11f-diskurs-und-demokratie-historikerstreit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=diskurs-und-demokratie",
+          "question": "Worum ging es im Historikerstreit 1986?",
+          "concept": "Um die Vergleichbarkeit der NS-Verbrechen und ihre Bedeutung für das Selbstverständnis der Deutschen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um die Vergleichbarkeit der NS-Verbrechen und ihre Bedeutung für das Selbstverständnis der Deutschen.",
+              "Um die Frage, wann das Mittelalter endete."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2T3",
+          "slug": "g11f-diskurs-und-demokratie-wehrmachtsausstellung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=diskurs-und-demokratie",
+          "question": "Was zeigte die Debatte um die Wehrmachtsausstellung?",
+          "concept": "Fehler wurden geprüft und korrigiert, der Kernbefund zu Verbrechen der Wehrmacht blieb bestätigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fehler wurden geprüft und korrigiert, der Kernbefund zu Verbrechen der Wehrmacht blieb bestätigt.",
+              "Die Ausstellung wurde wegen Kritik dauerhaft verboten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M997Z600TMM697Y1YEFGG2T4",
+          "slug": "g11f-diskurs-und-demokratie-diskurs",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-fos-11/#lesson=diskurs-und-demokratie",
+          "question": "Warum stärkt eine diskursive Auseinandersetzung mit Geschichte die Demokratie?",
+          "concept": "Offener Streit mit Belegen verhindert verordnete Deutungen und übt Kritikfähigkeit; Grenze ist die Menschenwürde.",
+          "materiality": "material",
+          "sample_solution": "In der Demokratie streiten Wissenschaft, Medien und Öffentlichkeit offen und mit Belegen über Deutungen, Fehler werden korrigiert statt verschwiegen. Das übt Kritikfähigkeit und verhindert eine verordnete Geschichte; die Leugnung belegter Verbrechen ist dagegen kein Diskursbeitrag."
+        }
+      ]
+    }
+  ]
+}

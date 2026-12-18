@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein FOS-Französisch-Altbestand in zam-os/zam gefunden. Geprüft wurden Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4, der vollständige Repository-Baum und die gebündelten de-by-Zellen. Andere Französisch-Zellen bleiben ihren jeweiligen Schularten und Jahrgangsstufen zugeordnet; daher keine Ersetzungen oder Stilllegungen.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

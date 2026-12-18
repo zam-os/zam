@@ -1,7 +1,7 @@
 {
 	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
 	"tile_id": "zam-academy:hsu-grundschule-4",
-	"version": "2026.11.5",
+	"version": "2026.12.1",
 	"title": "Heimat- und Sachunterricht 4 Grundschule: Lottas Bayern-Forscherbuch",
 	"description": "Zwanzig kindgerechte Entdeckerstationen und einundsechzig Lernkarten zu allen sechs Lernbereichen des bayerischen LehrplanPLUS Heimat- und Sachunterricht 3/4: Demokratie und Gesellschaft, Körper und Gesundheit, Natur und Umwelt, Zeit und Wandel, Raum und Mobilität sowie Technik und Kultur. Jede Station wird im Forscherbuch einmal erkundet und anschließend in ZAM wiederholt. Vorschau; fachliche Freigabe durch eine Grundschullehrkraft und Lehrervideos stehen noch aus.",
 	"publisher": "ZAM Academy",
@@ -2005,23 +2005,23 @@
 					"tier": "tier1_fast",
 					"bloom_level": 1,
 					"question": "Wie läuft das sichere Linksabbiegen mit dem Fahrrad an einer Kreuzung ab?",
-					"concept": "Umschauen, Handzeichen links, einordnen, Vorfahrt achten, umschauen, weiter Bogen, rechts.",
+					"concept": "Beim Linksabbiegen beachtest du die 8 Punkte: 1. Umschauen, 2. Handzeichen links, 3. Einordnen zur Mitte, 4. Vorfahrt und Gegenverkehr beachten, 5. nochmals umschauen, 6. im weiten Bogen abbiegen, 7. rechts fahren, 8. konzentriert weiterfahren.",
 					"source_link": "https://academy.zam-os.org/hsu-grundschule-4/#lesson=fahrrad-und-mobilitaet",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Umschauen, Handzeichen links, einordnen, Vorfahrt achten, umschauen, weiter Bogen, rechts.",
-							"Handzeichen links, umschauen, einordnen, Vorfahrt achten, weiter Bogen, umschauen, rechts."
+							"Beim Linksabbiegen beachtest du die 8 Punkte: 1. Umschauen, 2. Handzeichen links, 3. Einordnen zur Mitte, 4. Vorfahrt und Gegenverkehr beachten, 5. nochmals umschauen, 6. im weiten Bogen abbiegen, 7. rechts fahren, 8. konzentriert weiterfahren.",
+							"Beim Linksabbiegen beachtest du die 8 Punkte: 1. Handzeichen links, 2. Umschauen, 3. Einordnen zur Mitte, 4. Vorfahrt und Gegenverkehr beachten, 5. im weiten Bogen abbiegen, 6. nochmals umschauen, 7. rechts fahren, 8. konzentriert weiterfahren."
 						],
 						"correct_index": 0
 					},
 					"choice_distractors": [
 						{
-							"text": "Zuerst zur Fahrbahnmitte ziehen und erst mitten in der Kurve nach hinten umschauen.",
+							"text": "Zuerst Handzeichen links geben und ohne Schulterblick zur Fahrbahnmitte ziehen, erst mitten in der Kurve nach hinten schauen und die Kurve eng über die Gegenfahrbahn schneiden.",
 							"reason": "Lebensgefährlicher Reihenfolgefehler: Vor jedem Spurwechsel muss zuerst der Schulterblick erfolgen!"
 						},
 						{
-							"text": "Man gibt rechts Handzeichen und schneidet die Kurve eng über die Gegenfahrbahn ab.",
+							"text": "Rechts Handzeichen geben, auf dem Gehweg bleiben, die Kreuzung schräg schneiden und danach links in der neuen Straße weiterfahren, ohne noch einmal umzuschauen.",
 							"reason": "Kurveschneiden führt direkt in den Gegenverkehr; vorgeschrieben ist der weite Bogen."
 						}
 					]

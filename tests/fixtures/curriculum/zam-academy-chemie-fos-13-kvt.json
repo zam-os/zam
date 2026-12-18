@@ -1,0 +1,2779 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:chemie-fos-13",
+  "version": "2026.12.0",
+  "title": "Chemie 13 Fachoberschule (ZAM Academy)",
+  "description": "Chemie 13 an der Fachoberschule in Bayern. Übe Arbeitsweisen der Chemie, Biomoleküle, Polymere und Aromaten. Für ABU kommen Fructose, Tenside, Biokunststoffe und Silikone hinzu.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-16T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/chemie-fos-13/",
+      "checked": "2026-12-16",
+      "label": "ZAM Academy · Chemie 13 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/chemie/t",
+      "checked": "2026-12-16",
+      "label": "LehrplanPLUS · Chemie 13 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/chemie/abu",
+      "checked": "2026-12-16",
+      "label": "LehrplanPLUS · Chemie 13 (ABU)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD70T",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD70T",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-sicherheit",
+      "title": "Gefahren erkennen und Abfälle trennen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sicherheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD70V",
+          "slug": "c13f-sicherheit-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sicherheit",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür steht ein H-Satz auf dem Gefahrstoffetikett?",
+          "concept": "Er beschreibt eine Gefahr.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er beschreibt eine Gefahr.",
+              "Er legt eine konkrete Vorsichtsmaßnahme fest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD70W",
+          "slug": "c13f-sicherheit-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sicherheit",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ändert Verdünnen die Entsorgungsentscheidung für kupferhaltige Nachweisreste nicht automatisch?",
+          "concept": "Die Kupfermenge bleibt erhalten.",
+          "sample_solution": "Die Konzentration sinkt, die Metallionen bleiben. Der schulische Entsorgungsplan entscheidet über den Sammelweg."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD70X",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD70X",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-versuch",
+      "title": "Enzymaktivität fair vergleichen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=versuch",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD70T",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD70Y",
+          "slug": "c13f-versuch-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=versuch",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was muss beim Vergleich zweier Wärmevorbehandlungen gleich sein?",
+          "concept": "Die Temperatur bei der Aktivitätsmessung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Temperatur bei der Aktivitätsmessung.",
+              "Die Temperatur während der Vorbehandlung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD70Z",
+          "slug": "c13f-versuch-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=versuch",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist eine gleichzeitig angesäuerte Wärmeprobe als Vergleich ungeeignet?",
+          "concept": "Der pH ist ein zweiter Einflussfaktor.",
+          "sample_solution": "Auch der pH beeinflusst Ladungen und Enzymaktivität. Bei zwei geänderten Faktoren lässt sich der Wärmeeffekt nicht isolieren."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD710",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD710",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-modell",
+      "title": "Das passende Molekülmodell",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=modell",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD711",
+          "slug": "c13f-modell-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=modell",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verdeutlicht ein Kugel-Stab-Modell besonders gut?",
+          "concept": "Bindungswinkel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bindungswinkel.",
+              "Die tatsächliche Elektronendichte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD712",
+          "slug": "c13f-modell-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=modell",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht eine einzelne Kette als Modell für die Härte eines Duroplasts nicht aus?",
+          "concept": "Die Vernetzung fehlt.",
+          "sample_solution": "Erst kovalente Brücken zwischen vielen Ketten schränken deren Beweglichkeit stark ein."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD713",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD713",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-pfeile",
+      "title": "Elektronenbewegungen lesen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pfeile",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD710",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD714",
+          "slug": "c13f-pfeile-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pfeile",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet ein gebogener Pfeil mit halbem Pfeilkopf im Mechanismus?",
+          "concept": "Ein einzelnes Elektron wird verschoben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein einzelnes Elektron wird verschoben.",
+              "Ein Elektronenpaar wird verschoben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD715",
+          "slug": "c13f-pfeile-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pfeile",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum wandert beim nukleophilen Angriff am Carbonyl-C das π-Paar zum Sauerstoff?",
+          "concept": "Das C behält sein Oktett.",
+          "sample_solution": "Das Nukleophil bildet eine neue Bindung. Gleichzeitig nimmt das O das bisherige π-Paar auf."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD716",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD716",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-bilanz",
+      "title": "Eine Werkstoffwahl begründen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=bilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD70X",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD717",
+          "slug": "c13f-bilanz-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=bilanz",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine faire Bezugsgröße beim Vergleich von Essensverpackungen?",
+          "concept": "Dieselbe Zahl geschützter Mahlzeiten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dieselbe Zahl geschützter Mahlzeiten.",
+              "Dieselbe Masse an Verpackungsmaterial."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD718",
+          "slug": "c13f-bilanz-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=bilanz",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein langer Rückweg den Vorteil von Mehrweg verringern?",
+          "concept": "Der Transport benötigt zusätzliche Energie.",
+          "sample_solution": "Die Herstellung verteilt sich auf mehrere Umläufe, aber jeder Rücktransport erhöht den Aufwand pro Nutzung."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD719",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD719",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-ester",
+      "title": "Fette als Triester",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=ester",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71A",
+          "slug": "c13f-ester-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=ester",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viele Estergruppen besitzt ein Triacylglycerin?",
+          "concept": "Drei.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Drei.",
+              "Eine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71B",
+          "slug": "c13f-ester-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=ester",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist ein Fett trotz seiner Estergruppen kaum wasserlöslich?",
+          "concept": "Lange unpolare Reste überwiegen.",
+          "sample_solution": "Wasser wechselwirkt mit den polaren Gruppen, kann die ausgedehnten Kohlenwasserstoffreste aber nur ungünstig solvatisieren."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71C",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71C",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-fette",
+      "title": "Kettenform und Schmelzbereich",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fette",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD719",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71D",
+          "slug": "c13f-fette-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fette",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie beeinflusst eine cis-Doppelbindung einen Fettsäurerest?",
+          "concept": "Sie erzeugt einen Knick.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erzeugt einen Knick.",
+              "Sie erzwingt eine gestreckte Kette."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71E",
+          "slug": "c13f-fette-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fette",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum schmelzen Fette mit vielen cis-ungesättigten Resten meist leichter als vergleichbare gesättigte Fette?",
+          "concept": "Die Ketten packen weniger dicht.",
+          "sample_solution": "Knicke verkleinern bei gleicher Kettenlänge die Kontaktflächen. Die London-Kräfte zwischen den Resten wirken schwächer."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71F",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71F",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-fischer",
+      "title": "Chiralität in der Fischer-Projektion",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fischer",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD710",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71G",
+          "slug": "c13f-fischer-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fischer",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo steht die Aminogruppe von L-Alanin in der Fischer-Projektion mit der Carboxygruppe oben und der Methylgruppe unten?",
+          "concept": "Links.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Links.",
+              "Rechts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71H",
+          "slug": "c13f-fischer-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fischer",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum gibt es für Glycin keine D- und L-Enantiomere?",
+          "concept": "Das zentrale C trägt zwei gleiche Substituenten.",
+          "sample_solution": "Mit zwei H-Atomen fehlen vier verschiedene Gruppen. Das Spiegelbild ist deckungsgleich."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71J",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71J",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-peptid",
+      "title": "Peptidbindung und Faltung",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=peptid",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71F",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71K",
+          "slug": "c13f-peptid-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=peptid",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Gruppen reagieren bei der Bildung einer Peptidbindung?",
+          "concept": "Carboxygruppe und Aminogruppe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Carboxygruppe und Aminogruppe.",
+              "Zwei Aminogruppen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71M",
+          "slug": "c13f-peptid-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=peptid",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist die Peptidgruppe annähernd planar?",
+          "concept": "Die Bindung zwischen Carbonyl-C und N hat partiellen Doppelbindungscharakter.",
+          "sample_solution": "Das freie Elektronenpaar am Stickstoff ist delokalisiert. Dadurch ist die Drehung um diese Bindung eingeschränkt."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71N",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71N",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-biuret",
+      "title": "Peptidgruppen im Nachweis",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=biuret",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71J",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71P",
+          "slug": "c13f-biuret-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=biuret",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Farbe zeigt eine positive Biuret-Probe?",
+          "concept": "Violett.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Violett.",
+              "Blau wie der Blindwert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71Q",
+          "slug": "c13f-biuret-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=biuret",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum beweist eine violette Biuret-Probe kein bestimmtes Protein?",
+          "concept": "Der Test erfasst Peptidgruppen.",
+          "sample_solution": "Unterschiedliche Polypeptide können mit Kupferionen den farbigen Komplex bilden. Die Sequenz bleibt unbekannt."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71R",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71R",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-enzyme",
+      "title": "Enzymwirkung und Denaturierung",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=enzyme",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71J",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD70X",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71S",
+          "slug": "c13f-enzyme-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=enzyme",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo bindet ein Enzym sein Substrat für die Reaktion?",
+          "concept": "Am aktiven Zentrum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am aktiven Zentrum.",
+              "An jeder beliebigen Stelle der Oberfläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71T",
+          "slug": "c13f-enzyme-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=enzyme",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein erhitztes Enzym nach dem Abkühlen inaktiv bleiben?",
+          "concept": "Seine Faltung kann dauerhaft verändert sein.",
+          "sample_solution": "Durch Denaturierung verliert das aktive Zentrum seine passende räumliche Anordnung, obwohl die Aminosäuresequenz oft erhalten bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71V",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71V",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-glucose",
+      "title": "D-Glucose zwischen Kette und Ring",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=glucose",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71F",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71W",
+          "slug": "c13f-glucose-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=glucose",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches C wird beim Ringschluss der D-Glucose zum anomeren Zentrum?",
+          "concept": "Das erste C.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das erste C.",
+              "Das fünfte C."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71X",
+          "slug": "c13f-glucose-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=glucose",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie können sich die beiden Anomere der D-Glucose in Wasser ineinander umwandeln?",
+          "concept": "Über die offenkettige Form.",
+          "sample_solution": "Das Halbacetal öffnet sich. Beim erneuten Ringschluss kann am früheren Aldehyd-C jede der beiden Konfigurationen entstehen."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD71Y",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD71Y",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-fructose",
+      "title": "D-Fructose und der Ringschluss",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fructose",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD71Z",
+          "slug": "c13f-fructose-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fructose",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt die Ketogruppe der offenen D-Fructose?",
+          "concept": "Am zweiten C.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am zweiten C.",
+              "Am ersten C."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD720",
+          "slug": "c13f-fructose-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fructose",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ergibt der Angriff der Hydroxygruppe an C5 auf C2 der Fructose einen Fünfring?",
+          "concept": "Das Sauerstoffatom ist ein Ringglied.",
+          "sample_solution": "Vier C-Atome vom zweiten bis zum fünften und das angreifende O schließen den Ring."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD721",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD721",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-staerke",
+      "title": "Maltose, Cellobiose und Fasern",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerke",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD722",
+          "slug": "c13f-staerke-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerke",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bindung unterscheidet Cellobiose von Maltose?",
+          "concept": "Eine β-1,4- statt einer α-1,4-Bindung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine β-1,4- statt einer α-1,4-Bindung.",
+              "Eine α-1,6- statt einer α-1,4-Bindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD723",
+          "slug": "c13f-staerke-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerke",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum liefert Cellulose trotz ihrer Glucosebausteine dem Menschen direkt kaum Glucose?",
+          "concept": "Uns fehlt eine eigene Cellulase.",
+          "sample_solution": "Menschliche Amylase spaltet die α-1,4-Bindungen der Stärke. Die anders angeordneten Bindungen der Cellulose passen nicht."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD724",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD724",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-nutzung",
+      "title": "Nahrung oder Rohstoff?",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=nutzung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71C",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71J",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD721",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD725",
+          "slug": "c13f-nutzung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=nutzung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Nährstoffklasse liefert Aminosäuren für körpereigene Enzyme?",
+          "concept": "Proteine.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Proteine.",
+              "Fette."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD726",
+          "slug": "c13f-nutzung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=nutzung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist eine Folie aus einem nachwachsenden Rohstoff nicht automatisch nachhaltig?",
+          "concept": "Auch erneuerbare Rohstoffe beanspruchen Ressourcen.",
+          "sample_solution": "Berücksichtige Anbaufläche, Nutzung als Nahrung und Energie für die Verarbeitung im Vergleich zur Alternative."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD727",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD727",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-seife",
+      "title": "Kernseife und Schmierseife",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=seife",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD719",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD728",
+          "slug": "c13f-seife-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=seife",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Fettsäuresalze sind typisch für Schmierseife?",
+          "concept": "Kaliumsalze.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kaliumsalze.",
+              "Calciumsalze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD729",
+          "slug": "c13f-seife-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=seife",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum liefert ein vollständig verseiftes Fettmolekül drei Seifenanionen?",
+          "concept": "Ein Triester enthält drei Fettsäurereste.",
+          "sample_solution": "Jede Estergruppe wird gespalten. Neben Glycerin entsteht aus jedem Säurerest ein Carboxylat."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72A",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72A",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-spaltung",
+      "title": "Warum die Verseifung abläuft",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=spaltung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD713",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD727",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72B",
+          "slug": "c13f-spaltung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=spaltung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Teilchen greift bei der alkalischen Esterspaltung das Carbonyl-C an?",
+          "concept": "Ein Hydroxidion.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Hydroxidion.",
+              "Ein Oxoniumion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72C",
+          "slug": "c13f-spaltung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=spaltung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist die basische Esterspaltung praktisch irreversibel?",
+          "concept": "Eine Protonenübertragung erzeugt das Carboxylat.",
+          "sample_solution": "Das Alkoholat deprotoniert die Carbonsäure. Das stabilisierte Anion reagiert unter diesen Bedingungen kaum mit dem Alkohol zum Ester zurück."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72D",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72D",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-tenside",
+      "title": "Seifen im Härtetest",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=tenside",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD727",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72E",
+          "slug": "c13f-tenside-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=tenside",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was entsteht aus Seifenanionen und Calciumionen in hartem Wasser?",
+          "concept": "Schwer lösliche Kalkseife.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schwer lösliche Kalkseife.",
+              "Ein gut lösliches Natriumsalz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72F",
+          "slug": "c13f-tenside-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=tenside",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verliert Seife in stark saurer Lösung an Wirkung?",
+          "concept": "Die Kopfgruppe verliert ihre Ladung.",
+          "sample_solution": "Protonierung bildet eine schlecht wasserlösliche Fettsäure. Weniger gelöste Seifenanionen stehen zur Verfügung."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72G",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72G",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-waschmittel",
+      "title": "Waschmittel gezielt auswählen",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=waschmittel",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72D",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71R",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72H",
+          "slug": "c13f-waschmittel-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=waschmittel",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Bestandteil eines Waschmittels spaltet Eiweißflecken?",
+          "concept": "Eine Protease.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Protease.",
+              "Ein optischer Aufheller."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72J",
+          "slug": "c13f-waschmittel-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=waschmittel",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Bleichmittel und optische Aufheller?",
+          "concept": "Sie verändern Farbe auf verschiedenen Wegen.",
+          "sample_solution": "Bleichmittel oxidieren farbgebende Strukturen. Optische Aufheller nehmen UV-Licht auf und geben sichtbares Licht ab."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72K",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72K",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-emulsion",
+      "title": "Emulgatoren an der Grenzfläche",
+      "domain": "chemie/bio",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=emulsion",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72D",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "bio",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Biomoleküle und Tenside",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72M",
+          "slug": "c13f-emulsion-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=emulsion",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wohin zeigen die polaren Köpfe um einen Öltropfen in Wasser?",
+          "concept": "Zum umgebenden Wasser.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum umgebenden Wasser.",
+              "Ins Innere des Öltropfens."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72N",
+          "slug": "c13f-emulsion-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=emulsion",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann ein Emulgator das Zusammenfließen von Tröpfchen bremsen?",
+          "concept": "Er bildet eine stabilisierende Grenzschicht.",
+          "sample_solution": "Seine polaren und unpolaren Teile richten sich an der Phasengrenze aus. Räumliche oder elektrische Abstoßung hält die Tröpfchen auseinander."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72P",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72P",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-netze",
+      "title": "Vernetzung und Wärme",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=netze",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD710",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72Q",
+          "slug": "c13f-netze-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=netze",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Kunststoffklasse ist weitmaschig kovalent vernetzt?",
+          "concept": "Elastomere.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elastomere.",
+              "Thermoplaste."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72R",
+          "slug": "c13f-netze-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=netze",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum lässt sich ein Duroplast nicht erneut aufschmelzen?",
+          "concept": "Ein enges kovalentes Netz blockiert das Fließen.",
+          "sample_solution": "Die Ketten können nicht aneinander vorbeigleiten. Bei starker Erwärmung zersetzt sich das Netz."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72S",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72S",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-radikale",
+      "title": "Radikalische Polymerisation",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=radikale",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD713",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72T",
+          "slug": "c13f-radikale-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=radikale",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bleibt beim Wachstum einer radikalisch gebildeten Kette erhalten?",
+          "concept": "Ein radikalisches Kettenende.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein radikalisches Kettenende.",
+              "Die Doppelbindung jedes eingebauten Monomers."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72V",
+          "slug": "c13f-radikale-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=radikale",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum beendet die Kombination zweier Kettenradikale das Wachstum dieser Enden?",
+          "concept": "Die ungepaarten Elektronen bilden ein Bindungspaar.",
+          "sample_solution": "Die Ketten werden kovalent verbunden. An der Verknüpfungsstelle bleibt kein Radikal für die nächste Addition."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72W",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72W",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-kondensation",
+      "title": "Polyester und Polyamide",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kondensation",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD719",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD71J",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72X",
+          "slug": "c13f-kondensation-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kondensation",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Monomergruppen ergeben mit einer Dicarbonsäure ein Polyamid?",
+          "concept": "Die Aminogruppen eines Diamins.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Aminogruppen eines Diamins.",
+              "Die Hydroxygruppen eines Diols."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD72Y",
+          "slug": "c13f-kondensation-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kondensation",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein Triol zur Verzweigung eines Polyesters führen?",
+          "concept": "Es hat drei reaktive Stellen.",
+          "sample_solution": "Drei Hydroxygruppen können mit Carboxygruppen verschiedener Bausteine reagieren. Dadurch ist ein dritter Kettenarm möglich."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD72Z",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD72Z",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-polyaddition",
+      "title": "Polyaddition zu Polyurethan",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=polyaddition",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72W",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD730",
+          "slug": "c13f-polyaddition-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=polyaddition",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Gruppen bilden eine Urethanbindung?",
+          "concept": "Isocyanatgruppe und Hydroxygruppe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Isocyanatgruppe und Hydroxygruppe.",
+              "Carboxygruppe und Aminogruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD731",
+          "slug": "c13f-polyaddition-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=polyaddition",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum fehlt bei der idealen Polyaddition eines Diols und eines Diisocyanats Wasser in der Produktbilanz?",
+          "concept": "Alle Atome bleiben im Polymer.",
+          "sample_solution": "Das Alkohol-O bindet an das elektrophile C. Ein Proton geht auf den Stickstoff über, ohne dass ein kleines Molekül abgespalten wird."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD732",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD732",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-fasern",
+      "title": "Fasern und Rohstoffquellen",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fasern",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72W",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD721",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD733",
+          "slug": "c13f-fasern-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fasern",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Naturfaser besteht überwiegend aus Cellulose?",
+          "concept": "Baumwolle.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Baumwolle.",
+              "Seide."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD734",
+          "slug": "c13f-fasern-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=fasern",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was haben Seide und Nylon trotz verschiedener Herkunft gemeinsam?",
+          "concept": "Amidbindungen im Rückgrat.",
+          "sample_solution": "In Seide verknüpfen Peptidbindungen Aminosäuren. Auch die synthetischen Nylonketten enthalten wiederkehrende Amidgruppen."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD735",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD735",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-staerkefolie",
+      "title": "Stärkefolie und Celluloseacetat",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerkefolie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD721",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD736",
+          "slug": "c13f-staerkefolie-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerkefolie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeigt die Blaufärbung einer Stärkefolie mit Iod-Kaliumiodid an?",
+          "concept": "Helikale Amylosebereiche.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Helikale Amylosebereiche.",
+              "Freies Glycerin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD737",
+          "slug": "c13f-staerkefolie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=staerkefolie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich die Wirkung von Glycerin in Stärkefolie von der Acetylierung der Cellulose?",
+          "concept": "Weichmachen und Verestern greifen unterschiedlich in die Struktur ein.",
+          "sample_solution": "Glycerin verändert Kontakte zwischen den Ketten. Bei der Acetylierung entstehen kovalent gebundene Estergruppen."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD738",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD738",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-pla",
+      "title": "Polymilchsäure aufbauen",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pla",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72W",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD739",
+          "slug": "c13f-pla-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pla",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bindung entsteht bei direkter Kondensation von Milchsäure?",
+          "concept": "Eine Esterbindung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Esterbindung.",
+              "Eine Peptidbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73A",
+          "slug": "c13f-pla-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=pla",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann Milchsäure ohne zweiten Monomertyp eine Kette aufbauen?",
+          "concept": "Sie trägt zwei zueinander passende funktionelle Gruppen.",
+          "sample_solution": "Die Hydroxygruppe eines Moleküls reagiert mit der Carboxygruppe eines anderen. Beide Kettenenden können weiterreagieren."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73B",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73B",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-kreislauf",
+      "title": "Kunststoff im Kreislauf",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kreislauf",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD716",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72P",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73C",
+          "slug": "c13f-kreislauf-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kreislauf",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Bei welcher Verwertung bleiben Polymerketten weitgehend erhalten?",
+          "concept": "Beim werkstofflichen Recycling.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim werkstofflichen Recycling.",
+              "Bei der energetischen Verwertung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73D",
+          "slug": "c13f-kreislauf-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=kreislauf",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann rohstoffliches Recycling bei schwer trennbaren Kunststoffen interessant sein?",
+          "concept": "Es kann wieder chemische Bausteine liefern.",
+          "sample_solution": "Die Ketten werden gezielt zerlegt. Der Nutzen der gewonnenen Rohstoffe ist gegen Energie- und Trennaufwand abzuwägen."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73E",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73E",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-silikone",
+      "title": "Silikone und ihr Rückgrat",
+      "domain": "chemie/polymere",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=silikone",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72P",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72W",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "polymere",
+          "topic_title": "Polymere"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Polymere",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73F",
+          "slug": "c13f-silikone-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=silikone",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Atome wechseln sich im Rückgrat eines Silikons ab?",
+          "concept": "Silicium und Sauerstoff.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Silicium und Sauerstoff.",
+              "Kohlenstoff und Silicium."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73G",
+          "slug": "c13f-silikone-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=silikone",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann aus Silanolgruppen ein Siloxangerüst entstehen?",
+          "concept": "Durch Kondensation unter Wasserabspaltung.",
+          "sample_solution": "Zwei Silanolgruppen bilden eine Sauerstoffbrücke zwischen Siliciumatomen. Mehrere reaktive Stellen ermöglichen lange Ketten."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73H",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73H",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-benzol",
+      "title": "Benzol im Orbitalmodell",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=benzol",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD710",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73J",
+          "slug": "c13f-benzol-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=benzol",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viele Elektronen enthält das π-System von Benzol?",
+          "concept": "Sechs.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sechs.",
+              "Drei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73K",
+          "slug": "c13f-benzol-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=benzol",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum sind die Bindungen zwischen den Ringatomen des Benzols gleich lang?",
+          "concept": "Die π-Elektronen sind über den ganzen Ring delokalisiert.",
+          "sample_solution": "Sechs parallele p-Orbitale überlappen seitlich. Alle Ringbindungen haben dieselbe mittlere Bindungsordnung."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73M",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73M",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-mesomerie",
+      "title": "Grenzstrukturen richtig deuten",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=mesomerie",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73N",
+          "slug": "c13f-mesomerie-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=mesomerie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet mesomere Grenzformeln voneinander?",
+          "concept": "Die formale Zuordnung der Elektronen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die formale Zuordnung der Elektronen.",
+              "Die Position der Atomkerne."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73P",
+          "slug": "c13f-mesomerie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=mesomerie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist der Mesomeriepfeil kein Gleichgewichtspfeil?",
+          "concept": "Die Grenzformeln beschreiben dasselbe Teilchen.",
+          "sample_solution": "Es liegen keine getrennten, ineinander übergehenden Moleküle vor. Die reale Verteilung wird durch mehrere Zeichnungen angenähert."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73Q",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73Q",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-effekte",
+      "title": "Acidität und Basizität vergleichen",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=effekte",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73M",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73R",
+          "slug": "c13f-effekte-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=effekte",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Verbindung ist in Wasser basischer als Anilin?",
+          "concept": "Ethylamin.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ethylamin.",
+              "Phenol."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73S",
+          "slug": "c13f-effekte-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=effekte",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist Phenol saurer als Ethanol?",
+          "concept": "Die konjugierte Base des Phenols wird durch Mesomerie stabilisiert.",
+          "sample_solution": "Im Phenolat verteilt sich negative Ladung auch auf den Ring. Im Ethanolat fehlt diese Stabilisierung."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73T",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73T",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-halogene",
+      "title": "Drei Wege der Halogenierung",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=halogene",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD713",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73H",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73V",
+          "slug": "c13f-halogene-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=halogene",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie reagiert Ethen mit Brom in einem inerten Lösungsmittel ohne Radikalstarter?",
+          "concept": "Durch elektrophile Addition.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch elektrophile Addition.",
+              "Durch radikalische Substitution."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73W",
+          "slug": "c13f-halogene-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=halogene",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welcher Unterschied im Bindungswechsel trennt die Bromierung von Ethen und Benzol mit Lewis-Säure?",
+          "concept": "Ethen addiert Brom, Benzol ersetzt einen Ringwasserstoff.",
+          "sample_solution": "Beim Alken entstehen zwei neue Bindungen zu Brom. Am Ring wird nach dem Angriff durch Protonenabgabe die Aromatizität wiederhergestellt."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD73X",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD73X",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-sigma",
+      "title": "Vom Angriff zum aromatischen Produkt",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sigma",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73T",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73Y",
+          "slug": "c13f-sigma-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sigma",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt ein Zwischenprodukt im Energieprofil?",
+          "concept": "In einem lokalen Minimum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In einem lokalen Minimum.",
+              "Auf einem Energiemaximum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD73Z",
+          "slug": "c13f-sigma-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=sigma",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum stellt die Deprotonierung des σ-Komplexes die Aromatizität wieder her?",
+          "concept": "Das Bindungspaar der gelösten Bindung zum Wasserstoff ergänzt das π-System.",
+          "sample_solution": "Am angegriffenen Kohlenstoff entsteht wieder ein p-Orbital im durchgehend konjugierten Ring."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616SDRB9QVSNH6PRD740",
+      "atom_uri": "urn:zam:atom:01MA02616SDRB9QVSNH6PRD740",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-lenkung",
+      "title": "Seitenkette oder Ring?",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=lenkung",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73X",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73Q",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD741",
+          "slug": "c13f-lenkung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=lenkung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Positionen bevorzugt ein Methylrest beim elektrophilen Zweitangriff?",
+          "concept": "Ortho und para.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ortho und para.",
+              "Meta."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616SDRB9QVSNH6PRD742",
+          "slug": "c13f-lenkung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=lenkung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum dirigiert die Nitrogruppe überwiegend in die meta-Position?",
+          "concept": "Sie benachteiligt ortho- und para-Angriff besonders stark.",
+          "sample_solution": "Die Nitrogruppe entzieht Elektronendichte. Bei ortho und para trägt in einer Grenzformel das bereits nitrotragende C die positive Ladung."
+        }
+      ]
+    },
+    {
+      "id": "01MA02616TTS3P6VQ51HY6W86Y",
+      "atom_uri": "urn:zam:atom:01MA02616TTS3P6VQ51HY6W86Y",
+      "namespace": "zam-academy-chemie-fos-13",
+      "slug": "c13f-alltag",
+      "title": "Aromaten im Alltag beurteilen",
+      "domain": "chemie/aromaten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=alltag",
+      "prerequisites": [
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD73H",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01MA02616SDRB9QVSNH6PRD72S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-13",
+          "topic_code": "aromaten",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Stoffe mit delokalisierten Elektronensystemen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA02616TTS3P6VQ51HY6W86Z",
+          "slug": "c13f-alltag-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=alltag",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Aromat besitzt eine polymerisierbare Vinylgruppe?",
+          "concept": "Styrol.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Styrol.",
+              "Benzoesäure."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MA02616TTS3P6VQ51HY6W870",
+          "slug": "c13f-alltag-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-fos-13/#lesson=alltag",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum darf man die Gefahren von Benzol nicht pauschal auf alle Aromaten übertragen?",
+          "concept": "Entscheidend sind die gesamte Struktur und die Exposition.",
+          "sample_solution": "Substituenten ändern Stoffeigenschaften. Für die Risikobeurteilung zählen auch Konzentration und Aufnahmeweg."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2796 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-fos-12",
+  "version": "2026.12.0",
+  "title": "Physik 12 Fachoberschule (ZAM Academy)",
+  "description": "Physik der bayerischen Fachoberschule für Technik und ABU. Jede Karte verlinkt auf die passende Lektion.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-12T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-fos-12/",
+      "checked": "2026-12-12",
+      "label": "ZAM Academy · Physik 12 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/physik/t",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS · Physik 12 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/physik/abu",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS · Physik 12 (ABU)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9MDZJ53GJM0JBNC9AGG4PSG",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53GJM0JBNC9AGG4PSG",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-kb-umlauf",
+      "title": "Umlauf, Winkel und Bahn",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-umlauf",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53G9ANCB4SBYPTAFKH",
+          "slug": "phfos12-kb-umlauf-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-umlauf",
+          "question": "Zwei Markierungen sitzen auf derselben starren Scheibe. Welche hat das größere Bahntempo?",
+          "concept": "Die weiter außen liegende Markierung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die weiter außen liegende Markierung.",
+              "Die weiter innen liegende Markierung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53NVYRF2EJH7XP0G1X",
+          "slug": "phfos12-kb-umlauf-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-umlauf",
+          "question": "Wie hängt die Umlaufdauer mit der Frequenz zusammen?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "T=\\frac{1}{f}",
+                  "speech": "T gleich eins durch f"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "T=f",
+                  "speech": "T gleich f"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "T=\\frac{1}{f}",
+              "speech": "T gleich eins durch f"
+            }
+          ]
+        },
+        {
+          "id": "01M9MDZJ536JV6WYZT8A6GNRY5",
+          "slug": "phfos12-kb-umlauf-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-umlauf",
+          "question": "Zwei Punkte rotieren auf einer Scheibe mit f = 3 Hz. B ist doppelt so weit außen wie A. Vergleiche Frequenz, Winkelgeschwindigkeit und Bahntempo.",
+          "concept": "Beide Punkte haben 3 Hz und ω = 6π rad/s. Das Bahntempo von B ist doppelt so groß, weil v = ωr gilt.",
+          "materiality": "material",
+          "sample_solution": "Beide Punkte haben 3 Hz und ω = 6π rad/s. Das Bahntempo von B ist doppelt so groß, weil v = ωr gilt."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ533DM64K4JVJ4SW5MJ",
+      "atom_uri": "urn:zam:atom:01M9MDZJ533DM64K4JVJ4SW5MJ",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-kb-radial",
+      "title": "Radialkraft und Messreihen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-radial",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53GJM0JBNC9AGG4PSG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53H5CBF1JK5J45QWM8",
+          "slug": "phfos12-kb-radial-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-radial",
+          "question": "Wodurch entsteht die Zentripetalkraft?",
+          "concept": "Durch die radiale Resultierende der tatsächlich wirkenden Kräfte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch die radiale Resultierende der tatsächlich wirkenden Kräfte.",
+              "Durch eine zusätzliche Kraft, die nur bei Kreisbewegung entsteht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53JATY5T7M9S3BRGWJ",
+          "slug": "phfos12-kb-radial-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-radial",
+          "question": "Wohin zeigt die Beschleunigung bei gleichförmiger Kreisbewegung?",
+          "concept": "Zum Mittelpunkt der Kreisbahn.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum Mittelpunkt der Kreisbahn.",
+              "Tangential entlang der Kreisbahn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53YBS5BCAK8E8Y4H0D",
+          "slug": "phfos12-kb-radial-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-radial",
+          "question": "Bei festem Radius und gleicher Masse liefert eine Messung 1 N bei 2 rad/s und 4 N bei 4 rad/s. Welche Achsen ergeben eine Ursprungsgerade und was bedeutet ihre Steigung?",
+          "concept": "Trage F gegen ω² auf. Die Steigung 0,25 kg·m ist das Produkt aus Masse und Radius.",
+          "materiality": "material",
+          "sample_solution": "Trage F gegen ω² auf. Die Steigung 0,25 kg·m ist das Produkt aus Masse und Radius."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53KM0ES6TM867YW4XQ",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53KM0ES6TM867YW4XQ",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-kb-kurve",
+      "title": "Kurvenfahrt, Schräglage und Überhöhung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-kurve",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ533DM64K4JVJ4SW5MJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ537Y4N21E4VWC06MXC",
+          "slug": "phfos12-kb-kurve-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-kurve",
+          "question": "Warum hilft eine Überhöhung bei passendem Tempo?",
+          "concept": "Die Normalkraft hat eine Komponente zur Kurvenmitte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Normalkraft hat eine Komponente zur Kurvenmitte.",
+              "Das Gewicht wirkt dann waagerecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ537P5HH3T234Y3PKV2",
+          "slug": "phfos12-kb-kurve-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-kurve",
+          "question": "Welche Kraft liefert auf ebener Fahrbahn die Seitenkraft?",
+          "concept": "Die seitlich gerichtete Haftreibung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die seitlich gerichtete Haftreibung.",
+              "Die vertikale Normalkraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ5319PBNNXXVYZBG7WV",
+          "slug": "phfos12-kb-kurve-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-kurve",
+          "question": "Ein Auto verdoppelt in einer ebenen Kurve sein Tempo, während die Fahrbahn nass wird. Begründe, warum die bisherige Geschwindigkeitsgrenze im Modell keine unveränderte Reserve bietet.",
+          "concept": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve.",
+          "materiality": "material",
+          "sample_solution": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53589E7GHHJ8XRCDZC",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53589E7GHHJ8XRCDZC",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-kb-orbit",
+      "title": "Gravitation und Satellitenbahnen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-orbit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ533DM64K4JVJ4SW5MJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53AZVPV71NSZSX40NR",
+          "slug": "phfos12-kb-orbit-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-orbit",
+          "question": "Welche Bedingung gehört zu einer geostationären Bahn?",
+          "concept": "Kreisbahn über dem Äquator in Erdrotationsrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kreisbahn über dem Äquator in Erdrotationsrichtung.",
+              "Kreisbahn über den Polen mit gleicher Umlaufdauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53KRTVPHAQ2KEZAQT2",
+          "slug": "phfos12-kb-orbit-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-orbit",
+          "question": "Welcher Abstand steht im Gravitationsgesetz für eine Kreisbahn?",
+          "concept": "Der Abstand der beiden Schwerpunkte, bei der Erde ab ihrem Mittelpunkt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Abstand der beiden Schwerpunkte, bei der Erde ab ihrem Mittelpunkt.",
+              "Die Höhe über der Erdoberfläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ536S506KTFMJA11YNS",
+          "slug": "phfos12-kb-orbit-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=kb-orbit",
+          "question": "Für eine Veranstaltung soll eine fest ausgerichtete Antenne dauerhaft Daten empfangen. Begründe die geeignete Bahn und nenne einen Nachteil gegenüber einer tiefen Bahn.",
+          "concept": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen.",
+          "materiality": "material",
+          "sample_solution": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ5399C78WAZJAJBS9NA",
+      "atom_uri": "urn:zam:atom:01M9MDZJ5399C78WAZJAJBS9NA",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-messen",
+      "title": "Schwingungen messen",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-messen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53BCXG5571H0XVNR7M",
+          "slug": "phfos12-sw-messen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-messen",
+          "question": "Wann kannst du eine volle Periode im Diagramm ablesen?",
+          "concept": "Zwischen aufeinanderfolgenden Maxima.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwischen aufeinanderfolgenden Maxima.",
+              "Zwischen einem Maximum und dem nächsten Minimum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53MY8BQCMCVS01XESX",
+          "slug": "phfos12-sw-messen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-messen",
+          "question": "Was ist Elongation?",
+          "concept": "Der momentane vorzeichenbehaftete Abstand von der Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der momentane vorzeichenbehaftete Abstand von der Ruhelage.",
+              "Der Abstand der beiden Umkehrpunkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53QMRTJJGJKDGGHSZD",
+          "slug": "phfos12-sw-messen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-messen",
+          "question": "Zwei Maxima liegen bei 0,20 s und 0,80 s. Skizziere, wie du T mit dem Video genauer bestimmst.",
+          "concept": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate.",
+          "materiality": "material",
+          "sample_solution": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53MG1CTJTRJNC3R1C7",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53MG1CTJTRJNC3R1C7",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-phase",
+      "title": "Harmonische Schwingung und Zeiger",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-phase",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ5399C78WAZJAJBS9NA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53FXF45AVJX4M8H561",
+          "slug": "phfos12-sw-phase-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-phase",
+          "question": "Wo ist der Betrag der Geschwindigkeit maximal?",
+          "concept": "Beim Durchgang durch die Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Durchgang durch die Ruhelage.",
+              "An beiden Umkehrpunkten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53M7G832DGX0F3B1W2",
+          "slug": "phfos12-sw-phase-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-phase",
+          "question": "Wie hängen a und y bei harmonischer Schwingung zusammen?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "a=-\\omega^2 y",
+                  "speech": "a gleich minus Omega zum Quadrat mal y"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "a=\\omega^2 y",
+                  "speech": "a gleich Omega zum Quadrat mal y"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "a=-\\omega^2 y",
+              "speech": "a gleich minus Omega zum Quadrat mal y"
+            }
+          ]
+        },
+        {
+          "id": "01M9MDZJ53DJ7C29MZJJAVXSKB",
+          "slug": "phfos12-sw-phase-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-phase",
+          "question": "Bei t = 0 durchläuft der Körper die Ruhelage in positiver Richtung. Gib die Kosinusphase und das Vorzeichen von v direkt nach dem Start an.",
+          "concept": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv.",
+          "materiality": "material",
+          "sample_solution": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53TW2504GYAHMDBPV5",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53TW2504GYAHMDBPV5",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-pendel",
+      "title": "Rückstellkraft und Periodendauer",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-pendel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53MG1CTJTRJNC3R1C7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53JYT31ZF5HCZV941E",
+          "slug": "phfos12-sw-pendel-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-pendel",
+          "question": "Wie ändert sich T₀ eines idealen Federpendels bei vierfacher Masse?",
+          "concept": "Es verdoppelt sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es verdoppelt sich.",
+              "Es vervierfacht sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53T3S95151T74A070A",
+          "slug": "phfos12-sw-pendel-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-pendel",
+          "question": "Woran erkennst du ein lineares Rückstellgesetz?",
+          "concept": "Die Kraft ist proportional zur Auslenkung und zeigt zur Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kraft ist proportional zur Auslenkung und zeigt zur Ruhelage.",
+              "Die Kraft bleibt bei jeder Auslenkung gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53X5PPH66VJDDSQQRC",
+          "slug": "phfos12-sw-pendel-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-pendel",
+          "question": "Eine Messreihe am Federpendel liefert 1 s bei 0,2 kg und 2 s bei 0,8 kg. Begründe geeignete Achsen und ermittle D.",
+          "concept": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m.",
+          "materiality": "material",
+          "sample_solution": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53EPFF5YQBGTC1S4C9",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53EPFF5YQBGTC1S4C9",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-energie",
+      "title": "Schwingungsenergie und Dämpfung",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53TW2504GYAHMDBPV5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53BX69CE4JHEP7WSM8",
+          "slug": "phfos12-sw-energie-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-energie",
+          "question": "Was geschieht mit der Schwingungsenergie eines gedämpften Pendels?",
+          "concept": "Ein Teil geht als andere Energieform an die Umgebung über.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Teil geht als andere Energieform an die Umgebung über.",
+              "Sie wächst bei jedem Durchgang durch die Ruhelage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53HVTPYMRZN1XHJS5Y",
+          "slug": "phfos12-sw-energie-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-energie",
+          "question": "Wie verhält sich die Schwingungsenergie bei doppelter Amplitude und gleichem D?",
+          "concept": "Sie vervierfacht sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie vervierfacht sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53DV7MP0YYTPY6F191",
+          "slug": "phfos12-sw-energie-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-energie",
+          "question": "Ein Stoßdämpfer senkt die Amplitude einer Feder von 6 cm auf 3 cm. Vergleiche die mechanischen Energien an den Umkehrpunkten.",
+          "concept": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie.",
+          "materiality": "material",
+          "sample_solution": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53R148WQFQY42QNZH1",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53R148WQFQY42QNZH1",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-welle",
+      "title": "Längswellen und Querwellen",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-welle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53MG1CTJTRJNC3R1C7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53038KXBYG1HCHB4VK",
+          "slug": "phfos12-sw-welle-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-welle",
+          "question": "Was liest du aus dem Abstand zweier benachbarter Maxima eines Momentanbilds ab?",
+          "concept": "Die Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Wellenlänge.",
+              "Die Periodendauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ531AG6A19AAZKPB0K4",
+          "slug": "phfos12-sw-welle-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-welle",
+          "question": "In welche Richtung schwingen Teilchen in einer longitudinalen Welle?",
+          "concept": "Parallel zur Ausbreitungsrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Parallel zur Ausbreitungsrichtung.",
+              "Senkrecht zur Ausbreitungsrichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53AD5710MTCMHPS3XX",
+          "slug": "phfos12-sw-welle-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-welle",
+          "question": "Ein Wellenberg erreicht zwei 1,5 m voneinander entfernte Sensoren im Abstand von 0,30 s. Bestimme c und bei f = 4 Hz die Wellenlänge.",
+          "concept": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m.",
+          "materiality": "material",
+          "sample_solution": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53NAD1YK6CPQT1P6D9",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53NAD1YK6CPQT1P6D9",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-beugung",
+      "title": "Beugung am Einfachspalt",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-beugung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53R148WQFQY42QNZH1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ538EMMN66PP310CGE8",
+          "slug": "phfos12-sw-beugung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-beugung",
+          "question": "Wann dringt die Welle im Vergleich am stärksten seitlich in den geometrischen Schatten?",
+          "concept": "Wenn der Spalt im Verhältnis zur Wellenlänge eng ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Spalt im Verhältnis zur Wellenlänge eng ist.",
+              "Wenn der Spalt viele Wellenlängen breit ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53ZS3XVN84EP3ATYAZ",
+          "slug": "phfos12-sw-beugung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-beugung",
+          "question": "Was besagt das Huygenssche Prinzip?",
+          "concept": "Jeder Punkt einer Wellenfront kann als Ausgangspunkt einer Elementarwelle betrachtet werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Punkt einer Wellenfront kann als Ausgangspunkt einer Elementarwelle betrachtet werden.",
+              "Nur die Endpunkte einer Wellenfront senden Wellen aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ533HFA7508PNT8HWK0",
+          "slug": "phfos12-sw-beugung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-beugung",
+          "question": "Du verbreiterst einen Spalt und erhöhst zugleich bei gleicher Ausbreitungsgeschwindigkeit die Frequenz. Sage den qualitativen Effekt auf die Beugung voraus.",
+          "concept": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab.",
+          "materiality": "material",
+          "sample_solution": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53JJSBAKVS19NR44Z0",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53JJSBAKVS19NR44Z0",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-interferenz",
+      "title": "Interferenz mit zwei Erregern",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-interferenz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53R148WQFQY42QNZH1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53PE2EX98B4106V792",
+          "slug": "phfos12-sw-interferenz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-interferenz",
+          "question": "Was bedeuten entgegengesetzte gleich lange Zeiger am Messort?",
+          "concept": "Vollständige Auslöschung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vollständige Auslöschung.",
+              "Maximale Verstärkung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53B7QYMXXXJQZG4R1T",
+          "slug": "phfos12-sw-interferenz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-interferenz",
+          "question": "Welche Bedingung erfüllt ein Maximum bei gleichphasigen Erregern?",
+          "concept": "Der Gangunterschied ist ein ganzzahliges Vielfaches der Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Gangunterschied ist ein ganzzahliges Vielfaches der Wellenlänge.",
+              "Der Gangunterschied ist ein halbzahliges Vielfaches der Wellenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ535539X1P02GBV27K0",
+          "slug": "phfos12-sw-interferenz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-interferenz",
+          "question": "Bei einem Doppelspalt treffen gleich starke Wellen mit 0,9 m und 1,5 m Weglänge ein. λ = 0,4 m. Bestimme den Interferenzfall und erkläre die Zeigerlage.",
+          "concept": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null.",
+          "materiality": "material",
+          "sample_solution": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ5317VD5QYD0NARMGX2",
+      "atom_uri": "urn:zam:atom:01M9MDZJ5317VD5QYD0NARMGX2",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-sw-resonator",
+      "title": "Stehende Wellen, Reflexion und Resonanz",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-resonator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53R148WQFQY42QNZH1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53D3BP5CMVFKVWGQT4",
+          "slug": "phfos12-sw-resonator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-resonator",
+          "question": "Was entsteht am festen Ende eines schwingenden Seils?",
+          "concept": "Ein Auslenkungsknoten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Auslenkungsknoten.",
+              "Ein Auslenkungsbauch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53ZNFGBGQM5DY2PBJ3",
+          "slug": "phfos12-sw-resonator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-resonator",
+          "question": "Welcher Abstand liegt zwischen zwei benachbarten Knoten?",
+          "concept": "Eine halbe Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine halbe Wellenlänge.",
+              "Eine ganze Wellenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ535W8P8PZAVASCNGHY",
+          "slug": "phfos12-sw-resonator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=sw-resonator",
+          "question": "Zwei gleich lange Orgelpfeifen sind beidseitig offen beziehungsweise einseitig geschlossen. Vergleiche ihre tiefsten möglichen Töne.",
+          "concept": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch.",
+          "materiality": "material",
+          "sample_solution": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53F0DQQ0MTJ9S8AY6F",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53F0DQQ0MTJ9S8AY6F",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-feldlinien",
+      "title": "Feldlinien lesen und zeichnen",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-feldlinien",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53WNW0R52F3X3YT1GZ",
+          "slug": "phfos12-fe-feldlinien-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-feldlinien",
+          "question": "Warum schneiden sich Feldlinien an regulären Punkten nicht?",
+          "concept": "Die Feldrichtung ist dort eindeutig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Feldrichtung ist dort eindeutig.",
+              "Die Linien stoßen einander ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53K62GT1FR9FQD1WA7",
+          "slug": "phfos12-fe-feldlinien-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-feldlinien",
+          "question": "Wie überlagerst du zwei elektrische Felder?",
+          "concept": "Du addierst ihre Vektoren am selben Ort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du addierst ihre Vektoren am selben Ort.",
+              "Du addierst nur ihre Beträge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ538C0H0HWY9K49YSWV",
+          "slug": "phfos12-fe-feldlinien-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-feldlinien",
+          "question": "Zwei gleich große positive Ladungen liegen symmetrisch. Begründe die Feldstärke in der Mitte und skizziere die Symmetrie des Bildes.",
+          "concept": "Die beiden Felder sind gleich groß und entgegengesetzt, also ist E = 0. Die Anordnung besitzt Spiegelung an der Mittelsenkrechten und der Verbindungsgeraden.",
+          "materiality": "material",
+          "sample_solution": "Die beiden Felder sind gleich groß und entgegengesetzt, also ist E = 0. Die Anordnung besitzt Spiegelung an der Mittelsenkrechten und der Verbindungsgeraden."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ538TN7BKPPW77KGA8R",
+      "atom_uri": "urn:zam:atom:01M9MDZJ538TN7BKPPW77KGA8R",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-coulomb",
+      "title": "Coulombkraft und elektrische Feldstärke",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-coulomb",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53F0DQQ0MTJ9S8AY6F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53DZTTEQ2TVZ5KE488",
+          "slug": "phfos12-fe-coulomb-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-coulomb",
+          "question": "Was ändert sich bei doppeltem Abstand zu einer isolierten Punktladung?",
+          "concept": "Der Feldstärkebetrag sinkt auf ein Viertel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Feldstärkebetrag sinkt auf ein Viertel.",
+              "Er sinkt auf die Hälfte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ5353QTRJ7V9N996T0P",
+          "slug": "phfos12-fe-coulomb-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-coulomb",
+          "question": "Wie ist die Einheit N/C gleichwertig darstellbar?",
+          "concept": "Als Volt pro Meter.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Volt pro Meter.",
+              "Als Volt mal Meter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ530K96JTHVXKZ1PJZ5",
+          "slug": "phfos12-fe-coulomb-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-coulomb",
+          "question": "Eine Probeladung von −2 µC befindet sich in einem waagerecht nach rechts gerichteten Feld von 500 N/C. Gib Betrag und Richtung der Kraft an.",
+          "concept": "Der Betrag ist 1 mN. Die Kraft zeigt nach links, denn bei negativem q zeigt qE entgegen E.",
+          "materiality": "material",
+          "sample_solution": "Der Betrag ist 1 mN. Die Kraft zeigt nach links, denn bei negativem q zeigt qE entgegen E."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ538RPK39DCZFYKRD1H",
+      "atom_uri": "urn:zam:atom:01M9MDZJ538RPK39DCZFYKRD1H",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-potenzial",
+      "title": "Homogenes Feld, Arbeit und Potenzial",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-potenzial",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ538TN7BKPPW77KGA8R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53RSSQGXM1WKK9V5WY",
+          "slug": "phfos12-fe-potenzial-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-potenzial",
+          "question": "Auf welchem Weg verrichtet das homogene Feld keine Arbeit?",
+          "concept": "Bei einer Verschiebung senkrecht zur Feldrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei einer Verschiebung senkrecht zur Feldrichtung.",
+              "Bei einer Verschiebung entlang der Feldrichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53FX5212JJY0N8S031",
+          "slug": "phfos12-fe-potenzial-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-potenzial",
+          "question": "Was ist elektrisches Potenzial?",
+          "concept": "Elektrische potenzielle Energie pro Ladung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektrische potenzielle Energie pro Ladung.",
+              "Elektrische Kraft pro Ladung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ532DZ7DFPDHKJCH6MH",
+          "slug": "phfos12-fe-potenzial-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-potenzial",
+          "question": "Im homogenen Feld von 200 V/m bewegt sich eine positive Ladung um 3 cm in Feldrichtung und danach um 4 cm senkrecht dazu. Wie ändert sich φ?",
+          "concept": "φ sinkt um 6 V. Nur die 0,03 m entlang des Feldes tragen zur Differenz bei.",
+          "materiality": "material",
+          "sample_solution": "φ sinkt um 6 V. Nur die 0,03 m entlang des Feldes tragen zur Differenz bei."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ534VJ8SDVREVVCDGXX",
+      "atom_uri": "urn:zam:atom:01M9MDZJ534VJ8SDVREVVCDGXX",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-magnet",
+      "title": "Magnetfeld und Kraft auf einen Leiter",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-magnet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53F0DQQ0MTJ9S8AY6F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53TC5WKQET6ACQYW1Z",
+          "slug": "phfos12-fe-magnet-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-magnet",
+          "question": "Wann verschwindet die Kraft auf den Leiter trotz Strom und Magnetfeld?",
+          "concept": "Wenn der Leiter parallel zum Feld steht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Leiter parallel zum Feld steht.",
+              "Wenn Leiter und Feld senkrecht stehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53Q2KYDZHNKX59GBBB",
+          "slug": "phfos12-fe-magnet-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-magnet",
+          "question": "Wie lautet die SI-Einheit der magnetischen Flussdichte?",
+          "concept": "Tesla.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tesla.",
+              "Weber."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53EXMA521VTTAPJP4M",
+          "slug": "phfos12-fe-magnet-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-magnet",
+          "question": "Ein Leiter führt Strom nach rechts, B zeigt nach oben. Bestimme die Kraftrichtung aus Sicht der Zeichnung und sage voraus, was beim Umpolen des Stroms passiert.",
+          "concept": "Die Kraft zeigt aus der Zeichenebene heraus. Kehrt nur die Stromrichtung um, zeigt die Kraft in die Ebene hinein.",
+          "materiality": "material",
+          "sample_solution": "Die Kraft zeigt aus der Zeichenebene heraus. Kehrt nur die Stromrichtung um, zeigt die Kraft in die Ebene hinein."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53RNKP3TCSKFYMZBT6",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53RNKP3TCSKFYMZBT6",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-bewegung",
+      "title": "Geladene Körper im Querfeld",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-bewegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ538RPK39DCZFYKRD1H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ5352SAG8PDE47TVTEK",
+          "slug": "phfos12-fe-bewegung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-bewegung",
+          "question": "Was geschieht mit der Geschwindigkeitskomponente quer zum Feld ohne weitere Kraft?",
+          "concept": "Sie bleibt konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bleibt konstant.",
+              "Sie wächst linear."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53XMGHFES2HSS6XAP5",
+          "slug": "phfos12-fe-bewegung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-bewegung",
+          "question": "Welche Kraft muss im freien Fall zusätzlich zur Feldkraft in die Bilanz?",
+          "concept": "Die Gewichtskraft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gewichtskraft.",
+              "Eine Zentripetalkraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53NHQGMX8JC3S4VWHA",
+          "slug": "phfos12-fe-bewegung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-bewegung",
+          "question": "Eine Probe fliegt bei gleichem E und gleicher Ladung doppelt so schnell durch denselben Querfeldabschnitt. Wie verändert sich der seitliche Ausschlag?",
+          "concept": "Die Zeit im Feld halbiert sich. Bei gleicher Querbeschleunigung sinkt der Ausschlag auf ein Viertel, da y proportional zu t² ist.",
+          "materiality": "material",
+          "sample_solution": "Die Zeit im Feld halbiert sich. Bei gleicher Querbeschleunigung sinkt der Ausschlag auf ein Viertel, da y proportional zu t² ist."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53JDV48QM65N85T8B4",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53JDV48QM65N85T8B4",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-kondensator",
+      "title": "Kondensatoren, Dielektrikum und Energie",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-kondensator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ538RPK39DCZFYKRD1H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ531VEBHYC2TVS04MZ2",
+          "slug": "phfos12-fe-kondensator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-kondensator",
+          "question": "Was geschieht bei festgehaltener Spannung, wenn ein Dielektrikum die Kapazität erhöht?",
+          "concept": "Ladungsbetrag und Feldenergie steigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ladungsbetrag und Feldenergie steigen.",
+              "Ladungsbetrag und Feldenergie sinken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53Z8CWNCQ4G1RKDVN0",
+          "slug": "phfos12-fe-kondensator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-kondensator",
+          "question": "Wie hängt die gespeicherte Energie bei konstanter Kapazität von der Spannung ab?",
+          "concept": "Sie wächst proportional zum Quadrat der Spannung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wächst proportional zum Quadrat der Spannung.",
+              "Sie wächst proportional zur Spannung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ5315G3GM6ZY4B9W4V1",
+          "slug": "phfos12-fe-kondensator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-kondensator",
+          "question": "Wähle für eine verstellbare Abstimmung mit kleiner Kapazität und für einen gepolten Ladungspuffer je eine Bauform. Nenne beim Puffer eine Grenze.",
+          "concept": "Ein Drehkondensator eignet sich zur Abstimmung. Ein Elektrolytkondensator eignet sich als kompakter Puffer. Polarität und zulässige Spannung müssen passen.",
+          "materiality": "material",
+          "sample_solution": "Ein Drehkondensator eignet sich zur Abstimmung. Ein Elektrolytkondensator eignet sich als kompakter Puffer. Polarität und zulässige Spannung müssen passen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53Z8SZKH1BZ8196MTP",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53Z8SZKH1BZ8196MTP",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fe-entladung",
+      "title": "Entladekurve messen und auswerten",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-entladung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53JDV48QM65N85T8B4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Klassische Felder"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53VJTA7F501K75AZ81",
+          "slug": "phfos12-fe-entladung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-entladung",
+          "question": "Welche Spannung erwartest du nach einer Zeitkonstante?",
+          "concept": "Etwa 37 % von U₀.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa 37 % von U₀.",
+              "Genau 50 % von U₀."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53CX1QZH08ZD6RH0C2",
+          "slug": "phfos12-fe-entladung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-entladung",
+          "question": "Wovon hängt die Zeitkonstante bei der Entladung eines idealen RC-Kreises ab?",
+          "concept": "Vom Produkt aus Widerstand und Kapazität.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Produkt aus Widerstand und Kapazität.",
+              "Vom Quotienten aus Widerstand und Kapazität."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53MECYX3PV6K6HXKHN",
+          "slug": "phfos12-fe-entladung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fe-entladung",
+          "question": "Das Spannungsmessgerät hat einen endlichen Innenwiderstand. Begründe den Fehler beim aus der Entladung berechneten C, falls du nur den vorgesehenen Widerstand R einsetzt.",
+          "concept": "Der Eingangswiderstand liegt parallel, der effektive Entladewiderstand ist kleiner als R. Die gemessene Zeitkonstante fällt kleiner aus und τ/R unterschätzt C.",
+          "materiality": "material",
+          "sample_solution": "Der Eingangswiderstand liegt parallel, der effektive Entladewiderstand ist kleiner als R. Die gemessene Zeitkonstante fällt kleiner aus und τ/R unterschätzt C."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53WJ8H025TR6VWEKAS",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53WJ8H025TR6VWEKAS",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-in-fluss",
+      "title": "Magnetischer Fluss, Steigung und Lenz",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-fluss",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ534VJ8SDVREVVCDGXX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Elektromagnetische Induktion"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ532160Y7HZPC2HRTE3",
+          "slug": "phfos12-in-fluss-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-fluss",
+          "question": "Was zeigt ein konstantes, von null verschiedenes Φ an?",
+          "concept": "Keine Induktionsspannung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine Induktionsspannung.",
+              "Eine konstante Induktionsspannung ungleich null."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53HYKMDJKD43NN6F7Y",
+          "slug": "phfos12-in-fluss-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-fluss",
+          "question": "Wogegen richtet sich das Feld des Induktionsstroms nach Lenz?",
+          "concept": "Gegen die Änderung des magnetischen Flusses.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen die Änderung des magnetischen Flusses.",
+              "Immer gegen das vorhandene Magnetfeld."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53NCT7758R9D0A1HCT",
+          "slug": "phfos12-in-fluss-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-fluss",
+          "question": "In einem Flussdiagramm folgt auf eine steile steigende Gerade eine waagerechte und dann eine flach fallende Gerade. Skizziere die drei Spannungsabschnitte.",
+          "concept": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N.",
+          "materiality": "material",
+          "sample_solution": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ5311KPZBG2NH6DQ3EX",
+      "atom_uri": "urn:zam:atom:01M9MDZJ5311KPZBG2NH6DQ3EX",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-in-generator",
+      "title": "Generator und Gleichrichtung",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-generator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53WJ8H025TR6VWEKAS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Elektromagnetische Induktion"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53K4W5B38F9RCDE24K",
+          "slug": "phfos12-in-generator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-generator",
+          "question": "Wann ist die Generatorspannung bei sinusförmigem Fluss betragsmäßig maximal?",
+          "concept": "Beim Nulldurchgang des Flusses.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Nulldurchgang des Flusses.",
+              "Beim positiven Maximum des Flusses."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53DFFV6TGV2HNN8ECP",
+          "slug": "phfos12-in-generator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-generator",
+          "question": "Was ändert ein idealer Vollweggleichrichter am Vorzeichen der negativen Halbwelle?",
+          "concept": "Er kehrt es um.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er kehrt es um.",
+              "Er lässt es unverändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53XW3GMRZGV089XJA9",
+          "slug": "phfos12-in-generator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-generator",
+          "question": "Ein Generator dreht bei gleicher Spule doppelt so schnell. Was ändert sich an Frequenz und Scheitelwert?",
+          "concept": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen.",
+          "materiality": "material",
+          "sample_solution": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ538NYA6MBZR8QDCK3T",
+      "atom_uri": "urn:zam:atom:01M9MDZJ538NYA6MBZR8QDCK3T",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-in-spule",
+      "title": "Selbstinduktion beim Schalten",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-spule",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53WJ8H025TR6VWEKAS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Elektromagnetische Induktion"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ534FN0EE75524EW8AV",
+          "slug": "phfos12-in-spule-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-spule",
+          "question": "Wann kann beim Abschalten die größte Spannung auftreten?",
+          "concept": "Wenn der Strom sehr schnell fällt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Strom sehr schnell fällt.",
+              "Wenn der Strom konstant bleibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53C3Y6CSCJ3WK9Y7VH",
+          "slug": "phfos12-in-spule-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-spule",
+          "question": "Wie hängt die magnetische Energie bei festem L von der Stromstärke ab?",
+          "concept": "Sie wächst mit dem Quadrat der Stromstärke.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wächst mit dem Quadrat der Stromstärke.",
+              "Sie wächst linear."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53BB7P27WKER4FHCMM",
+          "slug": "phfos12-in-spule-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=in-spule",
+          "question": "Zwei reale Spulen erreichen bei 12 V denselben Endstrom. Bei A steigt der Strom anfänglich langsamer. Vergleiche R und L.",
+          "concept": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität.",
+          "materiality": "material",
+          "sample_solution": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53TBG97A3MZ814S80Z",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53TBG97A3MZ814S80Z",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-groessen",
+      "title": "Druck, Volumen, Temperatur und Wärme",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-groessen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53FKM2X1FR24P7XHEF",
+          "slug": "phfos12-wa-groessen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-groessen",
+          "question": "Welche Größe beschreibt einen Prozess?",
+          "concept": "Die übertragene Wärme Q.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die übertragene Wärme Q.",
+              "Die absolute Temperatur T."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53MYAAV3NXWCT4JEAV",
+          "slug": "phfos12-wa-groessen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-groessen",
+          "question": "Wie viel Pascal ist ein Kilopascal?",
+          "concept": "1.000 Pa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1.000 Pa.",
+              "100 Pa."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53FMRSGP3R0HWRZ1HV",
+          "slug": "phfos12-wa-groessen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-groessen",
+          "question": "Zwei Luftproben liegen bei 20 °C und 40 °C. Eine Person behauptet, die zweite sei thermodynamisch doppelt so warm. Prüfe das Verhältnis.",
+          "concept": "Die absoluten Temperaturen betragen 293,15 K und 313,15 K. Das Verhältnis ist rund 1,068. Für Verhältnisse ist der absolute Nullpunkt entscheidend.",
+          "materiality": "material",
+          "sample_solution": "Die absoluten Temperaturen betragen 293,15 K und 313,15 K. Das Verhältnis ist rund 1,068. Für Verhältnisse ist der absolute Nullpunkt entscheidend."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ533X7TZYDRSNTTR6QP",
+      "atom_uri": "urn:zam:atom:01M9MDZJ533X7TZYDRSNTTR6QP",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-mischung",
+      "title": "Mischtemperatur und Phasenwechsel",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-mischung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53TBG97A3MZ814S80Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53DGCA607ZCB0HTKTB",
+          "slug": "phfos12-wa-mischung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-mischung",
+          "question": "Was geschieht mit der Temperatur eines Eis-Wasser-Gemischs bei 0 °C, während noch Eis schmilzt?",
+          "concept": "Sie bleibt bei normalem Druck ungefähr konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bleibt bei normalem Druck ungefähr konstant.",
+              "Sie steigt mit jeder zugeführten Energiemenge sofort an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ537EQX49TX3GWE7M2J",
+          "slug": "phfos12-wa-mischung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-mischung",
+          "question": "Was sagt die spezifische Wärmekapazität aus?",
+          "concept": "Wie viel Energie 1 kg eines Stoffs für eine Temperaturänderung um 1 K benötigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie viel Energie 1 kg eines Stoffs für eine Temperaturänderung um 1 K benötigt.",
+              "Wie viel Energie 1 kg beim Schmelzen benötigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53J6K1E4P86TBMENKK",
+          "slug": "phfos12-wa-mischung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-mischung",
+          "question": "Zu 100 g Wasser bei 15 °C gibst du 25 g Eis bei 0 °C. Prüfe im isolierten Modell, ob alles Eis schmilzt.",
+          "concept": "Das Wasser liefert bis 0 °C etwa 6,27 kJ. Komplettes Schmelzen benötigt 8,35 kJ. Es bleibt Eis übrig, die Mischung hat 0 °C.",
+          "materiality": "material",
+          "sample_solution": "Das Wasser liefert bis 0 °C etwa 6,27 kJ. Komplettes Schmelzen benötigt 8,35 kJ. Es bleibt Eis übrig, die Mischung hat 0 °C."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53MJ1XG4Y72JCNJZX2",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53MJ1XG4Y72JCNJZX2",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-gas",
+      "title": "Gasgesetze aus Messwerten",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-gas",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53TBG97A3MZ814S80Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ534TJ2QYR3G4X6V5KD",
+          "slug": "phfos12-wa-gas-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-gas",
+          "question": "Welche Beziehung gilt für eine isotherme Kompression fester Gasmenge?",
+          "concept": "pV ist konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pV ist konstant.",
+              "p/V ist konstant."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53SWYB9ZQF1TSB9CP5",
+          "slug": "phfos12-wa-gas-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-gas",
+          "question": "Was hältst du bei einer isobaren Zustandsänderung fest?",
+          "concept": "Den Druck.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Druck.",
+              "Die Temperatur."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53AEJBT2W1XB47FH0H",
+          "slug": "phfos12-wa-gas-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-gas",
+          "question": "Ein abgedichteter, nahezu starrer Behälter kühlt von 300 K auf 270 K ab. Prognostiziere seinen Druck, wenn anfangs 100 kPa vorlagen, und erkläre ihn im Teilchenmodell.",
+          "concept": "p₂ beträgt 90 kPa. Bei festem V und n sinkt mit T die mittlere kinetische Energie der Teilchen. Ihre Wandstöße übertragen im Mittel weniger Impuls pro Zeit.",
+          "materiality": "material",
+          "sample_solution": "p₂ beträgt 90 kPa. Bei festem V und n sinkt mit T die mittlere kinetische Energie der Teilchen. Ihre Wandstöße übertragen im Mittel weniger Impuls pro Zeit."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53JKASZHNTBAV2HG6G",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53JKASZHNTBAV2HG6G",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-anwendung",
+      "title": "Reifendruck und Luftblasen",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-anwendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53MJ1XG4Y72JCNJZX2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53A5T9H7VR1QWB3NT2",
+          "slug": "phfos12-wa-anwendung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-anwendung",
+          "question": "Ein Manometer zeigt bei 100 kPa Umgebung 220 kPa an. Welcher Druck gehört in pV = nRT?",
+          "concept": "320 kPa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "320 kPa.",
+              "220 kPa."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53N4152PSA16TGGX0Y",
+          "slug": "phfos12-wa-anwendung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-anwendung",
+          "question": "Wie ändert sich bei konstanter Temperatur das Volumen einer Gasmenge bei halbem Druck?",
+          "concept": "Es verdoppelt sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es verdoppelt sich.",
+              "Es halbiert sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ5394VKZWR7S541GTS5",
+          "slug": "phfos12-wa-anwendung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-anwendung",
+          "question": "Eine Luftblase steigt näherungsweise isotherm von 200 kPa auf 100 kPa absoluten Umgebungsdruck. Was passiert mit ihrem Volumen?",
+          "concept": "Das Volumen verdoppelt sich, weil pV konstant bleibt. Die Annahmen schließen dabei Stoffaustausch und starke Temperaturänderungen aus.",
+          "materiality": "material",
+          "sample_solution": "Das Volumen verdoppelt sich, weil pV konstant bleibt. Die Annahmen schließen dabei Stoffaustausch und starke Temperaturänderungen aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53A2H4R60RS54BNZE9",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53A2H4R60RS54BNZE9",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-kreisprozess",
+      "title": "Arbeit und Wirkungsgrad im Kreisprozess",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-kreisprozess",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53MJ1XG4Y72JCNJZX2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53GJA3YPQ6ZSTPCC16",
+          "slug": "phfos12-wa-kreisprozess-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-kreisprozess",
+          "question": "Wo liefert ein rechteckiger Zyklus im p-V-Diagramm positive Nettoarbeit nach außen?",
+          "concept": "Bei Expansion auf der oberen und Kompression auf der unteren Linie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei Expansion auf der oberen und Kompression auf der unteren Linie.",
+              "Bei Expansion auf der unteren und Kompression auf der oberen Linie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53HVA6XWWVT77DE855",
+          "slug": "phfos12-wa-kreisprozess-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-kreisprozess",
+          "question": "Wie liest du die Nettoarbeit eines Kreisprozesses im p-V-Diagramm ab?",
+          "concept": "Als orientierten eingeschlossenen Flächeninhalt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als orientierten eingeschlossenen Flächeninhalt.",
+              "Als maximale Druckhöhe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53DW8BWVCYBHQPYP0M",
+          "slug": "phfos12-wa-kreisprozess-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-kreisprozess",
+          "question": "Eine Wärmekraftmaschine steigert ihre Nettoarbeit von 400 J auf 500 J. Zugleich wächst die Wärmeaufnahme von 1.600 J auf 2.500 J. Bewerte die Änderung.",
+          "concept": "η sinkt von 25 % auf 20 %. Die Arbeit wächst, die zugeführte Wärme wächst relativ stärker.",
+          "materiality": "material",
+          "sample_solution": "η sinkt von 25 % auf 20 %. Die Arbeit wächst, die zugeführte Wärme wächst relativ stärker."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ532T6J9X5V783D4KGF",
+      "atom_uri": "urn:zam:atom:01M9MDZJ532T6J9X5V783D4KGF",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-wa-daemmung",
+      "title": "Wärmeleitung und Abkühlkurven",
+      "domain": "physik/thermodynamik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-daemmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53TBG97A3MZ814S80Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "wa",
+          "topic_title": "Wärme als Energieform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wärme als Energieform"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ5387AHRNFDSQDPZREQ",
+          "slug": "phfos12-wa-daemmung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-daemmung",
+          "question": "Warum flacht eine Abkühlkurve bei konstanter Umgebung ab?",
+          "concept": "Der Temperaturunterschied zur Umgebung schrumpft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Temperaturunterschied zur Umgebung schrumpft.",
+              "Die Umgebung muss kälter werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ537WE05Y9TDFQPRJBQ",
+          "slug": "phfos12-wa-daemmung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-daemmung",
+          "question": "Was geschieht bei doppelter Wanddicke mit der stationären Wärmeleistung durch dieselbe Schicht?",
+          "concept": "Sie halbiert sich unter sonst gleichen Bedingungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie halbiert sich unter sonst gleichen Bedingungen.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53AR7EKR46NSHYH5ST",
+          "slug": "phfos12-wa-daemmung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=wa-daemmung",
+          "question": "Bei zwei gleichen Bechern mit gleich viel Wasser ist die Temperaturdifferenz zur Umgebung anfangs gleich. Becher A kühlt zunächst langsamer ab. Erkläre, was du daraus für die Dämmung folgerst.",
+          "concept": "Die kleinere Anfangssteigung im Betrag entspricht weniger Verlustleistung bei gleichem Temperaturunterschied und gleicher Wärmekapazität. A hat den größeren effektiven Wärmewiderstand.",
+          "materiality": "material",
+          "sample_solution": "Die kleinere Anfangssteigung im Betrag entspricht weniger Verlustleistung bei gleichem Temperaturunterschied und gleicher Wärmekapazität. A hat den größeren effektiven Wärmewiderstand."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53W5FH64KYP77Q4NX0",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53W5FH64KYP77Q4NX0",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fl-kontinuitaet",
+      "title": "Kontinuität, Strömungsbilder und Wirbel",
+      "domain": "physik/stroemungslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-kontinuitaet",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fl",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ535CNNG9CCF16V640J",
+          "slug": "phfos12-fl-kontinuitaet-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-kontinuitaet",
+          "question": "Was passiert beim Halbieren des Rohrdurchmessers bei konstantem Volumenstrom?",
+          "concept": "Die mittlere Geschwindigkeit wird viermal so groß.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die mittlere Geschwindigkeit wird viermal so groß.",
+              "Sie wird doppelt so groß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53WKS2PSKWGWBD5NY6",
+          "slug": "phfos12-fl-kontinuitaet-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-kontinuitaet",
+          "question": "Welche Größe bleibt auch bei sich ändernder Dichte im stationären Rohr ohne Abzweigung erhalten?",
+          "concept": "Der Massenstrom.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Massenstrom.",
+              "Der Volumenstrom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53RN45T75J980Q00BW",
+          "slug": "phfos12-fl-kontinuitaet-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-kontinuitaet",
+          "question": "In einem Lüftungskanal halbiert sich der Durchmesser. Begründe den Geschwindigkeitsfaktor für Luft bei nahezu konstanter Dichte und nenne eine Grenze der Rechnung.",
+          "concept": "Der Querschnitt sinkt auf ein Viertel, die Geschwindigkeit steigt auf das Vierfache. Große Dichteänderungen erfordern gleichbleibenden Massenstrom statt konstantem Volumenstrom.",
+          "materiality": "material",
+          "sample_solution": "Der Querschnitt sinkt auf ein Viertel, die Geschwindigkeit steigt auf das Vierfache. Große Dichteänderungen erfordern gleichbleibenden Massenstrom statt konstantem Volumenstrom."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ53YQNB64Z57KWQYBHJ",
+      "atom_uri": "urn:zam:atom:01M9MDZJ53YQNB64Z57KWQYBHJ",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fl-bernoulli",
+      "title": "Bernoulli aus der Energiebilanz",
+      "domain": "physik/stroemungslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-bernoulli",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53W5FH64KYP77Q4NX0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fl",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53VYVV95EKKRDC9DPX",
+          "slug": "phfos12-fl-bernoulli-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-bernoulli",
+          "question": "Welche Annahme braucht Bernoulli in dieser Form?",
+          "concept": "Vernachlässigbare Reibungsverluste entlang der Stromlinie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vernachlässigbare Reibungsverluste entlang der Stromlinie.",
+              "Gleiche Geschwindigkeit an beiden Orten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ536RE80F7DCQDVFKEJ",
+          "slug": "phfos12-fl-bernoulli-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-bernoulli",
+          "question": "Wie veränderst du den Staudruck bei verdoppeltem Tempo und gleicher Dichte?",
+          "concept": "Er wird viermal so groß.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er wird viermal so groß.",
+              "Er wird zweimal so groß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53SFEWF9BY5EDP5XFJ",
+          "slug": "phfos12-fl-bernoulli-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-bernoulli",
+          "question": "Durch eine waagerechte Wasserleitung nimmt v von 1 auf 3 m/s zu. Berechne die statische Druckänderung im idealen Modell.",
+          "concept": "Der Staudruckterm wächst um 1.000 · (9 − 1)/2 Pa = 4.000 Pa. Der statische Druck sinkt deshalb um 4 kPa.",
+          "materiality": "material",
+          "sample_solution": "Der Staudruckterm wächst um 1.000 · (9 − 1)/2 Pa = 4.000 Pa. Der statische Druck sinkt deshalb um 4 kPa."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ534PGGARFZFP5HKWER",
+      "atom_uri": "urn:zam:atom:01M9MDZJ534PGGARFZFP5HKWER",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fl-anwendung",
+      "title": "Venturi, Staurohr und Wind am Dach",
+      "domain": "physik/stroemungslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-anwendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53YQNB64Z57KWQYBHJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fl",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ53ZCQE4TDGPVRAAFQM",
+          "slug": "phfos12-fl-anwendung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-anwendung",
+          "question": "Was misst das Staurohr frontal?",
+          "concept": "Den Gesamtdruck am Staupunkt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Gesamtdruck am Staupunkt.",
+              "Nur den statischen Druck der bewegten Luft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53YZ08QQR5PP6M5M24",
+          "slug": "phfos12-fl-anwendung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-anwendung",
+          "question": "Welche Differenz entspricht beim idealen Staurohr dem Staudruck?",
+          "concept": "Gesamtdruck minus statischer Druck.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesamtdruck minus statischer Druck.",
+              "Statischer Druck minus Gesamtdruck."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53RJKAZ1VQQCQA2JDW",
+          "slug": "phfos12-fl-anwendung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-anwendung",
+          "question": "In einem Modelltunnel misst ein Staurohr 75 Pa Differenz bei ρ = 1,2 kg/m³. Bestimme das Tempo und erläutere, warum diese Zahl allein keinen Dachschaden vorhersagt.",
+          "concept": "v = √125 m/s ≈ 11,18 m/s. Die Last am Dach hängt vom Druckunterschied über der Fläche ab, der unter anderem von Dachform, Öffnungen und Wirbeln abhängt.",
+          "materiality": "material",
+          "sample_solution": "v = √125 m/s ≈ 11,18 m/s. Die Last am Dach hängt vom Druckunterschied über der Fläche ab, der unter anderem von Dachform, Öffnungen und Wirbeln abhängt."
+        }
+      ]
+    },
+    {
+      "id": "01M9MDZJ539YA991TTCGZW5K75",
+      "atom_uri": "urn:zam:atom:01M9MDZJ539YA991TTCGZW5K75",
+      "namespace": "zam-academy-physik-fos-12",
+      "slug": "phfos12-fl-viskos",
+      "title": "Viskosität und Geschwindigkeitsprofil",
+      "domain": "physik/stroemungslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-viskos",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MDZJ53W5FH64KYP77Q4NX0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-12",
+          "topic_code": "fl",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik von Flüssigkeiten und Gasen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MDZJ539SE4W7DCEJTP29FN",
+          "slug": "phfos12-fl-viskos-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-viskos",
+          "question": "Wo ist v im laminaren Rohrprofil am größten?",
+          "concept": "Auf der Rohrachse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Rohrachse.",
+              "Unmittelbar an der Rohrwand."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53K19MM2RM7Q40VBMH",
+          "slug": "phfos12-fl-viskos-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-viskos",
+          "question": "Wie lautet die Randbedingung unmittelbar an der ruhenden Rohrwand?",
+          "concept": "Die Flüssigkeitsgeschwindigkeit ist dort null (Wandhaftung).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Flüssigkeitsgeschwindigkeit ist dort null (Wandhaftung).",
+              "Die Flüssigkeitsgeschwindigkeit ist dort maximal."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MDZJ53X9Y1EF21SRJTQHBC",
+          "slug": "phfos12-fl-viskos-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-12/#lesson=fl-viskos",
+          "question": "Zwei Rohre haben je 4 cm² Fläche und in der Mitte 1 m/s. Rohr A hat das voll entwickelte laminare Profil. Darf man für Rohr B mit turbulentem Profil denselben Volumenstrom ansetzen?",
+          "concept": "Für A ist v̄ = 0,5 m/s, also V̇ = 0,2 l/s. Für B muss das andere Profil gemittelt werden. Aus demselben Maximalwert folgt kein gleicher Volumenstrom.",
+          "materiality": "material",
+          "sample_solution": "Für A ist v̄ = 0,5 m/s, also V̇ = 0,2 l/s. Für B muss das andere Profil gemittelt werden. Aus demselben Maximalwert folgt kein gleicher Volumenstrom."
+        }
+      ]
+    }
+  ]
+}
