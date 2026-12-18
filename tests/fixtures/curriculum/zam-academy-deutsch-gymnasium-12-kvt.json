@@ -1,0 +1,4351 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-gymnasium-12",
+	"version": "2026.12.1",
+	"title": "Deutsch 12/13 Gymnasium (ZAM Academy)",
+	"description": "63 Lektionen und 126 Wiederholungsfragen für Deutsch in der Qualifikationsphase 12/13 am Gymnasium in Bayern (alle Ausbildungsrichtungen).",
+	"publisher": "ZAM Academy",
+	"published_at": "2026-12-10T12:00:00Z",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/friedrich-schiller/books/maria-stuart/chapter/1",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/%C3%9Cber_die_%C3%A4sthetische_Erziehung_des_Menschen",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Heinrich_von_Ofterdingen",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Friedrich_Schlegel",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Mondnacht",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Der_Sandmann",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/theodor-fontane/books/effi-briest/chapter/1",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/hugo-von-hofmannsthal/books/ein-brief/chapter/1",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_Verwandlung_(Franz_Kafka)",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Buddenbrooks",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Grodek",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Drau%C3%9Fen_vor_der_T%C3%BCr",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/%C3%9Cber_Wahrheit_und_L%C3%BCge_im_au%C3%9Fermoralischen_Sinne",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://www.dwds.de/",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Exilliteratur",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Der_Vorleser",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Die_Vermessung_der_Welt",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Der_Steppenwolf_(Roman)",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Gruppe_47",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Literatur_der_DDR",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Weimarer_Klassik",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Romantik_(Literatur)",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Poetischer_Realismus",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Expressionismus_(Literatur)",
+			"checked": "2026-12-10"
+		},
+		{
+			"uri": "https://de.wikipedia.org/wiki/Kafkaesk",
+			"checked": "2026-12-10"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA8T",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA8T",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-zuhoeren-diskurs",
+			"title": "Komplexen Beiträgen verstehend zuhören",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-zuhoeren-diskurs",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA8V",
+					"slug": "d12-zuhoeren-diskurs-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-zuhoeren-diskurs",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aussage, Intention und Argumentation genau wiedergeben",
+							"Die eigene Gegenposition möglichst laut voranstellen"
+						],
+						"correct_index": 0
+					},
+					"question": "Welchen ersten Schritt verlangt verstehendes Zuhören vor dem eigenen Einwand?",
+					"concept": "Aussage, Intention und Argumentation genau wiedergeben"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA8W",
+					"slug": "d12-zuhoeren-diskurs-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-zuhoeren-diskurs",
+					"concept": "Aussage, Intention und Argumentation",
+					"sample_solution": "Ich erfasse zuerst die zentrale Behauptung (Aussage), erkenne das verfolgte Ziel (Intention) und prüfe die Begründungen oder Belege (Argumentation), bevor ich wertschätzend und sachlich antworte.",
+					"question": "Welche drei Ebenen trennst du beim aufmerksamen Zuhören eines komplexeren Gesprächsbeitrags?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA8X",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA8X",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-hoertext-vertiefen",
+			"title": "Gesprochene Texte erläutern und erörtern",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-hoertext-vertiefen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA8Y",
+					"slug": "d12-hoertext-vertiefen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-hoertext-vertiefen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zusammenhang, sprachliche Gestaltung und Aussageabsicht",
+							"Nur die Lautstärke und die Länge des Beitrags"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche drei Aspekte erschließen einen gesprochenen literarischen oder pragmatischen Text?",
+					"concept": "Zusammenhang, sprachliche Gestaltung und Aussageabsicht"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA8Z",
+					"slug": "d12-hoertext-vertiefen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-hoertext-vertiefen",
+					"concept": "Gestaltung trägt die Aussageabsicht",
+					"sample_solution": "Weil Tempo, Pausen, Betonung, Bilder und Wiederholung die Aufmerksamkeit lenken und die Aussageabsicht tragen. Wer nur den Inhalt zusammenfasst, übersieht, wie der Text wirkt und ob er informieren, unterhalten oder überzeugen will.",
+					"question": "Warum reicht eine Inhaltsangabe eines Hörtexts nicht für sein Verständnis aus?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA90",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA90",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-vortrag-interpretierend",
+			"title": "Texte sinn- und formgerecht vortragen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-vortrag-interpretierend",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA91",
+					"slug": "d12-vortrag-interpretierend-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-vortrag-interpretierend",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die ästhetische Dimension von Sprache",
+							"Nur die wörtliche Bedeutung ohne Klang und Form"
+						],
+						"correct_index": 0
+					},
+					"question": "Was macht ein sinn- und formgerechter Vortrag eines Gedichts hörbar?",
+					"concept": "Die ästhetische Dimension von Sprache"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA92",
+					"slug": "d12-vortrag-interpretierend-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-vortrag-interpretierend",
+					"concept": "Über den Zeilensprung hinweg lesen",
+					"sample_solution": "Ich lese über den Zeilensprung hinweg ohne starke Pause, weil der Satz syntaktisch erst in der nächsten Zeile vollendet wird. Eine Pause wie nach einem Satzende würde den Satzfluss zerreißen und den Sinn verfälschen.",
+					"question": "Wie behandelst du einen Zeilensprung (Enjambement) beim Vortrag und warum?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA93",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA93",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-referieren-rede",
+			"title": "Referate und Reden adressatengerecht aufbauen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-referieren-rede",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA94",
+					"slug": "d12-referieren-rede-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-referieren-rede",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hinführung, Hauptteil und Schluss",
+							"Einleitung, Aufzählung und Wiederholung"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche drei Teile gliedern eine schlüssig strukturierte Rede?",
+					"concept": "Hinführung, Hauptteil und Schluss"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA95",
+					"slug": "d12-referieren-rede-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-referieren-rede",
+					"concept": "Gewichtung lenkt die Aufmerksamkeit",
+					"sample_solution": "Weil das Publikum sonst nicht erkennt, was zentral ist. Eine schlüssige Struktur ordnet die Argumente logisch, hebt Kerninformationen hervor und vermeidet, alles gleich wichtig zu machen; so bleibt die Rede verständlich und überzeugend.",
+					"question": "Warum müssen Kerninformationen in einem Referat prägnant und gewichtet dargestellt werden?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA96",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA96",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-medien-praesentation",
+			"title": "Beiträge mit Medien und Visualisierungen stützen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-praesentation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA97",
+					"slug": "d12-medien-praesentation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-praesentation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kontextangemessen, funktional, kreativ und reflektiert",
+							"Möglichst modern, laut, bunt und häufig"
+						],
+						"correct_index": 0
+					},
+					"question": "Nach welchen vier Kriterien wählst du Medien für einen Beitrag?",
+					"concept": "Kontextangemessen, funktional, kreativ und reflektiert"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA98",
+					"slug": "d12-medien-praesentation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-praesentation",
+					"concept": "Medium stützt, Vortrag trägt",
+					"sample_solution": "Weil der mündliche Vortrag die Erläuterung und das Argument trägt. Eine Visualisierung zeigt Struktur oder Verteilung auf einen Blick und lenkt die Aufmerksamkeit; dicht gesetzter Text, der vorgelesen wird, ersetzt den Vortrag und schwächt die Wirkung.",
+					"question": "Warum soll eine Visualisierung den mündlichen Beitrag stützen statt ersetzen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA99",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA99",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-rhetorik-wirkung",
+			"title": "Rhetorische, stimmliche und nonverbale Mittel einsetzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rhetorik-wirkung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9A",
+					"slug": "d12-rhetorik-wirkung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rhetorik-wirkung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Rhetorische, paraverbale und nonverbale Mittel",
+							"Nur die Länge und die Lautstärke des Beitrags"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche drei Ebenen von Mitteln verleihen einem Redebeitrag Gewicht?",
+					"concept": "Rhetorische, paraverbale und nonverbale Mittel"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9B",
+					"slug": "d12-rhetorik-wirkung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rhetorik-wirkung",
+					"concept": "Wenn Mittel das Argument ersetzen",
+					"sample_solution": "Wenn sie ein fehlendes sachliches Argument durch Stimmung ersetzen oder eine Antwort erzwingen und die rationale Prüfung des Publikums verschließen. Überzeugend sind sie, wenn sie ein Argument gewichten und die offene Prüfung zulassen.",
+					"question": "Wann wirkt der Einsatz rhetorischer Mittel manipulativ statt überzeugend?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9C",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9C",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-gespraeche-analysieren",
+			"title": "Gesprächsverhalten kommunikationstheoretisch analysieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gespraeche-analysieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9D",
+					"slug": "d12-gespraeche-analysieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gespraeche-analysieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sachinhalt, Selbstoffenbarung, Beziehung und Appell",
+							"Lautstärke, Tempo, Länge und Tonhöhe"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche vier Seiten unterscheidet das Vier-Seiten-Modell einer Nachricht?",
+					"concept": "Sachinhalt, Selbstoffenbarung, Beziehung und Appell"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9E",
+					"slug": "d12-gespraeche-analysieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gespraeche-analysieren",
+					"concept": "Fehlende paraverbale und nonverbale Signale",
+					"sample_solution": "Weil Ton, Mimik und Gestik fehlen, die die Beziehungsebene einordnen. Knappe Nachrichten werden leichter als Vorwurf gelesen, und Geschriebenes bleibt stehen und wirkt nach; deshalb klärt man besser sachlich nach und nutzt Ich-Botschaften.",
+					"question": "Warum ist digitale Kommunikation anfälliger für Misslingen als ein Gespräch von Angesicht zu Angesicht?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9F",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9F",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-pruefung-moderation",
+			"title": "Prüfungsgespräche vorbereiten und Diskussionen moderieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-pruefung-moderation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9G",
+					"slug": "d12-pruefung-moderation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-pruefung-moderation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Faire Verteilung und Sichtbarkeit aller Positionen",
+							"Die eigene Position als Sieger durchsetzen"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet eine neutrale Moderation einer Diskussion?",
+					"concept": "Faire Verteilung und Sichtbarkeit aller Positionen"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9H",
+					"slug": "d12-pruefung-moderation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-pruefung-moderation",
+					"concept": "Fragen antizipieren und Position belegen",
+					"sample_solution": "Ich antizipiere mögliche Fragen, stütze meine Position mit Belegen, berücksichtige Gegenargumente und übe, ruhig und strukturiert zu antworten. So bleibe ich auch bei kritischen Nachfragen aspektreich und schlüssig statt auswendig.",
+					"question": "Wie bereitest du dich auf ein Prüfungsgespräch vor, um auch bei Nachfragen differenziert zu bleiben?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9J",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9J",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-meinungsbildung-digital",
+			"title": "Meinungsbildung in der digitalen Öffentlichkeit reflektieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-meinungsbildung-digital",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9K",
+					"slug": "d12-meinungsbildung-digital-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-meinungsbildung-digital",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Quelle, Beleg und fehlende Perspektiven",
+							"Nur die Anzahl der Likes und Shares"
+						],
+						"correct_index": 0
+					},
+					"question": "Was solltest du bei der digitalen Meinungsbildung prüfen, statt der Reichweite zu folgen?",
+					"concept": "Quelle, Beleg und fehlende Perspektiven"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9M",
+					"slug": "d12-meinungsbildung-digital-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-meinungsbildung-digital",
+					"concept": "Algorithmen belohnen Empörung",
+					"sample_solution": "Weil Algorithmen emotionalisierende Inhalte und hohe Reaktionen belohnen und Filterblasen die eigene Sicht bestätigen. Ein Beitrag kann viele Shares haben, ohne Quelle oder Beleg zu besitzen; geprüfte Meinungsbildung sucht deshalb gezielt die fehlende Gegenperspektive.",
+					"question": "Warum ist Reichweite in der digitalen Öffentlichkeit kein Wahrheitsbeweis?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9N",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9N",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-szenisch-interpretieren",
+			"title": "Literarische Texte szenisch interpretieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-szenisch-interpretieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9P",
+					"slug": "d12-szenisch-interpretieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-szenisch-interpretieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vertieftes Verständnis durch Verkörperung",
+							"Ersetzt den Text durch eine freie Erfindung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was leistet szenisches Spielen für das Verständnis eines literarischen Werks?",
+					"concept": "Vertieftes Verständnis durch Verkörperung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9Q",
+					"slug": "d12-szenisch-interpretieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-szenisch-interpretieren",
+					"concept": "Szenische Deutung ist Interpretation",
+					"sample_solution": "Weil szenisches Spielen eine Interpretation des Werks ist und keine freie Erfindung. Position, Pause und Requisit deuten das Verhältnis der Figuren; nur die Begründung am Text macht die Deutung nachvollziehbar und werkbezogen.",
+					"question": "Warum muss eine szenische Entscheidung (Blocking, Pause, Requisit) am Text begründet werden?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9R",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9R",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-lektuere-repertoire",
+			"title": "Das Repertoire erweitern und Zusammenhänge erkennen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lektuere-repertoire",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9S",
+					"slug": "d12-lektuere-repertoire-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lektuere-repertoire",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Diachrone und synchrone Zusammenhänge",
+							"Nur alphabetische und chronologische Ordnung"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche zwei Arten von Zusammenhängen erkennst du beim Erweitern deines Lektürerepertoires?",
+					"concept": "Diachrone und synchrone Zusammenhänge"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9T",
+					"slug": "d12-lektuere-repertoire-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lektuere-repertoire",
+					"concept": "Über die Zeit vs. gleiche Zeit",
+					"sample_solution": "Ein diachroner Zusammenhang verbindet Texte oder Motive über verschiedene Zeiten hinweg, ein synchroner verbindet Texte derselben Epoche, die auf dieselbe Erfahrung unterschiedlich reagieren. Beides zusammen macht das Repertoire zum Netz.",
+					"question": "Was unterscheidet einen diachronen von einem synchronen Zusammenhang in der Literatur?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9V",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9V",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-deutungshypothese-kontext",
+			"title": "Deutungshypothesen entwickeln und mit Kontext prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-deutungshypothese-kontext",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GA9R",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9W",
+					"slug": "d12-deutungshypothese-kontext-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-deutungshypothese-kontext",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein vorläufiger, am Text zu prüfender Verstehensentwurf",
+							"Eine endgültige, nicht mehr änderbare Deutung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist eine Deutungshypothese im Leseprozess?",
+					"concept": "Ein vorläufiger, am Text zu prüfender Verstehensentwurf"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9X",
+					"slug": "d12-deutungshypothese-kontext-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-deutungshypothese-kontext",
+					"concept": "Hypothese prüfen und Kontext nutzen",
+					"sample_solution": "Ich entwickle eine vorläufige Deutungshypothese, prüfe sie an Textdetails und revidiere sie bei Widerspruch. Mehrdeutigkeit halte ich aus, statt sie aufzulösen, und überwinde Verständnisprobleme mit Kontextwissen zu Gattung, Motiv, Biografie und Epoche.",
+					"question": "Wie gehst du mit Mehrdeutigkeit und Verständnisproblemen bei einem anspruchsvollen Text um?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GA9Y",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GA9Y",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-lesetechniken-strategien",
+			"title": "Lesetechniken gezielt einsetzen und Verständnis dokumentieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lesetechniken-strategien",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GA9V",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GA9Z",
+					"slug": "d12-lesetechniken-strategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lesetechniken-strategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Überfliegendes Lesen (Skimming)",
+							"Wortwörtliches Auswendiglesen"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Lesetechnik verschafft schnell einen Überblick über die These eines Textes?",
+					"concept": "Überfliegendes Lesen (Skimming)"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA0",
+					"slug": "d12-lesetechniken-strategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-lesetechniken-strategien",
+					"concept": "Passende Technik und prüfbare Dokumentation",
+					"sample_solution": "Weil verschiedene Absichten verschiedene Techniken verlangen: Skimming für Überblick, Scanning für Belegsuche, genaues Lesen für Argumentation. Die Dokumentation mit Marginalie oder Exzerpt samt Quelle macht das Verständnis prüfbar und weiterverwendbar.",
+					"question": "Warum wählst du Lesetechniken nach Absicht und dokumentierst dein Textverständnis?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAA1",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAA1",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-epochen-ueberblick",
+			"title": "Epochen der Literatur von der Klassik bis zur Gegenwart",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-ueberblick",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA2",
+					"slug": "d12-epochen-ueberblick-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-ueberblick",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Klassik, Romantik, Realismus, Moderne, Gegenwart",
+							"Barock, Aufklärung, Sturm und Drang, Klassik"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Epochenfolge prägt die deutschsprachige Literatur von der Klassik bis zur Gegenwart?",
+					"concept": "Klassik, Romantik, Realismus, Moderne, Gegenwart"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA3",
+					"slug": "d12-epochen-ueberblick-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-ueberblick",
+					"concept": "Heuristisches Raster, keine Schubladen",
+					"sample_solution": "Epochen bündeln Leitideen und machen Texte vergleichbar, bieten also Orientierung. Sie sind aber Konstrukte mit fließenden Übergängen; als starre Schubladen führen sie in die Irre. Nützlich sind sie als heuristisches Raster, das man am Text prüft.",
+					"question": "Warum sind Epochen nützliche Orientierung, obwohl sie sich überschneiden?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAA4",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAA4",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-literatur-simulationsraum",
+			"title": "Literatur als Simulationsraum und Weltentwurf",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-simulationsraum",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAA1",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA5",
+					"slug": "d12-literatur-simulationsraum-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-simulationsraum",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein modellhafter Entwurf von Welt zum Erproben",
+							"Ein exaktes Protokoll der realen Wirklichkeit"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist Literatur als ästhetisch gestalteter Simulationsraum?",
+					"concept": "Ein modellhafter Entwurf von Welt zum Erproben"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA6",
+					"slug": "d12-literatur-simulationsraum-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-simulationsraum",
+					"concept": "Fremde Erfahrung und Werteprüfung",
+					"sample_solution": "Sie macht fremde Perspektiven und Grundfragen der Existenz erfahrbar, sodass man eigene Einstellungen und Werte im Konflikt prüft. So wird Literatur zum Raum individueller und kultureller Identitätsfindung, ohne reales Handeln zu ersetzen.",
+					"question": "Wie trägt Literatur als Simulationsraum zur Identitätsfindung bei?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAA7",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAA7",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-gattungen-zusammenwirken",
+			"title": "Gattungen im Zusammenwirken von Inhalt, Aufbau und Gestaltung",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gattungen-zusammenwirken",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAA4",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA8",
+					"slug": "d12-gattungen-zusammenwirken-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gattungen-zusammenwirken",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Epik, Drama und Lyrik",
+							"Roman, Zeitung und Werbung"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche drei Gattungen unterscheidest du bei der Textinterpretation?",
+					"concept": "Epik, Drama und Lyrik"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAA9",
+					"slug": "d12-gattungen-zusammenwirken-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gattungen-zusammenwirken",
+					"concept": "Form trägt die Bedeutung",
+					"sample_solution": "Weil die Bedeutung aus dem Zusammenspiel von Inhalt, Aufbau und Gestaltung entsteht, nicht aus dem Inhalt allein. Die gattungsspezifische Form und der epochentypische Kontext tragen die Deutung; ohne sie bleibt die Analyse eine bloße Inhaltsangabe.",
+					"question": "Warum muss eine Interpretation das Zusammenwirken von Inhalt, Aufbau und Gestaltung erfassen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAA",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAA",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-weimarer-klassik",
+			"title": "Weimarer Klassik: Humanitätsideal und Formstrenge",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-weimarer-klassik",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAA7",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAB",
+					"slug": "d12-weimarer-klassik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-weimarer-klassik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Humanitäts- und Harmonieideal, Bildungsidee, Formstrenge",
+							"Sehnsucht, Universalpoesie und Ironie"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche drei Grundideen prägen die Weimarer Klassik?",
+					"concept": "Humanitäts- und Harmonieideal, Bildungsidee, Formstrenge"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAC",
+					"slug": "d12-weimarer-klassik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-weimarer-klassik",
+					"concept": "Form als Ausdruck der Humanität",
+					"sample_solution": "Iphigenie handelt aus Wahrheit und Menschlichkeit statt List; die geschlossene, strenge Form des Dramas spiegelt die sittliche Ordnung, die dieses freie, wahre Handeln ermöglicht. Form und Inhalt tragen gemeinsam die klassische Idee der freien, sittlichen Persönlichkeit.",
+					"question": "Wie wirken Humanitätsideal und Formstrenge in Goethes Iphigenie zusammen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAD",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAD",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-romantik-sehnsucht",
+			"title": "Romantik: Sehnsucht, Universalpoesie und das Subjekt",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-romantik-sehnsucht",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAA",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAE",
+					"slug": "d12-romantik-sehnsucht-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-romantik-sehnsucht",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Blaue Blume",
+							"Der goldene Apfel der Aufklärung"
+						],
+						"correct_index": 0
+					},
+					"question": "Welches zentrale Dingsymbol der Romantik (geprägt von Novalis in 'Heinrich von Ofterdingen') verkörpert die unstillbare metaphysische Sehnsucht nach Liebe, Natur und Unendlichkeit?",
+					"concept": "Die Blaue Blume",
+					"replaces": [
+						"01K8GBC0000000000000000J01"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAF",
+					"slug": "d12-romantik-sehnsucht-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-romantik-sehnsucht",
+					"concept": "Romantik (1795-1835): Gegenentwurf zur Aufklärung/Klassik; Novalis (Romantisierung); Friedrich Schlegel (Progressive Universalpoesie, Romantische Ironie); Leitmotive (Blaue Blume, Sehnsucht/Fernweh, Philisterkritik, Nacht- und Naturmystik, Eichendorff Mondnacht).",
+					"sample_solution": "1. Geistesgeschichtlicher Ursprung und Epochenverständnis: - Epochenzeitraum: ca. 1795 bis 1835 (Einteilung in Frühromantik [Jena], Hochromantik [Heidelberg] und Spätromantik [Berlin/Nürnberg]). - Das romantische Lebensgefühl als Gegenentwurf:   * Die Romantiker empfanden die Aufklärung mit ihrem einseitigen Rationalismus, Nützlichkeitsdenken und der aufkommenden Industrialisierung als 'Entzauberung der Welt'.   * Als Antwort setzten sie auf Gefühl, Fantasie, Mythos, Traum, Religion und das Unterbewusstsein. - Novalis' Programm der Romantisierung:   * « Die Welt muss romantisiert werden. So findet man den ursprünglichen Sinn wieder. [...] Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehn, dem Bekannten die Würde des Unbekannten, dem Endlichen einen unendlichen Schein gebe, so romantisiere ich es. » 2. Die Literaturtheorie der Frühromantik: - 1. Progressive Universalpoesie (Friedrich Schlegel):   * Literatur soll keine starren Gattungsgrenzen mehr kennen, sondern Poesie, Prosa, Philosophie, Religion und Alltag zu einem organischen Gesamtkunstwerk vereinen. Sie ist progressiv (fortschreitend), weil sie niemals abgeschlossen sein kann, sondern sich im ständigen Werden befindet. - 2. Die Romantische Ironie:   * Das Bewusstsein des Autors über die Künstlichkeit des eigenen Werks. Der Schöpfer steht über seinem Werk und kann die poetische Illusion jederzeit spielerisch aufbrechen. 3. Die Leitmotive der Hoch- und Spätromantik: - 1. Die Blaue Blume:   * Zentrales Leit- und Sehnsuchtssymbol (aus Novalis' Romanfragment Heinrich von Ofterdingen); vereint das Streben nach unendlicher Erkenntnis, Liebe, Naturverbundenheit und Transzendenz. - 2. Philisterkritik und das Wandermotiv:   * Scharfer Gegensatz zwischen dem phantasielosen, materiell fixierten Spießbürger (Philister) und dem freiheitsliebenden, vagabundierenden Poeten (Joseph von Eichendorff: Aus dem Leben eines Taugenichts). - 3. Nacht- und Naturmystik bei Eichendorff:   * Die Natur ist beseelt und spricht zum empfindsamen Geist. Die Nacht ist kein Ort des Schreckens, sondern eröffnet den Zugang zum Transzendenten:     * « Es war, als hätt der Himmel / Die Erde still geküsst, / Dass sie im Blütenschimmer / Von ihm nun träumen müsst... / Und meine Seele spannte / Weit ihre Flügel aus, / Flog durch die stillen Lande, / Als flöge sie nach Haus. » (Mondnacht).",
+					"question": "Analysiere die Epoche der Romantik (1795–1835) in ihren geistesgeschichtlichen Dimensionen: 1. Historisch-philosophischer Kontext:   * Gegenbewegung zur rationalistischen Aufklärung und zur strengen Formstrenge der Weimarer Klassik sowie Enttäuschung über den Terror der Französischen Revolution und die beginnende Industrialisierung.   * Romantisierung der Welt (Novalis): 'Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehen, dem Bekannten die Würde des Unbekannten gebe, so romantisiere ich es', 2. Poetologisches Konzept der Frühromantik:   * Progressive Universalpoesie (Friedrich Schlegel, Athenäums-Fragment 116): Die Dichtung soll alle Gattungen (Lyrik, Prosa, Philosophie, Kritik, Naturwissenschaft) verschmelzen, ist ewig im Werden und nie vollendet.   * Romantische Ironie: Der Dichter demonstriert seine souveräne Freiheit über das Werk durch bewusste Illusionsbrüche, 3. Die Leitmotive der Hoch- und Spätromantik (Joseph von Eichendorff):   * Sehnsucht & Fernweh: Flucht aus der Enge des bürgerlichen Alltags (Taugenichts vs. spießbürgerlicher Philister).   * Nacht & Naturmystik: Die Nacht als Raum des Übersinnlichen, der Seelenöffnung und religiösen Geborgenheit (z. B. Eichendorff: Mondnacht).   * Wandermotiv & Volksliedton: Schlichte, volksliedhafte Strophenform mit tiefer musikalischer Sprachmelodie.",
+					"replaces": [
+						"01K8GBC0000000000000000J02"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAG",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAG",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-schauerromantik-sandmann",
+			"title": "Schwarze Romantik: Hoffmanns „Der Sandmann“",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-schauerromantik-sandmann",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAH",
+					"slug": "d12-schauerromantik-sandmann-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-schauerromantik-sandmann",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das Unheimliche des Automaten und narzisstische Projektion",
+							"Die rationale Aufklärung durch Clara"
+						],
+						"correct_index": 0
+					},
+					"question": "Welches zentrale Leitmotiv und psychologische Phänomen thematisiert E.T.A. Hoffmann in seiner Schauernovelle 'Der Sandmann' (1816) durch Nathanaels fatale Verliebtheit in die Holzpuppe Olimpia?",
+					"concept": "Das Unheimliche des Automaten und narzisstische Projektion",
+					"replaces": [
+						"01K8GBC0000000000000000J03"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAJ",
+					"slug": "d12-schauerromantik-sandmann-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-schauerromantik-sandmann",
+					"concept": "Schwarze Romantik: Hoffmann 'Der Sandmann' (Nathanael vs. Clara, Augenmotiv, Olimpia als Automat, Unheimliches); Bürgerlicher Realismus (1848-1890): Fontane 'Effi Briest' (Poetische Verklärung, Kritik an preußischen Adels- und Ehrenkonventionen).",
+					"sample_solution": "1. Die 'Schwarze Romantik' (Dunkle Romantik / Schauerliteratur): - Thematische Neuausrichtung: Während die Frühromantik nach lichter Harmonie und Transzendenz strebte, erforscht die Spätromantik (v. a. E.T.A. Hoffmann, Ludwig Tieck, Edgar Allan Poe) die Abgründe des menschlichen Geistes:   * Schlafwandeln, Wahnvorstellungen, seelische Spaltungen (Doppelgängermotiv), unheimliche Mächte und der Einbruch des Dämonischen in den bürgerlichen Alltag. 2. Meisterwerk der Schauerromantik: E.T.A. Hoffmann – Der Sandmann (1816): - Die Figurenkonstellation als Epochenkonflikt:   * Nathanael (Romantiker): Hochsensibel, egozentrisch, traumatisiert durch den frühen Tod des Vaters; projiziert seine inneren Dämonen auf den Advokaten Coppelius und den Wetterglashändler Coppola.   * Clara (Aufklärung): Besitzt einen heiteren, unbefangenen, scharfen Verstand; deutet Nathanaels Ängste psychologisch zutreffend als rein subjektive Phantome seines eigenen Inneren (« Es gibt keine bösen Geister, außer denen, die wir selbst in unserer Brust nähren »). - Das Augenmotiv und die Automatenpuppe Olimpia:   * Das Auge gilt traditionell als 'Spiegel der Seele'. Coppola verkauft Nathanael ein Fernrohr (Perspektiv), durch das er die leblose Holzpuppe Olimpia des Professors Spalanzani beobachtet.   * Da Olimpia nur mechanisch « Ach, ach! » seufzt, dient sie Nathanael als perfekte narzisstische Projektionsfläche, da sie seiner poetischen Schwärmerei niemals widerspricht.   * Als Nathanael entdeckt, dass Olimpia eine seelenlose Maschine mit herausgerissenen Glasaugen ist, verfällt er endgültig dem Wahnsinn (« Sköne Oke, sköne Oke! ») und stürzt sich vom Turm. 3. Der Übergang zum Bürgerlichen/Poetischen Realismus (1848–1890): - Epochenprinzip nach Theodor Fontane:   * Realismus ist die künstlerische Wiedergabe des wirklichen Lebens: Nicht bloße naturalistische Dokumentation von Armut und Schmutz, sondern die Läuterung und poetische Verdichtung des Wesentlichen (« Er verklärt die Wirklichkeit »). - Gesellschaftskritik in Fontanes Effi Briest (1895):   * Konflikt zwischen Natur und Gesellschaft: Die 17-jährige, lebensfrohe Effi wird mit dem 20 Jahre älteren, karrierefixierten Baron von Innstetten verheiratet. Aus Einsamkeit lässt sie sich auf eine Affäre mit Major Crampas ein.   * Kritik am preußischen Ehrenkodex: Als Innstetten Jahre später die Liebesbriefe findet, empfindet er keinen persönlichen Hass mehr, tötet Crampas aber dennoch im Duell und verstößt Effi – rein aus Gehorsam gegenüber dem gesellschaftlichen Götzen der Konvention. Effi stirbt vereinsamt und gebrochen.   * Fontanes Leitmotiv: Das Verharren in inhumanen gesellschaftlichen Schablonen führt zur Zerstörung individuellen Lebensglücks.",
+					"question_segments": [
+						{
+							"type": "text",
+							"text": "Analysiere die 'Schwarze Romantik' am Beispiel von E.T.A. Hoffmann und den Übergang zum Bürgerlichen/Poetischen Realismus: 1. Die Schwarze Romantik / Schauerromantik (E.T.A. Hoffmann):   * Fokus auf die Nachtseiten der menschlichen Psyche: Wahnsinn, Triebhaftigkeit, Besessenheit, Doppelgängermotiv, Dämonie, Automatenmenschen und das Unheimliche (Sigmund Freud).   * Textanalyse 'Der Sandmann' (1816):     - Konflikt der Welten: Nathanael (traumatisierter Romantiker, gefangen in kindlichen Ängsten vor dem Augenausreißer Coppelius/Coppola) vs. Clara (aufgeklärter, nüchtern-rationaler Gegenpol).     - Augenmotiv: Das Auge als Spiegel der Seele vs. mechanische Sehhilfen (Perspektiv des Coppola), die Nathanaels Wahn befeuern "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " tödlicher Sprung vom Rathausturm, 2. Der Bürgerliche / Poetische Realismus (1848–1890):   * Abgrenzung: Weder romantische Weltflucht noch naturalistische Elendsschilderung, sondern künstlerische Verklärung und poetische Formung der gesellschaftlichen Wirklichkeit (Theodor Fontane, Theodor Storm, Gottfried Keller).   * Theodor Fontane: Effi Briest (1895):     - Gesellschaftsroman: Kritik an den erstarrten preußischen Adelskonventionen und dem Ehrenkodex (Duell zwischen Instetten und Crampas).     - Das Einzelschicksal der jungen Effi, die an der rigiden gesellschaftlichen Moraldoktrin zerbricht ('Das ist ein zu weites Feld')."
+						}
+					],
+					"replaces": [
+						"01K8GBC0000000000000000J04"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAK",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAK",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-realismus-fontane",
+			"title": "Poetischer Realismus: Fontanes „Effi Briest“",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-realismus-fontane",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAG",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAM",
+					"slug": "d12-realismus-fontane-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-realismus-fontane",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Künstlerische Formung und Kritik der Wirklichkeit",
+							"Bloße dokumentarische Elendsschilderung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet den Poetischen Realismus des 19. Jahrhunderts?",
+					"concept": "Künstlerische Formung und Kritik der Wirklichkeit"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAN",
+					"slug": "d12-realismus-fontane-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-realismus-fontane",
+					"concept": "Einzelschicksal gegen die Konvention",
+					"sample_solution": "Fontane poetisiert ein Einzelschicksal: Effi zerbricht an der rigiden Moral, Innstetten tötet aus Gehorsam gegenüber dem Ehrenkodex statt aus Hass. Die künstlerische Formung des Schicksals macht die Inhumanität der Konvention sichtbar und kritisiert sie, ohne bloß anzuklagen.",
+					"question": "Wie gestaltet Fontanes Effi Briest die Gesellschaftskritik des Realismus?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAP",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAP",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-moderne-um-1900",
+			"title": "Moderne um 1900: Sprachkrise, Ich-Dissoziation und Expressionismus",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-moderne-um-1900",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAK",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAQ",
+					"slug": "d12-moderne-um-1900-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-moderne-um-1900",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nihilismus, Sprachskepsis, Ich-Dissoziation und Krieg",
+							"Humanitätsideal und Formstrenge"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Krisenerfahrungen prägen die literarische Moderne um 1900?",
+					"concept": "Nihilismus, Sprachskepsis, Ich-Dissoziation und Krieg"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAR",
+					"slug": "d12-moderne-um-1900-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-moderne-um-1900",
+					"concept": "Verstummen gegen expressiven Aufschrei",
+					"sample_solution": "Der Chandos-Brief formuliert die Sprachkrise durch Verstummen und skeptische Reflexion; Grodek antwortet expressionistisch mit verdichteten Bildern von Krieg und Verwesung. Beide zeigen den Verlust fester Sinnordnung, aber mit gegensätzlichen Mitteln.",
+					"question": "Wie unterscheiden sich Chandos-Brief und Trakls Grodek als Antworten auf die Moderne-Krise?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAS",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAS",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-kafka-verwandlung",
+			"title": "Kafka: „Die Verwandlung“ und das Kafkaeske",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kafka-verwandlung",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAP",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAT",
+					"slug": "d12-kafka-verwandlung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kafka-verwandlung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ausgeliefertsein an eine anonyme Macht mit diffuser Schuld",
+							"Eine heitere, lösbare Alltagssituation"
+						],
+						"correct_index": 0
+					},
+					"question": "Was bezeichnet der literaturwissenschaftliche Begriff 'kafkaesk' im engeren Sinne?",
+					"concept": "Ausgeliefertsein an eine anonyme Macht mit diffuser Schuld",
+					"replaces": [
+						"01K8GCA0000000000000000J01"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAV",
+					"slug": "d12-kafka-verwandlung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kafka-verwandlung",
+					"concept": "Kafka 12: 'Die Verwandlung' (1915); nüchterner Protokollstil; Deutungsdimensionen (Entfremdung der Arbeit, Vater-Sohn-Konflikt / Psychoanalyse, Apfelwurf, existenzielle Isolation); Tod Gregors und bürgerliche Weiterführung der Familie.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Textaufbau und Erzähltechnik von Franz Kafkas Die Verwandlung (1915): - Der paradoxe Einstieg:   * Kafka verzichtet auf jede Exposition oder Erklärung der Metamorphose. Das Ungeheuerliche wird als vollendete, alltägliche Tatsache hingestellt. - Nüchterne Protokollsprache:   * Die Diskrepanz zwischen dem monströsen Geschehen (Käfergestalt) und Gregors kleinbürgerlichen Alltagssorgen (Fahrplan, Chef, Schulden der Eltern) erzeugt die für Kafka typische, verstörende Beklemmung (das Kafkaeske). 2. Die drei großen Deutungsdimensionen des Werks: - 1. Gesellschaftlich-ökonomische Dimension (Kritik an der kapitalistischen Arbeitswelt):   * Gregor fungiert als alleiniger Ernährer der Familie und schuftet als Handelsreisender, um die Schulden seines Vaters beim Chef abzubezahlen. Er besitzt kein Eigenleben; sein Wert bemisst sich rein nach seiner ökonomischen Nützlichkeit.   * Die Verwandlung in ein 'Ungeziefer' (etymologisch von Ungeziefer = Tier, das nicht zum Opfer taugt / nutzlos ist) ist die somatische Rebellion seines Körpers gegen die totale Selbstausbeutung. - 2. Biographisch-psychoanalytische Dimension (Der Vater-Sohn-Konflikt):   * Spiegelung von Kafkas eigener erdrückender Beziehung zu seinem dominanten Vater Hermann Kafka (Brief an den Vater, 1919).   * Als Gregor seine Rolle als Versorger verliert, erstarkt der zuvor kranke Vater, zieht eine glänzende Bankdiener-Uniform an und übernimmt wieder die tyrannische Führung.   * Der Apfelwurf (Kapitel 2): Der Vater bombardiert den flüchtenden Käfer mit Äpfeln. Ein Apfel bleibt tief im Fleisch des Rückens stecken, entzündet sich und führt zu Gregors schleichendem Verfall – Symbol für die tödliche Verwundung durch die väterliche Aggression. - 3. Existenzielle Dimension (Sprachverlust und Isolation):   * Gregor verliert rasch die menschliche Sprache (seine Stimme wird zu einem tierischen Piepsen) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " Zusammenbruch jeder Kommunikation.   * Trotz seines tierischen Körpers behält Gregor menschliches Fühlen: Als seine Schwester Grete Geige spielt, fühlt er sich von der Musik zutiefst berührt (« War er ein Tier, da ihn Musik so ergriff? »). 3. Das Ende der Novelle: - Schwester Grete, die ihn anfangs versorgte, fordert seine Beseitigung: « Weg muss es! » - Gregor stirbt in der Nacht in stiller Ergebung und Liebe zu seiner Familie. - Der zynische Schluss: Die Familie Samsa atmet erleichtert auf, wirft Gregors Leiche über die Bedienerin in den Müll und fährt mit der Straßenbahn ins Grüne. Die Eltern bemerken, wie hübsch und blühend ihre Tochter geworden ist, und beschließen, einen wohlhabenden Mann für sie zu suchen "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " der bürgerliche Kreislauf der Funktionalisierung beginnt von Neuem."
+						}
+					],
+					"question_segments": [
+						{
+							"type": "text",
+							"text": "Analysiere Franz Kafkas Erzählung 'Die Verwandlung' (1915) und ihre Deutungsebenen: 1. Der berühmte Einstiegssatz & Erzählhaltung:   * « Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheuren Ungeziefer verwandelt. »   * Personale Erzählsituation: Die phantastisch-monströse Verwandlung wird nicht hinterfragt oder dramatisiert, sondern in einem nüchternen, bürokratisch-präzisen Protokollton geschildert (Kafkas Sachlichkeit). Gregors erste Sorge gilt nicht seinem Körper, sondern dem verpassten Zug zur Arbeit! 2. Zentrale Deutungsebenen der Verwandlung:   * 1. Soziologisch / Marxistisch (Entfremdung der Arbeit): Gregor ist als Handelsreisender ein ausgebeutetes Rädchen im kapitalistischen System. Die Verwandlung ist der unbewusste körperliche Streik gegen die unmenschliche Tretmühle.   * 2. Psychoanalytisch (Freud / Vater-Sohn-Konflikt): Gregors Minderwertigkeitsgefühle gegenüber dem übermächtigen, strafenden Vater (Brief an den Vater). Der Vater bewirft ihn mit Äpfeln "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " der faulende Apfel im Rücken als Chiffre tödlicher seelischer Verwundung.   * 3. Existenzphilosophisch: Verlust der menschlichen Identität und Sprache; vollkommene Isolation im eigenen Zimmer, 3. Das Ende und die Erlösung der Familie:   * Schwester Grete verstößt ihn (« Wir müssen versuchen, es loszuwerden »). Nach Gregors stillem Hungertod bricht die Familie auf zu einem Ausflug ins Grüne "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " zynische Lebensbejahung der Familie auf Kosten des geopferten Außenseiters."
+						}
+					],
+					"replaces": [
+						"01K8GCA0000000000000000J02"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAW",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAW",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-mann-hesse-grossepik",
+			"title": "Großepik der Moderne: Mann und Hesse",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mann-hesse-grossepik",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAS",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAX",
+					"slug": "d12-mann-hesse-grossepik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mann-hesse-grossepik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verfall der Tatkraft bei wachsender Sensibilität",
+							"Zunehmende kaufmännische Stärke über Generationen"
+						],
+						"correct_index": 0
+					},
+					"question": "Welcher fundamentale geistesgeschichtliche Zusammenhang prägt den vier Generationen umfassenden Untergang der Lübecker Patrizierfamilie in Thomas Manns Roman 'Buddenbrooks' (1901)?",
+					"concept": "Verfall der Tatkraft bei wachsender Sensibilität",
+					"replaces": [
+						"01K8GCA0000000000000000J03"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAAY",
+					"slug": "d12-mann-hesse-grossepik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mann-hesse-grossepik",
+					"concept": "Moderne Epik 12: Thomas Mann 'Buddenbrooks' (4 Generationen, Dekadenz, Leitmotivtechnik, Bürger vs. Künstler); Hermann Hesse 'Der Steppenwolf' (Harry Haller, Zerrissenheit, Magisches Theater, Humor als Erlösung).",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Thomas Mann: Buddenbrooks – Verfall einer Familie (1901): - Das Dekadenz-Paradoxon:   * Thomas Mann schildert über vier Generationen den Aufstieg und Untergang eines Lübecker Getreidehandelshauses.   * Zentraler Konflikt: Der biologische und wirtschaftliche Niedergang verläuft dialektisch parallel zu einer Verfeinerung des Geistes und der Kunst:     "
+						},
+						{
+							"type": "math",
+							"tex": "\\text{Vitale Gesundheit / Geschäftssinn} \\longleftrightarrow \\text{Krankheit / Ästhetizismus / Musik}",
+							"block": true
+						},
+						{
+							"type": "text",
+							"text": " - Die Generationenabfolge:   1. Ur-Großvater Johann: Vital, pragmatisch, fest im Diesseits verankert.   2. Großvater Johann: Verbindet Geschäft mit protestantischer Frömmigkeit.   3. Senator Thomas Buddenbrook: Trägt die Maske des erfolgreichen Patriziers krampfhaft zur Schau, während sein innerer Lebenswille zerbricht („Ich weiß, daß oft die äußeren, sichtbarlichen Zeichen des Glückes und Erfolges erst dann erscheinen, wenn in Wahrheit alles schon wieder abwärtsgeht.“).   4. Hanno: Zart, überempfindlich, lebt nur für die Klänge Richard Wagners am Klavier. Mit seinem Tod an Typhus erlischt die Firma unwiderruflich. - Stilmittel: Thomas Mann adaptiert Wagners musikalische Leitmotivtechnik für die Prosa (wiederkehrende Gesten, Zitate und Farbassoziationen). 2. Hermann Hesse: Der Steppenwolf (1927): - Die Epochenkrise der Zwischenkriegszeit:   * Der 50-jährige Protagonist Harry Haller leidet an der Kulturkrise der 1920er-Jahre, an Militarismus, Technikwahn und dem seichten Amüsement der bürgerlichen Gesellschaft. - Die seelische Zerrissenheit:   * Haller glaubt, zwei Seelen in seiner Brust zu tragen: Den feinsinnigen Gelehrten (der Goethe und Bach liebt) und den wilden, blutrünstigen, menschenscheuen Steppenwolf. - Die Dekonstruktion der Persönlichkeit im 'Traktat vom Steppenwolf':   * Der Traktat enthüllt, dass die Vorstellung von einem zweigeteilten 'Ich' eine naive Vereinfachung ist: Die menschliche Seele ist ein schillerndes Mosaik aus unzähligen Trieben, Begabungen und Facetten. - Das 'Magische Theater':   * Durch die Bekanntschaft mit der Kurtisane Hermine und dem Saxophonisten Pablo öffnet sich Haller dem sinnlichen Leben. Im surrealen Magischen Theater durchlebt er seine verdrängten Seelenräume (Pazifismus vs. Kriegslust, Erotik, Zähmung des Wolfs).   * Die Botschaft (Mozart als Übervater): Das Leben ist ein kosmisches Spiel. Wahre Meisterschaft liegt nicht in tragischem Weltschmerz, sondern im befreienden göttlichen Humor (« Sie sollen das Lachen lernen, Harry! »)."
+						}
+					],
+					"question_segments": [
+						{
+							"type": "text",
+							"text": "Analysiere Thomas Manns 'Buddenbrooks' und Hermann Hesses 'Der Steppenwolf' als Meisterwerke moderner Krisenerfahrung: 1. Thomas Mann – Buddenbrooks: Verfall einer Familie (1901, Nobelpreis 1929):   * Das 4-Generationen-Schema:     - 1. Generation (Johann d. Ä.): Robuste, heitere Vitalität der Aufklärung.     - 2. Generation (Konsul Johann d. J.): Religiös verbrämte Pflichtauffassung.     - 3. Generation (Thomas Buddenbrook): Nervöse Zerrissenheit zwischen kaufmännischer Repräsentationsfassade und melancholischem Lebensüberdruss (Lektüre von Arthur Schopenhauers Die Welt als Wille und Vorstellung).     - 4. Generation (Hanno Buddenbrook): Vollständige Lebensunfähigkeit, kränklich, hochbegabter Musiker (Wagner-Begeisterung); stirbt als Kind an Typhus "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " Erlöschen der Dynastie.   * Leitmotivtechnik: Musikalische Wiederkehr charakteristischer sprachlicher Formeln (Homersche Epitheta) zur Figurencharakterisierung, 2. Hermann Hesse – Der Steppenwolf (1927):   * Der Identitätskonflikt des Harry Haller: Schmerzhafte Spaltung zwischen bürgerlichem Intellektuellem (Geist, Goethe, Mozart) und triebhaft-einsamem Raubtier (Steppenwolf).   * Der 'Traktat vom Steppenwolf': Dekonstruktion der Einheitsseele – der Mensch besteht nicht aus zwei Seelen, sondern aus tausenden Seelenfragmenten.   * Das 'Magische Theater' (Nur für Verrückte / Eintritt kostet den Verstand): Kathartische Selbsterfahrung durch Rausch, Jazz, Erotik (Hermine) und Humor (Mozart lacht über Hallers Pathos) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " Erlösung durch das Lachen über sich selbst."
+						}
+					],
+					"replaces": [
+						"01K8GCA0000000000000000J04"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAAZ",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAAZ",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-exilliteratur",
+			"title": "Exilliteratur und didaktische Formen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exilliteratur",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAW",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB0",
+					"slug": "d12-exilliteratur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exilliteratur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kritische Distanz statt Mitfühlen",
+							"Vertiefung der Illusion und des Mitgefühls"
+						],
+						"correct_index": 0
+					},
+					"question": "Was bewirkt der Verfremdungseffekt im epischen Theater?",
+					"concept": "Kritische Distanz statt Mitfühlen"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB1",
+					"slug": "d12-exilliteratur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exilliteratur",
+					"concept": "Haltung fordert neue Form",
+					"sample_solution": "Die Erfahrung von Verfolgung macht das Schreiben zur Zeugenschaft und zum Widerstand. Sie nutzt und weiterentwickelt didaktische Formen: Brecht führt das epische Theater der späten Weimarer Republik im Exil weiter und schreibt dort die Aufsätze zum Verfremdungseffekt; die Parabel ist eine eigene, frühere Form der Moderne. Haltung und Form bedingen sich: Die politische Haltung fordert eine wirksame Form.",
+					"question": "Warum politisiert und erneuert das Exil die Literatur zugleich?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAB2",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAB2",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-nachkriegsliteratur",
+			"title": "Nachkriegsliteratur: Trümmer, Kahlschlag und Gruppe 47",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-nachkriegsliteratur",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAAZ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB3",
+					"slug": "d12-nachkriegsliteratur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-nachkriegsliteratur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Knappe Sprache und subjektive Perspektive",
+							"Heroische Pathosformeln des Krieges"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet die Trümmerliteratur der Nachkriegszeit?",
+					"concept": "Knappe Sprache und subjektive Perspektive"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB4",
+					"slug": "d12-nachkriegsliteratur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-nachkriegsliteratur",
+					"concept": "Subjektivität als Medium der Aufarbeitung",
+					"sample_solution": "Weil Schuld nach dem Zivilisationsbruch im einzelnen Leben erfahren wird und die subjektive Perspektive Verantwortung erfahrbar macht statt sie in Kollektivformeln zu verstecken. Die subjektive Perspektive der Trümmerliteratur (Borchert) ist dabei nicht die Neue Subjektivität der 1970er Jahre, die erst nach dem Ende der Gruppe 47 folgt; beide gehören zur Spanne bis zum Mauerfall (2.2.7), nicht zum Programm eines Kreises.",
+					"question": "Warum gehören Aufarbeitung der Vergangenheit und Subjektivität über die Spanne bis zum Mauerfall zusammen, und was unterscheidet Trümmerliteratur von Neuer Subjektivität?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAB5",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAB5",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-ddr-mauerfall",
+			"title": "Literatur in beiden deutschen Staaten bis zum Mauerfall",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ddr-mauerfall",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAB2",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB6",
+					"slug": "d12-ddr-mauerfall-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ddr-mauerfall",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"System- und Gesellschaftskritik und Subjektivität",
+							"Ungebrochener staatlicher Kollektivauftrag"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet die Literatur in beiden deutschen Staaten bis zum Mauerfall?",
+					"concept": "System- und Gesellschaftskritik und Subjektivität"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB7",
+					"slug": "d12-ddr-mauerfall-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ddr-mauerfall",
+					"concept": "Das Einzelne gegen die Kollektiverzählung",
+					"sample_solution": "Weil sie das einzelne Leben gegen Kollektiverzählungen setzt — in der DDR gegen den staatlichen Auftrag, in der BRD gegen die Erfolgserzählung des Wirtschaftswunders. Die subjektive Perspektive zeigt die Risse der offiziellen Erzählung und befragt Gesellschaft am konkreten Leben.",
+					"question": "Warum ist die Hinwendung zur Subjektivität eine Form der Gesellschaftskritik?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAB8",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAB8",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-erinnerungskultur-vorleser",
+			"title": "Erinnerungskultur: Schlinks „Der Vorleser“",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-erinnerungskultur-vorleser",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAB5",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAB9",
+					"slug": "d12-erinnerungskultur-vorleser-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-erinnerungskultur-vorleser",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ihren Analphabetismus",
+							"Ihre Teilnahme am Widerstand"
+						],
+						"correct_index": 0
+					},
+					"question": "Welches existenzielle Geheimnis hütet Hanna Schmitz in Bernhard Schlinks Roman 'Der Vorleser', für dessen Geheimhaltung sie im KZ-Prozess sogar lebenslange Haft auf sich nimmt?",
+					"concept": "Ihren Analphabetismus",
+					"replaces": [
+						"01K8GD90000000000000000J01"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABA",
+					"slug": "d12-erinnerungskultur-vorleser-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-erinnerungskultur-vorleser",
+					"concept": "Schlink 'Der Vorleser' 13: 3 Teile; Analphabetismus als Scham/Triebfeder; moralisches Dilemma der 68er-Generation (Verurteilung vs. Liebe zur Tätergeneration); Gedächtnistheorie nach Jan/Aleida Assmann (kommunikatives vs. kulturelles Gedächtnis).",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Der Aufbau und die Kernhandlung von Bernhard Schlinks 'Der Vorleser' (1995): - Teil 1: Die adoleszente Initiation:   * Der an Gelbsucht erkrankte Michael Berg verliebt sich in die viel ältere Hanna Schmitz. Vor jedem intimen Zusammensein etabliert Hanna ein festes Ritual: Michael muss ihr aus Klassikern (Goethes Iphigenie, Homers Odyssee, Keller) vorlesen. Eines Tages verschwindet Hanna spurlos. - Teil 2: Die Konfrontation im Gerichtssaal:   * Jahre später beobachtet Michael als Jurastudent die Frankfurter Auschwitz-Prozesse. Hanna ist angeklagt: Als KZ-Aufseherin ließ sie während eines Bombenangriffs hunderte jüdische Frauen in einer brennenden Kirche qualvoll verbrennen, statt die Türen aufzuschließen.   * Als ein Gutachten über den schriftlichen Einsatzbericht gefordert wird, gesteht Hanna wahrheitswidrig die alleinige Autorschaft, nur um nicht als Analphabetin enttarnt zu werden "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " Urteil: Lebenslängliche Haft. - Teil 3: Reifung, Distanz und Sühne:   * Michael schickt ihr jahrelang besprochene Kassetten ins Gefängnis. Hanna lernt anhand der Kassetten eigenständig lesen und schreiben. Kurz vor der Begnadigung nimmt sie sich das Leben. 2. Die ethischen und psychologischen Hauptmotive: - 1. Das Dilemma der zweiten Generation (Verstehen vs. Verurteilen):   * Michael verkörpert die deutsche Nachkriegsgeneration der 68er. Er steht vor einer unlösbaren moralischen Zerrissenheit:     "
+						},
+						{
+							"type": "math",
+							"tex": "\\mathbf{\\text{Liebe zu einem geliebten Menschen} \\longleftrightarrow \\text{Abscheu vor den monströsen Taten desselben Menschen}}",
+							"block": true
+						},
+						{
+							"type": "text",
+							"text": "   * « Ich wollte Hannas Verbrechen zugleich verstehen und verurteilen. Aber es war dafür zu furchtbar [...] Wenn ich nicht verstand, konnte ich nicht verurteilen; wenn ich verurteilte, konnte ich nicht verstehen. » - 2. Der Analphabetismus als universelle Metapher:   * Hannas Buchstabenschwäche steht sinnbildlich für ihre moralische Blindheit und Unmündigkeit (im Kantischen Sinne). Sie funktionierte als bürokratisches Rädchen im NS-Mordapparat, ohne je selbstständig über Recht und Unrecht nachzudenken (Banalität des Bösen nach Hannah Arendt). 3. Erinnerungskultur: Das Konzept von Jan und Aleida Assmann: - Das Kommunikative Gedächtnis:   * Basiert auf mündlichen Erzählungen im generationellen Austausch (Familie, Zeitzeugen). Reicht maximal 3 bis 4 Generationen (ca. 80–100 Jahre) zurück. Mit dem heutigen Sterben der letzten Holocaust-Überlebenden bricht diese Phase unwiderruflich weg. - Das Kulturelle Gedächtnis:   * Fixierung in stabilen Symbolen, Riten, Gedenkstätten, Geschichtsbüchern und **literarischen Meisterwerken wie *Der Vorleser***. Literatur fungiert als unentbehrliches Medium, um historische Schuld nicht abstrakt verblassen zu lassen, sondern für nachfolgende Generationen emotional und moralisch erfahrbar zu halten."
+						}
+					],
+					"question_segments": [
+						{
+							"type": "text",
+							"text": "Analysiere Bernhard Schlinks Roman 'Der Vorleser' (1995) im Kontext der deutschen Erinnerungskultur: 1. Dreiteiliger Romanaufbau:   * Teil 1 (Liebesgeschichte Ende 1950er): Intime Beziehung zwischen dem 15-jährigen Schüler Michael Berg und der 36-jährigen Straßenbahnschaffnerin Hanna Schmitz; Ritual des Vorlesens vor dem Liebesakt; Hannas plötzliches Verschwinden.   * Teil 2 (Der KZ-Prozess Ende 1960er): Michael als Jurastudent erlebt Hanna auf der Anklagebank (Aufseherin bei der Bombennacht in der brennenden Kirche). Hanna übernimmt aus Scham über ihren Analphabetismus die Hauptschuld am Bericht "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies",
+							"speech": "daraus folgt"
+						},
+						{
+							"type": "text",
+							"text": " lebenslange Haft. Michaels ethische Zerreißprobe: Schweigen oder Eingreifen?   * Teil 3 (Gefängnisjahre & Nachleben): Michael bespricht Tonkassetten mit Weltliteratur; Hanna lernt im Gefängnis lesen und schreiben; Suizid Hannas am Tag vor ihrer Entlassung; Michaels Vermächtnis, 2. Das generationelle Schuld- und Schamproblem der 68er-Generation:   * Die 'zweite Generation' will die Verbrechen der Elterngeneration aufdecken und verurteilen, ist aber emotional und liebend an diese Tätergeneration gebunden (sinngemäß: Die zweite Generation liebte ihre Eltern und verachtete sie zugleich).   * Hannas Analphabetismus als Metapher für moralischen und geistigen Analphabetismus (mangelnde Urteilskraft, unreflektiertes Pflichterfüllen im NS-System), 3. Erinnerungskultur nach Jan und Aleida Assmann:   * Kommunikatives Gedächtnis (Alltagsüberlieferung über ca. 80–100 Jahre / 3 Generationen, stirbt mit den Zeitzeugen) "
+						},
+						{
+							"type": "math",
+							"tex": "\\rightarrow",
+							"speech": "führt zu"
+						},
+						{
+							"type": "text",
+							"text": " Übergang in das institutionalisierte Kulturelle Gedächtnis (Literatur, Denkmäler, Archive)."
+						}
+					],
+					"replaces": [
+						"01K8GD90000000000000000J02"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABB",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABB",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-gegenwartsliteratur-kehlmann",
+			"title": "Gegenwartsliteratur: Kehlmann und die Postmoderne",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gegenwartsliteratur-kehlmann",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAB8",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABC",
+					"slug": "d12-gegenwartsliteratur-kehlmann-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gegenwartsliteratur-kehlmann",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Indirekte Rede im Konjunktiv I",
+							"Durchgehende direkte Rede im Imperativ"
+						],
+						"correct_index": 0
+					},
+					"question": "Welches stilistische Kennzeichen verwendet Daniel Kehlmann in seinem Erfolgsroman 'Die Vermessung der Welt' (2005) konsequent für fast die gesamte wörtliche Rede der Protagonisten Humboldt und Gauß?",
+					"concept": "Indirekte Rede im Konjunktiv I",
+					"replaces": [
+						"01K8GD90000000000000000J03"
+					]
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABD",
+					"slug": "d12-gegenwartsliteratur-kehlmann-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gegenwartsliteratur-kehlmann",
+					"concept": "Postmoderne 13: Kehlmann 'Die Vermessung der Welt' (Doppelbiographie Humboldt vs. Gauß, Konjunktiv I, Entmystifizierung des Geniekults); Postdramatisches Theater nach Hans-Thies Lehmann (Auflösung von Figur/Handlung, Textflächen, Performativität).",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Daniel Kehlmann: Die Vermessung der Welt (2005) als postmoderner Bestseller: - Das komplementäre Gegensatzpaar der Aufklärung:   * 1. Alexander von Humboldt (Der Empiriker):     - Reist rastlos um die halbe Welt (Orinoko, Chimborazo), sammelt hunderttausende Pflanzen, misst Temperatur, Erdmagnetismus und Luftdruck mit barometrischen Instrumenten. Verkörpert die praktische, preußisch-disziplinierte Naturforschung.   * 2. Carl Friedrich Gauß (Der theoretische Geist):     - Ein Misanthrop und Einzelgänger, der Reisen hasst. Er beweist fundamentale Sätze der Zahlentheorie (Disquisitiones Arithmeticae), erfindet die Normalverteilung und die nichteuklidische Geometrie rein am Schreibtisch. - Postmoderne Erzählstrategien:   * 1. Entzauberung des Geniekults: Kehlmann zeigt die Heroen des deutschen Geisteslebens in ihrer ganzen menschlichen Lächerlichkeit, Schrulligkeit und Beziehungsunfähigkeit.   * 2. Die Ästhetik des Konjunktivs: Indem Kehlmann fast alle Dialoge in die indirekte Rede (Konjunktiv I) setzt (« Er sagte, er habe noch nie einen solchen Narren gesehen »), etabliert er einen unverkennbaren, feinsinnigen Tonfall ironischer Heiterkeit.   * 3. Pastiche und Intertextualität: Spielerische Zitate und Verweise auf Kant, Goethe und die deutsche Romantik, ohne deren Pathos zu teilen. 2. Das Postdramatische Theater (Hans-Thies Lehmann, 1999): - Das Ende des traditionellen Dramas:   * Seit den 1990er-Jahren emanzipiert sich das Theater von der Herrschaft des literarischen Textes ('Theater ohne Textbuch'). - Die konstitutiven Strukturmerkmale:   * 1. Auflösung der dramatischen Handlung: Kein klassischer 5-Akt-Aufbau (Exposition "
+						},
+						{
+							"type": "math",
+							"tex": "\\to"
+						},
+						{
+							"type": "text",
+							"text": " Höhepunkt "
+						},
+						{
+							"type": "math",
+							"tex": "\\to"
+						},
+						{
+							"type": "text",
+							"text": " Katastrophe); stattdessen Collagen, Bildwelten und Assoziationsketten.   * 2. Auflösung der psychologischen Figur: Schauspieler verkörpern keine 'Rollen' mehr, in die sie sich einfühlen; stattdessen sprechen sie als Performer kollektive Textflächen (wie bei Elfriede Jelinek oder René Pollesch).   * 3. Präsenz und Performativität: Der Theaterraum wird zum realen Erfahrungsraum, in dem die Trennung von Bühne und Zuschauerraum aufgehoben wird (z. B. Rimini Protokoll).   * 4. Multimediale Polyphonie: Gleichzeitigkeit von Video-Projektionen, Sounddesign und Live-Aktionen dekonstruiert den linearen Wahrnehmungsfluss."
+						}
+					],
+					"question": "Analysiere Daniel Kehlmanns 'Die Vermessung der Welt' und die Merkmale des Postdramatischen Theaters: 1. Daniel Kehlmann – Die Vermessung der Welt (2005):   * Die antipodische Doppelbiographie:     - Alexander von Humboldt: Der empirische Weltreisende; quält sich durch den südamerikanischen Dschungel, vermisst jeden Berg und vermisst dabei das emotionale Leben.     - Carl Friedrich Gauß: Das mathematische Genie im Lehnstuhl; verlässt Göttingen kaum, berechnet die Welt im Kopf, leidet unter der Begrenztheit der Mitmenschen.   * Postmoderne Poetik:     - Entmystifizierung von Genies: Bruch mit dem klassischen Geniekult der Weimarer Klassik (Gauß im Bordell, Humboldt zählt Läuse).     - Konsequenter Konjunktiv I / Indirekte Rede: Erzeugt eine humorvolle, distanzierte Brechung des Geschehens.     - Spiel mit Fiktion und Realität: Historische Fakten werden frei montiert und parodiert, 2. Das Postdramatische Theater (nach Hans-Thies Lehmann, 1999):   * Abkehr vom klassischen Aristotelischen Drama (keine geschlossene Handlung, keine festen Figuren mit psychologischer Motivation, kein Spannungsbogen mit Katharsis).   * Merkmale:     - Textfläche & Chor: Sprache als rhythmisches Klangmaterial (z. B. Elfriede Jelinek).     - Performativität: Die Aufführung als einmaliges, körperliches Live-Ereignis; Einbeziehung des Publikums.     - Multimedialität: Einsatz von Live-Kameras, Videoinstallationen und Mikrofonen auf der Bühne.",
+					"replaces": [
+						"01K8GD90000000000000000J04"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABE",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABE",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-motive-vergleichen",
+			"title": "Themen, Motive und Strukturen über Epochen vergleichen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-motive-vergleichen",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABB",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABF",
+					"slug": "d12-motive-vergleichen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-motive-vergleichen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gemeinsame Kriterien wie Struktur, Sprache, Deutung",
+							"Beliebiger Vergleich ohne Kriterien"
+						],
+						"correct_index": 0
+					},
+					"question": "Was macht ein Motivvergleich zwischen Epochen aussagekräftig?",
+					"concept": "Gemeinsame Kriterien wie Struktur, Sprache, Deutung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABG",
+					"slug": "d12-motive-vergleichen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-motive-vergleichen",
+					"concept": "Epochale Prägung von Deutung und Form",
+					"sample_solution": "Dass Epochen nicht nur Themen, sondern deren Deutung und Gestaltung prägen. Dasselbe Motiv erscheint in verschiedener Struktur, Sprache und Deutung; der Vergleich an gemeinsamen Kriterien macht den epochalen Wandel sichtbar.",
+					"question": "Was zeigt ein Motivvergleich über die Epochen aus?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABH",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABH",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-orientierungswissen-kuenste",
+			"title": "Literatur im Verbund mit anderen Künsten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-orientierungswissen-kuenste",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABE",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABJ",
+					"slug": "d12-orientierungswissen-kuenste-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-orientierungswissen-kuenste",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Texte mit anderen Künsten und Fächern verbinden",
+							"Literatur isoliert von anderen Künsten lesen"
+						],
+						"correct_index": 0
+					},
+					"question": "Wie erweiterst du dein literatur- und kulturhistorisches Orientierungswissen?",
+					"concept": "Texte mit anderen Künsten und Fächern verbinden"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABK",
+					"slug": "d12-orientierungswissen-kuenste-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-orientierungswissen-kuenste",
+					"concept": "Vertiefung mit Rückbindung an den Text",
+					"sample_solution": "Der Verbund erschließt die kulturelle Prägung eines Textes und vertieft die Deutung, etwa durch Musik oder Psychoanalyse. Seine Grenze: Er darf die Textlektüre nicht ersetzen; jede Deutung muss am Text rückgebunden werden, sonst wird sie zur bloßen Assoziation.",
+					"question": "Warum ist der Verbund mit anderen Künsten für die Interpretation wichtig, und wo liegt seine Grenze?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABM",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABM",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-epochen-kanon",
+			"title": "Epocheneinteilung und Kanonisierung kritisch prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-kanon",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABH",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABN",
+					"slug": "d12-epochen-kanon-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-kanon",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gemachte, veränderbare Konstrukte",
+							"Natürliche, unveränderliche Ordnung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was sind Epocheneinteilung und Kanon?",
+					"concept": "Gemachte, veränderbare Konstrukte"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABP",
+					"slug": "d12-epochen-kanon-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-epochen-kanon",
+					"concept": "Orientierung ohne Ausschließung",
+					"sample_solution": "Weil ein Kanon Orientierung und gemeinsame Bezüge stiften soll, aber als Auswahl stets anderes ausschließt. Bleibt er starr, erstarrt er zur ausschließenden Ordnung; durchlässig und revidierbar macht er ausgeschlossene Stimmen sichtbar und hält Literaturgeschichte vielfältig.",
+					"question": "Warum muss der literarische Kanon durchlässig und revidierbar bleiben?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABQ",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABQ",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-aesthetische-qualitaet",
+			"title": "Ästhetische Qualität von Texten bewerten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-aesthetische-qualitaet",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABM",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABR",
+					"slug": "d12-aesthetische-qualitaet-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-aesthetische-qualitaet",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Inhaltliche, formale, sprachliche und poetologische Kriterien",
+							"Nur nach persönlichem Gefallen"
+						],
+						"correct_index": 0
+					},
+					"question": "Auf welcher Grundlage bewertest du die ästhetische Qualität eines Textes?",
+					"concept": "Inhaltliche, formale, sprachliche und poetologische Kriterien"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABS",
+					"slug": "d12-aesthetische-qualitaet-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-aesthetische-qualitaet",
+					"concept": "Gefallen gegen begründetes Urteil",
+					"sample_solution": "Weil Gefallen auf vertrautem Klang oder Stimmung beruhen kann, nicht auf Qualität. Die kriteriengeleitete Bewertung macht das Urteil nachvollziehbar und deckt auf, ob die Präferenz dem Text standhält; auch die Rezeptionsbedingungen fließen ein.",
+					"question": "Warum musst du bei der ästhetischen Bewertung deine eigenen Präferenzen prüfen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABT",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABT",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-gestaltend-produktiv",
+			"title": "Gestaltend und produktiv mit Literatur umgehen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gestaltend-produktiv",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABQ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABV",
+					"slug": "d12-gestaltend-produktiv-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gestaltend-produktiv",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Originalentscheidungen nachvollziehen",
+							"Den Text durch eine beliebige Geschichte ersetzen"
+						],
+						"correct_index": 0
+					},
+					"question": "Was vertieft das Textverständnis beim gestaltenden und produktiven Arbeiten?",
+					"concept": "Originalentscheidungen nachvollziehen"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABW",
+					"slug": "d12-gestaltend-produktiv-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-gestaltend-produktiv",
+					"concept": "Nachvollziehen macht Wirkung erfahrbar",
+					"sample_solution": "Weil es zwingt, die Entscheidungen des Textes nachzuvollziehen und ihre Wirkung zu erfahren. Die begründete Analyse bleibt nötig, um die Umgestaltung prüfbar zu machen; Produktivität ist eine Weise der Analyse, nicht ihr Ersatz.",
+					"question": "Warum vertieft produktives Umgestalten die Analyse, statt sie zu ersetzen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GABX",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GABX",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-ganzschriften-lektuere",
+			"title": "Ganzschriften quer durch die Epochen lesen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ganzschriften-lektuere",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GABT",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABY",
+					"slug": "d12-ganzschriften-lektuere-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ganzschriften-lektuere",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mindestens fünf, quer durch Epochen und Gattungen",
+							"Fünf Werke derselben Epoche und Gattung"
+						],
+						"correct_index": 0
+					},
+					"question": "Wie viele Ganzschriften und mit welcher Verteilung verlangt der Lehrplan?",
+					"concept": "Mindestens fünf, quer durch Epochen und Gattungen"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GABZ",
+					"slug": "d12-ganzschriften-lektuere-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ganzschriften-lektuere",
+					"concept": "Zusammenhang und Dauer des Werks",
+					"sample_solution": "Weil sie Aufbau, Entwicklung und Wirkung eines ganzen Werks erfahrbar machen, die ein Auszug nicht zeigt. Man liest im Zusammenhang und erlebt die Dauer; eine Ganzschrift kann durch eine Graphic Novel oder einen Film ersetzt werden, wenn dieser eine tragfähige Deutung bietet.",
+					"question": "Warum ermöglichen Ganzschriften ein anderes Leseerlebnis als Auszüge?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAC0",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAC0",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-theorietexte-diskurs",
+			"title": "Theorie- und Philosophietexte für den Diskurs auswerten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-theorietexte-diskurs",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GA9Y",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC1",
+					"slug": "d12-theorietexte-diskurs-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-theorietexte-diskurs",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kategorien für Deutung und Schreiben",
+							"Nur eine Inhaltsangabe ohne Anwendung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was gewinnst du aus der Auswertung von Theorie- und Philosophietexten?",
+					"concept": "Kategorien für Deutung und Schreiben"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC2",
+					"slug": "d12-theorietexte-diskurs-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-theorietexte-diskurs",
+					"concept": "Begriffe schärfen, Text bleibt Prüfstein",
+					"sample_solution": "Sie liefern Begriffe und Kategorien, mit denen man Literatur präzise deutet und begründet argumentiert. Die Grenze: Eine Kategorie darf dem Text nicht aufgedrängt werden, sondern muss sich am Text bewähren und die Mehrdeutigkeit wahren.",
+					"question": "Warum erweitern Theorietexte die Diskursfähigkeit, und wo liegt die Grenze ihrer Anwendung?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAC3",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAC3",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-sachtext-analyse",
+			"title": "Anspruchsvolle pragmatische Texte analysieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtext-analyse",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAC0",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC4",
+					"slug": "d12-sachtext-analyse-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtext-analyse",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Inhalt, Intention, Adressat, Argumentation und Gestaltung",
+							"Nur die Wortzahl und die Überschrift"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Aspekte erschließt die Sachtextanalyse?",
+					"concept": "Inhalt, Intention, Adressat, Argumentation und Gestaltung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC5",
+					"slug": "d12-sachtext-analyse-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtext-analyse",
+					"concept": "Gestaltung trägt die Absicht",
+					"sample_solution": "Weil die Wirkung eines pragmatischen Textes aus dem Zusammenspiel von Inhalt, Intention, Adressat, Argumentation und Gestaltung entsteht. Nur den Inhalt wiederzugeben verfehlt, wie der Text wirkt und welche Absicht die Mittel tragen.",
+					"question": "Warum erklärt die Sachtextanalyse das Zusammenwirken der Mittel statt nur den Inhalt?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAC6",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAC6",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-qualitaet-framing",
+			"title": "Textqualität, Framing und Geltungsansprüche prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-qualitaet-framing",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAC3",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC7",
+					"slug": "d12-qualitaet-framing-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-qualitaet-framing",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Deutungsrahmen, der die Wirkung prägt",
+							"Die wörtliche Wiedergabe eines Sachverhalts"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist Framing?",
+					"concept": "Ein Deutungsrahmen, der die Wirkung prägt"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAC8",
+					"slug": "d12-qualitaet-framing-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-qualitaet-framing",
+					"concept": "Geltungsansprüche prüfen und vergleichen",
+					"sample_solution": "Ich prüfe die Geltungsansprüche und Deutungsmuster (Narrative, Framing, Agenda-Setting), vergleiche themengleiche Texte kriteriengeleitet und reflektiere meine Werthaltungen. So erkenne ich die Rahmen und urteile nach der Sache statt einem Frame zu folgen.",
+					"question": "Wie entwickelst du im Textvergleich einen eigenen Standpunkt statt einem Frame zu folgen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAC9",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAC9",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-medien-recherche-quellen",
+			"title": "Medien und Quellen kritisch für Recherche nutzen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-recherche-quellen",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAC6",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACA",
+					"slug": "d12-medien-recherche-quellen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-recherche-quellen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Autorenschaft, Belegtheit, Aktualität und Interesse",
+							"Nur nach Design und Bilderzahl"
+						],
+						"correct_index": 0
+					},
+					"question": "Nach welchen Kriterien bewertest du die Qualität digitaler Quellen?",
+					"concept": "Autorenschaft, Belegtheit, Aktualität und Interesse"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACB",
+					"slug": "d12-medien-recherche-quellen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-medien-recherche-quellen",
+					"concept": "Prüfung statt Verstärkung",
+					"sample_solution": "Weil sie Quellen nach Autorenschaft, Beleg, Aktualität und Interesse prüft, statt der Verstärkung zu folgen, und so geprüfte statt manipulierte Meinungen bildet. Bibliotheken und Hochschulen geben als kuratierte Anker Orientierung in der Informationsflut.",
+					"question": "Warum schützt verantwortungsbewusste Mediennutzung die eigene Meinungsbildung?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACC",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACC",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-mediengesellschaft-reflexion",
+			"title": "Mediengesellschaft und eigene Mediennutzung reflektieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mediengesellschaft-reflexion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAC9",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACD",
+					"slug": "d12-mediengesellschaft-reflexion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mediengesellschaft-reflexion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vorzüge und Probleme und eigene Nutzung reflektieren",
+							"Passiv konsumieren und verstärken"
+						],
+						"correct_index": 0
+					},
+					"question": "Was verlangt mündiges Handeln in der Mediengesellschaft?",
+					"concept": "Vorzüge und Probleme und eigene Nutzung reflektieren"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACE",
+					"slug": "d12-mediengesellschaft-reflexion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mediengesellschaft-reflexion",
+					"concept": "Prüfen vor Konsum und Teilen",
+					"sample_solution": "Als Konsument prüfe ich Quellen und suche Gegenperspektiven; als Produzent prüfe ich vor dem Teilen und verstärke keine Empörung. Bewusste Nutzungsregeln schützen Zeit und Aufmerksamkeit und machen aus passivem Konsum mündiges Handeln.",
+					"question": "Wie handelst du als Produzent und Konsument von Informationen verantwortlich?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACF",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACF",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-film-multimediale-texte",
+			"title": "Filmische und multimediale Texte analysieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-film-multimediale-texte",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACC",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACG",
+					"slug": "d12-film-multimediale-texte-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-film-multimediale-texte",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einstellung, Schnitt, Ton und Mise-en-scène",
+							"Nur die Handlung und die Länge"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Mittel tragen die Bedeutung eines Films?",
+					"concept": "Einstellung, Schnitt, Ton und Mise-en-scène"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACH",
+					"slug": "d12-film-multimediale-texte-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-film-multimediale-texte",
+					"concept": "Form trägt Bedeutung und wird geprüft",
+					"sample_solution": "Alle fragen nach dem Zusammenwirken von Inhalt, Gestaltung und Intention und nach der Wirkung; die Form trägt die Bedeutung. Mediale Formen verlangen eigene Kategorien, aber das Prinzip bleibt, eine Deutungshypothese am Werk zu prüfen.",
+					"question": "Was haben filmische, grafische und Schrifttextanalyse gemeinsam?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACJ",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACJ",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-grundformen-kombinieren",
+			"title": "Grundformen des Schreibens sicher kombinieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grundformen-kombinieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACK",
+					"slug": "d12-grundformen-kombinieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grundformen-kombinieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Erzählen, Informieren, Argumentieren, Beschreiben",
+							"Nur Auswendiglernen und Abschreiben"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche Grundformen des Schreibens kombinierst du nach Schreibziel?",
+					"concept": "Erzählen, Informieren, Argumentieren, Beschreiben"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACM",
+					"slug": "d12-grundformen-kombinieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grundformen-kombinieren",
+					"concept": "Bewusste Ordnung und Kohärenz",
+					"sample_solution": "Die Formen werden bewusst nach Schreibziel geordnet, jede leistet ihren Beitrag, und sie verbinden sich zu einem kohärenten Ganzen mit klarer Linie, statt ununterschieden vermisch zu werden.",
+					"question": "Was macht eine gelungene Kombination der Grundformen bei einer komplexen Schreibaufgabe aus?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACN",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACN",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-kohaerenz-kohaesion",
+			"title": "Kohärenz und Kohäsion sprachlich herstellen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kohaerenz-kohaesion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACJ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACP",
+					"slug": "d12-kohaerenz-kohaesion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kohaerenz-kohaesion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gedanklicher Zusammenhalt vs. sprachliche Verknüpfung",
+							"Beide sind dasselbe ohne Unterschied"
+						],
+						"correct_index": 0
+					},
+					"question": "Was unterscheidet Kohärenz von Kohäsion?",
+					"concept": "Gedanklicher Zusammenhalt vs. sprachliche Verknüpfung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACQ",
+					"slug": "d12-kohaerenz-kohaesion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kohaerenz-kohaesion",
+					"concept": "Logik plus Konnektoren und Wiederaufnahme",
+					"sample_solution": "Kohärenz durch eine klare gedanklich-logische Linie, Kohäsion durch Konnektoren, Wiederaufnahme, Pro-Formen, Tempusfolge und variable Syntax. Die sprachlichen Mittel machen den gedanklichen Zusammenhalt lesbar.",
+					"question": "Wie stellst du Kohärenz und Kohäsion in einem Text sprachlich her?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACR",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACR",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-mitschrift-struktur",
+			"title": "Strukturierte Mitschriften auch formalisiert anfertigen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mitschrift-struktur",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACN",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACS",
+					"slug": "d12-mitschrift-struktur-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mitschrift-struktur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hierarchische Ordnung und Verdichtung",
+							"Wörtliches Protokoll jedes Wortes"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet eine strukturierte Mitschrift?",
+					"concept": "Hierarchische Ordnung und Verdichtung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACT",
+					"slug": "d12-mitschrift-struktur-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-mitschrift-struktur",
+					"concept": "Ordnung mit eigenem Nachdenken",
+					"sample_solution": "Sie zwingt, das Wesentliche zu ordnen und zu verdichten, und erlaubt spätere Rekonstruktion. Ihre Grenze: Sie ersetzt nicht das eigene Nachdenken und die kritische Prüfung, denn eine Mitschrift fixiert auch Falsches, wenn man sie unkritisch übernimmt.",
+					"question": "Warum verbessert eine formalisierte Mitschrift Verständnis und Verwendung, und wo liegt ihre Grenze?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACV",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACV",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-exzerpt-zitate-quellen",
+			"title": "Exzerpieren, Belege zitieren und Quellen nachweisen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exzerpt-zitate-quellen",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACR",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACW",
+					"slug": "d12-exzerpt-zitate-quellen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exzerpt-zitate-quellen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kennzeichnung und Quellennachweis",
+							"Fremdes Wissen ohne Angabe übernehmen"
+						],
+						"correct_index": 0
+					},
+					"question": "Was verlangt methodisch korrektes Zitieren?",
+					"concept": "Kennzeichnung und Quellennachweis"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACX",
+					"slug": "d12-exzerpt-zitate-quellen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-exzerpt-zitate-quellen",
+					"concept": "Der Quellennachweis",
+					"sample_solution": "Eine Paraphrase gibt fremdes Wissen in eigenen Worten wieder und weist die Quelle nach; ein Plagiat übernimmt fremdes Wissen ohne Nachweis. Der Unterschied liegt im Nachweis, nicht in den Worten — auch eine gut formulierte Paraphrase ohne Quelle ist ein Plagiat.",
+					"question": "Was unterscheidet eine Paraphrase von einem Plagiat?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GACY",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GACY",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-textverarbeitung-digital",
+			"title": "Textverarbeitungs- und Präsentationsprogramme gewandt nutzen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textverarbeitung-digital",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACV",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GACZ",
+					"slug": "d12-textverarbeitung-digital-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textverarbeitung-digital",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Konsistente Struktur und nachvollziehbare Überarbeitung",
+							"Automatisches Schreiben des Inhalts"
+						],
+						"correct_index": 0
+					},
+					"question": "Was leisten Formatvorlagen und Versionsverlauf beim Schreiben?",
+					"concept": "Konsistente Struktur und nachvollziehbare Überarbeitung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD0",
+					"slug": "d12-textverarbeitung-digital-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textverarbeitung-digital",
+					"concept": "Unterstützung ersetzt nicht das Denken",
+					"sample_solution": "Sie machen Überarbeitung reversibel, Gliederung konsistent und Zusammenarbeit möglich, ersetzen aber nicht das inhaltliche Denken, die Argumentation und die Quellenprüfung. Qualität entsteht im Denken, nicht in der Formatierung.",
+					"question": "Wo liegt die Grenze digitaler Schreibwerkzeuge?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAD1",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAD1",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-planen-gliederung",
+			"title": "Texte adressatengerecht planen und formal gliedern",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-planen-gliederung",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GACY",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD2",
+					"slug": "d12-planen-gliederung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-planen-gliederung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Schreibziel, Adressat und thematische Entfaltung",
+							"Nur die Wahl der Schriftart"
+						],
+						"correct_index": 0
+					},
+					"question": "Was gehört zur adressatengerechten Textplanung?",
+					"concept": "Schreibziel, Adressat und thematische Entfaltung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD3",
+					"slug": "d12-planen-gliederung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-planen-gliederung",
+					"concept": "Logik prüfbar machen",
+					"sample_solution": "Weil sie die Gedankenführung sichtbar macht und Lücken und Sprünge aufdeckt, bevor sie im Text stehen. Sie ist ein Gerüst, das Ordnung gibt, aber während des Schreibens geprüft und angepasst werden darf, um nicht zu erstarren.",
+					"question": "Warum verbessert eine Gliederung vor dem Schreiben die Textqualität?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAD4",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAD4",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-thematische-entfaltung",
+			"title": "Thematische Entfaltung textsortengerecht wählen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-thematische-entfaltung",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAD1",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD5",
+					"slug": "d12-thematische-entfaltung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-thematische-entfaltung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Linear, dialektisch, aspektorientiert, assoziativ",
+							"Für jede Textsorte dieselbe Entfaltung"
+						],
+						"correct_index": 0
+					},
+					"question": "Welche thematischen Entfaltungen wählst du nach Schreibziel?",
+					"concept": "Linear, dialektisch, aspektorientiert, assoziativ"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD6",
+					"slug": "d12-thematische-entfaltung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-thematische-entfaltung",
+					"concept": "Erkunden statt Entscheiden",
+					"sample_solution": "Wenn das Ziel eine suchende, persönliche Reflexion ist, die Umwege und Perspektiven zulässt, etwa im Essay, statt eine feste These linear zu begründen. Die Entfaltung folgt dem Schreibziel.",
+					"question": "Wann ist eine assoziative Entfaltung einer linearen vorzuziehen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GAD7",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GAD7",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-informieren-definieren",
+			"title": "Informierende Texte schreiben und Begriffe definieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-informieren-definieren",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAD4",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD8",
+					"slug": "d12-informieren-definieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-informieren-definieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Durch Oberbegriff und unterscheidende Merkmale",
+							"Durch bloße Wiederholung des Wortes"
+						],
+						"correct_index": 0
+					},
+					"question": "Wie definierst du einen Begriff präzise?",
+					"concept": "Durch Oberbegriff und unterscheidende Merkmale"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GAD9",
+					"slug": "d12-informieren-definieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-informieren-definieren",
+					"concept": "Erklären statt Material anhäufen",
+					"sample_solution": "Weil er einen Sachverhalt erklären soll, nicht nur Material sammeln; ohne eigene Ordnung bleibt er unverständlich. Die Definition legt den Begriff präzise fest, die kohärente Darstellung erklärt den Zusammenhang adressatengerecht.",
+					"question": "Warum muss ein informierender Text eigenständig und kohärent sein?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GADA",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GADA",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-sachtextanalyse-schreiben",
+			"title": "Anspruchsvolle pragmatische Texte schriftlich analysieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtextanalyse-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GAC3",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADB",
+					"slug": "d12-sachtextanalyse-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtextanalyse-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Begründete Untersuchung des Zusammenwirkens",
+							"Ausführlicheres Nacherzählen des Inhalts"
+						],
+						"correct_index": 0
+					},
+					"question": "Was leistet die schriftliche Sachtextanalyse gegenüber der Inhaltsangabe?",
+					"concept": "Begründete Untersuchung des Zusammenwirkens"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADC",
+					"slug": "d12-sachtextanalyse-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sachtextanalyse-schreiben",
+					"concept": "Wirkung im Kontrast sichtbar",
+					"sample_solution": "Weil der Vergleich die Wirkung gleicher Mittel bei verschiedener Intention im Kontrast sichtbar macht und die eigene Position schärft. Ohne Vergleich bleibt die Untersuchung bei einem Text stehen und übersieht die Alternativen.",
+					"question": "Warum vertieft ein Textvergleich die schriftliche Sachtextanalyse?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GADD",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GADD",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-literatur-interpretieren",
+			"title": "Anspruchsvolle literarische Texte schriftlich interpretieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-interpretieren",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GA9V",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADE",
+					"slug": "d12-literatur-interpretieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-interpretieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine am Text begründete Deutungshypothese",
+							"Eine freie Assoziation ohne Textbezug"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist das Zentrum einer schriftlichen literarischen Interpretation?",
+					"concept": "Eine am Text begründete Deutungshypothese"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADF",
+					"slug": "d12-literatur-interpretieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-literatur-interpretieren",
+					"concept": "Besondere Prägung im Kontrast",
+					"sample_solution": "Weil der Vergleich die besondere Prägung eines Textes im Kontrast sichtbar macht und die Deutungshypothese schärft. Er zeigt, was den Text gegenüber einem anderen auszeichnet, statt die Deutung bei einem Text stehen zu lassen.",
+					"question": "Warum vertieft ein Textvergleich die literarische Interpretation?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6EX71P089N3KT4GADG",
+			"atom_uri": "urn:zam:atom:01M9GRYE6EX71P089N3KT4GADG",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-eroertern-kommentar-essay",
+			"title": "Argumentierend erörtern, kommentieren und essayistisch schreiben",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-eroertern-kommentar-essay",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GADD",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADH",
+					"slug": "d12-eroertern-kommentar-essay-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-eroertern-kommentar-essay",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Pro, Contra, Einräumung und Abwägung",
+							"Pauschalurteil ohne Gegenargumente"
+						],
+						"correct_index": 0
+					},
+					"question": "Was kennzeichnet eine dialektische Erörterung?",
+					"concept": "Pro, Contra, Einräumung und Abwägung"
+				},
+				{
+					"id": "01M9GRYE6EX71P089N3KT4GADJ",
+					"slug": "d12-eroertern-kommentar-essay-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-eroertern-kommentar-essay",
+					"concept": "Fairness und Stichhaltigkeit",
+					"sample_solution": "Weil sie die eigene Position gegen Gegenargumente bewähren, Fehlschlüsse und Pauschalurteile vermeiden und die Abwägung tragfähig machen. Die Einräumung zeigt Fairness und Differenzierung und stärkt den eigenen Standpunkt.",
+					"question": "Warum sind Einräumungen und geprüfte Argumente für argumentierende Texte wichtig?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H66W",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H66W",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-ueberarbeiten-kriterien",
+			"title": "Texte kriteriengeleitet überarbeiten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-kriterien",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GADG",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H66X",
+					"slug": "d12-ueberarbeiten-kriterien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-kriterien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kohärenz, Korrektheit, Stil und Präzision",
+							"Nur nach Gefühl und Schriftart"
+						],
+						"correct_index": 0
+					},
+					"question": "Nach welchen Kriterien überarbeitest du einen Text?",
+					"concept": "Kohärenz, Korrektheit, Stil und Präzision"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H66Y",
+					"slug": "d12-ueberarbeiten-kriterien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-kriterien",
+					"concept": "Tiefe vor Oberfläche",
+					"sample_solution": "Weil zuerst der Gedanke tragen muss, bevor die Sprache präzise und die Oberfläche glatt wird. Wer zuerst den Stil poliert, bevor die Logik steht, verschönert einen möglicherweise untragfähigen Text.",
+					"question": "Warum folgt die Überarbeitung der Reihenfolge Kohärenz vor Präzision vor Stil?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H66Z",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H66Z",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-ueberarbeiten-team-digital",
+			"title": "Überarbeitungsprozesse im Team und digital gestalten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-team-digital",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H66W",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H670",
+					"slug": "d12-ueberarbeiten-team-digital-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-team-digital",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Transparenz und begründetes Feedback",
+							"Automatische Verbesserung ohne Feedback"
+						],
+						"correct_index": 0
+					},
+					"question": "Was leisten digitale Methoden und Teamfeedback bei der Überarbeitung?",
+					"concept": "Transparenz und begründetes Feedback"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H671",
+					"slug": "d12-ueberarbeiten-team-digital-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-ueberarbeiten-team-digital",
+					"concept": "Besseres Überarbeiten lernen",
+					"sample_solution": "Weil sie zeigt, welche Kriterien und welches Feedback die Verbesserung getragen haben; man lernt nicht nur den besseren Text, sondern das bessere Überarbeiten. Digitale Werkzeuge machen den Prozess transparent, ersetzen aber nicht das begründete Urteil.",
+					"question": "Warum ist die Reflexion des Überarbeitungsprozesses selbst ein Lerngegenstand?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H672",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H672",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-varietaeten-mehrsprachigkeit",
+			"title": "Sprachvarietäten, Mehrsprachigkeit und Spracherwerb",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-varietaeten-mehrsprachigkeit",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H673",
+					"slug": "d12-varietaeten-mehrsprachigkeit-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-varietaeten-mehrsprachigkeit",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Situationsangemessener Wechsel zwischen Varietäten",
+							"Ein Fehler mangelnder Sprachbeherrschung"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist Code-Switching?",
+					"concept": "Situationsangemessener Wechsel zwischen Varietäten"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H674",
+					"slug": "d12-varietaeten-mehrsprachigkeit-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-varietaeten-mehrsprachigkeit",
+					"concept": "Funktion statt sozialer Wertung",
+					"sample_solution": "Weil jede Varietät eine Funktion erfüllt — Dialekt Nähe, Standard Formelles, Soziolekt Gruppe. Ihre Abwertung als defizitär ist eine soziale Zuschreibung, keine sprachliche Tatsache; Sprachbewusstsein trennt Beschreibung von Bewertung.",
+					"question": "Warum sind Sprachvarietäten funktional verschieden statt besser oder schlechter?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H675",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H675",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-sprachphilosophie",
+			"title": "Sprachphilosophie: Sprache, Wirklichkeit und Denken",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprachphilosophie",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H672",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H676",
+					"slug": "d12-sprachphilosophie-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprachphilosophie",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sprache deutet Wirklichkeit statt abzubilden",
+							"Sprache ist ein neutraler Spiegel der Dinge"
+						],
+						"correct_index": 0
+					},
+					"question": "Was besagt Nietzsches These, Wahrheit sei ein bewegliches Heer von Metaphern?",
+					"concept": "Sprache deutet Wirklichkeit statt abzubilden"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H677",
+					"slug": "d12-sprachphilosophie-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprachphilosophie",
+					"concept": "Sprache formt Denken und Gemeinschaft",
+					"sample_solution": "Weil Sprache Denken und Weltansicht prägt und Gemeinschaft sich in geteilten Sprachspielen versteht. Individuell bildet man sich in der Sprache, die man spricht; die Positionen erhellen diese Prägung, ohne die Wirklichkeit in Beliebigkeit aufzulösen.",
+					"question": "Warum ist Sprache für die individuelle und gemeinschaftliche Identitätsbildung bedeutsam?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H678",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H678",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-kommunikation-macht",
+			"title": "Kommunikation, Macht und Dominanz analysieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kommunikation-macht",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6EX71P089N3KT4GA9C",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H679",
+					"slug": "d12-kommunikation-macht-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kommunikation-macht",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Unterbrechen, Thema und Rahmen bestimmen",
+							"Ausredenlassen und Nachfragen"
+						],
+						"correct_index": 0
+					},
+					"question": "Was sind Signale von Macht und Dominanz in einem Gespräch?",
+					"concept": "Unterbrechen, Thema und Rahmen bestimmen"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67A",
+					"slug": "d12-kommunikation-macht-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-kommunikation-macht",
+					"concept": "Drei Ebenen signalisieren Überlegenheit",
+					"sample_solution": "Verbal durch Themenbestimmung und Unterbrechung, paraverbal durch Lautstärke und Ton, nonverbal durch Blick und Raumnahme; zusammen signalisieren sie Überlegenheit und schränken Teilhabe ein. Wer die Ebenen benennt, kann der Machtausübung begegnen.",
+					"question": "Wie wirken verbale, paraverbale und nonverbale Mittel bei der Machtausübung zusammen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67B",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67B",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-manipulation-persuasion",
+			"title": "Persuasive und manipulative Strategien kritisch bewerten",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-manipulation-persuasion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H678",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67C",
+					"slug": "d12-manipulation-persuasion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-manipulation-persuasion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Offene Prüfung vs. Umgehung des Urteils",
+							"Beide sind dasselbe ohne Unterschied"
+						],
+						"correct_index": 0
+					},
+					"question": "Was unterscheidet Persuasion von Manipulation?",
+					"concept": "Offene Prüfung vs. Umgehung des Urteils"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67D",
+					"slug": "d12-manipulation-persuasion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-manipulation-persuasion",
+					"concept": "Mechanismen durchschauen und prüfen",
+					"sample_solution": "Indem man Quellen und Belege prüft, den Frame hinterfragt, künstlichen Druck erkennt und Gegenperspektiven sucht. Digitale Verstärkung belohnt Empörung und Wiederholung; Mündigkeit stellt die offene Prüfung aktiv her, statt der Verstärkung zu folgen.",
+					"question": "Wie schützt man sich als mündiger Leser vor manipulativen Strategien im Digitalen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67E",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67E",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-textgestaltung-medien",
+			"title": "Textbeschaffenheit und Gestaltung in Medien untersuchen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textgestaltung-medien",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67B",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67F",
+					"slug": "d12-textgestaltung-medien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textgestaltung-medien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Logik des jeweiligen Mediums",
+							"Eine einheitliche Form für alle Medien"
+						],
+						"correct_index": 0
+					},
+					"question": "Was prägt die sprachlich-stilistische Gestaltung eines Textes?",
+					"concept": "Die Logik des jeweiligen Mediums"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67G",
+					"slug": "d12-textgestaltung-medien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-textgestaltung-medien",
+					"concept": "Passende Form steigert Wirkung",
+					"sample_solution": "Weil man den Text passend zur Logik des Mediums formt und so Wirkung und Verständlichkeit steigert. Die Gefahr der Uniformierung bleibt: Mediengerechtigkeit darf die Vielfalt und die eigene Stimme nicht ersticken.",
+					"question": "Warum verbessert die Kenntnis medialer Textgestaltung die eigene Produktion?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67H",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67H",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-sprache-system-wandel",
+			"title": "Sprache als dynamisches System und Sprachwandel",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprache-system-wandel",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67E",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67J",
+					"slug": "d12-sprache-system-wandel-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprache-system-wandel",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein sich anpassendes, regelhaftes System",
+							"Ein statisches, unveränderliches Gebilde"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist Sprache als dynamisches System?",
+					"concept": "Ein sich anpassendes, regelhaftes System"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67K",
+					"slug": "d12-sprache-system-wandel-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-sprache-system-wandel",
+					"concept": "Anpassung bewahrt Regeln",
+					"sample_solution": "Weil er das System an neue Bedingungen anpasst und dabei Regeln bewahrt; eine Sprache, die sich nicht wandelt, würde unbrauchbar. Puristische Vorurteile verkennen diese Anpassung und werten sozialen Wandel sprachlich ab.",
+					"question": "Warum ist Sprachwandel kein Verfall?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67M",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67M",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-grammatik-semantik",
+			"title": "Komplexe Strukturen: Grammatik, Semantik und Bedeutungsnuancen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grammatik-semantik",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67H",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67N",
+					"slug": "d12-grammatik-semantik-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grammatik-semantik",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Grundbedeutung vs. mitschwingende Wertung",
+							"Beide sind dasselbe ohne Unterschied"
+						],
+						"correct_index": 0
+					},
+					"question": "Was unterscheidet Denotation von Konnotation?",
+					"concept": "Grundbedeutung vs. mitschwingende Wertung"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67P",
+					"slug": "d12-grammatik-semantik-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-grammatik-semantik",
+					"concept": "Satzbau und Wortwahl prägen Deutung",
+					"sample_solution": "Der Satzbau setzt die logische Beziehung (etwa Einräumung durch obwohl), die Wortwahl die Wertung durch Konnotation; beides prägt die Deutung. Wer beides beherrscht, analysiert tiefer und schreibt präziser.",
+					"question": "Wie wirken Grammatik und Semantik bei der Textanalyse zusammen?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67Q",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67Q",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-verdichtung-abstrahierung",
+			"title": "Verdichtung und Abstrahierung gezielt einsetzen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-verdichtung-abstrahierung",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67M",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67R",
+					"slug": "d12-verdichtung-abstrahierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-verdichtung-abstrahierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vorgang wird zum Substantiv",
+							"Verlängerung eines Satzes"
+						],
+						"correct_index": 0
+					},
+					"question": "Was ist eine Nominalisierung?",
+					"concept": "Vorgang wird zum Substantiv"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67S",
+					"slug": "d12-verdichtung-abstrahierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-verdichtung-abstrahierung",
+					"concept": "Klarheit vs. Tilgung von Akteuren",
+					"sample_solution": "Sie dient, wenn sie komplexe Sachverhalte präzise und übersichtlich macht, ohne das Wesentliche zu tilgen; sie verschleiert, wenn sie Akteure und Verantwortung entfernt. Der Schreibende muss prüfen, was bewahrt und was getilgt wird.",
+					"question": "Wann dient Verdichtung der Wissenschaft und wann verschleiert sie?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67T",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67T",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-wortschatz-nachschlagewerke",
+			"title": "Wortschatz und Ausdruck mit Nachschlagewerken ausbauen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-wortschatz-nachschlagewerke",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67Q",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67V",
+					"slug": "d12-wortschatz-nachschlagewerke-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-wortschatz-nachschlagewerke",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Anspruchsvolle Texte und Nachschlagewerke im Kontext",
+							"Bloßes Auswendiglernen isolierter Wörter"
+						],
+						"correct_index": 0
+					},
+					"question": "Wie erweiterst du deinen Wortschatz wirksam?",
+					"concept": "Anspruchsvolle Texte und Nachschlagewerke im Kontext"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67W",
+					"slug": "d12-wortschatz-nachschlagewerke-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-wortschatz-nachschlagewerke",
+					"concept": "Kontext macht Wörter verwendbar",
+					"sample_solution": "Weil er Bedeutung, Nuance und Wortverbindungen vermittelt und das Wort verwendbar macht. Bloßes Auswendiglernen liefert isolierte Wörter ohne Gebrauch; Wortschatz wächst durch Lesen und eigenes Schreiben im Kontext.",
+					"question": "Warum ist der Kontext für den Wortschatzausbau entscheidend?"
+				}
+			]
+		},
+		{
+			"id": "01M9GRYE6F3V2H4NYC9TG3H67X",
+			"atom_uri": "urn:zam:atom:01M9GRYE6F3V2H4NYC9TG3H67X",
+			"namespace": "zam-academy-deutsch-gymnasium-12",
+			"slug": "d12-rechtschreibung-normen",
+			"title": "Rechtschreibung systematisch anwenden und Normen reflektieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rechtschreibung-normen",
+			"prerequisites": [
+				{
+					"atom_id": "01M9GRYE6F3V2H4NYC9TG3H67T",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-12",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 12,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67Y",
+					"slug": "d12-rechtschreibung-normen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rechtschreibung-normen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Regelwissen, Strategien und Fehleranalyse",
+							"Nur auf dem digitalen Werkzeug"
+						],
+						"correct_index": 0
+					},
+					"question": "Worauf beruht sichere Rechtschreibung?",
+					"concept": "Regelwissen, Strategien und Fehleranalyse"
+				},
+				{
+					"id": "01M9GRYE6F3V2H4NYC9TG3H67Z",
+					"slug": "d12-rechtschreibung-normen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-12/#lesson=d12-rechtschreibung-normen",
+					"concept": "Verständigung mit Regelwissen als Grundlage",
+					"sample_solution": "Normen sichern Verständigung und bleiben trotz Aktualisierung verbindlich. Digitale Werkzeuge unterstützen und finden Fehler, aber das Regelwissen erklärt sie und macht eigenständig korrekt; beide zusammen machen sicher und selbstständig.",
+					"question": "Warum bleiben sprachliche Normen trotz Wandels verbindlich, und wie stehen Regelwissen und digitale Werkzeuge zueinander?"
+				}
+			]
+		}
+	]
+}

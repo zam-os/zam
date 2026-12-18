@@ -1,0 +1,3155 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-bos-12",
+	"version": "2026.12.1",
+	"title": "Englisch 12 Berufsoberschule Bayern (alle Ausbildungsrichtungen)",
+	"description": "44 Lernlektionen und 88 Karten zu Englisch 12 an der Berufsoberschule: Hören, Lesen, Sprechen, Schreiben und Sprachmittlung, Sprachmittel, interkulturelle Perspektiven, Text- und Medienarbeit, Sport und Gesundheit, Gesellschaft, Tourismus und Umwelt, Arbeitswelt und Fachabiturtraining.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/englisch",
+			"checked": "2026-12-14",
+			"label": "LehrplanPLUS Bayern · Englisch 12 Berufsoberschule"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M9SEV0K90AK8ADYNXPZ19YG5",
+			"atom_uri": "urn:zam:atom:01M9SEV0K90AK8ADYNXPZ19YG5",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-listening-accents",
+			"title": "Analyse speech in varied Englishes",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-accents",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA90A5PGKQSD9T4VSE",
+					"slug": "ebos12-listening-accents-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you recover when you miss one word in a speech?",
+					"concept": "Note the context, mark the gap and ask a focused question at a suitable pause.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Note the context, mark the gap and ask a focused question at a suitable pause.",
+							"Reconstruct the word from its first sound before listening further."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-accents"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are new to a student project and miss a word in the welcome talk. Explain in three steps how you recover the meaning.",
+					"concept": "Note key words, mark the gap and ask a focused clarification when the speaker pauses.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I write down the key words I heard: first meeting, library, Tuesday. I mark the gap in the location details and keep listening. When the speaker pauses, I ask: could you repeat which room we should go to?"
+						}
+					],
+					"id": "01M9SEV0KAN8PZY2S9GKGV47N1",
+					"slug": "ebos12-listening-accents-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-accents"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9EZCWQ8YCYYJHDS8D",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9EZCWQ8YCYYJHDS8D",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-listening-gist-detail",
+			"title": "Trace a claim through a complex report",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-gist-detail",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K90AK8ADYNXPZ19YG5",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAP0BAZVVKHF1SBA0G",
+					"slug": "ebos12-listening-gist-detail-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What belongs in a one-sentence gist of a report?",
+					"concept": "The topic and the central claim or event.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The topic and the central claim or event.",
+							"Every named person, place and time in order."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-gist-detail"
+				},
+				{
+					"id": "01M9SEV0KAHX2XAJN2APNTPH9M",
+					"slug": "ebos12-listening-gist-detail-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are preparing a short news summary for your class. Write what you put into the first sentence and what comes later.",
+					"concept": "Erst Thema und Wendepunkt, dann Namen, Zahlen und Beispiele. Zwei Durchgänge schützen deine Aufmerksamkeit.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First sentence: an exchange project in our region now runs in both directions and prepares students for real situations. Second: the teacher explains that the students train situations with the drama group. Third: the surprise, a student who found the speed of replies harder than the language. Details about numbers come last if they matter."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-gist-detail"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9XBT8MWKR2JPZCB1Y",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9XBT8MWKR2JPZCB1Y",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-listening-attitude",
+			"title": "Infer stance, mood and perspective",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-attitude",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9EZCWQ8YCYYJHDS8D",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA963S3MXT8YSDTF4Y",
+					"slug": "ebos12-listening-attitude-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What cue can suggest irony in a film clip?",
+					"concept": "The approving words conflict with the scene or the speaker’s tone.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The approving words conflict with the scene or the speaker’s tone.",
+							"The speaker uses particularly precise vocabulary."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-attitude"
+				},
+				{
+					"id": "01M9SEV0KAM8VA2YM12S85BA7R",
+					"slug": "ebos12-listening-attitude-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are analysing an unknown music video for your English class. Write the three questions you ask before you interpret it.",
+					"concept": "Stimmung liegt zwischen Stimme, Text und Bild. Erst einzeln notieren, dann im Kontrast deuten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I ask what the words say and where the voice changes. Second I ask what the camera does in the shot where the key line falls, and whether the cut changes the meaning. Third I ask what the sounds do, for example music stopping or a room tone. Only after that do I write my interpretation of the mood."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-listening-attitude"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9YYKF2GJDST5XC5HC",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9YYKF2GJDST5XC5HC",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-reading-report",
+			"title": "Read a long report as evidence",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-report",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9XBT8MWKR2JPZCB1Y",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAH9RCG33JJ94TR9XE",
+					"slug": "ebos12-reading-report-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you turn a detail from a report into usable evidence?",
+					"concept": "Identify the claim it supports and state any limit in the report.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Identify the claim it supports and state any limit in the report.",
+							"Quote the most striking line and treat it as the report’s main claim."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-report"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "An article cites interviews with twelve trainees at one company. Explain what you would use in a presentation and what limitation you would mention.",
+					"concept": "State the group and main trend, then limit the inference to the participants and method.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I would name the employer and say how the trainees were interviewed before presenting their main concern. Twelve interviews at one company can identify an issue worth investigating, but cannot show how common it is in all companies."
+						}
+					],
+					"id": "01M9SEV0KAQC6JEYA1DSPWJ87V",
+					"slug": "ebos12-reading-report-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-report"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K94MC7QAN4XQBX7W4N",
+			"atom_uri": "urn:zam:atom:01M9SEV0K94MC7QAN4XQBX7W4N",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-reading-short-story",
+			"title": "Interpret a contemporary literary excerpt",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-short-story",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9YYKF2GJDST5XC5HC",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAKSJDG1BPATFTXNYJ",
+					"slug": "ebos12-reading-short-story-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What textual clue can identify a turning point in a story?",
+					"concept": "A character’s choice or observation changes what they do next.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A character’s choice or observation changes what they do next.",
+							"A paragraph introduces another description of the same setting."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-short-story"
+				},
+				{
+					"id": "01M9SEV0KA46ZM9RH2YFWAR2XY",
+					"slug": "ebos12-reading-short-story-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A short story is used in your exam. Write down how you find the key scene in three steps.",
+					"concept": "Deutung = Stelle im Text + sprachliches Mittel + Wirkung. Die Perspektive färbt jedes Detail.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I read for the plot and mark where something changes. Second I read again and note the sentences around that place, especially changes in tense and in sentence length. Third I check whose point of view it is, because the perspective decides whether the short answer sounds cold or caring."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-reading-short-story"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K93KNX7V20RCJMQC1E",
+			"atom_uri": "urn:zam:atom:01M9SEV0K93KNX7V20RCJMQC1E",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-speaking-situations",
+			"title": "Speak spontaneously in formal and informal settings",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-situations",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K94MC7QAN4XQBX7W4N",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA4BS75C34B7DH4K2P",
+					"slug": "ebos12-speaking-situations-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you change a request for a formal setting?",
+					"concept": "Keep the goal, use a polite opening and give the necessary context.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Keep the goal, use a polite opening and give the necessary context.",
+							"Use longer words and leave the reason for the request implicit."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-situations"
+				},
+				{
+					"id": "01M9SEV0KA83552RKK3XPECZHP",
+					"slug": "ebos12-speaking-situations-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a formal question for a public meeting and a second, informal version for a class reporter. Keep the information goal the same but change your register.",
+					"concept": "Anrede, Anliegen, Prüfen, Nachfragen. Höflichkeit im Register, Klarheit im Inhalt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Formal: Could you clarify which timetable will take effect on Monday and who will receive the correction if the grant is delayed? We need a reliable source for families before they plan the week. Informal: Which version are we using on Monday, and will someone tell us the moment it changes? I am not asking for a promise, just one place we can trust. I keep the same goal, but the meeting version names the decision and the communication channel, while the hallway version is shorter and more direct."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-situations"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9B3W2DTMGMG25AMGA",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9B3W2DTMGMG25AMGA",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-speaking-repair",
+			"title": "Keep complex meaning moving",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-repair",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K93KNX7V20RCJMQC1E",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAME128N3T6FS110J0",
+					"slug": "ebos12-speaking-repair-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can you do when a precise term is missing in conversation?",
+					"concept": "Describe its function or give an example, then check understanding.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Describe its function or give an example, then check understanding.",
+							"Use a literal translation and move on as soon as the listener nods."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-repair"
+				},
+				{
+					"id": "01M9SEV0KAXJFF5964VG55SBH4",
+					"slug": "ebos12-speaking-repair-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain structural change and one consequence to a partner without using the term itself. Then ask a check-back question and recover from a misunderstood cause.",
+					"concept": "Umschreiben statt verstummen: Funktion, Zweck, Gegenstück. Danach einmal nach dem Wort fragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I mean a long-term shift in which jobs, skills or whole industries grow in one place and shrink in another because technology or demand changes. In our example, one task moves to a digital system and the training need grows, but that does not by itself explain the separate lost contract. Is it clear which change is caused by the software and which is not? If not, I would say: the software changed a task; the lost contract reduced demand, so the two causes have to stay separate."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-repair"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9136B15J4N2A646AW",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9136B15J4N2A646AW",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-speaking-discussion",
+			"title": "Lead a discussion through an unexpected turn",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9B3W2DTMGMG25AMGA",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAE3YVNZQYJ4YGE4G8",
+					"slug": "ebos12-speaking-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should a discussion summary say when the group partly agrees?",
+					"concept": "Name the point of agreement and the issue that remains open.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Name the point of agreement and the issue that remains open.",
+							"Report the strongest position as the unanimous decision."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-discussion"
+				},
+				{
+					"id": "01M9SEV0KAE0010K1A7WF55M88",
+					"slug": "ebos12-speaking-discussion-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Run a three-minute discussion on a new topic: introduce your position, react to two contributions of other speakers and close with a summary of the result.",
+					"concept": "Beitrag = Position + Grund + Folge. Am Ende fasst eine Person das Ergebnis der Diskussion zusammen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I state my position and one reason. Then I react to a colleague by agreeing with one point and disagreeing with another, using phrases such as in my view or I partly agree. At the end I summarise what the group has agreed on and what is still open."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-speaking-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K99F4VRC2ZSM8GQX0X",
+			"atom_uri": "urn:zam:atom:01M9SEV0K99F4VRC2ZSM8GQX0X",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-writing-discussion",
+			"title": "Write an extended structured discussion",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9136B15J4N2A646AW",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAW6P8D7XQC4VDR8VZ",
+					"slug": "ebos12-writing-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why name an evidence gap in a written discussion?",
+					"concept": "It shows which part of the conclusion needs qualification.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It shows which part of the conclusion needs qualification.",
+							"It shows that all sources should receive the same weight."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-discussion"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "One trainee says paid placements helped with travel costs. An employer reports a tight training budget. Outline a reasoned judgment on payment.",
+					"concept": "Weigh an access benefit against implementation costs and state what evidence is missing.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Payment can reduce a barrier to access, yet a single interview says little about how common that barrier is. Small employers may need shared funding. I would test a minimum allowance, then assess enrolment and employer participation."
+						}
+					],
+					"id": "01M9SEV0KASKM662PC55DFFPQZ",
+					"slug": "ebos12-writing-discussion-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9TPMVTW7C1RGR5X4D",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9TPMVTW7C1RGR5X4D",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-writing-cartoon",
+			"title": "Use discontinuous texts as evidence",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-cartoon",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K99F4VRC2ZSM8GQX0X",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAEHPMXFA0MEDQFWV8",
+					"slug": "ebos12-writing-cartoon-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What connects a visual source to an argument?",
+					"concept": "Explain how a specific visual feature supports the interpretation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Explain how a specific visual feature supports the interpretation.",
+							"Describe the visual in detail and attach a judgment in the conclusion."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-cartoon"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A cartoon shows a shopper pulled towards a screen by arrows labelled “recommended”. A poll records more clicks on sponsored posts. Use both in a short argument and mark an evidence limit.",
+					"concept": "Use the visual to interpret a mechanism and use the poll with its measured scope.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The cartoon depicts recommendations as a force guiding attention. The poll lends plausibility by showing that respondents clicked sponsored posts more often. Clicking is not proof of purchase or a change in opinion."
+						}
+					],
+					"id": "01M9SEV0KAK4PG4AXF585H0RF8",
+					"slug": "ebos12-writing-cartoon-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-cartoon"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9JZ355VZ39W000AR6",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9JZ355VZ39W000AR6",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-writing-brochure",
+			"title": "Write an information brochure for a purpose",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-brochure",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9TPMVTW7C1RGR5X4D",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAVQFF62JEDCR89CER",
+					"slug": "ebos12-writing-brochure-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes an instruction in a leaflet actionable?",
+					"concept": "The reader can identify who should act, what to do and when.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The reader can identify who should act, what to do and when.",
+							"The leaflet explains the organisation’s history before it gives instructions."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-brochure"
+				},
+				{
+					"id": "01M9SEV0KAT4J3WKH855WQP9P7",
+					"slug": "ebos12-writing-brochure-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an information paragraph for a company that hosts students from abroad and explain who must act if the placement fails.",
+					"concept": "Eine Broschüre sortiert nicht nur Informationen, sondern führt eine bestimmte Zielgruppe zu einer sicheren und überprüfbaren Handlung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Before a student starts, the company names one contact for the task and one for well-being or safety. The hosting company explains working hours, insurance checks and the process for a problem. The school remains responsible for learning goals and for talking to the company if the task or support does not match the plan. If a problem is urgent, the student contacts the emergency number immediately, then writes to the school contact on the same day. The paragraph uses short sections so that the reader can act without guessing."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-brochure"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9F69GR2BD17QGTB3X",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9F69GR2BD17QGTB3X",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-writing-email",
+			"title": "Write professional and private emails",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-email",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9JZ355VZ39W000AR6",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAVGKF5681VVXCKER2",
+					"slug": "ebos12-writing-email-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What helps the recipient act on a professional email?",
+					"concept": "A clear subject, the relevant context and a specific request.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A clear subject, the relevant context and a specific request.",
+							"A warm sign-off and an indirect suggestion that something needs attention."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-email"
+				},
+				{
+					"id": "01M9SEV0KAMYCJDYCYSK9VWS9W",
+					"slug": "ebos12-writing-email-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short private email that invites a friend to a trip and refers to the photos you mentioned.",
+					"concept": "Betreff kündigt an, Anrede passt zum Register, Schluss nennt dich vollständig. Privat darf locker, beruflich bleibt neutral.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Hi Mia, I am back from the lake and I have photos of the whole group. Are you free on Sunday afternoon, or shall we meet next week? I can bring the photos to the station, then we can choose one together. Greetings, Jonas."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-writing-email"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9N6M02ZF67HTMY04Y",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9N6M02ZF67HTMY04Y",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-mediation-speaking",
+			"title": "Mediate a complex conversation",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-speaking",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9F69GR2BD17QGTB3X",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA9N698ZBGE6GHZGQY",
+					"slug": "ebos12-mediation-speaking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What guides your selection of details during oral mediation?",
+					"concept": "What the listener needs to understand or decide in that situation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"What the listener needs to understand or decide in that situation.",
+							"The number and order of sentences in the speaker’s contribution."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-speaking"
+				},
+				{
+					"id": "01M9SEV0KAXZXC5BCAJSJQM9PN",
+					"slug": "ebos12-mediation-speaking-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plane ein Sprachmittlungsgespräch an einer Hotelrezeption für eine neue Situation: Der Gast braucht eine klare Terminangabe, die Rezeption muss den Ablauf erklären. Halte fest, welche Information du zuerst sicherst, welche Formulierung du wählst und wie du prüfst, ob alles angekommen ist.",
+					"concept": "Sprachmitteln: Rolle klären, Information auswählen, in eigene Worte fassen, nachfragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Zuerst sichere ich die Terminangabe, weil beide Seiten sie für die Buchung brauchen; den Ablauf kläre ich danach, da er für die Rechnung keine Rolle spielt. Für den englischen Begriff checkout verwende ich den Ausdruck return the key, der im Alltag der Rezeption vorkommt. Am Ende frage ich den Gast, ob Termin und Ablauf klar sind, und lasse mir den Termin auf Deutsch wiederholen, wenn ein Satz unklar bleibt."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-speaking"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0K9K348RFJXQ3PZQYHJ",
+			"atom_uri": "urn:zam:atom:01M9SEV0K9K348RFJXQ3PZQYHJ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-mediation-text",
+			"title": "Mediate arguments into German",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-text",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9N6M02ZF67HTMY04Y",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA59N7RZDZBPYW5XC7",
+					"slug": "ebos12-mediation-text-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes mediation of a complex argument accurate?",
+					"concept": "It preserves the main claim and how the reasons qualify or support it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It preserves the main claim and how the reasons qualify or support it.",
+							"It preserves each sentence in the original order and register."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-text"
+				},
+				{
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Eine Firma meldet in einem englischen Text kürzere Wartezeiten nach einem Pilotprojekt. Der Text nennt weniger Bestellungen als mögliche weitere Ursache. Vermittle den Inhalt in zwei deutschen Sätzen.",
+					"concept": "Kernaussage, Zusammenhang und Einschränkung auf Deutsch erhalten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Die Firma beobachtete nach dem Pilotprojekt kürzere Wartezeiten. Der Text lässt offen, wie stark das Projekt wirkte, weil auch der Rückgang der Bestellungen eine Rolle gespielt haben kann."
+						}
+					],
+					"id": "01M9SEV0KAS8T6Z4J52MPY2BZH",
+					"slug": "ebos12-mediation-text-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-mediation-text"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAM5QFVDMPZCYX33HF",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAM5QFVDMPZCYX33HF",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-exam-reading",
+			"title": "Find the evidence in a reading paper",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-reading",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9YYKF2GJDST5XC5HC",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAYW0ET0KNX40NW7X6",
+					"slug": "ebos12-exam-reading-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In a multiple matching task, what makes a candidate paragraph the right match?",
+					"concept": "It expresses the same idea within the relevant scope, even with different words.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It expresses the same idea within the relevant scope, even with different words.",
+							"It repeats the strongest keyword in the question, even with a different claim."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-reading"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A report says the evening queue grew but weekly attendance barely changed. Give one justified inference and one conclusion the report cannot prove.",
+					"concept": "Distinguish a change in timing from a change in total participation and avoid unsupported causal claims.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "More people may have visited in the evening. The report cannot establish that the longer opening hours increased total weekly attendance."
+						}
+					],
+					"id": "01M9SEV0KA6P63YX6NHXTY6SYY",
+					"slug": "ebos12-exam-reading-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-reading"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KACZVC7MP6TKV3DS6E",
+			"atom_uri": "urn:zam:atom:01M9SEV0KACZVC7MP6TKV3DS6E",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-exam-discussion",
+			"title": "Negotiate a decision in a group",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9136B15J4N2A646AW",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA57XMX8HB7KH1GZQP",
+					"slug": "ebos12-exam-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the next step when a new restriction makes the agreed plan impossible?",
+					"concept": "Explain which part is affected and invite the group to adapt it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Explain which part is affected and invite the group to adapt it.",
+							"Repeat the agreed plan so everyone has heard it in the same form."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-discussion"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Your group loses access to the meeting room on two of three evenings. Respond to a partner who worries about people on rotating shifts, and invite the group to adapt the plan.",
+					"concept": "Acknowledge the concern, connect the constraint to the proposal, and ask about a workable change.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I take your point about rotating shifts. If we have only one evening, could we alternate the day each week and give priority to those who missed the previous session?"
+						}
+					],
+					"id": "01M9SEV0KAPJY2QBZ5N2R5V8B6",
+					"slug": "ebos12-exam-discussion-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KACZCRC36FJRXFVKYC",
+			"atom_uri": "urn:zam:atom:01M9SEV0KACZCRC36FJRXFVKYC",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-vocabulary-precision",
+			"title": "Choose register and meaning precisely",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-precision",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA29CV6SVMKAT55HDP",
+					"slug": "ebos12-vocabulary-precision-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you choose between near-synonyms in a formal email?",
+					"concept": "Check meaning, register and the words they typically combine with.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Check meaning, register and the words they typically combine with.",
+							"Choose the longest synonym in the dictionary entry."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-precision"
+				},
+				{
+					"id": "01M9SEV0KAGHEAAAMMJT8X7MWK",
+					"slug": "ebos12-vocabulary-precision-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an email to a supervisor at an internship and explain which words you use for your tasks and your motivation, and which false friend you avoided.",
+					"concept": "Wortwahl ist Absicht: gleiche Grundbedeutung, anderer Fokus. Prüfe immer Dauer, Rolle der Person, Register und typische Fehlvorstellung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I am writing to apply for the internship because I would like to work with a team and gain practical experience. In the last months I have learned to attend to details, so I will be able to follow the process closely and report on it. I will not write consequent, although the German word konsequent looks similar: consequent means following as a result, while consistent is the word for a steady approach in a formal situation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-precision"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KACKVMFH47J0KW8YVP",
+			"atom_uri": "urn:zam:atom:01M9SEV0KACKVMFH47J0KW8YVP",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-vocabulary-topics",
+			"title": "Build a connected topic vocabulary",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-topics",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KACZCRC36FJRXFVKYC",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KATR735R0M0K58J8V7",
+					"slug": "ebos12-vocabulary-topics-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a topic word net useful for speaking?",
+					"concept": "It groups meanings, collocations and examples of use.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It groups meanings, collocations and examples of use.",
+							"It lists translations in alphabetical order with no examples."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-topics"
+				},
+				{
+					"id": "01M9SEV0KATPZACV3V6T48XYTD",
+					"slug": "ebos12-vocabulary-topics-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a paragraph on media influence, plurality or changing work. Use four words from a topic word net, two matching collocations and one sentence that limits your claim.",
+					"concept": "Themenwortschatz wächst über Wortfamilie, feste Wendung und eigenen Satz. Jedes neue Wort kommt mit Beispiel, Aussprache und Auswahlregel in dein Netz.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Media literacy means that we ask who shaped a feed and which recommendation system made an item visible. It can challenge a stereotype only when an independent report is part of the comparison. My claim is limited: I am discussing one visible feed, not all online behaviour. The same careful approach matters in the discussion of structural change, where the qualification of workers and working conditions cannot be described with one number."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-vocabulary-topics"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KANHCX9FWVDYHSTAKQ",
+			"atom_uri": "urn:zam:atom:01M9SEV0KANHCX9FWVDYHSTAKQ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-grammar-aspect",
+			"title": "Control tense and aspect in analysis",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-aspect",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KACKVMFH47J0KW8YVP",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAA15H42G1ZH6QCCSC",
+					"slug": "ebos12-grammar-aspect-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which form connects a past event to a result that matters now?",
+					"concept": "The present perfect, when there is no finished past-time marker.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The present perfect, when there is no finished past-time marker.",
+							"The past progressive, which shows an action in progress then."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-aspect"
+				},
+				{
+					"id": "01M9SEV0KAE499KRSFQREP1PY4",
+					"slug": "ebos12-grammar-aspect-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short report about an event of the past week at school or at work, using the simple past, the past progressive and the present perfect, and mark the intention of each form.",
+					"concept": "Die Form folgt der Absicht: Zustand, laufende Handlung, Ergebnis oder Plan. Abgeschlossene Handlungen im Bericht stehen im simple past, das perfect verbindet ein Ereignis mit einem Bezugspunkt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "On Monday our group was preparing the presentation while the teacher checked the slides. By Tuesday we had finished the first draft, and the projector worked. Now the slides are ready, and the group has learned to work with a fixed deadline. Simple past marks the finished actions, past progressive marks what was going on, and present perfect marks the result up to now."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-aspect"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA2SPAKXA1V8N5HJAW",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA2SPAKXA1V8N5HJAW",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-grammar-conditionals",
+			"title": "Build conditions and consequences",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-conditionals",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KANHCX9FWVDYHSTAKQ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA6X6A3105K1JHBAJH",
+					"slug": "ebos12-grammar-conditionals-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does unless introduce in a conditional?",
+					"concept": "An exception to the outcome in the main clause, meaning if not.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An exception to the outcome in the main clause, meaning if not.",
+							"An additional reason for the main clause."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-conditionals"
+				},
+				{
+					"id": "01M9SEV0KA62BKSF6TH9KGP799",
+					"slug": "ebos12-grammar-conditionals-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an email to the coordinator of an internship: explain what you would do if you were offered the placement and how you would proceed if the schedule changed.",
+					"concept": "Die Form folgt der Realität: present für reale Fälle, past für Hypothesen, past perfect für verpasste Gelegenheiten; unless heißt wenn nicht. Prüfe immer, ob die Folge logisch aus der Bedingung folgt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "If I were offered the placement, I would start with the safety briefing and ask for the contact details of my mentor. If the schedule changed, I would ask for a new plan in writing. Provided that the company accepts part-time work during the examination period, I can combine both."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-conditionals"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAFYJ7CCDME2ZNXEPT",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAFYJ7CCDME2ZNXEPT",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-grammar-passive",
+			"title": "Describe systems and processes",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-passive",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KA2SPAKXA1V8N5HJAW",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA3R1DHQZY8KWE3N7X",
+					"slug": "ebos12-grammar-passive-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the passive bring to the front of a process description?",
+					"concept": "The thing or person affected by the action.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The thing or person affected by the action.",
+							"The person or organisation performing the action."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-passive"
+				},
+				{
+					"id": "01M9SEV0KAM42DZXXZSTCJAT39",
+					"slug": "ebos12-grammar-passive-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Present a process from your school or your internship in a short passive paragraph and name the agent once, only where the information really needs it.",
+					"concept": "Im Passiv steht der Vorgang im Mittelpunkt, das Agens nur in der by-Phrase. Nutze das Passiv für Prozesse und allgemein gültige Fakten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Every Friday the tables are cleared after lunch. The leftovers are weighed and recorded. Next week the results will be discussed with the class, and a new plan will be tested. The waste is reduced by the canteen team together with the students."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-passive"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAW0254PY41FHNVGWB",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAW0254PY41FHNVGWB",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-grammar-linking",
+			"title": "Structure long arguments with language",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-linking",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAFYJ7CCDME2ZNXEPT",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KATMT37F2EAXRTJBRC",
+					"slug": "ebos12-grammar-linking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which linking expression signals a contrast with the previous sentence?",
+					"concept": "However introduces a contrast.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"However introduces a contrast.",
+							"Consequently introduces a contrast."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-linking"
+				},
+				{
+					"id": "01M9SEV0KAQVDMWC58BWEZPMRB",
+					"slug": "ebos12-grammar-linking-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a paragraph that argues for one change in your school, use at least four different connectors with different functions and put one element in the front of a sentence for emphasis.",
+					"concept": "Konnektoren zeigen die Logik: Grund, Folge, Gegensatz, Einschränkung. Für die Hervorhebung stellst du das wichtige Element an den Satzanfang; das Satzende trägt die neue Information.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Although our school has many computers, lessons still use paper worksheets almost every day. Because the devices are rarely shared, a few students get less practice with digital documents. Furthermore, teachers lose time when every file has to be printed. Therefore, we suggest that the school provides a small set of shared devices for the first weeks of term."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-grammar-linking"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA8XP3T8HYKA12J17N",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA8XP3T8HYKA12J17N",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-intonation-presenting",
+			"title": "Shape an effective spoken argument",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-presenting",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAW0254PY41FHNVGWB",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA2NCMTKWN31PE53S7",
+					"slug": "ebos12-intonation-presenting-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which word typically carries contrastive stress?",
+					"concept": "The word that introduces the correction or contrast.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The word that introduces the correction or contrast.",
+							"The last function word in the sentence."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-presenting"
+				},
+				{
+					"id": "01M9SEV0KAER1WYH98NH0VNMQZ",
+					"slug": "ebos12-intonation-presenting-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a spoken introduction of three sentences for a topic from your school project or your internship, mark the stressed content words, use one contrast with a falling tone and write down how the stress steers the meaning.",
+					"concept": "Betonung setzt den Fokus, Pausen gliedern, der fallende Ton schließt einen Gedanken. Übertrage das Muster auf neue Formulierungen, statt abzulesen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "My notes say: Today I want to talk about the SHARING of devices in our school. BUT there is one problem: only a few students get access to them. So that is the plan for the next term."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-presenting"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA4QSWP05CRTRCRYQW",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA4QSWP05CRTRCRYQW",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-intonation-irony",
+			"title": "Read marked language and respond",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-irony",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KA8XP3T8HYKA12J17N",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA702D2KBMPN123VFC",
+					"slug": "ebos12-intonation-irony-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can signal irony in written dialogue?",
+					"concept": "A mismatch between apparently approving words and the situation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A mismatch between apparently approving words and the situation.",
+							"The mere presence of an exclamation mark."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-irony"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A colleague writes “Brilliant timing” after a delayed train costs the group its booking. Explain a likely interpretation and suggest a tactful reply.",
+					"concept": "Infer a likely attitude from the mismatch and respond to the underlying concern.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The context suggests frustration because the timing was poor. I could reply, “That’s frustrating. Shall I ask whether they can move our booking?”"
+						}
+					],
+					"id": "01M9SEV0KAD0EFA2FDRMP7N098",
+					"slug": "ebos12-intonation-irony-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-intonation-irony"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KADDHBJS0QRTCGBN5T",
+			"atom_uri": "urn:zam:atom:01M9SEV0KADDHBJS0QRTCGBN5T",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-culture-openness",
+			"title": "Question a cultural first impression",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-openness",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA9C54D1KQFTDFNZHG",
+					"slug": "ebos12-culture-openness-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you test a first impression in a cross-cultural encounter?",
+					"concept": "Describe what you observed, consider other explanations and ask a neutral question.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Describe what you observed, consider other explanations and ask a neutral question.",
+							"Ask whether most people from that country share the same habit."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-openness"
+				},
+				{
+					"id": "01M9SEV0KA1BB4H6X4S0B9DBEX",
+					"slug": "ebos12-culture-openness-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare and deliver a two-minute talk for a partner school: how you would handle your first week in an unfamiliar workplace abroad.",
+					"concept": "Erwartung benennen, offen nachfragen, eigenes Verhalten anpassen: Offenheit ist eine Frage, kein Urteil über eine Kultur.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "If I work abroad again, I will write down three expectations before I arrive and mark them as assumptions. In the first days I will ask one clear question about what people expect from me, and I will adapt my behaviour, not my respect. I will also notice what my own culture takes for granted, because that is usually where misunderstandings start. I am not trying to become someone else; I want to be a good guest in a routine that is not mine."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-openness"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAQ5DGPZX96RPVP31C",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAQ5DGPZX96RPVP31C",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-culture-compare",
+			"title": "Compare perspectives on society",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-compare",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KADDHBJS0QRTCGBN5T",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KACMXE1XQBVZ4R9H6V",
+					"slug": "ebos12-culture-compare-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a fair comparison of two cultural perspectives?",
+					"concept": "Evidence about both perspectives and an explicit limit on generalising.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Evidence about both perspectives and an explicit limit on generalising.",
+							"One personal example from each country treated as typical."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-compare"
+				},
+				{
+					"id": "01M9SEV0KA9Z09JFDDNPEYJCJ4",
+					"slug": "ebos12-culture-compare-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare two perspectives on social security or environmental action, name one fact and one cultural interpretation, and explain how your own viewpoint affects the comparison.",
+					"concept": "Kulturell vergleichen heißt: an konkreten Alltagshandlungen ansetzen, mit gleichen Fragen arbeiten und die eigene Prägung mitdenken.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "One perspective treats access to a public service as a shared duty and looks to collective rules. Another gives more weight to individual choice and compares providers. The fact I use is that the fictional systems offer different routes into a service; the interpretation begins when I call one route more responsible or more free. My own experience has made me notice universal access first, so I have to ask the other speaker what security and choice mean in practice. I do not decide which country is better, because the examples do not compare all groups or costs."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-compare"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA1ZKSVJ5DMVYR939P",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA1ZKSVJ5DMVYR939P",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-culture-misunderstanding",
+			"title": "Anticipate and repair misunderstanding",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-misunderstanding",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAQ5DGPZX96RPVP31C",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAP018KNV71Q0DH4Z0",
+					"slug": "ebos12-culture-misunderstanding-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can you say to check whether a plan was understood?",
+					"concept": "Just to check, are we meeting before the shift or after it?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Just to check, are we meeting before the shift or after it?",
+							"I am sure we meant the same thing about the shift."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-misunderstanding"
+				},
+				{
+					"id": "01M9SEV0KAQFGEF9Z1ND340VNQ",
+					"slug": "ebos12-culture-misunderstanding-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Role play with a partner: your plan was misunderstood. Ask two clarifying questions, react politely to the correction and agree on the next step.",
+					"concept": "Missverständnisse klären: nachfragen, die Perspektive des anderen mitdenken, höflich korrigieren und die eigene Unsicherheit benennen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "So, what I heard is that the meeting starts at nine, not at ten. Did I understand you correctly? And does the new time work for everyone? When you say that, you mean the room on the first floor? Then I will send the plan again with the new time."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-culture-misunderstanding"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAETEFDQPR0JYGX4SJ",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAETEFDQPR0JYGX4SJ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-text-tools",
+			"title": "Build a multi-layered reading grid",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-text-tools",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA94RDTC7JFS3CB2EX",
+					"slug": "ebos12-text-tools-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "When should you look up an unknown word in a dense text?",
+					"concept": "When its meaning affects a key claim or cannot be recovered from context.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"When its meaning affects a key claim or cannot be recovered from context.",
+							"As soon as you find a word you cannot translate on the first reading."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-text-tools"
+				},
+				{
+					"id": "01M9SEV0KAAT05QWBQYQ5XRW5A",
+					"slug": "ebos12-text-tools-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You have an authentic article about waste and recycling at school. Plan the first ten minutes of reading and what you will look up afterwards.",
+					"concept": "Erst Globalverständnis und Argumentationsaufbau, dann Detailarbeit; das Wörterbuch kommt gezielt und mit einer Vermutung davor.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First ten minutes: title, first and last paragraph, the key terms, my own guess at the argument. Afterwards: two hard words, one number and one opinion. I write my guess down before the dictionary and correct it afterwards, so I can see how far I was right."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-text-tools"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAB23WC0YJ874RSD96",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAB23WC0YJ874RSD96",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-outline-arguments",
+			"title": "Plan a multi-perspective argument",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-outline-arguments",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAETEFDQPR0JYGX4SJ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAF1SJSKPCW6TD3M1P",
+					"slug": "ebos12-outline-arguments-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What needs to connect each piece of evidence to your essay outline?",
+					"concept": "The reason it supports, qualifies or challenges a claim.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The reason it supports, qualifies or challenges a claim.",
+							"The length of the source and its position in the material pack."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-outline-arguments"
+				},
+				{
+					"id": "01M9SEV0KA0PZZZHJX9YX0CRW4",
+					"slug": "ebos12-outline-arguments-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task with forty minutes on the question: Should students be paid for their work during a company placement? Prepare an outline with a position, two arguments, one counterargument and a weighing.",
+					"concept": "Arbeitsgrundlage: Argumente sammeln, nach Relevanz ordnen, Position und Gegenargument festlegen, dann erst schreiben.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Position: a small payment makes the placement more fair. Argument one: students cover real costs for travel and food. Argument two: the payment shows that the work is valued. Counterargument: small companies cannot pay much. Weighing and conclusion: a symbolic amount plus travel costs is possible for most firms, so the rule should be clear from the start."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-outline-arguments"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAXWTX79GPXQ9HNCNY",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAXWTX79GPXQ9HNCNY",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-argumentative-text",
+			"title": "Write a longer argumentative text",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-argumentative-text",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAB23WC0YJ874RSD96",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA87PG5AG9YASEYMF5",
+					"slug": "ebos12-argumentative-text-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should the introduction of a material-based argument establish?",
+					"concept": "The issue, the focus of the essay and a direction for the discussion.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The issue, the focus of the essay and a direction for the discussion.",
+							"A full summary of all sources in the pack."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-argumentative-text"
+				},
+				{
+					"id": "01M9SEV0KAS4RQJRHQSDG5JM23",
+					"slug": "ebos12-argumentative-text-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task. Write the full argumentative text on the question: Should phones be banned during lessons? Use an introduction, two arguments, a counterargument, a weighing and a conclusion.",
+					"concept": "Einleitung mit Fragestellung, Argumente mit Beleg, Gegenargument mit Abwägung, Schlussfolgerung und kohärente Verknüpfung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Should phones be banned during lessons? In my view they should be, because they take attention away from the course. My first argument is concentration, since a message that arrives in class is hard to ignore, and my second argument is fairness, because students who do not use their phones are interrupted by those who do. The strongest point against the ban is that a phone can be needed for a medical reason. Nevertheless a rule with a clear exception is better than a rule without one, so phones should stay in the bag during lessons."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-argumentative-text"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAST55SKBZ23V9RFDJ",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAST55SKBZ23V9RFDJ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-research-check",
+			"title": "Research, triangulate and filter",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-research-check",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAXWTX79GPXQ9HNCNY",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAMV4HM4JHSHB08EN1",
+					"slug": "ebos12-research-check-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why record the date and wording of a published figure?",
+					"concept": "They let you verify exactly what was measured, when and under what definition.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"They let you verify exactly what was measured, when and under what definition.",
+							"They let you average that number directly with later estimates."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-research-check"
+				},
+				{
+					"id": "01M9SEV0KA8KXH2EWQ1SVNTKSJ",
+					"slug": "ebos12-research-check-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task. You have to research the claim that students who sleep less learn less. Write a search plan with three search terms, three source types and two checks.",
+					"concept": "Recherche heißt: Suchbegriffe festlegen, Quellenart wählen, Datum und Wortlaut notieren, Zahlen in der Originalquelle prüfen und Kernaussagen filtern.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Search terms: sleep duration and exam results, sleep and learning in secondary school, sleep and grades research. Source types: a study from a university or a public research body, a report of a school or health office, and an independent article that checks popular claims. Checks: the same figure in the original study, and the group that was actually measured."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-research-check"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA9AGCE01881S5ZQJV",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA9AGCE01881S5ZQJV",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-exam-writing",
+			"title": "Build a material-based essay",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-writing",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K99F4VRC2ZSM8GQX0X",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				},
+				{
+					"atom_id": "01M9SEV0KAXWTX79GPXQ9HNCNY",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAJR84NGGTP5D4F8GB",
+					"slug": "ebos12-exam-writing-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What must you explain after citing a chart in a material-based argument?",
+					"concept": "How the figure supports the claim and where its scope ends.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"How the figure supports the claim and where its scope ends.",
+							"Why the figure alone settles the whole question."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-writing"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A voluntary staff survey reports that 68 per cent of late-shift respondents would use a shuttle. Write one argument for a pilot and state one limit.",
+					"concept": "Give the figure its original scope and distinguish stated intent from observed use.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The survey suggests that a late departure is worth testing, as 68 per cent of late-shift respondents expressed interest. The share cannot be generalised to all employees or treated as a count of future riders."
+						}
+					],
+					"id": "01M9SEV0KA0Y9Q2EJY0BRAB8HK",
+					"slug": "ebos12-exam-writing-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-exam-writing"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA3QNBBDB4W8EYBFYH",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA3QNBBDB4W8EYBFYH",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-learning-vocabulary",
+			"title": "Match vocabulary methods to your task",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-learning-vocabulary",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA8AQB4HKY8506NPVY",
+					"slug": "ebos12-learning-vocabulary-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you tell whether a vocabulary technique helps?",
+					"concept": "Try retrieving and using the target words later without the original cue.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Try retrieving and using the target words later without the original cue.",
+							"Count how many times you have looked at the original list."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-learning-vocabulary"
+				},
+				{
+					"id": "01M9SEV0KAFXCDW1G35BJZ65WJ",
+					"slug": "ebos12-learning-vocabulary-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a six-week vocabulary routine for a classmate who must give a short talk: learning type, matching tools and one short test per stage.",
+					"concept": "Bestimme zuerst deinen Lerntyp, dann wähle das passende Werkzeug: Karteikarten für den haptischen Weg, Mindmaps für den visuellen, Selbstgespräche für den kommunikativen, Aufnehmen und Nachsprechen für den auditiven Weg.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I ask the classmate which way of learning works best for him and which tools he already owns. In the first two weeks he works with index cards, sorting new words into synonyms, opposites and useful phrases. In weeks three and four he uses the same words in self-talk and in a short dialogue with a classmate. In weeks five and six he records himself, listens back and marks the words he still confuses. After each stage he tests ten words and writes down which tool brought the most correct recalls."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-learning-vocabulary"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAHG8YPFHVQ6Q273ZY",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAHG8YPFHVQ6Q273ZY",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-study-plan",
+			"title": "Organise learning and collective progress",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-study-plan",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KA3QNBBDB4W8EYBFYH",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAXH7JQEPFPFPZ4531",
+					"slug": "ebos12-study-plan-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What comes before detailed reading in SQ3R?",
+					"concept": "Survey the text and form questions to guide the reading.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Survey the text and form questions to guide the reading.",
+							"Recite all of the details and review the key information."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-study-plan"
+				},
+				{
+					"id": "01M9SEV0KA4W0PDFFS90THRWDK",
+					"slug": "ebos12-study-plan-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You have one hour before a short talk. Describe how you would prepare and which reading strategy you use at each step.",
+					"concept": "Erst skimmen, dann scannen, dann genau lesen: Planung in Etappen mit festen Terminen und geteilter Verantwortung hält deinen Lernfortschritt in Bewegung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In the first ten minutes I skim the briefing for the structure, the names and the main claim. In the next twenty minutes I scan for the three data points I need for my argument and mark the lines. Then I collect the arguments that fit my position and write them in three short sentences. In the last twenty minutes I read the contested part closely, because that is where my talk will be questioned. Finally I record myself twice and check whether my first minute is clear."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-study-plan"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA5SSBAFDZSQR7TBH3",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA5SSBAFDZSQR7TBH3",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-sources-credibility",
+			"title": "Cite and judge research sources",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-sources-credibility",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAHG8YPFHVQ6Q273ZY",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA55ZQTSPV1VDG44G8",
+					"slug": "ebos12-sources-credibility-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What two checks come before citing an online claim?",
+					"concept": "Identify the author or publisher and inspect the evidence or method.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Identify the author or publisher and inspect the evidence or method.",
+							"Check how widely the post was shared and how polished the site looks."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-sources-credibility"
+				},
+				{
+					"id": "01M9SEV0KAPKR65RNXX73MWCMY",
+					"slug": "ebos12-sources-credibility-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a source note for a short research talk: check origin and method, compare with one independent source, write the citation and explain what you omit if a check fails.",
+					"concept": "Quelle prüfen heißt Herkunft, Methode, Reichweite und Interessenlage untersuchen, mit einer unabhängigen Angabe abgleichen und den Beleg formgerecht zitieren.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Origin: I record author, institution, publication date and the interest behind the page. Method: I look for group, period, definitions and a link to the primary data. Comparison: I search an independent report for the same group and period and note only matching definitions. Citation: I write author, title, year, precise appendix or paragraph, URL and access date. If the primary data or the date is missing, I omit the number from the talk and use the source only as a lead to verify elsewhere. If the comparison disagrees, I describe the disagreement instead of choosing the value I prefer."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-sources-credibility"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA1S2FGH0TZ87DCWZQ",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA1S2FGH0TZ87DCWZQ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-present-media",
+			"title": "Present complex material without hiding behind slides",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-present-media",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KA5SSBAFDZSQR7TBH3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAQXYJ5YYZ1YPYS1CT",
+					"slug": "ebos12-present-media-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How should you handle a question whose answer needs evidence you lack?",
+					"concept": "Say what is established and name the evidence you would need to check.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Say what is established and name the evidence you would need to check.",
+							"Give an estimate as your answer and explain that the slide is abbreviated."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-present-media"
+				},
+				{
+					"id": "01M9SEV0KA6HJXVRN1P8CMQP58",
+					"slug": "ebos12-present-media-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Answer two follow-up questions about your topic, and one of them asks for evidence you do not have.",
+					"concept": "Gliederung zuerst: eine Botschaft pro Folie, Medien mit Aufgabe statt Dekoration. In der Rückfrage nennst du den Beleg oder die Grenze deiner Aussage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For the first question I answer with the year and the source we used, because that is what the measurement gives us. For the second question I say that we do not have figures for that region yet and I offer to look them up and report back. Then I point to the slide that shows what we do know. I do not invent a number and I do not repeat the slide word for word."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-present-media"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA2688AQYCRRSKZ2N8",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA2688AQYCRRSKZ2N8",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-health-sport",
+			"title": "Discuss access to sport and physical activity",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-health-sport",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0K9YYKF2GJDST5XC5HC",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KA28ZKEJ5H7A0V403R",
+					"slug": "ebos12-topic-health-sport-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the difference between physical activity and organised sport?",
+					"concept": "Physical activity includes everyday movement such as walking; sport is one possible form.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Physical activity includes everyday movement such as walking; sport is one possible form.",
+							"Physical activity refers only to exercise in a club or class."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-health-sport"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A free exercise class has fixed hours. Explain why it may still be hard to join and propose an adjustment.",
+					"concept": "Distinguish financial access from time and scheduling barriers.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Removing the fee helps with cost, but workers on rotating shifts may still miss the class. Offering the same session at two times, and tracking attendance at each, would test whether the timetable is part of the barrier."
+						}
+					],
+					"id": "01M9SEV0KA3Z4DP850469BNW8E",
+					"slug": "ebos12-topic-health-sport-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-health-sport"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAYY5BCG0GGNK59WQJ",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAYY5BCG0GGNK59WQJ",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-media-society",
+			"title": "How media shape opinion and behaviour",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-media-society",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAGRS5RZQHACX609DA",
+					"slug": "ebos12-topic-media-society-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can a comparison of two small social media feeds show?",
+					"concept": "It can show differences in the examples observed under the chosen conditions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It can show differences in the examples observed under the chosen conditions.",
+							"It can establish how the platform recommends content to all users."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-media-society"
+				},
+				{
+					"id": "01M9SEV0KAYT8TRGHVGK1QSESP",
+					"slug": "ebos12-topic-media-society-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short comment for a school media account on how to share a controversial video responsibly.",
+					"concept": "Behauptung, Auswahl, Beleg und angenommene Wirkung müssen getrennt werden, sonst wird aus einem Medienbeispiel eine unbelegte Kausalbehauptung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Before sharing the clip, write the date, the context and a link to the full source. Say what the visible extract cannot show and avoid a headline that states an effect as a fact. Add an independent account if it changes the interpretation. Then invite readers to compare the short and long versions and to name the evidence for any conclusion about behaviour. The goal is not to remove every emotion, but to stop selection from becoming an invisible fact."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-media-society"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KATS6FGADB9TY8M2CE",
+			"atom_uri": "urn:zam:atom:01M9SEV0KATS6FGADB9TY8M2CE",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-tourism-environment",
+			"title": "Weigh tourism and environmental trade-offs",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-tourism-environment",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAQ5DGPZX96RPVP31C",
+					"type": "soft",
+					"rationale": "Baut auf einer Fertigkeit aus einer früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KANVTG9SD93XJ0TD8Y",
+					"slug": "ebos12-topic-tourism-environment-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can a town test whether a tourism policy shifts crowding elsewhere?",
+					"concept": "Measure comparable visits at the managed site and at likely alternative sites.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Measure comparable visits at the managed site and at likely alternative sites.",
+							"Count total visits only at the managed site after the policy starts."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-tourism-environment"
+				},
+				{
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A park introduces timed entry. Name a benefit, a possible displaced cost and a way to test it.",
+					"concept": "Link the intervention to a mechanism and measure any displacement outside the managed site.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Timed entry could reduce peak crowding in the park, but some visitors may move to nearby trails. Count visits at both the restricted site and those alternatives at comparable times."
+						}
+					],
+					"id": "01M9SEV0KA6Z9E3TVF3EVYTZ8P",
+					"slug": "ebos12-topic-tourism-environment-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-tourism-environment"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAXHNMNKYDQ8GZ739J",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAXHNMNKYDQ8GZ739J",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-pluralism-lifestyles",
+			"title": "Pluralism and different ways of life",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-pluralism-lifestyles",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAYY5BCG0GGNK59WQJ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAJF7SJVXE3Q63Z5EW",
+					"slug": "ebos12-topic-pluralism-lifestyles-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you discuss different ways of life fairly?",
+					"concept": "Describe the reasons and constraints of the people concerned.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Describe the reasons and constraints of the people concerned.",
+							"Choose one familiar arrangement as the baseline for judging the others."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-pluralism-lifestyles"
+				},
+				{
+					"id": "01M9SEV0KAYN10TX290P046MAJ",
+					"slug": "ebos12-topic-pluralism-lifestyles-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a discussion paragraph on whether one normal family or living model should be taught at school.",
+					"concept": "Vergleiche Lebensentwürfe über begründete Bedingungen und einzelne Erfahrungen, nicht über eine pauschale Aussage über eine Kultur.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The school can teach patterns that help students describe society, but it should not present one pattern as the normal life. The examples show that housing, care, money and personal choice combine in different ways. A plural approach also has limits: it still needs shared rules for safety and equal participation. I would therefore use several case studies and ask students to name the conditions behind each choice. This approach recognises difference without claiming that every decision is beyond discussion."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-pluralism-lifestyles"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAXNKC79F42YPWA0EG",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAXNKC79F42YPWA0EG",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-deviance",
+			"title": "Discuss crime, addiction and social judgement",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-deviance",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAXHNMNKYDQ8GZ739J",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAC4MDJX48JJ7JXQFP",
+					"slug": "ebos12-topic-deviance-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can an argument about wrongdoing distinguish?",
+					"concept": "The behaviour, its consequences and the support that could reduce recurrence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The behaviour, its consequences and the support that could reduce recurrence.",
+							"The seriousness of the behaviour and the fixed character of the person."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-deviance"
+				},
+				{
+					"id": "01M9SEV0KA57GMB38MRJ43M1C9",
+					"slug": "ebos12-topic-deviance-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a comment on a policy that would ban every person involved from all youth-centre activities and justify an alternative.",
+					"concept": "Eine sachliche Reaktion trennt Tat und Normverletzung, belegte Umstände, Betroffene und Folgen voneinander; sie verbindet Grenze mit einer verhältnismäßigen Maßnahme.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A complete ban would remove the distinction between degrees of responsibility and between the damaged board and a future threat. I would first repair the damage and speak to the people individually. Clear rules should name the consequences of another incident, while participation remains linked to safe behaviour. If pressure or addiction appears in a statement, a trained counsellor can assess what support is needed. This keeps the people responsible without presenting exclusion as the only way to protect the group."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-deviance"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KA9X0EPJD8VP1N46S1",
+			"atom_uri": "urn:zam:atom:01M9SEV0KA9X0EPJD8VP1N46S1",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-work-technology",
+			"title": "Technology, structural change and work",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-work-technology",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KAXNKC79F42YPWA0EG",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAZFMTPVRMRW0DE6NJ",
+					"slug": "ebos12-topic-work-technology-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is it risky to attribute every regional job loss to automation?",
+					"concept": "Demand, restructuring and other changes may also affect employment.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Demand, restructuring and other changes may also affect employment.",
+							"Any lasting change in an industry is caused by one factor only."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-work-technology"
+				},
+				{
+					"id": "01M9SEV0KA3SZWC81C00WV7KRY",
+					"slug": "ebos12-topic-work-technology-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an argument on how a region should support workers during structural change and address job loss without blaming individuals.",
+					"concept": "Technischer Wandel wird mit Tätigkeit, Qualifikation, Arbeitsbedingungen, Nachfrage und Übergang gemeinsam bewertet, nicht durch die Kurzform Technik vernichtet Jobs.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The region should combine early qualification, advice and income support during the move to a new task or sector. Training only works if it takes place during paid working time and matches access needs. Employers must publish which tasks change and consult staff before the system is introduced. At the same time, a lost contract cannot be solved by a course alone. The response therefore needs both business support and a safety net for people whose jobs actually disappear. This is not a promise of a job for everyone, but it keeps the transition visible and shared."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-work-technology"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KASNQBGYSB93CB4T26",
+			"atom_uri": "urn:zam:atom:01M9SEV0KASNQBGYSB93CB4T26",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-topic-current-events",
+			"title": "Read current events without freezing the headline",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-current-events",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KA9X0EPJD8VP1N46S1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAMMW99QF89EK9YC98",
+					"slug": "ebos12-topic-current-events-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What helps you compare two reports from different days?",
+					"concept": "Check which facts changed, which claims were corrected and what is unresolved.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Check which facts changed, which claims were corrected and what is unresolved.",
+							"Treat the later report as independent confirmation of every earlier claim."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-current-events"
+				},
+				{
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Am Montag meldet die Zeitung eine geplante Busumleitung. Am Mittwoch bestätigt der Betreiber nur eine befristete Testphase. Ordne die Meldungen in zwei Sätzen ein.",
+					"concept": "Trenne Plan, bestätigten Sachstand und offene Entscheidung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Die Meldung vom Montag betraf eine geplante Umleitung. Der Betreiber hat am Mittwoch lediglich einen befristeten Test bestätigt, daher ist eine dauerhafte Änderung noch offen."
+						}
+					],
+					"id": "01M9SEV0KAT5FM21VGJR2FX7C1",
+					"slug": "ebos12-topic-current-events-apply",
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-topic-current-events"
+				}
+			]
+		},
+		{
+			"id": "01M9SEV0KAHD79DNM56PDFT1EM",
+			"atom_uri": "urn:zam:atom:01M9SEV0KAHD79DNM56PDFT1EM",
+			"namespace": "zam-academy-englisch-bos-12",
+			"slug": "ebos12-english-world",
+			"title": "English across cultures: choice, power and change",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-english-world",
+			"prerequisites": [
+				{
+					"atom_id": "01M9SEV0KASNQBGYSB93CB4T26",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-12",
+					"topic_code": "topics",
+					"topic_title": "Health, tourism, society and work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 12,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9SEV0KAG5TG202TQVNCVDYT",
+					"slug": "ebos12-english-world-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What determines which variety of English fits a situation?",
+					"concept": "Audience, purpose and the community’s expectations.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Audience, purpose and the community’s expectations.",
+							"A universal ranking from correct to incorrect national English."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-english-world"
+				},
+				{
+					"id": "01M9SEV0KAR0W2YCQHY7WF6K6B",
+					"slug": "ebos12-english-world-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Discuss whether schools should teach one variety of English or several, and include the question of power in your answer.",
+					"concept": "Vergleiche englischsprachige Kulturräume über konkrete Varietäten und Situationen und frage auch, welche sprachliche Macht hinter einer Norm steht.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A stable reference is useful for beginners, but the goal should not be one national model for every situation. Students need to understand a major variety well enough to communicate, and then compare how words, spelling and tone change across places and groups. Teaching several varieties makes the listener more flexible and shows that language belongs to many communities. It can also be more fair, because people who learned a dominant variety early already have an advantage in international work. The limit is clear: a comparison needs exact examples and contexts, not a checklist of stereotypes."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-12/#lesson=ebos12-english-world"
+				}
+			]
+		}
+	]
+}

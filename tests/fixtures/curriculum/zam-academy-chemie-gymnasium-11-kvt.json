@@ -1,0 +1,2757 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:chemie-gymnasium-11",
+  "version": "2026.12.1",
+  "title": "Chemie 11 Gymnasium (ZAM Academy)",
+  "description": "Chemie 11 nach LehrplanPLUS Bayern für das NTG. Karten zu chemischen Arbeitsweisen, Lebensmittelchemie (Analytik, Stereochemie, Kohlenhydrate, Fette, Proteine, Verdauung) und Pharmazie (Magensäure, Antazida, Schmerzmittel).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-06T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/chemie-gymnasium-11/",
+      "checked": "2026-12-06",
+      "label": "ZAM Academy: Chemie 11 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/chemie",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS Chemie 11 (NTG)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M95PK0H1ZGRZTC3YZSVEBYX4",
+      "atom_uri": "urn:zam:atom:01M95PK0H1ZGRZTC3YZSVEBYX4",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-gefahrstoffe-entsorgung",
+      "title": "Gefahrstoffe kennzeichnen und entsorgen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=gefahrstoffe-entsorgung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0H2V633RVKDYF1XG03A",
+          "slug": "c11g-ghs-signalwort",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=gefahrstoffe-entsorgung",
+          "question": "Was gibt das Signalwort „Gefahr“ auf einem Etikett im Vergleich zu „Achtung“ an?",
+          "concept": "Eine höhere Gefahrenstufe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine höhere Gefahrenstufe.",
+              "Eine geringere Gefahrenstufe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0H38AWQF6SXVBBQVXHG",
+          "slug": "c11g-ghs02-ethanol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=gefahrstoffe-entsorgung",
+          "question": "Welches GHS-Piktogramm trägt Ethanol?",
+          "concept": "GHS02 (Flamme): entzündbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "GHS02 (Flamme): entzündbar.",
+              "GHS05 (Ätzwirkung): ätzend."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0H4FFP34CZQ6GFD7XG6",
+          "slug": "c11g-entsorgung-schwermetall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=gefahrstoffe-entsorgung",
+          "question": "Wohin gehören Reste einer kupferhaltigen Fehling-Lösung nach dem Versuch?",
+          "concept": "In den Sammelbehälter für schwermetallhaltige Abfälle, nicht in den Ausguss.",
+          "materiality": "material",
+          "sample_solution": "Kupfer-Ionen sind umweltgefährlich. Sie werden im gekennzeichneten Behälter für Schwermetallsalze gesammelt; die Entsorgung regeln Sicherheitsdatenblatt und Betriebsanweisung."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0H5XY18DWYVCYFJX5AK",
+      "atom_uri": "urn:zam:atom:01M95PK0H5XY18DWYVCYFJX5AK",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-erkenntnisweg-messfehler",
+      "title": "Hypothesen prüfen und Messfehler erkennen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=erkenntnisweg-messfehler",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0H1ZGRZTC3YZSVEBYX4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0H6YRJ8F7W3PFMJFN3N",
+          "slug": "c11g-zufaelliger-fehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=erkenntnisweg-messfehler",
+          "question": "Was verringert den Einfluss zufälliger Messfehler?",
+          "concept": "Mehrere Messungen und ihr Mittelwert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Messungen und ihr Mittelwert.",
+              "Eine einzige, besonders sorgfältige Messung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0H717SC8NQF98GMGQ5Q",
+          "slug": "c11g-systematischer-fehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=erkenntnisweg-messfehler",
+          "question": "Woran erkennst du einen systematischen Messfehler?",
+          "concept": "Alle Messwerte sind in dieselbe Richtung verschoben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle Messwerte sind in dieselbe Richtung verschoben.",
+              "Die Messwerte streuen gleichmäßig um den wahren Wert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0H8X3CG3DXXDWB69AX5",
+          "slug": "c11g-hypothese-falsifiziert",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=erkenntnisweg-messfehler",
+          "question": "Eine sauber gemessene Messreihe widerspricht deiner Hypothese. Was folgt daraus?",
+          "concept": "Die Hypothese ist falsifiziert und muss verworfen oder verändert werden.",
+          "materiality": "material",
+          "sample_solution": "Gültige Daten haben Vorrang vor der Vermutung. Man prüft zuerst die Validität der Messung; ist sie gegeben, wird die Hypothese verworfen oder angepasst und neu geprüft."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0H90RWCFRKZ6GNKK108",
+      "atom_uri": "urn:zam:atom:01M95PK0H90RWCFRKZ6GNKK108",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-modelle-darstellungen",
+      "title": "Modelle und Darstellungsformen nutzen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=modelle-darstellungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0H5XY18DWYVCYFJX5AK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HA5QXAQ7J2MN0NFRRB",
+          "slug": "c11g-fischer-projektion-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=modelle-darstellungen",
+          "question": "Was zeigen in der Fischer-Projektion die waagrechten Bindungen?",
+          "concept": "Bindungen, die zum Betrachter hin zeigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bindungen, die zum Betrachter hin zeigen.",
+              "Bindungen, die vom Betrachter weg zeigen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HB29H7HN0DWMY7MNMA",
+          "slug": "c11g-kugelstab-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=modelle-darstellungen",
+          "question": "Welche Grenze hat ein Kugelstabmodell?",
+          "concept": "Es zeigt weder Elektronenverteilung noch echte Atomgrößen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es zeigt weder Elektronenverteilung noch echte Atomgrößen.",
+              "Es zeigt keine Bindungen zwischen den Atomen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HCF458G4S0SCRWEBWD",
+          "slug": "c11g-darstellung-adressat",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=modelle-darstellungen",
+          "question": "Wonach wählst du eine Darstellungsform für einen chemischen Sachverhalt aus?",
+          "concept": "Nach Sache, Adressat und Situation.",
+          "materiality": "material",
+          "sample_solution": "Für Fachleute eignen sich Strukturformeln oder Projektionen, für Laien vereinfachte Bilder; Tabellen zeigen genaue Werte, Diagramme Verläufe. Der Inhalt bleibt fachlich korrekt."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0HDQXSZK7HTEER9EFQ1",
+      "atom_uri": "urn:zam:atom:01M95PK0HDQXSZK7HTEER9EFQ1",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-quellen-entscheidungen",
+      "title": "Quellen bewerten und begründet entscheiden",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=quellen-entscheidungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0H90RWCFRKZ6GNKK108",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HEG72CPW747Y7Z6PRJ",
+          "slug": "c11g-quelle-interesse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=quellen-entscheidungen",
+          "question": "Was spricht gegen eine Werbeseite als einzige Quelle für die Wirkung eines Mittels?",
+          "concept": "Der Anbieter hat ein Verkaufsinteresse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Anbieter hat ein Verkaufsinteresse.",
+              "Werbeseiten sind grundsätzlich nie aktuell."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HF0RAWEPGRY3EK6VNM",
+          "slug": "c11g-gewichtung-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=quellen-entscheidungen",
+          "question": "Wozu gewichtet man Kriterien in einer Bewertungsmatrix?",
+          "concept": "Weil nicht jedes Kriterium gleich wichtig ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil nicht jedes Kriterium gleich wichtig ist.",
+              "Damit das gewünschte Ergebnis herauskommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HGACSMPJ72ZZTY0CFZ",
+          "slug": "c11g-entscheidungsweg",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=quellen-entscheidungen",
+          "question": "Nenne die Schritte einer systematischen Entscheidung, etwa bei der Lebensmittelauswahl.",
+          "concept": "Kriterien erkennen, gewichten, Optionen vergleichen, entscheiden, reflektieren.",
+          "materiality": "material",
+          "sample_solution": "Kriterien sammeln und priorisieren, Handlungsoptionen formulieren, sie mit den gewichteten Kriterien vergleichen (z. B. in einer Matrix), entscheiden und die Entscheidung im Rückblick überprüfen."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0HHF2YM6AM3793ER9KK",
+      "atom_uri": "urn:zam:atom:01M95PK0HHF2YM6AM3793ER9KK",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-lebensmittel-inhaltsstoffe",
+      "title": "Inhaltsstoffe von Lebensmitteln einordnen",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=lebensmittel-inhaltsstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HDQXSZK7HTEER9EFQ1",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HJAFN771C05K0PZ124",
+          "slug": "c11g-makronaehrstoffe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=lebensmittel-inhaltsstoffe",
+          "question": "Welche Stoffgruppen zählen zu den Makronährstoffen?",
+          "concept": "Kohlenhydrate, Fette und Proteine.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kohlenhydrate, Fette und Proteine.",
+              "Vitamine, Mineralsalze und Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HK5P1J146V5AYQ974Y",
+          "slug": "c11g-e-nummer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=lebensmittel-inhaltsstoffe",
+          "question": "Wofür stehen E-Nummern auf der Zutatenliste?",
+          "concept": "Für zugelassene Zusatzstoffe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für zugelassene Zusatzstoffe.",
+              "Für den Energiegehalt in Kilojoule."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HMA8TSQNMDX0WMBBAT",
+          "slug": "c11g-funktionelle-gruppen-naehrstoffe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=lebensmittel-inhaltsstoffe",
+          "question": "Welche charakteristische Bindung oder Gruppe kennzeichnet Fette, Proteine und Di- oder Polysaccharide?",
+          "concept": "Fette: Estergruppen; Proteine: Peptidbindungen; Di- und Polysaccharide: glykosidische Bindungen.",
+          "materiality": "material",
+          "sample_solution": "Fette sind Triester aus Glycerin und Fettsäuren, Proteine Ketten aus 2-Aminocarbonsäuren mit Peptidbindungen, Di- und Polysaccharide Ketten aus Monosacchariden mit glykosidischen Bindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0HNQNQ63QDGPHKQJ0MZ",
+      "atom_uri": "urn:zam:atom:01M95PK0HNQNQ63QDGPHKQJ0MZ",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-nachweise-lebensmittel",
+      "title": "Makronährstoffe nachweisen",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=nachweise-lebensmittel",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HHF2YM6AM3793ER9KK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HPSQZABPCBSAF2JDMJ",
+          "slug": "c11g-iod-staerke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=nachweise-lebensmittel",
+          "question": "Welche Farbe zeigt Stärke mit Iod-Kaliumiodid-Lösung?",
+          "concept": "Blauviolett.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Blauviolett.",
+              "Ziegelrot."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HQEW97XRR4HDDJEKZE",
+          "slug": "c11g-biuret",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=nachweise-lebensmittel",
+          "question": "Welche Nährstoffgruppe weist die Biuret-Reaktion nach?",
+          "concept": "Proteine (über die Peptidbindungen).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Proteine (über die Peptidbindungen).",
+              "Fette (über die Estergruppen)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HR81KQC39CFMWXKHV2",
+          "slug": "c11g-god-spezifisch",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=nachweise-lebensmittel",
+          "question": "Warum ist der GOD-Test spezifischer als die Fehling-Probe?",
+          "concept": "Glucose-Oxidase setzt nur Glucose um, Fehling zeigt alle reduzierenden Zucker.",
+          "materiality": "material",
+          "sample_solution": "Das Enzym ist substratspezifisch. Fehling-Lösung reagiert dagegen mit allen reduzierenden Zuckern, also auch mit Fructose, Maltose oder Lactose."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0HSBG9ZSVWWQ2EHR8XA",
+      "atom_uri": "urn:zam:atom:01M95PK0HSBG9ZSVWWQ2EHR8XA",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-saeure-base-titration-ph",
+      "title": "Säuregehalt durch Titration bestimmen",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=saeure-base-titration-ph",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HNQNQ63QDGPHKQJ0MZ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HT0Q37DV476WWPPWXY",
+          "slug": "c11g-ph-poh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=saeure-base-titration-ph",
+          "question": "Welcher Zusammenhang gilt bei 25 °C zwischen pH- und pOH-Wert?",
+          "concept": "pH + pOH = 14.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pH + pOH = 14.",
+              "pH · pOH = 14."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HV69FGFPN1TEF3PY76",
+          "slug": "c11g-aequivalenzpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=saeure-base-titration-ph",
+          "question": "Was gilt am Äquivalenzpunkt einer Säure-Base-Titration?",
+          "concept": "Die zugegebene Lauge hat genau alle sauren Protonen aufgenommen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die zugegebene Lauge hat genau alle sauren Protonen aufgenommen.",
+              "Die Lösung ist immer genau neutral (pH 7)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HWF7WT3R8P1ZKPJEQA",
+          "slug": "c11g-saeuregehalt-rechnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=saeure-base-titration-ph",
+          "question": "Wie berechnest du aus einer Titration mit Natronlauge die Masse einer Säure, die z Protonen abgibt?",
+          "concept": "n(OH⁻) = c · V; n(Säure) = n(OH⁻) ÷ z; m = n · M.",
+          "materiality": "material",
+          "sample_solution": "Zuerst die Stoffmenge der verbrauchten Hydroxid-Ionen aus Konzentration und Volumen berechnen, durch die Zahl z der abgegebenen Protonen teilen und mit der molaren Masse der Säure multiplizieren."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0HX158NNBT6R0S0Z1DB",
+      "atom_uri": "urn:zam:atom:01M95PK0HX158NNBT6R0S0Z1DB",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-vitamin-c-redoxtitration",
+      "title": "Vitamin C durch Redoxtitration bestimmen",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=vitamin-c-redoxtitration",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HSBG9ZSVWWQ2EHR8XA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0HYGQ4CWT5SD2X0R6YZ",
+          "slug": "c11g-iodometrie-endpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=vitamin-c-redoxtitration",
+          "question": "Woran erkennst du den Endpunkt der Vitamin-C-Titration mit Iod-Lösung und Stärke?",
+          "concept": "An der ersten bleibenden Blaufärbung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der ersten bleibenden Blaufärbung.",
+              "Am Entfärben der Lösung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0HZSD269W63ABQX8RTW",
+          "slug": "c11g-ascorbinsaeure-rolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=vitamin-c-redoxtitration",
+          "question": "Welche Rolle spielt Ascorbinsäure bei der Reaktion mit Iod?",
+          "concept": "Sie ist das Reduktionsmittel und wird oxidiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ist das Reduktionsmittel und wird oxidiert.",
+              "Sie ist das Oxidationsmittel und wird reduziert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0J090BPF99XNE0TYCCZ",
+          "slug": "c11g-vitamin-c-verhaeltnis",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=vitamin-c-redoxtitration",
+          "question": "Wie viel Ascorbinsäure entspricht einem verbrauchten Iod-Molekül, und wie folgt daraus die Masse?",
+          "concept": "Verhältnis 1 : 1: n(Ascorbinsäure) = c(I₂) · V; m = n · 176,12 g/mol.",
+          "materiality": "material",
+          "sample_solution": "Ein Iod-Molekül oxidiert ein Ascorbinsäure-Molekül. Aus Konzentration und Volumen der Iod-Lösung folgt die Stoffmenge, mit der molaren Masse die Masse."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0J1R5BPDXD9RZ7D8H7Q",
+      "atom_uri": "urn:zam:atom:01M95PK0J1R5BPDXD9RZ7D8H7Q",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-duennschichtchromatographie",
+      "title": "Dünnschichtchromatographie auswerten",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=duennschichtchromatographie",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HX158NNBT6R0S0Z1DB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0J2G1KZJYGPZ3MP59DK",
+          "slug": "c11g-rf-wert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=duennschichtchromatographie",
+          "question": "Wie ist der Rf-Wert definiert?",
+          "concept": "Laufstrecke des Stoffs ÷ Laufstrecke der Fließmittelfront.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Laufstrecke des Stoffs ÷ Laufstrecke der Fließmittelfront.",
+              "Laufstrecke der Front ÷ Laufstrecke des Stoffs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0J3ZC2B9R9AZ7N6VHF4",
+          "slug": "c11g-fliessmittel-polar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=duennschichtchromatographie",
+          "question": "Was passiert, wenn das Fließmittel viel zu polar ist?",
+          "concept": "Alle Stoffe laufen fast mit der Front, sie trennen sich kaum.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle Stoffe laufen fast mit der Front, sie trennen sich kaum.",
+              "Alle Stoffe bleiben am Start liegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0J47TVCJ3N1F74AHH9R",
+          "slug": "c11g-co-chromatographie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=duennschichtchromatographie",
+          "question": "Wie identifizierst du einen Farbstoff in einem Lebensmittel mit Co-Chromatographie?",
+          "concept": "Probe und Vergleichssubstanz nebeneinander auf dieselbe Platte; gleicher Rf-Wert spricht für denselben Stoff.",
+          "materiality": "material",
+          "sample_solution": "Beide laufen unter gleichen Bedingungen. Liegen die Flecken auf gleicher Höhe (gleicher Rf-Wert, gleiche Farbe), ist derselbe Stoff wahrscheinlich; ein Mischfleck aus beiden bestätigt es."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0J5SK8QT49YE25TXQVG",
+      "atom_uri": "urn:zam:atom:01M95PK0J5SK8QT49YE25TXQVG",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-polarimetrie",
+      "title": "Optische Aktivität und Polarimetrie",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polarimetrie",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0J1R5BPDXD9RZ7D8H7Q",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0J63ZRYV80MSW04NQ4Z",
+          "slug": "c11g-biot-gesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polarimetrie",
+          "question": "Wie lautet das Biot-Gesetz?",
+          "concept": "α = [α] · β · l.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "α = [α] · β · l.",
+              "α = [α] ÷ (β · l)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0J78M0ZPM40H5ANSVDY",
+          "slug": "c11g-spezifischer-drehwinkel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polarimetrie",
+          "question": "Warum eignet sich der spezifische Drehwinkel zur Identifizierung eines Stoffes?",
+          "concept": "Er ist eine Kenneigenschaft des Stoffes, unabhängig von Konzentration und Rohrlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er ist eine Kenneigenschaft des Stoffes, unabhängig von Konzentration und Rohrlänge.",
+              "Er hängt nur von der Länge des Polarimeterrohrs ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0J81GSFMNZX89099V5Y",
+          "slug": "c11g-polarimeter-aufbau",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polarimetrie",
+          "question": "Beschreibe den Aufbau eines Polarimeters.",
+          "concept": "Lichtquelle, Polarisator, Probenrohr, drehbarer Analysator mit Winkelskala.",
+          "materiality": "material",
+          "sample_solution": "Der Polarisator erzeugt linear polarisiertes Licht. Eine optisch aktive Probe dreht die Schwingungsebene; am Analysator liest man den Drehwinkel ab, um den man ihn drehen muss."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0J994NJVJWGB73MFKQP",
+      "atom_uri": "urn:zam:atom:01M95PK0J994NJVJWGB73MFKQP",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-chiralitaet-stereoisomere",
+      "title": "Chiralität und Stereoisomere",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=chiralitaet-stereoisomere",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0J5SK8QT49YE25TXQVG",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JA692Q8AM8VZ1DN78R",
+          "slug": "c11g-stereozentrum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=chiralitaet-stereoisomere",
+          "question": "Wann ist ein C-Atom ein Stereozentrum (asymmetrisches C-Atom)?",
+          "concept": "Wenn es vier verschiedene Substituenten trägt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn es vier verschiedene Substituenten trägt.",
+              "Wenn es eine Doppelbindung trägt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JB2D5B814N694M25CK",
+          "slug": "c11g-enantiomere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=chiralitaet-stereoisomere",
+          "question": "Was sind Enantiomere?",
+          "concept": "Stereoisomere, die sich wie Bild und Spiegelbild verhalten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stereoisomere, die sich wie Bild und Spiegelbild verhalten.",
+              "Stereoisomere, die keine Spiegelbilder sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JC6ZMWD38ZDZJK00FX",
+          "slug": "c11g-diastereomere",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=chiralitaet-stereoisomere",
+          "question": "Wie viele Stereoisomere kann ein Molekül mit n Stereozentren höchstens haben, und was sind Diastereomere?",
+          "concept": "Höchstens 2ⁿ; Diastereomere sind Stereoisomere, die keine Enantiomere sind.",
+          "materiality": "material",
+          "sample_solution": "Jedes Stereozentrum verdoppelt die Möglichkeiten. Unterscheiden sich zwei Stereoisomere nur an einem Teil der Zentren, sind sie keine Spiegelbilder, sondern Diastereomere."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0JDTJ9K0EEG6JBCWGHB",
+      "atom_uri": "urn:zam:atom:01M95PK0JDTJ9K0EEG6JBCWGHB",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-fischer-projektion-dl",
+      "title": "Fischer-Projektion und D-/L-Nomenklatur",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fischer-projektion-dl",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0J994NJVJWGB73MFKQP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JEQHJ865BE5DPE6Q1A",
+          "slug": "c11g-d-zucker",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fischer-projektion-dl",
+          "question": "Woran erkennst du in der Fischer-Projektion einen D-Zucker?",
+          "concept": "Die OH-Gruppe am untersten Stereozentrum steht rechts.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die OH-Gruppe am untersten Stereozentrum steht rechts.",
+              "Die OH-Gruppe am obersten Stereozentrum steht rechts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JFTA3NSS0T296N2FMT",
+          "slug": "c11g-fischer-oben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fischer-projektion-dl",
+          "question": "Welche Gruppe steht in der Fischer-Projektion eines Zuckers oben?",
+          "concept": "Das am höchsten oxidierte C-Atom (z. B. die Aldehydgruppe).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das am höchsten oxidierte C-Atom (z. B. die Aldehydgruppe).",
+              "Die CH₂OH-Gruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JGKEQ2W82J2SGAK2XB",
+          "slug": "c11g-l-aminosaeure",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fischer-projektion-dl",
+          "question": "Woran erkennst du eine L-2-Aminocarbonsäure in der Fischer-Projektion?",
+          "concept": "Mit der Carboxygruppe oben steht die Aminogruppe links.",
+          "materiality": "material",
+          "sample_solution": "Die Kette steht senkrecht mit der Carboxygruppe oben und dem Rest unten; die NH₂-Gruppe am C-Atom 2 steht bei der L-Form links, bei der D-Form rechts."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0JHY6B59QCA6WVCPTF8",
+      "atom_uri": "urn:zam:atom:01M95PK0JHY6B59QCA6WVCPTF8",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-monosaccharide-ringform",
+      "title": "Monosaccharide und ihre Ringform",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=monosaccharide-ringform",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0JDTJ9K0EEG6JBCWGHB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JJWRDFEQ3388X28M63",
+          "slug": "c11g-aldose-ketose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=monosaccharide-ringform",
+          "question": "Welche Carbonylgruppe hat Fructose?",
+          "concept": "Eine Ketogruppe am C-Atom 2 (Ketose).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Ketogruppe am C-Atom 2 (Ketose).",
+              "Eine Aldehydgruppe am C-Atom 1 (Aldose)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JK2GP7FJY2JGNNQZA3",
+          "slug": "c11g-anomere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=monosaccharide-ringform",
+          "question": "Wodurch unterscheiden sich α- und β-D-Glucopyranose?",
+          "concept": "Durch die Stellung der OH-Gruppe am anomeren C-Atom 1.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch die Stellung der OH-Gruppe am anomeren C-Atom 1.",
+              "Durch die Stellung der OH-Gruppe am C-Atom 5."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JMEQD6Q38Y3DG2RK7Z",
+          "slug": "c11g-mutarotation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=monosaccharide-ringform",
+          "question": "Was ist Mutarotation?",
+          "concept": "Die Änderung des Drehwinkels einer frischen Glucoselösung, bis sich das Gleichgewicht der Anomere eingestellt hat.",
+          "materiality": "material",
+          "sample_solution": "Über die offenkettige Form wandeln sich α- und β-Glucose ineinander um. Der Drehwinkel ändert sich, bis das Gleichgewicht mit etwa 36 % α- und 64 % β-Form erreicht ist."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0JNPS2JFAJNEMK5KPKJ",
+      "atom_uri": "urn:zam:atom:01M95PK0JNPS2JFAJNEMK5KPKJ",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-disaccharide",
+      "title": "Disaccharide und glykosidische Bindung",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=disaccharide",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0JHY6B59QCA6WVCPTF8",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JPHZQH2S3R06BYCDAT",
+          "slug": "c11g-lactose-bausteine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=disaccharide",
+          "question": "Aus welchen Bausteinen besteht Lactose?",
+          "concept": "Galactose und Glucose (β-1,4).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Galactose und Glucose (β-1,4).",
+              "Glucose und Fructose (α-1,β-2)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JQXGK0EJ7SBRSAZNVR",
+          "slug": "c11g-maltose-reduzierend",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=disaccharide",
+          "question": "Warum ist Maltose ein reduzierender Zucker?",
+          "concept": "Ein Glucose-Baustein hat ein freies anomeres C-Atom.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Glucose-Baustein hat ein freies anomeres C-Atom.",
+              "Maltose enthält einen Fructose-Baustein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JR2ANGGE5D4D1ZZCE1",
+          "slug": "c11g-glykosidische-bindung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=disaccharide",
+          "question": "Wie entsteht eine glykosidische Bindung?",
+          "concept": "Durch Kondensation der OH-Gruppe am anomeren C-Atom mit einer OH-Gruppe eines zweiten Moleküls; es entsteht ein Vollacetal.",
+          "materiality": "material",
+          "sample_solution": "Unter Abspaltung von Wasser verbindet sich das Halbacetal-C eines Monosaccharids mit einem O-Atom des Partners. Benannt wird nach Konfiguration und Position, z. B. α-1,4."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0JSZPEQSXZWMYN9MJQP",
+      "atom_uri": "urn:zam:atom:01M95PK0JSZPEQSXZWMYN9MJQP",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-polysaccharide-ernaehrung",
+      "title": "Polysaccharide und Kohlenhydrate in der Ernährung",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polysaccharide-ernaehrung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0JNPS2JFAJNEMK5KPKJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JTPEMPCYXZDY0F86W0",
+          "slug": "c11g-cellulose-unverdaulich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polysaccharide-ernaehrung",
+          "question": "Warum kann der Mensch Cellulose nicht verdauen?",
+          "concept": "Ihm fehlen Enzyme für β-1,4-glykosidische Bindungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihm fehlen Enzyme für β-1,4-glykosidische Bindungen.",
+              "Cellulose enthält keine Glucose-Bausteine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JV5PBPA3TENY6S11DG",
+          "slug": "c11g-amylopektin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polysaccharide-ernaehrung",
+          "question": "Was unterscheidet Amylopektin von Amylose?",
+          "concept": "Zusätzliche α-1,6-Verzweigungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zusätzliche α-1,6-Verzweigungen.",
+              "β-1,4- statt α-1,4-Verknüpfungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JWGFDZN6GAR8ME8T3B",
+          "slug": "c11g-freie-zucker",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=polysaccharide-ernaehrung",
+          "question": "Warum ist ein hoher Konsum freier Zucker problematisch?",
+          "concept": "Er liefert schnell viel Energie ohne Sättigung und begünstigt Übergewicht, Adipositas und Diabetes Typ 2.",
+          "materiality": "material",
+          "sample_solution": "Freie Zucker gelangen rasch ins Blut. Stärke und Ballaststoffe werden langsamer verwertet. Die WHO empfiehlt, weniger als 10 % der Energie aus freien Zuckern aufzunehmen."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0JXXM4FD6BQPT6JBS1F",
+      "atom_uri": "urn:zam:atom:01M95PK0JXXM4FD6BQPT6JBS1F",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-fette-oele",
+      "title": "Fette und fette Öle",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fette-oele",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HHF2YM6AM3793ER9KK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0JYF1F1PTVHAYNAB6FT",
+          "slug": "c11g-fett-triester",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fette-oele",
+          "question": "Wie ist ein Fettmolekül aufgebaut?",
+          "concept": "Als Triester aus Glycerin und drei Fettsäuren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Triester aus Glycerin und drei Fettsäuren.",
+              "Als Kette aus 2-Aminocarbonsäuren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0JZK1SRZKS42DCW01H5",
+          "slug": "c11g-essenzielle-fettsaeuren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fette-oele",
+          "question": "Welche Fettsäuren sind für den Menschen essenziell?",
+          "concept": "Linolsäure (ω-6) und α-Linolensäure (ω-3).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Linolsäure (ω-6) und α-Linolensäure (ω-3).",
+              "Stearinsäure und Palmitinsäure."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K0J8G1WSRNS1JZERXF",
+          "slug": "c11g-oel-fluessig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=fette-oele",
+          "question": "Warum sind Öle mit vielen ungesättigten Fettsäureresten bei Raumtemperatur flüssig?",
+          "concept": "cis-Doppelbindungen knicken die Ketten; sie packen lockerer, die London-Kräfte sind schwächer.",
+          "materiality": "material",
+          "sample_solution": "Gesättigte Ketten sind gestreckt und lagern sich dicht an. Geknickte Ketten haben weniger Kontaktfläche, daher ist die Schmelztemperatur niedriger."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0K17DP534AFFETXCKYS",
+      "atom_uri": "urn:zam:atom:01M95PK0K17DP534AFFETXCKYS",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-aminosaeuren-proteine",
+      "title": "2-Aminocarbonsäuren und Proteine",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=aminosaeuren-proteine",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0JXXM4FD6BQPT6JBS1F",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M95PK0JDTJ9K0EEG6JBCWGHB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0K2FC9PQ0CWPRN46M20",
+          "slug": "c11g-aminosaeure-grundstruktur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=aminosaeuren-proteine",
+          "question": "Welche Gruppen trägt das C-Atom 2 einer 2-Aminocarbonsäure?",
+          "concept": "Aminogruppe, Carboxygruppe, H-Atom und einen Rest R.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aminogruppe, Carboxygruppe, H-Atom und einen Rest R.",
+              "Zwei Carboxygruppen und zwei H-Atome."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K37KYJ4R5ACW8DS0VV",
+          "slug": "c11g-peptidbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=aminosaeuren-proteine",
+          "question": "Wie heißt die Bindung zwischen zwei 2-Aminocarbonsäure-Bausteinen?",
+          "concept": "Peptidbindung (–CO–NH–).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Peptidbindung (–CO–NH–).",
+              "Glykosidische Bindung (–O–)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K4EA6V8B96XJMAV871",
+          "slug": "c11g-disulfidbruecke",
+          "replaces": [
+            "01K8GB80000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=aminosaeuren-proteine",
+          "question": "Welche kovalente Bindung stabilisiert zwischen zwei Cystein-Resten die Raumstruktur von Proteinen?",
+          "concept": "Die Disulfidbrücke (–S–S–).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Disulfidbrücke (–S–S–).",
+              "Die Wasserstoffbrücke."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K5BS8SHWW8WX2BKG8F",
+          "slug": "c11g-denaturierung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=aminosaeuren-proteine",
+          "question": "Was geschieht bei der Denaturierung eines Proteins, und was bleibt erhalten?",
+          "concept": "Die Raumstruktur wird zerstört, die Peptidbindungen und die Abfolge der Bausteine bleiben.",
+          "materiality": "material",
+          "sample_solution": "Hitze, Säuren oder Schwermetall-Ionen lösen die Wechselwirkungen, die die Faltung stabilisieren. Das Protein verliert seine Funktion; die Primärstruktur bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0K66SZT51NQGXSSSYJF",
+      "atom_uri": "urn:zam:atom:01M95PK0K66SZT51NQGXSSSYJF",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-hydrophil-lipophil-vitamine",
+      "title": "Hydrophil, lipophil, amphiphil: Vitamine",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=hydrophil-lipophil-vitamine",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0K17DP534AFFETXCKYS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0K7P2ERSXC6BB070C29",
+          "slug": "c11g-fettloesliche-vitamine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=hydrophil-lipophil-vitamine",
+          "question": "Welche Vitamine sind fettlöslich?",
+          "concept": "Die Vitamine A, D, E und K.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Vitamine A, D, E und K.",
+              "Vitamin C und die B-Vitamine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K8MN5WTDZ29B86S66A",
+          "slug": "c11g-amphiphil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=hydrophil-lipophil-vitamine",
+          "question": "Was kennzeichnet einen amphiphilen Stoff wie Lecithin?",
+          "concept": "Er hat einen polaren und einen unpolaren Molekülteil.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er hat einen polaren und einen unpolaren Molekülteil.",
+              "Er ist vollständig unpolar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0K9H1FWX97X66M78G4C",
+          "slug": "c11g-vitamin-speicher",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=hydrophil-lipophil-vitamine",
+          "question": "Warum kann man fettlösliche Vitamine überdosieren, wasserlösliche kaum?",
+          "concept": "Fettlösliche werden in Leber und Fettgewebe gespeichert; wasserlösliche werden über die Nieren ausgeschieden.",
+          "materiality": "material",
+          "sample_solution": "Lipophile Vitamine reichern sich an und verweilen lange im Körper. Ein Überschuss hydrophiler Vitamine wird mit dem Harn ausgeschieden, sie müssen regelmäßig zugeführt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KA9PBJPTRMA340QR4Z",
+      "atom_uri": "urn:zam:atom:01M95PK0KA9PBJPTRMA340QR4Z",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-verdauungssaefte",
+      "title": "Verdauungssäfte aus chemischer Sicht",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungssaefte",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0K66SZT51NQGXSSSYJF",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KBDE161APG5AQ11R3E",
+          "slug": "c11g-magensaeure-aufgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungssaefte",
+          "question": "Welche Aufgabe hat die Salzsäure im Magen bei der Eiweißverdauung?",
+          "concept": "Sie denaturiert Proteine und vergrößert die Angriffsfläche für Pepsin.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie denaturiert Proteine und vergrößert die Angriffsfläche für Pepsin.",
+              "Sie spaltet alle Peptidbindungen ohne Enzyme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KCA2AJR1XS22SSBVZN",
+          "slug": "c11g-galle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungssaefte",
+          "question": "Wie unterstützt die Gallenflüssigkeit die Fettverdauung?",
+          "concept": "Gallensäuren emulgieren Fett und vergrößern die Oberfläche für die Lipase.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gallensäuren emulgieren Fett und vergrößern die Oberfläche für die Lipase.",
+              "Die Galle enthält Lipase und spaltet Fett selbst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KDNFT439E8AAVPJYN8",
+          "slug": "c11g-enzymatische-hydrolyse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungssaefte",
+          "question": "Was bedeutet enzymatische Hydrolyse bei der Verdauung?",
+          "concept": "Enzyme spalten große Moleküle unter Aufnahme von Wasser in resorbierbare Bausteine.",
+          "materiality": "material",
+          "sample_solution": "Stärke wird zu Glucose, Proteine zu 2-Aminocarbonsäuren, Fette zu Glycerin und Fettsäuren. Erst diese Bausteine gelangen durch die Darmwand."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KE86AD4E09WFDSWV7B",
+      "atom_uri": "urn:zam:atom:01M95PK0KE86AD4E09WFDSWV7B",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-enzyme-hemmung",
+      "title": "Enzyme und ihre Hemmung",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=enzyme-hemmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KA9PBJPTRMA340QR4Z",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KFB36BFRAXC8YF4MTG",
+          "slug": "c11g-substratspezifitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=enzyme-hemmung",
+          "question": "Was bedeutet Substratspezifität eines Enzyms?",
+          "concept": "Es setzt nur ein bestimmtes Substrat um.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es setzt nur ein bestimmtes Substrat um.",
+              "Es katalysiert jede Reaktion seines Substrats."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KG4HKM7H90MYJYNZDZ",
+          "slug": "c11g-kompetitive-hemmung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=enzyme-hemmung",
+          "question": "Wie lässt sich eine kompetitive Hemmung überwinden?",
+          "concept": "Durch eine hohe Substratkonzentration.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch eine hohe Substratkonzentration.",
+              "Durch Zugabe von mehr Hemmstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KHV26KC0EWK33E3846",
+          "slug": "c11g-nicht-kompetitiv",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=enzyme-hemmung",
+          "question": "Wie wirkt ein nicht-kompetitiver Hemmstoff?",
+          "concept": "Er bindet außerhalb des aktiven Zentrums und verformt es; die Höchstgeschwindigkeit sinkt.",
+          "materiality": "material",
+          "sample_solution": "Weil er nicht um das aktive Zentrum konkurriert, hilft mehr Substrat nicht. Ein Teil der Enzyme bleibt gehemmt, solange der Hemmstoff gebunden ist."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KJ4FQQFHHJSEMQ3X07",
+      "atom_uri": "urn:zam:atom:01M95PK0KJ4FQQFHHJSEMQ3X07",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-verdauung-individuell",
+      "title": "Individuelle Unterschiede bei der Verdauung",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauung-individuell",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KE86AD4E09WFDSWV7B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KKDSGAZ1VGNR7AFW6F",
+          "slug": "c11g-lactoseintoleranz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauung-individuell",
+          "question": "Was ist die Ursache einer Lactoseintoleranz?",
+          "concept": "Der Dünndarm bildet zu wenig Lactase.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Dünndarm bildet zu wenig Lactase.",
+              "Der Magen bildet zu viel Salzsäure."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KMPY89NNVYFJGHF7CW",
+          "slug": "c11g-fructose-malabsorption",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauung-individuell",
+          "question": "Was ist bei der Fructose-Malabsorption gestört?",
+          "concept": "Die Aufnahme der Fructose durch die Darmwand.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Aufnahme der Fructose durch die Darmwand.",
+              "Die Spaltung der Fructose durch Lactase."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KN13K8747A6XKDDQM9",
+          "slug": "c11g-unvertraeglichkeit-beschwerden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauung-individuell",
+          "question": "Warum verursachen nicht aufgenommene Zucker Blähungen und Durchfall?",
+          "concept": "Sie gelangen in den Dickdarm, wo Bakterien sie zu Gasen und kurzkettigen Säuren vergären.",
+          "materiality": "material",
+          "sample_solution": "Was der Dünndarm nicht spaltet oder resorbiert, erreicht den Dickdarm. Das Darmmikrobiom vergärt es; Gase und osmotisch wirksame Stoffe verursachen die Beschwerden."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KPD9V3DB87MAW70KJW",
+      "atom_uri": "urn:zam:atom:01M95PK0KPD9V3DB87MAW70KJW",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-ernaehrung-bewerten",
+      "title": "Ernährung ausgewogen und nachhaltig bewerten",
+      "domain": "chemie/lebensmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ernaehrung-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KJ4FQQFHHJSEMQ3X07",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M95PK0JSZPEQSXZWMYN9MJQP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "lebensmittel",
+          "topic_title": "Lebensmittelchemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Lebensmittelchemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KQH4M8Z5NJNHQETS02",
+          "slug": "c11g-energie-fett",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ernaehrung-bewerten",
+          "question": "Wie viel Energie liefert ein Gramm Fett ungefähr?",
+          "concept": "37 kJ.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "37 kJ.",
+              "17 kJ."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KRVFPV36X8MFCKZXRT",
+          "slug": "c11g-energiedichte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ernaehrung-bewerten",
+          "question": "Was gibt die Energiedichte eines Lebensmittels an?",
+          "concept": "Die Energie pro Gramm Lebensmittel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Energie pro Gramm Lebensmittel.",
+              "Die Energie pro Gramm Fett."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KSQSYFNQ3Y5042SC8T",
+          "slug": "c11g-energieanteil",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ernaehrung-bewerten",
+          "question": "Warum ist der Energieanteil von Fett in einem Lebensmittel meist größer als sein Massenanteil?",
+          "concept": "Fett liefert pro Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Protein.",
+          "materiality": "material",
+          "sample_solution": "Energieanteil = Energie aus Fett ÷ Gesamtenergie. Mit 37 kJ/g statt 17 kJ/g zählt jedes Gramm Fett mehr als doppelt."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KTHT7WCS9XMSVD91VF",
+      "atom_uri": "urn:zam:atom:01M95PK0KTHT7WCS9XMSVD91VF",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-magensaeure-ppi",
+      "title": "Magensäure und Protonenpumpen-Hemmer",
+      "domain": "chemie/verdauung",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=magensaeure-ppi",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KA9PBJPTRMA340QR4Z",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "verdauung",
+          "topic_title": "Arzneimittel im Verdauungssystem"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KVDK65PNW0JQT0M2DK",
+          "slug": "c11g-protonenpumpe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=magensaeure-ppi",
+          "question": "Welches Protein bildet in den Belegzellen die Magensäure?",
+          "concept": "Die Protonenpumpe (H⁺/K⁺-ATPase).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Protonenpumpe (H⁺/K⁺-ATPase).",
+              "Die Lipase."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KWKHT51QDRCDMJ8DAP",
+          "slug": "c11g-ph-faktor-zehn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=magensaeure-ppi",
+          "question": "Um wie viel ändert sich der pH-Wert, wenn c(H₃O⁺) auf ein Zehntel sinkt?",
+          "concept": "Er steigt um 1.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er steigt um 1.",
+              "Er sinkt um 1."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0KXQW2E7G899X9EPV5M",
+          "slug": "c11g-ppi-wirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=magensaeure-ppi",
+          "question": "Wie wirkt ein Protonenpumpen-Hemmer, und warum wirkt er nicht sofort?",
+          "concept": "Er blockiert die Protonenpumpe, es entsteht weniger Säure; vorhandene Säure neutralisiert er nicht.",
+          "materiality": "material",
+          "sample_solution": "Der Wirkstoff wird resorbiert, in den Belegzellen aktiviert und bindet an die Pumpen. Die Säurebildung sinkt über Stunden bis Tage, hält dann aber lange an."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0KYEA1QK38KDTRWNZCA",
+      "atom_uri": "urn:zam:atom:01M95PK0KYEA1QK38KDTRWNZCA",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-antazida",
+      "title": "Antazida gegen Sodbrennen",
+      "domain": "chemie/verdauung",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=antazida",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KTHT7WCS9XMSVD91VF",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "verdauung",
+          "topic_title": "Arzneimittel im Verdauungssystem"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0KZJ82DRZ16BD8PMMA6",
+          "slug": "c11g-antazidum-prinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=antazida",
+          "question": "Wie wirkt ein Antazidum?",
+          "concept": "Als Base neutralisiert es überschüssige Oxonium-Ionen im Magen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Base neutralisiert es überschüssige Oxonium-Ionen im Magen.",
+              "Es hemmt die Protonenpumpe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M0M8YHMQ8X0D1Z3P0Y",
+          "slug": "c11g-carbonat-gas",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=antazida",
+          "question": "Warum können carbonathaltige Antazida Völlegefühl verursachen?",
+          "concept": "Bei der Neutralisation entsteht Kohlenstoffdioxid.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei der Neutralisation entsteht Kohlenstoffdioxid.",
+              "Bei der Neutralisation entsteht Wasserstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M18XC2SM9P4DFFGS1G",
+          "slug": "c11g-antazida-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=antazida",
+          "question": "Vergleiche Antazida und Protonenpumpen-Hemmer bei Sodbrennen.",
+          "concept": "Antazida wirken schnell, aber kurz; Protonenpumpen-Hemmer langsam, aber lang anhaltend.",
+          "materiality": "material",
+          "sample_solution": "Antazida neutralisieren vorhandene Säure (Symptom), Hemmer senken die Säurebildung (Ursache an der Quelle). Häufige Beschwerden gehören in ärztliche Behandlung."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0M2A8F1ZM51HW1ME99C",
+      "atom_uri": "urn:zam:atom:01M95PK0M2A8F1ZM51HW1ME99C",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-verdauungshilfen",
+      "title": "Verdauungshilfsmittel bewerten",
+      "domain": "chemie/verdauung",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungshilfen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0KYEA1QK38KDTRWNZCA",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M95PK0KJ4FQQFHHJSEMQ3X07",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "verdauung",
+          "topic_title": "Arzneimittel im Verdauungssystem"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0M3QAWH2AQB4H7WYFGB",
+          "slug": "c11g-simeticon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungshilfen",
+          "question": "Wie wirkt der Entschäumer Simeticon?",
+          "concept": "Er senkt die Oberflächenspannung; kleine Gasbläschen vereinigen sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er senkt die Oberflächenspannung; kleine Gasbläschen vereinigen sich.",
+              "Er spaltet Lactose in Glucose und Galactose."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M43184ENGZRXZYH8SC",
+          "slug": "c11g-praebiotika",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungshilfen",
+          "question": "Was sind Präbiotika?",
+          "concept": "Unverdauliche Ballaststoffe, die Darmbakterien als Nahrung dienen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unverdauliche Ballaststoffe, die Darmbakterien als Nahrung dienen.",
+              "Lebende Milchsäurebakterien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M5C8WNB3NJF1ZK9QXM",
+          "slug": "c11g-lactase-praeparat",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=verdauungshilfen",
+          "question": "Wann ist ein Lactase-Präparat sinnvoll, und wie wirkt es?",
+          "concept": "Bei Lactoseintoleranz, zur Mahlzeit: Es spaltet Lactose durch Hydrolyse in Glucose und Galactose.",
+          "materiality": "material",
+          "sample_solution": "Das Enzym ersetzt die fehlende körpereigene Lactase und muss gleichzeitig mit der Lactose im Darm sein."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0M6B7EPSKK7QT4WY7WT",
+      "atom_uri": "urn:zam:atom:01M95PK0M6B7EPSKK7QT4WY7WT",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-schmerzmittel-ueberblick",
+      "title": "Frei verkäufliche Schmerzmittel",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=schmerzmittel-ueberblick",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0HDQXSZK7HTEER9EFQ1",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0M74XZ4C7G9SBJNRXA0",
+          "slug": "c11g-ass-gruppen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=schmerzmittel-ueberblick",
+          "question": "Welche funktionellen Gruppen trägt Acetylsalicylsäure?",
+          "concept": "Eine Carboxygruppe und eine Estergruppe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Carboxygruppe und eine Estergruppe.",
+              "Eine Amidgruppe und eine Hydroxygruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M8YRYDWVS47Z43FQE4",
+          "slug": "c11g-paracetamol-gruppen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=schmerzmittel-ueberblick",
+          "question": "Welche funktionellen Gruppen trägt Paracetamol?",
+          "concept": "Eine Hydroxygruppe und eine Amidgruppe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Hydroxygruppe und eine Amidgruppe.",
+              "Eine Carboxygruppe und eine Estergruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0M969QE7PCF7SFES079",
+          "slug": "c11g-schmerzmittel-risiken",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=schmerzmittel-ueberblick",
+          "question": "Nenne je eine typische Nebenwirkung von ASS, Ibuprofen und Paracetamol.",
+          "concept": "ASS: Gerinnungshemmung, Magen; Ibuprofen: Magenschleimhaut; Paracetamol: Leberschäden bei Überdosierung.",
+          "materiality": "material",
+          "sample_solution": "ASS und Ibuprofen hemmen auch schützende Prostaglandine des Magens, ASS zusätzlich die Blutgerinnung. Paracetamol schädigt in zu hoher Dosis die Leber."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0MABVHQQ8NF9VFCDBMC",
+      "atom_uri": "urn:zam:atom:01M95PK0MABVHQQ8NF9VFCDBMC",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-kondensation-ester-amid",
+      "title": "Kondensation zu Ester und Amid",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=kondensation-ester-amid",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0M6B7EPSKK7QT4WY7WT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0MB4V0FTYH5FZXY20QS",
+          "slug": "c11g-veresterung-angriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=kondensation-ester-amid",
+          "question": "Welches Atom greift bei der Veresterung das Carbonyl-C-Atom an?",
+          "concept": "Das O-Atom der Hydroxygruppe des Alkohols.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das O-Atom der Hydroxygruppe des Alkohols.",
+              "Das H-Atom der Hydroxygruppe des Alkohols."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MC9068R490CWVGB5WH",
+          "slug": "c11g-amidbildung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=kondensation-ester-amid",
+          "question": "Welche Gruppe entsteht aus einer Carboxygruppe und einer Aminogruppe?",
+          "concept": "Eine Amidgruppe –CO–NH–.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Amidgruppe –CO–NH–.",
+              "Eine Estergruppe –COO–."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MDKDASNH8XR49NTD6D",
+          "slug": "c11g-veresterung-mechanismus",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=kondensation-ester-amid",
+          "question": "Beschreibe den Mechanismus der säurekatalysierten Veresterung.",
+          "concept": "Protonierung des Carbonyl-O, nukleophiler Angriff des Alkohol-O am Carbonyl-C, Protonenwanderung, Abspaltung von Wasser, Deprotonierung.",
+          "materiality": "material",
+          "sample_solution": "Das Proton verstärkt die positive Partialladung am Carbonyl-C. Das freie Elektronenpaar des Alkohol-O greift an; nach Protonenwanderung wird H₂O abgespalten und das Proton zurückgegeben."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0MEH2C5FPAM3Q04GBWH",
+      "atom_uri": "urn:zam:atom:01M95PK0MEH2C5FPAM3Q04GBWH",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-retrosynthese",
+      "title": "Retrosynthese von Wirkstoffen",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=retrosynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0MABVHQQ8NF9VFCDBMC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0MFSNE7CZKVPSECECPR",
+          "slug": "c11g-retro-ester",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=retrosynthese",
+          "question": "In welche Edukte zerlegst du eine Estergruppe retrosynthetisch?",
+          "concept": "In eine Carbonsäure und einen Alkohol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In eine Carbonsäure und einen Alkohol.",
+              "In eine Carbonsäure und ein Amin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MG3SA2C6PM8D5C8JW3",
+          "slug": "c11g-retro-paracetamol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=retrosynthese",
+          "question": "Aus welchen Edukten lässt sich Paracetamol herstellen?",
+          "concept": "Aus 4-Aminophenol und Ethansäureanhydrid.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus 4-Aminophenol und Ethansäureanhydrid.",
+              "Aus Salicylsäure und Ethanol."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MH839FDSKQBXGK1Y5Y",
+          "slug": "c11g-retro-ass",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=retrosynthese",
+          "question": "Leite die Edukte und den Reaktionstyp der Synthese von ASS ab.",
+          "concept": "Salicylsäure und Ethansäure bzw. Ethansäureanhydrid; Kondensation zum Ester an der phenolischen OH-Gruppe.",
+          "materiality": "material",
+          "sample_solution": "Die Estergruppe wird gedanklich gespalten (⇒). Im Labor nutzt man das reaktivere Ethansäureanhydrid; als Nebenprodukt entsteht Ethansäure."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0MJJSW2WAAFR1QN8ABT",
+      "atom_uri": "urn:zam:atom:01M95PK0MJJSW2WAAFR1QN8ABT",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-ass-synthese-analyse",
+      "title": "ASS herstellen, extrahieren und prüfen",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ass-synthese-analyse",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0MEH2C5FPAM3Q04GBWH",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M95PK0J1R5BPDXD9RZ7D8H7Q",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0MKF6ZHDX8YYF65TTEH",
+          "slug": "c11g-ass-extraktion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ass-synthese-analyse",
+          "question": "Warum lässt sich ASS mit Ethanol aus einer Tablette extrahieren?",
+          "concept": "ASS löst sich in Ethanol, Stärke und Cellulose nicht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ASS löst sich in Ethanol, Stärke und Cellulose nicht.",
+              "Ethanol zersetzt die Stärke zu ASS."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MM9QKHSBJXE8BDP4DV",
+          "slug": "c11g-fecl3-probe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ass-synthese-analyse",
+          "question": "Was zeigt eine Violettfärbung mit Eisen(III)-chlorid bei einer ASS-Probe an?",
+          "concept": "Freie phenolische OH-Gruppen, also Salicylsäure als Verunreinigung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie phenolische OH-Gruppen, also Salicylsäure als Verunreinigung.",
+              "Reine, unzersetzte ASS."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MNZ6FHVWBDEFENG98G",
+          "slug": "c11g-ass-titration",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=ass-synthese-analyse",
+          "question": "Wie bestimmst du den ASS-Gehalt einer Tablette durch Titration, und warum kalt?",
+          "concept": "Lösen in kaltem Ethanol, Titration mit Natronlauge gegen Phenolphthalein; n(ASS) = c(NaOH) · V; kalt, damit die Estergruppe nicht hydrolysiert.",
+          "materiality": "material",
+          "sample_solution": "Nur die Carboxygruppe soll im Verhältnis 1 : 1 reagieren. Würde der Ester verseift, verbrauchte die Probe zusätzliche Lauge und der Gehalt erschiene zu hoch."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0MPN8Q5CHA6NYB36113",
+      "atom_uri": "urn:zam:atom:01M95PK0MPN8Q5CHA6NYB36113",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-cox-hemmung",
+      "title": "Schmerzmittel und Cyclooxygenase",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=cox-hemmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0MJJSW2WAAFR1QN8ABT",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M95PK0KE86AD4E09WFDSWV7B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0MQX7XFXM40V971ZM0Y",
+          "slug": "c11g-cox-produkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=cox-hemmung",
+          "question": "Welche Botenstoffe bildet die Cyclooxygenase aus Arachidonsäure?",
+          "concept": "Prostaglandine.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Prostaglandine.",
+              "Proteine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MRX6KA02NWWX6S4XVD",
+          "slug": "c11g-ass-irreversibel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=cox-hemmung",
+          "question": "Wie hemmt ASS die Cyclooxygenase?",
+          "concept": "Irreversibel, durch Übertragung einer Acetylgruppe ins aktive Zentrum.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Irreversibel, durch Übertragung einer Acetylgruppe ins aktive Zentrum.",
+              "Reversibel, durch kurzzeitige Bindung im aktiven Zentrum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MSW22H1TE4FJ1CZZZF",
+          "slug": "c11g-ibuprofen-reversibel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=cox-hemmung",
+          "question": "Warum muss man Ibuprofen bei anhaltenden Schmerzen mehrmals täglich einnehmen?",
+          "concept": "Die Hemmung der COX ist reversibel; ist der Wirkstoff abgebaut, arbeitet das Enzym wieder.",
+          "materiality": "material",
+          "sample_solution": "Ibuprofen bindet nur vorübergehend. Sinkt der Spiegel im Blut, bilden die Enzyme wieder Prostaglandine, der Schmerz kehrt zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M95PK0MT1GXEAN55P4ZGW3MK",
+      "atom_uri": "urn:zam:atom:01M95PK0MT1GXEAN55P4ZGW3MK",
+      "namespace": "zam-academy-chemie-gymnasium-11",
+      "slug": "c11g-darreichungsformen",
+      "title": "Darreichungsformen von Arzneimitteln",
+      "domain": "chemie/schmerzmittel",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=darreichungsformen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95PK0MPN8Q5CHA6NYB36113",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-11",
+          "topic_code": "schmerzmittel",
+          "topic_title": "Schmerzmittel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Pharmazie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95PK0MVS5RFTGYAPT1TZTEX",
+          "slug": "c11g-brausetablette",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=darreichungsformen",
+          "question": "Warum wirkt eine Brausetablette schneller als eine Filmtablette?",
+          "concept": "Der Wirkstoff ist beim Trinken schon gelöst.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wirkstoff ist beim Trinken schon gelöst.",
+              "Sie enthält mehr Wirkstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MW4KZBHVRK7Q2S72ZA",
+          "slug": "c11g-retard",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=darreichungsformen",
+          "question": "Welchen Vorteil hat eine Retardtablette?",
+          "concept": "Sie gibt den Wirkstoff langsam frei und wirkt lange.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie gibt den Wirkstoff langsam frei und wirkt lange.",
+              "Sie wirkt schneller als jede andere Form."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95PK0MXR82PJ8W8DY542S47",
+          "slug": "c11g-magensaftresistent",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-11/#lesson=darreichungsformen",
+          "question": "Wie funktioniert eine magensaftresistente Tablette, und wozu dient sie?",
+          "concept": "Ihr Überzug löst sich erst im Dünndarm bei höherem pH-Wert; sie schützt den Magen oder einen säureempfindlichen Wirkstoff.",
+          "materiality": "material",
+          "sample_solution": "Im sauren Magen bleibt der Überzug beständig, der Wirkstoff wird verzögert freigesetzt. Das schont bei Dauereinnahme die Magenschleimhaut."
+        }
+      ]
+    }
+  ]
+}

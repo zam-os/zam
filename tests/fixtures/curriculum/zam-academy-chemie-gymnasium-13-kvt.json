@@ -1,0 +1,2626 @@
+{
+  "$schema": "https://zam-os.org/schemas/cell-v1.json",
+  "tile_id": "zam-academy:chemie-gymnasium-13",
+  "version": "0.0.1",
+  "title": "Chemie 13 Gymnasium · ZAM Academy",
+  "description": "Farbigkeit, Säure-Base-Gleichgewichte, Makromoleküle, Energie und Nachhaltigkeit am bayerischen Gymnasium (gA und eA).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-12",
+  "sources": [
+    {
+      "label": "LehrplanPLUS Bayern · Chemie 13 Gymnasium (gA)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/grundlegend"
+    },
+    {
+      "label": "LehrplanPLUS Bayern · Chemie 13 Gymnasium (eA)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/erhoeht"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9MZ7685A6BW1FEZY96ZA30B",
+      "atom_uri": "urn:zam:atom:01M9MZ7685A6BW1FEZY96ZA30B",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-erkenntnisweg-hypothesen",
+      "title": "Fragestellung, Hypothese und Versuchsplan",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=erkenntnisweg-hypothesen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MZ7686H8YEJ3D3538546DZ",
+          "slug": "c13-erkenntnisweg-hypothesen-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=erkenntnisweg-hypothesen",
+          "question": "Welche Eigenschaft macht eine chemische Hypothese naturwissenschaftlich prüfbar?",
+          "concept": "Sie formuliert eine klare Vorhersage, die durch ein Experiment gezielt widerlegt (falsifiziert) werden kann.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie formuliert eine klare Vorhersage, die durch ein Experiment gezielt widerlegt (falsifiziert) werden kann.",
+              "Sie klingt möglichst komplex und lässt sich prinzipiell durch keine Messung widerlegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ7686TTMZA3ATB4W0KHS8",
+          "slug": "c13-erkenntnisweg-hypothesen-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=erkenntnisweg-hypothesen",
+          "question": "Was verlangt das Ceteris-paribus-Prinzip bei der Planung eines chemischen Experiments?",
+          "concept": "Genau eine unabhängige Variable wird gezielt verändert, während alle übrigen Kontrollvariablen konstant bleiben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genau eine unabhängige Variable wird gezielt verändert, während alle übrigen Kontrollvariablen konstant bleiben.",
+              "Alle Einflussgrößen werden gleichzeitig verändert, um schneller Ergebnisse zu erhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ768676GMXF33PWE9TXJM",
+          "slug": "c13-erkenntnisweg-hypothesen-3",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=erkenntnisweg-hypothesen",
+          "question": "Begründe, warum beim Test eines möglichen Katalysators immer ein identischer Kontrollansatz ohne Katalysator erforderlich ist.",
+          "concept": "Ohne Kontrollansatz bleibt unklar, ob beobachtete Effekte vom Katalysator oder von einer bereits ablaufenden Eigenreaktion stammen.",
+          "materiality": "material",
+          "sample_solution": "Im Kontrollansatz herrschen identische Temperatur, Konzentrationen und Gefäßbedingungen wie im Hauptansatz, lediglich ohne Zugabe des zu prüfenden Stoffs. Nur die beobachtete Differenz belegt dann kausal die Wirkung der unabhängigen Variable."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76867846FRT7KBDET64N",
+      "atom_uri": "urn:zam:atom:01M9MZ76867846FRT7KBDET64N",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-daten-modelle-simulation",
+      "title": "Messdaten auswerten, Modelle und Simulationen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=daten-modelle-simulation",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MZ7686X8BDDRPVGN7A315X",
+          "slug": "c13-daten-modelle-simulation-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=daten-modelle-simulation",
+          "question": "Worin liegt der Unterschied zwischen zufälligen und systematischen Messfehlern?",
+          "concept": "Zufällige Fehler streuen um den wahren Wert und sinken durch Mittelwertbildung; systematische Fehler verschieben alle Werte gleichsinnig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zufällige Fehler streuen um den wahren Wert und sinken durch Mittelwertbildung; systematische Fehler verschieben alle Werte gleichsinnig.",
+              "Systematische Fehler verschwinden automatisch durch zehnmaliges Wiederholen derselben fehlerhaften Ablesung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ7686FNCWDKRSPE2C98XX",
+          "slug": "c13-daten-modelle-simulation-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=daten-modelle-simulation",
+          "question": "Welcher Grundsatz gilt beim Deuten chemischer Denk- und Simulationsmodelle?",
+          "concept": "Jedes Modell bildet nur ausgewählte Aspekte vereinfacht ab und besitzt klar definierte Gültigkeitsgrenzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jedes Modell bildet nur ausgewählte Aspekte vereinfacht ab und besitzt klar definierte Gültigkeitsgrenzen.",
+              "Ein etabliertes Modell bildet die Realität immer vollständig und ohne jede Einschränkung ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ76869EEXYB1SNZ4648C4",
+          "slug": "c13-daten-modelle-simulation-3",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=daten-modelle-simulation",
+          "question": "Ein Messpunkt in einer fotometrischen Kalibrierreihe weicht stark von der sonst linearen Ausgleichsgeraden ab. Wie gehst du fachgerecht vor?",
+          "concept": "Ursache prüfen (z. B. grober Fehler wie verschmutzte Küvette oder Pipettierfehler), begründet dokumentieren und Messung ggf. wiederholen.",
+          "materiality": "material",
+          "sample_solution": "Man streicht Ausreißer nie stillschweigend, sondern kontrolliert das Laborprotokoll auf Fehlerquellen (Luftblase, Fingerabdruck, Fehleinwaage), wiederholt die Probe und dokumentiert die Entscheidung nachvollziehbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7686B6A80Q7H27AW7XSQ",
+      "atom_uri": "urn:zam:atom:01M9MZ7686B6A80Q7H27AW7XSQ",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-fachsprache-quellen",
+      "title": "Fachsprache, Darstellungsformen und Quellenkritik",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fachsprache-quellen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MZ7686PCDRH4STT7RNJ6MZ",
+          "slug": "c13-fachsprache-quellen-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fachsprache-quellen",
+          "question": "Worin liegt die häufigste Verwechslung beim Wechsel zwischen Stoff- und Teilchenebene?",
+          "concept": "Stoffeigenschaften wie Sieden, Farbe oder Aggregatzustand werden einzelnen Atomen oder Molekülen zugeschrieben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stoffeigenschaften wie Sieden, Farbe oder Aggregatzustand werden einzelnen Atomen oder Molekülen zugeschrieben.",
+              "Auf Teilchenebene darf man jedem Wassermolekül genau einen Siedepunkt von 100 °C zuordnen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ76868EGF6DZ0AQ8MXY0X",
+          "slug": "c13-fachsprache-quellen-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fachsprache-quellen",
+          "question": "Welche Kriterien prüfst du vorrangig, um die Vertrauenswürdigkeit einer chemischen Quelle im Internet zu bewerten?",
+          "concept": "Urheberschaft bzw. Fachkompetenz, nachvollziehbare Primärbelege, mögliche Interessenkonflikte und Aktualität.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Urheberschaft bzw. Fachkompetenz, nachvollziehbare Primärbelege, mögliche Interessenkonflikte und Aktualität.",
+              "Allein die Länge des Textes und die Anzahl bunter Grafiken auf der Startseite."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ768665NB3RZY5ADYT82C",
+          "slug": "c13-fachsprache-quellen-3",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fachsprache-quellen",
+          "question": "Warum ist die Formulierung „Ein Chlor-Molekül ist ein gelbgrünes, giftiges Gas“ fachsprachlich fehlerhaft, und wie lautet sie korrekt?",
+          "concept": "Farbe und Aggregatzustand gelten nur für ein Vielteilchensystem auf Stoffebene, nicht für ein einzelnes Molekül.",
+          "materiality": "material",
+          "sample_solution": "Auf der Stoffebene ist elementares Chlor (Cl₂) bei Raumtemperatur ein gelbgrünes, giftiges Gas; auf der Teilchenebene bestehen die Gasteilchen aus zweiatomigen, kovalent gebundenen Cl₂-Molekülen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7686J17RGEC207W1Z7EC",
+      "atom_uri": "urn:zam:atom:01M9MZ7686J17RGEC207W1Z7EC",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-bewerten-nachhaltigkeit",
+      "title": "Kriteriengeleitet bewerten und entscheiden",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=bewerten-nachhaltigkeit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemikerinnen und Chemiker denken und arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9MZ7686T4NW387BCY9MM06V",
+          "slug": "c13-bewerten-nachhaltigkeit-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=bewerten-nachhaltigkeit",
+          "question": "Welche drei Dimensionen verbindet eine fundierte Nachhaltigkeitsbewertung chemischer Produkte und Verfahren?",
+          "concept": "Ökologische Verträglichkeit, ökonomische Machbarkeit und soziale Auswirkungen (z. B. Arbeitsbedingungen und Gesundheit).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ökologische Verträglichkeit, ökonomische Machbarkeit und soziale Auswirkungen (z. B. Arbeitsbedingungen und Gesundheit).",
+              "Ausschließlich den Einkaufspreis der Rohstoffe am ersten Werktag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ7686XEHJSAGP7F5CPAGA",
+          "slug": "c13-bewerten-nachhaltigkeit-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=bewerten-nachhaltigkeit",
+          "question": "Wann gilt ein technisches Syntheseverfahren nach Prinzipien der Grünen Chemie als besonders ressourcenschonend?",
+          "concept": "Wenn möglichst viele Eduktatome im Zielprodukt landen (hohe Atomökonomie), Energie gespart wird und ungiftige Lösemittel eingesetzt werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn möglichst viele Eduktatome im Zielprodukt landen (hohe Atomökonomie), Energie gespart wird und ungiftige Lösemittel eingesetzt werden.",
+              "Wenn pro Tonne Produkt möglichst viele toxische Nebenprodukte zur Entsorgung anfallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9MZ768641YFB838QBKSQC65",
+          "slug": "c13-bewerten-nachhaltigkeit-3",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=bewerten-nachhaltigkeit",
+          "question": "Erläutere anhand eines Abwägungsprozesses, warum bei alternativen Kunststoffen oft ein Zielkonflikt zwischen ökologischen und ökonomischen Kriterien entsteht.",
+          "concept": "Bio-Kunststoffe oder chemisches Recycling sparen oft fossiles Erdöl, erfordern aber unter Umständen hohe Energiekosten, Agrarflächen oder teure Reinigungsstufen.",
+          "materiality": "material",
+          "sample_solution": "Eine sachgerechte Bewertung trennt Sachanalyse und Kriteriengewichtung: Man vergleicht den gesamten Lebenszyklus (Rohstoffgewinnung, Energieaufwand, Nutzungsdauer, Recyclingfähigkeit) gegen wirtschaftliche Kosten und belegt alle Annahmen mit seriösen Quellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7686CHEJGDKWG8Z3HT6M",
+      "atom_uri": "urn:zam:atom:01M9MZ7686CHEJGDKWG8Z3HT6M",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-licht",
+      "title": "Lichtwege und Farbmischung",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=licht",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=licht",
+          "materiality": "material",
+          "id": "01M9MZ7687N6J31MCY496FGC46",
+          "slug": "c13-licht-prinzip",
+          "question": "Was addiert sich bei der Überlagerung zweier Lichtquellen?",
+          "concept": "Die spektralen Intensitäten.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die spektralen Intensitäten.",
+              "Die von Filtern absorbierten Anteile."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=licht",
+          "materiality": "material",
+          "id": "01M9MZ7687AZ6TY62BP1R6X2J7",
+          "slug": "c13-licht-anwendung",
+          "question": "Lichtwege und Farbmischung · Weißes Licht durchläuft erst einen idealen Rotblocker, dann einen Blaublocker. Welche Mischung beobachtest du? Begründe.",
+          "concept": "Grün – Der Cyanfilter absorbiert Rot, der Gelbfilter Blau. Nur die gemeinsame Durchlassfarbe bleibt.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Grün – Der Cyanfilter absorbiert Rot, der Gelbfilter Blau. Nur die gemeinsame Durchlassfarbe bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687EKVTKP7YP0PGQJ7S",
+      "atom_uri": "urn:zam:atom:01M9MZ7687EKVTKP7YP0PGQJ7S",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-spektrum",
+      "title": "Energielücke und Spektrum",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spektrum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7686CHEJGDKWG8Z3HT6M"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spektrum",
+          "materiality": "material",
+          "id": "01M9MZ7687YM3DTJ70E7E9XW4B",
+          "slug": "c13-spektrum-prinzip",
+          "question": "Was bedeutet ein Maximum im Absorptionsspektrum?",
+          "concept": "Hier wird Licht besonders stark absorbiert.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hier wird Licht besonders stark absorbiert.",
+              "Hier ist die Durchlässigkeit am größten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spektrum",
+          "materiality": "material",
+          "id": "01M9MZ7687G3VMWXGR261KR49N",
+          "slug": "c13-spektrum-anwendung",
+          "question": "Ordne den Energieabstand für 530 nm im Vergleich zu 450 nm und 650 nm ein und begründe.",
+          "concept": "dazwischen – Das Maximum liegt zwischen den beiden anderen Banden. Die Lösung wirkt etwa magenta.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "dazwischen – Das Maximum liegt zwischen den beiden anderen Banden. Die Lösung wirkt etwa magenta."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687H13X57ZQWM12JJMZ",
+      "atom_uri": "urn:zam:atom:01M9MZ7687H13X57ZQWM12JJMZ",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-farbwahl",
+      "title": "Farbstoffe im Alltag",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbwahl",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbwahl",
+          "materiality": "material",
+          "id": "01M9MZ7687MYR8FRVNRT1DXY4Z",
+          "slug": "c13-farbwahl-prinzip",
+          "question": "Wie unterscheidet sich ein Pigment von einem gelösten Farbstoff?",
+          "concept": "Es liegt als dispergierte feste Teilchen vor.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es liegt als dispergierte feste Teilchen vor.",
+              "Es ist stets vollständig molekular gelöst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbwahl",
+          "materiality": "material",
+          "id": "01M9MZ7687YP0J8J3E3KNSV6H9",
+          "slug": "c13-farbwahl-anwendung",
+          "question": "Farbstoffe im Alltag · Eine Studie untersucht juckende Kopfhaut nach dem Färben. Welcher Prüfpunkt passt am direktesten? Begründe.",
+          "concept": "Kontaktallergie – Bei äußerlicher Anwendung kann sensibilisierender Hautkontakt entscheidend sein.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Kontaktallergie – Bei äußerlicher Anwendung kann sensibilisierender Hautkontakt entscheidend sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687HS0BTZMK5JCR76YM",
+      "atom_uri": "urn:zam:atom:01M9MZ7687HS0BTZMK5JCR76YM",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-chromophor",
+      "title": "Chromophor und Substituenten",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=chromophor",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687EKVTKP7YP0PGQJ7S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=chromophor",
+          "materiality": "material",
+          "id": "01M9MZ76873EXY3B4GX0Q5P1H9",
+          "slug": "c13-chromophor-prinzip",
+          "question": "Wie wirkt eine auxochrome Aminogruppe im konjugierten System?",
+          "concept": "Sie kann Elektronendichte über ihr freies Elektronenpaar einspeisen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann Elektronendichte über ihr freies Elektronenpaar einspeisen.",
+              "Sie unterbricht grundsätzlich die Konjugation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=chromophor",
+          "materiality": "material",
+          "id": "01M9MZ76877N3SHHD6AHX9HFNX",
+          "slug": "c13-chromophor-anwendung",
+          "question": "Chromophor und Substituenten · Eine mittlere Doppelbindung wird hydriert. Welcher Effekt steht im Vordergrund? Begründe.",
+          "concept": "Unterbrechung – Ein gesättigtes C-Atom stellt kein passendes p-Orbital bereit.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Unterbrechung – Ein gesättigtes C-Atom stellt kein passendes p-Orbital bereit."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76877DYXVHP04JW477WR",
+      "atom_uri": "urn:zam:atom:01M9MZ76877DYXVHP04JW477WR",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-farbstoffsynthese",
+      "title": "Azo- und Triphenylmethanfarbstoffe",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbstoffsynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687HS0BTZMK5JCR76YM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbstoffsynthese",
+          "materiality": "material",
+          "id": "01M9MZ76872KPV292SB93PB627",
+          "slug": "c13-farbstoffsynthese-prinzip",
+          "question": "Welche Gruppe verbindet die aromatischen Ringe in einem einfachen Azofarbstoff?",
+          "concept": "Eine Azogruppe mit einer Stickstoff-Doppelbindung.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Azogruppe mit einer Stickstoff-Doppelbindung.",
+              "Eine einzelne Carbonylgruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=farbstoffsynthese",
+          "materiality": "material",
+          "id": "01M9MZ7687HG7EYAMF3J6031PN",
+          "slug": "c13-farbstoffsynthese-anwendung",
+          "question": "Azo- und Triphenylmethanfarbstoffe · Ein Phenolat-Ring reagiert mit einem Diazonium-Ion unter Wiederherstellung der Aromatizität. Welcher Schritt ist dargestellt? Begründe.",
+          "concept": "Azokupplung – Eine neue C–N-Bindung verbindet das zweite Ringsystem mit der Azogruppe.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Azokupplung – Eine neue C–N-Bindung verbindet das zweite Ringsystem mit der Azogruppe."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687TR5SWDM36AV7NYES",
+      "atom_uri": "urn:zam:atom:01M9MZ7687TR5SWDM36AV7NYES",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-faerben",
+      "title": "Faserbindung und Küpenfärbung",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faerben",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76877DYXVHP04JW477WR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faerben",
+          "materiality": "material",
+          "id": "01M9MZ7687VARHWY8TK7XK60HA",
+          "slug": "c13-faerben-prinzip",
+          "question": "Warum wird Indigo bei der Küpenfärbung zunächst reduziert?",
+          "concept": "Die Leukoform ist im alkalischen Bad löslich und dringt in die Faser ein.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Leukoform ist im alkalischen Bad löslich und dringt in die Faser ein.",
+              "Die Reduktion erzeugt direkt den schwer löslichen blauen Feststoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faerben",
+          "materiality": "material",
+          "id": "01M9MZ7687DCJ0C2GCQGTYSWG3",
+          "slug": "c13-faerben-anwendung",
+          "question": "Faserbindung und Küpenfärbung · Ein Farbstoffrest bleibt nach chemischer Reaktion über eine Etherbrücke am Garn. Welches Prinzip hält hier die Farbe fest? Begründe.",
+          "concept": "kovalente Bindung – Ein Sauerstoff der Cellulose wird Teil einer neuen Elektronenpaarbindung.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "kovalente Bindung – Ein Sauerstoff der Cellulose wird Teil einer neuen Elektronenpaarbindung."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687ZE8WH3BHASGVPXGC",
+      "atom_uri": "urn:zam:atom:01M9MZ7687ZE8WH3BHASGVPXGC",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-indikatoren",
+      "title": "Indikatoren als molekulare Schalter",
+      "domain": "chemie/farben",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=indikatoren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687HS0BTZMK5JCR76YM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Farbigkeit und Farbstoffe"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=indikatoren",
+          "materiality": "material",
+          "id": "01M9MZ7687XH6H8ARTM8DC11AG",
+          "slug": "c13-indikatoren-prinzip",
+          "question": "Was wird beim Umschlag eines Redoxindikators übertragen?",
+          "concept": "Elektronen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektronen.",
+              "Ausschließlich Protonen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=indikatoren",
+          "materiality": "material",
+          "id": "01M9MZ7687SZM4HRM8N5J9CXXN",
+          "slug": "c13-indikatoren-anwendung",
+          "question": "Indikatoren als molekulare Schalter · Hydroxid verbraucht die saure Indikatorform unter Wasserbildung. Welcher Vorgang erklärt den Wechsel? Begründe.",
+          "concept": "Deprotonierung – Die Indikatorsäure überträgt ein Proton auf eine Base.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Deprotonierung – Die Indikatorsäure überträgt ein Proton auf eine Base."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687TZ4PBNP8RKNN6PW9",
+      "atom_uri": "urn:zam:atom:01M9MZ7687TZ4PBNP8RKNN6PW9",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-protolyse",
+      "title": "Protonenübertragung und Wasser",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=protolyse",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=protolyse",
+          "materiality": "material",
+          "id": "01M9MZ7687P6A3YJ00P1HFCCBP",
+          "slug": "c13-protolyse-prinzip",
+          "question": "Wie unterscheiden sich die Partner eines konjugierten Säure-Base-Paares?",
+          "concept": "Um ein Proton.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um ein Proton.",
+              "Um ein Elektron."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=protolyse",
+          "materiality": "material",
+          "id": "01M9MZ7687K33KC3Q5YE71HJWW",
+          "slug": "c13-protolyse-anwendung",
+          "question": "Protonenübertragung und Wasser · Ein Amin wird durch Wasser zum Alkylammonium-Ion protoniert. Welche Rolle hat Wasser in der Hinreaktion? Begründe.",
+          "concept": "nur Donator – Ammoniak nimmt von Wasser ein Proton auf, OH⁻ bleibt zurück.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "nur Donator – Ammoniak nimmt von Wasser ein Proton auf, OH⁻ bleibt zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76878KS3TJ6NN3M0ABXF",
+      "atom_uri": "urn:zam:atom:01M9MZ76878KS3TJ6NN3M0ABXF",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-ph",
+      "title": "pH und pOH berechnen",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=ph",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687TZ4PBNP8RKNN6PW9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=ph",
+          "materiality": "material",
+          "id": "01M9MZ7687T7CMERT4TDCVMN1N",
+          "slug": "c13-ph-prinzip",
+          "question": "Wann ist die Wurzelnäherung für schwache Säuren sinnvoll?",
+          "concept": "Wenn der Umsatz klein und die Autoprotolyse vernachlässigbar ist.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Umsatz klein und die Autoprotolyse vernachlässigbar ist.",
+              "Wenn die Säure praktisch vollständig protolysiert ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=ph",
+          "materiality": "material",
+          "id": "01M9MZ7687F4ZRMBMRRXK5TRKJ",
+          "slug": "c13-ph-anwendung",
+          "question": "pH und pOH berechnen · Ein starker Reiniger liefert 10 mmol Hydroxid je Liter. Welcher pH folgt im Modell bei 25 °C? Begründe.",
+          "concept": "pH 12 – Der pOH beträgt 2. Die Ergänzung zu 14 ergibt den pH.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "pH 12 – Der pOH beträgt 2. Die Ergänzung zu 14 ergibt den pH."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687G783FE70CHTE0E1H",
+      "atom_uri": "urn:zam:atom:01M9MZ7687G783FE70CHTE0E1H",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-struktur",
+      "title": "Struktur und Säurestärke",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=struktur",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687TZ4PBNP8RKNN6PW9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=struktur",
+          "materiality": "material",
+          "id": "01M9MZ7687GPN9BEZ79K2KEPD4",
+          "slug": "c13-struktur-prinzip",
+          "question": "Wie wirkt sich die Stabilisierung der konjugierten Base relativ zur Säure aus?",
+          "concept": "Die Säure wird stärker.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Säure wird stärker.",
+              "Die Säure wird schwächer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=struktur",
+          "materiality": "material",
+          "id": "01M9MZ76877655JSFAMP1FQ863",
+          "slug": "c13-struktur-anwendung",
+          "question": "Struktur und Säurestärke · Ein Methylrest erhöht im einfachen induktiven Modell die Elektronendichte am Amin-Stickstoff. Welcher elektronische Effekt liegt vor? Begründe.",
+          "concept": "+I-Effekt – Ein Alkylrest schiebt über σ-Bindungen Elektronendichte zum Zentrum.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "+I-Effekt – Ein Alkylrest schiebt über σ-Bindungen Elektronendichte zum Zentrum."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687XSQ274S2YB1QX23B",
+      "atom_uri": "urn:zam:atom:01M9MZ7687XSQ274S2YB1QX23B",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-titration",
+      "title": "Titration und Äquivalenz",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=titration",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76878KS3TJ6NN3M0ABXF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=titration",
+          "materiality": "material",
+          "id": "01M9MZ7687163EMQK3X9BCM87C",
+          "slug": "c13-titration-prinzip",
+          "question": "Welche Größe stimmt am Äquivalenzpunkt einer einprotonigen Säure mit einer einwertigen Maßbase überein?",
+          "concept": "Die umgesetzten Stoffmengen von Säure und Base.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die umgesetzten Stoffmengen von Säure und Base.",
+              "Die Volumina beider Lösungen unabhängig von der Konzentration."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=titration",
+          "materiality": "material",
+          "id": "01M9MZ7687MPR2JPX2MWK6GSFR",
+          "slug": "c13-titration-anwendung",
+          "question": "Bei 25 °C werden 2 mmol Salzsäure mit 2 mmol Natronlauge umgesetzt. Wie liegt der pH relativ zum Neutralpunkt? Begründe.",
+          "concept": "neutrale Lösung – Bei dieser starken Säure und starken Base bleibt am Äquivalenzpunkt Kochsalz in Wasser.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "neutrale Lösung – Bei dieser starken Säure und starken Base bleibt am Äquivalenzpunkt Kochsalz in Wasser."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76879D9XH363WJF99AB3",
+      "atom_uri": "urn:zam:atom:01M9MZ76879D9XH363WJF99AB3",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-halbtitration",
+      "title": "Schwache Partner und Halbtitration",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=halbtitration",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7687XSQ274S2YB1QX23B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=halbtitration",
+          "materiality": "material",
+          "id": "01M9MZ76878V44V5JPS0A057BF",
+          "slug": "c13-halbtitration-prinzip",
+          "question": "Wie findest du das Halbtitrationsvolumen einer einprotonigen Säure?",
+          "concept": "Halbiere das bis zur Äquivalenz verbrauchte Volumen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Halbiere das bis zur Äquivalenz verbrauchte Volumen.",
+              "Halbiere den pH-Wert am Äquivalenzpunkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=halbtitration",
+          "materiality": "material",
+          "id": "01M9MZ7687GCVA8R8AP20HPA10",
+          "slug": "c13-halbtitration-anwendung",
+          "question": "Bei welchem charakteristischen Punkt der Essigsäuretitration mit Natronlauge liegen Acetat und Essigsäure gleich konzentriert vor? Begründe.",
+          "concept": "Halbäquivalenz – Die gebildete Acetatmenge entspricht der verbliebenen Säuremenge.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Halbäquivalenz – Die gebildete Acetatmenge entspricht der verbliebenen Säuremenge."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ768719GM382B679C5GN8",
+      "atom_uri": "urn:zam:atom:01M9MZ768719GM382B679C5GN8",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-puffer",
+      "title": "Acetatpuffer und Kapazität",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=puffer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76879D9XH363WJF99AB3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=puffer",
+          "materiality": "material",
+          "id": "01M9MZ7687ZHC4QFNCZ7ZSP9G9",
+          "slug": "c13-puffer-prinzip",
+          "question": "Was ändert sich beim Verdünnen eines Acetatpuffers auf das doppelte Volumen im idealen Pufferbereich?",
+          "concept": "Der pH bleibt nahezu gleich, die Kapazität pro Liter sinkt.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der pH bleibt nahezu gleich, die Kapazität pro Liter sinkt.",
+              "Der pH halbiert sich bei konstanter Kapazität pro Liter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=puffer",
+          "materiality": "material",
+          "id": "01M9MZ76873TMX18RADX5ZY9GN",
+          "slug": "c13-puffer-anwendung",
+          "question": "Eine schwache Säure wurde zur Hälfte neutralisiert. Wie liegt der pH relativ zum Säureexponenten? Begründe.",
+          "concept": "etwa gleich – Der Logarithmus von eins ist null.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "etwa gleich – Der Logarithmus von eins ist null."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687QFNMJ7HMXH8YK4JH",
+      "atom_uri": "urn:zam:atom:01M9MZ7687QFNMJ7HMXH8YK4JH",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-stufen",
+      "title": "Mehrprotonige Systeme und Pufferwahl",
+      "domain": "chemie/analytik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=stufen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ768719GM382B679C5GN8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=stufen",
+          "materiality": "material",
+          "id": "01M9MZ7687QBJ5Y0ZM2RWXEHP4",
+          "slug": "c13-stufen-prinzip",
+          "question": "Wo liest du den zweiten Säureexponenten bei gut getrennten Titrationsstufen ab?",
+          "concept": "In der Volumenmitte zwischen erstem und zweitem Äquivalenzpunkt.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Volumenmitte zwischen erstem und zweitem Äquivalenzpunkt.",
+              "Bei der Hälfte des zweiten Äquivalenzvolumens."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=stufen",
+          "materiality": "material",
+          "id": "01M9MZ7687107XQNZKF0PRHDHW",
+          "slug": "c13-stufen-anwendung",
+          "question": "Für eine Enzymprobe bei pH 7,3 stehen Acetat, Dihydrogenphosphat und Carbonat mit ihren jeweiligen Säure-Base-Partnern zur Wahl. Welches Paar passt am besten und warum?",
+          "concept": "Dihydrogenphosphat / Hydrogenphosphat – Die zweite Phosphorsäurestufe liegt nahe am Neutralbereich.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Dihydrogenphosphat / Hydrogenphosphat – Die zweite Phosphorsäurestufe liegt nahe am Neutralbereich."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76873E9G64MQQ5MTVBF5",
+      "atom_uri": "urn:zam:atom:01M9MZ76873E9G64MQQ5MTVBF5",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-aminosaeuren",
+      "title": "Aminocarbonsäuren und Seitenketten",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=aminosaeuren",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=aminosaeuren",
+          "materiality": "material",
+          "id": "01M9MZ7687VCV1AS4SRAHVJX57",
+          "slug": "c13-aminosaeuren-prinzip",
+          "question": "Wie nummerierst du eine einfache Aminocarbonsäure?",
+          "concept": "Das Carboxyl-Kohlenstoffatom erhält die Eins.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Carboxyl-Kohlenstoffatom erhält die Eins.",
+              "Die Zählung beginnt immer am Alkylende."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=aminosaeuren",
+          "materiality": "material",
+          "id": "01M9MZ7687CFTZAVA8M8Y9XDWZ",
+          "slug": "c13-aminosaeuren-anwendung",
+          "question": "Aminocarbonsäuren und Seitenketten · Eine Hydroxymethylgruppe erhöht die Hydratation ohne zusätzliche Ionenladung. Wie verhält sich der Rest nahe pH 7? Begründe.",
+          "concept": "polar und ungeladen – Die OH-Gruppe bildet Wasserstoffbrücken mit Wasser.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "polar und ungeladen – Die OH-Gruppe bildet Wasserstoffbrücken mit Wasser."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687YA7K5NG8EGZDV611",
+      "atom_uri": "urn:zam:atom:01M9MZ7687YA7K5NG8EGZDV611",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-fischer",
+      "title": "Chiralität in der Fischer-Projektion",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fischer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76873E9G64MQQ5MTVBF5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fischer",
+          "materiality": "material",
+          "id": "01M9MZ768746WDXB88JZT8HW04",
+          "slug": "c13-fischer-prinzip",
+          "question": "Warum ist Glycin achiral?",
+          "concept": "Am zentralen Kohlenstoff sitzen zwei gleiche Wasserstoffatome.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am zentralen Kohlenstoff sitzen zwei gleiche Wasserstoffatome.",
+              "Die Aminogruppe verhindert Chiralität bei allen Aminosäuren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=fischer",
+          "materiality": "material",
+          "id": "01M9MZ768764AKHXYB28CK5CPW",
+          "slug": "c13-fischer-anwendung",
+          "question": "Chiralität in der Fischer-Projektion · Bei L-Alanin werden nur H und NH₂ vertauscht. Welcher Fall liegt bei COOH oben und Rest unten vor? Begründe.",
+          "concept": "D-Alanin – Die Aminogruppe sitzt bei gleicher vertikaler Achse rechts.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "D-Alanin – Die Aminogruppe sitzt bei gleicher vertikaler Achse rechts."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687MZNDD08Q6DVPBD48",
+      "atom_uri": "urn:zam:atom:01M9MZ7687MZNDD08Q6DVPBD48",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-elektrophorese",
+      "title": "Ladung und Elektrophorese",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrophorese",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76873E9G64MQQ5MTVBF5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrophorese",
+          "materiality": "material",
+          "id": "01M9MZ7687FHN2PJ7DKSNHFA58",
+          "slug": "c13-elektrophorese-prinzip",
+          "question": "Wie groß ist die mittlere Nettoladung am isoelektrischen Punkt?",
+          "concept": "Sie ist null, auch wenn geladene Gruppen vorliegen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ist null, auch wenn geladene Gruppen vorliegen.",
+              "Sie ist maximal positiv."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrophorese",
+          "materiality": "material",
+          "id": "01M9MZ7687AXZ078RTXEW5WPSN",
+          "slug": "c13-elektrophorese-anwendung",
+          "question": "Ladung und Elektrophorese · Der Laufpuffer entspricht genau dem isoelektrischen Punkt. Wo liegt die Bande im idealisierten Feld? Begründe.",
+          "concept": "am Start – Die positiven und negativen Beiträge gleichen sich im Mittel aus.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "am Start – Die positiven und negativen Beiträge gleichen sich im Mittel aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7687FN0J2VAGYY1JZC2X",
+      "atom_uri": "urn:zam:atom:01M9MZ7687FN0J2VAGYY1JZC2X",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-nachweise",
+      "title": "Drei Farbreaktionen im Vergleich",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=nachweise",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=nachweise",
+          "materiality": "material",
+          "id": "01M9MZ76870YNY1Y81ARA28W4E",
+          "slug": "c13-nachweise-prinzip",
+          "question": "Warum genügt eine positive Ninhydrinprobe nicht als Proteinnachweis?",
+          "concept": "Auch freie Aminosäuren können reagieren.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auch freie Aminosäuren können reagieren.",
+              "Ninhydrin reagiert nur mit langen Peptidketten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=nachweise",
+          "materiality": "material",
+          "id": "01M9MZ7687H2WGYDXT4BP1C2SF",
+          "slug": "c13-nachweise-anwendung",
+          "question": "Drei Farbreaktionen im Vergleich · Ein violetter Kupferkomplex zeigt im Eiweißextrakt Peptidbindungen an. Welcher Test nutzt das genannte Prinzip? Begründe.",
+          "concept": "Biuret – Mehrere Peptidgruppen koordinieren Kupfer im alkalischen Milieu.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Biuret – Mehrere Peptidgruppen koordinieren Kupfer im alkalischen Milieu."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688CXQHXFSX3845VSYM",
+      "atom_uri": "urn:zam:atom:01M9MZ7688CXQHXFSX3845VSYM",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-peptid",
+      "title": "Peptidbindung und Faltung",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=peptid",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76873E9G64MQQ5MTVBF5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=peptid",
+          "materiality": "material",
+          "id": "01M9MZ7688NM0EA7X7KXWAB2PX",
+          "slug": "c13-peptid-prinzip",
+          "question": "Warum ist die Peptidbindung kaum frei drehbar?",
+          "concept": "Mesomerie verleiht ihr partiellen Doppelbindungscharakter.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mesomerie verleiht ihr partiellen Doppelbindungscharakter.",
+              "Wasserstoffbrücken machen jede Einfachbindung starr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=peptid",
+          "materiality": "material",
+          "id": "01M9MZ76885SCTXX5WJZ8Y8JXX",
+          "slug": "c13-peptid-anwendung",
+          "question": "Peptidbindung und Faltung · Zwei Cysteinreste derselben Kette verbinden weit entfernte Abschnitte. Welche Strukturebene wird beschrieben? Begründe.",
+          "concept": "Tertiärstruktur – Kontakte weit entfernter Reste bestimmen die räumliche Gesamtform einer Kette.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Tertiärstruktur – Kontakte weit entfernter Reste bestimmen die räumliche Gesamtform einer Kette."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688JF9BS639BK9FD7PG",
+      "atom_uri": "urn:zam:atom:01M9MZ7688JF9BS639BK9FD7PG",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-enzyme",
+      "title": "Enzymwirkung und Denaturierung",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=enzyme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688CXQHXFSX3845VSYM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=enzyme",
+          "materiality": "material",
+          "id": "01M9MZ7688GPDSJVX38JDTAR8Q",
+          "slug": "c13-enzyme-prinzip",
+          "question": "Warum flacht die Umsatzkurve eines einfachen Enzyms bei hoher Substratkonzentration ab?",
+          "concept": "Nahezu alle aktiven Zentren sind besetzt.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nahezu alle aktiven Zentren sind besetzt.",
+              "Das Substrat verbraucht stöchiometrisch das Enzym."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=enzyme",
+          "materiality": "material",
+          "id": "01M9MZ7688TSK51DRW5EB4BBE6",
+          "slug": "c13-enzyme-anwendung",
+          "question": "Enzymwirkung und Denaturierung · Mehr Substrat bringt kaum etwas, doppelt so viel intaktes Enzym verdoppelt die Rate. Welcher Faktor begrenzt den Umsatz hauptsächlich? Begründe.",
+          "concept": "Enzymmenge – Bei Substratsättigung erhöhen weitere Enzymmoleküle die maximale Rate.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Enzymmenge – Bei Substratsättigung erhöhen weitere Enzymmoleküle die maximale Rate."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ768895QGF7WZRH97H2G4",
+      "atom_uri": "urn:zam:atom:01M9MZ768895QGF7WZRH97H2G4",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-proteinwahl",
+      "title": "Proteine als Nahrung und Werkzeug",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=proteinwahl",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688CXQHXFSX3845VSYM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=proteinwahl",
+          "materiality": "material",
+          "id": "01M9MZ7688WWSRHRPAFS0QCD4T",
+          "slug": "c13-proteinwahl-prinzip",
+          "question": "Welche Bezugsgröße eignet sich für den Ressourcenvergleich zweier Proteinquellen?",
+          "concept": "Gleiche Mengen nutzbaren Proteins.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleiche Mengen nutzbaren Proteins.",
+              "Gleiche Verpackungsgröße unabhängig vom Inhalt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=proteinwahl",
+          "materiality": "material",
+          "id": "01M9MZ7688KDP1A7WWQ0Y65210",
+          "slug": "c13-proteinwahl-anwendung",
+          "question": "Proteine als Nahrung und Werkzeug · Eine Mensa kalkuliert den Einkauf für 500 gleichwertige Mahlzeiten. Welche Perspektive prüfst du unmittelbar? Begründe.",
+          "concept": "ökonomisch – Kosten je gleichwertiger Portion beeinflussen die Bezahlbarkeit.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "ökonomisch – Kosten je gleichwertiger Portion beeinflussen die Bezahlbarkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688A6G1TKADSNZZRVHC",
+      "atom_uri": "urn:zam:atom:01M9MZ7688A6G1TKADSNZZRVHC",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-netze",
+      "title": "Vernetzung und Wärme",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=netze",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=netze",
+          "materiality": "material",
+          "id": "01M9MZ76888VFK00D4VWRK198P",
+          "slug": "c13-netze-prinzip",
+          "question": "Welche Struktur lässt ein Elastomer nach Dehnung zurückfedern?",
+          "concept": "Weitmaschig vernetzte bewegliche Ketten.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weitmaschig vernetzte bewegliche Ketten.",
+              "Ein engmaschiges starres Netzwerk."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=netze",
+          "materiality": "material",
+          "id": "01M9MZ7688RFYTNFGSDJRYYJF2",
+          "slug": "c13-netze-anwendung",
+          "question": "Vernetzung und Wärme · Ein Gummiband federt nach deutlicher Dehnung zurück und schmilzt nicht. Welche Werkstoffklasse passt? Begründe.",
+          "concept": "Elastomer – Kettensegmente strecken sich und kehren nach Entlastung zurück.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Elastomer – Kettensegmente strecken sich und kehren nach Entlastung zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ768842ZW3FTHBJWJD6XK",
+      "atom_uri": "urn:zam:atom:01M9MZ768842ZW3FTHBJWJD6XK",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-radikale",
+      "title": "Radikalische Polymerisation",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=radikale",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688A6G1TKADSNZZRVHC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=radikale",
+          "materiality": "material",
+          "id": "01M9MZ7688ZR70X6GX8BJMFWZ9",
+          "slug": "c13-radikale-prinzip",
+          "question": "Was bleibt bei jedem Wachstumsschritt einer radikalischen Polymerisation erhalten?",
+          "concept": "Ein aktives radikalisches Kettenende.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein aktives radikalisches Kettenende.",
+              "Die Doppelbindung des gerade eingebauten Ethenmoleküls."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=radikale",
+          "materiality": "material",
+          "id": "01M9MZ7688DF8SJ8H6B869HGF3",
+          "slug": "c13-radikale-anwendung",
+          "question": "Radikalische Polymerisation · Eine aktive Polymerkette bindet ein weiteres Styrol und bleibt radikalisch. Welcher Abschnitt ist gezeigt? Begründe.",
+          "concept": "Wachstum – Die π-Bindung öffnet sich und das aktive Ende wandert weiter.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Wachstum – Die π-Bindung öffnet sich und das aktive Ende wandert weiter."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688TXNETDJ59CJKYRGH",
+      "atom_uri": "urn:zam:atom:01M9MZ7688TXNETDJ59CJKYRGH",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-kondensation",
+      "title": "Polyester und Polyamide",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kondensation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688A6G1TKADSNZZRVHC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kondensation",
+          "materiality": "material",
+          "id": "01M9MZ76886HS12B5HB1FBRQEZ",
+          "slug": "c13-kondensation-prinzip",
+          "question": "Welche Gruppen reagieren bei der Polyesterbildung aus Diol und Dicarbonsäure?",
+          "concept": "Hydroxy- und Carboxygruppen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hydroxy- und Carboxygruppen.",
+              "Amino- und Carboxygruppen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kondensation",
+          "materiality": "material",
+          "id": "01M9MZ7688F84YATSJ975KQGVV",
+          "slug": "c13-kondensation-anwendung",
+          "question": "Polyester und Polyamide · Bei der Hydrolyse einer Nylonprobe entstehen Diamin und Dicarbonsäure. Welches Merkmal folgt aus der Monomerwahl? Begründe.",
+          "concept": "Amidbrücken – Der Amin-Stickstoff bleibt am Carbonyl-C gebunden.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Amidbrücken – Der Amin-Stickstoff bleibt am Carbonyl-C gebunden."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76880Y8M65QW6SEF8MKA",
+      "atom_uri": "urn:zam:atom:01M9MZ76880Y8M65QW6SEF8MKA",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-polyaddition",
+      "title": "Polyaddition zu Polyurethan",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=polyaddition",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688TXNETDJ59CJKYRGH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=polyaddition",
+          "materiality": "material",
+          "id": "01M9MZ7688D7M4VTAFYDN785M8",
+          "slug": "c13-polyaddition-prinzip",
+          "question": "Woran erkennst du eine Polyaddition in der Stoffbilanz?",
+          "concept": "Die Bausteine verbinden sich ohne Abspaltung kleiner Moleküle.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bausteine verbinden sich ohne Abspaltung kleiner Moleküle.",
+              "Pro Verknüpfung entsteht zwingend Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=polyaddition",
+          "materiality": "material",
+          "id": "01M9MZ7688TD4ZFJ51T8A2JW5G",
+          "slug": "c13-polyaddition-anwendung",
+          "question": "Polyaddition zu Polyurethan · Je neuer Esterbrücke zweier Bausteine entsteht ein Wassermolekül. Welcher Weg passt zum Befund? Begründe.",
+          "concept": "Polykondensation – Beim Aufbau der Esterbindung wird ein kleines Molekül frei.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Polykondensation – Beim Aufbau der Esterbindung wird ein kleines Molekül frei."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688PF0VATDDXESFR9QQ",
+      "atom_uri": "urn:zam:atom:01M9MZ7688PF0VATDDXESFR9QQ",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-spezial",
+      "title": "Silikone und leitfähige Polymere",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spezial",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spezial",
+          "materiality": "material",
+          "id": "01M9MZ76888DNKZ5751K1TGGFW",
+          "slug": "c13-spezial-prinzip",
+          "question": "Welche Atome wechseln sich im Rückgrat eines Silikons ab?",
+          "concept": "Silicium und Sauerstoff.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Silicium und Sauerstoff.",
+              "Kohlenstoff und Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=spezial",
+          "materiality": "material",
+          "id": "01M9MZ7688NB4Z2V2ZHM54X2DF",
+          "slug": "c13-spezial-anwendung",
+          "question": "Silikone und leitfähige Polymere · Ein Tropfen bildet auf einer beschichteten Textilfaser einen hohen Kontaktwinkel. Was bewirkt die genannte Veränderung? Begründe.",
+          "concept": "Hydrophobierung – Die unpolare Außenschicht wechselwirkt schwach mit Wasser.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Hydrophobierung – Die unpolare Außenschicht wechselwirkt schwach mit Wasser."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76883W6BCY5A8YCAF66J",
+      "atom_uri": "urn:zam:atom:01M9MZ76883W6BCY5A8YCAF66J",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-oled",
+      "title": "Leuchtende Schichten in der OLED",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=oled",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688PF0VATDDXESFR9QQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=oled",
+          "materiality": "material",
+          "id": "01M9MZ768802EMBMMGQYF8PRFK",
+          "slug": "c13-oled-prinzip",
+          "question": "Wann entsteht in einer OLED ein Photon?",
+          "concept": "Beim strahlenden Übergang in einen energieärmeren Zustand.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim strahlenden Übergang in einen energieärmeren Zustand.",
+              "Bei jedem Eintritt eines Elektrons in den Kontakt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=oled",
+          "materiality": "material",
+          "id": "01M9MZ76880AKNWQATD05AG0HE",
+          "slug": "c13-oled-anwendung",
+          "question": "Leuchtende Schichten in der OLED · Elektronenlücken bewegen sich vom Kontakt zur Leuchtschicht. Welche Funktion erfüllt der beschriebene Schritt? Begründe.",
+          "concept": "Transport – Ladungsträger wandern durch Schichten zur aktiven Zone.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Transport – Ladungsträger wandern durch Schichten zur aktiven Zone."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688PTDSBA7NPE1G0DKG",
+      "atom_uri": "urn:zam:atom:01M9MZ7688PTDSBA7NPE1G0DKG",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-kreislauf",
+      "title": "Kunststoff im Kreislauf",
+      "domain": "chemie/ketten",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kreislauf",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688A6G1TKADSNZZRVHC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Natürliche und synthetische Makromoleküle"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kreislauf",
+          "materiality": "material",
+          "id": "01M9MZ7688XP7KMXKM251M1T53",
+          "slug": "c13-kreislauf-prinzip",
+          "question": "Was bedeutet biobasiert bei Kunststoffen?",
+          "concept": "Rohstoffe stammen mindestens teilweise aus Biomasse.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rohstoffe stammen mindestens teilweise aus Biomasse.",
+              "Der Kunststoff zerfällt sicher im heimischen Kompost."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=kreislauf",
+          "materiality": "material",
+          "id": "01M9MZ7688TMKPQMREG5EV8XS7",
+          "slug": "c13-kreislauf-anwendung",
+          "question": "Kunststoff im Kreislauf · Ein Betrieb gewinnt aus Polyester wieder Monomere. Wie wird der Abfall hier verwertet? Begründe.",
+          "concept": "rohstofflich – Die Spaltung liefert chemische Ausgangsstoffe für neue Produkte.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "rohstofflich – Die Spaltung liefert chemische Ausgangsstoffe für neue Produkte."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76888JHS3VASNFDMV6AC",
+      "atom_uri": "urn:zam:atom:01M9MZ76888JHS3VASNFDMV6AC",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-photosynthese",
+      "title": "Vom Sonnenlicht zum Energieträger",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=photosynthese",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=photosynthese",
+          "materiality": "material",
+          "id": "01M9MZ76882HMJN15HHHHBE0VJ",
+          "slug": "c13-photosynthese-prinzip",
+          "question": "Woher stammt der bei der Photosynthese freigesetzte molekulare Sauerstoff?",
+          "concept": "Aus der Oxidation von Wasser.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus der Oxidation von Wasser.",
+              "Aus der direkten Spaltung von Kohlenstoffdioxid."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=photosynthese",
+          "materiality": "material",
+          "id": "01M9MZ7688WSTVMQYYM4ASBHYN",
+          "slug": "c13-photosynthese-anwendung",
+          "question": "Vom Sonnenlicht zum Energieträger · Eine Pflanze baut aus anorganischem Kohlenstoff Kohlenhydrate auf. Welche Teilreaktion wird beschrieben? Begründe.",
+          "concept": "Reduktion von Kohlenstoff – Die mittlere Oxidationszahl des Kohlenstoffs sinkt von +IV auf null.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Reduktion von Kohlenstoff – Die mittlere Oxidationszahl des Kohlenstoffs sinkt von +IV auf null."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76888YNTD4VQNSNGPN82",
+      "atom_uri": "urn:zam:atom:01M9MZ76888YNTD4VQNSNGPN82",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-speicher",
+      "title": "Wasserstoff speichern und nutzen",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=speicher",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76888JHS3VASNFDMV6AC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=speicher",
+          "materiality": "material",
+          "id": "01M9MZ7688CEB99SBH0S873CY1",
+          "slug": "c13-speicher-prinzip",
+          "question": "Wie unterscheidet sich ein Metallhydridspeicher vom Drucktank?",
+          "concept": "Das Metall bindet Wasserstoff chemisch.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Metall bindet Wasserstoff chemisch.",
+              "Er speichert ausschließlich stark komprimierte freie Gasmoleküle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=speicher",
+          "materiality": "material",
+          "id": "01M9MZ768825Q4BMMZNZ9BKJQ9",
+          "slug": "c13-speicher-anwendung",
+          "question": "Wasserstoff speichern und nutzen · Eine Legierung setzt beim Erwärmen gebundenen Wasserstoff frei. Welche Speicherart ist gemeint? Begründe.",
+          "concept": "Metallhydrid – Ein Feststoff nimmt Wasserstoff reversibel in sein Gitter auf.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Metallhydrid – Ein Feststoff nimmt Wasserstoff reversibel in sein Gitter auf."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76883Q9RZYB3Q2XZ4M87",
+      "atom_uri": "urn:zam:atom:01M9MZ76883Q9RZYB3Q2XZ4M87",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-korrosion",
+      "title": "Rost und Säurekorrosion",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=korrosion",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=korrosion",
+          "materiality": "material",
+          "id": "01M9MZ7688EF71DCRP82QAEW4S",
+          "slug": "c13-korrosion-prinzip",
+          "question": "Was geschieht an einer anodischen Stelle eines rostenden Eisenblechs?",
+          "concept": "Eisen gibt Elektronen ab und geht als Ion in Lösung.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eisen gibt Elektronen ab und geht als Ion in Lösung.",
+              "Sauerstoff nimmt Elektronen auf und bildet Hydroxid."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=korrosion",
+          "materiality": "material",
+          "id": "01M9MZ7688YCHT7KSZB8NJ3BTW",
+          "slug": "c13-korrosion-anwendung",
+          "question": "Rost und Säurekorrosion · Unter einem Wassertropfen steigt am luftreichen Rand der pH. Welche Teilreaktion findet am betrachteten Ort statt? Begründe.",
+          "concept": "Sauerstoffreduktion – Gelöster Sauerstoff nimmt in neutralem Wasser Elektronen auf und bildet Hydroxid.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Sauerstoffreduktion – Gelöster Sauerstoff nimmt in neutralem Wasser Elektronen auf und bildet Hydroxid."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ76883RVQZCD8Z598QPGW",
+      "atom_uri": "urn:zam:atom:01M9MZ76883RVQZCD8Z598QPGW",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-schutz",
+      "title": "Kontaktkorrosion und Schutz",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=schutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76883Q9RZYB3Q2XZ4M87"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "topic_code": "lb5",
+          "topic_title": "Chemie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=schutz",
+          "materiality": "material",
+          "id": "01M9MZ7688TW2EHMKPG2KQZMHN",
+          "slug": "c13-schutz-prinzip",
+          "question": "Wie schützt eine Opferanode den Stahl?",
+          "concept": "Das unedlere Metall wird bevorzugt oxidiert und liefert Elektronen.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das unedlere Metall wird bevorzugt oxidiert und liefert Elektronen.",
+              "Das edlere Metall entzieht dem Stahl Elektronen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=schutz",
+          "materiality": "material",
+          "id": "01M9MZ7688VY70GQW3AAXZG9PB",
+          "slug": "c13-schutz-anwendung",
+          "question": "Kontaktkorrosion und Schutz · Eine kleine blanke Eisenstelle berührt ein großes edleres Blech im Elektrolyten. Was geschieht mit Stahl in feuchter, leitender Umgebung? Begründe.",
+          "concept": "beschleunigter Angriff – Eisen ist der unedlere Kontaktpartner und wird zur Anode.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "beschleunigter Angriff – Eisen ist der unedlere Kontaktpartner und wird zur Anode."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688B478QZRX76CB6K8W",
+      "atom_uri": "urn:zam:atom:01M9MZ7688B478QZRX76CB6K8W",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-elektrolyse",
+      "title": "Entladung und Überspannung",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrolyse",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrolyse",
+          "materiality": "material",
+          "id": "01M9MZ7688YT01KYJTJT3S4PBH",
+          "slug": "c13-elektrolyse-prinzip",
+          "question": "Warum reichen Gleichgewichtspotentiale für die Produktvorhersage einer Elektrolyse oft nicht aus?",
+          "concept": "Materialabhängige Überspannungen verändern die nötigen Potentiale.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Materialabhängige Überspannungen verändern die nötigen Potentiale.",
+              "Das Elektrodenmaterial ändert die Ladung der Ionen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=elektrolyse",
+          "materiality": "material",
+          "id": "01M9MZ7688HTSVTB8D0N4CDD8S",
+          "slug": "c13-elektrolyse-anwendung",
+          "question": "Entladung und Überspannung · An der negativen Elektrode steigt der pH und Gas entweicht. Welche Funktion liegt im Membranverfahren vor? Begründe.",
+          "concept": "Kathodenreaktion – Wasser liefert bei Reduktion Wasserstoff und Hydroxid-Ionen.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Kathodenreaktion – Wasser liefert bei Reduktion Wasserstoff und Hydroxid-Ionen."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688TMM81ADRWCB01N8Y",
+      "atom_uri": "urn:zam:atom:01M9MZ7688TMM81ADRWCB01N8Y",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-faraday",
+      "title": "Faraday-Gesetze",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faraday",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ7688B478QZRX76CB6K8W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faraday",
+          "materiality": "material",
+          "id": "01M9MZ7688HH7HZ57V5G23DGNM",
+          "slug": "c13-faraday-prinzip",
+          "question": "Wie wirkt sich bei gleicher Ladung eine doppelte Ladungszahl auf die ideal abgeschiedene Stoffmenge aus?",
+          "concept": "Sie halbiert sich.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie halbiert sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=faraday",
+          "materiality": "material",
+          "id": "01M9MZ7688023Z25KCCDAGK7JK",
+          "slug": "c13-faraday-anwendung",
+          "question": "Wie viel Nickel entsteht bei vollständiger Umsetzung mit 0,06 mol Elektronen aus zweiwertigen Nickel-Ionen? Begründe.",
+          "concept": "0,03 mol – Zwei Elektronen reduzieren ein Kupfer(II)-Ion.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "0,03 mol – Zwei Elektronen reduzieren ein Kupfer(II)-Ion."
+        }
+      ]
+    },
+    {
+      "id": "01M9MZ7688C3EJM888TRATMZFW",
+      "atom_uri": "urn:zam:atom:01M9MZ7688C3EJM888TRATMZFW",
+      "namespace": "zam-academy-chemie-gymnasium-13",
+      "slug": "c13-energie",
+      "title": "Farbstoffzelle und elektrochemische Speicher",
+      "domain": "chemie/energie",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9MZ76888YNTD4VQNSNGPN82"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "chemie",
+          "exam_relevant": true,
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Energie und Nachhaltigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=energie",
+          "materiality": "material",
+          "id": "01M9MZ7688G1ZS7W03NQ3FNYZE",
+          "slug": "c13-energie-prinzip",
+          "question": "Was erhöht bei gleich konzentrierten Elektrolyten die Kapazität einer ausgeglichenen Flow-Batterie?",
+          "concept": "Größere gefüllte Tanks auf beiden Seiten.",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Größere gefüllte Tanks auf beiden Seiten.",
+              "Allein ein größerer Zellstapel bei unveränderten Elektrolytmengen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/chemie-gymnasium-13/#lesson=energie",
+          "materiality": "material",
+          "id": "01M9MZ76882C1PP8TK81T63DCB",
+          "slug": "c13-energie-anwendung",
+          "question": "Farbstoffzelle und elektrochemische Speicher · Ein Fahrzeug wandelt zugeführten Wasserstoff und Sauerstoff elektrochemisch in Wasser um. Welche Technik passt? Begründe.",
+          "concept": "Brennstoffzelle – Die räumlich getrennte Redoxreaktion liefert Strom, solange Edukte nachströmen.",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "sample_solution": "Brennstoffzelle – Die räumlich getrennte Redoxreaktion liefert Strom, solange Edukte nachströmen."
+        }
+      ]
+    }
+  ]
+}

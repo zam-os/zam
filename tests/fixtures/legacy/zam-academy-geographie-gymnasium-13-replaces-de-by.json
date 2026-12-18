@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-13",
+  "source": "Thomas, Codex Desktop chat for PR #345 on 2026-12-13, “Reviews sind fertig. Du darfst danach als Admin mergen. Freigabe für Kartenübernahmen erteilt.” All eight reviewed items are C, keep-active.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "note": "Geography 12 remains the inventory of record for both source cells. These eight rows document only the Grade 13 cross-check. No history is transferred or retired.",
+  "neighbouring_grade_review": "Grade 11 owns its globalisation inventory. Grade 12 records the urban and climate items as kept active. This package revisits their fit with current Grade 13 without claiming any history.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt-kvt.json",
+      "tile_id": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "version": "2026.08.1",
+      "sha256": "586c2c38f242bb7770b3f0ef0e06f7ba138dbad70efef818282911705855ff1b",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen-kvt.json",
+      "tile_id": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "version": "2026.08.1",
+      "sha256": "ef274c41b464963841edf413ed2ee84cebdd34880b4aa34d1889d396e12d840d",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The planning charter and its four functions are a historical retrieval beyond the urban model comparison."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The legacy synthesis includes historical planning paradigms and three morphology models. No single prompt covers that scope."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Explaining suburbanisation from changes in population is narrower than recalling the entire named four-phase cycle."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt",
+      "de_by_id": "01K8GCG0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The legacy synthesis joins stages of gentrification, compact development and sponge cities. The new lessons assess distinct decisions."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Tipping thresholds and irreversibility belong to Grade 12 climate work."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The synthesis of radiative forcing, feedbacks and multiple tipping elements belongs to Grade 12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The precise Paris temperature wording differs from evaluating residual load and electricity supply."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen",
+      "de_by_id": "01K8GDF0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "No new task reproduces this bundle of climate policy, a dated carbon budget and resource conflicts."
+    }
+  ]
+}

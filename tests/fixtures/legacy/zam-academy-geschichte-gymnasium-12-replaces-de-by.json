@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-11",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #330, 2026-12-11: „Freigabe für Kartenmigration erteilt.“",
+  "note": "The Grade 11 imperial-era tile is already inventoried by Grade 8 History. FOS 11 History already owns the Grade 13 postwar tile's approved mapping. This review covers the Grade 12 tile only.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus-kvt.json",
+      "sha256": "8b8934d79e3047024dd680c08f86dacf7eea62535b88ea8a66cda94586b72e54",
+      "tile_id": "de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus",
+      "de_by_id": "01K8GCH0000000000000000J01",
+      "de_by_question": "Welche Kombination aus WRV-Artikeln bildete das 'Ersatzkaiser'-Instrumentarium der Präsidialkabinette: Notverordnungen, Reichstagsauflösung und Kanzlerernennung ohne parlamentarische Mehrheit?",
+      "category": "A",
+      "academy_slug": "g12-weimarer-verfassung-wissen",
+      "action": "replace",
+      "reason": "Same three powers and articles. The successor identifies the provisions without the interpretive nickname and distinguishes them from their political use."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus",
+      "de_by_id": "01K8GCH0000000000000000J02",
+      "de_by_question": "Analysiere die Belastungsfaktoren, Verfassungsschwächen und den Untergang der Weimarer Republik",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "A broad synthesis across the Republic's founding, postwar settlement, constitution and political crisis. The new package practises these in several lessons, and several compressed claims require historical qualification."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus",
+      "de_by_id": "01K8GCH0000000000000000J03",
+      "de_by_question": "Warum brauchte das Ermächtigungsgesetz vom 24. März 1933 eine Zweidrittelmehrheit, und welche Fraktion stimmte als einzige im Saal dagegen?",
+      "category": "A",
+      "academy_slug": "g12-ns-herrschaft-wissen",
+      "action": "replace",
+      "reason": "Same retrieval of the constitutional majority requirement and the dissent of the SPD deputies present in the chamber."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus",
+      "de_by_id": "01K8GCH0000000000000000J04",
+      "de_by_question": "Analysiere die NS-Ideologie, die Schritte zur Errichtung der Diktatur 1933/34 und die Shoah als Zivilisationsbruch",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "A long synthesis covering ideology, institutional destruction and genocide. The Academy lessons teach these as distinct lines of inquiry. No single successor preserves all parts."
+    }
+  ]
+}

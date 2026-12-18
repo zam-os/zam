@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-06",
+  "source": "Thomas im Antigravity-Chat zu zam-os/zam-academy#302 am 2026-12-06: „Mapping-Freigabe erteilt. Du darfst als Admin mergen“. Die Freigabe umfasst alle drei dokumentierten Kategorie-A-Übergänge (01K8GBE…J01 → l11-sallust-stil-check, 01K8GDB…J01 → l11-ovid-pythagoras-check, 01K8GDB…J03 → l11-ovid-hexameter-check); alle fünf Kategorie-C-Zeilen bleiben aktiv.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "note": "Approved on 2026-12-06: the three Category A rows (01K8GBE…J01, 01K8GDB…J01, 01K8GDB…J03) move their histories through replaces to l11-sallust-stil-check, l11-ovid-pythagoras-check and l11-ovid-hexameter-check; the five Category C cards stay active. cell.json declares no retired_items.",
+  "neighbouring_grade_review": "LehrplanPLUS (G9) reads Ovid's Metamorphoses in Grade 11 (L11 1.2) and Sallust's Bellum Catilinae in Grade 11 (L11 1.1). Therefore both the Grade 11 legacy cell (de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas) and the neighbouring G8 Grade 13 Ovid cell (de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo) are inventoried below. On 2026-12-06 Thomas approved adopting the two Category A items from the Grade 13 Ovid cell (01K8GDB0000000000000000J01 Omnia mutantur, nihil interit and 01K8GDB0000000000000000J03 5th foot Daktylus) alongside 01K8GBE0000000000000000J01. Meanwhile Tacitus (J03, J04 of Grade 11 legacy) moves to Grade 12/13 (keep-active). For the Grade 10 Seneca/Stoa cards (01K8GAC0000000000000000J01 and 01K8GAC0000000000000000J02, left open in the approved latein-gymnasium-10 mapping of 2026-12-06), there is no successor here either because L11 1.3 reads Cicero and Erasmus rather than Seneca (Seneca belongs to Grade 12); those cards stay active and their IDs are not listed a second time in this file. Grade 7–9 cells are handled by their respective packages.",
+  "sources": [
+    {
+      "id": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
+      "fixture": "tests/fixtures/de-by-gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas-kvt.json",
+      "sha256": "8373624254b8515b82367ea2bc10f7a3b0df7e9aa1da383ccefabf58507f166f"
+    },
+    {
+      "id": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
+      "fixture": "tests/fixtures/de-by-gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo-kvt.json",
+      "sha256": "ef98d6577d327f863ded9ffdb1b0e1b60134bd95e916a2b17fed131caaa4307f"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_id": "01K8GBE0000000000000000J01",
+      "de_by_cell": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
+      "de_by_question": "Welches stilistische Hauptmerkmal kennzeichnet die lateinische Geschichtsschreibung Sallusts im scharfen Gegensatz zu Ciceros wohlgerundeten Satzperioden (Concinnitas)?",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "l11-sallust-stil-check",
+      "reason": "Same atomic retrieval: Sallust's defining prose style features are Brevitas and Inconcinnitas in direct contrast to Cicero's Concinnitas."
+    },
+    {
+      "de_by_id": "01K8GBE0000000000000000J02",
+      "de_by_cell": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
+      "de_by_question": null,
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part tier-2 synthesis covering Cat. 11 decadence (146 BC, metus hostilis), Catiline's portrait (alieni adpetens, sui profusus) and Sallustian style together. Split across dedicated Academy lessons; keep active so learners keep their history without spreading across multiple cards."
+    },
+    {
+      "de_by_id": "01K8GBE0000000000000000J03",
+      "de_by_cell": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
+      "de_by_question": "Welchen berühmten methodischen Grundsatz formulierte Tacitus im Proömium seiner 'Annales' als Anspruch an eine unvoreingenommene, parteilose Geschichtsschreibung?",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Tacitus (Annales, Sine ira et studio) is not part of the current Grade 11 LehrplanPLUS; Tacitus belongs in the Oberstufe (Q12/13) and stays active."
+    },
+    {
+      "de_by_id": "01K8GBE0000000000000000J04",
+      "de_by_cell": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
+      "de_by_question": "Analysiere Tacitus' Geschichtsschreibung in den 'Annales' und der ethnographischen Schrift 'Germania' …",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite tier-2 synthesis on Tacitus (Annales, Principate critique, Germania); out of scope for Grade 11 under LehrplanPLUS."
+    },
+    {
+      "de_by_id": "01K8GDB0000000000000000J01",
+      "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
+      "de_by_question": "Welche philosophische Grundüberzeugung aus der Lehre des Pythagoras (Buch XV) fasst das Leitmotiv der gesamten Metamorphosen Ovids zusammen?",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "l11-ovid-pythagoras-check",
+      "reason": "Same atomic retrieval: Pythagoras's Book 15 motto 'Omnia mutantur, nihil interit'. Ovid's Metamorphoses moved from G8 Grade 13 to G9 Grade 11 (L11 1.2); cross-grade adoption approved by Thomas on 2026-12-06."
+    },
+    {
+      "de_by_id": "01K8GDB0000000000000000J02",
+      "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
+      "de_by_question": null,
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite tier-2 synthesis combining the Prooemium (carmen perpetuum) and Daedalus & Icarus, while also attributing the Phaethon phrase 'medio tutissimus ibis' (Met. 2,137) to Daedalus (who actually says 'medio ut limite curras' / 'inter utrumque vola' in Met. 8,203-206). Not preserved as one successor; keep active."
+    },
+    {
+      "de_by_id": "01K8GDB0000000000000000J03",
+      "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
+      "de_by_question": "Aus welchem Grundversmaß besteht der 5. Fuß eines regulären daktylischen Hexameters in der antiken römischen Epik fast ausnahmslos?",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "l11-ovid-hexameter-check",
+      "reason": "Same atomic retrieval: the 5th foot of a regular dactylic hexameter is almost always a dactyl (Daktylus); cross-grade adoption approved by Thomas on 2026-12-06."
+    },
+    {
+      "de_by_id": "01K8GDB0000000000000000J04",
+      "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
+      "de_by_question": null,
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite tier-2 synthesis mixing Apollo & Daphne (Met. 1) with the hexameter scansion schema (showing all 5 feet as dactyls). Split across dedicated lessons; keep active."
+    }
+  ]
+}

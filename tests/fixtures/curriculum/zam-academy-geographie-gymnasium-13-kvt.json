@@ -1,0 +1,2500 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geographie-gymnasium-13",
+  "version": "2026.12.0",
+  "title": "Geographie 13 Gymnasium (ZAM Academy)",
+  "description": "Geographie für Jahrgangsstufe 13 am bayerischen Gymnasium, grundlegendes und erhöhtes Anforderungsniveau.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-13T00:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geographie-gymnasium-13/",
+      "checked": "2026-12-13",
+      "label": "Geographie 13 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geographie/grundlegend",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS Geographie 13 · gA"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geographie/erhoeht",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS Geographie 13 · eA"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9Q1MDQJH9J7H73KAQ506CA1",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJH9J7H73KAQ506CA1",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-karten",
+      "title": "Karten und Satellitenbilder auswerten",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=karten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK8H7T14AKQ8MD0JGZ",
+          "slug": "geo13-karten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=karten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum brauchst du bei einem Falschfarbenbild die Kanalzuordnung?",
+          "concept": "Sie zeigt, welche Strahlung als welcher Farbton erscheint.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zeigt, welche Strahlung als welcher Farbton erscheint.",
+              "Sie bestimmt den Maßstab der Aufnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKNQJ4MCDKGPQT2G36",
+          "slug": "geo13-karten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=karten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ist mehr rote Vegetationsfläche im Falschfarbenbild im Juli als im Januar ein Beleg für neue Parks?",
+          "concept": "Nein, der Blattaustrieb kann das Signal verändern.",
+          "sample_solution": "Nein, der Blattaustrieb kann das Signal verändern. Vergleiche gleichartige Sommertage und prüfe zusätzlich einen Flächennutzungsplan."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJQFSSVT2K77YR8FV2",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJQFSSVT2K77YR8FV2",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-klimadiagramm",
+      "title": "Klimadiagramme und Daten vergleichen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=klimadiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK300849WPG37EM4P0",
+          "slug": "geo13-klimadiagramm-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=klimadiagramm",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie bestimmst du die Temperaturamplitude im Jahresgang?",
+          "concept": "Wärmstes minus kältestes Monatsmittel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wärmstes minus kältestes Monatsmittel.",
+              "Höchste minus niedrigste Tagesmessung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKNH1Q4X7Z7KHEHSGG",
+          "slug": "geo13-klimadiagramm-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=klimadiagramm",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann bei gleicher Jahressumme der Bewässerungsbedarf am Mittelmeer höher sein als an einem sommerfeuchten Standort?",
+          "concept": "Trockenzeit und hoher sommerlicher Wasserbedarf fallen zusammen.",
+          "sample_solution": "Trockenzeit und hoher sommerlicher Wasserbedarf fallen zusammen. Speicherung und Verteilung im Jahresverlauf entscheiden über die Verfügbarkeit während der Wachstumszeit."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJRRG4VBHAA9DSNYWX",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJRRG4VBHAA9DSNYWX",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-methoden",
+      "title": "Wirkungsgefüge, Recherche und Exkursion",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=methoden",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJH9J7H73KAQ506CA1",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK94W2QAZG12S48EVB",
+          "slug": "geo13-methoden-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=methoden",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet ein Minus am Wirkungspfeil von Bodenversiegelung zu Versickerung?",
+          "concept": "Mehr Versiegelung senkt unter gleichen Bedingungen die Versickerung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr Versiegelung senkt unter gleichen Bedingungen die Versickerung.",
+              "Die Versickerung nimmt im Zeitverlauf immer ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKY9R4HHN74DX8KXEH",
+          "slug": "geo13-methoden-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=methoden",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Im Park misst du morgens, am Marktplatz mittags. Was schwächt den Vergleich?",
+          "concept": "Standort und Tageszeit ändern sich gemeinsam.",
+          "sample_solution": "Standort und Tageszeit ändern sich gemeinsam. Gleichzeitige Messungen an mehreren Tagen trennen den Ortseffekt besser vom Tagesgang."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ67H23KQJ7J1K63QN",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ67H23KQJ7J1K63QN",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-daten",
+      "title": "Vom Stadtteil zum Gesamtwert",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=daten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJH9J7H73KAQ506CA1",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK0NW27DP66KEPMEH0",
+          "slug": "geo13-daten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=daten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann darfst du zwei Zugangsquoten ohne Gewichtung mitteln, um die Gesamtquote zu erhalten?",
+          "concept": "Bei gleich großen Bezugsgruppen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei gleich großen Bezugsgruppen.",
+              "Bei gleich großen Gebietsflächen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKHD0KXHBQT4G8HKZY",
+          "slug": "geo13-daten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=daten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Gesamtquote steigt bei unveränderten Teilquoten. Wie ist das möglich?",
+          "concept": "Der besser versorgte Teilraum gewinnt Bevölkerungsanteile.",
+          "sample_solution": "Der besser versorgte Teilraum gewinnt Bevölkerungsanteile. Das Gewicht der höheren Quote steigt."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJD2DASX4TKW9Z0B04",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJD2DASX4TKW9Z0B04",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-feldarbeit",
+      "title": "Vom Wetter zum Bodenprofil",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=feldarbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJRRG4VBHAA9DSNYWX",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJQFSSVT2K77YR8FV2",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKHQ95VNB8S7VJ030V",
+          "slug": "geo13-feldarbeit-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=feldarbeit",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wofür steht der Bt-Horizont einer Parabraunerde?",
+          "concept": "Anreicherung von verlagertem Ton.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anreicherung von verlagertem Ton.",
+              "Auswaschung von Ton aus dem Oberboden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKQZS7GACWKMX0WPG8",
+          "slug": "geo13-feldarbeit-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=feldarbeit",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Belegt eine Kaltfront über einer Region Staunässe auf einem bestimmten Feld?",
+          "concept": "Nein, Niederschlag und örtliche Durchlässigkeit müssen geprüft werden.",
+          "sample_solution": "Nein, Niederschlag und örtliche Durchlässigkeit müssen geprüft werden. Großräumige Wetterdaten allein erklären die Wasserbewegung in einem Bodenprofil nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJRP12XT5SC82VZVC0",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJRP12XT5SC82VZVC0",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-disparitaeten",
+      "title": "Was ein Länderindex verdeckt",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=disparitaeten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ67H23KQJ7J1K63QN",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKK7WMTJ2ERNSCRA98",
+          "slug": "geo13-disparitaeten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=disparitaeten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Dimensionen verbindet der HDI?",
+          "concept": "Gesundheit, Bildung und Einkommen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesundheit, Bildung und Einkommen.",
+              "Produktion, Export und Konsum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKVHSBVCF5JEHKTR50",
+          "slug": "geo13-disparitaeten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=disparitaeten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Staat steigt im HDI auf. Ist der Abstand seiner Regionen gesunken?",
+          "concept": "Das zeigen erst vergleichbare Regionaldaten.",
+          "sample_solution": "Das zeigen erst vergleichbare Regionaldaten. Die Zusammenfassung der Dimensionen enthält keine räumliche Verteilung."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-lieferketten",
+      "title": "Wenn ein Hafen ausfällt",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lieferketten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJH9J7H73KAQ506CA1",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKVJYKFHAXS9Z5J6JG",
+          "slug": "geo13-lieferketten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lieferketten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was spart eine Just-in-time-Lieferung unmittelbar?",
+          "concept": "Kapitalbindung im Lager.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kapitalbindung im Lager.",
+              "Transportkilometer je Bauteil."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKFCCCJXKN6D6TP8ZW",
+          "slug": "geo13-lieferketten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lieferketten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Lieferanten nutzen denselben Exporthafen. Welches Risiko bleibt?",
+          "concept": "Eine Sperre kann beide Lieferungen treffen.",
+          "sample_solution": "Eine Sperre kann beide Lieferungen treffen. Die Wege sind an einem Knoten gekoppelt."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ6SKW004M81MAVEFX",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ6SKW004M81MAVEFX",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-entwicklung",
+      "title": "Wachstumsinseln und Entwicklungspolitik",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=entwicklung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJRP12XT5SC82VZVC0",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK72W0W28PKVJTG8E3",
+          "slug": "geo13-entwicklung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=entwicklung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Rolle hat eine austauschbare Exportfabrik im Fragmentierungsmodell?",
+          "concept": "Abhängig eingebundener Ort.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Abhängig eingebundener Ort.",
+              "Global steuerndes Zentrum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQK93D9FJWC5VH3AWH5",
+          "slug": "geo13-entwicklung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=entwicklung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann ein Exportboom lokale Ungleichheit vergrößern?",
+          "concept": "Gut angebundene Gruppen profitieren stärker.",
+          "sample_solution": "Gut angebundene Gruppen profitieren stärker. Qualifikation und Verkehrsanbindung entscheiden über den Zugang."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJB19G7AWBB71X1HFD",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJB19G7AWBB71X1HFD",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-fernreisen",
+      "title": "Bali hinter dem Urlaubsbild",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=fernreisen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKWWCMYTMGFSP2EJ3X",
+          "slug": "geo13-fernreisen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=fernreisen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet der Abfluss von Tourismuseinnahmen aus einer Zielregion?",
+          "concept": "Anteile, die etwa für Importe nach außen gehen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anteile, die etwa für Importe nach außen gehen.",
+              "Steuereinnahmen der Gemeinde."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQK1Z84RKKKSYCD2MA5",
+          "slug": "geo13-fernreisen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=fernreisen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Unterkunft kauft lokal ein. Was bleibt bei einer Fernreise zu prüfen?",
+          "concept": "Die Klimawirkung der Anreise.",
+          "sample_solution": "Die Klimawirkung der Anreise. Lokale Beschaffung verändert die Emissionen des Fluges kaum."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ1FF0FYSP6PXSVEN3",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ1FF0FYSP6PXSVEN3",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-reisewandel",
+      "title": "Tourismus zwischen Küste und Alpen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reisewandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJB19G7AWBB71X1HFD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKDGDCSY01E122YQAE",
+          "slug": "geo13-reisewandel-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reisewandel",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Ziel der Saisonverlängerung im Tourismus?",
+          "concept": "Gleichmäßigere Auslastung über das Jahr.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleichmäßigere Auslastung über das Jahr.",
+              "Mehr Gäste nur am Spitzentag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQK8VEC3ES2JRT46VGY",
+          "slug": "geo13-reisewandel-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reisewandel",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wann steigen trotz weniger Fahrten je Gast die gesamten Autofahrten?",
+          "concept": "Wenn die Gästezahl stark genug wächst.",
+          "sample_solution": "Wenn die Gästezahl stark genug wächst. Multipliziere Intensität und Gästezahl."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJH8M2S4SSFEGGW316",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJH8M2S4SSFEGGW316",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-standorte",
+      "title": "Warum Investitionen sich bündeln",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=standorte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ6SKW004M81MAVEFX",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKBE83HNA03FR1XQ8D",
+          "slug": "geo13-standorte-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=standorte",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Agglomerationsvorteil für Technologiefirmen?",
+          "concept": "Ein gemeinsamer Pool spezialisierter Fachkräfte.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein gemeinsamer Pool spezialisierter Fachkräfte.",
+              "Ein hoher Bodenpreis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKNMFH89VJWJ12NCNZ",
+          "slug": "geo13-standorte-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=standorte",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Zulieferer gewinnt eigene Patente und weitere Kunden. Welche Abhängigkeit kann sinken?",
+          "concept": "Die Bindung an einen einzelnen Auftraggeber.",
+          "sample_solution": "Die Bindung an einen einzelnen Auftraggeber. Eigene Kompetenzen können die Verhandlungsposition verbessern."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJSRA43HW11AJNNFXX",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJSRA43HW11AJNNFXX",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-digital",
+      "title": "Wenn eine App Orte sichtbar macht",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=digital",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJB19G7AWBB71X1HFD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKNPP0DH55600W2Z3Z",
+          "slug": "geo13-digital-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=digital",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kann eine positive Rückkopplung bei Ortsbewertungen entstehen?",
+          "concept": "Sichtbarkeit fördert Besuche, die neue Bewertungen erzeugen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sichtbarkeit fördert Besuche, die neue Bewertungen erzeugen.",
+              "Eine einmalige Werbeanzeige führt zu mehr Besuchen ohne weitere Bewertungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKDB5WC7HHQX7SEEXE",
+          "slug": "geo13-digital-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=digital",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nach einem Rankingwechsel steigen Besuche in den Ferien. Was stärkt den Kausaltest?",
+          "concept": "Ein vergleichbarer Ort ohne Rankingwechsel.",
+          "sample_solution": "Ein vergleichbarer Ort ohne Rankingwechsel. Ein Vergleichsort macht gemeinsame Saisoneffekte sichtbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJC26JQX0MT0WVRJEF",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-reichweite",
+      "title": "Wie lange reichen Rohstoffe?",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reichweite",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ67H23KQJ7J1K63QN",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK62V4VVWYWRS53T13",
+          "slug": "geo13-reichweite-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reichweite",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie erhältst du die statische Reichweite eines Rohstoffs?",
+          "concept": "Reserve geteilt durch Jahresförderung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reserve geteilt durch Jahresförderung.",
+              "Weltverbrauch geteilt durch Reserve."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKJ313ZXM07SJXB2HK",
+          "slug": "geo13-reichweite-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=reichweite",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann die ausgewiesene Reserve trotz Abbau steigen?",
+          "concept": "Neue Technik macht weitere Vorkommen wirtschaftlich nutzbar.",
+          "sample_solution": "Neue Technik macht weitere Vorkommen wirtschaftlich nutzbar. Die Grenze wirtschaftlicher Gewinnbarkeit ist veränderlich."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ8BAN1PZFGEEEHQ6E",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ8BAN1PZFGEEEHQ6E",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-lithium",
+      "title": "Lithium, Wasser und Wertschöpfung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lithium",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK2CA6AR4JWD0E2Y14",
+          "slug": "geo13-lithium-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lithium",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sind Soleförderung und Süßwasserverbrauch getrennt zu bilanzieren?",
+          "concept": "Die Wässer unterscheiden sich in Salzgehalt und Nutzbarkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Wässer unterscheiden sich in Salzgehalt und Nutzbarkeit.",
+              "Jeder Liter entnommener Sole ersetzt genau einen Liter Trinkwasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKAS5BN83M7J5M34Q7",
+          "slug": "geo13-lithium-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=lithium",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Region exportiert mehr Lithium. Was belegt einen lokalen Entwicklungseffekt besser als der Exportwert?",
+          "concept": "Dauerhafte lokale Einkommen und kommunale Einnahmen.",
+          "sample_solution": "Dauerhafte lokale Einkommen und kommunale Einnahmen. Entscheidend ist der lokal verfügbare Teil der Erlöse."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJFJGHA4WRQ0YQM1R5",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJFJGHA4WRQ0YQM1R5",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-pipeline",
+      "title": "Erdgas zwischen Kaspischem Meer und Adria",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=pipeline",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK0RRFSQ50EY9F6VYG",
+          "slug": "geo13-pipeline-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=pipeline",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Transitstaat im Gasnetz?",
+          "concept": "Ein Staat, durch den Gas in ein anderes Land weitergeleitet wird.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Staat, durch den Gas in ein anderes Land weitergeleitet wird.",
+              "Ausschließlich das Land des Verbrauchs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQK81AYK0XVHC0B0S1W",
+          "slug": "geo13-pipeline-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=pipeline",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was geschieht mit festen Leitungskosten je Einheit, wenn die transportierte Menge halbiert wird?",
+          "concept": "Sie verdoppeln sich bei unveränderten Fixkosten.",
+          "sample_solution": "Sie verdoppeln sich bei unveränderten Fixkosten. Dieselben Kosten verteilen sich auf weniger Einheiten."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJK5XYJAJ8YT9GDV8X",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJK5XYJAJ8YT9GDV8X",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-strom",
+      "title": "Wind und Sonne im deutschen Stromnetz",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=strom",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKQJG9CDQ69V63R35P",
+          "slug": "geo13-strom-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=strom",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet negative Residuallast aus Wind und Sonne?",
+          "concept": "Die betrachtete Erzeugung übersteigt den Bedarf.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die betrachtete Erzeugung übersteigt den Bedarf.",
+              "Es fehlt Strom aus Speichern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKT4DMARHEM0PGD2TF",
+          "slug": "geo13-strom-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=strom",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Landkreis produziert jährlich so viel Strom, wie er nutzt. Warum kann er Importe brauchen?",
+          "concept": "Erzeugung und Bedarf können zeitlich auseinanderfallen.",
+          "sample_solution": "Erzeugung und Bedarf können zeitlich auseinanderfallen. Eine ausgeglichene Jahresbilanz garantiert keine Deckung jeder Stunde."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJWWJWKFPKAY1N27DY",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJWWJWKFPKAY1N27DY",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-extrem",
+      "title": "Ölsande und Förderung im hohen Norden",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=extrem",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKT2DYJ70NS7B32DHK",
+          "slug": "geo13-extrem-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=extrem",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wird bei tiefer liegendem Ölsand Dampf eingesetzt?",
+          "concept": "Wärme macht Bitumen beweglicher.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wärme macht Bitumen beweglicher.",
+              "Dampf soll den Sand in der Lagerstätte vollständig auflösen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKJ0C5RJ45SHYAM6K5",
+          "slug": "geo13-extrem-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=extrem",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Folge kann tauender Permafrost für eine Leitung haben?",
+          "concept": "Ungleichmäßige Setzungen können sie belasten.",
+          "sample_solution": "Ungleichmäßige Setzungen können sie belasten. Schmelzendes Bodeneis verändert das Volumen und die Tragfähigkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ6ZASN4BNHK2HSKZ1",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ6ZASN4BNHK2HSKZ1",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-konzern",
+      "title": "Kobalt und die Macht über Lieferketten",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=konzern",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ8BAN1PZFGEEEHQ6E",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKXSFCG43R17EK7NQW",
+          "slug": "geo13-konzern-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=konzern",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bindet einen Förderbetrieb besonders eng an einen Käufer?",
+          "concept": "Ein langes exklusives Abnahmeabkommen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein langes exklusives Abnahmeabkommen.",
+              "Mehrere frei wählbare Absatzmärkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKGSXC71JHZWYGZSB6",
+          "slug": "geo13-konzern-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=konzern",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Staat steigert seine Kobaltförderung. Warum bleibt sein Einfluss auf Zellpreise begrenzt?",
+          "concept": "Verarbeitung und Absatz können andere Akteure kontrollieren.",
+          "sample_solution": "Verarbeitung und Absatz können andere Akteure kontrollieren. Preise entstehen über mehrere Stufen und Märkte."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJP3CKBHCWPS8XJ2XG",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJP3CKBHCWPS8XJ2XG",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-mobilitaet",
+      "title": "Busflotte, Strombedarf und kurze Wege",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mobilitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJK5XYJAJ8YT9GDV8X",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Ressourcen und nachhaltige Entwicklung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK406ZCR5ZJ57KR0YP",
+          "slug": "geo13-mobilitaet-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mobilitaet",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Einheit beschreibt die Ladeleistung?",
+          "concept": "Kilowatt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kilowatt.",
+              "Kilowattstunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKMQTRRM7WG0HQ7S80",
+          "slug": "geo13-mobilitaet-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mobilitaet",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann ein längeres Ladefenster das Netz entlasten?",
+          "concept": "Dieselbe Energie lässt sich mit geringerer mittlerer Leistung übertragen.",
+          "sample_solution": "Dieselbe Energie lässt sich mit geringerer mittlerer Leistung übertragen. Bei gleichmäßiger Verteilung halbiert doppelte Zeit die Leistung."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJFTW9F5ARVBS59Y4C",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJFTW9F5ARVBS59Y4C",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-uebergang",
+      "title": "Warum Bevölkerungen unterschiedlich wachsen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=uebergang",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ67H23KQJ7J1K63QN",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQKMD5N8HP7XEAB716N",
+          "slug": "geo13-uebergang-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=uebergang",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist im Übergangsmodell der natürliche Zuwachs besonders hoch?",
+          "concept": "Bei hoher Geburtenrate und bereits niedriger Sterberate.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei hoher Geburtenrate und bereits niedriger Sterberate.",
+              "Wenn beide Raten gleich hoch sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQK9SCKXKS0D237VFH6",
+          "slug": "geo13-uebergang-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=uebergang",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann die Bevölkerung bei sinkender Kinderzahl je Frau zunächst weiter wachsen?",
+          "concept": "Viele Menschen erreichen gleichzeitig das Familienalter.",
+          "sample_solution": "Viele Menschen erreichen gleichzeitig das Familienalter. Große Elternjahrgänge können den Rückgang je Person überwiegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJ304S60ZVQNQGMCZ6",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJ304S60ZVQNQGMCZ6",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-wanderung",
+      "title": "Bleiben, pendeln oder umziehen?",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=wanderung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJFTW9F5ARVBS59Y4C",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQK073DK5A7MFZP5SP6",
+          "slug": "geo13-wanderung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=wanderung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet Binnenmigration von täglichem Pendeln?",
+          "concept": "Der gewöhnliche Wohnort wird innerhalb des Landes verlegt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der gewöhnliche Wohnort wird innerhalb des Landes verlegt.",
+              "Der Arbeitsweg ist besonders lang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQKNW4CG79YNQDZEWKS",
+          "slug": "geo13-wanderung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=wanderung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann eine schwere Erntekrise Fernmigration erschweren?",
+          "concept": "Ersparnisse für Fahrt und Unterkunft fehlen.",
+          "sample_solution": "Ersparnisse für Fahrt und Unterkunft fehlen. Ein starker Anlass schafft noch keine Möglichkeit zum Umzug."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQJJ6WZAZ48PB24TWG3",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQJJ6WZAZ48PB24TWG3",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-flucht",
+      "title": "Sudan und Ukraine – Fluchtwege lesen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=flucht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJ304S60ZVQNQGMCZ6",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMX6D4WGRH2RE2TYN3",
+          "slug": "geo13-flucht-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=flucht",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet Binnenvertreibung?",
+          "concept": "Erzwungener Ortswechsel innerhalb des eigenen Staats.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erzwungener Ortswechsel innerhalb des eigenen Staats.",
+              "Jede freiwillige berufliche Versetzung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMWYZ8EVG0Y1GK8MJ2",
+          "slug": "geo13-flucht-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=flucht",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sind Grenzübertritte keine verlässliche Zahl dauerhaft aufgenommener Menschen?",
+          "concept": "Mehrfachbewegungen und Rückkehr können enthalten sein.",
+          "sample_solution": "Mehrfachbewegungen und Rückkehr können enthalten sein. Eine Bewegung ist ein Ereignis, der Bestand bezieht sich auf einen Stichtag."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQK84QTX0QWT0T6QYGZ",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQK84QTX0QWT0T6QYGZ",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-binnen",
+      "title": "Berlin verliert, Brandenburg gewinnt?",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=binnen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJFTW9F5ARVBS59Y4C",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJ304S60ZVQNQGMCZ6",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMAHVT732GYQGEQQTA",
+          "slug": "geo13-binnen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=binnen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnest du den Wanderungssaldo eines Gebiets?",
+          "concept": "Zuzüge minus Fortzüge.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuzüge minus Fortzüge.",
+              "Zuzüge plus Fortzüge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMS8RD3SN0WJGAXHG5",
+          "slug": "geo13-binnen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=binnen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Belegt ein negativer Binnenwanderungssaldo Berlins einen Rückgang der Gesamtbevölkerung?",
+          "concept": "Nein, der Außenwanderungssaldo und die natürliche Bilanz fehlen.",
+          "sample_solution": "Nein, der Außenwanderungssaldo und die natürliche Bilanz fehlen. Weitere Komponenten können den Verlust ausgleichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKCZMQ6PS8Q80JQGQT",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKCZMQ6PS8Q80JQGQT",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-prognose",
+      "title": "Wie belastbar sind Bevölkerungsszenarien?",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=prognose",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQK84QTX0QWT0T6QYGZ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMTECFVCQM5W7AEJTT",
+          "slug": "geo13-prognose-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=prognose",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Prozesse braucht eine regionale Bevölkerungsvorausberechnung?",
+          "concept": "Geburten, Sterbefälle und Wanderungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Geburten, Sterbefälle und Wanderungen.",
+              "Niederschlag, Fläche und Dichte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMXP819F4P0QSMFC51",
+          "slug": "geo13-prognose-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=prognose",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum erhöht Zuwanderung in ein Land nicht direkt die Weltbevölkerung?",
+          "concept": "Der Zuzug ist zugleich ein Fortzug anderswo.",
+          "sample_solution": "Der Zuzug ist zugleich ein Fortzug anderswo. Die globale Bilanz der Grenzübertritte ist ausgeglichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQK9T9WDPYPMYY3AQJE",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQK9T9WDPYPMYY3AQJE",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-familie",
+      "title": "Familienarbeit und Generationenvertrag",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=familie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJFTW9F5ARVBS59Y4C",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMSJW5D407A204Y63C",
+          "slug": "geo13-familie-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=familie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Umlagefinanzierung der Rente?",
+          "concept": "Laufende Einnahmen finanzieren laufende Renten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Laufende Einnahmen finanzieren laufende Renten.",
+              "Jede Person spart ausschließlich für sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMSTJ6HVEFG91JJ7JY",
+          "slug": "geo13-familie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=familie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie kann verlässliche Kinderbetreuung die Beitragsbasis stärken?",
+          "concept": "Sie kann mehr bezahlte Erwerbsstunden ermöglichen.",
+          "sample_solution": "Sie kann mehr bezahlte Erwerbsstunden ermöglichen. Entlastung bei Sorgearbeit kann Erwerbstätigkeit erleichtern."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKSHJ2AQ7R0XHKBH3W",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKSHJ2AQ7R0XHKBH3W",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-politik",
+      "title": "Aufnahme organisieren und Bilder einordnen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=politik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJJ6WZAZ48PB24TWG3",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Bevölkerung und Migration",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQM6408CXKRRMRKZC2N",
+          "slug": "geo13-politik-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=politik",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe kann UNHCR bei Fluchtbewegungen übernehmen?",
+          "concept": "Schutzmaßnahmen mit Aufnahmestaaten koordinieren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schutzmaßnahmen mit Aufnahmestaaten koordinieren.",
+              "Verbindliche Aufnahmequoten für alle Staaten festlegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMNHMMPCGD187K66RJ",
+          "slug": "geo13-politik-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=politik",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann ein Fonds nach Einwohnerzahl Grenzorte benachteiligen?",
+          "concept": "Viele Neuankünfte können auf eine kleine Wohnbevölkerung treffen.",
+          "sample_solution": "Viele Neuankünfte können auf eine kleine Wohnbevölkerung treffen. Bevölkerungsgröße und akuter Bedarf können auseinanderliegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQK6JAH12KMEG4ZXA1J",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQK6JAH12KMEG4ZXA1J",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-stadtmodell",
+      "title": "Wie sich Stadtregionen verändern",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtmodell",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQK84QTX0QWT0T6QYGZ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMPA7MTJQQ1QVA4C92",
+          "slug": "geo13-stadtmodell-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtmodell",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was beschreibt Suburbanisierung?",
+          "concept": "Verlagerung von Wohnorten oder Funktionen aus der Kernstadt ins Umland.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verlagerung von Wohnorten oder Funktionen aus der Kernstadt ins Umland.",
+              "Zunahme des Stadtanteils weltweit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQM4SCXW7Q548VJ73QQ",
+          "slug": "geo13-stadtmodell-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtmodell",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Kernstadt verliert 500 Menschen, das Umland gewinnt 500. Ist der Umzug dieser Personen bewiesen?",
+          "concept": "Nein, es fehlen direkte Wanderungsdaten.",
+          "sample_solution": "Nein, es fehlen direkte Wanderungsdaten. Gleiche Salden können aus verschiedenen Strömen entstehen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQK6XTXYGCX6Q4V326W",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQK6XTXYGCX6Q4V326W",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-mega",
+      "title": "Megastädte unter Druck – Lagos und Tokio",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mega",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQK6JAH12KMEG4ZXA1J",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQM67FN6TXD0A03X68W",
+          "slug": "geo13-mega-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mega",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du eine Megastadt nach der üblichen quantitativen Definition?",
+          "concept": "Mindestens zehn Millionen Menschen in der Agglomeration.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens zehn Millionen Menschen in der Agglomeration.",
+              "Höchste nationale Bevölkerungsdichte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQM6JCX323PCHK0GVEC",
+          "slug": "geo13-mega-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=mega",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist ein Entwässerungstunnel aus Tokio nicht ohne Prüfung auf Lagos übertragbar?",
+          "concept": "Untergrund, Finanzierung und Wartung können sich unterscheiden.",
+          "sample_solution": "Untergrund, Finanzierung und Wartung können sich unterscheiden. Eine Anlage wirkt nur im passenden lokalen System."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKRVD61DP342PT7DRR",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKRVD61DP342PT7DRR",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-global",
+      "title": "Global Cities als Schaltstellen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=global",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJK3Q64EHEMEPDR8HQ",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMB5CRTZNWVE4MW6A6",
+          "slug": "geo13-global-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=global",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Funktion prägt eine Global City?",
+          "concept": "Steuerung internationaler Wirtschaftsprozesse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Steuerung internationaler Wirtschaftsprozesse.",
+              "Eine festgelegte Mindesteinwohnerzahl."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMJ7SPM9Q66VZAFV7K",
+          "slug": "geo13-global-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=global",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sind Filialnetze nur ein Näherungsmaß für Städtemacht?",
+          "concept": "Sie zeigen mögliche Beziehungen, aber keine tatsächlichen Entscheidungsrechte.",
+          "sample_solution": "Sie zeigen mögliche Beziehungen, aber keine tatsächlichen Entscheidungsrechte. Das Netz beschreibt Präsenz und mögliche Verbindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKPVZ06DR82Z38WW2R",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKPVZ06DR82Z38WW2R",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-quartier",
+      "title": "Wer gestaltet das Viertel mit?",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=quartier",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQK6JAH12KMEG4ZXA1J",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMSSBF74ER3ZKNP58Y",
+          "slug": "geo13-quartier-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=quartier",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist sozialräumliche Segregation?",
+          "concept": "Ungleiche Verteilung sozialer Gruppen im Stadtgebiet.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ungleiche Verteilung sozialer Gruppen im Stadtgebiet.",
+              "Jede Sanierung eines Gebäudes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQM6VX6CVQQCFJBFV54",
+          "slug": "geo13-quartier-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=quartier",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein neuer Park steigert Mieten. Wie lässt sich der Nutzen für bisherige Haushalte sichern?",
+          "concept": "Mit dauerhaft bezahlbarem Wohnraum in der Nähe.",
+          "sample_solution": "Mit dauerhaft bezahlbarem Wohnraum in der Nähe. Der soziale Nutzen hängt auch vom Verbleib der Haushalte ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKHJKABHWZWK4430S7",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKHJKABHWZWK4430S7",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-hitze",
+      "title": "Schwammstadt und nächtliche Wärmeinsel",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=hitze",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQJRRG4VBHAA9DSNYWX",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQKPVZ06DR82Z38WW2R",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQM23AJ951SRYPFCZ2M",
+          "slug": "geo13-hitze-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=hitze",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum bleibt eine dicht bebaute Innenstadt nachts oft wärmer?",
+          "concept": "Baustoffe geben gespeicherte Wärme ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Baustoffe geben gespeicherte Wärme ab.",
+              "Versiegelung verstärkt automatisch die Verdunstung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMTK5YZ0SNEPM3KVM8",
+          "slug": "geo13-hitze-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=hitze",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum überschätzt ein Modell mit vollständigem Rückhalt auf Grünflächen den Schutz bei Dauerregen?",
+          "concept": "Gesättigte Böden können zusätzlichen Regen nur begrenzt aufnehmen.",
+          "sample_solution": "Gesättigte Böden können zusätzlichen Regen nur begrenzt aufnehmen. Der verfügbare Speicher ist endlich."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKK3R12XX85H9P6TA8",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKK3R12XX85H9P6TA8",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-image",
+      "title": "Stadtmarketing nach dem Großereignis",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=image",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQKPVZ06DR82Z38WW2R",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQMQMN324K6H24VG534",
+          "slug": "geo13-image-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=image",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet Nachnutzung bei einem Megaevent?",
+          "concept": "Funktion der Anlagen nach dem Ereignis.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Funktion der Anlagen nach dem Ereignis.",
+              "Größe des Eröffnungspublikums."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMG5CER0KBKFQ59FN4",
+          "slug": "geo13-image-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=image",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum reichen viele Fotos voller Stadien als Nachhaltigkeitsbeleg nicht aus?",
+          "concept": "Sie zeigen ausgewählte Zeitpunkte und keine Folgekosten.",
+          "sample_solution": "Sie zeigen ausgewählte Zeitpunkte und keine Folgekosten. Betrieb und Zugang über Jahre bleiben offen."
+        }
+      ]
+    },
+    {
+      "id": "01M9Q1MDQKFE5KA5A6BT687MZ4",
+      "atom_uri": "urn:zam:atom:01M9Q1MDQKFE5KA5A6BT687MZ4",
+      "namespace": "zam-academy-geographie-gymnasium-13",
+      "slug": "geo13-stadtlabor",
+      "title": "Smart City und Baustoffkreisläufe",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtlabor",
+      "prerequisites": [
+        {
+          "atom_id": "01M9Q1MDQKPVZ06DR82Z38WW2R",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9Q1MDQJC26JQX0MT0WVRJEF",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-13",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Stadtentwicklung und urbane Räume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9Q1MDQM1S7K2X3KPXPXANKB",
+          "slug": "geo13-stadtlabor-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtlabor",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was versteht man unter Urban Mining?",
+          "concept": "Rückgewinnung von Rohstoffen aus gebauten Beständen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rückgewinnung von Rohstoffen aus gebauten Beständen.",
+              "Bergbau ausschließlich unter Stadtzentren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9Q1MDQMN5Q5KFZEGJSNHE1Z",
+          "slug": "geo13-stadtlabor-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-13/#lesson=stadtlabor",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Parkplatzsuche dauert kürzer. Warum ist weniger Verkehr damit nicht belegt?",
+          "concept": "Zusätzliche Fahrten könnten die Einsparung aufheben.",
+          "sample_solution": "Zusätzliche Fahrten könnten die Einsparung aufheben. Die Veränderung je Fahrt genügt nicht für die Gesamtbilanz."
+        }
+      ]
+    }
+  ]
+}

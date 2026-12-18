@@ -1,0 +1,3624 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:chemie-fos-12",
+  "version": "2026.12.0",
+  "title": "Chemie 12 Fachoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Chemie 12 an der Fachoberschule (Bayern, LehrplanPLUS) geübt hast: Arbeitsweisen der Chemiker, funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie, Reaktionsgeschwindigkeit und chemisches Gleichgewicht mit Säure-Base-Gleichgewichten, Redoxreaktionen und Elektrochemie. Jede Karte verlinkt die Lektion mit Modell und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-10T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/chemie-fos-12/",
+      "checked": "2026-12-10",
+      "label": "ZAM Academy · Chemie 12 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/chemie/t",
+      "checked": "2026-12-10",
+      "label": "LehrplanPLUS · Chemie 12 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/chemie/abu",
+      "checked": "2026-12-10",
+      "label": "LehrplanPLUS · Chemie 12 (ABU)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTA",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTA",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-gefahrstoffe-laborregeln",
+      "title": "Gefahrstoffe erkennen, sicher arbeiten, richtig entsorgen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=gefahrstoffe-laborregeln",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTB7DRMW729659ZVNE9",
+          "slug": "c12f-gefahrstoff-piktogramm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Was bedeutet das Piktogramm GHS05?",
+          "concept": "Ätzwirkung: Der Stoff kann Haut und Augen schwer schädigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ätzwirkung: Der Stoff kann Haut und Augen schwer schädigen.",
+              "Entzündbarkeit: Der Stoff kann sich leicht entzünden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTB7DRMW729659ZVNEA",
+          "slug": "c12f-gefahrstoff-entsorgung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Wohin gehören Reste einer Kupfer(II)-sulfat-Lösung?",
+          "concept": "In den Sammelbehälter für schwermetallhaltige Abfälle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In den Sammelbehälter für schwermetallhaltige Abfälle.",
+              "Verdünnt in den Ausguss."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTB7DRMW729659ZVNEB",
+          "slug": "c12f-gefahrstoff-massnahmen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=gefahrstoffe-laborregeln",
+          "question": "Ein Etikett zeigt GHS02 und das Signalwort „Gefahr“. Leite daraus zwei Maßnahmen für die Arbeit im Labor ab.",
+          "concept": "GHS02 warnt vor entzündbaren Flüssigkeiten und Dämpfen.",
+          "materiality": "material",
+          "sample_solution": "Zündquellen fernhalten und das Gefäß geschlossen halten; die Reste in den Sammelbehälter für organische Lösemittel geben."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTE",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTE",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-erkenntnisweg-fehler",
+      "title": "Fragen stellen, Hypothesen prüfen, Fehler erkennen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erkenntnisweg-fehler",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTB",
+          "slug": "c12f-fehlerarten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Worin unterscheiden sich zufälliger und systematischer Fehler?",
+          "concept": "Zufällige Fehler streuen in beide Richtungen, systematische verschieben alle Werte in dieselbe Richtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zufällige Fehler streuen in beide Richtungen, systematische verschieben alle Werte in dieselbe Richtung.",
+              "Zufällige Fehler verschieben alle Werte gleich, systematische Fehler streuen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTC",
+          "slug": "c12f-mittelwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Warum bildet man aus mehreren Messwerten den Mittelwert?",
+          "concept": "Weil das Mitteln den Einfluss zufälliger Fehler verkleinert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil das Mitteln den Einfluss zufälliger Fehler verkleinert.",
+              "Weil das Mitteln systematische Fehler beseitigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTD",
+          "slug": "c12f-erkenntnisweg",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erkenntnisweg-fehler",
+          "question": "Nenne die Schritte des Erkenntniswegs von der Beobachtung bis zur Aussage.",
+          "concept": "Fragestellung, Hypothese, Versuchsplan, Durchführung, Dokumentation und Auswertung.",
+          "materiality": "material",
+          "sample_solution": "Aus dem Phänomen eine Frage formulieren, eine prüfbare Hypothese aufstellen, nur eine Größe verändern, messen, die Daten darstellen und auswerten; die Daten stützen oder widerlegen die Hypothese."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTJ",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTJ",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-versuche-dokumentieren-auswerten",
+      "title": "Versuche dokumentieren, Daten darstellen und auswerten",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=versuche-dokumentieren-auswerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTF",
+          "slug": "c12f-messgroesse-tabelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=versuche-dokumentieren-auswerten",
+          "question": "Was gehört zu einer Messgröße in einer Tabelle immer dazu?",
+          "concept": "Name, Größensymbol und Einheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Name, Größensymbol und Einheit.",
+              "Nur die Zahl, alles Weitere ist optional."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTG",
+          "slug": "c12f-diagramm-achsen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=versuche-dokumentieren-auswerten",
+          "question": "Welche Achse trägt im Diagramm die unabhängige Größe?",
+          "concept": "Die x-Achse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die x-Achse.",
+              "Die y-Achse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTH",
+          "slug": "c12f-streuung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=versuche-dokumentieren-auswerten",
+          "question": "Warum nennt man bei der Auswertung die Spannweite oder die größte Abweichung vom Mittelwert?",
+          "concept": "Beide Maße beschreiben die Streuung der Messwerte und damit die Unsicherheit des Ergebnisses.",
+          "materiality": "material",
+          "sample_solution": "Ohne Streuung wirkt ein Ergebnis sicherer, als es ist; mit ihr kannst du das Ergebnis als Mittelwert ± größte Abweichung angeben."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTP",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTP",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-stoff-teilchen-modelle",
+      "title": "Stoffebene, Teilchenebene und Modelle",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=stoff-teilchen-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTK",
+          "slug": "c12f-stoff-teilchen-ebene",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Auf welcher Ebene beschreibst du die Siedetemperatur eines Stoffes?",
+          "concept": "Auf der Stoffebene, weil sie messbar ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Stoffebene, weil sie messbar ist.",
+              "Auf der Teilchenebene, weil die Teilchen sie verursachen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTM",
+          "slug": "c12f-kalottenmodell",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Was zeigt das Kalottenmodell nicht?",
+          "concept": "Die Bindungen zwischen den Atomen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bindungen zwischen den Atomen.",
+              "Die Molekülform."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTN",
+          "slug": "c12f-modellgrenze",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=stoff-teilchen-modelle",
+          "question": "Begründe an einem Beispiel, warum ein Modell Grenzen hat.",
+          "concept": "Jedes Modell zeigt nur einen Ausschnitt der Wirklichkeit.",
+          "materiality": "material",
+          "sample_solution": "Das Kugel-Stab-Modell von Ethanol zeigt Atome und Bindungen, aber nicht die Elektronenverteilung; für die Bindungsstärke brauchst du ein anderes Modell."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTT",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTT",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-modelle-organische-molekuele",
+      "title": "Modelle organischer Moleküle und ihre Grenzen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=modelle-organische-molekuele",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTQ",
+          "slug": "c12f-keilstrich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=modelle-organische-molekuele",
+          "question": "Was bedeutet ein ausgefüllter Keil in der Keilstrichformel?",
+          "concept": "Die Bindung zeigt zum Betrachter, das Atom liegt vor der Zeichenebene.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bindung zeigt zum Betrachter, das Atom liegt vor der Zeichenebene.",
+              "Die Bindung ist stärker als eine gestrichelte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTR",
+          "slug": "c12f-skelettformel-c-zahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=modelle-organische-molekuele",
+          "question": "Wie viele C-Atome liegen in der Skelettformel von Ethansäure?",
+          "concept": "Zwei.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei.",
+              "Vier."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTS",
+          "slug": "c12f-ethansaeure-doppelbindung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=modelle-organische-molekuele",
+          "question": "Welche Bindung ist in der Ethansäure doppelt, und woran erkennst du das im Kugel-Stab-Modell?",
+          "concept": "Die Bindung zwischen dem C-Atom der Carboxylgruppe und einem O-Atom.",
+          "materiality": "material",
+          "sample_solution": "Am C-Atom der Carboxylgruppe steht ein O-Atom mit zwei Bindungsstrichen; das zweite O-Atom trägt die Hydroxygruppe mit einer Einfachbindung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXTY",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXTY",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-formelsprache-gleichgewichte",
+      "title": "Formelsprache, Reaktionsgleichungen und Gleichgewichtspfeil",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=formelsprache-gleichgewichte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTV",
+          "slug": "c12f-gleichgewichtspfeil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=formelsprache-gleichgewichte",
+          "question": "Wofür steht der Doppelpfeil ⇌?",
+          "concept": "Für ein Gleichgewicht: Hin- und Rückreaktion laufen gleichzeitig ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für ein Gleichgewicht: Hin- und Rückreaktion laufen gleichzeitig ab.",
+              "Für eine Reaktion, die vollständig abläuft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTW",
+          "slug": "c12f-reaktionsstufen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=formelsprache-gleichgewichte",
+          "question": "Welche drei Stufen unterscheidest du bei einer Reaktion?",
+          "concept": "Reaktionsschema, Reaktionsgleichung und Teilgleichung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reaktionsschema, Reaktionsgleichung und Teilgleichung.",
+              "Formel, Gleichung und Tabelle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GWF05VHHBMA0M8M02VJWRZ",
+          "slug": "c12f-gleichgewicht-warum-pfeil",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=formelsprache-gleichgewichte",
+          "question": "Warum brauchen Gleichgewichtsreaktionen den Doppelpfeil und nicht den einfachen Pfeil?",
+          "concept": "Weil die Rückreaktion nicht ausbleibt und sich ein Gleichgewicht einstellt.",
+          "materiality": "material",
+          "sample_solution": "Der einfache Pfeil meint eine vollständige Umsetzung; bei der Esterbildung bleibt ein Rest aus Edukten und Produkten zurück, weil die Rückreaktion ebenso schnell läuft."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXV2",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXV2",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-teil-gesamtgleichungen",
+      "title": "Teil- und Gesamtgleichungen aufstellen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=teil-gesamtgleichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXTY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXTZ",
+          "slug": "c12f-teilgleichung-elektronen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=teil-gesamtgleichungen",
+          "question": "Auf welcher Seite stehen die Elektronen in der Teilgleichung eines Stoffes, der Elektronen abgibt?",
+          "concept": "Rechts.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechts.",
+              "Links."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV0",
+          "slug": "c12f-koeffizienten-kuerzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=teil-gesamtgleichungen",
+          "question": "Was passiert, wenn du alle Koeffizienten einer ausgeglichenen Gleichung durch 2 teilst?",
+          "concept": "Das Mengenverhältnis der Stoffe bleibt gleich; die kleinsten ganzen Zahlen wählt man nur aus Konvention.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Mengenverhältnis der Stoffe bleibt gleich; die kleinsten ganzen Zahlen wählt man nur aus Konvention.",
+              "Das Mengenverhältnis der Stoffe ändert sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV1",
+          "slug": "c12f-elektronenausgleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=teil-gesamtgleichungen",
+          "question": "Ein Metall gibt 3 Elektronen ab, ein Ion nimmt 2 auf. Welche Zahl von Elektronen brauchen beide Teilgleichungen, und welche Koeffizienten entstehen?",
+          "concept": "Das kleinste gemeinsame Vielfache 6; das Metall zweifach, das Ion dreifach.",
+          "materiality": "material",
+          "sample_solution": "6 Elektronen in beiden Teilgleichungen: 2 Al → 2 Al³⁺ + 6 e⁻ und 3 Cu²⁺ + 6 e⁻ → 3 Cu; die Gesamtgleichung lautet 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXV6",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXV6",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-quantitative-gesetzmaessigkeiten",
+      "title": "Zusammenhänge quantitativ beschreiben",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quantitative-gesetzmaessigkeiten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXV2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV3",
+          "slug": "c12f-signifikante-stellen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quantitative-gesetzmaessigkeiten",
+          "question": "Mit wie vielen signifikanten Stellen gibst du das Ergebnis an, wenn du 0,36 mol durch 45 s teilst?",
+          "concept": "Zwei, wie die Eingangsdaten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei, wie die Eingangsdaten.",
+              "Sechs, weil die Rechnung genau ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV4",
+          "slug": "c12f-proportionalitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quantitative-gesetzmaessigkeiten",
+          "question": "Was gilt bei einem proportionalen Zusammenhang?",
+          "concept": "Verdoppelt sich eine Größe, verdoppelt sich die andere.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verdoppelt sich eine Größe, verdoppelt sich die andere.",
+              "Verdoppelt sich eine Größe, halbiert sich die andere."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV5",
+          "slug": "c12f-einheiten-rechnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quantitative-gesetzmaessigkeiten",
+          "question": "Warum schreibt man bei einer Rechnung die Einheit mit?",
+          "concept": "Weil eine Zahl ohne Einheit nicht interpretierbar ist.",
+          "materiality": "material",
+          "sample_solution": "0,20 mol/L mal 250 mL ergibt ohne Angleichen der Einheiten ein falsches Ergebnis; erst mit 0,250 L erhält man 0,050 mol."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVA",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVA",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-quellen-bewerten",
+      "title": "Quellen nutzen und chemische Sachverhalte bewerten",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quellen-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXV6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV7",
+          "slug": "c12f-chemiefrei",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quellen-bewerten",
+          "question": "Was ist an der Werbeaussage „chemiefrei“ fachlich falsch?",
+          "concept": "Jeder Stoff besteht aus chemischen Teilchen, auch Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Stoff besteht aus chemischen Teilchen, auch Wasser.",
+              "Der Begriff ist nur für Waschmittel erlaubt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV8",
+          "slug": "c12f-bewertungsmatrix-summe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quellen-bewerten",
+          "question": "Wie berechnet man die Punktsumme einer gewichteten Bewertungsmatrix?",
+          "concept": "Als Summe der Punkte mal Gewicht je Kriterium.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Summe der Punkte mal Gewicht je Kriterium.",
+              "Als Summe der Punkte geteilt durch das Gewicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXV9",
+          "slug": "c12f-gewichtung-urteil",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quellen-bewerten",
+          "question": "Warum können zwei Betriebe bei gleichen Fakten zu unterschiedlichen Urteilen kommen?",
+          "concept": "Weil sie die Kriterien unterschiedlich gewichten.",
+          "materiality": "material",
+          "sample_solution": "Die Fakten sind gleich, die Gewichtung ist eine begründete Wertentscheidung; sie muss offengelegt und begründet werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVE",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVE",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-funktionelle-gruppen-nomenklatur",
+      "title": "Funktionelle Gruppen benennen und vergleichen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=funktionelle-gruppen-nomenklatur",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVB",
+          "slug": "c12f-nomenklatur-angaben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=funktionelle-gruppen-nomenklatur",
+          "question": "Aus wie vielen Angaben besteht der IUPAC-Name eines organischen Moleküls?",
+          "concept": "Aus drei: der Kettenlänge, der funktionellen Gruppe und ihrer Position.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus drei: der Kettenlänge, der funktionellen Gruppe und ihrer Position.",
+              "Aus zwei: der Summenformel und der Kettenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVC",
+          "slug": "c12f-nomenklatur-alkohol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=funktionelle-gruppen-nomenklatur",
+          "question": "Welche Gruppe macht ein Molekül zum Alkohol?",
+          "concept": "Die Hydroxygruppe −OH, die an ein C-Atom gebunden ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Hydroxygruppe −OH, die an ein C-Atom gebunden ist.",
+              "Die Carboxylgruppe −COOH am Kettenende."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVD",
+          "slug": "c12f-nomenklatur-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=funktionelle-gruppen-nomenklatur",
+          "question": "Ein Molekül hat vier C-Atome in der Hauptkette und eine C=O-Gruppe an C-Atom 2. Wie heißt es, und welche Summenformel hat es?",
+          "concept": "Butan-2-on, Summenformel C₄H₈O.",
+          "materiality": "material",
+          "sample_solution": "Die längste Kette hat vier C-Atome, das ergibt Butan. Die C=O-Gruppe sitzt an C-Atom 2, die kleinste mögliche Positionsangabe ist 2: Butan-2-on. Zählen der Atome ergibt C₄H₈O."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVJ",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVJ",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-elementnachweis-organik",
+      "title": "Elemente in organischen Molekülen nachweisen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=elementnachweis-organik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXVE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVF",
+          "slug": "c12f-elementnachweis-kalkwasser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=elementnachweis-organik",
+          "question": "Woran erkennst du bei der Verbrennung einer organischen Probe den Kohlenstoff?",
+          "concept": "Das Kalkwasser wird milchig, weil Calciumcarbonat ausfällt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Kalkwasser wird milchig, weil Calciumcarbonat ausfällt.",
+              "Das Kobaltchlorid-Papier wechselt von blau nach rosa."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVG",
+          "slug": "c12f-elementnachweis-sauerstoff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=elementnachweis-organik",
+          "question": "Wie weist du den Sauerstoff in einer organischen Verbindung nach?",
+          "concept": "Indirekt über die Differenzmethode: Die Einwaage minus der Massen von Kohlenstoff und Wasserstoff ist der Sauerstoffanteil.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Indirekt über die Differenzmethode: Die Einwaage minus der Massen von Kohlenstoff und Wasserstoff ist der Sauerstoffanteil.",
+              "Durch das Erhitzen mit Kupfer(II)-oxid, das dabei zu Kupfer reduziert wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVH",
+          "slug": "c12f-elementnachweis-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=elementnachweis-organik",
+          "question": "Nach der Verbrennung einer Probe wird das Kalkwasser milchig und das Kobaltchlorid-Papier wechselt von blau nach rosa. Welche Elemente sind nachgewiesen?",
+          "concept": "Kohlenstoff und Wasserstoff.",
+          "materiality": "material",
+          "sample_solution": "Milchiges Kalkwasser belegt Kohlenstoff, denn es entsteht Calciumcarbonat aus Kohlenstoffdioxid. Das Kobaltchlorid-Papier wechselt von blau nach rosa, das belegt Wasser und damit den Wasserstoff der Probe."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVP",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVP",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-erdoel-kohlenwasserstoffe",
+      "title": "Erdöl und Erdölprodukte: Bedeutung und Folgen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erdoel-kohlenwasserstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXVJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVK",
+          "slug": "c12f-erdoel-destillation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erdoel-kohlenwasserstoffe",
+          "question": "Wonach trennt die Destillation das Rohöl in Fraktionen?",
+          "concept": "Nach den Siedepunkten der einzelnen Kohlenwasserstoffe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach den Siedepunkten der einzelnen Kohlenwasserstoffe.",
+              "Nach der Farbe der entstehenden Fraktionen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVM",
+          "slug": "c12f-erdoel-cracken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erdoel-kohlenwasserstoffe",
+          "question": "Was bewirkt das Cracken?",
+          "concept": "Lange Kohlenwasserstoffketten werden in kürzere Ketten und Alkene gespalten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lange Kohlenwasserstoffketten werden in kürzere Ketten und Alkene gespalten.",
+              "Die Ketten werden zu einem einzigen langen Molekül verbunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVN",
+          "slug": "c12f-erdoel-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=erdoel-kohlenwasserstoffe",
+          "question": "Warum liefert eine Destillation nicht beliebig viel Benzin?",
+          "concept": "Weil die Benzinfraktion nur einen festen Anteil des Rohöls ausmacht.",
+          "materiality": "material",
+          "sample_solution": "Die Fraktionen entstehen in festen Massenanteilen, weil die Kohlenwasserstoffe verschiedene Siedebereiche haben. Der Anteil kurzer Ketten im Rohöl ist begrenzt; Cracken verkürzt die Ketten, liefert dabei aber auch Alkene."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVT",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVT",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-loesemittel-wechselwirkungen",
+      "title": "Lösemittel auswählen: Struktur und Wechselwirkungen",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=loesemittel-wechselwirkungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXVP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVQ",
+          "slug": "c12f-loesemittel-wasserstoffbruecke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=loesemittel-wechselwirkungen",
+          "question": "Welche Moleküle können untereinander Wasserstoffbrücken bilden?",
+          "concept": "Moleküle mit einem H-Atom an O, N oder F, zum Beispiel Ethanol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Moleküle mit einem H-Atom an O, N oder F, zum Beispiel Ethanol.",
+              "Moleküle mit C-H-Bindungen wie Hexan."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVR",
+          "slug": "c12f-loesemittel-oel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=loesemittel-wechselwirkungen",
+          "question": "Warum löst sich Öl nicht in Wasser?",
+          "concept": "Öl ist unpolar, Wasser polar: Die Wasserstoffbrücken des Wassers sind stärker als die schwachen induzierten Dipole, das Öl bleibt unlöslich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Öl ist unpolar, Wasser polar: Die Wasserstoffbrücken des Wassers sind stärker als die schwachen induzierten Dipole, das Öl bleibt unlöslich.",
+              "Weil Öl eine größere Dichte hat als Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVS",
+          "slug": "c12f-loesemittel-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=loesemittel-wechselwirkungen",
+          "question": "Du sollst Wachs lösen. Welche Art von Lösungsmittel eignet sich und woran erkennst du das an der Struktur?",
+          "concept": "Ein unpolares Lösungsmittel wie Hexan, weil Wachs unpolar ist und beide nur über London-Kräfte wechselwirken.",
+          "materiality": "material",
+          "sample_solution": "Wachs ist ein unpolarer Stoff. Zwischen unpolaren Molekülen wirken London-Kräfte, deshalb eignet sich Hexan. In Wasser bleibt Wachs zurück."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXVY",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXVY",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-halogenierung-mechanismen",
+      "title": "Halogenierung: Substitution und Addition im Vergleich",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenierung-mechanismen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXVT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVV",
+          "slug": "c12f-halogenierung-substitution",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenierung-mechanismen",
+          "question": "Wie heißt die Halogenierung eines gesättigten Kohlenwasserstoffs?",
+          "concept": "Radikalische Substitution.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Radikalische Substitution.",
+              "Elektrophile Addition."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVW",
+          "slug": "c12f-halogenierung-kette",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenierung-mechanismen",
+          "question": "Welche drei Schritte bilden eine Radikalreaktion?",
+          "concept": "Start, Fortpflanzung und Abbruch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Start, Fortpflanzung und Abbruch.",
+              "Reduktion, Oxidation und Neutralisation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVX",
+          "slug": "c12f-halogenierung-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenierung-mechanismen",
+          "question": "Warum entfärbt sich Bromwasser beim Zusatz von Ethen, aber nicht bei Methan?",
+          "concept": "Ethen reagiert durch Addition mit seinem π-Elektronenpaar, Methan nur durch Substitution unter Lichteinwirkung.",
+          "materiality": "material",
+          "sample_solution": "Das Brom wird beim Ethen in das Molekül eingebaut, das π-Elektronenpaar greift Br₂ an und es entsteht ein Dibromid, die Farbe verschwindet. Methan reagiert nur unter Licht und langsam, deshalb bleibt das Bromwasser farbig."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXW2",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXW2",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-halogenkohlenwasserstoffe-bewerten",
+      "title": "Halogenkohlenwasserstoffe in Alltag und Technik bewerten",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenkohlenwasserstoffe-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXVY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXVZ",
+          "slug": "c12f-halogen-ozon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenkohlenwasserstoffe-bewerten",
+          "question": "Warum werden FCKW als Kältemittel heute nicht mehr eingesetzt?",
+          "concept": "Unter UV-Licht werden aus ihnen Chloratome frei, die den Abbau der Ozonschicht katalysieren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unter UV-Licht werden aus ihnen Chloratome frei, die den Abbau der Ozonschicht katalysieren.",
+              "Weil sie den Kühlschrank zu warm halten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW0",
+          "slug": "c12f-halogen-loesemittel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenkohlenwasserstoffe-bewerten",
+          "question": "Welches Risiko haben halogenierte Lösemittel für die Abwasseranlage?",
+          "concept": "Sie sind schwer abbaubar und belasten die Mikroorganismen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sind schwer abbaubar und belasten die Mikroorganismen.",
+              "Sie verdunsten so schnell, dass der Boden versalzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW1",
+          "slug": "c12f-halogen-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenkohlenwasserstoffe-bewerten",
+          "question": "Wie gehst du vor, wenn du den Einsatz eines halogenierten Stoffes bewerten sollst?",
+          "concept": "Nutzen, Risiko und Alternative getrennt betrachten und Zahlen aus einer offiziellen Quelle belegen.",
+          "materiality": "material",
+          "sample_solution": "Ich beschreibe zuerst die Wirkung und den Nutzen, dann die Belastung für Mensch und Umwelt, dann prüfe ich Alternativen. Zahlen zu Freisetzung und Verboten hole ich aus einer offiziellen Quelle und nenne sie."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXW6",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXW6",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-aciditaet-alkohole-carbonsaeuren",
+      "title": "Acidität von Alkoholen und Carbonsäuren",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aciditaet-alkohole-carbonsaeuren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXW2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW3",
+          "slug": "c12f-aciditaet-pks",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Was bedeutet ein kleiner pK_S-Wert?",
+          "concept": "Die Säure ist stärker.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Säure ist stärker.",
+              "Die Säure ist schwächer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW4",
+          "slug": "c12f-aciditaet-mesomerie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Warum ist eine Carbonsäure stärker sauer als ein Alkohol?",
+          "concept": "Ihr Carboxylat-Ion ist durch Mesomerie stabilisiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihr Carboxylat-Ion ist durch Mesomerie stabilisiert.",
+              "Ihre Carboxylgruppe ist größer als die OH-Gruppe des Alkohols."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW5",
+          "slug": "c12f-aciditaet-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Ethanol hat den pK_S-Wert 16,0, Ethansäure den Wert 4,8. Wie viel-mal stärker ist die Ethansäure?",
+          "concept": "Rund 10¹¹-mal so stark.",
+          "materiality": "material",
+          "sample_solution": "Die Differenz der pK_S-Werte beträgt 11,2. Jede Einheit entspricht dem Faktor 10, also ist die Ethansäure rund 10 hoch 11,2-mal so sauer wie der Ethanol."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWA",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWA",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-ester-veresterung",
+      "title": "Ester bilden: Veresterung und Stoffeigenschaften",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-veresterung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXW6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW7",
+          "slug": "c12f-ester-bildung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-veresterung",
+          "question": "Was entsteht bei der Reaktion von Ethanol mit Ethansäure?",
+          "concept": "Ethylethanoat und Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ethylethanoat und Wasser.",
+              "Nur eine Mischung, es reagiert nichts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW8",
+          "slug": "c12f-ester-loeslichkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-veresterung",
+          "question": "Warum sind die meisten Ester schlechter in Wasser löslich als die zugehörigen Alkohole?",
+          "concept": "Der Ester kann Wasserstoffbrücken nur aufnehmen, nicht anbieten; dem Alkohol steht beides offen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Ester kann Wasserstoffbrücken nur aufnehmen, nicht anbieten; dem Alkohol steht beides offen.",
+              "Weil der Ester eine kleinere Molekülmasse hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXW9",
+          "slug": "c12f-ester-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-veresterung",
+          "question": "Welche Reaktion läuft bei der Veresterung ab, und was bedeutet das für den Umsatz?",
+          "concept": "Eine Kondensation unter Wasserabspaltung; sie ist ein Gleichgewicht, der Umsatz bleibt unvollständig.",
+          "materiality": "material",
+          "sample_solution": "Aus der OH-Gruppe der Carbonsäure und dem H-Atom des Alkohols entsteht Wasser; der Sauerstoff des Alkohols bleibt im Ester. Weil die Rückreaktion möglich ist, entsteht ein Gleichgewicht; ein Überschuss an Säure verschiebt es zur Produktseite."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWE",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWE",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-ester-reversibilitaet",
+      "title": "Ester spalten: Reversibilität und Verseifung",
+      "domain": "chemie/organik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-reversibilitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXWA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "organik",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWB",
+          "slug": "c12f-reversibilitaet-verseifung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-reversibilitaet",
+          "question": "Was macht die Lauge bei der Spaltung eines Esters?",
+          "concept": "Sie bindet die entstehende Carbonsäure als Salz, dadurch läuft die Spaltung vollständig ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bindet die entstehende Carbonsäure als Salz, dadurch läuft die Spaltung vollständig ab.",
+              "Sie wirkt nur als Katalysator, genau wie die Säure."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWC",
+          "slug": "c12f-reversibilitaet-hydrolyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-reversibilitaet",
+          "question": "Wie heißt die Rückreaktion der Veresterung?",
+          "concept": "Hydrolyse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hydrolyse.",
+              "Oxidation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWD",
+          "slug": "c12f-reversibilitaet-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-reversibilitaet",
+          "question": "Warum riecht reifer Joghurt nach Frucht?",
+          "concept": "Bakterien bauen durch Enzyme Ester ab, bei der Hydrolyse entstehen Aromastoffe.",
+          "materiality": "material",
+          "sample_solution": "Im reifenden Joghurt spalten Bakterien mit Enzymen Ester in Säure und Alkohol. Diese Spaltung ist die Hydrolyse, und die entstehenden kleinen, flüchtigen Moleküle riechen nach Obst."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWJ",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWJ",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-reaktionsgeschwindigkeit",
+      "title": "Reaktionsgeschwindigkeit aus Diagrammen bestimmen",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsgeschwindigkeit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWF",
+          "slug": "c12f-geschwindigkeit-mittelwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsgeschwindigkeit",
+          "question": "Eine Messreihe zeigt: nach 30 s ist c = 0,15 mol/L, nach 60 s ist c = 0,10 mol/L. Wie groß ist die mittlere Reaktionsgeschwindigkeit in diesem Fenster?",
+          "concept": "1,67 · 10⁻³ mol/(L·s): die Konzentrationsabnahme 0,05 mol/L geteilt durch 30 s.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1,67 · 10⁻³ mol/(L·s): die Konzentrationsabnahme 0,05 mol/L geteilt durch 30 s.",
+              "Die Konzentrationsabnahme 0,05 mol/L selbst angeben, ohne durch die Zeit zu teilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWG",
+          "slug": "c12f-geschwindigkeit-einheit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsgeschwindigkeit",
+          "question": "In welcher Einheit gibst du die Reaktionsgeschwindigkeit an?",
+          "concept": "mol/(L·s): die Änderung der Konzentration pro Zeiteinheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mol/(L·s): die Änderung der Konzentration pro Zeiteinheit.",
+              "mol/L, weil die Konzentration allein schon die Geschwindigkeit beschreibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWH",
+          "slug": "c12f-geschwindigkeit-tangente",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsgeschwindigkeit",
+          "question": "Ein Zeit-Konzentrations-Diagramm zeigt eine Tangente am Anfang, die steiler ist als die Sekante über das ganze Zeitfenster. Was bedeutet das?",
+          "concept": "Zu Beginn läuft die Reaktion schneller als im Mittel des Zeitraums, weil die Eduktkonzentration abnimmt.",
+          "materiality": "material",
+          "sample_solution": "Die Tangente beschreibt die momentane Geschwindigkeit an genau einer Stelle, die Sekante den Mittelwert über den gesamten Zeitraum. Ist die Tangente am Anfang steiler, war die Reaktion dort schneller als im Mittel. Das passt zu demselben Reaktionsverlauf, bei dem die Konzentration der Edukte abnimmt und die Reaktion dadurch langsamer wird."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWP",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWP",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-reaktionsbedingungen",
+      "title": "Reaktionsbedingungen und Teilchenmodell",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsbedingungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXWJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWK",
+          "slug": "c12f-bedingungen-faktoren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsbedingungen",
+          "question": "Welche Reaktionsbedingungen bestimmen die Geschwindigkeit einer Reaktion?",
+          "concept": "Konzentration, Temperatur, Druck (bei Gasen) und die Oberfläche eines festen Edukts.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Konzentration, Temperatur, Druck (bei Gasen) und die Oberfläche eines festen Edukts.",
+              "Nur Temperatur und Druck, die anderen Größen sind ohne Bedeutung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWM",
+          "slug": "c12f-bedingungen-oberflaeche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsbedingungen",
+          "question": "Warum reagiert feines Pulver schneller als ein großes Stück desselben Stoffes?",
+          "concept": "Das Pulver bietet eine größere Oberfläche, an der mehr Teilchen gleichzeitig mit dem Reagenz reagieren können.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Pulver bietet eine größere Oberfläche, an der mehr Teilchen gleichzeitig mit dem Reagenz reagieren können.",
+              "Die Teilchen des Pulvers sind leichter und fliegen deshalb schneller."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWN",
+          "slug": "c12f-bedingungen-teilchenmodell",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=reaktionsbedingungen",
+          "question": "Ein Schüler sagt: Die Reaktion läuft bei höherer Temperatur schneller, weil die Teilchen dann schneller fliegen. Triffst du seine Aussage?",
+          "concept": "Nur teilweise: Die Teilchen bewegen sich tatsächlich schneller, entscheidend ist aber, dass mehr Zusammenstöße genug Energie zur Überwindung der Aktivierungsenergie haben.",
+          "materiality": "material",
+          "sample_solution": "Das Teilchenmodell braucht zwei Bedingungen für eine Reaktion: Die Teilchen müssen richtig zusammentreffen und dabei genug Energie aufbringen, um die Aktivierungsenergie zu überwinden. Höhere Temperatur liefert mehr Energie pro Teilchen, deshalb gelingen mehr Zusammenstöße. Der eigentliche Grund für die schnellere Reaktion ist also nicht die Bewegung allein, sondern der größere Anteil erfolgreicher Stöße."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWT",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWT",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-katalysator",
+      "title": "Katalysatoren: Wirkungsweise und Einsatz",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=katalysator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXWP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWQ",
+          "slug": "c12f-katalysator-aktivierungsenergie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=katalysator",
+          "question": "Was macht ein Katalysator mit der Aktivierungsenergie einer Reaktion?",
+          "concept": "Er senkt sie, weil er einen anderen Reaktionsweg mit niedrigerer Energiebarriere öffnet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er senkt sie, weil er einen anderen Reaktionsweg mit niedrigerer Energiebarriere öffnet.",
+              "Er erhöht sie, damit die Reaktion erst nach einer Aktivierung einsetzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWR",
+          "slug": "c12f-katalysator-bestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=katalysator",
+          "question": "Wie liegt der Katalysator nach der Reaktion vor?",
+          "concept": "Unverändert: Er wirkt als Reaktionspartner in einer Zwischenreaktion, wird aber nicht verbraucht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unverändert: Er wirkt als Reaktionspartner in einer Zwischenreaktion, wird aber nicht verbraucht.",
+              "Als Reaktionsprodukt, er wird vollständig umgesetzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWS",
+          "slug": "c12f-katalysator-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=katalysator",
+          "question": "Wie beurteilst du den Einsatz eines Abgaskatalysators in einem Kraftfahrzeug unter ökologischen Gesichtspunkten?",
+          "concept": "Neben der Wirkung im Abgas zählen Kosten, Haltbarkeit und Umweltbilanz; für belastbare Zahlen brauchst du aktuelle amtliche Daten.",
+          "materiality": "material",
+          "sample_solution": "Der Katalysator senkt die Aktivierungsenergie der Schadstoffumwandlung, dadurch sinkt die Schadstoffbelastung im Abgas. Für eine ökologische Bewertung reicht das allein nicht: Einzuholen sind auch Beschaffungskosten, Lebensdauer, Edelmetallbedarf und Entsorgung. Diese Kennzahlen stehen nicht im Lehrplan, sie müssen für die konkrete Aufgabe recherchiert und mit Quelle angegeben werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXWY",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXWY",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-chemisches-gleichgewicht",
+      "title": "Chemisches Gleichgewicht: statisch oder dynamisch?",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=chemisches-gleichgewicht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXWT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWV",
+          "slug": "c12f-gleichgewicht-ebenen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=chemisches-gleichgewicht",
+          "question": "Wie unterscheidet sich das chemische Gleichgewicht auf der Stoffebene von dem auf der Teilchenebene?",
+          "concept": "Auf der Stoffebene bleiben die Konzentrationen konstant, auf der Teilchenebene laufen Hin- und Rückreaktion weiter.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Stoffebene bleiben die Konzentrationen konstant, auf der Teilchenebene laufen Hin- und Rückreaktion weiter.",
+              "Auf beiden Ebenen laufen die Reaktionen weiter und nur die Zahlen bleiben zufällig gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWW",
+          "slug": "c12f-gleichgewicht-dynamisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=chemisches-gleichgewicht",
+          "question": "Was bedeutet das Wort dynamisch beim chemischen Gleichgewicht?",
+          "concept": "Hin- und Rückreaktion laufen gleich schnell, es wird also laufend Stoff umgesetzt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hin- und Rückreaktion laufen gleich schnell, es wird also laufend Stoff umgesetzt.",
+              "Dass sich die Konzentrationen ständig stark ändern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWX",
+          "slug": "c12f-gleichgewicht-stoerung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=chemisches-gleichgewicht",
+          "question": "Du entfernst einen Teil des Produkts aus einem Gefäß, das sich im Gleichgewicht befindet. Was erwartest du?",
+          "concept": "Es entsteht wieder mehr Produkt, bis sich ein neues Gleichgewicht eingestellt hat.",
+          "materiality": "material",
+          "sample_solution": "Das Entziehen eines Produkts verschiebt das Gleichgewicht: Die Hinreaktion läuft stärker an, bis das Konzentrationsverhältnis wieder dem Gleichgewichtswert entspricht. Die Gleichgewichtskonstante selbst bleibt gleich, weil sie nur von der Temperatur abhängt. Das System wirkt damit der Störung entgegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXX2",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXX2",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-massenwirkungsgesetz",
+      "title": "Massenwirkungsgesetz und Gleichgewichtskonstante",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=massenwirkungsgesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXWY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXWZ",
+          "slug": "c12f-mwg-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=massenwirkungsgesetz",
+          "question": "Wie lautet das Massenwirkungsgesetz für die Reaktion A + B ⇌ C + D?",
+          "concept": "K_c = (c(C) · c(D)) / (c(A) · c(B)), im Gleichgewicht gerechnet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "K_c = (c(C) · c(D)) / (c(A) · c(B)), im Gleichgewicht gerechnet.",
+              "K_c = (c(A) · c(B)) / (c(C) · c(D))."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX0",
+          "slug": "c12f-mwg-temperatur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=massenwirkungsgesetz",
+          "question": "Wovon hängt die Gleichgewichtskonstante K_c ab?",
+          "concept": "Nur von der Temperatur.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur von der Temperatur.",
+              "Von der Konzentration der Edukte und der Produkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX1",
+          "slug": "c12f-mwg-stoerung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=massenwirkungsgesetz",
+          "question": "Wie verändert sich die Gleichgewichtslage, wenn die Konzentration eines Edukts erhöht wird, und was passiert mit K_c?",
+          "concept": "Die Gleichgewichtslage verschiebt sich zum Produkt; K_c selbst bleibt gleich, weil es nur von der Temperatur abhängt.",
+          "materiality": "material",
+          "sample_solution": "Das System hält das Konzentrationsverhältnis nach dem Massenwirkungsgesetz konstant. Wird ein Edukt zugegeben, läuft die Hinreaktion stärker an, bis die Eduktkonzentration wieder zum neuen Gleichgewicht passt. Der Wert von K_c ändert sich dabei nicht, denn die Temperatur bleibt gleich. Nur die Temperatur würde K_c selbst verändern."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXX6",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXX6",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-saeure-base-gleichgewichte",
+      "title": "Säure-Base-Gleichgewichte und Säurekonstante",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeure-base-gleichgewichte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXX2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX3",
+          "slug": "c12f-saeurekonstante-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeure-base-gleichgewichte",
+          "question": "Wie lautet die Säuredissoziationskonstante für die Reaktion HA + H₂O ⇌ H₃O⁺ + A⁻?",
+          "concept": "K_S = (c(H₃O⁺) · c(A⁻)) / c(HA).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "K_S = (c(H₃O⁺) · c(A⁻)) / c(HA).",
+              "K_S = c(HA) / (c(H₃O⁺) · c(A⁻))."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX4",
+          "slug": "c12f-korrespondierendes-paar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeure-base-gleichgewichte",
+          "question": "Was gilt für ein korrespondierendes Säure-Base-Paar?",
+          "concept": "Die beiden Partner unterscheiden sich um genau ein Proton, und für sie gilt K_S · K_B = K_W.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die beiden Partner unterscheiden sich um genau ein Proton, und für sie gilt K_S · K_B = K_W.",
+              "Die beiden Partner unterscheiden sich um ein Elektron, ihre Konstanten sind gleich groß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX5",
+          "slug": "c12f-pks-staerke",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeure-base-gleichgewichte",
+          "question": "Eine Säure hat den pK_S-Wert 4,76, eine andere den pK_S-Wert 6,35. Welche ist stärker, und wie liest du das am pK_S-Wert ab?",
+          "concept": "Die Säure mit pK_S = 4,76 ist stärker; je kleiner der pK_S-Wert, desto größer die Säurestärke.",
+          "materiality": "material",
+          "sample_solution": "Der pK_S-Wert ist das logarithmische Maß der Säurestärke: pK_S = minus lg(K_S). Ein kleinerer pK_S-Wert bedeutet also eine größere Säuredissoziationskonstante und damit eine stärkere Säure. Bei gleicher Konzentration hat die stärkere Säure zugleich die höhere Oxoniumkonzentration und damit den niedrigeren pH-Wert."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXA",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXA",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-saeurestaerke-alltagsprodukte",
+      "title": "Säurestärke und ätzende Wirkung im Alltag",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeurestaerke-alltagsprodukte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXX6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX7",
+          "slug": "c12f-aetzwirkung-massstab",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeurestaerke-alltagsprodukte",
+          "question": "Woran beurteilst du die ätzende Wirkung einer sauren Lösung?",
+          "concept": "Am pH-Wert, also an der Oxoniumkonzentration der Lösung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am pH-Wert, also an der Oxoniumkonzentration der Lösung.",
+              "An der Konzentration der Säure allein, der pH-Wert spielt keine Rolle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX8",
+          "slug": "c12f-saurevergleich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeurestaerke-alltagsprodukte",
+          "question": "Zwei Lösungen enthalten je 0,10 mol/L Säure, eine mit pK_S = 4,76 und eine mit pK_S = 3,75. Welche ist stärker ätzend?",
+          "concept": "Die Lösung mit pK_S = 3,75, weil sie die höhere Oxoniumkonzentration und damit den niedrigeren pH-Wert hat.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Lösung mit pK_S = 3,75, weil sie die höhere Oxoniumkonzentration und damit den niedrigeren pH-Wert hat.",
+              "Die Lösung mit pK_S = 4,76, weil sie mehr undissoziierte Säuremoleküle enthält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXX9",
+          "slug": "c12f-aetzwirkung-natronlauge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=saeurestaerke-alltagsprodukte",
+          "question": "Ein Reinigungsmittel enthält 0,25 mol/L Natronlauge. Wie beurteilst du seine Wirkung auf Haut und Augen?",
+          "concept": "Als stark basisch und sehr ätzend, weil die hohe Hydroxidkonzentration Eiweiße zerstört.",
+          "materiality": "material",
+          "sample_solution": "Natronlauge dissoziiert vollständig, aus 0,25 mol/L ergeben sich 0,25 mol/L Hydroxid-Ionen. Dazu passt ein pOH-Wert von 0,60 und ein pH-Wert von 13,4. Hydroxid-Ionen zerstören Proteine, deshalb sind basische Lösungen für Haut und besonders für Augen gefährlich. Beim Umgang gehören Schutzkleidung und Augenschutz dazu."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXE",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXE",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-ionenprodukt-ph-wert",
+      "title": "Ionenprodukt des Wassers, pH- und pOH-Wert",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ionenprodukt-ph-wert",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXXA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXB",
+          "slug": "c12f-ionenprodukt-wert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ionenprodukt-ph-wert",
+          "question": "Welchen Wert hat das Ionenprodukt des Wassers bei 25 °C?",
+          "concept": "K_W = 10⁻¹⁴ mol²/L².",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "K_W = 10⁻¹⁴ mol²/L².",
+              "K_W = 10⁻⁷ mol/L."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXC",
+          "slug": "c12f-ph-phoh-beziehung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ionenprodukt-ph-wert",
+          "question": "Wie hängen pH- und pOH-Wert bei 25 °C zusammen?",
+          "concept": "pH + pOH = 14.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pH + pOH = 14.",
+              "pH + pOH = 7."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXD",
+          "slug": "c12f-ph-berechnung-staerkesaeure",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ionenprodukt-ph-wert",
+          "question": "Berechne den pH-Wert einer 0,0010 mol/L Salzsäure.",
+          "concept": "pH = 3, weil die starke Säure vollständig dissoziiert und damit c(H₃O⁺) = 0,0010 mol/L gilt.",
+          "materiality": "material",
+          "sample_solution": "Salzsäure ist eine starke Säure, sie zerfällt also vollständig in Hydronium- und Chlorid-Ionen. Damit gilt c(H₃O⁺) = 0,0010 mol/L. Der pH-Wert ist der negative dekadische Logarithmus dieser Konzentration, also minus lg(0,0010) = 3,0. Der zugehörige pOH-Wert ist 14 minus 3,0 = 11,0."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXJ",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXJ",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-puffer-biologische-systeme",
+      "title": "Puffersysteme in biologischen Systemen",
+      "domain": "chemie/gleichgewicht",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=puffer-biologische-systeme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXXE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "gleichgewicht",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXF",
+          "slug": "c12f-puffer-zusammensetzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=puffer-biologische-systeme",
+          "question": "Woraus besteht ein Säure-Base-Puffer?",
+          "concept": "Aus einer schwachen Säure und ihrer korrespondierenden Base.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einer schwachen Säure und ihrer korrespondierenden Base.",
+              "Aus einer starken Säure und einer starken Base."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXG",
+          "slug": "c12f-henderson-hasselbalch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=puffer-biologische-systeme",
+          "question": "Wie lautet die Henderson-Hasselbalch-Gleichung für den pH-Wert eines Puffers?",
+          "concept": "pH = pK_S + lg(n(Base) / n(Säure)).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pH = pK_S + lg(n(Base) / n(Säure)).",
+              "pH = pK_S + lg(n(Säure) / n(Base))."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXH",
+          "slug": "c12f-puffer-wirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=puffer-biologische-systeme",
+          "question": "Ein Puffer wird mit etwas Salzsäure versetzt. Warum ändert sich sein pH-Wert nur wenig?",
+          "concept": "Die Base des Puffers bindet die zugegebenen Protonen, das Verhältnis von Base zu Säure ändert sich nur wenig.",
+          "materiality": "material",
+          "sample_solution": "Der Puffer enthält beide Seiten eines Gleichgewichts. Die zugegebene Säure reagiert mit der Base des Puffers zu undissoziierter Säure, die zugegebene Base reagiert mit der Säure zu undissoziierter Base. Weil beide Seiten in ausreichender Menge vorhanden sind, ändert sich das Verhältnis nur wenig, und damit bleibt auch der pH-Wert nahezu gleich. Erst wenn eine Seite verbraucht ist, schlägt der pH-Wert stark um."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXP",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXP",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-oxidationszahlen",
+      "title": "Oxidationszahlen ermitteln",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=oxidationszahlen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXK",
+          "slug": "c12f-oz-elementarstoff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=oxidationszahlen",
+          "question": "Welche Oxidationszahl hat ein Atom im elementaren Zustand?",
+          "concept": "Die Oxidationszahl ist 0.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Oxidationszahl ist 0.",
+              "Die Oxidationszahl steht im Periodensystem."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXM",
+          "slug": "c12f-oz-nitrat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=oxidationszahlen",
+          "question": "Welche Oxidationszahl hat der Stickstoff im Nitrat-Ion NO₃⁻?",
+          "concept": "Der Stickstoff hat die Oxidationszahl +5.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Stickstoff hat die Oxidationszahl +5.",
+              "Der Stickstoff hat die Oxidationszahl −1, weil das Ion negativ geladen ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXN",
+          "slug": "c12f-oz-redox-erkennen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=oxidationszahlen",
+          "question": "Woran erkennst du an einer Reaktionsgleichung, dass eine Redoxreaktion abläuft?",
+          "concept": "Daran, dass sich eine Oxidationszahl ändert: Ein Atom wird oxidiert, das andere reduziert.",
+          "materiality": "material",
+          "sample_solution": "Du bestimmst die Oxidationszahlen aller Atome links und rechts. Steigt eine, wurde oxidiert (Elektronen abgegeben), sinkt eine, wurde reduziert (Elektronen aufgenommen). Ändern sich keine, liegt keine Redoxreaktion vor."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXT",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXT",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-redoxteilgleichungen",
+      "title": "Redoxteilgleichungen und Gesamtgleichung",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redoxteilgleichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXXP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXQ",
+          "slug": "c12f-teil-elektronen-seite",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redoxteilgleichungen",
+          "question": "Wo stehen die Elektronen in einer Oxidations-Halbreaktion?",
+          "concept": "Rechts: Der Elektronendonator gibt sie ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechts: Der Elektronendonator gibt sie ab.",
+              "Links: Elektronen stehen immer auf der linken Seite."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXR",
+          "slug": "c12f-teil-saurer-ausgleich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redoxteilgleichungen",
+          "question": "Mit welchen Teilchen gleichst du eine Halbreaktion in saurer Lösung aus?",
+          "concept": "Mit H₃O⁺-Ionen und Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit H₃O⁺-Ionen und Wasser.",
+              "Mit OH⁻-Ionen und Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXS",
+          "slug": "c12f-teil-vervielfachen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redoxteilgleichungen",
+          "question": "Warum werden die beiden Halbreaktionen vor dem Addieren vervielfacht?",
+          "concept": "Damit die Elektronenzahlen gleich sind; beim Addieren kürzen sich die Elektronen weg.",
+          "materiality": "material",
+          "sample_solution": "Die Oxidations-Halbreaktion liefert so viele Elektronen, wie die Reduktions-Halbreaktion aufnimmt. Man multipliziert die Halbreaktionen mit passenden Faktoren, addiert sie und streicht die Elektronen, die jetzt auf beiden Seiten stehen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXXY",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXXY",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-redox-vs-saeure-base",
+      "title": "Redoxreaktion oder Säure-Base-Reaktion?",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redox-vs-saeure-base",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXXT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXV",
+          "slug": "c12f-grenz-unterschied",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redox-vs-saeure-base",
+          "question": "Wodurch unterscheidet sich eine Säure-Base-Reaktion von einer Redoxreaktion?",
+          "concept": "Bei der Säure-Base-Reaktion werden Protonen übertragen, bei der Redoxreaktion Elektronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei der Säure-Base-Reaktion werden Protonen übertragen, bei der Redoxreaktion Elektronen.",
+              "Durch die beteiligte Säure: Säure-Base-Reaktionen brauchen immer eine Säure."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXW",
+          "slug": "c12f-grenz-carbonat-oz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redox-vs-saeure-base",
+          "question": "Welche Oxidationszahl hat der Kohlenstoff im Carbonat-Ion CO₃²⁻?",
+          "concept": "Der Kohlenstoff hat die Oxidationszahl +4.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Kohlenstoff hat die Oxidationszahl +4.",
+              "Der Kohlenstoff hat die Oxidationszahl −2, weil das Ion zweifach negativ geladen ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXX",
+          "slug": "c12f-grenz-pruefkriterium",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=redox-vs-saeure-base",
+          "question": "Wie entscheidest du an einer konkreten Reaktion, ob sie eine Redoxreaktion ist?",
+          "concept": "Du prüfst, ob sich eine Oxidationszahl ändert.",
+          "materiality": "material",
+          "sample_solution": "Du bestimmst die Oxidationszahlen vor und nach der Reaktion. Ändert sich eine, wird ein Teilchen oxidiert und ein anderes reduziert: Es liegt eine Redoxreaktion vor. Bleiben alle gleich, ist es eine Säure-Base-Reaktion."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXY2",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXY2",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-alkohole-oxidieren",
+      "title": "Alkohole oxidieren: Aldehyde, Ketone, Carbonsäuren",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=alkohole-oxidieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXXY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXXZ",
+          "slug": "c12f-alkohol-primaer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=alkohole-oxidieren",
+          "question": "Welches Produkt entsteht bei milder Oxidation eines primären Alkohols?",
+          "concept": "Ein Aldehyd.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Aldehyd.",
+              "Ein Keton."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY0",
+          "slug": "c12f-alkohol-tertiaer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=alkohole-oxidieren",
+          "question": "Warum lässt sich ein tertiärer Alkohol nicht zu einem Aldehyd oxidieren?",
+          "concept": "Am C-Atom mit der OH-Gruppe sitzt kein H-Atom, das für die Umwandlung zur C=O-Gruppe nötig wäre.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am C-Atom mit der OH-Gruppe sitzt kein H-Atom, das für die Umwandlung zur C=O-Gruppe nötig wäre.",
+              "Weil tertiäre Alkohole keine OH-Gruppe tragen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY1",
+          "slug": "c12f-alkohol-stufe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=alkohole-oxidieren",
+          "question": "Wie ändert sich die Oxidationszahl am C-Atom mit der funktionellen Gruppe pro Oxidationsstufe?",
+          "concept": "Sie steigt um 2.",
+          "materiality": "material",
+          "sample_solution": "Bei jeder Stufe wird aus einer C–H-Bindung eine C=O-Bindung: Das C-Atom gibt zwei Elektronen ab, die Oxidationszahl steigt um 2 (Alkohol −1, Aldehyd +1, Carbonsäure +3)."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXY6",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXY6",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-aldehyde-ketone-nachweis",
+      "title": "Aldehyde und Ketone nachweisen",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aldehyde-ketone-nachweis",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXY2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY3",
+          "slug": "c12f-nachweis-tollens",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aldehyde-ketone-nachweis",
+          "question": "Woran erkennst du einen Aldehyd in der Tollens-Probe?",
+          "concept": "Am Silberspiegel, der sich an der Glaswand bildet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Silberspiegel, der sich an der Glaswand bildet.",
+              "An einer rotvioletten Färbung der Lösung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY4",
+          "slug": "c12f-nachweis-keton",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aldehyde-ketone-nachweis",
+          "question": "Wie reagieren Ketone in der Fehling-Probe?",
+          "concept": "Sie reagieren nicht: Es entsteht kein rotbrauner Niederschlag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie reagieren nicht: Es entsteht kein rotbrauner Niederschlag.",
+              "Sie färben sich rotbraun."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY5",
+          "slug": "c12f-nachweis-unterschied",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=aldehyde-ketone-nachweis",
+          "question": "Warum unterscheiden die Nachweisreaktionen Aldehyde und Ketone?",
+          "concept": "Weil nur Aldehyde leicht oxidierbar sind und deshalb Silber-Ionen oder Kupfer(II)-Ionen reduzieren.",
+          "materiality": "material",
+          "sample_solution": "Aldehyde lassen sich leicht oxidieren: Bei der Tollens-Probe reduzieren sie Silber-Ionen zu Silber (Silberspiegel), bei der Fehling-Probe Kupfer(II) zu Kupfer(I) (rotbrauner Niederschlag). Ketone sind nicht leicht oxidierbar, deshalb bleiben die Proben unverändert."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYA",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYA",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-edle-unedle-metalle",
+      "title": "Edle und unedle Metalle",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=edle-unedle-metalle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXY6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY7",
+          "slug": "c12f-metall-edel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=edle-unedle-metalle",
+          "question": "Woran erkennst du an einem Metall, dass es edel ist?",
+          "concept": "Es reagiert nicht mit verdünnten Salzsäure- und Schwefelsäuren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es reagiert nicht mit verdünnten Salzsäure- und Schwefelsäuren.",
+              "Es ist teuer und selten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY8",
+          "slug": "c12f-metall-vorkommen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=edle-unedle-metalle",
+          "question": "Wie kommen Metalle in der Natur vor?",
+          "concept": "Als Erze oder gediegen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Erze oder gediegen.",
+              "Immer nur gediegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXY9",
+          "slug": "c12f-metall-gewinnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=edle-unedle-metalle",
+          "question": "Wie gewinnt man Kupfer aus einem Erz?",
+          "concept": "Durch Reduktion: Kupfer-Ionen nehmen Elektronen auf und werden zu Kupfer.",
+          "materiality": "material",
+          "sample_solution": "Im Erz liegt Kupfer als Cu²⁺ vor. Mit Kohlenstoff, Wasserstoff oder elektrischer Energie werden die Ionen reduziert: Cu²⁺ + 2 e⁻ → Cu. Das gewonnene Metall wird abgeschieden."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYE",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYE",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-korrosion-kontaktkorrosion",
+      "title": "Korrosion und Kontaktkorrosion",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosion-kontaktkorrosion",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXYA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYB",
+          "slug": "c12f-korro-akzeptor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosion-kontaktkorrosion",
+          "question": "Welcher Vorgang ist bei der Sauerstoffkorrosion der Elektronenakzeptor?",
+          "concept": "Der Sauerstoff: O₂ nimmt in der feuchten Umgebung Elektronen auf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Sauerstoff: O₂ nimmt in der feuchten Umgebung Elektronen auf.",
+              "Das Metall: Es gibt seine Elektronen an den Sauerstoff ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYC",
+          "slug": "c12f-korro-kontakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosion-kontaktkorrosion",
+          "question": "Welches Metall korrodiert, wenn Eisen mit Kupfer in Kontakt steht?",
+          "concept": "Das Eisen, weil es das unedlere Metall ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Eisen, weil es das unedlere Metall ist.",
+              "Das Kupfer, weil es den Kontakt verursacht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYD",
+          "slug": "c12f-korro-wasser",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosion-kontaktkorrosion",
+          "question": "Warum braucht Korrosion Feuchtigkeit?",
+          "concept": "Weil die Elektrodenreaktion einen Elektrolyten braucht: Ohne Wasser wandern keine Ionen, der Vorgang bleibt aus.",
+          "materiality": "material",
+          "sample_solution": "Die Korrosion ist eine Redoxreaktion zwischen Metall und Umgebung. Die Ionen, die den Ladungsausgleich übernehmen, brauchen Wasser als Elektrolyt. Trockene Luft allein greift das Metall nicht an."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYJ",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYJ",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-korrosionsschutz",
+      "title": "Korrosionsschutz: passiv und aktiv",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosionsschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXYE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYF",
+          "slug": "c12f-schutz-passiv-aktiv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosionsschutz",
+          "question": "Was unterscheidet passiven von aktivem Korrosionsschutz?",
+          "concept": "Passiver Schutz trennt das Metall ab, aktiver lässt ein unedles Metall opfern oder erzwingt die Kathode.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Passiver Schutz trennt das Metall ab, aktiver lässt ein unedles Metall opfern oder erzwingt die Kathode.",
+              "Aktiver Schutz ist nur ein dickerer Lack."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYG",
+          "slug": "c12f-schutz-opferanode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosionsschutz",
+          "question": "Wie wirkt eine Opferanode aus Zink an einem Stahlbauteil?",
+          "concept": "Das Zink wird zur Anode, oxidiert zuerst und schützt den Stahl.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Zink wird zur Anode, oxidiert zuerst und schützt den Stahl.",
+              "Das Zink macht den Stahl edler."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYH",
+          "slug": "c12f-schutz-wirtschaftlichkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=korrosionsschutz",
+          "question": "Wonach beurteilst du die Wirtschaftlichkeit einer Korrosionsschutzmaßnahme?",
+          "concept": "Nach Lebensdauer, Umgebung und den Folgekosten für Wartung und Erneuerung.",
+          "materiality": "material",
+          "sample_solution": "Du sammelst Kriterien: Wie lange hält der Schutz in dieser Umgebung, wie oft muss erneuert werden, wie teuer sind Wartung und Ersatz. Erst der Vergleich dieser Kriterien trägt die Entscheidung, nicht ein einzelner Preis."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYP",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYP",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-spannungsreihe",
+      "title": "Elektrochemische Spannungsreihe",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=spannungsreihe",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXYJ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYK",
+          "slug": "c12f-spann-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=spannungsreihe",
+          "question": "Wie berechnest du die Zellspannung aus zwei Standardpotentialen?",
+          "concept": "U = E°(Kathode) − E°(Anode)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "U = E°(Kathode) − E°(Anode)",
+              "U = E°(Kathode) + E°(Anode)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYM",
+          "slug": "c12f-spann-kathode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=spannungsreihe",
+          "question": "Welches Redoxpaar wird in einer galvanischen Zelle zur Kathode?",
+          "concept": "Das mit dem höheren Standardpotential.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das mit dem höheren Standardpotential.",
+              "Das mit dem niedrigeren Standardpotential."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYN",
+          "slug": "c12f-spann-daniell",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=spannungsreihe",
+          "question": "Wie hoch ist die Zellspannung eines Daniell-Elements aus Zink und Kupfer?",
+          "concept": "1,10 V",
+          "materiality": "material",
+          "sample_solution": "E°(Cu²⁺/Cu) = +0,34 V und E°(Zn²⁺/Zn) = −0,76 V. Die Zellspannung ist die Differenz: U = 0,34 V − (−0,76 V) = 1,10 V."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYT",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYT",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-galvanische-zelle",
+      "title": "Galvanische Zelle: Trennung von Oxidation und Reduktion",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=galvanische-zelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXYP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYQ",
+          "slug": "c12f-zelle-elektronen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=galvanische-zelle",
+          "question": "In welche Richtung fließen die Elektronen im äußeren Stromkreis?",
+          "concept": "Von der Anode zur Kathode.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Anode zur Kathode.",
+              "Von der Kathode zur Anode."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYR",
+          "slug": "c12f-zelle-salzbruecke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=galvanische-zelle",
+          "question": "Wofür braucht die galvanische Zelle eine Salzbrücke?",
+          "concept": "Für den Ladungsausgleich in beiden Halbzellen, ohne dass Elektronen durch sie fließen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für den Ladungsausgleich in beiden Halbzellen, ohne dass Elektronen durch sie fließen.",
+              "Damit die Elektronen schneller fließen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYS",
+          "slug": "c12f-zelle-arbeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=galvanische-zelle",
+          "question": "Wie berechnest du die elektrische Arbeit einer Zelle?",
+          "concept": "W = U · I · t, wobei t die Betriebsdauer in Sekunden ist.",
+          "materiality": "material",
+          "sample_solution": "Spannung mal Stromstärke mal Betriebsdauer. Für eine Zelle mit 1,10 V und 0,50 A in 900 s ergibt sich W = 1,10 V · 0,50 A · 900 s = 495 J."
+        }
+      ]
+    },
+    {
+      "id": "01M9GTMZTC6MBR6REMW589ZXYY",
+      "atom_uri": "urn:zam:atom:01M9GTMZTC6MBR6REMW589ZXYY",
+      "namespace": "zam-academy-chemie-fos-12",
+      "slug": "c12f-batterien-akkus",
+      "title": "Mobile Spannungsquellen: Batterien und Akkus",
+      "domain": "chemie/redox",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=batterien-akkus",
+      "prerequisites": [
+        {
+          "atom_id": "01M9GTMZTC6MBR6REMW589ZXYT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-12",
+          "topic_code": "redox",
+          "topic_title": "Redoxreaktionen und Elektrochemie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Redoxreaktionen und Elektrochemie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYV",
+          "slug": "c12f-akku-batterie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=batterien-akkus",
+          "question": "Was ist der Unterschied zwischen einer Batterie und einem Akku?",
+          "concept": "Ein Akku lässt sich durch eine erzwungene Rückreaktion wieder aufladen, eine Batterie nicht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Akku lässt sich durch eine erzwungene Rückreaktion wieder aufladen, eine Batterie nicht.",
+              "Ein Akku liefert immer eine größere Spannung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYW",
+          "slug": "c12f-akku-laden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=batterien-akkus",
+          "question": "Welche Vorgänge laufen beim Laden eines Akkus ab?",
+          "concept": "Die Rückreaktion der Redoxreaktion, erzwungen durch eine äußere Stromquelle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Rückreaktion der Redoxreaktion, erzwungen durch eine äußere Stromquelle.",
+              "Die freiwillige Redoxreaktion läuft einfach schneller ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GTMZTC6MBR6REMW589ZXYX",
+          "slug": "c12f-akku-spannung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=batterien-akkus",
+          "question": "Warum sinkt die Spannung eines Akkus beim Entladen?",
+          "concept": "Weil die Edukte verbraucht werden und die aktive Masse abnimmt.",
+          "materiality": "material",
+          "sample_solution": "Beim Entladen werden die Ausgangsstoffe an den Elektroden umgesetzt, etwa Pb und PbO₂ zu PbSO₄. Die aktive Masse nimmt ab, damit sinkt die Spannung; beim Laden wird die Rückreaktion erzwungen und die Spannung steigt wieder."
+        }
+      ]
+    }
+  ]
+}

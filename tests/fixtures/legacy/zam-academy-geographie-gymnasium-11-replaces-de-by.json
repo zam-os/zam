@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-08",
+  "source": "Thomas, Antigravity chat for PR #308 on 2026-12-08: “Mappings freigegeben. Du darfst als Admin mergen”. The approval covers the two Category A history transfers in this package; the two Category C items stay active and the Grade 12/13 legacy cells remain untouched.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "note": "All four items from de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten are inventoried: two approved Category A transfers and two Category C multi-part synthesis prompts kept active.",
+  "neighbouring_grade_review": "Neighbouring legacy cell de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente is already handled by geographie-gymnasium-10. Legacy cells de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt (urban structure models, Charta von Athen, urban cycle, sponge city) and de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen (Earth-system climate physics, tipping points, Paris Agreement, global water/mineral resource geopolitics) belong to Q12/Q13 under LehrplanPLUS G9 and remain untouched here.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten-kvt.json",
+      "tile_id": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
+      "version": "2026.08.1",
+      "sha256": "ded858f3ebed6f5389bbb8b6c5c149e32bd36047b9c133512d4412389b6f3770",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
+      "de_by_id": "01K8GBJ0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "geo11-containerisierung-check",
+      "reason": "Identical single-concept retrieval asking which standardized maritime logistics innovation from the 1960s dramatically cut sea freight costs and enabled global just-in-time production (ISO containerization)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
+      "de_by_id": "01K8GBJ0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis covering four globalization drivers, international value-chain stages, outsourcing/offshoring and nearshoring/resilience; the Academy course distributes drivers and supply chains across LB 2 lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
+      "de_by_id": "01K8GBJ0000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "geo11-global-city-check",
+      "reason": "Identical single-concept retrieval asking what defines a Global City according to Saskia Sassen (strategic control hub and cluster of Advanced Producer Services rather than population size alone)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
+      "de_by_id": "01K8GBJ0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis combining Saskia Sassen's Global City model with Fred Scholz's fragmented development model (global players, globalized places, new periphery); LehrplanPLUS Geo 11 treats Global Cities in LB 3 and global fragmentation across LB 2/LB 3."
+    }
+  ]
+}

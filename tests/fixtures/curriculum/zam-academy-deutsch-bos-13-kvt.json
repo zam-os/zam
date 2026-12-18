@@ -1,0 +1,1724 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-bos-13",
+	"version": "2026.12.0",
+	"title": "Deutsch 13 Berufsoberschule (ZAM Academy)",
+	"description": "26 Lektionen und 52 Wiederholungsfragen für Deutsch an der Berufsoberschule in Bayern (alle Ausbildungsrichtungen).",
+	"publisher": "ZAM Academy",
+	"published_at": "2026-12-17T12:00:00Z",
+	"sources": [
+		{
+			"uri": "https://academy.zam-os.org/deutsch-bos-13/",
+			"label": "ZAM Academy · Deutsch 13 Berufsoberschule",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/deutsch/gueltig_ab_28_29",
+			"label": "Deutsch 13 ab 2028/29 · LehrplanPLUS - Berufsoberschule - 13 - Deutsch - Fachlehrpläne",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://web.archive.org/web/20240618143450id_/https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/deutsch",
+			"label": "Deutsch 13 · Archiv vom 18.06.2024 · LehrplanPLUS - Berufsoberschule - 13 - Deutsch - Fachlehrpläne",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/nathan-der-weise/chapter/5",
+			"label": "Projekt Gutenberg · Dritter Aufzug · Nathan der Weise – Gotthold Ephraim Lessing",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_Verwandlung_(Franz_Kafka)",
+			"label": "Franz Kafka · Die Verwandlung (Franz Kafka) – Wikisource",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Es_ist_alles_eitel",
+			"label": "Andreas Gryphius · Es ist alles eitel – Wikisource",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Prometheus_(Gedicht)",
+			"label": "Johann Wolfgang von Goethe · Prometheus (Gedicht, frühe Fassung) – Wikisource",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Das_G%C3%B6ttliche",
+			"label": "Johann Wolfgang von Goethe · Das Göttliche – Wikisource",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Mondnacht",
+			"label": "Joseph von Eichendorff · Mondnacht – Wikisource",
+			"checked": "2026-12-17"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"label": "Regeln und Wörterverzeichnis · Rechtschreibrat",
+			"checked": "2026-12-17"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01MA2CVNR6ZETJRB64TAGSPHHS",
+			"atom_uri": "urn:zam:atom:01MA2CVNR6ZETJRB64TAGSPHHS",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-anhoerung",
+			"title": "Was höre ich, was deute ich?",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-anhoerung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7GHYQVCAMXDQK7JD2",
+					"slug": "dbos13-anhoerung-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-anhoerung",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was lässt sich beim Zuhören unmittelbar beobachten?",
+					"concept": "Eine Pause vor der Antwort",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine Pause vor der Antwort",
+							"Die Unsicherheit des Gegenübers"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR77DNT313FC7HC7AG6",
+					"slug": "dbos13-anhoerung-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-anhoerung",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie reagierst du konstruktiv auf eine Anekdote als Beleg?",
+					"concept": "Erfahrung würdigen und nach ihrer Übertragbarkeit fragen.",
+					"sample_solution": "Gib den Einzelfall präzise wieder. Frage danach, unter welchen Bedingungen er typisch wäre und welche weiteren Beobachtungen dafür nötig sind."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR7VQ3VAC43N44GSTVB",
+			"atom_uri": "urn:zam:atom:01MA2CVNR7VQ3VAC43N44GSTVB",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-vortrag",
+			"title": "Ein Satz, zwei Stimmen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-vortrag",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR6ZETJRB64TAGSPHHS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7W2V33CV6W2P287RY",
+					"slug": "dbos13-vortrag-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-vortrag",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein Enjambement?",
+					"concept": "Der Satz greift über das Versende hinaus.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Der Satz greift über das Versende hinaus.",
+							"Ein Satz schließt mit jedem Vers."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR7W7GJXQPWS3H1BRWA",
+					"slug": "dbos13-vortrag-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-vortrag",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du eine Vortragsdeutung?",
+					"concept": "Variiere eine Betonung und vergleiche die Wirkung am Text.",
+					"sample_solution": "Lies dieselbe Stelle mit und ohne Pause. Prüfe an Satzbau und Versgrenze, welche Bedeutungen die jeweilige Fassung nahelegt."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR7AEX594TYVQ88JKX2",
+			"atom_uri": "urn:zam:atom:01MA2CVNR7AEX594TYVQ88JKX2",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-referat",
+			"title": "Zahlen vor Publikum zum Sprechen bringen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-referat",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR6ZETJRB64TAGSPHHS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7H9V1RVM7JVHNMV3H",
+					"slug": "dbos13-referat-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-referat",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was verdeutlicht ein guter Diagrammtitel im Referat?",
+					"concept": "Gegenstand und Bezugsgruppe",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gegenstand und Bezugsgruppe",
+							"Die erwünschte Schlussfolgerung allein"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR74DQYVG9XAF0P5SZT",
+					"slug": "dbos13-referat-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-referat",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann kann fehlender Rücklauf einen Befund verzerren?",
+					"concept": "Wenn Ausfälle systematisch mit dem untersuchten Merkmal zusammenhängen.",
+					"sample_solution": "Werden nur online Antworten gesammelt, könnten Personen ohne Internetzugang gerade bei der Frage nach digitalen Angeboten anders urteilen."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR7CE81MXWJ18YAXG46",
+			"atom_uri": "urn:zam:atom:01MA2CVNR7CE81MXWJ18YAXG46",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-moderation",
+			"title": "Eine kontroverse Debatte moderieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-moderation",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR6ZETJRB64TAGSPHHS"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR78KT9ENNQ76R2BEWW",
+					"slug": "dbos13-moderation-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-moderation",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört bei offenem Ausgang ins Ergebnisprotokoll?",
+					"concept": "Vorschläge und Dissens getrennt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vorschläge und Dissens getrennt",
+							"Der lauteste Vorschlag als Konsens"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR77ED79MH9XBR19292",
+					"slug": "dbos13-moderation-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-moderation",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie entschärfst du ein falsches Dilemma in der Moderation?",
+					"concept": "Interessen freilegen und eine dritte Möglichkeit prüfen.",
+					"sample_solution": "Wenn nur Zustimmung oder Illoyalität angeboten werden, frage nach dem gemeinsamen Ziel und lass einen weiteren Weg dorthin konkretisieren."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR79PC59ZMJ0VSTAPZA",
+			"atom_uri": "urn:zam:atom:01MA2CVNR79PC59ZMJ0VSTAPZA",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-buehne",
+			"title": "Macht auf der Bühne sichtbar machen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-buehne",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7CE81MXWJ18YAXG46"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7K775XTP7NNNYT2SG",
+					"slug": "dbos13-buehne-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-buehne",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was untersucht ein szenisches Standbild besonders gut?",
+					"concept": "Beziehungen im Raum",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beziehungen im Raum",
+							"Den zeitlichen Verlauf der Sprechmelodie"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR7DFY4PAMES7RCDNAP",
+					"slug": "dbos13-buehne-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-buehne",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie überprüfst du die Wirkung einer Regieentscheidung?",
+					"concept": "Ein Mittel variieren und die Publikumsreaktionen vergleichen.",
+					"sample_solution": "Lass die Worte gleich und ändere nur die Position einer Figur. Frage anschließend offen, wer Macht zu haben schien und woran das sichtbar wurde."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR7P33KMN9GC8HH9R0P",
+			"atom_uri": "urn:zam:atom:01MA2CVNR7P33KMN9GC8HH9R0P",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-lesespuren",
+			"title": "Eine unsichere Lesart prüfen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-lesespuren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7A6D8C43KFFH48JNQ",
+					"slug": "dbos13-lesespuren-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-lesespuren",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann liest du kursorisch?",
+					"concept": "Um die Struktur rasch zu erfassen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Um die Struktur rasch zu erfassen",
+							"Um jede Einzelmetapher zu deuten"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR7J6G412AD8Y07CTYE",
+					"slug": "dbos13-lesespuren-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-lesespuren",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie nutzt du Kontextwissen gegen ein Missverständnis?",
+					"concept": "Eine alternative Bedeutung im konkreten Satz erproben.",
+					"sample_solution": "Halte die erste Lesart fest, erschließe eine historische Alternative und prüfe beide an Wortverbindungen und Folgehandlung."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR78T8A85Z31KCRGY17",
+			"atom_uri": "urn:zam:atom:01MA2CVNR78T8A85Z31KCRGY17",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-aufbruch",
+			"title": "Wer bestimmt den Wert des Menschen?",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-aufbruch",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7P33KMN9GC8HH9R0P"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR7MN4Y9A0VQBGE50RP",
+					"slug": "dbos13-aufbruch-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-aufbruch",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hältst du im diachronen Vergleich konstant?",
+					"concept": "Die Untersuchungsfrage",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Untersuchungsfrage",
+							"Das Entstehungsjahr"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8X1K522HBY90852TP",
+					"slug": "dbos13-aufbruch-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-aufbruch",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wofür steht Vanitas in barocker Dichtung?",
+					"concept": "Für die Vergänglichkeit und Nichtigkeit des Irdischen.",
+					"sample_solution": "Bilder von Ruinen oder verwelkenden Blumen können den Anspruch auf Dauer infrage stellen und den Blick auf das Ewige richten."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8ERNYFDYX03HF3X08",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8ERNYFDYX03HF3X08",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-mondnacht",
+			"title": "Lyrik zwischen Ideal und Sehnsucht",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-mondnacht",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR78T8A85Z31KCRGY17"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8S23829RDQB0V98QA",
+					"slug": "dbos13-mondnacht-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-mondnacht",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was drückt ein aufforderndes „sei“ aus?",
+					"concept": "Einen Anspruch",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einen Anspruch",
+							"Einen nachgewiesenen Zustand"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR82RA0HR9XR0B3KWPG",
+					"slug": "dbos13-mondnacht-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-mondnacht",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie begründest du ein ästhetisches Urteil über ein Gedicht?",
+					"concept": "Form und Aussage aufeinander beziehen und die Wirkung bewerten.",
+					"sample_solution": "Zeige etwa, wie eine regelmäßige Strophe gegen einen offenen Schluss arbeitet. Erkläre, weshalb gerade diese Spannung dich überzeugt oder stört."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR867C52QVVGSS1KSFS",
+			"atom_uri": "urn:zam:atom:01MA2CVNR867C52QVVGSS1KSFS",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-grenzen",
+			"title": "Eine Schwelle in drei Jahrhunderten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-grenzen",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7P33KMN9GC8HH9R0P"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8YF06SNN40GVJN9CA",
+					"slug": "dbos13-grenzen-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-grenzen",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet Motiv und Thema?",
+					"concept": "Das Motiv ist ein konkretes wiederkehrendes Element.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das Motiv ist ein konkretes wiederkehrendes Element.",
+							"Das Thema ist immer ein Gegenstand."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8PDMBF2DSYYZ16HVQ",
+					"slug": "dbos13-grenzen-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-grenzen",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wozu dient ein literarischer Gegentext bei der Interpretation?",
+					"concept": "Er macht durch gezielte Veränderung eine Setzung des Originals sichtbar.",
+					"sample_solution": "Ein Wechsel der erzählenden Stimme öffnet zuvor verborgene Erfahrungen. Vergleiche auch, welche Einsichten dabei verloren gehen."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8VT8JW1QV6RZCNB76",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8VT8JW1QV6RZCNB76",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-ganzschrift",
+			"title": "Nathan und Gregor im Urteil anderer",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-ganzschrift",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR867C52QVVGSS1KSFS"
+				},
+				{
+					"atom_id": "01MA2CVNR78T8A85Z31KCRGY17"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8D2X8FWN9DPGSP0R9",
+					"slug": "dbos13-ganzschrift-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-ganzschrift",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bezeichnet interne Fokalisierung?",
+					"concept": "Die Bindung der Wahrnehmung an eine Figur",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Bindung der Wahrnehmung an eine Figur",
+							"Die Verwendung der ersten Person allein"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8SP3TRRR4FSBGCSBF",
+					"slug": "dbos13-ganzschrift-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-ganzschrift",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie erschließt du eine Machtverschiebung im Dramendialog?",
+					"concept": "Fragen, Themenwechsel und Reaktionen im Verlauf vergleichen.",
+					"sample_solution": "Prüfe, wer das Gespräch eröffnet und wer später die Bedingungen des Antwortens bestimmt. Belege den Wechsel durch die Reaktion des Gegenübers."
+				}
+			]
+		},
+		{
+			"id": "01MA2CWE12KSWFN8PQANHVR07C",
+			"atom_uri": "urn:zam:atom:01MA2CWE12KSWFN8PQANHVR07C",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-uebergabe",
+			"title": "Wer hat die Schicht gerettet?",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-uebergabe",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8VT8JW1QV6RZCNB76"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CWE12ECWJSWS8WD01H2PK",
+					"slug": "dbos13-uebergabe-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-uebergabe",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was verändert sich bei einem erzählerischen Perspektivwechsel?",
+					"concept": "Wessen Wahrnehmung das Geschehen prägt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wessen Wahrnehmung das Geschehen prägt",
+							"Die Reihenfolge der Ereignisse muss sich umkehren."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CWE122GCDB2PT7DSHS59S",
+					"slug": "dbos13-uebergabe-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-uebergabe",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du die Wirkung eines Gegentextes mit neuer Erzählperspektive?",
+					"concept": "Gleiche Ereignisse und abweichende Wertungen mit Textbelegen vergleichen.",
+					"sample_solution": "Vergleiche, wie zwei Figuren dieselbe Geste deuten. Zeige an der Wortwahl, welches Urteil die jeweilige Stimme nahelegt und welches Wissen ihr fehlt."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8179AZKWQ3DBHF0Y8",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8179AZKWQ3DBHF0Y8",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-kommentar",
+			"title": "Wer rettet hier wen?",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kommentar",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7P33KMN9GC8HH9R0P"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR85MM37RQDHXNBPGV8",
+					"slug": "dbos13-kommentar-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kommentar",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet ein Narrativ von einer einzelnen Metapher?",
+					"concept": "Es ordnet Ereignisse und Rollen zu einer Geschichte.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Es ordnet Ereignisse und Rollen zu einer Geschichte.",
+							"Es ersetzt immer nur ein Wort."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8405MHAFYZC7HQA35",
+					"slug": "dbos13-kommentar-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kommentar",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du eine rhetorisch verengte Alternative?",
+					"concept": "Suche einen weiteren Weg zum behaupteten gemeinsamen Ziel.",
+					"sample_solution": "Wenn nur eine Maßnahme als solidarisch gilt, frage, ob eine andere Maßnahme denselben Wert ebenfalls verwirklichen könnte."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR80EB3SGQYC7VE2FQ1",
+			"atom_uri": "urn:zam:atom:01MA2CVNR80EB3SGQYC7VE2FQ1",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-daten",
+			"title": "Was ein Korpus verschweigt",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-daten",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7AEX594TYVQ88JKX2"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR88VWZ8MMY45FRC5SF",
+					"slug": "dbos13-daten-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-daten",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann droht ein Auswahlbias?",
+					"concept": "Bei systematischer Bevorzugung bestimmter Fälle",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Bei systematischer Bevorzugung bestimmter Fälle",
+							"Bei jeder ungleichen Balkenhöhe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8QCBJTT7ENEZJHPD3",
+					"slug": "dbos13-daten-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-daten",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum sind Korpusanteile keine direkten Geschmacksurteile?",
+					"concept": "Sie messen Vorkommen und erfassen keine Zustimmung.",
+					"sample_solution": "Häufige Formen können durch Mehrfacheinsendungen entstehen. Ob Lesende sie bevorzugen, erfordert eigene Daten."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR82MCRM1NH2FDVDJX1",
+			"atom_uri": "urn:zam:atom:01MA2CVNR82MCRM1NH2FDVDJX1",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-recherche",
+			"title": "Belege statt erfundener Gewissheit",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-recherche",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR80EB3SGQYC7VE2FQ1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8XYXBHV0WZMS75T58",
+					"slug": "dbos13-recherche-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-recherche",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wofür genügt ein bibliografischer Katalogtreffer?",
+					"concept": "Zur Identifikation einer Ausgabe",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zur Identifikation einer Ausgabe",
+							"Zum Beleg eines wörtlichen Zitats"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8VSZ0466KV96YS9VP",
+					"slug": "dbos13-recherche-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-recherche",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was muss eine paraphrasierte Quelle behalten?",
+					"concept": "Beleg, Aussagekern und Einschränkungen.",
+					"sample_solution": "Formuliere selbst, kennzeichne die Herkunft und erhalte Angaben zu Stichprobe, Unsicherheit und Messgröße."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR829BRTM6723YJ45K5",
+			"atom_uri": "urn:zam:atom:01MA2CVNR829BRTM6723YJ45K5",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-montage",
+			"title": "Wie ein Schnitt Verdacht erzeugt",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-montage",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR79PC59ZMJ0VSTAPZA"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR88VKQ2XXJ5C8ESHM4",
+					"slug": "dbos13-montage-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-montage",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was leistet eine Totale besonders gut?",
+					"concept": "Sie zeigt räumliche Beziehungen.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie zeigt räumliche Beziehungen.",
+							"Sie isoliert eine Augenbewegung."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8VWSZCQA96MRWMGNX",
+					"slug": "dbos13-montage-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-montage",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du eine durch Montage nahegelegte Ursache?",
+					"concept": "Vertausche die Einstellungen und prüfe, was im Einzelbild belegt bleibt.",
+					"sample_solution": "Verändert sich die vermutete Ursache mit der Reihenfolge, ist sie möglicherweise erst durch die Montage entstanden."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8KE9Z6AXJV14BWH8N",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8KE9Z6AXJV14BWH8N",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-exzerpt",
+			"title": "Vom Exzerpt zur Hypothese",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-exzerpt",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR82MCRM1NH2FDVDJX1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8GES2WDAFJZEWFAJZ",
+					"slug": "dbos13-exzerpt-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-exzerpt",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was unterscheidet eine Hypothese von einem bloßen Thema?",
+					"concept": "Sie formuliert eine prüfbare Vermutung.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie formuliert eine prüfbare Vermutung.",
+							"Sie nennt nur einen Gegenstandsbereich."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR87DRETYRH24YMX58E",
+					"slug": "dbos13-exzerpt-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-exzerpt",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wozu dient eine Quellenmatrix bei der Stoffordnung?",
+					"concept": "Sie macht unterschiedliche Befunde nach denselben Kriterien vergleichbar.",
+					"sample_solution": "Notiere für jede Quelle Auswahl, Methode und Reichweite. So wird sichtbar, ob die Ergebnisse tatsächlich dieselbe Frage betreffen."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR840DYH4P4YPD2CRKS",
+			"atom_uri": "urn:zam:atom:01MA2CVNR840DYH4P4YPD2CRKS",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-gliederung",
+			"title": "Ein Schreibziel, zwei mögliche Wege",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-gliederung",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8KE9Z6AXJV14BWH8N"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8YXT8WC6HZ2HRH178",
+					"slug": "dbos13-gliederung-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-gliederung",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wozu dient ein kriterienorientierter Vergleich?",
+					"concept": "Er prüft jede Option an denselben Maßstäben.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er prüft jede Option an denselben Maßstäben.",
+							"Er stellt nur die bevorzugte Option vor."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8VYFRJHC7TWCAXRNT",
+					"slug": "dbos13-gliederung-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-gliederung",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du die Hierarchie einer Gliederung?",
+					"concept": "Gleichrangiges nebeneinander und Teilaspekte unter den Oberbegriff stellen.",
+					"sample_solution": "Ein Unterpunkt konkretisiert seinen Oberpunkt. Gibt es nur einen einzigen Unterpunkt, fasse ihn mit dem Oberpunkt zusammen oder ergänze eine gleichrangige Unterteilung."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR88BWXN7Y1BC8DS914",
+			"atom_uri": "urn:zam:atom:01MA2CVNR88BWXN7Y1BC8DS914",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-essay",
+			"title": "Essay über die Freiheit der Wahl",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-essay",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR840DYH4P4YPD2CRKS"
+				},
+				{
+					"atom_id": "01MA2CVNR80EB3SGQYC7VE2FQ1"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8YQHZ6XQCGFGG7NAH",
+					"slug": "dbos13-essay-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-essay",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was kann ein wiederkehrendes Bild im Essay leisten?",
+					"concept": "Einen veränderten Blick auf die Ausgangsfrage zeigen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Einen veränderten Blick auf die Ausgangsfrage zeigen",
+							"Den Beleg für eine Statistik ersetzen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8H5PMNSSQHXMKXBF4",
+					"slug": "dbos13-essay-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-essay",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie verbindest du Daten mit einem normativen Urteil?",
+					"concept": "Lege den Wertmaßstab offen, der vom Befund zum Urteil führt.",
+					"sample_solution": "Eine Mehrheit beschreibt eine Verteilung. Erst ein begründetes Kriterium wie gleichberechtigter Zugang erklärt, welche Entscheidung du daraus ableitest."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR88KXMHXCFRESKJWP6",
+			"atom_uri": "urn:zam:atom:01MA2CVNR88KXMHXCFRESKJWP6",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-stimme",
+			"title": "Der eigene Ton im Dialog mit KI",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-stimme",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR88BWXN7Y1BC8DS914"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8D84BCTH06PW3S9TZ",
+					"slug": "dbos13-stimme-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-stimme",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum kann eine Ellipse stilistisch sinnvoll sein?",
+					"concept": "Sie kann Tempo und gedankliche Leerstellen gestalten.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie kann Tempo und gedankliche Leerstellen gestalten.",
+							"Sie beseitigt grundsätzlich Mehrdeutigkeit."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8E68MMBMDT8P3MK01",
+					"slug": "dbos13-stimme-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-stimme",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie behältst du bei KI-gestützter Stilberatung die Kontrolle?",
+					"concept": "Ziel und Grenzen setzen, Varianten prüfen und die Wahl selbst begründen.",
+					"sample_solution": "Fordere eine Erklärung zur Wirkung einer einzelnen Änderung an. Vergleiche sie mit deiner Intention und halte die begründete Entscheidung fest."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8NQBQM9MDRW7THMR7",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8NQBQM9MDRW7THMR7",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-konferenz",
+			"title": "Schreibkonferenz mit Versionsvergleich",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-konferenz",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR88KXMHXCFRESKJWP6"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8Q09G3G9MW09RMS3K",
+					"slug": "dbos13-konferenz-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-konferenz",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was überarbeitest du vor dem sprachlichen Feinschliff?",
+					"concept": "Geltung der Aussagen und Zusammenhang",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Geltung der Aussagen und Zusammenhang",
+							"Wortwahl und Satzrhythmus jedes Absatzes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8E8RAG72DBB3MRWWR",
+					"slug": "dbos13-konferenz-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-konferenz",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie wird aus einer vagen Rückmeldung ein überprüfbares Ziel?",
+					"concept": "Stelle lokalisieren, Änderung planen und Wirkung erneut prüfen.",
+					"sample_solution": "Bitte bei einem unklaren Schluss um die genaue Bruchstelle. Ergänze den fehlenden Zwischenschritt und lass ihn in eigenen Worten wiedergeben."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8KVY6QHX67PCGT3QS",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8KVY6QHX67PCGT3QS",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-deutung",
+			"title": "Eine Interpretation gegenlesen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-deutung",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8VT8JW1QV6RZCNB76"
+				},
+				{
+					"atom_id": "01MA2CVNR8ERNYFDYX03HF3X08"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR83KN8G1KQCR9Y5HGD",
+					"slug": "dbos13-deutung-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-deutung",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht einen Analysebefund zum Deutungsargument?",
+					"concept": "Die Erklärung seiner Funktion für die These",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Erklärung seiner Funktion für die These",
+							"Der Fachbegriff allein"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8JGQ8HP47VPDYW8Q6",
+					"slug": "dbos13-deutung-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-deutung",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Rolle hat ein Gegenbeleg in einer Interpretation?",
+					"concept": "Er prüft die Reichweite der These und kann sie präzisieren.",
+					"sample_solution": "Erkläre, welche andere Lesart das Detail erlaubt. Begründe dann, ob die bisherige These eingeschränkt oder verworfen werden muss."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR83AECSRSHCY1FJ9WD",
+			"atom_uri": "urn:zam:atom:01MA2CVNR83AECSRSHCY1FJ9WD",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-denken",
+			"title": "Wer ist hier ein Freund?",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-denken",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8AXEG3PKYBKCBBSKA",
+					"slug": "dbos13-denken-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-denken",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was meint Bedeutungserweiterung?",
+					"concept": "Ein Ausdruck gewinnt weitere Verwendungsmöglichkeiten.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Ausdruck gewinnt weitere Verwendungsmöglichkeiten.",
+							"Ein Ausdruck wird häufiger benutzt, seine Bedeutung bleibt gleich."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8FHW36C0KZXSB6N5A",
+					"slug": "dbos13-denken-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-denken",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was fragst du bei einer gebrauchstheoretischen Bedeutungsanalyse?",
+					"concept": "Welche Funktion hat der Ausdruck in dieser konkreten Praxis?",
+					"sample_solution": "Untersuche, wer das Wort wann verwendet, welche Handlung damit vollzogen wird und welche Reaktion als passend gilt."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8CSJ4RE0MTQ39SY7T",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8CSJ4RE0MTQ39SY7T",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-dialog",
+			"title": "Wenn eine Frage zum Befehl wird",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-dialog",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR7CE81MXWJ18YAXG46"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8KG0Z9S4FQ8P4TW7E",
+					"slug": "dbos13-dialog-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-dialog",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein indirekter Sprechakt?",
+					"concept": "Die beabsichtigte Handlung geht über die wörtliche Satzform hinaus.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die beabsichtigte Handlung geht über die wörtliche Satzform hinaus.",
+							"Eine Person zitiert eine andere."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8MY6EKHSABSC6EE7N",
+					"slug": "dbos13-dialog-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-dialog",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum beweist ein Kommunikationsmodell keine Absicht?",
+					"concept": "Es strukturiert mögliche Deutungen, die am Verlauf zu prüfen sind.",
+					"sample_solution": "Vergleiche eine vermutete Beziehungsbotschaft mit Rollen, Folgeäußerungen und Rückfragen. Mehrere Lesarten können bestehen bleiben."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8ADVE3ZXXN2A6M06S",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8ADVE3ZXXN2A6M06S",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-kohaerenz",
+			"title": "Ein Bindewort auf dem Prüfstand",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kohaerenz",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8179AZKWQ3DBHF0Y8"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8C6AG404BQ34MT3DG",
+					"slug": "dbos13-kohaerenz-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kohaerenz",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist Kohäsion?",
+					"concept": "Die sprachliche Verknüpfung von Textteilen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die sprachliche Verknüpfung von Textteilen",
+							"Die Wahrheit jeder einzelnen Aussage"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8NEDTKCMCPF1GKYE9",
+					"slug": "dbos13-kohaerenz-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-kohaerenz",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du einen konzessiven Anschluss?",
+					"concept": "Benenne die erwartete Folge und vergleiche sie mit der tatsächlichen.",
+					"sample_solution": "Bei „obwohl“ sollte eine Erwartung enttäuscht werden. Formuliere probeweise, was unter der genannten Bedingung normalerweise zu erwarten wäre."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8QMJYP9H1KMC1WVA3",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8QMJYP9H1KMC1WVA3",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-wortwahl",
+			"title": "Wie viel Urteil steckt in einem Wort?",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-wortwahl",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8ADVE3ZXXN2A6M06S"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8ZMYMP8NVS9N7W181",
+					"slug": "dbos13-wortwahl-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-wortwahl",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist eine Konnotation?",
+					"concept": "Eine mit einem Ausdruck verbundene Nebenbedeutung oder Wertung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine mit einem Ausdruck verbundene Nebenbedeutung oder Wertung",
+							"Die grammatische Endung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR86S8EEX3NARSMM5D0",
+					"slug": "dbos13-wortwahl-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-wortwahl",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie prüfst du partielle Synonymie?",
+					"concept": "Tausche Wörter im Kontext und prüfe Sinn, Wertung und Register.",
+					"sample_solution": "Ersetze ein wertendes Wort durch ein ähnliches. Bleibt der Gegenstand gleich, während sich das Urteil ändert, ist die Austauschbarkeit eingeschränkt."
+				}
+			]
+		},
+		{
+			"id": "01MA2CVNR8JSTN2XBT7HDD7RSJ",
+			"atom_uri": "urn:zam:atom:01MA2CVNR8JSTN2XBT7HDD7RSJ",
+			"namespace": "zam-academy-deutsch-bos-13",
+			"slug": "dbos13-korrektur",
+			"title": "Den eigenen Fehlern auf die Spur kommen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 18,
+			"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-korrektur",
+			"prerequisites": [
+				{
+					"atom_id": "01MA2CVNR8ADVE3ZXXN2A6M06S"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-bos-13",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA2CVNR8RESVEAWB5J6WVQ8M",
+					"slug": "dbos13-korrektur-check",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-korrektur",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wann hilft die Ersatzprobe mit „welches“?",
+					"concept": "Bei „das“ als Relativpronomen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Bei „das“ als Relativpronomen",
+							"Bei „dass“ als Konjunktion"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01MA2CVNR8H3SH7TW0GHEW1H60",
+					"slug": "dbos13-korrektur-recall",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-bos-13/#lesson=dbos13-korrektur",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie überprüfst du eine automatische Kommakorrektur bei einem Einschub?",
+					"concept": "Bestimme den eingeschobenen Satz und prüfe beide Grenzen.",
+					"sample_solution": "Markiere seine finite Verbform und lies den umgebenden Satz ohne Einschub. Prüfe danach, ob der eingeschobene Relativsatz an beiden Seiten durch Kommas begrenzt ist."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,2944 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-fos-11",
+  "version": "2026.12.0",
+  "title": "Biologie 11 Fachoberschule (ZAM Academy)",
+  "description": "Biologie 11 Fachoberschule Bayern (Ausbildungsrichtung ABU, LehrplanPLUS): Denk- und Arbeitsweisen, Grundlagen der Evolution, Cytologie, Mikrobiologie, Biomoleküle, Cytogenetik, Immunologie und Biologisches Praktikum.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-06T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/biologie/abu",
+      "label": "ISB · LehrplanPLUS Biologie 11 FOS (ABU)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/fos/biologie",
+      "label": "ISB · Fachprofil Biologie FOS",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/abu",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (ABU)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.infektionsschutz.de/",
+      "label": "BZgA / BIÖG · infektionsschutz.de",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.pei.de/DE/arzneimittel/impfstoffe/impfstoffe-node.html",
+      "label": "Paul-Ehrlich-Institut · Impfstoffe",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/hiv-aids/",
+      "label": "BIÖG · HIV und AIDS (liebesleben.de)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.blutspenden.de/rund-ums-blut/blutgruppen/",
+      "label": "BIÖG · Alles über die Blutgruppen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.allergieinformationsdienst.de/",
+      "label": "Helmholtz Munich · Allergieinformationsdienst",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/",
+      "label": "DGE · Gesunde Ernährung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/bewertung-mikrobieller-risiken-von-lebensmitteln/",
+      "label": "BfR · Mikrobielle Risiken von Lebensmitteln",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://biogas.fnr.de/",
+      "label": "FNR · Themenportal Biogas",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.lfl.bayern.de/ips/",
+      "label": "LfL Bayern · Institut für Pflanzenschutz",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.floraweb.de/",
+      "label": "BfN · FloraWeb",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/wasser/fluesse",
+      "label": "Umweltbundesamt · Flüsse",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/boden-flaeche",
+      "label": "Umweltbundesamt · Boden und Fläche",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Meselson-Stahl-Versuch",
+      "label": "Wikipedia · Meselson-Stahl-Versuch",
+      "checked": "2026-12-06"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01YYZTTYYG5AJQ0EVKCFVM8DTM",
+      "atom_uri": "urn:zam:atom:01YYZTTYYG5AJQ0EVKCFVM8DTM",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-basiskonzepte-modelle",
+      "title": "Basiskonzepte, Modelle und ihre Grenzen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-basiskonzepte-modelle",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZYT7Z8DEF0ZZFXN67RS",
+          "slug": "bf11-basiskonzepte-modelle-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheiden sich Strukturmodell und Funktionsmodell in der Biologie?",
+          "concept": "Ein Strukturmodell zeigt räumlichen Aufbau und Lagebeziehungen, ein Funktionsmodell erklärt Abläufe wie Transport oder Reaktion.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-basiskonzepte-modelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Strukturmodell zeigt räumlichen Aufbau und Lagebeziehungen, ein Funktionsmodell erklärt Abläufe wie Transport oder Reaktion.",
+              "Ein Strukturmodell zeigt nur Stoffwechselwege, während ein Funktionsmodell reale Fotos ohne Vereinfachung ersetzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZYV3BDT54EVVK91V4KE",
+          "slug": "bf11-basiskonzepte-modelle-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche biologischen Basiskonzepte nutzt du, um Zellbau und Evolution zusammenzuführen?",
+          "concept": "Struktur und Funktion, System sowie Entwicklung (einschließlich Angepasstheit und Artentstehung).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-basiskonzepte-modelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Struktur und Funktion, System sowie Entwicklung (einschließlich Angepasstheit und Artentstehung).",
+              "Ausschließlich Messfehler, Statistik und binäre Nomenklatur."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZYW1H229G1RTSFB883Y",
+          "slug": "bf11-basiskonzepte-modelle-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe anhand eines Zellmodells und einer Elektronenmikroskop-Aufnahme, warum Modelle trotz Vereinfachung wertvoll sind, aber Grenzen haben.",
+          "concept": "Strukturmodelle trennen Organellen klar und erklären Bau-Funktions-Bezüge; reale EM-Aufnahmen zeigen erst Graustufen, echte Dichte und fehlende Dynamik als Modellgrenzen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-basiskonzepte-modelle",
+          "sample_solution": "Ein schematisches Zellmodell ordnet Organellen übersichtlich und macht das Prinzip Struktur und Funktion sofort verständlich, etwa die Falten der Mitochondrienmembran. Im Vergleich mit einer echten Elektronenmikroskop-Aufnahme wird jedoch die Modellgrenze sichtbar: Reale Zellen liegen dicht gedrängt in grauen Schnittebenen und ihre Membranen sowie Vesikel bewegen sich ständig."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYHJMV576FTXJ421V9W",
+      "atom_uri": "urn:zam:atom:01YYZTTYYHJMV576FTXJ421V9W",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-erkenntnisweg-grenzen",
+      "title": "Naturwissenschaftlicher Erkenntnisweg und Grenzen des Wissens",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-erkenntnisweg-grenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYG5AJQ0EVKCFVM8DTM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZYXMD11JR5NE4EQBVCE",
+          "slug": "bf11-erkenntnisweg-grenzen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Eigenschaft macht eine biologische Hypothese wissenschaftlich prüfbar?",
+          "concept": "Sie verknüpft unabhängige und abhängige Variable vorläufig und lässt sich durch Messdaten falsifizieren.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-erkenntnisweg-grenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verknüpft unabhängige und abhängige Variable vorläufig und lässt sich durch Messdaten falsifizieren.",
+              "Sie formuliert ein allgemeines Werturteil ohne messbare Größen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZYYB7493C7YP6HXY3SJ",
+          "slug": "bf11-erkenntnisweg-grenzen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum bleibt naturwissenschaftliches Wissen trotz bestätigter Versuche vorläufig?",
+          "concept": "Messungen gelten nur unter geprüften Bedingungen und können durch genauere Methoden oder neue Daten erweitert oder widerlegt werden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-erkenntnisweg-grenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Messungen gelten nur unter geprüften Bedingungen und können durch genauere Methoden oder neue Daten erweitert oder widerlegt werden.",
+              "Ein einmal bestätigtes Experiment gilt automatisch für alle Organismen und Temperaturen weltweit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZYZ549RZ7PRTDKA3E9X",
+          "slug": "bf11-erkenntnisweg-grenzen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erläutere den Ablauf des naturwissenschaftlichen Erkenntniswegs von der Beobachtung bis zur begrenzten Schlussfolgerung.",
+          "concept": "Beobachtung → Fragestellung → falsifizierbare Hypothese → kontrollierter Versuch → Datenauswertung → Gültigkeitseingrenzung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-erkenntnisweg-grenzen",
+          "sample_solution": "Aus einer genauen Beobachtung entsteht eine präzise Fragestellung, aus der eine testbare Hypothese mit unabhängiger und abhängiger Variable abgeleitet wird. Nach kontrollierter Durchführung und objektiver Auswertung der Rohdaten stützt oder verwirft man die Hypothese und benennt ausdrücklich den geprüften Gültigkeitsbereich."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYJJ54QDCAKSR4VED72",
+      "atom_uri": "urn:zam:atom:01YYZTTYYJJ54QDCAKSR4VED72",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-experiment-validitaet",
+      "title": "Experimente planen, Fehlerquellen und Validität",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-experiment-validitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYHJMV576FTXJ421V9W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZ0YZHFWNZNRB09Z5JZ",
+          "slug": "bf11-experiment-validitaet-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was sichert im Experiment die Variablenkontrolle?",
+          "concept": "Nur eine unabhängige Variable wird gezielt geändert; alle übrigen Bedingungen bleiben gleich, ergänzt durch einen Kontrollansatz.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-experiment-validitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur eine unabhängige Variable wird gezielt geändert; alle übrigen Bedingungen bleiben gleich, ergänzt durch einen Kontrollansatz.",
+              "Mehrere Einflussgrößen werden gleichzeitig verändert und nur einmal gemessen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ1C6GYMVXVP22GE4YN",
+          "slug": "bf11-experiment-validitaet-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie erhöhst du die Validität einer biologischen Messreihe praktisch?",
+          "concept": "Durch Kontrollansatz, konstante Rahmenbedingungen, Fehlerlokalisation (z. B. Temperaturdrift) und mehrere Wiederholungen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-experiment-validitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Kontrollansatz, konstante Rahmenbedingungen, Fehlerlokalisation (z. B. Temperaturdrift) und mehrere Wiederholungen.",
+              "Durch Weglassen der Kontrolle und Beschränken auf eine einzelne Messung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ2FSJEK33P9H538RS9",
+          "slug": "bf11-experiment-validitaet-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Pflichtbestandteile gehören in ein naturwissenschaftliches Versuchsprotokoll und wie optimierst du ein fehleranfälliges Design?",
+          "concept": "Fragestellung, Hypothese, Material/Sicherheit, Durchführung, Rohwerte, Auswertung und Fehlerkritik; Optimierung durch Wasserbad, Kontrolle und Parallelen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-experiment-validitaet",
+          "sample_solution": "Ein vollständiges Protokoll trennt Fragestellung, Hypothese, Sicherheitsmaßnahmen und Durchführung sauber von den Rohmesswerten, der Auswertung und der Fehlerkritik. Zeigen sich etwa Temperaturabweichungen oder undichte Verschlüsse, optimiert man das Design durch ein geregeltes Wasserbad, abgedichtete Sensoren und mindestens drei Parallelansätze."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYKXYJJT67DRP7MRC4C",
+      "atom_uri": "urn:zam:atom:01YYZTTYYKXYJJT67DRP7MRC4C",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-quellen-fpa-bewerten",
+      "title": "Fachquellen, fpA-Bezüge und Bewerten im Alltag",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-quellen-fpa-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYHJMV576FTXJ421V9W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZ3AYBCFWGFX10G5PN6",
+          "slug": "bf11-quellen-fpa-bewerten-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du eine verlässliche fachwissenschaftliche Quelle?",
+          "concept": "Sie nennt qualifizierte Autorinnen oder Fachbehörden, aktuellen Stand, Methode und überprüfbare Belege.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-quellen-fpa-bewerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie nennt qualifizierte Autorinnen oder Fachbehörden, aktuellen Stand, Methode und überprüfbare Belege.",
+              "Sie verzichtet auf Quellenangaben und verspricht pauschale Heilung ohne Einschränkung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ4B10TPZXKT4NQAGCN",
+          "slug": "bf11-quellen-fpa-bewerten-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie hängen fachpraktische Ausbildung (fpA) in der ABU und Biologieunterricht zusammen?",
+          "concept": "Betriebliche Abläufe wie 4-°C-Kühlung, pH-Führung oder Pflanzenschutz lassen sich direkt mit Zell- und Stoffwechselgesetzen erklären.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-quellen-fpa-bewerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Betriebliche Abläufe wie 4-°C-Kühlung, pH-Führung oder Pflanzenschutz lassen sich direkt mit Zell- und Stoffwechselgesetzen erklären.",
+              "Die fpA hat keinen Bezug zu biologischen Gesetzmäßigkeiten der Jahrgangsstufe 11."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ5CDAXDT6N5GTVG3K0",
+          "slug": "bf11-quellen-fpa-bewerten-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre am Beispiel des Impfschutzes oder einer Hygienekette, wie naturwissenschaftliche Fakten und gesellschaftliche Perspektiven in eine Bewertung einfließen.",
+          "concept": "Biologische Wirksamkeit und Übertragungswege liefern die Faktenbasis; solidarischer Schutz Schwächerer und Nutzen-Risiko-Abwägung tragen die Entscheidung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-quellen-fpa-bewerten",
+          "sample_solution": "Bei Gesundheits- und Alltagsentscheidungen klärt die Biologie zunächst Fakten wie Antikörperbildung, Kühlkette oder Infektionskettenunterbrechung. Im zweiten Schritt werden Nutzen, Risiken und gesellschaftliche Folgen – etwa Herdenschutz für Säuglinge oder Vermeidung von Antibiotikaresistenzen – sachlich abgewogen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYMQ0NDT0GVVA9PBV0T",
+      "atom_uri": "urn:zam:atom:01YYZTTYYMQ0NDT0GVVA9PBV0T",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-kennzeichen-leben",
+      "title": "Kennzeichen des Lebens und Viren als Grenzfall",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kennzeichen-leben",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYG5AJQ0EVKCFVM8DTM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZ6N5AJN29A2BBKW8ZM",
+          "slug": "bf11-kennzeichen-leben-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche sechs Kennzeichen des Lebens treffen auf jedes Lebewesen gemeinsam zu?",
+          "concept": "Zellaufbau, eigener Stoffwechsel, Reizbarkeit, Bewegung, Wachstum/Entwicklung sowie Vermehrung/Fortpflanzung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kennzeichen-leben",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zellaufbau, eigener Stoffwechsel, Reizbarkeit, Bewegung, Wachstum/Entwicklung sowie Vermehrung/Fortpflanzung.",
+              "Nur äußere Bewegung und messbares Größenwachstum, auch bei Kristallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ7N3TFJ2K3XNBSC58M",
+          "slug": "bf11-kennzeichen-leben-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum gelten Viren in der Biologie als Grenzfall zwischen belebt und unbelebt?",
+          "concept": "Sie tragen Erbinformation und vermehren sich im Wirt, besitzen aber weder Zellen noch eigenen Stoffwechsel.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kennzeichen-leben",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie tragen Erbinformation und vermehren sich im Wirt, besitzen aber weder Zellen noch eigenen Stoffwechsel.",
+              "Sie haben einen eigenen Zellkern, atmen aber nur bei Dunkelheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZ8A6MA3332P00WEM99",
+          "slug": "bf11-kennzeichen-leben-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche einen Einzeller, ein trockenes Samenkorn und ein Virus anhand der Kennzeichen des Lebens.",
+          "concept": "Einzeller und Samenkorn sind zellulär mit eigenem (bei Trockenheit ruhendem) Stoffwechsel; Viren bleiben ohne Wirtszelle völlig stoffwechsellos.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kennzeichen-leben",
+          "sample_solution": "Ein Einzeller zeigt alle Kennzeichen des Lebens direkt; ein Samenkorn enthält lebende Zellen mit ruhendem Stoffwechsel, der bei Wasseraufnahme sofort anläuft. Ein Virus besteht dagegen nur aus Erbgut und Proteinkapsel ohne eigenen Energiestoffwechsel und ist daher auf lebende Wirtszellen angewiesen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYN7F7ZK6R7CSXHDH9C",
+      "atom_uri": "urn:zam:atom:01YYZTTYYN7F7ZK6R7CSXHDH9C",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-taxonomie-stammbaum",
+      "title": "Taxonomie und Stammbaum des Lebens",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-taxonomie-stammbaum",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYMQ0NDT0GVVA9PBV0T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZ9DR0JCXBGDK72TWTB",
+          "slug": "bf11-taxonomie-stammbaum-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lautet die vollständige taxonomische Rangfolge von oben nach unten?",
+          "concept": "Domäne → Reich → Stamm → Klasse → Ordnung → Familie → Gattung → Art.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-taxonomie-stammbaum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Domäne → Reich → Stamm → Klasse → Ordnung → Familie → Gattung → Art.",
+              "Reich → Gattung → Domäne → Familie → Klasse → Stamm → Ordnung → Art."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZAPFRHPWV3PQCNEB8P",
+          "slug": "bf11-taxonomie-stammbaum-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche fünf klassischen Wirbeltierklassen unterscheidet man im Stamm der Chordatiere?",
+          "concept": "Fische, Amphibien, Reptilien, Vögel und Säugetiere.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-taxonomie-stammbaum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fische, Amphibien, Reptilien, Vögel und Säugetiere.",
+              "Insekten, Spinnentiere, Krebse, Weichtiere und Ringelwürmer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZBH53TEH0M7TZZN00B",
+          "slug": "bf11-taxonomie-stammbaum-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum ein evolutionärer Stammbaum auf gemeinsamen Vorfahren (Homologien) und nicht auf äußerer Ähnlichkeit (z. B. Hai und Delfin) beruht.",
+          "concept": "Stromlinienform oder Flügel sind oft analoge Umweltanpassungen; erst abgeleitete homologe Merkmale zeigen echte Verwandtschaft.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-taxonomie-stammbaum",
+          "sample_solution": "Ähnliche Lebensräume formen manchmal äußerlich ähnliche Organe wie Flossen bei Hai (Fisch) und Delfin (Säugetier) unabhängig voneinander (Analogien). Ein Stammbaum ordnet Arten dagegen nach gemeinsam geerbten Bauplänen und Molekülvergleichen, die auf denselben Vorfahren verweisen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYP4W7HD1FJRWJJH7VB",
+      "atom_uri": "urn:zam:atom:01YYZTTYYP4W7HD1FJRWJJH7VB",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-evolution-artbildung",
+      "title": "Grundlagen der Evolution und Artenentstehung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-evolution-artbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYN7F7ZK6R7CSXHDH9C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZCEKVEADM7FM4SDR0Q",
+          "slug": "bf11-evolution-artbildung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Faktoren treiben die natürliche Selektion in einer Population an?",
+          "concept": "Erbliche Variabilität zwischen Individuen und unterschiedlicher Überlebens- und Fortpflanzungserfolg in der Umwelt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-evolution-artbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erbliche Variabilität zwischen Individuen und unterschiedlicher Überlebens- und Fortpflanzungserfolg in der Umwelt.",
+              "Einzelne Tiere verändern ihren Körper durch bloße Anstrengung gezielt innerhalb einer Generation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZD1V82V6YK9GVHPMHG",
+          "slug": "bf11-evolution-artbildung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was löst bei der geografischen Artenentstehung die getrennte Weiterentwicklung zweier Teilpopulationen aus?",
+          "concept": "Eine räumliche Barriere unterbricht den Genfluss, sodass Mutationen und verschiedene Selektionsfaktoren getrennt wirken.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-evolution-artbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine räumliche Barriere unterbricht den Genfluss, sodass Mutationen und verschiedene Selektionsfaktoren getrennt wirken.",
+              "Beide Teilpopulationen tauschen weiterhin täglich fruchtbare Nachkommen miteinander aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZEAQX23VJZ8E0SQC91",
+          "slug": "bf11-evolution-artbildung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre schrittweise, wie aus einer gemeinsamen Ursprungsart nach räumlicher Trennung zwei getrennte Tierarten entstehen.",
+          "concept": "Geografische Isolation unterbricht den Genfluss; verschiedene Mutationen und Selektionsdrücke führen langfristig zur reproduktiven Isolation.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-evolution-artbildung",
+          "sample_solution": "Zuerst besitzt die Ausgangspopulation vererbbare Variabilität. Trennt eine geografische Barriere wie ein Gebirge oder Meer zwei Teilbestände, findet kein Genaustausch mehr statt; Mutationen und unterschiedliche Umweltbedingungen verschieben die Merkmale auseinander, bis schließlich auch bei erneutem Kontakt keine fruchtbaren Nachkommen mehr entstehen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYQY5E3RARGX84K0N2M",
+      "atom_uri": "urn:zam:atom:01YYZTTYYQY5E3RARGX84K0N2M",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-procyte-eucyte",
+      "title": "Procyte und Eucyte als kleinste Einheit des Lebens",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-procyte-eucyte",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYMQ0NDT0GVVA9PBV0T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZFYSTAMV9FR34Q04YH",
+          "slug": "bf11-procyte-eucyte-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Hauptmerkmale kennzeichnen eine bakterielle Procyte im Unterschied zur Eucyte?",
+          "concept": "Kein umhüllter Zellkern (ringförmige DNA im Nucleoid), 70S-Ribosomen, Plasmide, Murein-Zellwand und keine Membranorganellen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-procyte-eucyte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kein umhüllter Zellkern (ringförmige DNA im Nucleoid), 70S-Ribosomen, Plasmide, Murein-Zellwand und keine Membranorganellen.",
+              "Doppelmembran-Zellkern, Mitochondrien, Chloroplasten und 80S-Ribosomen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZGBETFC8VCW8HR4SP2",
+          "slug": "bf11-procyte-eucyte-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei äußeren Grundformen unterscheidet man typischerweise bei Bakterien?",
+          "concept": "Kugelige Kokken, stäbchenförmige Bazillen und schraubig gewundene Spirillen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-procyte-eucyte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kugelige Kokken, stäbchenförmige Bazillen und schraubig gewundene Spirillen.",
+              "Hexagonale Kristalle, vielzellige Hyphen und Blütenkörbe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZHRQR5KRW3THJD2FSP",
+          "slug": "bf11-procyte-eucyte-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe, warum schon eine einzelne Procyte oder Eucyte die kleinste Einheit des Lebens darstellt.",
+          "concept": "Jede Einzelzelle besitzt Membranabgrenzung, eigenen Stoffwechsel, Reizbarkeit, Wachstum und Vermehrungsfähigkeit.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-procyte-eucyte",
+          "sample_solution": "Sowohl eine bakterielle Procyte als auch eine eukaryotische Zelle vereinigen alle Kennzeichen des Lebens auf kleinstem Raum: Sie tauschen über die Membran selektiv Stoffe aus, gewinnen Energie im eigenen Stoffwechsel, reagieren auf Reize und geben ihre DNA bei der Zellteilung weiter."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYR1PYG31Y3QGZ0ME9F",
+      "atom_uri": "urn:zam:atom:01YYZTTYYR1PYG31Y3QGZ0ME9F",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-mikroskopie-organellen",
+      "title": "Licht- vs. Elektronenmikroskop, Organellen und Zellvergleich",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroskopie-organellen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYQY5E3RARGX84K0N2M"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZJVXKA90F0SB17D4ZT",
+          "slug": "bf11-mikroskopie-organellen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt etwa die Auflösungsgrenze des Lichtmikroskops gegenüber dem Elektronenmikroskop?",
+          "concept": "Lichtmikroskop bis rund 200 nm (lebende Zellen in Farbe); Elektronenmikroskop unter 1 nm (feinste Organellen im Vakuum).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroskopie-organellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lichtmikroskop bis rund 200 nm (lebende Zellen in Farbe); Elektronenmikroskop unter 1 nm (feinste Organellen im Vakuum).",
+              "Lichtmikroskop löst Moleküle unter 1 nm auf, das Elektronenmikroskop sieht nur lebende ganze Blätter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZKMVJ7SDM1TGYH4937",
+          "slug": "bf11-mikroskopie-organellen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Organellen bzw. Strukturen unterscheiden eine Pflanzenzelle eindeutig von einer Tierzelle?",
+          "concept": "Feste Cellulose-Zellwand, Chloroplasten und eine große zentrale Vakuole.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroskopie-organellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Feste Cellulose-Zellwand, Chloroplasten und eine große zentrale Vakuole.",
+              "Zellmembran, Ribosomen und Mitochondrien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZM1PQTYFXFT0FW900S",
+          "slug": "bf11-mikroskopie-organellen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ordne den Zellorganellen Zellkern, raues ER, Golgi-Apparat, Mitochondrium und Lysosom ihre präzisen Aufgaben in der Arbeitsteilung der Eucyte zu.",
+          "concept": "Zellkern: Gensteuerung; raues ER: Proteinbildung/Faltung; Golgi: Sortieren/Export; Mitochondrium: ATP; Lysosom: Stoffabbau.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroskopie-organellen",
+          "sample_solution": "Der Zellkern schützt und steuert die DNA; am rauen ER bilden Ribosomen Proteine für den Export; der Golgi-Apparat sortiert und verpackt sie in Vesikel. Mitochondrien stellen ATP für energieabhängige Vorgänge bereit, während Lysosomen Abfallstoffe oder Fremdmaterial in einem abgegrenzten sauren Raum abbauen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYSS481PXR152KE2BWK",
+      "atom_uri": "urn:zam:atom:01YYZTTYYSS481PXR152KE2BWK",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-biomembran-kompartiment",
+      "title": "Biomembran, Kompartimentierung und aktiver/passiver Transport",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-biomembran-kompartiment",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYR1PYG31Y3QGZ0ME9F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZNSCTRE48J9BKPG24J",
+          "slug": "bf11-biomembran-kompartiment-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie sind die Phospholipide in einer Biomembran angeordnet und warum wirkt sie selektiv permeabel?",
+          "concept": "Als Doppelschicht mit hydrophilen Köpfen außen zum Wasser und hydrophobem Fettsäure-Kern innen, der Ionen und große polare Moleküle zurückhält.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-biomembran-kompartiment",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Doppelschicht mit hydrophilen Köpfen außen zum Wasser und hydrophobem Fettsäure-Kern innen, der Ionen und große polare Moleküle zurückhält.",
+              "Als starre einfache Proteinkette ohne Fettanteil, durch die alle Ionen frei diffundieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZPYB7H0BK56D419BPN",
+          "slug": "bf11-biomembran-kompartiment-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich Tunnelprotein, Symport und Antiport beim Membrantransport?",
+          "concept": "Tunnelproteine leiten passiv mit dem Gefälle; beim gekoppelten aktiven Transport fördert Symport zwei Stoffe in dieselbe Richtung und Antiport in entgegengesetzte Richtungen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-biomembran-kompartiment",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tunnelproteine leiten passiv mit dem Gefälle; beim gekoppelten aktiven Transport fördert Symport zwei Stoffe in dieselbe Richtung und Antiport in entgegengesetzte Richtungen.",
+              "Tunnelproteine spalten stets direkt ATP, während Symport immer ohne jedes Protein abläuft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZQMDMPC86ES7YK20TJ",
+          "slug": "bf11-biomembran-kompartiment-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre das Prinzip der Kompartimentierung durch Biomembranen und begründe dessen Bedeutung für den Stoffwechsel einer Eucyte.",
+          "concept": "Innere Membranen schaffen getrennte Reaktionsräume, sodass gegensätzliche Prozesse mit eigenem pH-Wert und passenden Enzymen gleichzeitig ablaufen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-biomembran-kompartiment",
+          "sample_solution": "Durch innere Biomembranen gliedert sich die Eucyte in abgegrenzte Kompartimente wie Lysosom, ER oder Mitochondrium. So laufen saure Verdauungsprozesse geschützt vor dem neutralen Cytoplasma ab, Konzentrationsgefälle bleiben erhalten und widersprüchliche Stoffwechselwege behindern einander nicht."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYT09N70EC52FP33XAG",
+      "atom_uri": "urn:zam:atom:01YYZTTYYT09N70EC52FP33XAG",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-membrantransport-osmose",
+      "title": "Selektive Permeabilität, Osmose, Turgor und Plasmolyse",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-membrantransport-osmose",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYSS481PXR152KE2BWK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Cytologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZR6YGFC4JC5DC8THPT",
+          "slug": "bf11-membrantransport-osmose-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welche Richtung fließt Wasser bei der Osmose durch eine selektiv permeable Membran netto?",
+          "concept": "Von der hypotonischen Seite (weniger gelöste Teilchen) zur hypertonischen Seite (höhere Teilchenkonzentration).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-membrantransport-osmose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der hypotonischen Seite (weniger gelöste Teilchen) zur hypertonischen Seite (höhere Teilchenkonzentration).",
+              "Immer von der konzentrierten Salzlösung hin zum reinen destillierten Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZS5YVAA0CMYNF01M4P",
+          "slug": "bf11-membrantransport-osmose-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet Plasmolyse und Deplasmolyse an einer Pflanzenzelle?",
+          "concept": "Bei der Plasmolyse verliert die Zelle im hypertonischen Bad Wasser und die Membran löst sich von der Zellwand; im hypotonischen Bad baut Deplasmolyse den Turgor wieder auf.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-membrantransport-osmose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei der Plasmolyse verliert die Zelle im hypertonischen Bad Wasser und die Membran löst sich von der Zellwand; im hypotonischen Bad baut Deplasmolyse den Turgor wieder auf.",
+              "Bei der Plasmolyse löst sich die Cellulose-Zellwand vollständig auf, während bei Deplasmolyse der Zellkern platzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZTNEWVJE535AFR6NRM",
+          "slug": "bf11-membrantransport-osmose-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die Bedeutung des Turgors für krautige Pflanzen und begründe, warum überdüngte oder stark versalzene Böden zu Welke führen.",
+          "concept": "Voller Turgor stützt Pflanzenzellen gegen die Zellwand; hypertonische Salzböden entziehen Wurzelzellen osmotisch Wasser.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-membrantransport-osmose",
+          "sample_solution": "In normal feuchtem Boden strömt Wasser osmotisch in die Wurzelzellen, drückt als Turgor von innen gegen die feste Cellulose-Zellwand und hält Stängel und Blätter straff. Bei zu hoher Salzkonzentration wird das Bodenwasser hypertonisch: Den Wurzelzellen wird Wasser entzogen oder die Aufnahme blockiert, der Turgor bricht ein und die Pflanze welkt trotz feuchten Bodens."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYV2TXE3RZ3GQR470SE",
+      "atom_uri": "urn:zam:atom:01YYZTTYYV2TXE3RZ3GQR470SE",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-bakterien-vermehrung",
+      "title": "Vermehrung und Variabilität bei Bakterien",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-bakterien-vermehrung",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYQY5E3RARGX84K0N2M"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZVS3NRDWAVRY3XVJV6",
+          "slug": "bf11-bakterien-vermehrung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie vermehren sich Bakterien ungeschlechtlich und welche Kurvenform entsteht bei optimaler Versorgung?",
+          "concept": "Durch Zweiteilung (Spaltung) entsteht bei gleichbleibender Generationszeit zunächst exponentielles Wachstum (2ⁿ).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-bakterien-vermehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Zweiteilung (Spaltung) entsteht bei gleichbleibender Generationszeit zunächst exponentielles Wachstum (2ⁿ).",
+              "Durch Knospung mehrzelliger Fruchtkörper entsteht ein linearer Anstieg um genau eine Zelle pro Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZWXTV7SHPWKVKG5D3B",
+          "slug": "bf11-bakterien-vermehrung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie erwerben Bakterien neben Mutationen rasch neue Eigenschaften wie Antibiotikaresistenzen?",
+          "concept": "Durch Konjugation: Zwei Zellen verbinden sich über einen Sexpilus und übertragen eine Plasmid-Kopie.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-bakterien-vermehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Konjugation: Zwei Zellen verbinden sich über einen Sexpilus und übertragen eine Plasmid-Kopie.",
+              "Durch mitotische Kernteilung und Bildung eines menschlichen Karyogramms."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZXTSEP8P5CHA43MCYC",
+          "slug": "bf11-bakterien-vermehrung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den Verlauf einer geschlossenen Bakterienkultur von der Anlaufphase bis zur stationären Phase sowie die Bedeutung genetischer Variabilität.",
+          "concept": "Anlaufphase (Enzymanpassung) → exponentielles Wachstum → stationäre Phase durch Mangel/Abfälle; Mutationen und Konjugation sichern Anpassung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-bakterien-vermehrung",
+          "sample_solution": "Nach dem Animpfen passen Bakterien in der Anlaufphase ihre Enzyme an und teilen sich danach in der exponentiellen Phase maximal schnell. Sobald Nährstoffe verbraucht sind und Säuren oder Abfallstoffe ansteigen, gleicht die stationäre Phase Teilung und Absterben aus; spontane Mutationen und Plasmid-Konjugation sichern dabei das Überleben bei Umweltwechsel."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYW3KESXKHWG5NDRFQ5",
+      "atom_uri": "urn:zam:atom:01YYZTTYYW3KESXKHWG5NDRFQ5",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-autotroph-heterotroph",
+      "title": "Autotrophe und heterotrophe Ernährungsformen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-autotroph-heterotroph",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYV2TXE3RZ3GQR470SE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTTZZYRFDQEVFMD9JSK1MN",
+          "slug": "bf11-autotroph-heterotroph-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der Kernunterschied zwischen autotrophen und heterotrophen Organismen?",
+          "concept": "Autotrophe bauen aus anorganischem CO₂ eigene organische Stoffe auf; heterotrophe benötigen fertige organische Nahrung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-autotroph-heterotroph",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Autotrophe bauen aus anorganischem CO₂ eigene organische Stoffe auf; heterotrophe benötigen fertige organische Nahrung.",
+              "Autotrophe leben ausschließlich ohne Licht, während heterotrophe aus reinem Stickstoff Zucker bilden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTTZZZ09FSTS248STZ5KG7",
+          "slug": "bf11-autotroph-heterotroph-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie schließen heterotrophe Destruenten den Stoffkreislauf für autotrophe Produzenten?",
+          "concept": "Sie bauen tote Biomasse zu CO₂, Wasser und anorganischen Mineralstoffen ab, die Produzenten erneut nutzen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-autotroph-heterotroph",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bauen tote Biomasse zu CO₂, Wasser und anorganischen Mineralstoffen ab, die Produzenten erneut nutzen.",
+              "Sie wandeln Sauerstoff vollständig in unlösliches Gold und Zellwände um."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV000QA1KP68FZGX0VX0C",
+          "slug": "bf11-autotroph-heterotroph-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe die gegenseitige stoffliche und energetische Abhängigkeit von autotrophen Produzenten, heterotrophen Konsumenten und Destruenten.",
+          "concept": "Produzenten speisen Licht- oder chemische Energie als Biomasse und O₂ ein; Konsumenten und Destruenten setzen Energie frei und liefern CO₂ sowie Mineralstoffe zurück.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-autotroph-heterotroph",
+          "sample_solution": "Foto- und chemoautotrophe Organismen wandeln externe Energie in energiereiche organische Stoffe um und setzen bei der Fotosynthese O₂ frei. Heterotrophe Tiere, Pilze und Bakterien nutzen diese Biomasse für ihren Stoffwechsel und mineralisieren Reste wieder zu CO₂, Nitrat und Phosphat – ohne diesen Rückfluss versiegten die Rohstoffe der Produzenten."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYX2DW0FH16HWCKAE5V",
+      "atom_uri": "urn:zam:atom:01YYZTTYYX2DW0FH16HWCKAE5V",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-mikroben-wachstum-biotech",
+      "title": "Wachstumsfaktoren und biotechnologische Verfahren",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroben-wachstum-biotech",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYW3KESXKHWG5NDRFQ5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV001WGTFJ0X6Y96AMS4A",
+          "slug": "bf11-mikroben-wachstum-biotech-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welche drei Temperaturbereiche teilt man Mikroorganismen nach ihrem Wachstumsoptimum ein?",
+          "concept": "Psychrophil (kälteliebend), mesophil (gemäßigt, ca. 20–45 °C) und thermophil (hitzeliebend, über 45 °C).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroben-wachstum-biotech",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Psychrophil (kälteliebend), mesophil (gemäßigt, ca. 20–45 °C) und thermophil (hitzeliebend, über 45 °C).",
+              "Autotroph, heterotroph und isotonisch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV002P3H31DMP42CX7NZQ",
+          "slug": "bf11-mikroben-wachstum-biotech-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Produkte entstehen jeweils bei Milchsäuregärung, alkoholischer Gärung und Biogasgewinnung (anaerob)?",
+          "concept": "Milchsäure (pH sinkt), Ethanol + CO₂ durch Hefen sowie Methan + CO₂ im Biogasfermenter.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroben-wachstum-biotech",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Milchsäure (pH sinkt), Ethanol + CO₂ durch Hefen sowie Methan + CO₂ im Biogasfermenter.",
+              "In allen drei Verfahren entstehen ausschließlich reiner Sauerstoff und Kochsalz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00343FXXGN1VAANSBKT",
+          "slug": "bf11-mikroben-wachstum-biotech-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, wie man bei der Konservierung von Lebens- oder Futtermitteln (z. B. Silage, Sauerkraut, Pökeln) gleich mehrere Wachstumsfaktoren gezielt kombiniert.",
+          "concept": "Salz entzieht osmotisch freies Wasser, Verdichtung schließt O₂ aus, und Milchsäuregärung senkt den pH-Wert gegen Fäulniskeime.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-mikroben-wachstum-biotech",
+          "sample_solution": "Durch Zugabe von Salz oder Zucker sinkt die verfügbare Wassermenge über Osmose, sodass Verderbniskeime gehemmt werden. Festes Verdichten schließt Luftsauerstoff aus, sodass nur anaerobe Milchsäurebakterien Zucker zu Milchsäure vergären und der niedrige pH-Wert Fäulniserreger und Schimmel langfristig unterdrückt."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYYA5GPX4NXPSGKA07A",
+      "atom_uri": "urn:zam:atom:01YYZTTYYYA5GPX4NXPSGKA07A",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-pilze-fortpflanzung-nutzen",
+      "title": "Pilze: Fortpflanzung, Lebensmittel und Pflanzenschutz",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-pilze-fortpflanzung-nutzen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYX2DW0FH16HWCKAE5V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Mikrobiologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV004KZG3ZJK5F65HT95R",
+          "slug": "bf11-pilze-fortpflanzung-nutzen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheiden sich asexuelle und sexuelle Fortpflanzung bei Pilzen?",
+          "concept": "Asexuelle Sprossung oder Mitosporen vermehren Klone rasch; sexuelle Verschmelzung und Meiose schaffen genetisch vielfältige Sporen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-pilze-fortpflanzung-nutzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Asexuelle Sprossung oder Mitosporen vermehren Klone rasch; sexuelle Verschmelzung und Meiose schaffen genetisch vielfältige Sporen.",
+              "Asexuelle Sporen stammen aus Fotosynthese, sexuelle entstehen nur durch bakterielle Konjugation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV0055SA42D6S4HZKGYRK",
+          "slug": "bf11-pilze-fortpflanzung-nutzen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum genügt das Abschneiden sichtbarer grüner Schimmelstellen von weichem Brot nicht?",
+          "concept": "Unsichtbare Pilzfäden (Mycel) durchwachsen das Innere bereits tief und geben hitzestabile Mykotoxine ab.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-pilze-fortpflanzung-nutzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unsichtbare Pilzfäden (Mycel) durchwachsen das Innere bereits tief und geben hitzestabile Mykotoxine ab.",
+              "Weil die Schimmelfarbe sofort neue Vitamine im restlichen Brot erzeugt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV006CYCCVZFDZ6T4TJH1",
+          "slug": "bf11-pilze-fortpflanzung-nutzen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Stelle Nutzen und Schaden von Pilzen in Lebensmittelproduktion und Landwirtschaft an je zwei konkreten Beispielen gegenüber.",
+          "concept": "Nutzen: Bäckerhefe/Edelschimmel und Speisepilze; Schaden: Schimmelverderb mit Mykotoxinen und Pflanzen-Mykosen wie Mehltau oder Getreiderost.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-pilze-fortpflanzung-nutzen",
+          "sample_solution": "In der Lebensmittelherstellung sorgen Hefen durch alkoholische Gärung für Backwaren und Bier sowie Edelschimmelpilze für Käsereifung. Umgekehrt verursachen Schimmelpilze durch giftige Mykotoxine gefährlichen Vorratsverderb, während parasitische Pilze als Mykosen (z. B. Mehltau, Getreiderost) empfindliche Ernteeinbußen im Ackerbau hervorrufen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYYZE3T28QSDQR0N48J1",
+      "atom_uri": "urn:zam:atom:01YYZTTYYZE3T28QSDQR0N48J1",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-kohlenhydrate",
+      "title": "Kohlenhydrate: Symbolschreibweise, Bau und Funktionen",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kohlenhydrate",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYR1PYG31Y3QGZ0ME9F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle als Energieträger und Strukturelemente",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV007JFK1D5F1N98S5VQZ",
+          "slug": "bf11-kohlenhydrate-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Mono-, Di- und Polysaccharide bilden die drei Gruppen der Kohlenhydrate?",
+          "concept": "Mono: Glucose, Fructose; Di: Maltose, Saccharose, Lactose; Poly: Stärke, Glykogen, Cellulose.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kohlenhydrate",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mono: Glucose, Fructose; Di: Maltose, Saccharose, Lactose; Poly: Stärke, Glykogen, Cellulose.",
+              "Mono: Glycerin; Di: Aminosäure; Poly: Phospholipid und Chitin-Antikörper."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV008SCPW40MMGRKPW6YP",
+          "slug": "bf11-kohlenhydrate-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum eignet sich Stärke statt freier Glucose als langfristige Energiereserve im Chloroplasten und in Knollen?",
+          "concept": "Stärke ist ein großes, kaum lösliches Makromolekül und wirkt osmotisch fast neutral, sodass die Zelle nicht platzt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kohlenhydrate",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stärke ist ein großes, kaum lösliches Makromolekül und wirkt osmotisch fast neutral, sodass die Zelle nicht platzt.",
+              "Stärke besitzt zehnmal mehr Kalorien pro Gramm als reines Speisefett."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV009565SPJXZXHBCF7W8",
+          "slug": "bf11-kohlenhydrate-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Bau und Organellenbezug der Polysaccharide Stärke, Glykogen und Cellulose in Symbolschreibweise.",
+          "concept": "Verzweigte Glucoseketten speichern Energie (Stärke in Plastiden, Glykogen in Leber/Muskel); unverzweigte parallele Ketten bilden feste Cellulose-Zellwände.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-kohlenhydrate",
+          "sample_solution": "Alle drei bestehen aus vielen Glucose-Sechseck-Bausteinen. Während verzweigte Ketten in Chloroplasten/Amyloplasten als Stärke und in tierischen Zellen als Glykogen schnell abrufbare Energiespeicher bilden, lagern sich unverzweigte Cellulose-Stränge in der pflanzlichen Zellwand über Wasserstoffbrücken zu extrem zugfesten Fibrillen zusammen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ0CYESR1MQG0P44KEF",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ0CYESR1MQG0P44KEF",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-lipide-phospholipide",
+      "title": "Lipide und Phospholipide",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-lipide-phospholipide",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYZE3T28QSDQR0N48J1"
+        },
+        {
+          "atom_id": "01YYZTTYYSS481PXR152KE2BWK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle als Energieträger und Strukturelemente",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00AC127ERFVKE6QR9MP",
+          "slug": "bf11-lipide-phospholipide-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus welchen Bausteinen entsteht ein Neutralfett (Triglycerid) bei der Kondensationsreaktion?",
+          "concept": "Aus einem Glycerinmolekül und drei Fettsäuren unter Abspaltung von drei Wassermolekülen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-lipide-phospholipide",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einem Glycerinmolekül und drei Fettsäuren unter Abspaltung von drei Wassermolekülen.",
+              "Aus sechs Glucose-Ringen und zwei Phosphatgruppen unter Aufnahme von Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00BVJS6BDVNRV54FWX7",
+          "slug": "bf11-lipide-phospholipide-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sind Fette mit vielen ungesättigten Fettsäuren bei Zimmertemperatur meist flüssiger als gesättigte Fette?",
+          "concept": "Doppelbindungen erzeugen Knicke in den Ketten, sodass sich die Moleküle weniger dicht zusammenlagern.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-lipide-phospholipide",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Doppelbindungen erzeugen Knicke in den Ketten, sodass sich die Moleküle weniger dicht zusammenlagern.",
+              "Ungesättigte Fettsäuren tragen keinen Glycerin-Rest, sondern ausschließlich hydrophile Köpfe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00CMN3TDMZYR923N0QE",
+          "slug": "bf11-lipide-phospholipide-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den Bauunterschied zwischen einem Triglycerid und einem Phospholipid und leite daraus ihre verschiedenen Aufgaben in der Zelle ab.",
+          "concept": "Triglyceride sind rundum hydrophob (Energiespeicher, Wärmeschutz); Phospholipide tragen einen hydrophilen Kopf plus zwei Schwänze und bilden Biomembranen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-lipide-phospholipide",
+          "sample_solution": "Im Triglycerid hängen drei unpolare Fettsäuren am Glycerin – es lagert sich wasserfrei als kompakte Energiereserve und Isolierschicht im Fettgewebe ein. Im Phospholipid ersetzt ein stark polarer Phosphatrest die dritte Fettsäure; im wässrigen Milieu ordnet sich dieses amphiphile Molekül im glatten ER sofort zur stabilen Biomembran-Doppelschicht."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ182TZP554066805CK",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ182TZP554066805CK",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-proteine-strukturebenen",
+      "title": "Proteine: Aminosäuren, Strukturebenen und Aufgaben",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-proteine-strukturebenen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ0CYESR1MQG0P44KEF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle als Energieträger und Strukturelemente",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00DYAKA5ZB8F48MSGZ5",
+          "slug": "bf11-proteine-strukturebenen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Strukturebenen bestimmen die räumliche Gestalt eines Proteins?",
+          "concept": "Primärstruktur (AS-Folge), Sekundärstruktur (Helix/Faltblatt), Tertiärstruktur (3D-Faltung) und Quartärstruktur (mehrere Untereinheiten).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-proteine-strukturebenen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Primärstruktur (AS-Folge), Sekundärstruktur (Helix/Faltblatt), Tertiärstruktur (3D-Faltung) und Quartärstruktur (mehrere Untereinheiten).",
+              "Monosaccharid, Disaccharid, Polysaccharid und Triglycerid."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00ER721S2NXQKPSRFQR",
+          "slug": "bf11-proteine-strukturebenen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was geschieht bei der Denaturierung eines Proteins durch starke Hitze oder extreme pH-Werte?",
+          "concept": "Sekundär-, Tertiär- und Quartärstruktur brechen auf, sodass das Protein seine Raumform und Funktion verliert, während die Primärstruktur meist bleibt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-proteine-strukturebenen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sekundär-, Tertiär- und Quartärstruktur brechen auf, sodass das Protein seine Raumform und Funktion verliert, während die Primärstruktur meist bleibt.",
+              "Das Protein verwandelt sich in reine Glucose und liefert sofort ATP."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00F7P840SK88GD8PETK",
+          "slug": "bf11-proteine-strukturebenen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Unterscheide körpereigene und essenzielle Aminosäuren und nenne fünf zentrale Proteinklassen mit je einer Aufgabe.",
+          "concept": "Essenzielle AS müssen über Nahrung kommen; Klassen: Struktur-, Abwehr- (Antikörper), Rezeptor-, Transportproteine (Hämoglobin) und Enzyme.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-proteine-strukturebenen",
+          "sample_solution": "Essenzielle Aminosäuren kann der menschliche Stoffwechsel nicht selbst aufbauen und muss sie mit der Nahrung aufnehmen, weil schon eine fehlende AS den Bau an den Ribosomen bremst. Aus den 20 Aminosäuren entstehen Strukturproteine (Kollagen), Abwehrproteine (Antikörper), Rezeptorproteine, Transportproteine (Hämoglobin, Carrier) sowie Biokatalysatoren (Enzyme)."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ2WFN47QXQHG2H3JXS",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ2WFN47QXQHG2H3JXS",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-naehrwert-ernaehrung",
+      "title": "Energetischer und stofflicher Nährwert & gesunde Ernährung",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-naehrwert-ernaehrung",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ182TZP554066805CK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Biomoleküle als Energieträger und Strukturelemente",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00GJNXTCQ2EV9RFQC6X",
+          "slug": "bf11-naehrwert-ernaehrung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie hoch liegen die physiologischen Brennwerte je Gramm für Kohlenhydrate, Proteine und Fette?",
+          "concept": "Kohlenhydrate ca. 17 kJ/g, Proteine ca. 17 kJ/g und Fette ca. 37 kJ/g.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-naehrwert-ernaehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kohlenhydrate ca. 17 kJ/g, Proteine ca. 17 kJ/g und Fette ca. 37 kJ/g.",
+              "Kohlenhydrate 37 kJ/g, Fette 17 kJ/g und Vitamine 90 kJ/g."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00HVM2JFB42W21Y8CNH",
+          "slug": "bf11-naehrwert-ernaehrung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Mit welchen Nachweisreaktionen prüfst du im Labor Stärke, reduzierende Zucker, Proteine und Fette?",
+          "concept": "Lugol-Lösung (Stärke blauschwarz), Fehling-Probe (Zucker ziegelrot), Biuret (Protein violett) und Fettfleckprobe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-naehrwert-ernaehrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lugol-Lösung (Stärke blauschwarz), Fehling-Probe (Zucker ziegelrot), Biuret (Protein violett) und Fettfleckprobe.",
+              "Ausschließlich durch Auszählen von Kolonien auf Agarplatten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00JWXAFTA5MWMA745GM",
+          "slug": "bf11-naehrwert-ernaehrung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe, warum eine ausgewogene Ernährung neben dem reinen Energiebedarf (Grund- + Leistungsumsatz) auch den stofflichen Nährwert und die Ernährungspyramide beachten muss.",
+          "concept": "Leere Kalorien decken den Brennwert ohne Vitamine, Mineralstoffe, Ballaststoffe oder essenzielle Bausteine.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-naehrwert-ernaehrung",
+          "sample_solution": "Der Kalorienbedarf aus Grundumsatz und Leistungsumsatz ließe sich rechnerisch zwar auch mit Zucker und Fett füllen, doch fehlten dann essenzielle Aminosäuren, ungesättigte Fettsäuren, Ballaststoffe, Vitamine und Mineralstoffe. Deshalb betont die Ernährungspyramide viel Wasser, Gemüse, Obst und Vollkorn an der Basis bei sparsamer Spitze."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ3W4CS1S0WRM6TTKZK",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ3W4CS1S0WRM6TTKZK",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-dna-chromatin-chromosomen",
+      "title": "DNA-Aufbau, Chromatin und Chromosomenorganisation",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-dna-chromatin-chromosomen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ182TZP554066805CK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Cytogenetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Cytogenetik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00KJEWJAEJ1P88RACW0",
+          "slug": "bf11-dna-chromatin-chromosomen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus welchen drei Grundbausteinen besteht jedes DNA-Nukleotid und wie paaren sich die Basen?",
+          "concept": "Phosphatrest, Desoxyribose und Base; Adenin paart komplementär mit Thymin (A=T), Cytosin mit Guanin (C≡G).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-dna-chromatin-chromosomen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Phosphatrest, Desoxyribose und Base; Adenin paart komplementär mit Thymin (A=T), Cytosin mit Guanin (C≡G).",
+              "Ribose, Schwefelsäure und Aminosäuren; Adenin paart immer mit Guanin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00MDJQFNJMGQEQCX1F8",
+          "slug": "bf11-dna-chromatin-chromosomen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Chromatin, Ein-Chromatid-Chromosom und Zwei-Chromatid-Chromosom?",
+          "concept": "Chromatin ist um Histone locker aufgewickelte Arbeits-DNA; vor Replikation liegen Ein-, danach zwei identische Schwesterchromatiden am Centromer als Zwei-Chromatid-Chromosom vor.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-dna-chromatin-chromosomen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Chromatin ist um Histone locker aufgewickelte Arbeits-DNA; vor Replikation liegen Ein-, danach zwei identische Schwesterchromatiden am Centromer als Zwei-Chromatid-Chromosom vor.",
+              "Ein-Chromatid-Chromosomen existieren nur bei Bakterien, Zwei-Chromatid-Chromosomen nur bei Viren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00NX8YZ0W4P3RK245A2",
+          "slug": "bf11-dna-chromatin-chromosomen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ordne den menschlichen Chromosomensatz nach homologen Autosomen und Gonosomen und erkläre die Bedeutung der Histon-Organisation.",
+          "concept": "22 homologe Autosomenpaare + 1 Paar Gonosomen (XX/XY); Histonproteine wickeln lange DNA platzsparend und geordnet zu Chromatin.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-dna-chromatin-chromosomen",
+          "sample_solution": "Menschliche Körperzellen besitzen 46 Chromosomen: 22 homologe Autosomenpaare von Mutter und Vater mit gleichen Genorten sowie ein Gonosomenpaar (XX oder XY). Histonproteine organisieren rund zwei Meter DNA geordnet als zugängliches Chromatin in der Arbeitsphase und ermöglichen die dichte Verdichtung vor der Teilung."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ4YFBAP35Y0DMH5M0D",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ4YFBAP35Y0DMH5M0D",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-zellzyklus-mitose-karyogramm",
+      "title": "Zellzyklus, Mitosephasen und Karyogramm",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-zellzyklus-mitose-karyogramm",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ3W4CS1S0WRM6TTKZK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Cytogenetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Cytogenetik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00PX7KR489JKE7SSJYP",
+          "slug": "bf11-zellzyklus-mitose-karyogramm-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Reihenfolge laufen Interphase und Mitosephasen ab?",
+          "concept": "Interphase (G₁ → S-Replikation → G₂), dann Prophase, Metaphase, Anaphase, Telophase und Cytokinese.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-zellzyklus-mitose-karyogramm",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Interphase (G₁ → S-Replikation → G₂), dann Prophase, Metaphase, Anaphase, Telophase und Cytokinese.",
+              "Anaphase → S-Phase → Prophase → G₁-Phase → Metaphase."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00QV7Y7J2VGRVDSMD88",
+          "slug": "bf11-zellzyklus-mitose-karyogramm-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum eignet sich genau die Metaphase besonders gut zur Erstellung eines menschlichen Karyogramms?",
+          "concept": "Die Zwei-Chromatid-Chromosomen sind maximal verdichtet, liegen in einer Ebene und zeigen klar ihre Form und Banden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-zellzyklus-mitose-karyogramm",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zwei-Chromatid-Chromosomen sind maximal verdichtet, liegen in einer Ebene und zeigen klar ihre Form und Banden.",
+              "In der Metaphase ist die DNA völlig unsichtbar im Cytoplasma aufgelöst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00R8S5SD47HS6YFVF3Y",
+          "slug": "bf11-zellzyklus-mitose-karyogramm-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die biologische Bedeutung des Zellzyklus für den Organismus und verfolge die Chromosomenzahl (2n = 46) von der G₁-Phase bis zu den Tochterzellen.",
+          "concept": "Wachstum, Regeneration und ungeschlechtliche Vermehrung; 46 1-Chromatid → S-Phase: 46 2-Chromatid → Anaphase teilt je 46 1-Chromatid.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-zellzyklus-mitose-karyogramm",
+          "sample_solution": "Der Zellzyklus liefert exakt erbgleiche Tochterzellen für Wachstum, Wundheilung, schnelle Schleimhauterneuerung und ungeschlechtliche Vermehrung. Nach der Verdopplung in der S-Phase besitzt jedes der 46 Chromosomen zwei Schwesterchromatiden, die der Spindelapparat in der Anaphase sauber auf beide Pole verteilt."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTYZ58KC2XQGQ0F2D6MBX",
+      "atom_uri": "urn:zam:atom:01YYZTTYZ58KC2XQGQ0F2D6MBX",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-replikation-meselson-stahl",
+      "title": "Semikonservative Replikation und Meselson-Stahl-Versuch",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-replikation-meselson-stahl",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ4YFBAP35Y0DMH5M0D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Cytogenetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Grundlagen der Cytogenetik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00S4KAB1QQPHQJXGHBD",
+          "slug": "bf11-replikation-meselson-stahl-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bewiesen Matthew Meselson und Franklin Stahl mit ihrem ¹⁵N/¹⁴N-Versuch?",
+          "concept": "Die Replikation verläuft semikonservativ: Jedes Tochtermolekül behält genau einen alten Elternstrang und erhält einen neu aufgebauten Gegenstrang.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-replikation-meselson-stahl",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Replikation verläuft semikonservativ: Jedes Tochtermolekül behält genau einen alten Elternstrang und erhält einen neu aufgebauten Gegenstrang.",
+              "Bei der Zellteilung bleibt die alte Doppelhelix komplett ungeteilt zusammen (konservativ)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00TXTJCKM75VAK0RTS2",
+          "slug": "bf11-replikation-meselson-stahl-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum werden Leitstrang und Folgestrang an der Replikationsgabel unterschiedlich synthetisiert?",
+          "concept": "Die DNA-Polymerase baut nur in 5'→3'-Richtung: Der Leitstrang läuft fortlaufend mit der Gabel, der Folgestrang rückwärts in Okazaki-Fragmenten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-replikation-meselson-stahl",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die DNA-Polymerase baut nur in 5'→3'-Richtung: Der Leitstrang läuft fortlaufend mit der Gabel, der Folgestrang rückwärts in Okazaki-Fragmenten.",
+              "Weil die Helicase immer nur einen einzigen der beiden Ausgangsstränge abliest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00VC2PMKJD4TQP88E5C",
+          "slug": "bf11-replikation-meselson-stahl-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe das Zusammenwirken von Helicase, Primase, DNA-Polymerase und Ligase bei der semikonservativen Replikation sowie die Bandenfolge bis Generation 3 im Meselson-Stahl-Versuch.",
+          "concept": "Helicase öffnet, Primase startet, Polymerase baut Leit- und Folgestrang (5'→3'), Ligase schließt Lücken; Gen 1: 100 % Hybrid, Gen 2: 50/50, Gen 3: 25 % Hybrid / 75 % leicht.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-replikation-meselson-stahl",
+          "sample_solution": "Helicase trennt die Basenpaare, Primase legt RNA-Starter an, DNA-Polymerase verknüpft komplementäre Nukleotide am Leitstrang durchlaufend und am Folgestrang als Okazaki-Fragmente, bevor Ligase die Lücken schließt. Genau so verteilt sich bei Meselson-Stahl schwerer Stickstoff auf 100 % Hybrid in Gen 1, 50 % in Gen 2 und 25 % in Gen 3."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYEYPW6D7805P4CAG7S",
+      "atom_uri": "urn:zam:atom:01YYZTTZYEYPW6D7805P4CAG7S",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-viren-bakteriophage",
+      "title": "Viren: Bau, Bakteriophagen-Vermehrung und Wirkstoffgrenzen",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-viren-bakteriophage",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYMQ0NDT0GVVA9PBV0T"
+        },
+        {
+          "atom_id": "01YYZTTYYQY5E3RARGX84K0N2M"
+        },
+        {
+          "atom_id": "01YYZTTYZ3W4CS1S0WRM6TTKZK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00WNRWF2KB1ZK3EANM5",
+          "slug": "bf11-viren-bakteriophage-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheiden sich lytischer und lysogener Zyklus eines Bakteriophagen?",
+          "concept": "Lytisch: sofortige Phagenbildung und Platzen des Wirts; lysogen: ruhiger Einbau als Prophage ins Wirtschromosom bei Zellteilungen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-viren-bakteriophage",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lytisch: sofortige Phagenbildung und Platzen des Wirts; lysogen: ruhiger Einbau als Prophage ins Wirtschromosom bei Zellteilungen.",
+              "Lytisch: Vermehrung ohne Wirt; lysogen: der Phage baut eine eigene Zellwand aus Cellulose."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00X7Q35QMX2ZRDDXFXE",
+          "slug": "bf11-viren-bakteriophage-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wirken klassische Antibiotika nicht gegen Virusinfektionen?",
+          "concept": "Viren haben weder eine bakterielle Murein-Zellwand noch 70S-Ribosomen oder eigene Stoffwechselwege.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-viren-bakteriophage",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Viren haben weder eine bakterielle Murein-Zellwand noch 70S-Ribosomen oder eigene Stoffwechselwege.",
+              "Viren wandeln Antibiotika sofort in Glucose für die menschliche Zelle um."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV00YBR4VJMP8RD5ET18E",
+          "slug": "bf11-viren-bakteriophage-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre anhand des Baus behüllter und unbehüllter Viren, warum Seife gegen Coronaviren gut wirkt und warum antivirale Medikamente hochspezifisch sein müssen.",
+          "concept": "Lipidlöser zerstören die Lipidhülle samt Spikes; Virostatika dürfen nur rein virale Enzyme hemmen, um die menschliche Wirtszelle zu schonen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-viren-bakteriophage",
+          "sample_solution": "Behüllte Viren wie Influenza oder SARS-CoV-2 tragen eine Phospholipid-Hülle mit Andockproteinen, die Seife und Alkohol leicht auflösen, während nackte Kapside stabiler bleiben. Medikamente gegen Viren können nicht an bakteriellen Zellwänden angreifen, sondern müssen gezielt virusspezifische Schritte wie eine Virus-Polymerase hemmen, ohne Wirtsenzyme zu blockieren."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYF88M97NHX4TPJE7S3",
+      "atom_uri": "urn:zam:atom:01YYZTTZYF88M97NHX4TPJE7S3",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-infektionen-wirtschaft",
+      "title": "Bakterielle und virale Infektionen bei Pflanze, Tier und Mensch",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-infektionen-wirtschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTZYEYPW6D7805P4CAG7S"
+        },
+        {
+          "atom_id": "01YYZTTYYV2TXE3RZ3GQR470SE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV00ZD702BJSZKQQDEMNW",
+          "slug": "bf11-infektionen-wirtschaft-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Symptome ruft das Tabakmosaikvirus (TMV) an Nutzpflanzen hervor und wie breitet es sich aus?",
+          "concept": "Gelb-grüne Mosaikscheckung durch Chloroplastenschäden und Kümmerwuchs; Ausbreitung durch Pflanzensaft über Hände und Schnittwerkzeuge.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-infektionen-wirtschaft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelb-grüne Mosaikscheckung durch Chloroplastenschäden und Kümmerwuchs; Ausbreitung durch Pflanzensaft über Hände und Schnittwerkzeuge.",
+              "Bildung fruchtbarer Pilzhüte an den Wurzeln und Verbreitung über Blütennektar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV010WNZAN2PA9X6Z9WZM",
+          "slug": "bf11-infektionen-wirtschaft-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum verursachen bakterielle und virale Infektionen in Landwirtschaft und Betrieben hohe wirtschaftliche Schäden?",
+          "concept": "Durch Ernte- und Qualitätsverluste, Stallsperren, Produktrückrufe, Hygieneaufwand und Arbeitsausfälle.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-infektionen-wirtschaft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Ernte- und Qualitätsverluste, Stallsperren, Produktrückrufe, Hygieneaufwand und Arbeitsausfälle.",
+              "Sie betreffen ausschließlich einzelne Wildpflanzen ohne jeden Einfluss auf Erträge oder Gesundheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV011S30Z830Q3NFNTNY9",
+          "slug": "bf11-infektionen-wirtschaft-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche eine bakterielle Tier-/Lebensmittelinfektion (z. B. Salmonellen) mit einer pflanzlichen Virose (TMV) im Hinblick auf Gegenmaßnahmen.",
+          "concept": "Salmonellen: Kühlkette, Erhitzen und Stallhygiene (Antibiotika nur gezielt); TMV: Entfernung befallener Pflanzen, Werkzeugdesinfektion, keine Antibiotika.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-infektionen-wirtschaft",
+          "sample_solution": "Bei bakteriellen Zoonosen wie Salmonellen unterbrechen lückenlose Kühlung, Hygiene und gründliches Erhitzen die Infektionskette. Bei einer Pflanzenvirose wie TMV sind Antibiotika dagegen sinnlos; befallene Tomaten- oder Tabakpflanzen müssen entfernt, Hände und Messer viruzid desinfiziert und resistente Sorten gewählt werden."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYGNKVB0RBJ8PFXHXAE",
+      "atom_uri": "urn:zam:atom:01YYZTTZYGNKVB0RBJ8PFXHXAE",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-spezifische-immunabwehr",
+      "title": "Spezifische Immunabwehr: Antigene, Antikörper und Leukocyten",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-spezifische-immunabwehr",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYZ182TZP554066805CK"
+        },
+        {
+          "atom_id": "01YYZTTZYEYPW6D7805P4CAG7S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV012K045SKDBX05ETB7D",
+          "slug": "bf11-spezifische-immunabwehr-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie erkennen Antikörper körperfremde Antigene so präzise trotz Millionen möglicher Erreger?",
+          "concept": "Jeder Y-förmige Antikörper besitzt variable Enden an beiden Armen, die räumlich wie Schlüssel und Schloss zu einem spezifischen Antigen passen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-spezifische-immunabwehr",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Y-förmige Antikörper besitzt variable Enden an beiden Armen, die räumlich wie Schlüssel und Schloss zu einem spezifischen Antigen passen.",
+              "Alle Antikörper im Blut haben exakt dieselbe Bindungsstelle für beliebige Nährstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV0134QK8CN02PCE1SJ2B",
+          "slug": "bf11-spezifische-immunabwehr-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie arbeiten humorale und zellvermittelte Immunantwort zusammen?",
+          "concept": "Humoral (Plasmazellen/Antikörper) fängt freie Erreger in Blut und Lymphe ab; zellvermittelt (T-Killerzellen) vernichtet bereits infizierte Körperzellen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-spezifische-immunabwehr",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Humoral (Plasmazellen/Antikörper) fängt freie Erreger in Blut und Lymphe ab; zellvermittelt (T-Killerzellen) vernichtet bereits infizierte Körperzellen.",
+              "Humoral zerstört nur rote Blutkörperchen, zellvermittelt baut neue Knochenzellen auf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV0146J34E5237SCRSE4B",
+          "slug": "bf11-spezifische-immunabwehr-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe die Schlüsselrolle von Makrophagen und T-Helferzellen als Aktivierungsschaltstelle der spezifischen Immunabwehr.",
+          "concept": "Makrophagen präsentieren Antigene; passende T-Helferzellen aktivieren per Botenstoffen sowohl B-Zellen/Plasmazellen als auch T-Killerzellen und Gedächtniszellen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-spezifische-immunabwehr",
+          "sample_solution": "Nach Aufnahme eines Erregers präsentiert ein Makrophage dessen Antigenbruchstücke. Eine dazu passende T-Helferzelle wird aktiviert und schüttet Botenstoffe aus, die einerseits B-Lymphocyten zu antikörperbildenden Plasmazellen (humoral) und andererseits cytotoxische T-Killerzellen (zellulär) zur Vermehrung anregen – begleitet von langlebigen Gedächtniszellen."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYH6DAMSAAMF6C70Y30",
+      "atom_uri": "urn:zam:atom:01YYZTTZYH6DAMSAAMF6C70Y30",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-immunisierung-impfschutz",
+      "title": "Aktive und passive Immunisierung & Impfentscheidungen",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-immunisierung-impfschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTZYGNKVB0RBJ8PFXHXAE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV015JB6GEM238X4N864Y",
+          "slug": "bf11-immunisierung-impfschutz-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann setzt man aktive und wann passive Immunisierung medizinisch sinnvoll ein?",
+          "concept": "Aktiv vorbeugend für langfristigen eigenen Schutz mit Gedächtniszellen; passiv im Akutfall nach Exposition für sofortigen Fremd-Antikörperschutz.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-immunisierung-impfschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktiv vorbeugend für langfristigen eigenen Schutz mit Gedächtniszellen; passiv im Akutfall nach Exposition für sofortigen Fremd-Antikörperschutz.",
+              "Passiv erzeugt lebenslange Gedächtniszellen, aktiv wirkt erst nach fünf Jahren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01617WX08S82SQSP3YP",
+          "slug": "bf11-immunisierung-impfschutz-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bewirkt die sekundäre Immunantwort nach einer Grundimmunisierung bei erneutem Erregerkontakt?",
+          "concept": "Vorhandene Gedächtniszellen starten viel schneller und erzeugen einen wesentlich höheren Antikörpertiter, der eine Erkrankung meist verhindert.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-immunisierung-impfschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vorhandene Gedächtniszellen starten viel schneller und erzeugen einen wesentlich höheren Antikörpertiter, der eine Erkrankung meist verhindert.",
+              "Die Antikörperzahl sinkt beim Zweitkontakt absichtlich unter den Ausgangswert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV0175GTGG0N7KVZACAET",
+          "slug": "bf11-immunisierung-impfschutz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beurteile die persönliche und gesellschaftliche Bedeutung von Schutzimpfungen (STIKO-Empfehlungen, Herdenimmunität, Impfmüdigkeit).",
+          "concept": "Eigenschutz durch Sekundärantwort plus Unterbrechung von Infektionsketten schützt Säuglinge und Immungeschwächte; Impfmüdigkeit reißt Lücken.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-immunisierung-impfschutz",
+          "sample_solution": "Schutzimpfungen trainieren das eigene Immunsystem sicher ohne volle Krankheitssymptome auf eine rasche Sekundärantwort. Zugleich senkt eine hohe Impfquote gemäß STIKO-Empfehlungen die Erregerzirkulation (Herdenimmunität) und bewahrt Menschen, die selbst nicht geimpft werden können – während Impfmüdigkeit zu neuen Ausbrüchen führt."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYJ1X0FA27B0TVKYSGW",
+      "atom_uri": "urn:zam:atom:01YYZTTZYJ1X0FA27B0TVKYSGW",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-hiv-retrovirus",
+      "title": "HIV und AIDS: Retrovirus, Therapieansätze und Schutz",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-hiv-retrovirus",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTZYH6DAMSAAMF6C70Y30"
+        },
+        {
+          "atom_id": "01YYZTTYZ58KC2XQGQ0F2D6MBX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV018ZM1KM4VCCK1YF9AE",
+          "slug": "bf11-hiv-retrovirus-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was leistet die Reverse Transkriptase bei einer HIV-Infektion?",
+          "concept": "Sie schreibt das RNA-Erbgut des Retrovirus innerhalb der befallenen T-Helferzelle in DNA um, die ins Wirtschromosom eingebaut wird.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-hiv-retrovirus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie schreibt das RNA-Erbgut des Retrovirus innerhalb der befallenen T-Helferzelle in DNA um, die ins Wirtschromosom eingebaut wird.",
+              "Sie verwandelt menschliche Erythrocyten in bakterielle Kokken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01911S0BW4XXZBQFA1P",
+          "slug": "bf11-hiv-retrovirus-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Übertragungswege bestehen für HIV – und welche Alltagskontakte sind völlig ungefährlich?",
+          "concept": "Übertragung über Blut, Sperma, Vaginal- bzw. Analsekret sowie Geburt/Stillen; Händeschütteln, Geschirr oder Schwimmbad übertragen kein HIV.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-hiv-retrovirus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Übertragung über Blut, Sperma, Vaginal- bzw. Analsekret sowie Geburt/Stillen; Händeschütteln, Geschirr oder Schwimmbad übertragen kein HIV.",
+              "Übertragung erfolgt vor allem durch gemeinsames Trinken aus Wassergläsern oder Mückenstiche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01A7ETF11MT3294CNBB",
+          "slug": "bf11-hiv-retrovirus-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum unbehandeltes HIV zu AIDS führt, welche Ansatzpunkte Kombinationsmedikamente nutzen und wie man sich wirksam schützt.",
+          "concept": "Zerstörung von CD4-T-Helferzellen legt die gesamte spezifische Abwehr lahm; ART-Blocker hemmen virale Enzyme mehrfach; Kondome/Tests/PrEP schützen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-hiv-retrovirus",
+          "sample_solution": "Da HIV bevorzugt CD4-T-Helferzellen zerstört, bricht bei Unterschreiten einer kritischen Zellzahl sowohl die humorale als auch die zelluläre Abwehr zusammen (AIDS). Moderne Dreifach-Kombinationstherapien blockieren gleichzeitig virale Schritte wie Reverse Transkriptase, Integrase und Protease, sodass Viruslast und Ansteckungsgefahr sinken; Kondome und offene Partnerkommunikation schützen zuverlässig."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYKTECHWQTTJ70MPB2X",
+      "atom_uri": "urn:zam:atom:01YYZTTZYKTECHWQTTJ70MPB2X",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-fehlreaktionen-blutgruppen",
+      "title": "Organabstoßung, Allergien, Autoimmunerkrankungen und Blutgruppen",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-fehlreaktionen-blutgruppen",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTZYGNKVB0RBJ8PFXHXAE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Immunologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01B8AJGWP1X10PG8E2W",
+          "slug": "bf11-fehlreaktionen-blutgruppen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet eine Allergie (Soforttyp) von einer Autoimmunerkrankung?",
+          "concept": "Allergie richtet sich überschießend gegen harmlose Umweltantigene (IgE → Histamin); Autoimmunerkrankung greift körpereigene Zellen an.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-fehlreaktionen-blutgruppen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Allergie richtet sich überschießend gegen harmlose Umweltantigene (IgE → Histamin); Autoimmunerkrankung greift körpereigene Zellen an.",
+              "Bei beiden Erkrankungen fehlen dem Menschen sämtliche Leukocyten und Antikörper vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01C16G4WYT9W5BG6EJG",
+          "slug": "bf11-fehlreaktionen-blutgruppen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Regel gilt im AB0-System für die sichere Transfusion von Erythrocytenkonzentraten?",
+          "concept": "Auf den Spender-Erythrocyten darf kein Antigen (A, B) sitzen, gegen das im Empfängerplasma passende Antikörper (Anti-A, Anti-B) vorhanden sind.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-fehlreaktionen-blutgruppen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf den Spender-Erythrocyten darf kein Antigen (A, B) sitzen, gegen das im Empfängerplasma passende Antikörper (Anti-A, Anti-B) vorhanden sind.",
+              "Empfänger der Gruppe 0 vertragen Spenderzellen aller Blutgruppen einschließlich AB."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01DHCQF0Q37QTBPXSYX",
+          "slug": "bf11-fehlreaktionen-blutgruppen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die immunologische Ursache von Organabstoßung und Rhesus-Unverträglichkeit sowie deren jeweilige Gegenmaßnahme.",
+          "concept": "Abstoßung entsteht durch fremde MHC-Merkmale (Therapie: Gewebematching + Immunsuppressiva); Rhesus-Sensibilisierung verhindert man per Anti-D-Prophylaxe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-fehlreaktionen-blutgruppen",
+          "sample_solution": "Bei Transplantaten erkennen T-Zellen fremde MHC-Oberflächenproteine des Spenders und greifen das Organ an, was Immunsuppressiva und sorgfältiger Gewebeabgleich abmildern. Bei Rhesus-Unverträglichkeit bilden Rh-negative Mütter nach Kontakt mit Rh-positivem kindlichen Blut Anti-D-Antikörper, weshalb eine rechtzeitige Anti-D-Prophylaxe spätere Schwangerschaften schützt."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYMAHZQHXKVVQ0V9SV7",
+      "atom_uri": "urn:zam:atom:01YYZTTZYMAHZQHXKVVQ0V9SV7",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-mikroskopieren",
+      "title": "Praktikum 8.1: Lichtmikroskop, Präparate, Zeichnen und Osmose",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikroskopieren",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYR1PYG31Y3QGZ0ME9F"
+        },
+        {
+          "atom_id": "01YYZTTYYT09N70EC52FP33XAG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01EDMB8J44Z3V7THJWA",
+          "slug": "bf11-prak-mikroskopieren-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Vergrößerungs- und Fokussierregel gilt stets beim Einstellen eines Lichtmikroskops?",
+          "concept": "Mit dem kleinsten Objektiv und Grobtrieb bei seitlichem Blick starten; nach Einschwenken des 40×-Objektivs nur noch den Feintrieb nutzen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikroskopieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit dem kleinsten Objektiv und Grobtrieb bei seitlichem Blick starten; nach Einschwenken des 40×-Objektivs nur noch den Feintrieb nutzen.",
+              "Immer direkt im 40×-Objektiv beginnen und den Objekttisch schnell ganz nach oben kurbeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01FQAMXFVQWM0XMA75N",
+          "slug": "bf11-prak-mikroskopieren-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gewinnst du aus einem zweidimensionalen mikroskopischen Schnittbild eine räumliche 3D-Vorstellung?",
+          "concept": "Durch langsames Durchfokussieren verschiedener Schärfeebenen mit dem Feintrieb und Vergleich von Quer- und Längsansichten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikroskopieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch langsames Durchfokussieren verschiedener Schärfeebenen mit dem Feintrieb und Vergleich von Quer- und Längsansichten.",
+              "Durch Schattieren der Zeichnung mit weichem Buntstift und Auslassen von Zellwänden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01G001MP75PVQPEFA0H",
+          "slug": "bf11-prak-mikroskopieren-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne die Regeln einer sauberen mikroskopischen Linienzeichnung und erkläre, wie du eine Plasmolyse live unter dem Mikroskop beobachtest.",
+          "concept": "Harter Bleistift, durchgezogene Linien ohne Schraffur, Realbild + Vergrößerung; Salzlösung am Deckglasrand anlegen und gegenüber mit Filterpapier ansaugen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikroskopieren",
+          "sample_solution": "Man zeichnet mit hartem Bleistift in klaren, durchgezogenen Linien exakt die beobachteten Zellstrukturen ohne Schattierung, notiert Objekt, Färbung und Gesamtvergrößerung (Okular · Objektiv) und beschriftet rechts mit parallelen Strichen. Für die Plasmolyse gibt man Salzlösung an eine Deckglasseite und saugt sie auf der Gegenseite mit Filterpapier unter das Präparat."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYN8VC8P17RC4JN22WB",
+      "atom_uri": "urn:zam:atom:01YYZTTZYN8VC8P17RC4JN22WB",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-mikrobiologie",
+      "title": "Praktikum 8.2 (Wahlbereich): Steriles Arbeiten und Biostatistik",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikrobiologie",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYJJ54QDCAKSR4VED72"
+        },
+        {
+          "atom_id": "01YYZTTYYV2TXE3RZ3GQR470SE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01H569D536KPZFGKQB9",
+          "slug": "bf11-prak-mikrobiologie-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum wählt man bei Verdünnungsreihen zum Ausplattieren jene Stufe, die etwa 30 bis 300 Kolonien liefert?",
+          "concept": "Dort liegen genügend Einzelkolonien getrennt vor, um statistisch verlässlich auszuzählen statt einen verschmolzenen Rasen zu zählen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikrobiologie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dort liegen genügend Einzelkolonien getrennt vor, um statistisch verlässlich auszuzählen statt einen verschmolzenen Rasen zu zählen.",
+              "Weil Bakterien bei weniger als 30 Kolonien überhaupt kein genetisches Material tragen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01J1F2AVTZBVBQ18G1G",
+          "slug": "bf11-prak-mikrobiologie-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wozu dienen Mittelwert und Standardabweichung bei der Auswertung paralleler Platten?",
+          "concept": "Der Mittelwert fasst Parallelen zusammen; die Standardabweichung misst die Streuung und zeigt die Präzision und Aussagekraft an.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikrobiologie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Mittelwert fasst Parallelen zusammen; die Standardabweichung misst die Streuung und zeigt die Präzision und Aussagekraft an.",
+              "Sie ersetzen das sterile Arbeiten sowie die anschließende Desinfektion vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01K89SWXSVTYP23367Q",
+          "slug": "bf11-prak-mikrobiologie-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die Grundregeln guter mikrobiologischer Technik vom Animpfen bis zur Entsorgung und rechne ein Beispiel mit 0,1 ml aus Stufe 10⁻⁴ und 65 KBE auf 1 ml Probe um.",
+          "concept": "Fläche desinfizieren, spaltbreit öffnen, abflammen, autoklavieren; 65 · 10 · 10⁴ = 6,5 · 10⁶ KBE/ml.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-mikrobiologie",
+          "sample_solution": "Sauberes mikrobiologisches Arbeiten erfordert Flächendesinfektion, Pipettierhilfe statt Mundpipettieren, spaltbreites Öffnen steriler Schalen, Abflammen von Impfösen und das Autoklavieren gebrauchter Kulturen. Bei 65 Kolonien auf 0,1 ml aus der Verdünnung 10⁻⁴ entspricht dies 65 · 10 = 650 KBE/ml Verdünnung und damit 6,5 · 10⁶ KBE/ml Ausgangssuspension."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYPZ2X4GW1XY7N87ET2",
+      "atom_uri": "urn:zam:atom:01YYZTTZYPZ2X4GW1XY7N87ET2",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-fotosynthese-elodea",
+      "title": "Praktikum 8.3: Fotosyntheseversuche mit Wasserpest (Elodea)",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-fotosynthese-elodea",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYJJ54QDCAKSR4VED72"
+        },
+        {
+          "atom_id": "01YYZTTYYW3KESXKHWG5NDRFQ5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01MDV52HBYHSC7HVMZ5",
+          "slug": "bf11-prak-fotosynthese-elodea-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu gibt man in einen Wasserpest-Versuch mit Elodea meist etwas Natriumhydrogencarbonat (NaHCO₃)?",
+          "concept": "Es liefert gelöstes Kohlenstoffdioxid (CO₂) als Rohstoff der Fotosynthese, damit kein CO₂-Mangel das Ergebnis deckelt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-fotosynthese-elodea",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es liefert gelöstes Kohlenstoffdioxid (CO₂) als Rohstoff der Fotosynthese, damit kein CO₂-Mangel das Ergebnis deckelt.",
+              "Es verdrängt den gesamten Sauerstoff aus dem Lichtspektrum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01N9WZGV23JXCZ616HW",
+          "slug": "bf11-prak-fotosynthese-elodea-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sinkt die Sauerstoffblasen-Rate der Wasserpest oberhalb von etwa 40 °C stark ab?",
+          "concept": "Die an der Fotosynthese beteiligten Enzyme denaturieren bei zu hoher Temperatur und verlieren ihre Raumstruktur.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-fotosynthese-elodea",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die an der Fotosynthese beteiligten Enzyme denaturieren bei zu hoher Temperatur und verlieren ihre Raumstruktur.",
+              "Wasserpest produziert oberhalb von 40 °C ausschließlich Methan statt Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01PE2V81H3DX9MWN2ZV",
+          "slug": "bf11-prak-fotosynthese-elodea-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe, wie die vier Außenfaktoren Lichtintensität, Lichtqualität, CO₂-Gehalt und Temperatur im Elodea-Versuch wirken und wie Wärmeabstrahlung kontrolliert wird.",
+          "concept": "Licht/CO₂ steigen bis zum Minimum/Sättigung; Blau/Rot treiben stärker als Grün; Temperatur zeigt Optimum; kühle LEDs oder Wärmeküvette trennen Licht von Hitze.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-fotosynthese-elodea",
+          "sample_solution": "Steigende Lichtintensität und CO₂-Versorgung erhöhen die O₂-Blasenrate je Minute jeweils bis zur Sättigung oder bis ein anderer Faktor begrenzend wirkt. Blaues und rotes Licht treiben die Rate deutlich stärker als grünes Licht, während die Temperatur bis zum Optimum ansteigt und danach abfällt; eine Wasserküvette oder LED-Lampe verhindert Fehlmessungen durch Erwärmung."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYQSY6R0Q6DNNK8C2PD",
+      "atom_uri": "urn:zam:atom:01YYZTTZYQSY6R0Q6DNNK8C2PD",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-blattfarbstoffe",
+      "title": "Praktikum 8.3: Blattfarbstoffe, Chromatografie und Fotometrie",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-blattfarbstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTZYPZ2X4GW1XY7N87ET2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01QQ0J1S7D01KXTWBFH",
+          "slug": "bf11-prak-blattfarbstoffe-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie berechnet man den Rf-Wert einer Farbstoffbande in der Chromatografie?",
+          "concept": "Rf = Laufstrecke des Farbstoffs (von Startlinie) geteilt durch Laufstrecke der Fließmittelfront (Werte zwischen 0 und 1).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-blattfarbstoffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rf = Laufstrecke des Farbstoffs (von Startlinie) geteilt durch Laufstrecke der Fließmittelfront (Werte zwischen 0 und 1).",
+              "Rf = Laufstrecke der Front multipliziert mit der Masse des Blatts in Gramm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01RMY5WB3KBBZ28FJX9",
+          "slug": "bf11-prak-blattfarbstoffe-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum erscheinen grüne Blätter durch das Absorptionsspektrum von Chlorophyll im Fotometer grün?",
+          "concept": "Chlorophyll a und b absorbieren stark im blauen und roten Licht, reflektieren und lassen grünes Licht um 540 nm jedoch durch („Grünlücke“).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-blattfarbstoffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Chlorophyll a und b absorbieren stark im blauen und roten Licht, reflektieren und lassen grünes Licht um 540 nm jedoch durch („Grünlücke“).",
+              "Chlorophyll absorbiert ausschließlich grünes Licht bei 540 nm und wirft blaues und rotes Licht zurück."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01SV6R2K0J2KANGP85A",
+          "slug": "bf11-prak-blattfarbstoffe-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den vollständigen Versuchsweg von der Blattpigment-Extraktion über die chromatografische Trennung bis zur Deutung des fotometrischen Spektrums.",
+          "concept": "Mörsern mit Sand/Aceton → Filtrieren → DC-Trennung nach Löslichkeit/Haftung (Carotin bis Chlorophyll b) → Fotometrie zeigt Blau-/Rotmaxima & Grünlücke.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-blattfarbstoffe",
+          "sample_solution": "Frische Blätter werden mit Quarzsand und Aceton im Mörser unter Sicherheitsvorgaben aufgeschlossen und filtriert. Auf der DC-Platte trennt das Laufmittel Carotinoide sowie Chlorophyll a und b nach unterschiedlichem Rf-Wert aufgrund von Polarität und Haftung. Im Fotometer belegt die geringe Absorption zwischen 500 nm und 580 nm die Grünlücke neben den Absorptionsmaxima im Blauen und Roten."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYRJ7CM67QB5W8X2ECH",
+      "atom_uri": "urn:zam:atom:01YYZTTZYRJ7CM67QB5W8X2ECH",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-umweltfaktoren",
+      "title": "Praktikum 8.4 (Wahlbereich): Gewässer-, Boden- und Schadstoffuntersuchung",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-umweltfaktoren",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYJJ54QDCAKSR4VED72"
+        },
+        {
+          "atom_id": "01YYZTTYYW3KESXKHWG5NDRFQ5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01TK7ZKJWV59M9S9DCP",
+          "slug": "bf11-prak-umweltfaktoren-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verraten Steinfliegenlarven gegenüber Schlammröhrenwürmern (Tubifex) im Saprobiensystem?",
+          "concept": "Steinfliegenlarven brauchen viel Sauerstoff und zeigen sauberes Wasser (Güteklasse I–II); Tubifex überwiegt bei starker organischer Belastung (III–IV).",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-umweltfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Steinfliegenlarven brauchen viel Sauerstoff und zeigen sauberes Wasser (Güteklasse I–II); Tubifex überwiegt bei starker organischer Belastung (III–IV).",
+              "Tubifex lebt nur in reinstem Trinkwasser, Steinfliegenlarven nur in ungeklärtem Industrieabwasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01V1M06MFQQH6VYER2S",
+          "slug": "bf11-prak-umweltfaktoren-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Tierschutzregeln gelten zwingend bei biologischen Gewässer- und Bodenuntersuchungen?",
+          "concept": "Wenige Organismen schonend entnehmen, kühl und feucht kurz bestimmen und rasch lebend am Fundort wieder aussetzen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-umweltfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenige Organismen schonend entnehmen, kühl und feucht kurz bestimmen und rasch lebend am Fundort wieder aussetzen.",
+              "Alle gefangenen Tiere werden grundsätzlich zur genaueren Untersuchung getrocknet und aufbewahrt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01WN3P6SANYT7BNRWFM",
+          "slug": "bf11-prak-umweltfaktoren-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Wald-, Wiesen- und Ackerboden anhand von Humus und Streuzersetzung und erkläre, wie Schadstoffwirkungen an Keimlingen statistisch abgesichert werden.",
+          "concept": "Waldboden: tiefe Streu-Zersetzungsschicht, hoher Humus, reiche Bodenfauna; Acker: häufiger Umbruch/Ernte; Schadstofftests brauchen Kontrolle + viele Samen mit Streuung.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-umweltfaktoren",
+          "sample_solution": "Ein ungestörter Waldboden weist mehrere Zersetzungsstufen von der Laubstreu bis zu dunklem Humus mit hoher Bodentier-Aktivität auf, während auf dem Acker durch Ernteentzug und Pflügen weniger Auflage bleibt. Im Labor prüft man Schadstoffe wie Tenside oder Schwermetalle gegen eine reine Wasserkontrolle mit ausreichend vielen Samen je Stufe und vergleicht Mittelwerte samt Standardabweichung."
+        }
+      ]
+    },
+    {
+      "id": "01YYZTTZYS2M6YFVQ4Z582W85H",
+      "atom_uri": "urn:zam:atom:01YYZTTZYS2M6YFVQ4Z582W85H",
+      "namespace": "zam-academy-biologie-fos-11",
+      "slug": "bf11-prak-pflanzensystematik",
+      "title": "Praktikum 8.5: Binäre Nomenklatur, Pflanzenfamilien und Zeigerpflanzen",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-pflanzensystematik",
+      "prerequisites": [
+        {
+          "atom_id": "01YYZTTYYN7F7ZK6R7CSXHDH9C"
+        },
+        {
+          "atom_id": "01YYZTTYYKXYJJT67DRP7MRC4C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-11",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb8",
+          "topic_title": "Biologisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01YYZTV01XC6SWS5DHNZ6C363K",
+          "slug": "bf11-prak-pflanzensystematik-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie ist ein wissenschaftlicher Pflanzenname nach den Regeln der binären Nomenklatur aufgebaut?",
+          "concept": "Erste Wort Gattung mit großem Anfangsbuchstaben, zweites Wort Artzusatz (Epitheton) klein geschrieben, ggf. gefolgt vom Autorenkürzel.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-pflanzensystematik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erste Wort Gattung mit großem Anfangsbuchstaben, zweites Wort Artzusatz (Epitheton) klein geschrieben, ggf. gefolgt vom Autorenkürzel.",
+              "Zuerst das deutsche Familienwort klein, danach die Blütenfarbe groß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01YBV5X5FM4YKH1VQKS",
+          "slug": "bf11-prak-pflanzensystematik-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "An welchen Merkmalen erkennst du Hülsenfrüchtler (Fabaceae) gegenüber Süßgräsern (Poaceae)?",
+          "concept": "Fabaceae: Schmetterlingsblüte, Hülsenfrucht, oft Knöllchenbakterien; Poaceae: runder hohler Halm mit Knoten und Ährchen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-pflanzensystematik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fabaceae: Schmetterlingsblüte, Hülsenfrucht, oft Knöllchenbakterien; Poaceae: runder hohler Halm mit Knoten und Ährchen.",
+              "Fabaceae haben vierkantige Stängel mit zweilippigen Blüten, Poaceae Korbblüten mit Pappus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01YYZTV01Z4P1KWEMS86E8QXA0",
+          "slug": "bf11-prak-pflanzensystematik-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne typische Erkennungsmerkmale für Brassicaceae, Asteraceae und Lamiaceae und erkläre den Aussagewert von Zeigerpflanzen im Freiland.",
+          "concept": "Brassicaceae: 4 Kreuzblätter/Schote; Asteraceae: Blütenkorb; Lamiaceae: 4-kantiger Stängel/Lippenblüte; Zeigerpflanzen zeigen Stickstoff, Kalk, Feuchte und Klima.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-11/#lesson=bf11-prak-pflanzensystematik",
+          "sample_solution": "Kreuzblütler (Brassicaceae wie Raps) zeigen vier freie kreuzförmige Kronblätter und eine Schote, Korbblütler (Asteraceae) viele Einzelblüten in einem Körbchen und Lippenblütler (Lamiaceae) vierkantige Stängel mit gegenständigen Blättern. Im Freiland belegen Zeigerpflanzen wie Brennnessel stickstoffreiche Böden oder Wiesensalbei kalktrockene Magerrasen, was Standortbewertungen direkt unterstützt."
+        }
+      ]
+    }
+  ]
+}

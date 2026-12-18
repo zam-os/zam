@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-12",
+  "source": "Thomas approved the mapping in the Claude Code desktop session for Academy PR #334 on 2026-12-12 with the words “Mapping approved”, answering “Do you approve the proposed card mapping as it is?”. The approval covers the proposal as written: 7 A rows (including the two eA successors for alternative splicing and bipedalism and the Grade 13 evolution and behaviour cells), no B rows and 9 C rows kept active.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "neighbouring_grade_review": "The two Grade 12 cells (Molekulargenetik, Gentechnik) and the two Grade 13 cells on evolution and behavioural ecology follow the old G8 curriculum. In the G9 LehrplanPLUS, evolution and behavioural ecology are taught in B12 LB 3 and LB 4, so their atomic items are proposed here; biodiversity items stay active for B13 LB 4. The Grade 11 cells on neurobiology and metabolism belong to B13 LB 2 and 3 and are not claimed. No other Academy package maps these four cells.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik-kvt.json",
+      "tile_id": "de-by:gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik",
+      "version": "2026.08.1",
+      "sha256": "7e4f5a24ab6457262092d3e0ad081a89a8f7f3d1229dac2c793ca02434f40000",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik-kvt.json",
+      "tile_id": "de-by:gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik",
+      "version": "2026.08.1",
+      "sha256": "5e6cc455951657c49e654184487b8dd9a461a6ab21c6b20bfaa11789f2192d3f",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation-kvt.json",
+      "tile_id": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "version": "2026.08.1",
+      "sha256": "2d3f3f06c0dde9f3d77448b3a276b557cf5e9d8e3f4696744a767bac9c67674f",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet-kvt.json",
+      "tile_id": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "version": "2026.08.1",
+      "sha256": "ff01e4ddb9648967f9518e503afdc81dd342c44ea66cbe9d6eb26b118f798d54",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik",
+      "de_by_id": "01K8GCF0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-replikation-pcr-temperaturschritte",
+      "reason": "Same atomic retrieval: the three temperature steps of a PCR cycle (denaturation, primer annealing, elongation) with their approximate temperatures; taught in B12 LB 2.3 for gA and eA."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik",
+      "de_by_id": "01K8GCF0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis (restriction-enzyme cloning with sticky ends, plasmids and selection, PCR, gel electrophoresis). Its parts are spread over several B12 lessons, and plasmid cloning with EcoRI is not named in the LehrplanPLUS; no single successor carries the whole prompt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik",
+      "de_by_id": "01K8GCF0000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-crispr-leit-rna",
+      "reason": "Same atomic retrieval: Cas9 finds its target through a guide RNA whose roughly 20 bases are complementary to the target sequence; CRISPR/Cas is the named technique in B12 LB 2.4."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-gentechnik-crispr-cas-pcr-stammzellen-bioethik",
+      "de_by_id": "01K8GCF0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis (PAM, NHEJ versus HDR, totipotent to multipotent stem cells, iPS cells, somatic versus germline therapy, Embryonenschutzgesetz) across three lessons; splitting it would spread one history over several cards."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik",
+      "de_by_id": "01K8GCE0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-replikation-pcr-polymerase-3-oh",
+      "reason": "Same atomic retrieval: DNA polymerase extends only at the free 3′-OH group, hence 5′→3′ synthesis; part of the replication mechanism in B12 LB 2.3."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik",
+      "de_by_id": "01K8GCE0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis of DNA structure and the whole replication fork (helicase, primase, leading and lagging strand, Okazaki fragments, ligase); no dedicated B successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik",
+      "de_by_id": "01K8GCE0000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-alternatives-spleissen-proteinvielfalt",
+      "reason": "Same atomic retrieval: alternative splicing lets one gene yield several proteins. In the G9 LehrplanPLUS this is eA content of B12 LB 2.1, so the successor atom binds track eA; gA learners would keep the history on an eA card."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-biologie-molekulargenetik-dna-proteinbiosynthese-epigenetik",
+      "de_by_id": "01K8GCE0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis of transcription, processing, genetic code, translation sites (A, P, E) and epigenetics across five lessons; it also asks for histone modification, which is eA-only."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-selektionsformen-disruptiv",
+      "reason": "Same atomic retrieval: the selection form that favours both extremes over the mean is disruptive selection. The old cell is named Grade 13 (G8); in the G9 LehrplanPLUS selection forms belong to B12 LB 3.2."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis of five evolution factors, three selection forms and allopatric speciation; it spans three lessons and lists isolation as a factor, which the B12 lessons treat within speciation."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-evolution-mensch-bipedie",
+      "reason": "Same atomic retrieval: upright bipedal walking evolved long before the large brain. Human evolution is eA content of B12 LB 3.1 in the G9 LehrplanPLUS, so the successor atom binds track eA."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis of bipedal anatomy, a named fossil sequence, Out of Africa and Neandertal introgression percentages; B12 eA teaches the principle without the full fossil list, so no whole successor exists."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b12-kooperation-altruismus-hamilton-regel",
+      "reason": "Same atomic retrieval: Hamilton's rule r · B > C as the condition under which kin selection favours altruism; taught in B12 LB 4 for gA and eA."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Multi-part synthesis (inclusive fitness, Hamilton's rule, haplodiploidy with r = 0,75, female choice, handicap and good-genes hypotheses) across three lessons; haplodiploidy is not named in B12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The three levels of biodiversity belong to B13 LB 4 (Ökologie und Biodiversität) in the G9 LehrplanPLUS; B12 only names biodiversity in general. Kept active for a later Biologie 13 package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Biodiversity crisis, drivers, ecosystem services and conservation belong to B13 LB 4.2 and 4.3; kept active for a later Biologie 13 package."
+    }
+  ]
+}

@@ -877,6 +877,11 @@ const SCHOOL_TYPE_NAMES: Readonly<Record<string, string>> = {
 };
 
 const SCHOOL_SUBJECT_NAMES: Readonly<Record<string, string>> = {
+  bwl: "Betriebswirtschaftslehre",
+  vwl: "Volkswirtschaftslehre",
+  kit: "Künstliche Intelligenz, Informatik und Technologie",
+  "gpug-fos": "Geschichte/Politik und Gesellschaft",
+  "gpug-bos": "Geschichte/Politik und Gesellschaft",
   wib: "Wirtschaft und Beruf",
   "englisch-2fs": "Englisch (2. Fremdsprache)",
   "franzoesisch-2fs": "Französisch (2. Fremdsprache)",

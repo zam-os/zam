@@ -1,0 +1,2756 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-fos-12",
+  "version": "2026.12.0",
+  "title": "Biologie 12 Fachoberschule (ZAM Academy)",
+  "description": "Biologie 12 nach LehrplanPLUS Bayern für ABU, Gesundheit und Sozialwesen.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-13T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/abu",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (ABU)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/g",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (GH)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/s",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (S)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/wasser/fluesse/zustand/naehrstoffe",
+      "label": "Umweltbundesamt · Nährstoffe in Flüssen",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://www.familienplanung.de/schwangerschaft/die-schwangerschaft/praenataldiagnostik/was-ist-praenataldiagnostik/",
+      "label": "BIÖG · Was ist Pränataldiagnostik?",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+      "label": "OpenStax · Lichtabhängige Reaktionen (Englisch)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems",
+      "label": "OpenStax · Energie in lebenden Systemen (Englisch)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-5-metabolic-states-of-the-body",
+      "label": "OpenStax · Fastenstoffwechsel (Englisch)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism",
+      "label": "OpenStax · Fettstoffwechsel (Englisch)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+      "label": "OpenStax · Grundlagen der DNA-Replikation (Englisch)",
+      "checked": "2026-12-13"
+    },
+    {
+      "uri": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "label": "OpenStax · Eukaryotische Zellen (Englisch)",
+      "checked": "2026-12-13"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9R81XQWH0S0VSRAMXGGWHG9",
+      "atom_uri": "urn:zam:atom:01M9R81XQWH0S0VSRAMXGGWHG9",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-erkenntnisweg",
+      "title": "Hypothesen und belastbare Daten",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-erkenntnisweg",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWGGKRHFHEC72DH08Z",
+          "slug": "bf12-erkenntnisweg-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vergleich prüft den Einfluss des Lichts auf das Wachstum?",
+          "concept": "Gleichartige Pflanzen unterscheiden sich gezielt nur im Lichtangebot.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-erkenntnisweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleichartige Pflanzen unterscheiden sich gezielt nur im Lichtangebot.",
+              "Die hellen Pflanzen bekommen zusätzlich mehr Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWNBYXQ8MKZ72BGWVA",
+          "slug": "bf12-erkenntnisweg-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wozu dient eine Kontrollgruppe?",
+          "concept": "Sie liefert unter vergleichbaren Bedingungen eine Bezugsgröße ohne den gezielt veränderten Einfluss.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-erkenntnisweg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie liefert unter vergleichbaren Bedingungen eine Bezugsgröße ohne den gezielt veränderten Einfluss.",
+              "Sie soll möglichst viele weitere Unterschiede zur Versuchsgruppe haben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW4XG1PNSFSXDA3JWG",
+          "slug": "bf12-erkenntnisweg-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Klasse untersucht die Keimung bei zwei Temperaturen. Im warmen Ansatz liegen 20 Samen, im kühlen 5. Vergleiche 16 und 4 gekeimte Samen und verbessere das Design.",
+          "concept": "Begründe die Hypothese, ändere gezielt einen Faktor und begrenze die Aussage auf das, was tatsächlich untersucht wurde.",
+          "sample_solution": "Beide Ansätze erreichen 80 %. Die absoluten Zahlen spiegeln hier die Gruppengrößen wider. Gleich große, mehrfach angesetzte Gruppen mit zufällig zugeteilten Samen und gleicher Feuchte liefern einen aussagekräftigeren Vergleich.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-erkenntnisweg"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW2HVMV3WMYJY3YVK5",
+      "atom_uri": "urn:zam:atom:01M9R81XQW2HVMV3WMYJY3YVK5",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-modelle-quellen",
+      "title": "Modelle, Quellen und begründete Urteile",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-modelle-quellen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWH0S0VSRAMXGGWHG9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWYBA4WY343DZ5WP3A",
+          "slug": "bf12-modelle-quellen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Darstellung eignet sich zum Vergleich zweier Messreihen über vier Zeitpunkte?",
+          "concept": "Ein Diagramm mit gemeinsamer Zeitachse und Legende.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-modelle-quellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Diagramm mit gemeinsamer Zeitachse und Legende.",
+              "Ein einzelnes Foto ohne Datum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWZEQRFJKF75GSGZ72",
+          "slug": "bf12-modelle-quellen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du eine gut überprüfbare biologische Behauptung?",
+          "concept": "Quelle, Methodik und Grenzen lassen sich nachvollziehen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-modelle-quellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Quelle, Methodik und Grenzen lassen sich nachvollziehen.",
+              "Ein hoher Bekanntheitsgrad reicht als Beleg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWZR4C6TPZYS7T6HH8",
+          "slug": "bf12-modelle-quellen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Hersteller schreibt: Unser Blühmix verdoppelt die Artenvielfalt. Formuliere eine faire Überschrift für einen Vortrag, sobald du weißt: Es wurde nur eine angelegte Fläche vor und nach der Aussaat gezählt.",
+          "concept": "Wähle Modell und Quelle nach der Frage; nenne Datengrundlage, Grenze und Wertmaßstab deines Urteils.",
+          "sample_solution": "Auf der beobachteten Fläche stieg die Zahl erfasster Arten nach der Aussaat. Ob der Mix die Ursache war, bleibt bei einer Fläche ohne Vergleich offen. Für eine Bewertung brauche ich mehrere Flächen, vergleichbare Erfassungszeiten und transparente Angaben zum Sponsoring.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-modelle-quellen"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW4R2EFQBSHF2GHJFM",
+      "atom_uri": "urn:zam:atom:01M9R81XQW4R2EFQBSHF2GHJFM",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-bildgebung",
+      "title": "Vom Organbild zum Zellmodell",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-bildgebung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW2HVMV3WMYJY3YVK5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb1",
+          "topic_title": "Denk- und Arbeitsweisen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWE6R2Q45T9NB6WN61",
+          "slug": "bf12-bildgebung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Darstellung eignet sich für die gefaltete Innenmembran eines Mitochondriums?",
+          "concept": "Ein TEM-Dünnschnitt mit Maßstab.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-bildgebung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein TEM-Dünnschnitt mit Maßstab.",
+              "Eine MRT-Aufnahme des gesamten Organs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWHQKA7MZSV09RK7DR",
+          "slug": "bf12-bildgebung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt ein REM typischerweise?",
+          "concept": "Die Oberfläche einer Probe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-bildgebung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Oberfläche einer Probe.",
+              "Den Bau der inneren Membranen eines unversehrten Organells."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW31X3ES8MZ0E5VC5E",
+          "slug": "bf12-bildgebung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Du erhältst ein Organbild und einen TEM-Ausschnitt daraus. Erkläre, warum beides für die Frage hilfreich ist, wie ein Muskelorgan aufgebaut ist.",
+          "concept": "Maßstab, Auflösung und Bildentstehung grenzen ein, was du aus einer Aufnahme schließen kannst.",
+          "sample_solution": "Das Organbild zeigt Lage und Grenzen des Muskels, der TEM-Ausschnitt Feinstrukturen ausgewählter Zellen. Ein lichtmikroskopischer Gewebeschnitt verbindet die Maßstäbe und zeigt, wie die Zellen im Verband angeordnet sind.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-bildgebung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWDV9DM9G86YAQX762",
+      "atom_uri": "urn:zam:atom:01M9R81XQWDV9DM9G86YAQX762",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-toleranz",
+      "title": "Umweltfaktoren, Toleranz und Boden",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-toleranz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWH0S0VSRAMXGGWHG9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWF2QMZ8ANSVZ67P15",
+          "slug": "bf12-toleranz-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum erhöht zusätzliches Phosphat bei starkem Stickstoffmangel den Ertrag oft nicht?",
+          "concept": "Der limitierende Faktor ist weiterhin knapp.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-toleranz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der limitierende Faktor ist weiterhin knapp.",
+              "Jeder Mineralstoff kann Stickstoff ersetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWY4DGJ0PNWKB3XTFR",
+          "slug": "bf12-toleranz-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet stenök bezogen auf einen Umweltfaktor?",
+          "concept": "Eine Art erträgt nur einen engen Bereich dieses Faktors.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-toleranz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Art erträgt nur einen engen Bereich dieses Faktors.",
+              "Eine Art erreicht bei allen Werten des Faktors ähnliche Leistung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWE1DXG6JBPNJCB85F",
+          "slug": "bf12-toleranz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Versuchswiese verliert nach einer Düngung zwei Arten, die bisher als Zeiger für nährstoffarme Böden galten. Entwickle eine Untersuchung, die Nährstoffwirkung und Konkurrenz unterscheidet.",
+          "concept": "Ertrag hängt von der Versorgung mit allen nötigen Faktoren und von deren Toleranzgrenzen ab.",
+          "sample_solution": "Vergleiche gedüngte und ungedüngte Parzellen jeweils mit und ohne dominante Konkurrenzpflanzen. Kontrolliere Wasser, Ausgangsvegetation und Jahreszeit. Fallen die Arten vor allem mit Konkurrenz aus, spricht das für eine indirekte Wirkung über stärkere Konkurrenten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-toleranz"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW9JBTJJGJD1E29MY4",
+      "atom_uri": "urn:zam:atom:01M9R81XQW9JBTJJGJD1E29MY4",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-wechselbeziehungen",
+      "title": "Artenbeziehungen, Pflanzengesellschaft und Sukzession",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-wechselbeziehungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWDV9DM9G86YAQX762"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWDXWJ31TWRP1TGEMY",
+          "slug": "bf12-wechselbeziehungen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Befund weist auf Verdrängung durch Konkurrenz hin?",
+          "concept": "Die Art wächst am feuchten Standort allein gut, gemeinsam mit einer anderen Art kaum.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-wechselbeziehungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Art wächst am feuchten Standort allein gut, gemeinsam mit einer anderen Art kaum.",
+              "Beide Gruppen derselben Art erhalten unterschiedlich viel Licht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWA6TAQETYEJ518KE7",
+          "slug": "bf12-wechselbeziehungen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch kann ökologische Potenz gegenüber physiologischer Potenz eingeschränkt sein?",
+          "concept": "Durch Konkurrenz unter natürlichen Bedingungen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-wechselbeziehungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Konkurrenz unter natürlichen Bedingungen.",
+              "Durch eine neue Definition der Temperatur."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW5PTFR2YPAD3BRD5F",
+          "slug": "bf12-wechselbeziehungen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Seeufer hat vor allem Röhricht, aber an einem anderen Abschnitt reicht Wald bis ans Wasser. Begründe, wie du die Verlandung beurteilst.",
+          "concept": "Erkläre das Vorkommen einer Art durch Umweltfaktoren und Beziehungen zu anderen Arten.",
+          "sample_solution": "Ich kartiere Vegetationszonen und Wassertiefen in mehreren Profilen und prüfe Sedimentaufbau sowie frühere Uferlinien. Wald am Ufer kann auch auf einen steilen oder gepflegten Uferabschnitt hinweisen. Einzelne Arten erlauben deshalb kein Urteil über den ganzen See.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-wechselbeziehungen"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWJ98Z26NW3SY0K135",
+      "atom_uri": "urn:zam:atom:01M9R81XQWJ98Z26NW3SY0K135",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-population",
+      "title": "Populationswachstum und Räuber–Beute",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-population",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW9JBTJJGJD1E29MY4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWA7JVYPM2C07E8HE9",
+          "slug": "bf12-population-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was spricht für dichteabhängige Regulation?",
+          "concept": "Bei größerem Bestand wird Nahrung pro Individuum knapper.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-population",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei größerem Bestand wird Nahrung pro Individuum knapper.",
+              "Ein Frost trifft jede Dichte in gleicher Stärke."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWF2N6VTCTCB44PK6R",
+          "slug": "bf12-population-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Population erreicht im einfachen Lotka–Volterra-Modell zuerst ihr Maximum?",
+          "concept": "Die Beutepopulation.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-population",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Beutepopulation.",
+              "Die Räuberpopulation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWNT9PQA5EWJD09T5Q",
+          "slug": "bf12-population-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem Freilandjahr sinken Räuber und Beute gleichzeitig nach einer Dürre. Erkläre, warum diese Beobachtung zum einfachen Lotka–Volterra-Modell allein nicht gut passt.",
+          "concept": "Rechne exponentiell nur für einen plausibel konstanten Faktor und prüfe bei Räuber–Beute-Kurven die Modellannahmen.",
+          "sample_solution": "Das Modell beschreibt gekoppelte, zeitversetzte Änderungen ohne starke äußere Störung. Dürre kann Ressourcen und Überleben beider Populationen gleichzeitig verändern. Zeitreihen mehrerer Jahre und Klimadaten helfen, die Wirkungen zu unterscheiden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-population"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWQH215GR7VWQ52TN5",
+      "atom_uri": "urn:zam:atom:01M9R81XQWQH215GR7VWQ52TN5",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-see-stoffkreise",
+      "title": "Nahrungsnetze, Jahreszeiten und Stoffkreisläufe",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-see-stoffkreise",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWJ98Z26NW3SY0K135"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWTTQ5VTV4T3MRP5SA",
+          "slug": "bf12-see-stoffkreise-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin zeigt der Pfeil zwischen Alge und Wasserfloh?",
+          "concept": "Von der Alge zum Wasserfloh.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-see-stoffkreise",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Alge zum Wasserfloh.",
+              "Vom Wasserfloh zur Alge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWQJ1XP19BWS8ZQDYQ",
+          "slug": "bf12-see-stoffkreise-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet den Energiefluss vom Stoffkreislauf?",
+          "concept": "Energie wird weitergegeben und als Wärme verteilt, während Stoffe mehrfach in den Kreislauf eingehen können.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-see-stoffkreise",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Energie wird weitergegeben und als Wärme verteilt, während Stoffe mehrfach in den Kreislauf eingehen können.",
+              "Energie kehrt vollständig zu den Produzenten zurück, Mineralstoffe verschwinden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW3FS15W10DQ2ZY9X0",
+          "slug": "bf12-see-stoffkreise-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Im Sommer misst du im Tiefenwasser weniger Sauerstoff als im Oberflächenwasser. Erkläre das Muster und prognostiziere eine mögliche Änderung nach Durchmischung.",
+          "concept": "Stoffe werden umgewandelt und wiederverwendet; Energie durchströmt das Nahrungsnetz und verteilt sich als Wärme.",
+          "sample_solution": "Im Tiefenwasser verbrauchen Destruenten Sauerstoff; durch Schichtung kommt wenig sauerstoffreiches Oberwasser nach. Nach der Durchmischung kann der Sauerstoff im Tiefenwasser steigen, zugleich können Nährstoffe nach oben gelangen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-see-stoffkreise"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW43RDN896CZX5PJNV",
+      "atom_uri": "urn:zam:atom:01M9R81XQW43RDN896CZX5PJNV",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-eutrophierung",
+      "title": "Eutrophierung und Abwasserreinigung",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-eutrophierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWQH215GR7VWQ52TN5"
+        },
+        {
+          "atom_id": "01M9R81XQWDV9DM9G86YAQX762"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Ökologie",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW2927FF12YBRP63GQ",
+          "slug": "bf12-eutrophierung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann nach einer Algenblüte der Sauerstoffgehalt fallen?",
+          "concept": "Der Abbau abgestorbener Biomasse verbraucht Sauerstoff.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-eutrophierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Abbau abgestorbener Biomasse verbraucht Sauerstoff.",
+              "Die Pflanzen entziehen dem Wasser dauerhaft alle Mineralstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWDQQQGXR1S2WVRP6V",
+          "slug": "bf12-eutrophierung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum hält ein Rechen gelöstes Phosphat kaum zurück?",
+          "concept": "Gelöste Ionen passieren eine mechanische Größentrennung für Grobstoffe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-eutrophierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelöste Ionen passieren eine mechanische Größentrennung für Grobstoffe.",
+              "Gelöste Ionen werden immer durch den Rechen abgebaut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWXYW7JAS6409BSDBF",
+          "slug": "bf12-eutrophierung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Hinter Ackerflächen tritt nach Starkregen besonders viel Phosphor im Bach auf. Begründe zwei Maßnahmen und eine Erfolgskontrolle.",
+          "concept": "Weniger Nährstoffeintrag bremst die Ursachen der Eutrophierung; jede Klärstufe hat einen anderen Trenn- oder Abbauzweck.",
+          "sample_solution": "Bewachsene Randstreifen und Winterbegrünung verringern den Eintrag durch Erosion. Je nach Bodenanalyse kommt angepasste Düngung hinzu. Vergleichbare Regenereignisse vor und nach der Maßnahme sowie Messstellen ober- und unterhalb des Eintrags stützen die Wirkungskontrolle.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-eutrophierung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWE6H6603Q93T0NSFV",
+      "atom_uri": "urn:zam:atom:01M9R81XQWE6H6603Q93T0NSFV",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-zelltypen",
+      "title": "Zelltypen, Organellen und Arbeitsteilung",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zelltypen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW4R2EFQBSHF2GHJFM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb3",
+          "topic_title": "Zellbiologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Zellbiologische Grundlagen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW251MBFQEYTPCYM0K",
+          "slug": "bf12-zelltypen-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Befund spricht besonders deutlich für eine eukaryotische Zelle?",
+          "concept": "Ein membranumhüllter Zellkern.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zelltypen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein membranumhüllter Zellkern.",
+              "Eine Zellmembran."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWM4YRWXTZX7C0GMNW",
+          "slug": "bf12-zelltypen-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sind Kompartimente wichtig?",
+          "concept": "Sie ermöglichen voneinander abgegrenzte Reaktionsräume.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zelltypen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ermöglichen voneinander abgegrenzte Reaktionsräume.",
+              "Sie gleichen alle chemischen Bedingungen innerhalb der Zelle an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWYKY66JQS1TXSE05C",
+          "slug": "bf12-zelltypen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übertrage das Prinzip Oberflächenvergrößerung von einem Wurzelhaar auf ein Mitochondrium und beschreibe den Unterschied der Aufgaben.",
+          "concept": "Verbinde Struktur, Kompartiment und Aufgabe; ordne Zellen über mehrere Merkmale zu.",
+          "sample_solution": "Das Wurzelhaar vergrößert die Kontaktfläche zum Boden für Wasser- und Mineralstoffaufnahme. Falten der inneren Mitochondrienmembran schaffen mehr Fläche für Atmungskette und ATP-Synthase. Beide vergrößern eine Funktionsfläche bei begrenztem Platz.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zelltypen"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWXRD79BNYGS8B7N3T",
+      "atom_uri": "urn:zam:atom:01M9R81XQWXRD79BNYGS8B7N3T",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-dna",
+      "title": "DNA, RNA und Verdopplung",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-dna",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW2HVMV3WMYJY3YVK5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWCSDRYQ0MBNCKDERV",
+          "slug": "bf12-dna-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was enthält ein DNA-Doppelstrang unmittelbar nach semikonservativer Replikation?",
+          "concept": "Einen alten und einen neu aufgebauten Strang.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-dna",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen alten und einen neu aufgebauten Strang.",
+              "Zwei alte oder zwei neue Stränge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW8F8CJSXT6VAWZJ62",
+          "slug": "bf12-dna-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Strukturmerkmal unterscheidet RNA chemisch von DNA?",
+          "concept": "RNA enthält Ribose und in der Regel Uracil.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-dna",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "RNA enthält Ribose und in der Regel Uracil.",
+              "RNA enthält Desoxyribose und in der Regel Thymin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWKZF0M90SE00FZ24W",
+          "slug": "bf12-dna-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nach einer Replikationsrunde liegt nur eine Hybridbande vor. Erkläre, welches Modell damit ausscheidet und welche Beobachtung in Runde zwei zusätzlich nötig ist.",
+          "concept": "Komplementäre Paarung erhält die Information; Antiparallelität bestimmt die Orientierung.",
+          "sample_solution": "Das konservative Modell ergäbe in Runde eins eine schwere und eine leichte Bande. In Runde zwei stützt eine zusätzliche leichte Bande neben der Hybridbande die semikonservative Erklärung gegenüber dem einfachen dispersiven Modell.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-dna"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW8ZHJ4JESGBTRETBZ",
+      "atom_uri": "urn:zam:atom:01M9R81XQW8ZHJ4JESGBTRETBZ",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-proteinbiosynthese",
+      "title": "Vom Gen zum funktionsfähigen Protein",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-proteinbiosynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWXRD79BNYGS8B7N3T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWWSH8P0XF45PZN2PH",
+          "slug": "bf12-proteinbiosynthese-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was erfährt ein Intron beim typischen eukaryotischen Spleißen?",
+          "concept": "Es wird aus der Vorläufer-RNA entfernt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wird aus der Vorläufer-RNA entfernt.",
+              "Es wird als zusätzliche Aminosäure eingebaut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW3KCK6VW0C5JMEZ36",
+          "slug": "bf12-proteinbiosynthese-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet die Redundanz des genetischen Codes?",
+          "concept": "Mehrere Codons können dieselbe Aminosäure codieren.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Codons können dieselbe Aminosäure codieren.",
+              "Jedes Codon codiert mehrere Aminosäuren gleichzeitig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWH8Z9BVP8QK7BNZ6V",
+          "slug": "bf12-proteinbiosynthese-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem vereinfachten Stoffwechselweg wandelt Enzym A Stoff X in Y und Enzym B Y in Z um. Begründe die Folgen eines Ausfalls von B für Y und Z.",
+          "concept": "Transkription erzeugt RNA; Translation liest die mRNA in Codons, bis ein Stoppcodon folgt.",
+          "sample_solution": "Y entsteht weiterhin durch A, wird aber vom fehlenden Enzym B nicht mehr zu Z umgesetzt. Daher kann sich Y anreichern und Z abnehmen, sofern keine anderen Abbau- oder Bildungswege einspringen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-proteinbiosynthese"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWV58KF3J4H9B75H7X",
+      "atom_uri": "urn:zam:atom:01M9R81XQWV58KF3J4H9B75H7X",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-genregulation",
+      "title": "Genregulation und Reaktionsnorm",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-genregulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW8ZHJ4JESGBTRETBZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW34256ZW5A64NK08D",
+          "slug": "bf12-genregulation-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ändert sich bei der kurzfristigen Repressorwirkung im Modell?",
+          "concept": "Die Transkriptionsaktivität der regulierten Gene.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-genregulation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Transkriptionsaktivität der regulierten Gene.",
+              "Die Reihenfolge der Basen in diesen Genen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW5F0MD4P7KT4Y0VJF",
+          "slug": "bf12-genregulation-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann ein Operon mehrere Gene gemeinsam regulieren?",
+          "concept": "Ein gemeinsam kontrollierter Abschnitt wird zusammen abgelesen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-genregulation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein gemeinsam kontrollierter Abschnitt wird zusammen abgelesen.",
+              "Alle beteiligten DNA-Abschnitte müssen zuerst mutieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWRWKQGX8YYPQ87CZC",
+          "slug": "bf12-genregulation-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Pflanzengeschwister desselben Genotyps zeigen bei unterschiedlichem Licht verschiedene Blattformen. Ordne den Befund ein und nenne einen geeigneten Vergleich für die nächste Generation.",
+          "concept": "Regulation ändert die Nutzung genetischer Information; eine Mutation ändert ihre materielle Grundlage.",
+          "sample_solution": "Der Befund passt zur Reaktionsnorm und einer lichtbedingten Modifikation. Ziehe Nachkommen beider Gruppen unter vergleichbaren Lichtbedingungen auf und prüfe, ob der Unterschied verschwindet. Ein bleibender Unterschied erforderte zusätzliche Erklärungen und Daten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-genregulation"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWJ38RH7NE9AZFEZTJ",
+      "atom_uri": "urn:zam:atom:01M9R81XQWJ38RH7NE9AZFEZTJ",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-zellteilung",
+      "title": "Chromosomen, Mitose und Meiose",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellteilung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWXRD79BNYGS8B7N3T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW23YSJZ6Q92FXCD12",
+          "slug": "bf12-zellteilung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was trennt sich in der Meiose I?",
+          "concept": "Homologe Chromosomen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellteilung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Homologe Chromosomen.",
+              "Je zwei Schwesterchromatiden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW2AC2BJ72REQWQ3TN",
+          "slug": "bf12-zellteilung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum erhöht die S-Phase die Chromatidzahl ohne die Chromosomenzahl zu erhöhen?",
+          "concept": "Je zwei Schwesterchromatiden bleiben an einem Centromerbereich verbunden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellteilung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Je zwei Schwesterchromatiden bleiben an einem Centromerbereich verbunden.",
+              "Homologe Chromosomen verschmelzen zu einem einzigen DNA-Strang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWDFNDT1QMW9B7GPF7",
+          "slug": "bf12-zellteilung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Mitose und Meiose so, dass du erklären kannst, warum zwei Geschwister trotz derselben Eltern genetisch verschieden sind.",
+          "concept": "Mitose erhält den Chromosomensatz, Meiose halbiert ihn durch die Trennung homologer Chromosomen.",
+          "sample_solution": "Bei der Mitose entstehen im Regelfall genetisch weitgehend identische Tochterkerne. Die Meiose mischt durch Crossing-over und unabhängige Verteilung die elterlichen Varianten; bei der Befruchtung kommen zusätzlich unterschiedliche Keimzellen zusammen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellteilung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWY8YAZJ2BSFKT9D42",
+      "atom_uri": "urn:zam:atom:01M9R81XQWY8YAZJ2BSFKT9D42",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-mutation",
+      "title": "Mutationsebenen und ihre Folgen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mutation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW8ZHJ4JESGBTRETBZ"
+        },
+        {
+          "atom_id": "01M9R81XQWJ38RH7NE9AZFEZTJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW9VEEDNTPH203R8BC",
+          "slug": "bf12-mutation-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Veränderung ist eine Genommutation?",
+          "concept": "Ein zusätzliches Chromosom 21.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mutation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein zusätzliches Chromosom 21.",
+              "Ein Basenaustausch in einem Gen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWXNY5SS0CHVRE4HJT",
+          "slug": "bf12-mutation-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet Keimbahnmutationen von somatischen Mutationen?",
+          "concept": "Keimbahnmutationen können über Keimzellen vererbt werden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mutation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keimbahnmutationen können über Keimzellen vererbt werden.",
+              "Somatische Mutationen werden immer über Keimzellen vererbt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWP87CZY73H4NP113F",
+          "slug": "bf12-mutation-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Karyogramm ist unauffällig, dennoch wird ein vererbter Enzymdefekt vermutet. Erkläre, was das Karyogramm prüft und welche Erklärung offenbleibt.",
+          "concept": "Bestimme, ob Sequenz, Chromosomenstruktur oder Chromosomenzahl betroffen sind, und leite erst danach mögliche Folgen ab.",
+          "sample_solution": "Das Karyogramm zeigt Zahl und größere Strukturen der Chromosomen. Eine Punktmutation oder kleine Sequenzänderung in einem Gen kann trotzdem die Aminosäurefolge und damit die Enzymfunktion verändern.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mutation"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWWN6Z7PCWRXCAGY8T",
+      "atom_uri": "urn:zam:atom:01M9R81XQWWN6Z7PCWRXCAGY8T",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-mendel",
+      "title": "Kreuzungsquadrate und Blutgruppen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mendel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWJ38RH7NE9AZFEZTJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW5S067J6XHF024R4G",
+          "slug": "bf12-mendel-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie groß ist P(aa) bei Aa × Aa unter den Mendel-Annahmen?",
+          "concept": "1/4.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mendel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1/4.",
+              "1/2."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW1PDHCSKVDS3WMYJ0",
+          "slug": "bf12-mendel-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Kodominanz am AB0-Beispiel?",
+          "concept": "Iᴬ und Iᴮ sind im Phänotyp AB beide erkennbar.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mendel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Iᴬ und Iᴮ sind im Phänotyp AB beide erkennbar.",
+              "Iᴬ und Iᴮ führen gemeinsam zum Phänotyp 0."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW1JRQ5D9J14PV3Y1Z",
+          "slug": "bf12-mendel-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bei AaBb × AaBb sollen Individuen A zeigen und bb tragen. Berechne die Wahrscheinlichkeit bei unabhängiger Verteilung und vollständiger Dominanz.",
+          "concept": "Schreibe zuerst die Keimzelltypen auf. Multipliziere Einzelwahrscheinlichkeiten nur bei unabhängigen Ereignissen.",
+          "sample_solution": "Der dominante A-Phänotyp entsteht bei AA oder Aa mit P = 3/4. bb hat P = 1/4. Bei unabhängiger Verteilung beträgt die gemeinsame Wahrscheinlichkeit 3/16.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mendel"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW7C6ST9HA89APYTRQ",
+      "atom_uri": "urn:zam:atom:01M9R81XQW7C6ST9HA89APYTRQ",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-stammbaum",
+      "title": "Stammbäume als Hypothesentest",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammbaum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWJ38RH7NE9AZFEZTJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW0NY4GJ2M9QWNJTHV",
+          "slug": "bf12-stammbaum-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei unauffällige Träger Aa haben bereits ein betroffenes Kind aa. Wie groß ist P(aa) für ein weiteres Kind im Modell?",
+          "concept": "25 %.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammbaum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "25 %.",
+              "0 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWHZDXNERTP4AYQ10F",
+          "slug": "bf12-stammbaum-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches direkte Übertragungsmuster widerspricht im XX/XY-Modell einem X-chromosomalen Erbgang?",
+          "concept": "Die Übertragung desselben väterlichen X auf einen Sohn.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammbaum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Übertragung desselben väterlichen X auf einen Sohn.",
+              "Die Übertragung eines väterlichen X auf eine Tochter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW9595AM1GJWQAMPNE",
+          "slug": "bf12-stammbaum-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Unter den Kindern zweier Träger Aa ist ein Kind nachweislich phänotypisch unauffällig. Berechne seine Trägerwahrscheinlichkeit für das vollständig penetrante Modell.",
+          "concept": "Begründe einen Erbgang mit Gegenproben und nenne die Bedingungen deiner Wahrscheinlichkeitsaussage.",
+          "sample_solution": "Die drei verbleibenden Felder sind AA, Aa, Aa. Zwei davon sind Träger, somit beträgt die bedingte Wahrscheinlichkeit 2/3.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammbaum"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWVF0T6HTN2WRMHX62",
+      "atom_uri": "urn:zam:atom:01M9R81XQWVF0T6HTN2WRMHX62",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-diagnostik",
+      "title": "Genetische Diagnostik und begründete Entscheidungen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-diagnostik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWY8YAZJ2BSFKT9D42"
+        },
+        {
+          "atom_id": "01M9R81XQW7C6ST9HA89APYTRQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb4",
+          "topic_title": "Genetik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Genetik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb2",
+          "topic_title": "Genetik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWZY8RNVAYAMAJRD4F",
+          "slug": "bf12-diagnostik-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was leistet ein nichtinvasives Screening typischerweise?",
+          "concept": "Es gibt Hinweise auf bestimmte untersuchte Abweichungen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-diagnostik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es gibt Hinweise auf bestimmte untersuchte Abweichungen.",
+              "Es beweist sämtliche genetischen Eigenschaften des Kindes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW2S4W07483P34CWW9",
+          "slug": "bf12-diagnostik-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt die Lage von Banden nach einer DNA-Trennung im Modell?",
+          "concept": "Unterschiede im Laufverhalten der Fragmente, oft in Verbindung mit ihrer Länge.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-diagnostik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unterschiede im Laufverhalten der Fragmente, oft in Verbindung mit ihrer Länge.",
+              "Die vollständige Basensequenz jedes Fragments."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW1FKD1DQJ3QSNVE6E",
+          "slug": "bf12-diagnostik-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Person möchte möglichst früh Gewissheit, die andere fürchtet Belastung durch missverständliche Ergebnisse. Formuliere zwei sachliche Fragen und erkläre einen Wertkonflikt.",
+          "concept": "Prüfe zuerst, was ein Befund aussagt; begründe danach ein Urteil mit medizinischen und ethischen Kriterien.",
+          "sample_solution": "Ich frage, was der Test erkennen kann und welche Folgeschritte bei einem auffälligen Befund möglich sind. Frühere Information kann Vorbereitung erleichtern, aber unklare Hinweise können belasten; Selbstbestimmung umfasst auch, auf bestimmte Informationen zu verzichten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-diagnostik"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWHSPX9MD2QZ6T5PVY",
+      "atom_uri": "urn:zam:atom:01M9R81XQWHSPX9MD2QZ6T5PVY",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-enzyme",
+      "title": "Enzymwirkung, Temperatur und Sättigung",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-enzyme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW8ZHJ4JESGBTRETBZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb5",
+          "topic_title": "Enzyme"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.1",
+          "topic_title": "Enzyme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Genetik des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW36PNS0TY021Q1GDP",
+          "slug": "bf12-enzyme-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ändert ein Enzym im Energieschema?",
+          "concept": "Die Aktivierungsenergie sinkt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-enzyme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Aktivierungsenergie sinkt.",
+              "Die Energie der Produkte steigt immer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWCP8RNE4BVW0D4AYR",
+          "slug": "bf12-enzyme-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann die RGT-Regel bei hohen Temperaturen versagen?",
+          "concept": "Wärme kann die räumliche Struktur und damit die Aktivität des Enzyms verändern.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-enzyme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wärme kann die räumliche Struktur und damit die Aktivität des Enzyms verändern.",
+              "Hohe Temperatur verschiebt die Aktivierungsenergie grundsätzlich für jedes Enzym auf null."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWAX17M4FPPP6QQMV3",
+          "slug": "bf12-enzyme-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bei pH 3 ist ein Enzym langsam. Nach Rückkehr zu pH 7 erreicht es wieder die alte Rate. Begründe, welche Erklärung dadurch plausibler wird und welche Kontrolle hilft.",
+          "concept": "Enzymaktivität hängt von der Belegung und vom Zustand des aktiven Zentrums ab.",
+          "sample_solution": "Eine reversible Änderung von Ladung oder Bindung ist plausibler als bleibende Denaturierung. Eine gleich alte Probe, die bei pH 7 bleibt, zeigt, ob die Vergleichsrate unabhängig vom pH stabil ist.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-enzyme"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW2GMCDHZCP243A4DT",
+      "atom_uri": "urn:zam:atom:01M9R81XQW2GMCDHZCP243A4DT",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-hemmung",
+      "title": "Enzymhemmung und Rückkopplung",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-hemmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWHSPX9MD2QZ6T5PVY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb5",
+          "topic_title": "Enzyme"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.1",
+          "topic_title": "Enzyme",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWN2QW5MN36ADAMP8F",
+          "slug": "bf12-hemmung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was passt zum kompetitiven Modell?",
+          "concept": "Substrat und Hemmstoff konkurrieren um die Bindung im aktiven Zentrum.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-hemmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Substrat und Hemmstoff konkurrieren um die Bindung im aktiven Zentrum.",
+              "Der Hemmstoff bindet stets dauerhaft außerhalb des aktiven Zentrums."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW3DG31S2VBSZC9NM6",
+          "slug": "bf12-hemmung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du eine Endprodukthemmung?",
+          "concept": "Ein Produkt bremst einen früheren Schritt seines eigenen Bildungswegs.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-hemmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Produkt bremst einen früheren Schritt seines eigenen Bildungswegs.",
+              "Das Produkt beschleunigt ausschließlich seinen unmittelbar folgenden Abbau."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWV3M9TFKQE00DQJTF",
+          "slug": "bf12-hemmung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wenn viel Endprodukt eines Reaktionswegs vorliegt, bildet eine Zelle davon weniger neu. Erkläre den Regelkreis und den Vorteil bei schwankendem Bedarf.",
+          "concept": "Vergleiche Bindungsort, Umkehrbarkeit und die Wirkung bei hohem Substratangebot.",
+          "sample_solution": "Das Produkt bremst ein früheres Enzym. Bei sinkender Produktmenge lässt die Hemmung nach, der Durchsatz kann steigen. Dadurch passt sich die Bildung an den Bedarf an und spart Ausgangsstoffe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-hemmung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWC14CK3FAVB35GS9V",
+      "atom_uri": "urn:zam:atom:01M9R81XQWC14CK3FAVB35GS9V",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-pflanzentransport",
+      "title": "Leitbündel, Blattbau und Fotosyntheserate",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-pflanzentransport",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWDV9DM9G86YAQX762"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb6",
+          "topic_title": "Fotosynthese"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.2",
+          "topic_title": "Fotosynthese",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWZCGC7N8T0N85H8CG",
+          "slug": "bf12-pflanzentransport-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich Xylem und Phloem?",
+          "concept": "Xylem liefert Wasser und Mineralstoffe, Phloem verteilt Assimilate zwischen Quellen und Senken.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-pflanzentransport",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Xylem liefert Wasser und Mineralstoffe, Phloem verteilt Assimilate zwischen Quellen und Senken.",
+              "Xylem transportiert vor allem Zucker, Phloem Wasser zur Blattspitze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWC1JSVKEYEZR5PNVJ",
+          "slug": "bf12-pflanzentransport-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt ein Wirkungsspektrum der Fotosynthese?",
+          "concept": "Wie wirksam unterschiedliche Wellenlängen die Fotosynthese antreiben.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-pflanzentransport",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie wirksam unterschiedliche Wellenlängen die Fotosynthese antreiben.",
+              "Nur wie stark ein isolierter Farbstoff Licht absorbiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWPCCR0H0F1E4M1NMZ",
+          "slug": "bf12-pflanzentransport-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bewerte die Aussage, mehr Licht steigere in einem trockenen Bestand stets den Ertrag. Nenne einen Gegenbefund und erkläre ihn.",
+          "concept": "Erkläre die Rate im Zusammenhang mit Gastransport, Wasserhaushalt und dem jeweils begrenzenden Faktor.",
+          "sample_solution": "Wenn die Spaltöffnungen bei Trockenheit weitgehend geschlossen sind, steigt die Rate trotz zusätzlichem Licht wenig. Die CO₂-Zufuhr ist begrenzt; Messungen der Rate bei vergleichbarer Wasserversorgung helfen, den Effekt zu prüfen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-pflanzentransport"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW7F1Y0VNQH0AYGDB2",
+      "atom_uri": "urn:zam:atom:01M9R81XQW7F1Y0VNQH0AYGDB2",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-fotosynthese",
+      "title": "Lichtreaktion und Calvin-Zyklus",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fotosynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW2HVMV3WMYJY3YVK5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb6",
+          "topic_title": "Fotosynthese"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.2",
+          "topic_title": "Fotosynthese",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Zellbiologische Grundlagen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWYSXV218QVB05195B",
+          "slug": "bf12-fotosynthese-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woher kommt der abgegebene Sauerstoff?",
+          "concept": "Aus Wasser, das in der Lichtreaktion gespalten wird.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fotosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Wasser, das in der Lichtreaktion gespalten wird.",
+              "Aus den Kohlenstoffatomen des CO₂."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW78E1PZPT3VYF157J",
+          "slug": "bf12-fotosynthese-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist die Nettofunktion des Calvin-Zyklus?",
+          "concept": "Fixierten Kohlenstoff unter Nutzung von ATP und NADPH in organische Stoffe überführen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fotosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fixierten Kohlenstoff unter Nutzung von ATP und NADPH in organische Stoffe überführen.",
+              "Wasser spalten und den dabei entstehenden Sauerstoff fixieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWRKTGCN3YCTH8G8YG",
+          "slug": "bf12-fotosynthese-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Stoff blockiert den Elektronentransport im Chloroplasten. Begründe, warum auch der Aufbau von Triosephosphat sinken kann.",
+          "concept": "Die Lichtreaktion liefert ATP und NADPH; der Calvin-Zyklus nutzt beide zum Aufbau organischer Stoffe.",
+          "sample_solution": "Weniger Elektronen erreichen NADP⁺ und der Aufbau des Protonengradienten kann sinken. Dann fehlen NADPH zur Reduktion und ATP für Schritte des Calvin-Zyklus. Deshalb nimmt der Aufbau organischer Verbindungen trotz vorhandenem CO₂ ab.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fotosynthese"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWZC11GCEZMX4CF5HQ",
+      "atom_uri": "urn:zam:atom:01M9R81XQWZC11GCEZMX4CF5HQ",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-c3-c4-cam",
+      "title": "C₃-, C₄- und CAM-Pflanzen",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-c3-c4-cam",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW7F1Y0VNQH0AYGDB2"
+        },
+        {
+          "atom_id": "01M9R81XQWC14CK3FAVB35GS9V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb6",
+          "topic_title": "Fotosynthese"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.2",
+          "topic_title": "Fotosynthese",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWGTQ3XNZCAWP6J5W8",
+          "slug": "bf12-c3-c4-cam-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Merkmal kennzeichnet CAM?",
+          "concept": "CO₂-Aufnahme überwiegend nachts, Calvin-Zyklus tagsüber.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-c3-c4-cam",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CO₂-Aufnahme überwiegend nachts, Calvin-Zyklus tagsüber.",
+              "Vorfixierung und Calvin-Zyklus in verschiedenen Blattzellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW1NJVGYM6QV5XYD9T",
+          "slug": "bf12-c3-c4-cam-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verringert der C₄-Weg die Photorespiration?",
+          "concept": "Er erhöht das CO₂-Angebot in der Umgebung von Rubisco.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-c3-c4-cam",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er erhöht das CO₂-Angebot in der Umgebung von Rubisco.",
+              "Er ersetzt den Calvin-Zyklus durch Nachtatmung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWC7HVWZE6XB89V6B5",
+          "slug": "bf12-c3-c4-cam-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe, warum CAM bei trockenem Klima günstig sein kann und weshalb der Vorteil nicht automatisch höchstes Wachstum bedeutet.",
+          "concept": "C₄ trennt die CO₂-Vorfixierung und den Calvin-Zyklus räumlich, CAM trennt sie zeitlich.",
+          "sample_solution": "Nächtliche Aufnahme spart Wasser, wenn die Verdunstungsbelastung geringer ist. Der Vorrat an gespeicherten organischen Säuren und die Dauer der Aufnahme sind begrenzt, daher kann der tägliche Kohlenstoffgewinn klein bleiben.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-c3-c4-cam"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWZY72V3PJTQ0DBNBN",
+      "atom_uri": "urn:zam:atom:01M9R81XQWZY72V3PJTQ0DBNBN",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-zellatmung",
+      "title": "Zellatmung, Gärung und ATP-Bilanz",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellatmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWHSPX9MD2QZ6T5PVY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb7",
+          "topic_title": "Stoffwechsel und Ernährung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.3",
+          "topic_title": "Dissimilation und Ernährung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Zellbiologische Grundlagen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW8DJ94RQK3DWD8XCB",
+          "slug": "bf12-zellatmung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche direkte Aufgabe erfüllt Gärung nach der Glykolyse?",
+          "concept": "Sie regeneriert NAD⁺.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellatmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie regeneriert NAD⁺.",
+              "Sie liefert den größten Teil des mitochondrialen ATP."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWWZK5VDQR95QP591E",
+          "slug": "bf12-zellatmung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was treibt die mitochondriale ATP-Synthase an?",
+          "concept": "Der Rückfluss von Protonen entlang ihres elektrochemischen Gradienten.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellatmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Rückfluss von Protonen entlang ihres elektrochemischen Gradienten.",
+              "Der direkte Durchtritt von Glucose durch die ATP-Synthase."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW7F9XGSGEDE6H5SBG",
+          "slug": "bf12-zellatmung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Zelle besitzt weiterhin Glucose, bekommt aber keinen Sauerstoff. Erkläre, weshalb ATP rasch knapp wird und wie die Zelle im Modell kurzfristig weiter ATP bilden kann.",
+          "concept": "Sauerstoff hält die Atmungskette als Endakzeptor in Gang; Gärung regeneriert NAD⁺ mit kleiner ATP-Ausbeute.",
+          "sample_solution": "Die Atmungskette verliert ihren Endakzeptor, ihr Protonengradient schwindet und die mitochondriale ATP-Synthese sinkt. Wenn die Zelle NAD⁺ durch Gärung regeneriert, kann sie mit Glykolyse je Glucose weiterhin netto 2 ATP bereitstellen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-zellatmung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW0J4MSY3BFWJ4914Q",
+      "atom_uri": "urn:zam:atom:01M9R81XQW0J4MSY3BFWJ4914Q",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-nahrung",
+      "title": "Verdauung, Resorption und Nährstoffbilanz",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-nahrung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWHSPX9MD2QZ6T5PVY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb7",
+          "topic_title": "Stoffwechsel und Ernährung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb4.3",
+          "topic_title": "Dissimilation und Ernährung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW2T8V9VRPZS7533BQ",
+          "slug": "bf12-nahrung-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum erleichtert Galle den Fettabbau?",
+          "concept": "Kleinere Fetttröpfchen bieten Lipasen mehr Kontaktfläche.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-nahrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kleinere Fetttröpfchen bieten Lipasen mehr Kontaktfläche.",
+              "Galle ersetzt alle Fett spaltenden Enzyme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW7S7A6TW95551QMNW",
+          "slug": "bf12-nahrung-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Resorption?",
+          "concept": "Übertritt aufnehmbarer Stoffe aus dem Darm in Blut oder Lymphe.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-nahrung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Übertritt aufnehmbarer Stoffe aus dem Darm in Blut oder Lymphe.",
+              "Ausschließlich mechanische Zerkleinerung der Nahrung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWT8T7RB3KDN5PS49B",
+          "slug": "bf12-nahrung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei modellhafte Mittagsmenüs liefern gleich viel Energie, eines besteht fast nur aus süßem Gebäck. Nenne zwei Kriterien für eine ausgewogene Wochenplanung und begründe den Vergleich.",
+          "concept": "Verdauung zerlegt Nahrung, Resorption überführt die Bausteine in Körperflüssigkeiten.",
+          "sample_solution": "Gleiche Energie bedeutet nicht gleiche Versorgung mit Protein, Ballaststoffen, Vitaminen und Mineralstoffen. Ich würde Vielfalt und Nährstoffdichte über die Woche prüfen, etwa verschiedene Gemüse-, Getreide- und Proteinquellen einplanen und die Portionen an die Aktivität anpassen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-nahrung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWN9VTENQFHZM1TN89",
+      "atom_uri": "urn:zam:atom:01M9R81XQWN9VTENQFHZM1TN89",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-fastenstoffwechsel",
+      "title": "Fette, Proteine und Glucose im Fastenstoffwechsel",
+      "domain": "biologie/lb7",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fastenstoffwechsel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWZY72V3PJTQ0DBNBN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb7",
+          "topic_title": "Stoffwechsel und Ernährung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechsel",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWE327RMWD2PXPD45Y",
+          "slug": "bf12-fastenstoffwechsel-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Stoff kann direkt als Ausgangsstoff für die Glucoseneubildung dienen?",
+          "concept": "Glycerol.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fastenstoffwechsel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Glycerol.",
+              "Acetyl-CoA aus geradzahligen Fettsäuren als Netto-Glucosequelle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWBN4K9JADB13C6RDJ",
+          "slug": "bf12-fastenstoffwechsel-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe hat die β‑Oxidation?",
+          "concept": "Fettsäuren schrittweise abbauen und dabei Acetyl-CoA bilden.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fastenstoffwechsel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fettsäuren schrittweise abbauen und dabei Acetyl-CoA bilden.",
+              "Kohlenstoff aus Fettsäuren direkt zu Glucose zusammensetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWZFNFAQJB7HBJQFAA",
+          "slug": "bf12-fastenstoffwechsel-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum bei längerer niedriger Zufuhr im Modell Glucose für rote Blutkörperchen bereitstehen muss, obwohl Ketonkörper verfügbar sind.",
+          "concept": "Unterscheide Glucoseneubildung, Fettsäureabbau und Bereitstellung von Ketonkörpern.",
+          "sample_solution": "Erythrozyten fehlen Mitochondrien; sie können Ketonkörper nicht über mitochondriale Wege als Brennstoff nutzen. Glykolyse liefert im Zellplasma ATP, deshalb benötigen sie weiterhin Glucose aus dem Blut.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-fastenstoffwechsel"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW3N7KNYQWNDM3GB51",
+      "atom_uri": "urn:zam:atom:01M9R81XQW3N7KNYQWNDM3GB51",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-selektion",
+      "title": "Variation, Selektion und Artbildung",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-selektion",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQWY8YAZJ2BSFKT9D42"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb8",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Der Mensch als Evolutionsfaktor",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWHC0FJ7CS921CFDGP",
+          "slug": "bf12-selektion-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann spricht der Befund unmittelbar für Selektion?",
+          "concept": "Eine erbliche Variante führt in einer Umwelt im Mittel zu mehr Nachkommen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-selektion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine erbliche Variante führt in einer Umwelt im Mittel zu mehr Nachkommen.",
+              "Ein Individuum ändert im Training seine Muskelmasse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW152QHYVPY5JG7SNC",
+          "slug": "bf12-selektion-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet genetische Drift von Selektion?",
+          "concept": "Drift ist eine zufällige Häufigkeitsänderung, Selektion folgt Unterschieden im Fortpflanzungserfolg.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-selektion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Drift ist eine zufällige Häufigkeitsänderung, Selektion folgt Unterschieden im Fortpflanzungserfolg.",
+              "Drift wirkt nur bei großen Populationen, Selektion nur bei kleinen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWFE687H4KG5A2G0AT",
+          "slug": "bf12-selektion-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Auf einer kleinen Insel steigt eine seltene Farbvariante nach einem Sturm stark an. Entwickle einen Test, der Selektion und Drift als Erklärungen unterscheidet.",
+          "concept": "Variation entsteht ohne Zielvorgabe; Selektion, Drift und Genfluss verändern ihre Verteilung.",
+          "sample_solution": "Vergleiche, ob sich Überleben und Nachkommenzahl wiederholt mit der Farbe ändern, und erfasse die Ausgangsgrößen. Eine nur in einer kleinen Restgruppe auftretende Verschiebung ohne Zusammenhang mit dem Merkmal passt zu Drift.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-selektion"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW73JJVNAQVNX51YCG",
+      "atom_uri": "urn:zam:atom:01M9R81XQW73JJVNAQVNX51YCG",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-evolutionsbelege",
+      "title": "Homologie und Abstammungsbäume",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-evolutionsbelege",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW3N7KNYQWNDM3GB51"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb8",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWN46PBJAC4A5746P5",
+          "slug": "bf12-evolutionsbelege-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sind Menschenarm und Walflipper homolog?",
+          "concept": "Ihr entsprechender knöcherner Grundbauplan geht auf gemeinsame Abstammung zurück.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-evolutionsbelege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihr entsprechender knöcherner Grundbauplan geht auf gemeinsame Abstammung zurück.",
+              "Ihre äußere Form ist in jeder Hinsicht gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWQFFR4WKMDNHYF0Q7",
+          "slug": "bf12-evolutionsbelege-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was liest du an einem inneren Knoten eines Kladogramms ab?",
+          "concept": "Den hypothetischen gemeinsamen Vorfahren der von dort ausgehenden Linien.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-evolutionsbelege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den hypothetischen gemeinsamen Vorfahren der von dort ausgehenden Linien.",
+              "Die äußerlich ähnlichste der heutigen Arten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWNHBATASH29AHRRG2",
+          "slug": "bf12-evolutionsbelege-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine einzelne kurze Sequenz ergibt mehr Übereinstimmung zwischen A und C, mehrere unabhängige Bau- und Genmerkmale sprechen für A und B. Begründe, wie du die Stammbaumhypothese prüfst.",
+          "concept": "Vergleiche mehrere unabhängige Merkmale und lies Verwandtschaft am gemeinsamen Vorfahren ab.",
+          "sample_solution": "Ich prüfe, ob homologe Positionen und vergleichbare Marker vorliegen, und untersuche zusätzliche unabhängige Merkmale. Ein kurzer Ausschnitt kann zufällig ähnlich sein. Ich stelle Alternativbäume und ihre Unterstützung gegenüber.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-evolutionsbelege"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQWR69RAQYNPWC3RCS3",
+      "atom_uri": "urn:zam:atom:01M9R81XQWR69RAQYNPWC3RCS3",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-stammesgeschichte",
+      "title": "Frühes Leben, Endosymbiose und Aussterben",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammesgeschichte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW73JJVNAQVNX51YCG"
+        },
+        {
+          "atom_id": "01M9R81XQWZY72V3PJTQ0DBNBN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb8",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQWEK1XC4E15CXNF59Y",
+          "slug": "bf12-stammesgeschichte-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Befund stützt die Endosymbiontentheorie?",
+          "concept": "Mitochondrien besitzen eigene DNA mit Hinweisen auf bakterielle Verwandtschaft.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammesgeschichte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mitochondrien besitzen eigene DNA mit Hinweisen auf bakterielle Verwandtschaft.",
+              "Alle Organellen sind größer als Bakterien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQW078E1QAY7PHT269V",
+          "slug": "bf12-stammesgeschichte-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Mosaikmerkmal-Befund bei einem Fossil?",
+          "concept": "Eine Kombination von Merkmalen, die verschiedene Entwicklungsstadien oder Gruppen vergleichen lässt.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammesgeschichte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Kombination von Merkmalen, die verschiedene Entwicklungsstadien oder Gruppen vergleichen lässt.",
+              "Der Beweis, dass das Fossil zwingend der direkte Vorfahr aller späteren Linien war."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWXYTR6FVR14S51FSW",
+          "slug": "bf12-stammesgeschichte-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem Erdfrühzeitmodell entstehen Aminosäuren. Bewerte die Behauptung, damit sei die Entstehung der ersten Zelle bewiesen.",
+          "concept": "Ein Modellbefund zeigt, was möglich ist; mehrere unabhängige Spuren stützen eine Rekonstruktion historischer Ereignisse.",
+          "sample_solution": "Der Befund zeigt die Bildung von Bausteinen unter den angenommenen Bedingungen. Eine Zelle erfordert zusätzlich unter anderem abgegrenzte Stoffwechselprozesse und vererbbare Information. Die frühere Umwelt und der tatsächliche Weg bleiben nur teilweise rekonstruierbar.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-stammesgeschichte"
+        }
+      ]
+    },
+    {
+      "id": "01M9R81XQW6BY9J62G1C6HW8J7",
+      "atom_uri": "urn:zam:atom:01M9R81XQW6BY9J62G1C6HW8J7",
+      "namespace": "zam-academy-biologie-fos-12",
+      "slug": "bf12-mensch-umwelt",
+      "title": "Der Mensch als Evolutionsfaktor",
+      "domain": "biologie/lb8",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mensch-umwelt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R81XQW3N7KNYQWNDM3GB51"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-fos-12",
+          "topic_code": "lb8",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "GH",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "subject": "biologie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Der Mensch als Evolutionsfaktor",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R81XQW93R4607WY3BYRF1P",
+          "slug": "bf12-mensch-umwelt-kern-1",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Beispiel zeigt unbeabsichtigte Selektion?",
+          "concept": "Eine bereits vorhandene Pflanzenvariante hinterlässt nach einer Umweltänderung häufiger Nachkommen.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mensch-umwelt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine bereits vorhandene Pflanzenvariante hinterlässt nach einer Umweltänderung häufiger Nachkommen.",
+              "In einer Zelle wird gezielt eine DNA-Variante erzeugt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWVKJ22BDKJ2D2VS07",
+          "slug": "bf12-mensch-umwelt-kern-2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kann Fragmentierung Evolution beeinflussen?",
+          "concept": "Sie kann Genfluss verringern und in kleinen Teilpopulationen Zufallseffekte verstärken.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mensch-umwelt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann Genfluss verringern und in kleinen Teilpopulationen Zufallseffekte verstärken.",
+              "Sie lässt die DNA aller Individuen sofort in gleicher Weise mutieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9R81XQWJAJJ24BY7ERTWWAA",
+          "slug": "bf12-mensch-umwelt-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Plane eine Erfolgskontrolle für eine neue Hecke zwischen zwei Wiesen und beschreibe eine begründete eigene Handlung.",
+          "concept": "Unterscheide direkte Eingriffe in die Erbinformation von Veränderungen der Umwelt und des damit verbundenen Selektionsdrucks.",
+          "sample_solution": "Ich erfasse vor und nach dem Pflanzen dieselben Zielarten und ihre Bewegungen an beiden Wiesen und an einem ähnlichen unverbundenen Vergleichsort. Persönlich kann ich eine heimische, strukturreiche Begrünung unterstützen, weil sie Rückzugsräume und Wege für geeignete Arten schafft.",
+          "source_link": "https://academy.zam-os.org/biologie-fos-12/#lesson=bf12-mensch-umwelt"
+        }
+      ]
+    }
+  ]
+}

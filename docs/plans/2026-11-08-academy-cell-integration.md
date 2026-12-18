@@ -9,8 +9,8 @@ Academy authors follow is `AGENTS.md` in `zam-os/zam-academy`.
 
 ## Where it stands
 
-ZAM 0.71.0 bundles 176 Academy cells and 52 active `de-by:` school cells
-(47 Gymnasium, 4 Realschule, 1 BOS). There are 171 legacy school-cell
+ZAM 0.72.0 bundles 256 Academy cells and 11 active `de-by:` school cells
+(6 Gymnasium, 4 Realschule, 1 BOS). There are 212 legacy school-cell
 snapshots. From 0.71.0 a school cell retires as soon as a bundled Academy
 course covers its school type, grade and subject.
 
@@ -54,14 +54,12 @@ course covers its school type, grade and subject.
 
 ## Replacing a school cell
 
-A school cell is replaced once an Academy cell covers its place and Thomas
-has approved the mapping. Its A/B cards then move to the successors. Its C
-cards keep their history and stay active for learners who hold them. Then
-the school cell leaves the bundle, as with Englisch 8 in #470 or Chemie 8 in #465. Move its
-fixture to `tests/fixtures/legacy/`, drop its import from `bundled-cells.ts`,
-and test that discovery no longer offers it. Retiring a cell is a separate
-decision by Thomas for each cell. An approved mapping does not retire the
-cell by itself.
+When an Academy course covers the same school type, grade and subject, move
+the school fixture to `tests/fixtures/legacy/`, drop its import from
+`bundled-cells.ts` and test that discovery no longer offers it. Approved A/B
+transfers take effect on course installation. Existing C cards stay active
+unless explicitly retired. A `retire-with-cell` approval applies on library
+upgrade even if the learner never takes the course (M052).
 
 ## Open
 
@@ -98,8 +96,12 @@ cell by itself.
   0.64.0–0.70.0. Thomas approved the French 9 and Latin 10 mappings the same
   day (zam-os/zam-academy#292); Informatik 9 Gymnasium's sample solution was
   fixed upstream (zam-os/zam-academy#293).
-- [ ] Continue replacing the 52 active `de-by:` school cells (47 Gymnasium,
-  4 Realschule, 1 BOS). Gymnasium keeps Geography 6, 8 and 9, Biology 7,
-  Informatics 8 and Optics 8, and the Grade 11–13 cells without an Academy
-  course. Realschule keeps business accounting 8, economics and law 10 and
-  the two optics pilots; BOS keeps optics 10.
+- [x] Bundle 80 new courses in 0.72.0 and update three existing ones.
+  Archive the last 41 Gymnasium school cells for Grades 11–13. The new
+  courses add 61 transfers and Physics 11 adds the Grade 13 time dilation
+  transfer. M052 applies the four approved `retire-with-cell` decisions
+  in Economics and Law for Grades 11 and 13.
+- [ ] Continue replacing the 11 remaining school cells where applicable.
+  Gymnasium keeps Geography 6, 8 and 9, Biology 7, Informatics 8 and Optics 8.
+  Realschule keeps business accounting 8, economics and law 10 and the two
+  optics pilots. BOS keeps optics 10.

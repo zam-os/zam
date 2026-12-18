@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-11",
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume-kvt.json",
+      "tile_id": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "version": "2026.08.1",
+      "sha256": "3d0e96ce1408da81a243b9755463635f2232704882b373271799758de3eb326b",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra-kvt.json",
+      "tile_id": "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+      "version": "2026.08.1",
+      "sha256": "37919cb12ea2e5ba52efbb2b203fda0a4b01521354bab9504df021bd2d74de90",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur-kvt.json",
+      "tile_id": "de-by:gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur",
+      "version": "2026.08.1",
+      "sha256": "f31f88e3bbcce9aa6b51cf530ed8da301f86c76b97283595ea2f0b4b97fbb35e",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns-kvt.json",
+      "tile_id": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",
+      "version": "2026.08.1",
+      "sha256": "a5064db7e5053ae347b82ee3e357425f9134f6de3a28e56fceb446e2242b45ae",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns-kvt.json"
+    }
+  ],
+  "existing_transfers": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+      "de_by_id": "01K8GBA0000000000000000J03",
+      "owner": "informatik-gymnasium-11",
+      "academy_slug": "inf11-dijkstra-begriff"
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur",
+      "de_by_id": "01K8GC90000000000000000J03",
+      "owner": "informatik-gymnasium-11",
+      "academy_slug": "inf11-signaturen-begriff"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J01",
+      "category": "A",
+      "academy_slug": "inf12-rekursion-stapelueberlauf",
+      "action": "replace",
+      "reason": "Same consequence when the base case is never reached."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound prompt mixes the recursion model, factorial and asymptotic comparisons. The new retrievals are smaller."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J03",
+      "category": "A",
+      "academy_slug": "inf12-stapel-warteschlange-lifo",
+      "action": "replace",
+      "reason": "Same LIFO retrieval for a stack."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume",
+      "de_by_id": "01K8GA90000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound prompt combines lists, stack, queue and tree traversal. Its history cannot be split."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+      "de_by_id": "01K8GBA0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Formal complexity of merge sort exceeds the Grade 12 learning areas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+      "de_by_id": "01K8GBA0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Formal complexity and the compound sorting comparison exceed the Grade 12 learning areas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-informatik-sortieralgorithmen-komplexitaet-graphen-dijkstra",
+      "de_by_id": "01K8GBA0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound prompt combines breadth-first search, adjacency lists and formal Dijkstra complexity with depth-first search."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur",
+      "de_by_id": "01K8GC90000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "RSA factoring is a more specific retrieval than evaluating security objectives and measures."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur",
+      "de_by_id": "01K8GC90000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The complete mathematical RSA procedure is outside the Grade 12 learning areas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-kryptographie-rsa-diffie-hellman-digitale-signatur",
+      "de_by_id": "01K8GC90000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound prompt also requires signature mechanics, hash properties and PKI."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",
+      "de_by_id": "01K8GC80000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The OSI-specific routing retrieval belongs with network models."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",
+      "de_by_id": "01K8GC80000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This compound OSI, IP, subnet and routing prompt belongs with network models."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",
+      "de_by_id": "01K8GC80000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "TCP handshake flags are outside the Grade 12 learning areas."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",
+      "de_by_id": "01K8GC80000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound DNS and transport-protocol prompt is outside the Grade 12 learning areas."
+    }
+  ],
+  "neighbouring_grade_review": [
+    {
+      "grade": 10,
+      "decision": "Grade 10 inventoried the old recursion and data structures tile. Grade 12 owns the two approved atomic transfers for stack overflow and LIFO. Both compound retrievals stay active."
+    },
+    {
+      "grade": 11,
+      "decision": "The Grade 11 mapping owns the Dijkstra-weight card and the signature card already transferred to that package. Its SQL tile remains with Grade 11. Broad graph and sorting prompts stay active."
+    },
+    {
+      "grade": 13,
+      "decision": "Formal languages and computability tiles belong to Grade 13."
+    }
+  ],
+  "summary": {
+    "A": 2,
+    "B": 0,
+    "C": 12
+  },
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #331, 2026-12-11 (Europe/Berlin): “Freigabe der Kartenübernahmen erteilt. Du darfst als Admin mergen.” Approval covers the two proposed A rows only."
+}

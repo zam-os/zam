@@ -1,0 +1,1636 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:latein-gymnasium-12",
+  "title": "Latein 12 Gymnasium",
+  "description": "Philosophie, römische Satire und Arbeit am Originaltext für das Grund- und Leistungsfach am bayerischen Gymnasium.",
+  "version": "2026.12.1",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/grundlegend",
+      "label": "LehrplanPLUS · Latein 12 gA",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/erhoeht",
+      "label": "LehrplanPLUS · Latein 12 eA",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+      "label": "Cicero · Tusculanae disputationes, Buch 5",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/nd1.shtml",
+      "label": "Cicero · De natura deorum, Buch 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/fin1.shtml",
+      "label": "Cicero · De finibus, Buch 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/fin3.shtml",
+      "label": "Cicero · De finibus, Buch 3",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/off3.shtml",
+      "label": "Cicero · De officiis, Buch 3",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml",
+      "label": "Seneca · Epistulae morales 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.lateinlex.de/?call=Puc&permalink=Sen_epist_5_47",
+      "label": "Seneca · Epistulae morales 47",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
+      "label": "Lukrez · De rerum natura, Buch 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/horace/carm1.shtml",
+      "label": "Horaz · Carmina, Buch 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/horace/serm1.shtml",
+      "label": "Horaz · Sermones, Buch 1",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/catullus.shtml",
+      "label": "Catull · Carmina",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/petronius1.html",
+      "label": "Petron · Satyrica",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "checked": "2026-12-10"
+    },
+    {
+      "uri": "https://fr.wikisource.org/wiki/Le_Bourgeois_gentilhomme/%C3%89dition_Louandre,_1910/Acte_II",
+      "label": "Molière · Le Bourgeois gentilhomme, Akt II (Wikisource)",
+      "checked": "2026-12-10"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9GRSSP6GAX9Z5M22DBQM0ZF",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6GAX9Z5M22DBQM0ZF",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-sokratische-wende",
+      "title": "Von der Naturfrage zur Lebensführung",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-sokratische-wende",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6TC8Z12Q2JGX1MPSF",
+          "slug": "l12-sokratische-wende-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient der Weg e caelo → in domus?",
+          "concept": "Er macht den Wechsel von Naturfragen zur Ethik anschaulich.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-sokratische-wende",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er macht den Wechsel von Naturfragen zur Ethik anschaulich.",
+              "Er beschreibt Sokrates’ Reise vom Land in die Stadt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6HNN2ME805VWZG444",
+          "slug": "l12-sokratische-wende-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze coegit de vita et moribus … quaerere und erkläre die Personifikation.",
+          "concept": "„Er zwang sie, nach Leben, Sitten sowie guten und schlechten Dingen zu fragen.“ Cicero behandelt die Philosophie als handelnde Person und inszeniert damit einen Themenwechsel.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-sokratische-wende",
+          "sample_solution": "„Er zwang sie, nach Leben, Sitten sowie guten und schlechten Dingen zu fragen.“ Cicero behandelt die Philosophie als handelnde Person und inszeniert damit einen Themenwechsel."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP609AYP2V5XGAS7K5D",
+      "atom_uri": "urn:zam:atom:01M9GRSSP609AYP2V5XGAS7K5D",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-cicero-skepsis",
+      "title": "Cicero prüft konkurrierende Stimmen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-skepsis",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP65CPGYAZ6DGG755R9",
+          "slug": "l12-cicero-skepsis-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was behauptet Cicero im Auszug?",
+          "concept": "Ein sicheres Merkmal kann fehlen, auch wenn es Wahrheit gibt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-skepsis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein sicheres Merkmal kann fehlen, auch wenn es Wahrheit gibt.",
+              "Wahrheit ist grundsätzlich unmöglich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6XV0QPQSBFPATWF7T",
+          "slug": "l12-cicero-skepsis-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze tanta similitudine, ut … nulla insit … nota und bestimme ut.",
+          "concept": "„Bei so großer Ähnlichkeit, dass ihnen kein sicheres Kennzeichen zum Urteilen und Zustimmen innewohnt.“ ut leitet nach tanta einen Konsekutivsatz ein.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-skepsis",
+          "sample_solution": "„Bei so großer Ähnlichkeit, dass ihnen kein sicheres Kennzeichen zum Urteilen und Zustimmen innewohnt.“ ut leitet nach tanta einen Konsekutivsatz ein."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6NYFNRQ3517BGFMG5",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6NYFNRQ3517BGFMG5",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-cicero-epikur",
+      "title": "Was meint Epikur mit Lust?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-epikur",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6GAX9Z5M22DBQM0ZF",
+          "type": "soft",
+          "rationale": "Baut auf „Von der Naturfrage zur Lebensführung“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP665ACTYSZ7N5GGSK6",
+          "slug": "l12-cicero-epikur-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum lehnt Torquatus manche angenehme Handlung ab?",
+          "concept": "Weil ihr größere Schmerzen folgen können.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-epikur",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil ihr größere Schmerzen folgen können.",
+              "Weil er jede Form von Lust für schlecht hält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6XKW1M0R5S1D5X3SK",
+          "slug": "l12-cicero-epikur-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze die Aussage ab sed quia und erkläre Torquatus’ Maßstab.",
+          "concept": "„Sondern weil große Schmerzen denen folgen, die Lust nicht mit Vernunft zu verfolgen wissen.“ Entscheidend ist, ob der Genuss langfristig Schmerz oder Unruhe nach sich zieht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-epikur",
+          "sample_solution": "„Sondern weil große Schmerzen denen folgen, die Lust nicht mit Vernunft zu verfolgen wissen.“ Entscheidend ist, ob der Genuss langfristig Schmerz oder Unruhe nach sich zieht."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6CXD839WJQVDY56P9",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6CXD839WJQVDY56P9",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-cicero-stoa",
+      "title": "Cato und das Leben nach der Natur",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-stoa",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6GAX9Z5M22DBQM0ZF",
+          "type": "soft",
+          "rationale": "Baut auf „Von der Naturfrage zur Lebensführung“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6Y3QN19XPGYCF2JDC",
+          "slug": "l12-cicero-stoa-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran hängt der moralische Wert in Catos Darstellung?",
+          "concept": "An der vernünftigen und tugendhaften Haltung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-stoa",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der vernünftigen und tugendhaften Haltung.",
+              "Am Erfolg und am Besitz, den eine Handlung verschafft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6P8JRE33A7W05597W",
+          "slug": "l12-cicero-stoa-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze den Ausschnitt und bestimme quod.",
+          "concept": "„Sittlich gute Handlungen und das Sittliche selbst, das allein zu den Gütern gerechnet wird.“ Quod ist ein Relativpronomen und bezieht sich auf ipsum honestum.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-stoa",
+          "sample_solution": "„Sittlich gute Handlungen und das Sittliche selbst, das allein zu den Gütern gerechnet wird.“ Quod ist ein Relativpronomen und bezieht sich auf ipsum honestum."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP69MAT2WK94C2AJPGN",
+      "atom_uri": "urn:zam:atom:01M9GRSSP69MAT2WK94C2AJPGN",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-cicero-pflichten",
+      "title": "Kann Unrecht wirklich nützen?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-pflichten",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6CXD839WJQVDY56P9",
+          "type": "soft",
+          "rationale": "Baut auf „Cato und das Leben nach der Natur“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP607VC4CFZ21NA1XXP",
+          "slug": "l12-cicero-pflichten-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie löst Cicero in De officiis den scheinbaren Konflikt zwischen honestum und utile?",
+          "concept": "Wahrer Nutzen ist mit sittlich gutem Handeln vereinbar; Verwerfliches kann nie wahrhaft nützen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-pflichten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wahrer Nutzen ist mit sittlich gutem Handeln vereinbar; Verwerfliches kann nie wahrhaft nützen.",
+              "Ein genügend großer Gewinn macht auch eine ungerechte Handlung sittlich gut."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GCC0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9GRSSP605E0EZXG9JYNJW37",
+          "slug": "l12-cicero-pflichten-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze den Ausschnitt und erkläre, woran du den scheinbaren Nutzen erkennst.",
+          "concept": "„Es bleibe also dabei, dass Verwerfliches niemals nützlich ist, auch dann nicht, wenn du erreichst, was du für nützlich hältst.“ Putes markiert den subjektiven Eindruck.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-cicero-pflichten",
+          "sample_solution": "„Es bleibe also dabei, dass Verwerfliches niemals nützlich ist, auch dann nicht, wenn du erreichst, was du für nützlich hältst.“ Putes markiert den subjektiven Eindruck."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6M0NGG64MMKWNWBFG",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6M0NGG64MMKWNWBFG",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-seneca-zeit",
+      "title": "Seneca fordert seine Zeit zurück",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-zeit",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6QXJ2QRXTHPJAG8R5",
+          "slug": "l12-seneca-zeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Funktion hat die Wiederholung quaedam?",
+          "concept": "Sie macht drei Weisen des Zeitverlusts als Reihe erkennbar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-zeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie macht drei Weisen des Zeitverlusts als Reihe erkennbar.",
+              "Sie benennt drei verschiedene Besitzer derselben Uhr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6YTYNE2C4DQPTSDTJ",
+          "slug": "l12-seneca-zeit-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze vindica te tibi und erläutere, warum „Nimm dein Leben selbst in die Hand“ zugleich treffend und weniger bildhaft ist.",
+          "concept": "„Fordere dich für dich selbst zurück.“ Die freiere Übertragung bewahrt die Selbstbestimmung, verliert aber den Besitz- und Rechtsklang von vindicare.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-zeit",
+          "sample_solution": "„Fordere dich für dich selbst zurück.“ Die freiere Übertragung bewahrt die Selbstbestimmung, verliert aber den Besitz- und Rechtsklang von vindicare."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6SZ9PG6FHB31S6084",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6SZ9PG6FHB31S6084",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-seneca-menschenbild",
+      "title": "Menschenwürde und Unfreiheit bei Seneca",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-menschenbild",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6M0NGG64MMKWNWBFG",
+          "type": "soft",
+          "rationale": "Baut auf „Seneca fordert seine Zeit zurück“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP67KYKVG52FT2PAXYR",
+          "slug": "l12-seneca-menschenbild-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Wirkung hat der Wechsel servi sunt / immo?",
+          "concept": "Der Brief inszeniert Einwand und wiederholte Korrektur.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-menschenbild",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Brief inszeniert Einwand und wiederholte Korrektur.",
+              "Der Brief stellt zwei Zeitformen desselben Satzes vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6K0HN9VCNZBRCQEJK",
+          "slug": "l12-seneca-menschenbild-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Immo conservi, si cogitaveris … und deute conservi.",
+          "concept": "„Vielmehr Mitsklaven, wenn du bedenkst, dass Fortuna über beide gleich viel Macht hat.“ Conservi überträgt Abhängigkeit auf beide Gruppen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-seneca-menschenbild",
+          "sample_solution": "„Vielmehr Mitsklaven, wenn du bedenkst, dass Fortuna über beide gleich viel Macht hat.“ Conservi überträgt Abhängigkeit auf beide Gruppen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6XSN0PQ435FKFV42C",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6XSN0PQ435FKFV42C",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-lukrez-natur",
+      "title": "Lukrez erklärt die Natur ohne Göttereingriff",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-natur",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6NYFNRQ3517BGFMG5",
+          "type": "soft",
+          "rationale": "Baut auf „Was meint Epikur mit Lust?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6GQRP907CB8PKP0VR",
+          "slug": "l12-lukrez-natur-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum hat die Physik bei Lukrez einen ethischen Zweck?",
+          "concept": "Natürliche Ursachen können Angst vor göttlicher Strafe abbauen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-natur",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Natürliche Ursachen können Angst vor göttlicher Strafe abbauen.",
+              "Natürliche Ursachen beweisen, dass Furcht immer vernünftig ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP60XAHQTB61E3R8W7Y",
+          "slug": "l12-lukrez-natur-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze nullam rem e nihilo gigni divinitus umquam und erkläre, was in der Aussage verneint ist.",
+          "concept": "„Niemals wird irgendein Ding durch göttliches Wirken aus dem Nichts erzeugt.“ Das verneint diese Art der Entstehung. Über die Existenz von Göttern entscheidet der Vers nicht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-natur",
+          "sample_solution": "„Niemals wird irgendein Ding durch göttliches Wirken aus dem Nichts erzeugt.“ Das verneint diese Art der Entstehung. Über die Existenz von Göttern entscheidet der Vers nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6EKHW77BSJG5Z03XW",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6EKHW77BSJG5Z03XW",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-lukrez-hexameter",
+      "title": "Lukrez lehrt im Hexameter",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-hexameter",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6XSN0PQ435FKFV42C",
+          "type": "soft",
+          "rationale": "Baut auf „Lukrez erklärt die Natur ohne Göttereingriff“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6EJ15EFM9YM0WGM3K",
+          "slug": "l12-lukrez-hexameter-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo elidierst du zweimal?",
+          "concept": "humana ante oculos",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-hexameter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "humana ante oculos",
+              "oculos foede cum"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6MNWYVWT8RDKR08KX",
+          "slug": "l12-lukrez-hexameter-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Markiere beide Elisionen und skandiere den Vers bis zum Schluss. Lies ihn dann laut.",
+          "concept": "Hū mā / n(a) an t(e) o cu / lōs foē / dē cum / vī ta ia / cē ret. Im fünften Fuß hat ia konsonantisches i; die Endsilbe bleibt metrisch frei.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-lukrez-hexameter",
+          "sample_solution": "Hū mā / n(a) an t(e) o cu / lōs foē / dē cum / vī ta ia / cē ret. Im fünften Fuß hat ia konsonantisches i; die Endsilbe bleibt metrisch frei."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP64VMGH7JVTP7XSMSX",
+      "atom_uri": "urn:zam:atom:01M9GRSSP64VMGH7JVTP7XSMSX",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-horaz-carpe",
+      "title": "Horaz beschränkt die Erwartung",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-carpe",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "denken",
+          "topic_title": "Philosophische Haltungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Philosophische Haltungen",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6NYFNRQ3517BGFMG5",
+          "type": "soft",
+          "rationale": "Baut auf „Was meint Epikur mit Lust?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP63NFAX8GW2C9T9H0Q",
+          "slug": "l12-horaz-carpe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist „Pflücke den Tag“ eine tragfähige Übersetzung?",
+          "concept": "Sie erhält das konkrete Bild von carpere.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-carpe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erhält das konkrete Bild von carpere.",
+              "Sie gibt fugerit als Futur II wieder."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6DDCX2NE213HGMZ8T",
+          "slug": "l12-horaz-carpe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze spatio brevi spem longam reseces und erkläre die Bildwahl.",
+          "concept": "„Beschneide bei kurzer Zeitspanne die weitreichende Hoffnung.“ Das Verb resecare macht das Begrenzen als konkreten Schnitt anschaulich.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-carpe",
+          "sample_solution": "„Beschneide bei kurzer Zeitspanne die weitreichende Hoffnung.“ Das Verb resecare macht das Begrenzen als konkreten Schnitt anschaulich."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6M88JDFGW13523C0C",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6M88JDFGW13523C0C",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-catull-caesar",
+      "title": "Catull verweigert Caesar die Bewunderung",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-caesar",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP67SVCGXXBCEH1NJ96",
+          "slug": "l12-catull-caesar-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch entfaltet der Zweizeiler politische Spitze?",
+          "concept": "Das Ich verweigert einem bedeutenden Adressaten auffällig jede Aufmerksamkeit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-caesar",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Ich verweigert einem bedeutenden Adressaten auffällig jede Aufmerksamkeit.",
+              "Es legt ein Regierungsprogramm für Rom vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6S1VMCSD0GK6D2GJQ",
+          "slug": "l12-catull-caesar-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze beide Verse und erkläre, weshalb die Farbwörter im Deutschen problematisch sind.",
+          "concept": "„Ich bemühe mich nicht sonderlich, Caesar, dir gefallen zu wollen, oder zu wissen, was für einer du bist.“ Eine wörtliche Farbangabe würde den idiomatischen Sinn verdecken.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-caesar",
+          "sample_solution": "„Ich bemühe mich nicht sonderlich, Caesar, dir gefallen zu wollen, oder zu wissen, was für einer du bist.“ Eine wörtliche Farbangabe würde den idiomatischen Sinn verdecken."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6AS2N9KP9GZFGB56Q",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6AS2N9KP9GZFGB56Q",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-catull-cicero",
+      "title": "Lob, Pathos und Spott bei Catull",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-cicero",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6WD50KX58BETFQCFW",
+          "slug": "l12-catull-cicero-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Befund kannst du am Text sicher belegen?",
+          "concept": "Das Lob des Adressaten und die Selbstabwertung des Sprechers stehen sich zugespitzt gegenüber.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-cicero",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Lob des Adressaten und die Selbstabwertung des Sprechers stehen sich zugespitzt gegenüber.",
+              "Das Gedicht beweist, dass Cicero Catull für einen schlechten Dichter hielt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP604SCGEN1GJD9ZC1E",
+          "slug": "l12-catull-cicero-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze tanto pessimus … quanto tu optimus … und beschreibe den Effekt.",
+          "concept": "„Um so viel der schlechteste Dichter von allen, wie du der beste Anwalt von allen bist.“ Die Korrelate koppeln extreme Selbstabwertung an extremes Lob.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-cicero",
+          "sample_solution": "„Um so viel der schlechteste Dichter von allen, wie du der beste Anwalt von allen bist.“ Die Korrelate koppeln extreme Selbstabwertung an extremes Lob."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP61B939EDAR7STWTXZ",
+      "atom_uri": "urn:zam:atom:01M9GRSSP61B939EDAR7STWTXZ",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-catull-distichon",
+      "title": "Das elegische Distichon hören und gliedern",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-distichon",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6M88JDFGW13523C0C",
+          "type": "soft",
+          "rationale": "Baut auf „Catull verweigert Caesar die Bewunderung“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6C7QP3A0BW90K4BG8",
+          "slug": "l12-catull-distichon-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was folgt im elegischen Distichon auf den Hexameter?",
+          "concept": "Ein Pentameter mit festem Einschnitt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-distichon",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Pentameter mit festem Einschnitt.",
+              "Ein Hexameter mit identischem Schluss."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6647HHDYS8QJQKBN8",
+          "slug": "l12-catull-distichon-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zeichne den Einschnitt ein, markiere die Elision und sprich den Pentameter laut.",
+          "concept": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō (— — / — — / — ‖ — ◡ ◡ / — ◡ ◡ / ×). Ut und rum sind in diesem Vers beide lang zu messen: ut wegen t + r, rum wegen m + s. Mit kurzem ut ginge der zweite Spondeus nicht auf.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-distichon",
+          "sample_solution": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō (— — / — — / — ‖ — ◡ ◡ / — ◡ ◡ / ×). Ut und rum sind in diesem Vers beide lang zu messen: ut wegen t + r, rum wegen m + s. Mit kurzem ut ginge der zweite Spondeus nicht auf."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6MG39S7PTR305F75W",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6MG39S7PTR305F75W",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-petron-erzaehler",
+      "title": "Wer erzählt von Trimalchios Gastmahl?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-erzaehler",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP64PE0STSM1XS2ATM2",
+          "slug": "l12-petron-erzaehler-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist videlicet für die Erzählperspektive wichtig?",
+          "concept": "Es lässt eine deutende Stimme hinter der Beschreibung erkennen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-erzaehler",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es lässt eine deutende Stimme hinter der Beschreibung erkennen.",
+              "Es beweist, dass der Erzähler die Vorrichtung selbst gebaut hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6HKKQGNAWZQVCEG6S",
+          "slug": "l12-petron-erzaehler-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze den zweiten Satz und erläutere die Wirkung von ecce.",
+          "concept": "„Und siehe: Als die Deckenfelder auseinandergezogen waren, wird plötzlich ein riesiger Reif herabgelassen, offenbar aus einem großen Fass herausgenommen.“ Ecce macht aus dem Bericht eine Vorführung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-erzaehler",
+          "sample_solution": "„Und siehe: Als die Deckenfelder auseinandergezogen waren, wird plötzlich ein riesiger Reif herabgelassen, offenbar aus einem großen Fass herausgenommen.“ Ecce macht aus dem Bericht eine Vorführung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6T5FH2B8DQAWX698N",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6T5FH2B8DQAWX698N",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-petron-register",
+      "title": "Wie Petron Figuren sprechen lässt",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-register",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6MG39S7PTR305F75W",
+          "type": "soft",
+          "rationale": "Baut auf „Wer erzählt von Trimalchios Gastmahl?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6SAJFKK62XM6H7Q76",
+          "slug": "l12-petron-register-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist „ist verstorben“ für animam ebulliit nur bedingt geeignet?",
+          "concept": "Die Bedeutung stimmt, aber die auffällig saloppe Bildlichkeit verschwindet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-register",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bedeutung stimmt, aber die auffällig saloppe Bildlichkeit verschwindet.",
+              "Der lateinische Satz beschreibt eine Wasserleitung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6R1DBGRRCF2KWX0KX",
+          "slug": "l12-petron-register-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Trimalchios Satz bis einschließlich oppresserit und erkläre unum lactem.",
+          "concept": "„Auch Sklaven sind Menschen und haben ebenso dieselbe Milch getrunken, selbst wenn ein böses Schicksal sie niederdrückte.“ Unum steht zum maskulin verwendeten lactem; klassisch ist lac gewöhnlich Neutrum.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-register",
+          "sample_solution": "„Auch Sklaven sind Menschen und haben ebenso dieselbe Milch getrunken, selbst wenn ein böses Schicksal sie niederdrückte.“ Unum steht zum maskulin verwendeten lactem; klassisch ist lac gewöhnlich Neutrum."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6C91N5R3J898S17B7",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6C91N5R3J898S17B7",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-petron-parodie",
+      "title": "Trimalchio schmückt sein eigenes Denkmal",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-parodie",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6MG39S7PTR305F75W",
+          "type": "soft",
+          "rationale": "Baut auf „Wer erzählt von Trimalchios Gastmahl?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP63P335PMSM3J2VK1Z",
+          "slug": "l12-petron-parodie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der karikierende Effekt des Entwurfs?",
+          "concept": "Die Häufung von Rang- und Reichtumszeichen lässt das Denkmal wie eine Werbefläche wirken.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-parodie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Häufung von Rang- und Reichtumszeichen lässt das Denkmal wie eine Werbefläche wirken.",
+              "Die Inschrift verschweigt Amt, Geld und Handel konsequent."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6R6K1JSYQZ3T5MBFS",
+          "slug": "l12-petron-parodie-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze te rogo … facias bis euntes und erkläre das Bild der Schiffe.",
+          "concept": "„Ich bitte dich, auch Schiffe [vorn] an meinem Grabmal anzubringen, die mit vollen Segeln fahren.“ Die Angabe „vorn“ folgt der editorischen Ergänzung in fronte. Die Schiffe unter vollen Segeln führen wirtschaftlichen Erfolg vor.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-parodie",
+          "sample_solution": "„Ich bitte dich, auch Schiffe [vorn] an meinem Grabmal anzubringen, die mit vollen Segeln fahren.“ Die Angabe „vorn“ folgt der editorischen Ergänzung in fronte. Die Schiffe unter vollen Segeln führen wirtschaftlichen Erfolg vor."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP69VR5AP69H0VKHK7D",
+      "atom_uri": "urn:zam:atom:01M9GRSSP69VR5AP69H0VKHK7D",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-horaz-lachend",
+      "title": "Horaz sagt lachend die Wahrheit",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-lachend",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6HRN9JEX5D63GXMST",
+          "slug": "l12-horaz-lachend-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum verbindet Horaz Humor und Wahrheit?",
+          "concept": "Das Komische kann die Bereitschaft stärken, die Kritik überhaupt anzuhören.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-lachend",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Komische kann die Bereitschaft stärken, die Kritik überhaupt anzuhören.",
+              "Satire soll die ernste Aussage möglichst verhindern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6XJMSBKX0G874R713",
+          "slug": "l12-horaz-lachend-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze die rhetorische Frage und ordne im Lehrervergleich Lachen und Lernen ein.",
+          "concept": "„Was hindert denn einen Lachenden daran, die Wahrheit zu sagen?“ Dem angenehmen Gebäck entspricht der Humor. Dem Lernen entspricht das Nachdenken über Verhalten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-lachend",
+          "sample_solution": "„Was hindert denn einen Lachenden daran, die Wahrheit zu sagen?“ Dem angenehmen Gebäck entspricht der Humor. Dem Lernen entspricht das Nachdenken über Verhalten."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6FAT1Y773F4REF7RW",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6FAT1Y773F4REF7RW",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-horaz-herkunft",
+      "title": "Horaz prüft Vorurteile über Herkunft",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-herkunft",
+      "domain": "latein/satire",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satire",
+          "topic_title": "Politik und Gesellschaft in der Satire"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Politik und Gesellschaft in der Satire",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP69VR5AP69H0VKHK7D",
+          "type": "soft",
+          "rationale": "Baut auf „Horaz sagt lachend die Wahrheit“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP61FYPZ8BCDM7C52GT",
+          "slug": "l12-horaz-herkunft-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum nennt der Sprecher libertino patre?",
+          "concept": "Er macht Standesdünkel am eigenen Beispiel überprüfbar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-herkunft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er macht Standesdünkel am eigenen Beispiel überprüfbar.",
+              "Er beantragt im Gedicht die Freilassung seines Vaters."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP640ZDHDHPWV9AFAK5",
+          "slug": "l12-horaz-herkunft-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erläutere libertino patre natum in Syntax und Bedeutung.",
+          "concept": "Natum ist Partizip des Deponens nasci und bezieht sich auf me. Libertino patre ist Ablativ der Herkunft: „mich, der ich als Sohn eines Freigelassenen geboren wurde“.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-horaz-herkunft",
+          "sample_solution": "Natum ist Partizip des Deponens nasci und bezieht sich auf me. Libertino patre ist Ablativ der Herkunft: „mich, der ich als Sohn eines Freigelassenen geboren wurde“."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP63EM8RZ9TCA7TGB8W",
+      "atom_uri": "urn:zam:atom:01M9GRSSP63EM8RZ9TCA7TGB8W",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-wortfelder",
+      "title": "Wortfelder für Philosophie und Satire",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortfelder",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6C4TX883CWGT92RYP",
+          "slug": "l12-wortfelder-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Übersetzung passt in Ciceros philosophischer Diskussion für honestum?",
+          "concept": "Das sittlich Gute.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortfelder",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das sittlich Gute.",
+              "Das gekaufte Amt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6J514K97CPRS285GJ",
+          "slug": "l12-wortfelder-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bilde ein Wortfeld mit libertus, libertinus und patronus. Erkläre an einer Situation den Unterschied.",
+          "concept": "Ein Händler wurde freigelassen. Er ist libertinus nach seinem Status und libertus seines ehemaligen Eigentümers, der nun sein patronus ist.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortfelder",
+          "sample_solution": "Ein Händler wurde freigelassen. Er ist libertinus nach seinem Status und libertus seines ehemaligen Eigentümers, der nun sein patronus ist."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6NTMMD7AYT74ZVRFY",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6NTMMD7AYT74ZVRFY",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-wortbildung",
+      "title": "Neue Bedeutungen aus Wortbausteinen erschließen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortbildung",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP63EM8RZ9TCA7TGB8W",
+          "type": "soft",
+          "rationale": "Baut auf „Wortfelder für Philosophie und Satire“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6BZMH04PGZ0ETYRPF",
+          "slug": "l12-wortbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wieso genügt die Zerlegung bei animam ebullire nicht allein?",
+          "concept": "Erst der Kontext zeigt, dass das Bild einen Tod umschreibt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst der Kontext zeigt, dass das Bild einen Tod umschreibt.",
+              "Man kann nach einer Zerlegung keine Wortart mehr bestimmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP66VPHJCC9MCDC0QG7",
+          "slug": "l12-wortbildung-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre zwei mögliche deutsche Wiedergaben von providentia und nenne jeweils einen Kontext.",
+          "concept": "„Voraussicht“ passt zu menschlichem Planen. „Vorsehung“ kann eine vernünftig gedachte göttliche Weltordnung meinen. Die Wortfamilie legt das Vorausblicken nahe, entscheidet aber nicht allein über die Bedeutung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-wortbildung",
+          "sample_solution": "„Voraussicht“ passt zu menschlichem Planen. „Vorsehung“ kann eine vernünftig gedachte göttliche Weltordnung meinen. Die Wortfamilie legt das Vorausblicken nahe, entscheidet aber nicht allein über die Bedeutung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP612E2XTRGPWFSKD3W",
+      "atom_uri": "urn:zam:atom:01M9GRSSP612E2XTRGPWFSKD3W",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-satzperiode",
+      "title": "Eine lateinische Periode sichtbar machen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-satzperiode",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP609AYP2V5XGAS7K5D",
+          "type": "soft",
+          "rationale": "Baut auf „Cicero prüft konkurrierende Stimmen“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP65RJC930DSF3SWTHV",
+          "slug": "l12-satzperiode-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Teil gibt die Folge der Ähnlichkeit an?",
+          "concept": "ut in is nulla insit … nota",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-satzperiode",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ut in is nulla insit … nota",
+              "omnibus veris"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP66C4JVJZVPYQ62AA3",
+          "slug": "l12-satzperiode-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Skizziere mit Einrückungen dicamus, den AcI und den ut-Satz. Übersetze den Zusammenhang in zwei Sätzen.",
+          "concept": "„Wir behaupten, allen wahren Eindrücken seien gewisse falsche beigemischt. Die Ähnlichkeit ist so groß, dass ein sicheres Kennzeichen zum Urteilen und Zustimmen fehlt.“ Unter dicamus steht der AcI. Die Folge gehört zur Ähnlichkeit in der Aussage.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-satzperiode",
+          "sample_solution": "„Wir behaupten, allen wahren Eindrücken seien gewisse falsche beigemischt. Die Ähnlichkeit ist so groß, dass ein sicheres Kennzeichen zum Urteilen und Zustimmen fehlt.“ Unter dicamus steht der AcI. Die Folge gehört zur Ähnlichkeit in der Aussage."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6XB756K1HQJHX1GF1",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6XB756K1HQJHX1GF1",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-petron-sprachwandel",
+      "title": "Von Petrons Figurenrede zum Sprachwandel",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-sprachwandel",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6T5FH2B8DQAWX698N",
+          "type": "soft",
+          "rationale": "Baut auf „Wie Petron Figuren sprechen lässt“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP66XQXKV70HP6R8Q5R",
+          "slug": "l12-petron-sprachwandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was lässt sich aus il latte und la leche folgern?",
+          "concept": "Verwandte Wörter können nach Genuswandel unterschiedlichen Genera angehören.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-sprachwandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verwandte Wörter können nach Genuswandel unterschiedlichen Genera angehören.",
+              "Spanisch la leche hat dasselbe Genus wie italienisch il latte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP610T1WJ4XMMZNSDW9",
+          "slug": "l12-petron-sprachwandel-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche malus fatus mit der literarischen Normalform. Nenne zwei Merkmale der Änderung.",
+          "concept": "Die Normalform wäre malum fatum. Das Adjektiv wechselt von malum zu malus und das Nomen von fatum zu fatus. Beide zeigen hier maskuline Kongruenz.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-sprachwandel",
+          "sample_solution": "Die Normalform wäre malum fatum. Das Adjektiv wechselt von malum zu malus und das Nomen von fatum zu fatus. Beide zeigen hier maskuline Kongruenz."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP6XH9CF2ZPMGD9769C",
+      "atom_uri": "urn:zam:atom:01M9GRSSP6XH9CF2ZPMGD9769C",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-uebersetzungen",
+      "title": "Zwei Übersetzungen an einem Original prüfen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-uebersetzungen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6M88JDFGW13523C0C",
+          "type": "soft",
+          "rationale": "Baut auf „Catull verweigert Caesar die Bewunderung“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP6Y54QZFF409GXPHWT",
+          "slug": "l12-uebersetzungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gewinnt Fassung B gegenüber der wörtlichen Fassung?",
+          "concept": "Sie macht die Redensart und die Gleichgültigkeit verständlicher.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-uebersetzungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie macht die Redensart und die Gleichgültigkeit verständlicher.",
+              "Sie gibt beide lateinischen Farbwörter einzeln wieder."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6DSA4ZTDY98HXX0RH",
+          "slug": "l12-uebersetzungen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre anhand von utrum … an und albus an ater, wo sich beide Fassungen treu bleiben und wo sie sich entscheiden müssen.",
+          "concept": "Beide fragen nach der Einordnung Caesars. A behält die zwei Alternativen wörtlich, B entscheidet sich für den gemeinten Sinn und den spöttischen Ton; das Farbenbild fehlt dort.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-uebersetzungen",
+          "sample_solution": "Beide fragen nach der Einordnung Caesars. A behält die zwei Alternativen wörtlich, B entscheidet sich für den gemeinten Sinn und den spöttischen Ton; das Farbenbild fehlt dort."
+        }
+      ]
+    },
+    {
+      "id": "01M9GRSSP601BSWGQ0EM9Y078K",
+      "atom_uri": "urn:zam:atom:01M9GRSSP601BSWGQ0EM9Y078K",
+      "namespace": "zam-academy-latein-gymnasium-12",
+      "slug": "l12-rezeption",
+      "title": "Vom Gastmahl zur Bühne: Satire vergleichen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-rezeption",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-12",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9GRSSP6C91N5R3J898S17B7",
+          "type": "soft",
+          "rationale": "Baut auf „Trimalchio schmückt sein eigenes Denkmal“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GRSSP608D24C6ZC8A4KBH2",
+          "slug": "l12-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Vergleich ist sachlich am besten begründet?",
+          "concept": "Beide Szenen inszenieren sozialen Rang mithilfe sichtbarer oder hörbarer Zeichen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide Szenen inszenieren sozialen Rang mithilfe sichtbarer oder hörbarer Zeichen.",
+              "Trimalchio und Jourdain haben dieselbe historische Laufbahn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GRSSP6CX980H1MQD9NA05P",
+          "slug": "l12-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze die Grabformel und sammle je ein beobachtbares Statussignal aus beiden Szenen.",
+          "concept": "„Dieses Denkmal soll nicht auf den Erben übergehen.“ Petron lässt Trimalchio Amtstracht und Ringe bestellen. Bei Molière wirkt die gesteigerte Anrede durch den Gesellen, der jedes Mal Geld bekommt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-rezeption",
+          "sample_solution": "„Dieses Denkmal soll nicht auf den Erben übergehen.“ Petron lässt Trimalchio Amtstracht und Ringe bestellen. Bei Molière wirkt die gesteigerte Anrede durch den Gesellen, der jedes Mal Geld bekommt."
+        }
+      ]
+    }
+  ]
+}

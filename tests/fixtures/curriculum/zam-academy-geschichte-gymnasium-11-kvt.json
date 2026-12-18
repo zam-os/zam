@@ -1,0 +1,1418 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-gymnasium-11",
+  "version": "2026.12.0",
+  "title": "Geschichte 11 Gymnasium (ZAM Academy)",
+  "description": "15 Lektionen zu Geschichte erinnern und Migration in Bayern. Mit Quellenwerkstätten, Erinnerungs- und Biografievergleichen sowie 45 ZAM-Lernkarten. Gymnasium Bayern, 11. Jahrgangsstufe.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-gymnasium-11/",
+      "label": "Geschichte 11 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/geschichte",
+      "label": "ISB · LehrplanPLUS Geschichte 11 Gymnasium",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/geschichte/geschichte-und-erinnerung/",
+      "label": "bpb · Geschichte und Erinnerung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.annefrank.org/de/anne-frank/wer-ist-anne-frank/",
+      "label": "Anne Frank Haus · Wer ist Anne Frank?",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/kolonialpolitik",
+      "label": "DHM · Kolonialpolitik",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904",
+      "label": "DHM · Herero-Krieg 1904",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://encyclopedia.ushmm.org/content/de/article/introduction-to-the-holocaust",
+      "label": "USHMM · Einführung in den Holocaust",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.stolpersteine.eu/",
+      "label": "Stolpersteine · Startseite",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.auschwitz.org/en/history/holocaust-denial/",
+      "label": "Auschwitz-Birkenau · Holocaust denial",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.zeitzeugenbuero.de/",
+      "label": "Zeitzeugenbüro · Start",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/oktober-1989/",
+      "label": "Bundesarchiv · Oktober 1989",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://portale.hdbg.de/neuanfaenge/",
+      "label": "Haus der Bayerischen Geschichte · Portal Neuanfänge",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Gastarbeiter",
+      "label": "Historisches Lexikon Bayerns · Gastarbeiter",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.historisches-lexikon-bayerns.de/Lexikon/Fl%C3%BCchtlinge_und_Vertriebene",
+      "label": "Historisches Lexikon Bayerns · Flüchtlinge und Vertriebene",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.hugenotten.de/hugenotten/geschichte.php",
+      "label": "Deutsche Hugenotten-Gesellschaft · Überblick",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Erlangen",
+      "label": "Erlangen · Wikipedia",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Salzburger_Exulanten",
+      "label": "Salzburger Exulanten · Wikipedia",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.dah-bremerhaven.de/auswanderung",
+      "label": "Deutsches Auswandererhaus · Durch Raum und Zeit",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung",
+      "label": "LeMO · Flucht und Vertreibung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/jahreschronik/1955.html",
+      "label": "LeMO · Jahreschronik 1955",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/migration-integration/",
+      "label": "bpb · Migration und Integration",
+      "checked": "2026-12-06"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M963P2NDBNM13JVYBS9P87V5",
+      "atom_uri": "urn:zam:atom:01M963P2NDBNM13JVYBS9P87V5",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-erinnern-und-orientieren",
+      "title": "Wie wird aus Vergangenheit Geschichte?",
+      "domain": "geschichte/erinnerungskultur",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=erinnern-und-orientieren",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NDV17E56PAB08F8WQA",
+          "slug": "g11-erinnern-und-orientieren-narratives-konstrukt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=erinnern-und-orientieren",
+          "question": "Was bezeichnet ein historisches Narrativ?",
+          "concept": "Eine quellengebundene Auswahl und Deutung von Vergangenheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine quellengebundene Auswahl und Deutung von Vergangenheit.",
+              "Jede Vergangenheit besitzt genau eine fertige, vollständige Erzählung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2ND37ZXHFY525FJH0FR",
+          "slug": "g11-erinnern-und-orientieren-quelle-erzaehlung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=erinnern-und-orientieren",
+          "question": "Wodurch wird eine Geschichtsdarstellung zuverlässig nachprüfbar?",
+          "concept": "Herkunft, Auswahl und Belege werden transparent erklärt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Herkunft, Auswahl und Belege werden transparent erklärt.",
+              "Dramatische Bilder und hohe Aufrufzahlen gelten als Beweis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NDBZ761356RVQ3C84W",
+          "slug": "g11-erinnern-und-orientieren-fiktion-pruefen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=erinnern-und-orientieren",
+          "question": "Warum muss eine historische Serie ihre erfundenen Dialoge kennzeichnen?",
+          "concept": "Dramatische Rekonstruktion kann Quellen verdichten, darf aber nicht als dokumentierte Überlieferung erscheinen.",
+          "materiality": "material",
+          "sample_solution": "Kennzeichnung der Fiktion schützt die Trennung von belegbarer Rekonstruktion und heutiger Erfindung."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEJNG6ESWWZMA0FVSM",
+      "atom_uri": "urn:zam:atom:01M963P2NEJNG6ESWWZMA0FVSM",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-digitale-geschichtsnarrationen",
+      "title": "Digitale Geschichte kritisch lesen",
+      "domain": "geschichte/digitale-erinnerung",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=digitale-geschichtsnarrationen",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
+          "type": "soft",
+          "rationale": "Das Grundmodell von Quelle, Auswahl und Narration wird beim Prüfen digitaler Darstellung wiederverwendet."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NEAB9TYYTBGNQ6C72M",
+          "slug": "g11-digitale-geschichtsnarrationen-provenienz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=digitale-geschichtsnarrationen",
+          "question": "Welche Angabe stärkt die Nachprüfbarkeit eines digitalen Quellenausschnitts?",
+          "concept": "Signatur, Urheber, Datum und ein Link zum vollständigen Zeugnis.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Signatur, Urheber, Datum und ein Link zum vollständigen Zeugnis.",
+              "Eine hohe Zahl von Reposts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEX9R26XB8AVD0YSAJ",
+          "slug": "g11-digitale-geschichtsnarrationen-reichweite",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=digitale-geschichtsnarrationen",
+          "question": "Warum beweist große Reichweite nicht die historische Qualität eines Videos?",
+          "concept": "Verbreitung misst Aufmerksamkeit, nicht Quellenlage, Kontext oder Belegführung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verbreitung misst Aufmerksamkeit, nicht Quellenlage, Kontext oder Belegführung.",
+              "Ein virales Video verwendet automatisch wissenschaftlich geprüfte Quellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NE5QAZWNW30FRXS759",
+          "slug": "g11-digitale-geschichtsnarrationen-kurzvideo",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=digitale-geschichtsnarrationen",
+          "question": "Wie untersuchst du ein politisches Kurzvideo, das nur zehn Sekunden einer Rede zeigt?",
+          "concept": "Herkunft und Redeausschnitt mit dem vollständigen Kontext vergleichen.",
+          "materiality": "material",
+          "sample_solution": "Ich ermittle Urheber, Datum und Gesamtaufnahme, prüfe den Ausschnitt vor und nach der Szene und trenne bestätigte Aussage von heutiger Montage."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEFS49H4QPD71TF4FG",
+      "atom_uri": "urn:zam:atom:01M963P2NEFS49H4QPD71TF4FG",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-mittelalter-im-heute",
+      "title": "Das Mittelalter in Spiel, Fest und Film",
+      "domain": "geschichte/mittelalterrezeption",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=mittelalter-im-heute",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEJNG6ESWWZMA0FVSM",
+          "type": "soft",
+          "rationale": "Populäre Mittelalterbilder in Spielen und Filmen werden mit denselben Kriterien für Ausschnitt, Perspektive und Belege geprüft."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NE1QCJ5XGK34T21PQN",
+          "slug": "g11-mittelalter-im-heute-popular",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=mittelalter-im-heute",
+          "question": "Welche Funktion kann ein Mittelalterbild im Computerspiel haben?",
+          "concept": "Es kann Identifikation und Spielregeln für heutiges Publikum erzeugen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kann Identifikation und Spielregeln für heutiges Publikum erzeugen.",
+              "Es dokumentiert automatisch alle Regionen des Mittelalters vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEKJCRV4EFBZDZVW7X",
+          "slug": "g11-mittelalter-im-heute-wissenschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=mittelalter-im-heute",
+          "question": "Wodurch unterscheidet sich eine wissenschaftliche Mittelalterdarstellung von einer Reenactment-Szene?",
+          "concept": "Forschung prüft Quellen, Datierung, Region, soziale Gruppe und offene Fragen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Forschung prüft Quellen, Datierung, Region, soziale Gruppe und offene Fragen.",
+              "Forschung übernimmt jede moderne Anschaulichkeit ohne Quellenprüfung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NESND79CY8JKS3NQ2D",
+          "slug": "g11-mittelalter-im-heute-mittelalter-bild",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=mittelalter-im-heute",
+          "question": "Beurteile eine Spielbeschreibung, die wegen realistischer Rüstung von einem vollständigen historischen Mittelalterbild spricht.",
+          "concept": "Detailgenauigkeit beweist keine Vollständigkeit des Gesamtbildes.",
+          "materiality": "material",
+          "sample_solution": "Das Spiel kann einzelne Gegenstände plausibel rekonstruieren. Ein Gesamturteil bräuchte Belege zu unterschiedlichen Regionen, Zeiten, sozialen Gruppen und Lebensweisen."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEM1EKWBKVXHPX41JE",
+      "atom_uri": "urn:zam:atom:01M963P2NEM1EKWBKVXHPX41JE",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-koloniale-erinnerung",
+      "title": "Kolonialgeschichte: Erinnerung und Verantwortung",
+      "domain": "geschichte/koloniale-erinnerung",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
+          "type": "soft",
+          "rationale": "Die Unterscheidung von Quelle, Narration und Erinnerung trägt die Verantwortungsdebatte über koloniale Objekte."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NEQT3GQC7RS9MV1NDR",
+          "slug": "g11-koloniale-erinnerung-provenienz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
+          "question": "Was fragt Provenienzforschung bei einem kolonial erworbenen Objekt?",
+          "concept": "Wie Entstehung, Besitzwechsel und Erwerb historisch zustande kamen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie Entstehung, Besitzwechsel und Erwerb historisch zustande kamen.",
+              "Nur wie dekorativ das Objekt heute wirkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEWNA3AFRB1J4CHF01",
+          "slug": "g11-koloniale-erinnerung-restitution",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
+          "question": "Was bedeutet Restitution im kolonialgeschichtlichen Kontext?",
+          "concept": "Die Rückgabe eines Objekts an rechtlich oder gesellschaftlich anerkannte Anspruchsberechtigte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Rückgabe eines Objekts an rechtlich oder gesellschaftlich anerkannte Anspruchsberechtigte.",
+              "Die öffentliche Benennung eines Objekts ohne Besitzveränderung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NE8C7ZBS5GRV97BB8F",
+          "slug": "g11-koloniale-erinnerung-denkmal",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
+          "question": "Welche Maßstäbe helfen bei der Entscheidung über ein Kolonialdenkmal zum Völkermord an den Herero und Nama?",
+          "concept": "Historischer Befund 1904–1908, heutige Wirkung, Perspektiven Betroffener und konkrete Teilnahme am Verfahren.",
+          "materiality": "material",
+          "sample_solution": "Ich ordne die Kolonialgewalt 1904 bis 1908 und die Provenienz des Denkmals ein, höre Herero, Nama und Nachfahrengruppen und begründe dann Kontextualisierung, Ortswechsel oder Rücknahme fallbezogen."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NE0EJ3KJH5J0RE7YNG",
+      "atom_uri": "urn:zam:atom:01M963P2NE0EJ3KJH5J0RE7YNG",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-holocaust-erinnern",
+      "title": "Holocaust und Shoa erinnern",
+      "domain": "geschichte/holocaust-erinnerung",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaust-erinnern",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
+          "type": "soft",
+          "rationale": "Vergleiche von Mahnmal, Biografie und digitalen Formen setzen die Grundbegriffe der Geschichtskultur voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NECH7F684275P24KHR",
+          "slug": "g11-holocaust-erinnern-stolperstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaust-erinnern",
+          "question": "Was macht ein Stolperstein in der Erinnerungskultur sichtbar?",
+          "concept": "Eine namentlich benannte Biografie an einem konkreten Wohn- oder Arbeitsort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine namentlich benannte Biografie an einem konkreten Wohn- oder Arbeitsort.",
+              "Ausschließlich die allgemeine Zahl aller Opfer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NE8RGQY4TC6BH194W8",
+          "slug": "g11-holocaust-erinnern-gedenkformen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaust-erinnern",
+          "question": "Worin unterscheiden sich ein zentrales Mahnmal und ein personalisierter Gedenkstein?",
+          "concept": "Ein Mahnmal schafft einen gemeinsamen Gedenkort, ein Gedenkstein bindet Erinnerung an eine einzelne Biografie und meist einen Ort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Mahnmal schafft einen gemeinsamen Gedenkort, ein Gedenkstein bindet Erinnerung an eine einzelne Biografie und meist einen Ort.",
+              "Beide müssen dieselben Informationen in derselben Form zeigen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEW6K436MS7KKSB5NT",
+          "slug": "g11-holocaust-erinnern-filmquelle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaust-erinnern",
+          "question": "Wie kann ein Film die Shoa verantwortlich darstellen?",
+          "concept": "Er kennzeichnet Dokument und Rekonstruktion, nennt Quellen und respektiert Opferperspektiven.",
+          "materiality": "material",
+          "sample_solution": "Der Film trennt Quelle und nachgestellte Szene, erklärt Dramatisierung und offenbart Lücken; Betroffenheit wird nicht durch erfundene Authentizität erzeugt."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEQ1B43DN5SXRTJX0B",
+      "atom_uri": "urn:zam:atom:01M963P2NEQ1B43DN5SXRTJX0B",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-holocaustleugnung",
+      "title": "Leugnung und Relativierung erkennen",
+      "domain": "geschichte/holocaustleugnung",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NE0EJ3KJH5J0RE7YNG",
+          "type": "soft",
+          "rationale": "Die Kenntnis verantwortlicher Erinnerungsformen bildet den Hintergrund für die Prüfung von Leugnung und Relativierung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NEQNEBCWZDK1EV481B",
+          "slug": "g11-holocaustleugnung-belege",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
+          "question": "Welche Quellenlagen sprechen gegen Holocaustleugnung?",
+          "concept": "Unabhängige Täterdokumente, Zeugnisse Verfolgter, Prozesse und materielle Befunde.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unabhängige Täterdokumente, Zeugnisse Verfolgter, Prozesse und materielle Befunde.",
+              "Ein einziger Social-Media-Post ohne Herkunft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NENPWYB81R69RVGDHZ",
+          "slug": "g11-holocaustleugnung-manipulation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
+          "question": "Was ist eine typische Manipulationsmethode von Geschichtsleugnung?",
+          "concept": "Ein isolierter Ausschnitt wird als Beleg für eine unbelegte Gesamtbehauptung ausgegeben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein isolierter Ausschnitt wird als Beleg für eine unbelegte Gesamtbehauptung ausgegeben.",
+              "Mehrere Quellen werden offen im historischen Kontext verglichen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEEC9J4FAGVTTVCD9K",
+          "slug": "g11-holocaustleugnung-reaktion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
+          "question": "Wie reagierst du auf eine leugnende Online-Behauptung, ohne sie zu verstärken?",
+          "concept": "Antisemitische Leugnung knapp benennen, seriöse Gegenbelege verlinken und Betroffene schützen.",
+          "materiality": "material",
+          "sample_solution": "Ich wiederhole den Wortlaut nur soweit nötig, kennzeichne ihn als antisemitische Holocaustleugnung, verweise auf Fachquellen und nutze gegebenenfalls Meldewege statt öffentlicher Verstärkung."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NETY0P82G57ZEDYWT8",
+      "atom_uri": "urn:zam:atom:01M963P2NETY0P82G57ZEDYWT8",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-ddr-zeitzeugnisse",
+      "title": "Erinnerungen an die DDR untersuchen",
+      "domain": "geschichte/zeitzeugnisse-ddr",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=ddr-zeitzeugnisse",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEJNG6ESWWZMA0FVSM",
+          "type": "soft",
+          "rationale": "Für Zeitzeugeninterviews gelten dieselben Fragen nach Herkunft, Auswahl, Medium und späterer Deutung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NEFP6VBVPYW9RXZQ80",
+          "slug": "g11-ddr-zeitzeugnisse-staerke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=ddr-zeitzeugnisse",
+          "question": "Worin liegt eine besondere Stärke von DDR-Zeitzeugenberichten?",
+          "concept": "Sie zeigen individuelle Wahrnehmung, Alltag, Emotionen und spätere Reflexion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zeigen individuelle Wahrnehmung, Alltag, Emotionen und spätere Reflexion.",
+              "Sie beweisen ohne weitere Quellen alle Teilnehmerzahlen und Befehle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NETD7JWCAATH1Y5870",
+          "slug": "g11-ddr-zeitzeugnisse-vergleich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=ddr-zeitzeugnisse",
+          "question": "Welche Gegenquelle hilft bei einem Interview zu einer Demonstration 1989?",
+          "concept": "Berichte, Berichterstattung und Akten zur gleichen Zeit und zum gleichen Ort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Berichte, Berichterstattung und Akten zur gleichen Zeit und zum gleichen Ort.",
+              "Eine ähnliche Meinung aus einem fremden Land und Jahrzehnt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEQ5Q0XMJ4EWE8X7QR",
+          "slug": "g11-ddr-zeitzeugnisse-narration",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=ddr-zeitzeugnisse",
+          "question": "Warum darf eine einzelne DDR-Zeitzeugenstimme nicht mit der DDR-Gesamterfahrung gleichgesetzt werden?",
+          "concept": "Biografie, Rolle, Zeitpunkt und spätere Erinnerung begrenzen die Perspektive.",
+          "materiality": "material",
+          "sample_solution": "Zeitzeugnisse müssen nach Biografie und Interviewkontext befragt und mit institutionellen sowie anderen persönlichen Quellen verglichen werden."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEDBQDM9WK0V1EPZKQ",
+      "atom_uri": "urn:zam:atom:01M963P2NEDBQDM9WK0V1EPZKQ",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-individuelles-kollektives-gedaechtnis",
+      "title": "Individuelles und kollektives Gedächtnis",
+      "domain": "geschichte/gedaechtnis",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=individuelles-kollektives-gedaechtnis",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
+          "type": "soft",
+          "rationale": "Die Begriffe Narration und Erinnerung werden hier in individuelle und kollektive Gedächtnisformen ausdifferenziert."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NEA53PQ4GMMR72JQ2Y",
+          "slug": "g11-individuelles-kollektives-gedaechtnis-individuell",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=individuelles-kollektives-gedaechtnis",
+          "question": "Was ist individuelles Gedächtnis?",
+          "concept": "Persönlich erlebte und später veränderlich erzählte Erinnerung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Persönlich erlebte und später veränderlich erzählte Erinnerung.",
+              "Ein unveränderliches Archiv aller gesellschaftlichen Ereignisse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NE1BQGR9A0YC7CQMAG",
+          "slug": "g11-individuelles-kollektives-gedaechtnis-kollektiv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=individuelles-kollektives-gedaechtnis",
+          "question": "Was kennzeichnet kollektives Gedächtnis?",
+          "concept": "Gemeinsame Bezugspunkte werden durch Medien, Orte, Rituale und Institutionen ausgewählt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gemeinsame Bezugspunkte werden durch Medien, Orte, Rituale und Institutionen ausgewählt.",
+              "Alle Erfahrungen einer Gruppe sind darin vollständig und widerspruchsfrei gespeichert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEWXSRDK9YVC4XFBHQ",
+          "slug": "g11-individuelles-kollektives-gedaechtnis-gedenktag",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=individuelles-kollektives-gedaechtnis",
+          "question": "Wie untersuchst du die Auswahl eines Gedenktags?",
+          "concept": "Träger, Motive, sichtbare Perspektiven, Auslassungen und historische Belege benennen.",
+          "materiality": "material",
+          "sample_solution": "Ich frage, wer den Anlass auswählte, welche Erinnerungen institutionell gestärkt oder übergangen werden und ob die zugrunde liegenden Ereignisse mit Quellen belegt sind."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEXMV55CYK2J7R1NVE",
+      "atom_uri": "urn:zam:atom:01M963P2NEXMV55CYK2J7R1NVE",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-grunddaten-erinnern",
+      "title": "Daten verbinden, Begriffe erklären",
+      "domain": "geschichte/grunddaten",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Geschichte erinnern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NENY4M7RSPZPJXJSPA",
+          "slug": "g11-grunddaten-erinnern-1933",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
+          "question": "Welches Ereignis kennzeichnet den 30. Januar 1933?",
+          "concept": "Reichspräsident Hindenburg ernannte Adolf Hitler zum Reichskanzler.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reichspräsident Hindenburg ernannte Adolf Hitler zum Reichskanzler.",
+              "Die bedingungslose Kapitulation Deutschlands trat in Kraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEMMXNHM48HRT65TY3",
+          "slug": "g11-grunddaten-erinnern-1990",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
+          "question": "Was kennzeichnet der 3. Oktober 1990?",
+          "concept": "Der Beitritt der DDR wurde wirksam und Deutschland staatlich vereint.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Beitritt der DDR wurde wirksam und Deutschland staatlich vereint.",
+              "Die Berliner Sektorengrenze wurde erstmals geöffnet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEFD3M1SVT6FQHR7JZ",
+          "slug": "g11-grunddaten-erinnern-datum-kontext",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
+          "question": "Warum bezeichnen 9. November 1989 und 3. Oktober 1990 unterschiedliche Stationen?",
+          "concept": "1989 begann die Öffnung der innerdeutschen Grenze, 1990 trat die staatliche Einheit in Kraft.",
+          "materiality": "material",
+          "sample_solution": "Am 9. November 1989 öffneten sich die Berliner Grenzübergänge als sichtbares Zeichen der Öffnung der innerdeutschen Grenze; weitere Übergänge folgten. Am 3. Oktober 1990 wurde durch den Beitritt der DDR die staatliche Einheit wirksam."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEHG00HDQ0VESNHV2V",
+      "atom_uri": "urn:zam:atom:01M963P2NEHG00HDQ0VESNHV2V",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-migration-grundlagen",
+      "title": "Migration gehört zur Menschheitsgeschichte",
+      "domain": "geschichte/migration",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-grundlagen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NENGQ3SWCX8HTPH7FQ",
+          "slug": "g11-migration-grundlagen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-grundlagen",
+          "question": "Was bedeutet Migration im historischen Zusammenhang?",
+          "concept": "Längerfristige Veränderung des Wohnorts über räumliche oder staatliche Grenzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Längerfristige Veränderung des Wohnorts über räumliche oder staatliche Grenzen.",
+              "Nur eine Urlaubsreise ohne Wohnortwechsel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEAQ2DN7ZCTXRZK4AM",
+          "slug": "g11-migration-grundlagen-analyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-grundlagen",
+          "question": "Welche Dimensionen gehören zu einer Migrationsanalyse?",
+          "concept": "Motive, Form, Weg, Handlungsspielraum, Aufnahme und Folgen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Motive, Form, Weg, Handlungsspielraum, Aufnahme und Folgen.",
+              "Ausschließlich die Entfernung in Kilometern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEPV58C0DN93FTW1FT",
+          "slug": "g11-migration-grundlagen-potenzial-herausforderung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-grundlagen",
+          "question": "Warum ist die Pauschalaussage „Migration ist nur Chance“ historisch zu kurz?",
+          "concept": "Motiv, Zwang, Aufnahme und Folgen unterscheiden sich für Menschen und Orte.",
+          "materiality": "material",
+          "sample_solution": "Migration kann Fähigkeiten und Vielfalt einbringen, erzeugt aber je nach Bedingungen auch Verlust, Konkurrenz, Diskriminierung oder Infrastrukturbedarf. Das Urteil hängt vom Fall ab."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEESNY01EBZRHW2VR2",
+      "atom_uri": "urn:zam:atom:01M963P2NEESNY01EBZRHW2VR2",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-migration-glaubensflucht",
+      "title": "Glaubensflucht in der Frühen Neuzeit",
+      "domain": "geschichte/migration-fruehneuzeit",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-glaubensflucht",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
+          "type": "soft",
+          "rationale": "Die übergreifenden Kategorien Ursache, Form, Weg und Aufnahme werden erstmals an Glaubensflucht konkret angewandt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NE11PYVXZBQFRPD9RR",
+          "slug": "g11-migration-glaubensflucht-hugenotten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-glaubensflucht",
+          "question": "Warum wurden Hugenotten unter anderem in Erlangen aufgenommen?",
+          "concept": "Glaubensflüchtlinge und Markgraf verbanden religiöse Sicherheit mit wirtschaftlichem und siedlungspolitischem Aufbau.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Glaubensflüchtlinge und Markgraf verbanden religiöse Sicherheit mit wirtschaftlichem und siedlungspolitischem Aufbau.",
+              "Die Hugenotten zogen 1731 aus dem Erzstift Salzburg nach Preußen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEEB87CTAXGS4ZZTXR",
+          "slug": "g11-migration-glaubensflucht-salzburger",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-glaubensflucht",
+          "question": "Was kennzeichnet die Salzburger Exulanten von 1731 und 1732?",
+          "concept": "Protestantische Menschen verließen wegen religiöser und politischer Vertreibung ihr Gebiet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Protestantische Menschen verließen wegen religiöser und politischer Vertreibung ihr Gebiet.",
+              "Sie wanderten 1685 nach der Aufhebung des Edikts von Nantes aus Frankreich aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NECFP0XJ5V3M1GACMW",
+          "slug": "g11-migration-glaubensflucht-aufnahme",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-glaubensflucht",
+          "question": "Warum reicht die Formel „Flüchtlinge brachten nur wirtschaftlichen Nutzen“ für Erlangen nicht aus?",
+          "concept": "Sie blendet Glaubenszwang, Verlust, Selbstorganisation und Aufnahmebedingungen aus.",
+          "materiality": "material",
+          "sample_solution": "Der wirtschaftliche Beitrag ist wichtig, darf aber Verfolgung, Eigeninitiativen und Interessen der aufnehmenden Herrschaft nicht ersetzen."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NECQWD2KK0JN2WPJSB",
+      "atom_uri": "urn:zam:atom:01M963P2NECQWD2KK0JN2WPJSB",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-bayern-19-jahrhundert",
+      "title": "Arbeit, Auswanderung und Region",
+      "domain": "geschichte/migration-19-jahrhundert",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=bayern-19-jahrhundert",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
+          "type": "soft",
+          "rationale": "Binnenwanderung und Auswanderung werden mit den Grundkategorien von Migrationsanalyse verglichen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NE1GZDACBD4APEDWGA",
+          "slug": "g11-bayern-19-jahrhundert-binnenwanderung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=bayern-19-jahrhundert",
+          "question": "Was ist Binnenwanderung?",
+          "concept": "Wohnortwechsel innerhalb staatlicher Grenzen oder eines Staatsgebietes.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wohnortwechsel innerhalb staatlicher Grenzen oder eines Staatsgebietes.",
+              "Jede Auswanderung in ein überseeisches Land."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEVN8B8QM6T1YBNXZ6",
+          "slug": "g11-bayern-19-jahrhundert-folgen-orte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=bayern-19-jahrhundert",
+          "question": "Welche Folgen kann Migration gleichzeitig in Dorf und Industriestadt haben?",
+          "concept": "Das Dorf verliert Arbeitskräfte, während die Stadt Wachstum, Wohnungs- und Infrastrukturbedarf erhält.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Dorf verliert Arbeitskräfte, während die Stadt Wachstum, Wohnungs- und Infrastrukturbedarf erhält.",
+              "Nur der Aufnahmeort verändert sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEEDEQP7SGA9TSBM53",
+          "slug": "g11-bayern-19-jahrhundert-auswanderung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=bayern-19-jahrhundert",
+          "question": "Erkläre, warum Auswanderung Herkunfts- und Aufnahmeort miteinander verbindet.",
+          "concept": "Entscheidungen dort, Reise und spätere Kontakte wirken über Orte hinweg.",
+          "materiality": "material",
+          "sample_solution": "Abwanderung verändert Arbeitskräfte und Familien am Herkunftsort. Aufnahme erzeugt neue Arbeits-, Wohn- und Schulbedarfe; Briefe, Geld und Rückkehr halten beide Orte verbunden."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NERVY3GKJGXKQT2ME1",
+      "atom_uri": "urn:zam:atom:01M963P2NERVY3GKJGXKQT2ME1",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-biografien-gewaltmigration",
+      "title": "Biografien der Gewaltmigration im Nationalsozialismus",
+      "domain": "geschichte/gewaltmigration",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=biografien-gewaltmigration",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
+          "type": "soft",
+          "rationale": "Erzwungene Bewegung wird erst mit dem zuvor erarbeiteten Begriff des unterschiedlichen Handlungsspielraums eingeordnet."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NETX4VQ2DTVHAN1WN0",
+          "slug": "g11-biografien-gewaltmigration-zwang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=biografien-gewaltmigration",
+          "question": "Was unterscheidet NS-Gewaltmigration von freiwilliger Arbeitswanderung?",
+          "concept": "Verfolgung, Entrechtung und Todesgefahr erzwangen Wege oder verhinderten sichere Entscheidungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verfolgung, Entrechtung und Todesgefahr erzwangen Wege oder verhinderten sichere Entscheidungen.",
+              "Alle Menschen konnten ihren Ort und Zeitpunkt frei wählen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEBRDMQF2TEF1SBN2F",
+          "slug": "g11-biografien-gewaltmigration-quellenarten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=biografien-gewaltmigration",
+          "question": "Welche Perspektiven verbinden eine Lagerakte und ein persönlicher Brief?",
+          "concept": "Behördliche Registrierung und individuelle Wahrnehmung von Erleben, Beziehungen und Verlust.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Behördliche Registrierung und individuelle Wahrnehmung von Erleben, Beziehungen und Verlust.",
+              "Beide sind identisch, weil sie denselben Urheber haben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEJKEM6SK5JFNT6MKH",
+          "slug": "g11-biografien-gewaltmigration-biografie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=biografien-gewaltmigration",
+          "question": "Warum ist eine digitale Karte mit Fluchtstationen noch keine vollständige Biografie?",
+          "concept": "Sie zeigt räumliche Daten, aber häufig keine Gründe, Quellenlücken und persönliche Folgen.",
+          "materiality": "material",
+          "sample_solution": "Eine vollständige Rekonstruktion ergänzt politischen Zwang, verifizierte persönliche Zeugnisse, Datierung und Lücken der Ortsdaten."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NEPQD1JA00VD853VVA",
+      "atom_uri": "urn:zam:atom:01M963P2NEPQD1JA00VD853VVA",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-integration-nach-1945",
+      "title": "Ankommen und Integration nach 1945",
+      "domain": "geschichte/integration-bayern",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=integration-nach-1945",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
+          "type": "soft",
+          "rationale": "Die Ankunftsanalyse fragt nach Aufnahmebedingungen und Folgen, die in der Einführungslektion systematisch getrennt wurden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NE2C50E6ZCTT6B8J0V",
+          "slug": "g11-integration-nach-1945-bedingungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=integration-nach-1945",
+          "question": "Welche Bedingungen unterstützen langfristige Integration?",
+          "concept": "Rechtssicherheit, Arbeit, Bildung, Wohnung, Sprache, Beteiligung und Anerkennung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechtssicherheit, Arbeit, Bildung, Wohnung, Sprache, Beteiligung und Anerkennung.",
+              "Nur die Unterlassung jeder institutionellen Veränderung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NESMC713RQK8M3HZ9B",
+          "slug": "g11-integration-nach-1945-gastarbeiter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=integration-nach-1945",
+          "question": "Warum steht der historische Begriff „Gastarbeiter“ in Anführungszeichen?",
+          "concept": "Er drückte die damalige Erwartung eines vorübergehenden Aufenthalts aus, die bei vielen längerfristigen Biografien nicht zutraf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er drückte die damalige Erwartung eines vorübergehenden Aufenthalts aus, die bei vielen längerfristigen Biografien nicht zutraf.",
+              "Er bezeichnete ausschließlich Beschäftigte, die tatsächlich nach wenigen Wochen ins Anwerbeland zurückkehrten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NEXZZ7N4ZANCYTE4VY",
+          "slug": "g11-integration-nach-1945-integration",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=integration-nach-1945",
+          "question": "Begründe, warum Integration nicht allein Sprachlernen bedeutet.",
+          "concept": "Institutionen, Rechte, Arbeit, Wohnung, Anerkennung und politische Beteiligung wirken zusammen.",
+          "materiality": "material",
+          "sample_solution": "Sprache ist wichtig. Gleichwohl können unsichere Rechte, Diskriminierung, fehlende Qualifikationsanerkennung oder ungleiche Wohnmöglichkeiten Teilhabe behindern; daher ist Integration beiderseitig."
+        }
+      ]
+    },
+    {
+      "id": "01M963P2NFYPCMSZJC03M0683M",
+      "atom_uri": "urn:zam:atom:01M963P2NFYPCMSZJC03M0683M",
+      "namespace": "zam-academy-geschichte-gymnasium-11",
+      "slug": "g11-migrationsdaten-begriffe",
+      "title": "Migrationsgeschichte ordnen",
+      "domain": "geschichte/migrationschronologie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migrationsdaten-begriffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M963P2NEESNY01EBZRHW2VR2",
+          "type": "soft",
+          "rationale": "Die Abschlusschronologie greift Hugenotten und Salzburger Exulanten als frühneuzeitliche Fälle auf."
+        },
+        {
+          "atom_id": "01M963P2NECQWD2KK0JN2WPJSB",
+          "type": "soft",
+          "rationale": "Politische Emigration und wirtschaftliche Wanderung des 19. Jahrhunderts müssen in der Chronologie unterschieden werden."
+        },
+        {
+          "atom_id": "01M963P2NERVY3GKJGXKQT2ME1",
+          "type": "soft",
+          "rationale": "Die Chronologie ordnet NS-Flucht und Zwangsmigration nach den zuvor erarbeiteten biografischen Maßstäben ein."
+        },
+        {
+          "atom_id": "01M963P2NEPQD1JA00VD853VVA",
+          "type": "soft",
+          "rationale": "Aufnahme, Arbeitsanwerbung und deutsche Einheit werden mit den Bedingungen langfristiger Teilhabe verbunden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M963P2NFRK6C15HSH768RRK8",
+          "slug": "g11-migrationsdaten-begriffe-1955",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migrationsdaten-begriffe",
+          "question": "Was geschah 1955 für Arbeitsmigration nach Westdeutschland?",
+          "concept": "Die Bundesrepublik schloss ein Anwerbeabkommen mit Italien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bundesrepublik schloss ein Anwerbeabkommen mit Italien.",
+              "Die Bundesrepublik schloss ihr Anwerbeabkommen mit der Türkei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NF0YB47G4G9VCH7T96",
+          "slug": "g11-migrationsdaten-begriffe-freiwilligkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migrationsdaten-begriffe",
+          "question": "Welche Formen müssen bei historischen Migrationsbegriffen getrennt werden?",
+          "concept": "Freiwillige Mobilität, politisch oder religiös motivierte Flucht und erzwungene Gewaltmigration.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freiwillige Mobilität, politisch oder religiös motivierte Flucht und erzwungene Gewaltmigration.",
+              "Alle Formen sind unter dem Wort Reisen vollständig gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M963P2NF1MPQA5D8QQG4XSC9",
+          "slug": "g11-migrationsdaten-begriffe-zeitstrahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migrationsdaten-begriffe",
+          "question": "Wie korrigierst du einen Zeitstrahl, der Hugenotten, NS-Flucht und Arbeitsanwerbung pauschal als „freiwillige Reisen“ ordnet?",
+          "concept": "Jeder Abschnitt braucht Form, Ursache, Rechtslage und Zwangsdimension.",
+          "materiality": "material",
+          "sample_solution": "Ich benenne Hugenottenflucht als religiöse Verfolgungsmigration, NS-Flucht und Deportation als Gewaltmigration und Arbeitsanwerbung als geregelte Erwerbsmigration und behalte unterschiedliche Handlungsspielräume sichtbar."
+        }
+      ]
+    }
+  ]
+}

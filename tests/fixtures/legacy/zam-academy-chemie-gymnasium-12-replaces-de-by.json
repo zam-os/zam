@@ -1,0 +1,1467 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-10",
+  "source": "Thomas am 2026-12-10 im Antigravity-Chat zu zam-os/zam-academy#319: „Du darfst als Admin mergen, Kartenübernahme genehmigt“. Die Freigabe gilt den 16 Zuordnungen dieser Datei (5 A, 0 B, 11 C; keine Stilllegung).",
+  "note": "Genehmigte Zuordnung der vier bestehenden bayerischen KVT-Altbestandszellen im Abgleich mit Chemie 12 Gymnasium (LehrplanPLUS). Die fünf A-Ersetzungen (Gleichgewicht J01 → c12g-dynamisches-gleichgewicht, Gleichgewicht J03 → c12g-le-chatelier-temperatur, Elektrochemie J01 → c12g-galvanische-zelle-anode, Elektrochemie J03 → c12g-li-ionen-interkalation, Komplexchemie J03 → c12g-chelateffekt-entropie) werden mit der Erstveröffentlichung in cell.json deklariert; die elf C-Karten bleiben ohne Nachfolger aktiv (keine Stilllegung). Hinweis zu Nachbarklassen: de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer stammt aus dem früheren G8-Lehrplan und liegt im LehrplanPLUS erst in Jgst. 13 (daher alle 4 Karten Kategorie C, keep-active). Umgekehrt liegt de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin laut Dateinamen in Jgst. 13, die Themen koordinative Bindung und Chelatkomplexe stehen im LehrplanPLUS aber in Chemie 12 eA LB 2.3 (J03 → c12g-chelateffekt-entropie am 2026-12-10 freigegeben). Die weitere Alt-Zelle zu Farbstoffen (de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie) verbleibt vollständig in Chemie 13 LB 2.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier-kvt.json",
+      "tile_id": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
+      "version": "2026.08.1",
+      "sha256": "4b24a7cf197fc6a352134ab89b9852d9315340356f293daf119a24b98e440285"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse-kvt.json",
+      "tile_id": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
+      "version": "2026.08.1",
+      "sha256": "3676858bd9a75cc4083fed4e48e6c99a5a93f4c33c1fd421e313468e0e19e10e"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer-kvt.json",
+      "tile_id": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "version": "2026.08.1",
+      "sha256": "7587197a639b5f80544c79f27a27e9a8149bbb740a7dadee17460f4249823af7"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin-kvt.json",
+      "tile_id": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",
+      "version": "2026.08.1",
+      "sha256": "a56658c00c82a3ab96700fbeb92f8daed493aeb2633677e363cff31caff3741c"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
+      "de_by_id": "01K8GC50000000000000000J01",
+      "de_by_question": "Was charakterisiert ein homogenes chemisches System im dynamischen Gleichgewichtszustand auf molekularer und makroskopischer Ebene?",
+      "category": "A",
+      "academy_slug": "c12g-dynamisches-gleichgewicht",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zu Merkmalen eines homogenen chemischen Systems im dynamischen Gleichgewicht auf Teilchen- und Stoffebene (v_hin = v_rück > 0, konstante Konzentrationen); c12g-dynamisches-gleichgewicht übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
+      "de_by_id": "01K8GC50000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das Massenwirkungsgesetz (MWG) und die Gleichgewichtskonstante "
+        },
+        {
+          "type": "math",
+          "tex": "K_c",
+          "speech": "K c"
+        },
+        {
+          "type": "text",
+          "text": ": 1. Herleitung für eine allgemeine Reaktion:   "
+        },
+        {
+          "type": "math",
+          "tex": "a\\,\\text{A} + b\\,\\text{B} \\rightleftharpoons c\\,\\text{C} + d\\,\\text{D}",
+          "block": true,
+          "speech": "a A plus b B im Gleichgewicht mit c C plus d D"
+        },
+        {
+          "type": "text",
+          "text": "   * Hinreaktionsgeschwindigkeit: "
+        },
+        {
+          "type": "math",
+          "tex": "v_{\\text{hin}} = k_{\\text{hin}} \\cdot [\\text{A}]^a \\cdot [\\text{B}]^b",
+          "speech": "v hin gleich k hin mal Konzentration von A hoch a mal Konzentration von B hoch b"
+        },
+        {
+          "type": "text",
+          "text": ".   * Rückreaktionsgeschwindigkeit: "
+        },
+        {
+          "type": "math",
+          "tex": "v_{\\text{rueck}} = k_{\\text{rueck}} \\cdot [\\text{C}]^c \\cdot [\\text{D}]^d",
+          "speech": "v rück gleich k rück mal Konzentration von C hoch c mal Konzentration von D hoch d"
+        },
+        {
+          "type": "text",
+          "text": ".   * Im Gleichgewicht gilt "
+        },
+        {
+          "type": "math",
+          "tex": "v_{\\text{hin}} = v_{\\text{rueck}}",
+          "speech": "v hin gleich v rück"
+        },
+        {
+          "type": "text",
+          "text": ":     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{K_c = \\frac{k_{\\text{hin}}}{k_{\\text{rueck}}} = \\frac{[\\text{C}]^c \\cdot [\\text{D}]^d}{[\\text{A}]^a \\cdot [\\text{B}]^b}}",
+          "block": true,
+          "speech": "K c gleich k hin durch k rück gleich Konzentration von C hoch c mal Konzentration von D hoch d, geteilt durch Konzentration von A hoch a mal Konzentration von B hoch b"
+        },
+        {
+          "type": "text",
+          "text": " 2. Bedeutung des Zahlenwerts von "
+        },
+        {
+          "type": "math",
+          "tex": "K_c",
+          "speech": "K c"
+        },
+        {
+          "type": "text",
+          "text": ":   * "
+        },
+        {
+          "type": "math",
+          "tex": "K_c \\gg 1",
+          "speech": "K c sehr viel größer als 1"
+        },
+        {
+          "type": "text",
+          "text": ": Das Gleichgewicht liegt weitgehend auf der Produktseite (hohe Ausbeute).   * "
+        },
+        {
+          "type": "math",
+          "tex": "K_c \\ll 1",
+          "speech": "K c sehr viel kleiner als 1"
+        },
+        {
+          "type": "text",
+          "text": ": Das Gleichgewicht liegt fast vollständig auf der Eduktseite (geringer Umsatz).   * "
+        },
+        {
+          "type": "math",
+          "tex": "K_c \\approx 1",
+          "speech": "K c ungefähr 1"
+        },
+        {
+          "type": "text",
+          "text": ": Edukte und Produkte liegen in vergleichbaren Konzentrationen vor, 3. Thermodynamischer Zusammenhang:   * Freie Standard-Reaktionsenthalpie: "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\Delta G^\\circ = -R \\cdot T \\cdot \\ln(K_c)}",
+          "speech": "Delta G null gleich minus R mal T mal l n von K c"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (mehrere Teilfragen bzw. quantitative Kombinationsaufgaben in einem Prompt); keine 1:1-Übernahme ohne Aufteilung, bestehende Lernhistorie bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
+      "de_by_id": "01K8GC50000000000000000J03",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie verschiebt sich die Gleichgewichtslage einer exothermen chemischen Reaktion ("
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta H < 0",
+          "speech": "Delta H kleiner als 0"
+        },
+        {
+          "type": "text",
+          "text": "), wenn die Temperatur des Reaktionssystems erhöht wird?"
+        }
+      ],
+      "category": "A",
+      "academy_slug": "c12g-le-chatelier-temperatur",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Verschiebung der Gleichgewichtslage einer exothermen Reaktion (ΔrH < 0) bei Temperaturerhöhung gemäß Le Chatelier (Rückreaktion wird begünstigt); c12g-le-chatelier-temperatur übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
+      "de_by_id": "01K8GC50000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das Prinzip von Le Chatelier am Paradebeispiel der technischen Ammoniaksynthese (Haber-Bosch-Verfahren): 1. Reaktionsgleichung & Thermodynamik:   "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{N}_{2\\,(g)} + 3\\,\\text{H}_{2\\,(g)} \\rightleftharpoons 2\\,\\text{NH}_{3\\,(g)}} \\quad (\\Delta H = -92{,}4\\,\\text{kJ/mol}, \\text{ exotherm})",
+          "block": true,
+          "speech": "N zwei gasförmig plus 3 H zwei gasförmig im Gleichgewicht mit 2 N H drei gasförmig, Delta H gleich minus 92,4 Kilojoule pro Mol, exotherm"
+        },
+        {
+          "type": "text",
+          "text": " 2. Analyse der drei äußeren Zwänge nach Le Chatelier:   * 1. Einfluss des Drucks ("
+        },
+        {
+          "type": "math",
+          "tex": "p",
+          "speech": "p"
+        },
+        {
+          "type": "text",
+          "text": "):     - Links: 4 mol Gas "
+        },
+        {
+          "type": "math",
+          "tex": "\\rightarrow",
+          "speech": "führt zu"
+        },
+        {
+          "type": "text",
+          "text": " Rechts: 2 mol Gas.     - Druckerhöhung weicht dem Zwang aus durch Verringerung der Teilchenzahl "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Verschiebung nach rechts zur Produktseite (hohe Drücke "
+        },
+        {
+          "type": "math",
+          "tex": "p \\approx 150-250\\,\\text{bar}",
+          "speech": "p ungefähr 150 bis 250 bar"
+        },
+        {
+          "type": "text",
+          "text": " begünstigen Ausbeute).   * 2. Einfluss der Temperatur ("
+        },
+        {
+          "type": "math",
+          "tex": "T",
+          "speech": "T"
+        },
+        {
+          "type": "text",
+          "text": "):     - Reaktion ist exotherm ("
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta H < 0",
+          "speech": "Delta H kleiner als 0"
+        },
+        {
+          "type": "text",
+          "text": ").     - Temperaturerhöhung begünstigt die wärmeverbrauchende Rückreaktion "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Tiefe Temperaturen begünstigen thermodynamisch die Ausbeute.   * 3. Reaktionskinetischer Kompromiss:     - Bei niedrigen Temperaturen ist die Reaktionsgeschwindigkeit "
+        },
+        {
+          "type": "math",
+          "tex": "v",
+          "speech": "v"
+        },
+        {
+          "type": "text",
+          "text": " viel zu langsam "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Kompromisstemperatur "
+        },
+        {
+          "type": "math",
+          "tex": "T \\approx 400-500^\\circ\\text{C}",
+          "speech": "T ungefähr 400 bis 500 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": " zusammen mit einem Eisenoxid-Katalysator ("
+        },
+        {
+          "type": "math",
+          "tex": "\\alpha",
+          "speech": "Alpha"
+        },
+        {
+          "type": "text",
+          "text": "-Fe mit Promotoren), 3. Rolle des Katalysators:   * Senkt die Aktivierungsenergie "
+        },
+        {
+          "type": "math",
+          "tex": "E_A",
+          "speech": "E A"
+        },
+        {
+          "type": "text",
+          "text": " und beschleunigt Hin- und Rückreaktion gleichermaßen "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Verändert die Gleichgewichtskonstante "
+        },
+        {
+          "type": "math",
+          "tex": "K_c",
+          "speech": "K c"
+        },
+        {
+          "type": "text",
+          "text": " NICHT, sondern führt nur zur rascheren Einstellung des Gleichgewichts."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (mehrere Teilfragen bzw. quantitative Kombinationsaufgaben in einem Prompt); keine 1:1-Übernahme ohne Aufteilung, bestehende Lernhistorie bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
+      "de_by_id": "01K8GC70000000000000000J01",
+      "de_by_question": "An welcher Elektrode eines galvanischen Elements (z. B. Daniell-Zelle: Zink/Kupfer) findet stets die Oxidation (Elektronenabgabe) statt?",
+      "category": "A",
+      "academy_slug": "c12g-galvanische-zelle-anode",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zu Ort der Oxidation (Anode) und Polung (Minuspol) in einem galvanischen Element (Daniell-Zelle); c12g-galvanische-zelle-anode übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
+      "de_by_id": "01K8GC70000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das Daniell-Element und die Nernst-Gleichung: 1. Aufbau und Funktion des Daniell-Elements:   * Anode (Minuspol): Zink-Halbzelle "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Zn}_{\\,(s)} \\longrightarrow \\text{Zn}^{2+}_{\\,(aq)} + 2\\,e^-}",
+          "speech": "Zink, fest, führt zu Zink zwei plus, gelöst, plus 2 Elektronen"
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "math",
+          "tex": "E^\\circ = -0{,}76\\,\\text{V}",
+          "speech": "E null gleich minus 0,76 Volt"
+        },
+        {
+          "type": "text",
+          "text": ", Oxidation).   * Kathode (Pluspol): Kupfer-Halbzelle "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Cu}^{2+}_{\\,(aq)} + 2\\,e^- \\longrightarrow \\text{Cu}_{\\,(s)}}",
+          "speech": "Kupfer zwei plus, gelöst, plus 2 Elektronen führt zu Kupfer, fest"
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "math",
+          "tex": "E^\\circ = +0{,}34\\,\\text{V}",
+          "speech": "E null gleich plus 0,34 Volt"
+        },
+        {
+          "type": "text",
+          "text": ", Reduktion).   * Gesamtzellspannung (EMK): "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{U_0 = E^\\circ(\\text{Kathode}) - E^\\circ(\\text{Anode}) = +0{,}34\\,\\text{V} - (-0{,}76\\,\\text{V}) = \\mathbf{+1{,}10\\,\\text{V}}}",
+          "speech": "U null gleich E null der Kathode minus E null der Anode gleich plus 0,34 Volt minus minus 0,76 Volt gleich plus 1,10 Volt"
+        },
+        {
+          "type": "text",
+          "text": ".   * Diaphragma / Salzbrücke: Verhindert Direktkontakt der Lösungen und ermöglicht Ladungsausgleich durch Ionenwanderung, 2. Die Nernst-Gleichung (Walther Nernst, Nobelpreis 1920):   * Berechnet das reale Redoxpotential "
+        },
+        {
+          "type": "math",
+          "tex": "E",
+          "speech": "E"
+        },
+        {
+          "type": "text",
+          "text": " bei Nicht-Standardbedingungen ("
+        },
+        {
+          "type": "math",
+          "tex": "T = 298\\,\\text{K} = 25^\\circ\\text{C}",
+          "speech": "T gleich 298 Kelvin gleich 25 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": "):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{E = E^\\circ + \\frac{R \\cdot T}{z \\cdot F} \\cdot \\ln\\left( \\frac{c(\\text{Ox})}{c(\\text{Red})} \\right) = E^\\circ + \\frac{0{,}059\\,\\text{V}}{z} \\cdot \\log_{10}\\left( \\frac{c(\\text{Ox})}{c(\\text{Red})} \\right)}",
+          "block": true,
+          "speech": "E gleich E null plus R mal T durch z mal F mal l n von c Ox durch c Red, gleich E null plus 0,059 Volt durch z mal Logarithmus zur Basis 10 von c Ox durch c Red"
+        },
+        {
+          "type": "text",
+          "text": "   * Für eine Metall/Metallionen-Halbzelle ("
+        },
+        {
+          "type": "math",
+          "tex": "c(\\text{Red}) = 1",
+          "speech": "c von Red gleich 1"
+        },
+        {
+          "type": "text",
+          "text": " für festes Metall):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{E = E^\\circ + \\frac{0{,}059\\,\\text{V}}{z} \\cdot \\log_{10}(c(\\text{Me}^{z+}))}",
+          "block": true,
+          "speech": "E gleich E null plus 0,059 Volt durch z mal Logarithmus zur Basis 10 der Konzentration von Me z plus"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (mehrere Teilfragen bzw. quantitative Kombinationsaufgaben in einem Prompt); keine 1:1-Übernahme ohne Aufteilung, bestehende Lernhistorie bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
+      "de_by_id": "01K8GC70000000000000000J03",
+      "de_by_question": "Welches Funktionsprinzip ermöglicht die wiederholte elektrische Aufladung und Entladung moderner Lithium-Ionen-Akkumulatoren ohne metallische Zersetzung der Elektroden?",
+      "category": "A",
+      "academy_slug": "c12g-li-ionen-interkalation",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur reversiblen Interkalation von Li+-Ionen in Schichtgitter von Graphit und Metalloxiden als Funktionsprinzip von Lithium-Ionen-Akkus; c12g-li-ionen-interkalation übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
+      "de_by_id": "01K8GC70000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere die Elektrolyse, die Faradayschen Gesetze und den Lithium-Ionen-Akkumulator: 1. Die Elektrolyse (Erzwungene Redoxreaktion):   * Umkehrung des galvanischen Elements durch Anlegen einer äußeren Gleichspannung "
+        },
+        {
+          "type": "math",
+          "tex": "U > U_{\\text{Zersetzung}} = E_{\\text{Kathode}} - E_{\\text{Anode}} + U_{\\text{Über}}",
+          "speech": "U größer als U Zersetzung gleich E Kathode minus E Anode plus U Über"
+        },
+        {
+          "type": "text",
+          "text": ".   * Polung bei Elektrolyse:     - Anode = Pluspol (Oxidation).     - Kathode = Minuspol (Reduktion), 2. Die Faradayschen Gesetze (Michael Faraday, 1834):   * Die an einer Elektrode abgeschiedene Stoffmenge "
+        },
+        {
+          "type": "math",
+          "tex": "n",
+          "speech": "n"
+        },
+        {
+          "type": "text",
+          "text": " bzw. Masse "
+        },
+        {
+          "type": "math",
+          "tex": "m",
+          "speech": "m"
+        },
+        {
+          "type": "text",
+          "text": " ist proportional zur geflossenen elektrischen Ladung "
+        },
+        {
+          "type": "math",
+          "tex": "Q = I \\cdot t",
+          "speech": "Q gleich I mal t"
+        },
+        {
+          "type": "text",
+          "text": ":     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{m = \\frac{M \\cdot I \\cdot t}{z \\cdot F}}",
+          "block": true,
+          "speech": "m gleich M mal I mal t durch z mal F"
+        },
+        {
+          "type": "text",
+          "text": "   * ("
+        },
+        {
+          "type": "math",
+          "tex": "M",
+          "speech": "M"
+        },
+        {
+          "type": "text",
+          "text": ": Molare Masse, "
+        },
+        {
+          "type": "math",
+          "tex": "I",
+          "speech": "I"
+        },
+        {
+          "type": "text",
+          "text": ": Stromstärke, "
+        },
+        {
+          "type": "math",
+          "tex": "t",
+          "speech": "t"
+        },
+        {
+          "type": "text",
+          "text": ": Zeit, "
+        },
+        {
+          "type": "math",
+          "tex": "z",
+          "speech": "z"
+        },
+        {
+          "type": "text",
+          "text": ": Elektronenübertragungszahl, "
+        },
+        {
+          "type": "math",
+          "tex": "F = 96485\\,\\text{C/mol}",
+          "speech": "F gleich 96485 Coulomb pro Mol"
+        },
+        {
+          "type": "text",
+          "text": "), 3. Der Lithium-Ionen-Akkumulator (Nobelpreis 2019: Goodenough, Whittingham, Yoshino):   * Prinzip (Rocking-Chair-Batterie): Li"
+        },
+        {
+          "type": "math",
+          "tex": "^+",
+          "speech": "plus"
+        },
+        {
+          "type": "text",
+          "text": "-Ionen wandern im Elektrolyten hin und her.   * Entladung (Spontan / Galvanisch):     - Anode ("
+        },
+        {
+          "type": "math",
+          "tex": "-",
+          "speech": "minus"
+        },
+        {
+          "type": "text",
+          "text": ", Oxidation): "
+        },
+        {
+          "type": "math",
+          "tex": "\\text{Li}_x\\text{C}_6 \\longrightarrow 6\\,\\text{C} + x\\,\\text{Li}^+ + x\\,e^-",
+          "speech": "Li x C sechs führt zu 6 C plus x Li plus plus x Elektronen"
+        },
+        {
+          "type": "text",
+          "text": ".     - Kathode ("
+        },
+        {
+          "type": "math",
+          "tex": "+",
+          "speech": "plus"
+        },
+        {
+          "type": "text",
+          "text": ", Reduktion): "
+        },
+        {
+          "type": "math",
+          "tex": "\\text{Li}_{1-x}\\text{CoO}_2 + x\\,\\text{Li}^+ + x\\,e^- \\longrightarrow \\text{LiCoO}_2",
+          "speech": "Li eins minus x Co O zwei plus x Li plus plus x Elektronen führt zu Li Co O zwei"
+        },
+        {
+          "type": "text",
+          "text": ".   * Hohe Energiedichte (ca. "
+        },
+        {
+          "type": "math",
+          "tex": "3{,}7\\,\\text{V}",
+          "speech": "3,7 Volt"
+        },
+        {
+          "type": "text",
+          "text": " Zellspannung durch das extrem unedle Standardpotential von Lithium "
+        },
+        {
+          "type": "math",
+          "tex": "E^\\circ(\\text{Li/Li}^+) = -3{,}04\\,\\text{V}",
+          "speech": "E null von Li durch Li plus gleich minus 3,04 Volt"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (mehrere Teilfragen bzw. quantitative Kombinationsaufgaben in einem Prompt); keine 1:1-Übernahme ohne Aufteilung, bestehende Lernhistorie bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J01",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie berechnet sich der pH-Wert einer schwachen einprotonigen Säure (z. B. Essigsäure mit "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s = 4{,}75",
+          "speech": "pK s gleich 4,75"
+        },
+        {
+          "type": "text",
+          "text": ") bei der Anfangskonzentration "
+        },
+        {
+          "type": "math",
+          "tex": "c_0",
+          "speech": "c null"
+        },
+        {
+          "type": "text",
+          "text": " in sehr guter Näherung?"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Brønsted-Säure-Base-Gleichgewichte (pK_s, pH-Wert schwacher Säuren) liegen im LehrplanPLUS Bayern nicht in Chemie 12, sondern in Chemie 13 LB 3; bestehende Lernhistorien bleiben ohne Nachfolger aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere Säure-Base-Gleichgewichte nach Brønsted und leite die Formeln zur pH-Wert-Berechnung her: 1. Brønsted-Lowry-Konzept & Autoprotolyse des Wassers:   * Säure = Protonendonator ("
+        },
+        {
+          "type": "math",
+          "tex": "HA \\rightarrow H^+ + A^-",
+          "speech": "H A reagiert zu H plus plus A minus"
+        },
+        {
+          "type": "text",
+          "text": "); Base = Protonenakzeptor ("
+        },
+        {
+          "type": "math",
+          "tex": "B + H^+ \\rightarrow HB^+",
+          "speech": "B plus H plus reagiert zu H B plus"
+        },
+        {
+          "type": "text",
+          "text": ").   * Autoprotolyse: "
+        },
+        {
+          "type": "math",
+          "tex": "2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-",
+          "speech": "2 H zwei O im Gleichgewicht mit H drei O plus plus O H minus"
+        },
+        {
+          "type": "text",
+          "text": ".   * Ionenprodukt des Wassers ("
+        },
+        {
+          "type": "math",
+          "tex": "25^\\circ\\text{C}",
+          "speech": "25 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": "):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{K_w = c(\\text{H}_3\\text{O}^+) \\cdot c(\\text{OH}^-) = 10^{-14}\\,\\frac{\\text{mol}^2}{\\text{l}^2} \\iff \\mathbf{pH + pOH = 14}}",
+          "block": true,
+          "speech": "K w gleich c von H drei O plus mal c von O H minus gleich 10 hoch minus 14 Mol Quadrat pro Liter Quadrat, genau dann, wenn pH plus pOH gleich 14"
+        },
+        {
+          "type": "text",
+          "text": " 2. Säurestärke & "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s",
+          "speech": "pK s"
+        },
+        {
+          "type": "text",
+          "text": "-Wert:   * "
+        },
+        {
+          "type": "math",
+          "tex": "HA + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + A^- \\implies \\mathbf{K_s = \\frac{c(\\text{H}_3\\text{O}^+) \\cdot c(A^-)}{c(HA)}} \\implies \\mathbf{pK_s = -\\log(K_s)}",
+          "speech": "H A plus H zwei O im Gleichgewicht mit H drei O plus plus A minus, daraus folgt K s gleich c von H drei O plus mal c von A minus, geteilt durch c von H A, daraus folgt pK s gleich minus Logarithmus von K s"
+        },
+        {
+          "type": "text",
+          "text": ".   * Je kleiner der "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s",
+          "speech": "pK s"
+        },
+        {
+          "type": "text",
+          "text": "-Wert, desto stärker ist die Säure, 3. Die fundamentalen Berechnungsformeln für den pH-Wert:   * 1. Starke Säuren ("
+        },
+        {
+          "type": "math",
+          "tex": "pK_s < 1",
+          "speech": "pK s kleiner als 1"
+        },
+        {
+          "type": "text",
+          "text": ", z. B. "
+        },
+        {
+          "type": "math",
+          "tex": "HCl, HNO_3",
+          "speech": "H C l, H N O drei"
+        },
+        {
+          "type": "text",
+          "text": "): Vollständige Protolyse "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies \\mathbf{pH = -\\log(c_0)}",
+          "speech": "daraus folgt p H gleich minus Logarithmus von c null"
+        },
+        {
+          "type": "text",
+          "text": ".   * 2. Schwache Säuren ("
+        },
+        {
+          "type": "math",
+          "tex": "pK_s > 4",
+          "speech": "pK s größer als 4"
+        },
+        {
+          "type": "text",
+          "text": ", z. B. "
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COOH",
+          "speech": "C H drei C O O H"
+        },
+        {
+          "type": "text",
+          "text": "): Nur geringer Protolysegrad ("
+        },
+        {
+          "type": "math",
+          "tex": "c(HA) \\approx c_0",
+          "speech": "c von H A ungefähr c null"
+        },
+        {
+          "type": "text",
+          "text": " und "
+        },
+        {
+          "type": "math",
+          "tex": "c(H_3O^+) = c(A^-)",
+          "speech": "c von H drei O plus gleich c von A minus"
+        },
+        {
+          "type": "text",
+          "text": "):     "
+        },
+        {
+          "type": "math",
+          "tex": "K_s = \\frac{c(\\text{H}_3\\text{O}^+)^2}{c_0} \\implies c(\\text{H}_3\\text{O}^+) = \\sqrt{K_s \\cdot c_0} \\implies \\mathbf{pH = \\frac{1}{2}\\left( pK_s - \\log(c_0) \\right)}",
+          "block": true,
+          "speech": "K s gleich c von H drei O plus zum Quadrat durch c null, daraus folgt c von H drei O plus gleich Wurzel aus K s mal c null, daraus folgt pH gleich ein halb mal, pK s minus Logarithmus von c null"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Brønsted-/pH-Herleitung (im LehrplanPLUS Chemie 13 LB 3, nicht Chemie 12); bestehender Abruf bleibt ohne Übertragung aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J03",
+      "de_by_question": "Welcher pH-Wert stellt sich bei der Titration einer schwachen Säure (z. B. Essigsäure) mit einer starken Base exakt am Halbäquivalenzpunkt (HÄP) ein?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Halbäquivalenzpunkt und Henderson-Hasselbalch (Titration schwacher Säuren) liegen im LehrplanPLUS in Chemie 13 LB 3, nicht Chemie 12; Karte bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere Titrationskurven, Äquivalenzpunkte und Puffersysteme: 1. Titrationskurven im Vergleich:   * Starke Säure / Starke Base ("
+        },
+        {
+          "type": "math",
+          "tex": "HCl",
+          "speech": "H C l"
+        },
+        {
+          "type": "text",
+          "text": " mit "
+        },
+        {
+          "type": "math",
+          "tex": "NaOH",
+          "speech": "N a O H"
+        },
+        {
+          "type": "text",
+          "text": "):     - Start: sehr tiefer pH ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 1",
+          "speech": "pH ungefähr 1"
+        },
+        {
+          "type": "text",
+          "text": ").     - Langer flacher Verlauf, extremer pH-Sprung von pH 4 auf pH 10.     - Äquivalenzpunkt (ÄP): Liegt exakt bei "
+        },
+        {
+          "type": "math",
+          "tex": "pH = 7{,}0",
+          "speech": "pH gleich 7,0"
+        },
+        {
+          "type": "text",
+          "text": " (neutral, da "
+        },
+        {
+          "type": "math",
+          "tex": "NaCl",
+          "speech": "N a C l"
+        },
+        {
+          "type": "text",
+          "text": " nicht hydrolysiert).   * Schwache Säure / Starke Base ("
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COOH",
+          "speech": "C H drei C O O H"
+        },
+        {
+          "type": "text",
+          "text": " mit "
+        },
+        {
+          "type": "math",
+          "tex": "NaOH",
+          "speech": "N a O H"
+        },
+        {
+          "type": "text",
+          "text": "):     - Start: höherer pH ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 2{,}9",
+          "speech": "pH ungefähr 2,9"
+        },
+        {
+          "type": "text",
+          "text": ").     - Deutlicher Pufferbereich; Halbäquivalenzpunkt (HÄP) bei "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = pK_s}",
+          "speech": "pH gleich pK s"
+        },
+        {
+          "type": "text",
+          "text": ".     - Äquivalenzpunkt (ÄP): Liegt im Basischen ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 8{,}5-9",
+          "speech": "pH ungefähr 8,5 bis 9"
+        },
+        {
+          "type": "text",
+          "text": "), da das entstandene Acetat-Anion "
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COO^-",
+          "speech": "C H drei C O O minus"
+        },
+        {
+          "type": "text",
+          "text": " als schwache Base alkalisch reagiert ("
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COO^- + H_2O \\rightleftharpoons CH_3COOH + OH^-",
+          "speech": "C H drei C O O minus plus H zwei O im Gleichgewicht mit C H drei C O O H plus O H minus"
+        },
+        {
+          "type": "text",
+          "text": "), 2. Puffersysteme & Henderson-Hasselbalch-Gleichung (Puffergleichung):   * Ein Puffergemisch aus schwacher Säure ("
+        },
+        {
+          "type": "math",
+          "tex": "HA",
+          "speech": "H A"
+        },
+        {
+          "type": "text",
+          "text": ") und ihrer korrespondierenden Base ("
+        },
+        {
+          "type": "math",
+          "tex": "A^-",
+          "speech": "A minus"
+        },
+        {
+          "type": "text",
+          "text": ") hält den pH-Wert bei Zugabe moderater Mengen starker Säuren oder Basen stabil.   * Herleitung aus dem MWG:     "
+        },
+        {
+          "type": "math",
+          "tex": "K_s = \\frac{c(\\text{H}_3\\text{O}^+) \\cdot c(A^-)}{c(HA)} \\implies c(\\text{H}_3\\text{O}^+) = K_s \\cdot \\frac{c(HA)}{c(A^-)}",
+          "block": true,
+          "speech": "K s gleich c von H drei O plus mal c von A minus, geteilt durch c von H A, daraus folgt c von H drei O plus gleich K s mal c von H A durch c von A minus"
+        },
+        {
+          "type": "text",
+          "text": "     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = pK_s + \\log_{10}\\left( \\frac{c(A^-)}{c(HA)} \\right)}",
+          "block": true,
+          "speech": "pH gleich pK s plus Logarithmus zur Basis 10 von c von A minus durch c von H A"
+        },
+        {
+          "type": "text",
+          "text": " 3. Biologische Bedeutung:   * Der Kohlensäure-Hydrogencarbonat-Puffer im Blut ("
+        },
+        {
+          "type": "math",
+          "tex": "\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{H}^+ + \\text{HCO}_3^-",
+          "speech": "C O zwei plus H zwei O im Gleichgewicht mit H zwei C O drei im Gleichgewicht mit H plus plus H C O drei minus"
+        },
+        {
+          "type": "text",
+          "text": ") puffert das Blut exakt im lebensnotwendigen Bereich von "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = 7{,}35 - 7{,}45}",
+          "speech": "pH gleich 7,35 bis 7,45"
+        },
+        {
+          "type": "text",
+          "text": " (Gefahr von Azidose vs. Alkalose)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu Titrationskurven und Puffersystemen (im LehrplanPLUS Chemie 13 LB 3, nicht Chemie 12); Karte bleibt ohne Übertragung aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",
+      "de_by_id": "01K8GD60000000000000000J01",
+      "de_by_question": "In welche zwei energetisch unterschiedlichen Unterniveaus spalten sich die fünf zuvor entarteten d-Orbitale eines Übergangsmetall-Kations in einem oktaedrischen Ligandenfeld auf?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Oktaedrische Kristallfeldaufspaltung (t2g / eg) ist nicht Bestandteil des LehrplanPLUS Chemie 12 LB 2.3 (dort koordinative Bindung über unbesetzte Orbitale, 18-e--Regel und Chelatkomplexe ohne Kristallfeldtheorie); Karte bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",
+      "de_by_id": "01K8GD60000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den Aufbau von Koordinationskomplexen, die Ligandenfeldtheorie und die spektrochemische Reihe: 1. Aufbau von Komplexen (Alfred Werner, Nobelpreis 1913):   * Zentralteilchen: Übergangsmetall-Ion (Lewis-Säure, Elektronenpaarakzeptor) mit unvollständig besetzten d-Orbitalen.   * Liganden: Neutrale Moleküle ("
+        },
+        {
+          "type": "math",
+          "tex": "H_2O, NH_3, CO",
+          "speech": "H zwei O, N H drei, C O"
+        },
+        {
+          "type": "text",
+          "text": ") oder Anionen ("
+        },
+        {
+          "type": "math",
+          "tex": "Cl^-, CN^-, OH^-",
+          "speech": "C l minus, C N minus, O H minus"
+        },
+        {
+          "type": "text",
+          "text": ") als Lewis-Basen (Elektronenpaardonatoren) mit koordinativen Bindungen.   * Koordinationszahl (KZ): Anzahl der direkt gebundenen Ligandenatome (KZ 6 "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Oktaeder; KZ 4 "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Tetraeder oder quadratisch-planar wie bei "
+        },
+        {
+          "type": "math",
+          "tex": "[Pt(NH_3)_2Cl_2]",
+          "speech": "Platin mit zwei N H drei und zwei C l"
+        },
+        {
+          "type": "text",
+          "text": " Cisplatin), 2. Die Ligandenfeldtheorie (CFT / LFT):   * Im freien Kation sind alle 5 d-Orbitale energetisch gleichwertig (entartet).   * Im oktaedrischen Feld nähern sich 6 Liganden entlang der Raumachsen ("
+        },
+        {
+          "type": "math",
+          "tex": "x, y, z",
+          "speech": "x, y, z"
+        },
+        {
+          "type": "text",
+          "text": "):     - Die Orbitale "
+        },
+        {
+          "type": "math",
+          "tex": "d_{z^2}",
+          "speech": "d z Quadrat"
+        },
+        {
+          "type": "text",
+          "text": " und "
+        },
+        {
+          "type": "math",
+          "tex": "d_{x^2-y^2}",
+          "speech": "d x Quadrat minus y Quadrat"
+        },
+        {
+          "type": "text",
+          "text": " zeigen direkt auf die Liganden "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " starke elektrostatische Abstoßung "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Anhebung ins "
+        },
+        {
+          "type": "math",
+          "tex": "e_g",
+          "speech": "e g"
+        },
+        {
+          "type": "text",
+          "text": "-Niveau ("
+        },
+        {
+          "type": "math",
+          "tex": "+\\frac{3}{5}\\Delta_o",
+          "speech": "plus drei Fünftel Delta o"
+        },
+        {
+          "type": "text",
+          "text": ").     - Die Orbitale "
+        },
+        {
+          "type": "math",
+          "tex": "d_{xy}, d_{xz}, d_{yz}",
+          "speech": "d x y, d x z, d y z"
+        },
+        {
+          "type": "text",
+          "text": " liegen zwischen den Achsen "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " geringere Abstoßung "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Absenkung ins "
+        },
+        {
+          "type": "math",
+          "tex": "t_{2g}",
+          "speech": "t zwei g"
+        },
+        {
+          "type": "text",
+          "text": "-Niveau ("
+        },
+        {
+          "type": "math",
+          "tex": "-\\frac{2}{5}\\Delta_o",
+          "speech": "minus zwei Fünftel Delta o"
+        },
+        {
+          "type": "text",
+          "text": ").   * d-d-Übergänge als Ursache der Farbigkeit: Absorption von sichtbarem Licht regt ein Elektron vom "
+        },
+        {
+          "type": "math",
+          "tex": "t_{2g}",
+          "speech": "t zwei g"
+        },
+        {
+          "type": "text",
+          "text": "- ins "
+        },
+        {
+          "type": "math",
+          "tex": "e_g",
+          "speech": "e g"
+        },
+        {
+          "type": "text",
+          "text": "-Niveau an (z. B. "
+        },
+        {
+          "type": "math",
+          "tex": "[Cu(H_2O)_6]^{2+}",
+          "speech": "Kupfer mit sechs H zwei O, zweifach positiv"
+        },
+        {
+          "type": "text",
+          "text": " absorbiert Rot/Gelb "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " blauer Farbeindruck), 3. Spektrochemische Reihe & High-Spin vs. Low-Spin:   * Schwachfeld-Liganden ("
+        },
+        {
+          "type": "math",
+          "tex": "I^- < Cl^- < F^- < H_2O",
+          "speech": "I minus kleiner als C l minus kleiner als F minus kleiner als H zwei O"
+        },
+        {
+          "type": "text",
+          "text": ") "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " kleines "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta_o < P",
+          "speech": "Delta o kleiner als P"
+        },
+        {
+          "type": "text",
+          "text": " (Spinpaarungsenergie) "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " High-Spin (Hundsche Regel: maximale ungepaarte Spins, paramagnetisch).   * Starkfeld-Liganden ("
+        },
+        {
+          "type": "math",
+          "tex": "NH_3 < NO_2^- < CN^- < CO",
+          "speech": "N H drei kleiner als N O zwei minus kleiner als C N minus kleiner als C O"
+        },
+        {
+          "type": "text",
+          "text": ") "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " großes "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta_o > P \\implies",
+          "speech": "Delta o größer als P daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Low-Spin (Paarung im "
+        },
+        {
+          "type": "math",
+          "tex": "t_{2g}",
+          "speech": "t zwei g"
+        },
+        {
+          "type": "text",
+          "text": "-Niveau vor Besetzung von "
+        },
+        {
+          "type": "math",
+          "tex": "e_g",
+          "speech": "e g"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe mit Ligandenfeldtheorie, spektrochemischer Reihe und Werner-Komplexen (über den LehrplanPLUS Chemie 12 hinaus); Karte bleibt ohne Übertragung aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",
+      "de_by_id": "01K8GD60000000000000000J03",
+      "de_by_question": "Warum sind Chelatkomplexe mit mehrzähnigen Liganden (wie EDTA 6-zähnig) thermodynamisch um viele Zehnerpotenzen stabiler als analoge Komplexe mit einzähnigen Liganden (Chelateffekt)?",
+      "category": "A",
+      "academy_slug": "c12g-chelateffekt-entropie",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur thermodynamischen Stabilisierung von Chelatkomplexen (wie EDTA) gegenüber einzähnigen Liganden durch den Entropiegewinn (ΔS > 0) infolge der Freisetzung vieler Wassermoleküle; im LehrplanPLUS C12 (eA) in LB 2.3 verortet (Kategorie A, freigegeben am 2026-12-10)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",
+      "de_by_id": "01K8GD60000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den Chelateffekt, EDTA und den molekularen Aufbau von Hämoglobin: 1. Der Chelateffekt & EDTA:   * Zähnigkeit: Einzahnig ("
+        },
+        {
+          "type": "math",
+          "tex": "H_2O, Cl^-",
+          "speech": "H zwei O, C l minus"
+        },
+        {
+          "type": "text",
+          "text": "), zweizähnig (en / Ethylendiamin), sechszähnig (EDTA"
+        },
+        {
+          "type": "math",
+          "tex": "^{4-}",
+          "speech": "vier minus"
+        },
+        {
+          "type": "text",
+          "text": " / Ethylendiamintetraacetat mit 2 N- und 4 O-Donoratomen).   * Thermodynamik der Chelatbildung:     "
+        },
+        {
+          "type": "math",
+          "tex": "[\\text{Ni}(\\text{H}_2\\text{O})_6]^{2+} + \\text{EDTA}^{4-} \\rightleftharpoons [\\text{Ni}(\\text{EDTA})]^{2-} + 6\\,\\text{H}_2\\text{O}",
+          "block": true,
+          "speech": "Nickel mit sechs H zwei O, zweifach positiv, plus E D T A, vierfach negativ, im Gleichgewicht mit Nickel E D T A, zweifach negativ, plus 6 H zwei O"
+        },
+        {
+          "type": "text",
+          "text": "   * Links: 2 Teilchen "
+        },
+        {
+          "type": "math",
+          "tex": "\\rightarrow",
+          "speech": "führt zu"
+        },
+        {
+          "type": "text",
+          "text": " Rechts: 7 Teilchen "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies \\mathbf{\\Delta S^\\circ \\gg 0} \\implies \\mathbf{\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ \\ll 0}",
+          "speech": "daraus folgt Delta S null sehr viel größer als 0 daraus folgt Delta G null gleich Delta H null minus T Delta S null sehr viel kleiner als 0"
+        },
+        {
+          "type": "text",
+          "text": " (enorme Komplexbildungskonstante "
+        },
+        {
+          "type": "math",
+          "tex": "K_B > 10^{18}",
+          "speech": "K B größer als 10 hoch 18"
+        },
+        {
+          "type": "text",
+          "text": "), 2. Das Hämoglobin-Molekül als biologischer Sauerstoffträger:   * Struktur: Tetramer aus 4 Untereinheiten mit je einer Häm-Gruppe: Ein planarer Porphyrin-Ring (Protoporphyrin IX), der ein zentrales Eisen(II)-Ion ("
+        },
+        {
+          "type": "math",
+          "tex": "Fe^{2+}",
+          "speech": "F e zwei plus"
+        },
+        {
+          "type": "text",
+          "text": ") vierfach chelatartig koordiniert.   * 5. Koordinationsstelle: Bindung an den proximalen Histidin-Rest der Globin-Proteinkette.   * 6. Koordinationsstelle: Reversible Anlagerung eines molekularen Sauerstoffmoleküls ("
+        },
+        {
+          "type": "math",
+          "tex": "O_2",
+          "speech": "O zwei"
+        },
+        {
+          "type": "text",
+          "text": "), 3. Allosterie & Giftwirkung von CO:   * Kooperativer Effekt: Bei Bindung von "
+        },
+        {
+          "type": "math",
+          "tex": "O_2",
+          "speech": "O zwei"
+        },
+        {
+          "type": "text",
+          "text": " schrumpft der Ionenradius von "
+        },
+        {
+          "type": "math",
+          "tex": "Fe^{2+}",
+          "speech": "F e zwei plus"
+        },
+        {
+          "type": "text",
+          "text": " durch Übergang vom High-Spin in den Low-Spin-Zustand "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Das Eisenion rutscht exakt in die Porphyrinebene "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Konformationsänderung (T-State "
+        },
+        {
+          "type": "math",
+          "tex": "\\to",
+          "speech": "führt zu"
+        },
+        {
+          "type": "text",
+          "text": " R-State mit 300-fach höherer Affinität der restlichen Untereinheiten).   * Kohlenstoffmonoxid-Vergiftung (CO): Bindet über "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Rückbindung ca. 250–300-mal stärker an das "
+        },
+        {
+          "type": "math",
+          "tex": "Fe^{2+}",
+          "speech": "F e zwei plus"
+        },
+        {
+          "type": "text",
+          "text": " als "
+        },
+        {
+          "type": "math",
+          "tex": "O_2",
+          "speech": "O zwei"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Blockade des Sauerstofftransports und Erstickung auf zellulärer Ebene."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe zu Chelateffekt, EDTA und der Hämoglobin-Koordination inkl. Ligandenfeldaspekten; keine 1:1-Übertragung auf eine einzelne Atomkarte (Kategorie C, bleibt aktiv)."
+    }
+  ]
+}
