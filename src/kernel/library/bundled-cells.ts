@@ -2072,6 +2072,77 @@ export async function installedTileVersion(
   return row?.version ?? null;
 }
 
+/** Public Academy packages have no pilot restriction. The installed library
+ * can be ahead of both the bundle and the device's cache. Count missing
+ * published items in one query, including detached cards among those owned. */
+export async function installedAcademyCells(
+  db: Database,
+  userId: string,
+  cellId?: string,
+) {
+  const rows = (await db
+    .prepare(
+      `SELECT it.tile_id, it.version,
+            COUNT(t.id) AS items,
+            COUNT(CASE WHEN c.detached_at IS NULL THEN c.id END) AS active,
+            COUNT(t.id) - COUNT(c.id) AS missing
+       FROM installed_tiles it
+       LEFT JOIN tile_atoms ta ON ta.tile_id = it.tile_id
+       LEFT JOIN tokens t ON t.atom_id = ta.atom_id
+            AND t.deprecated_at IS NULL AND t.editorial_state = 'published'
+       LEFT JOIN cards c ON c.token_id = t.id AND c.user_id = ?
+      WHERE it.tile_id LIKE 'zam-academy:%' AND it.version <> ''
+        ${cellId ? "AND it.tile_id = ?" : ""}
+      GROUP BY it.tile_id, it.version`,
+    )
+    .all(userId, ...(cellId ? [cellId] : []))) as Array<{
+    tile_id: string;
+    version: string;
+    items: number;
+    active: number;
+    missing: number;
+  }>;
+  return new Map(
+    rows.map((row) => [
+      row.tile_id,
+      {
+        version: row.version,
+        items: Number(row.items),
+        active: Number(row.active),
+        newItems: Number(row.missing),
+      },
+    ]),
+  );
+}
+
+async function installedAcademyAtomIds(db: Database, cellId: string) {
+  const atoms = (await db
+    .prepare(
+      "SELECT atom_id FROM tile_atoms WHERE tile_id = ? ORDER BY atom_id",
+    )
+    .all(cellId)) as Array<{ atom_id: string }>;
+  return atoms.map((row) => row.atom_id);
+}
+
+/** Explicitly collect missing cards from an already held public Academy
+ * cell, including after an earlier client installed only the new content. */
+export async function collectAcademyCards(
+  db: Database,
+  userId: string,
+  cellId: string,
+  onProgress?: EnrolBundledCellOptions["onProgress"],
+) {
+  const cell = (await installedAcademyCells(db, userId, cellId)).get(cellId);
+  if (!cell) throw new Error(`Not an installed Academy cell: ${cellId}`);
+  if (!cell.active || !cell.newItems) return { cardsCreated: 0 };
+  const atomIds = await installedAcademyAtomIds(db, cellId);
+  return materialiseKvtCards(db, userId, atomIds, {
+    onProgress: onProgress
+      ? (progress) => onProgress({ phase: "enrolling", ...progress })
+      : undefined,
+  });
+}
+
 export async function enrolBundledCell(
   db: Database,
   userId: string,
@@ -2091,13 +2162,19 @@ export async function enrolBundledCell(
       "A team library gets academy cells with ZAM releases: zam team reinstall-tiles",
     );
   }
-  const cell = compiled ? getBundledCell(cellId) : undefined;
-  const inScopeAtomIds = (cell ?? bundledCellInfoForTile(tile)).inScopeAtomIds;
+  // The chosen tile can add entire atoms beyond the compiled snapshot.
+  // Keep the explicit pilot scopes for non-Academy cells.
+  let inScopeAtomIds = bundledCellInfoForTile(tile).inScopeAtomIds;
 
   // Step 1: Install content (creates zero cards) — unless the library
   // already holds a newer version, which enrolling must not downgrade.
   const installed = await installedTileVersion(db, cellId);
-  if (compareTileVersions(installed, String(tile.version)) !== 1) {
+  if (compareTileVersions(installed, String(tile.version)) === 1) {
+    if (cellId.startsWith("zam-academy:")) {
+      const local = await installedAcademyAtomIds(db, cellId);
+      if (local.length) inScopeAtomIds = local;
+    }
+  } else {
     await installKvtTile(db, tile, {
       ...options.install,
       onProgress: options.onProgress

@@ -30,12 +30,31 @@ import {
   type Database,
   type EnrolBundledCellProgress,
   enrolBundledCell,
+  evaluateRating,
   getBundledCellTile,
+  installKvtTile,
   installedTileVersion,
   openDatabase,
 } from "../../src/kernel/index.js";
 
 const UML = getBundledCellTile("zam-academy:uml") as BundledTile;
+
+/** A catalog revision that adds an atom as well as changing the version. */
+function extendedUml(): BundledTile {
+  const tile = structuredClone(UML);
+  tile.version = "2099.1.1";
+  const atom = structuredClone(tile.atoms[0]);
+  atom.id = "01K8M251SYST00000000000A99";
+  atom.atom_uri = `urn:zam:atom:${atom.id}`;
+  atom.slug = "uml-new";
+  atom.practice_items = atom.practice_items.slice(0, 3).map((item, i) => ({
+    ...item,
+    id: `01K8M251SYST00000000000K9${i}`,
+    slug: `uml-new-${i}`,
+  }));
+  tile.atoms.push(atom);
+  return tile;
+}
 
 /** The UML cell under an id no bundle has, and a version: a cell only the catalog has. */
 function catalogOnly(version = "2026.10.1"): BundledTile {
@@ -1125,6 +1144,156 @@ describe("the learner's academy actions (ADR 2026-10-19 D4, D5)", () => {
       done: 26,
       total: 26,
     });
+  });
+
+  it("takes the new atom on first enrolment and keeps it available offline", async () => {
+    const tile = extendedUml();
+    const { fetch } = fakeAcademy([tile]);
+    const first = await academyEnrolHandler(db, {
+      cellId: tile.tile_id,
+      user: "learner",
+      fetch,
+    });
+    expect(first).toMatchObject({ version: tile.version, cardsCreated: 29 });
+    // A second device has the library but only the older bundle.
+    const second = await enrolBundledCell(db, "other", tile.tile_id);
+    expect(second.cardsCreated).toBe(29);
+    expect(await installedTileVersion(db, tile.tile_id)).toBe(tile.version);
+  });
+
+  it("updates the selected scope, preserving old cards, reviews and other learners", async () => {
+    const tile = extendedUml();
+    const cellId = tile.tile_id;
+    await enrolBundledCell(db, "learner", cellId);
+    await enrolBundledCell(db, "other", cellId);
+    const target = (await db
+      .prepare(
+        "SELECT id, token_id FROM cards WHERE user_id = 'learner' ORDER BY id LIMIT 1",
+      )
+      .get()) as { id: string; token_id: string };
+    await evaluateRating(db, {
+      tokenId: target.token_id,
+      cardId: target.id,
+      userId: "learner",
+      rating: 3,
+      answerFormat: "recall",
+    });
+    const cards = () => db.prepare("SELECT * FROM cards ORDER BY id").all();
+    const logs = () =>
+      db.prepare("SELECT * FROM review_logs ORDER BY id").all();
+    const before = await cards();
+    const reviews = await logs();
+    expect(reviews).toHaveLength(1);
+    const params = {
+      cellId,
+      user: "learner",
+      fetch: fakeAcademy([tile]).fetch,
+    };
+    const events: EnrolBundledCellProgress[] = [];
+    expect(
+      await academyUpdateHandler(db, {
+        ...params,
+        onProgress: (event) => events.push(event),
+      }),
+    ).toMatchObject({
+      updated: true,
+      version: tile.version,
+      cardsCreated: 3,
+    });
+    expect(events.at(-1)).toEqual({ phase: "enrolling", done: 29, total: 29 });
+    expect(await academyUpdateHandler(db, params)).toMatchObject({
+      updated: false,
+      cardsCreated: 0,
+    });
+    const after = await cards();
+    expect(after).toHaveLength(before.length + 3);
+    expect(after).toEqual(expect.arrayContaining(before));
+    expect(await logs()).toEqual(reviews);
+    expect(
+      await db
+        .prepare("SELECT COUNT(*) AS n FROM cards WHERE user_id = 'other'")
+        .get(),
+    ).toEqual({ n: 26 });
+  });
+
+  it("offers a local repair after an older client installed the new version without its cards", async () => {
+    const tile = extendedUml();
+    const cellId = tile.tile_id;
+    const user = "learner";
+    await enrolBundledCell(db, user, cellId);
+    const tokenId = UML.atoms[0].practice_items[0].id;
+    await db
+      .prepare("UPDATE cards SET detached_at = ? WHERE token_id = ?")
+      .run("2026-12-01", tokenId);
+    await installKvtTile(db, tile);
+    const listed = async () =>
+      (await academyListHandler(db, { user, fetch: offline })).cells.find(
+        (row) => row.id === cellId,
+      );
+    expect(await listed()).toMatchObject({
+      held: true,
+      newer: false,
+      version: tile.version,
+      items: 29,
+      newItems: 3,
+    });
+    const params = { cellId, user, fetch: offline, collect: true };
+    const events: EnrolBundledCellProgress[] = [];
+    const repair = await academyUpdateHandler(db, {
+      ...params,
+      onProgress: (event) => events.push(event),
+    });
+    expect(repair).toMatchObject({
+      updated: false,
+      version: tile.version,
+      cardsCreated: 3,
+    });
+    expect(events.every((event) => event.phase === "enrolling")).toBe(true);
+    expect(await academyUpdateHandler(db, params)).toMatchObject({
+      cardsCreated: 0,
+    });
+    expect((await listed())?.newItems).toBe(0);
+    expect(
+      await db
+        .prepare("SELECT detached_at FROM cards WHERE token_id = ?")
+        .get(tokenId),
+    ).toEqual({ detached_at: "2026-12-01" });
+    expect(
+      await academyUpdateHandler(db, { ...params, user: "other" }),
+    ).toMatchObject({ cardsCreated: 0 });
+    expect(await db.prepare("SELECT COUNT(*) AS n FROM cards").get()).toEqual({
+      n: 29,
+    });
+  });
+
+  it("repairs a matching catalog version without downloading or reviving retired items", async () => {
+    const tile = extendedUml();
+    const cellId = tile.tile_id;
+    await enrolBundledCell(db, "learner", cellId);
+    await installKvtTile(db, tile);
+    const retired = tile.atoms.at(-1)!.practice_items[0].id;
+    await db
+      .prepare("UPDATE tokens SET deprecated_at = ? WHERE id = ?")
+      .run("2026-12-01", retired);
+    const academy = fakeAcademy([tile]);
+    const params = { cellId, user: "learner", fetch: academy.fetch };
+    const listing = await academyListHandler(db, params);
+    expect(listing.cells.find((row) => row.id === cellId)).toMatchObject({
+      held: true,
+      newer: false,
+      newItems: 2,
+    });
+    expect(await academyUpdateHandler(db, params)).toMatchObject({
+      updated: false,
+      version: tile.version,
+      cardsCreated: 2,
+    });
+    expect(academy.requests.some((url) => url.endsWith("/cell.json"))).toBe(
+      false,
+    );
+    expect(
+      await db.prepare("SELECT id FROM cards WHERE token_id = ?").get(retired),
+    ).toBeUndefined();
   });
 
   it("updates one held cell to the catalog's newer version", async () => {

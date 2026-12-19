@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   type AcademyImportRow,
+  academyImportAction,
   academyPreviewLabel,
   completeAcademyImportRow,
 } from "../../mobile/src/academy-import-view.js";
@@ -35,6 +36,31 @@ function row(held: boolean): AcademyImportRow {
 }
 
 describe("Mobile Academy completion", () => {
+  it("offers a local collection only for held packages without a newer version", () => {
+    setLocale("de");
+    const item = {
+      held: true,
+      newer: false,
+      newItems: 3,
+      version: "2026.12.1",
+    };
+    expect(academyImportAction(item)).toEqual({
+      kind: "collect",
+      label: "Neue Karten holen",
+    });
+    expect(academyImportAction({ ...item, newer: true }).kind).toBe("update");
+    expect(academyImportAction({ ...item, held: false }).kind).toBe("take");
+    expect(academyImportAction({ ...item, newItems: 0 }).kind).toBe("taken");
+    const view = { ...row(true), collect: true };
+    const message = completeAcademyImportRow(view, {
+      version: item.version,
+      name: "UML",
+      cardsCreated: 3,
+    });
+    expect(view.action.textContent).toBe("Aufgenommen");
+    expect(message).toBe("UML: 3 Karten hinzugefügt.");
+  });
+
   it.each(["de", "en"] as const)(
     "labels an update with the saved version in %s",
     (locale) => {

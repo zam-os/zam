@@ -5,6 +5,23 @@ export interface AcademyImportRow {
   meta: HTMLElement;
   held: boolean;
   items: number;
+  collect?: boolean;
+}
+
+export function academyImportAction(item: {
+  held: boolean;
+  newer: boolean;
+  newItems: number;
+  version: string;
+}) {
+  if (!item.held) return { kind: "take", label: t("academy_take") };
+  if (item.newer) {
+    return { kind: "update", label: tf("academy_update_to", { version: item.version }) };
+  }
+  if (item.newItems > 0) {
+    return { kind: "collect", label: t("academy_library_new_cards") };
+  }
+  return { kind: "taken", label: t("academy_taken") };
 }
 
 /** „Vorschau · …“ on a cell whose content no teacher has reviewed yet. */
@@ -25,10 +42,11 @@ export function completeAcademyImportRow(
     version: result.version,
   });
   row.action.disabled = true;
-  row.action.textContent = row.held
+  const updated = row.held && !row.collect;
+  row.action.textContent = updated
     ? tf("academy_updated", { version: result.version })
     : t("academy_taken");
-  return row.held
+  return updated
     ? tf("academy_updated_result", {
         name: result.name,
         version: result.version,

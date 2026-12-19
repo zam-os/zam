@@ -240,6 +240,52 @@ describe("academy import dialog lifecycle", () => {
     body.replaceChildren();
   });
 
+  it("offers missing cards offline from both the Academy row and Lern-Karten", async () => {
+    mount();
+    const held = cell({ held: true, newItems: 3 });
+    const calls: string[][] = [];
+    setBridgeTransport(async (cmd, args) => {
+      if (cmd === "academy-list")
+        return { success: true, offline: true, cells: [{ ...held }] };
+      calls.push([cmd, ...(args ?? [])]);
+      return {
+        success: true,
+        updated: false,
+        version: held.version,
+        cardsCreated: 3,
+      };
+    });
+    const status = new AcademyElement("p");
+    const row = academyRow(
+      { ...held },
+      {},
+      status as unknown as HTMLElement,
+    ) as unknown as AcademyElement;
+    const button = row
+      .all("button")
+      .find((b) => b.dataset.action === "update")!;
+    expect(button.textContent).toBe(t("academy_library_new_cards"));
+    button.click();
+    await vi.waitFor(() =>
+      expect(status.textContent).toContain("3 cards added"),
+    );
+    expect(button.disabled).toBe(true);
+
+    const check = academyUpdateButton(held.id) as unknown as AcademyElement;
+    check.click();
+    await vi.waitFor(() =>
+      expect(check.textContent).toBe(t("academy_library_new_cards")),
+    );
+    check.click();
+    await vi.waitFor(() =>
+      expect(check.textContent).toBe(t("academy_taken")),
+    );
+    expect(calls).toEqual([
+      ["academy-update", held.id, "--collect"],
+      ["academy-update", held.id, "--collect"],
+    ]);
+  });
+
   it("removes a completed update bar and keeps the saved version in its button", async () => {
     const { body } = mount();
     setBridgeTransport(async (command) =>
