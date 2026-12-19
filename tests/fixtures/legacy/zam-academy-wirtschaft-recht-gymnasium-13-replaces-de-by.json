@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-12",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #342, 2026-12-12: „Mit Zelle stilllegen“ — his answer to the question whether the legacy Grade 13 items J02 and J04 should stay active or be retired with this cell. They were the only open rows of the proposal; J01 and J03 keep their earlier approved successors in Grade 12 and Grade 11.",
+  "note": "Approved: 0 A, 0 B, 2 C. Grade 13 J02 and J04 (C, retire-with-cell) leave active reviews when ZAM retires the Grade 13 school cell under its school-cell rule on bundling this Academy cell; this cell declares no replaces and no retired_items. J01 and J03 move with their approved successors in Grade 12 and Grade 11.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "sha256": "ca808533f20a1cefa48c82dd629287baa357f20be02c305009bec37e967740ac",
+      "tile_id": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "version": "2026.08.1"
+    }
+  ],
+  "previously_mapped": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J01",
+      "owner": "wirtschaft-recht-gymnasium-12",
+      "academy_slug": "wrg12-magisches-viereck-ziele"
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J03",
+      "owner": "wirtschaft-recht-gymnasium-11",
+      "academy_slug": "wrg11-kostenvorteile-komparativ"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J02",
+      "de_by_question": "(tier2_synthesis: magic square, demand- and supply-side economic policy)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire-with-cell",
+      "reason": "The old multipart prompt combines the four goals with fixed indicator thresholds, the Phillips curve and a comparison of Keynesian and supply-side policy. Grade 13 teaches monetary policy, not this comparison; Grade 12 teaches its parts in separate lessons. No Grade 13 card holds the whole prompt. Thomas decided on 2026-12-12 that it leaves active reviews together with the Grade 13 cell, which ZAM retires when it bundles this Academy cell; no later Gymnasium package teaches Economics and Law."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J04",
+      "de_by_question": "(tier2_synthesis: Ricardo, free trade versus protectionism, WTO principles)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire-with-cell",
+      "reason": "Grade 13 covers trade-policy measures from several perspectives and game theory with the WTO, but not Ricardo's comparative advantage (Grade 11) or the GATT principles of most-favoured-nation and national treatment. Spreading the history over the trade-policy and game-theory cards is not allowed, and no card holds the whole synthesis. Thomas decided on 2026-12-12 that it leaves active reviews together with the Grade 13 cell, which ZAM retires when it bundles this Academy cell; no later Gymnasium package teaches Economics and Law."
+    }
+  ]
+}

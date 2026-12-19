@@ -1,0 +1,2823 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-gymnasium-8",
+	"version": "2026.11.1",
+	"title": "Englisch 8 Gymnasium (1. Fremdsprache) · ZAM Academy",
+	"description": "English as a first foreign language in Bavarian Gymnasium Grade 8: grammar, communication and mediation, London, Canada, US institutions and history, text and media analysis, and study strategies.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache",
+			"label": "LehrplanPLUS Bayern · Englisch 8 (1. Fremdsprache)",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.londonmuseum.org.uk/docklands/",
+			"label": "London Museum Docklands | London Museum",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.parliament.uk/about/how/role/relations-with-other-institutions/parliament-crown/",
+			"label": "Parliament and Crown - UK Parliament",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.usa.gov/branches-of-government",
+			"label": "Branches of the U.S. government | USAGov",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://itk.ca/about-canadian-inuit/",
+			"label": "About Canadian Inuit - Inuit Tapiriit Kanatami",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.canada.ca/en/library-archives/collection/research-help/indigenous-history/indigenous-terminology.html",
+			"label": "First Nations, Inuit and Métis historical terminology - Canada.ca",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://history.state.gov/milestones/1750-1775/parliamentary-taxation",
+			"label": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.archives.gov/founding-docs/declaration",
+			"label": "The Declaration of Independence | National Archives",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+			"label": "History & Culture - Trail Of Tears National Historic Trail (U.S. National Park Service)",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nps.gov/oreg/index.htm",
+			"label": "Oregon National Historic Trail (U.S. National Park Service)",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/land-climate.html",
+			"label": "Settling in Canada - Land and climate - Canada.ca",
+			"checked": "2026-11-29"
+		},
+		{
+			"uri": "https://www.nam.ac.uk/whats-on/mary-seacole-and-crimean-war",
+			"label": "Mary Seacole and the Crimean War | National Army Museum",
+			"checked": "2026-11-29"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8K2ZS5ZSN5XA6AMADY9Q069",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZSN5XA6AMADY9Q069",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-podcast",
+			"title": "Listen twice",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-podcast",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZMR858A53366501GM",
+					"slug": "e8-podcast-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a useful first listening goal for a longer interview?",
+					"concept": "Listen for the main idea.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Listen for the main idea.",
+							"Write down every detail."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-podcast"
+				},
+				{
+					"id": "01M8K2ZS5ZK7W4NZWYBGD5ZV47",
+					"slug": "e8-podcast-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can you tell what a speaker feels in an interview?",
+					"concept": "Identify a feeling or tone change and connect it to evidence, such as “I was relieved because we could all join.”",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Identify a feeling or tone change and connect it to evidence, such as “I was relieved because we could all join.”"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-podcast"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z5AHWXB2ACQCD421Q",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z5AHWXB2ACQCD421Q",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-roleplay",
+			"title": "Keep the conversation going",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-roleplay",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZAFAM691GAT8MN9JC",
+					"slug": "e8-roleplay-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence checks what your partner means?",
+					"concept": "By shorter, do you mean under twenty minutes?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"By shorter, do you mean under twenty minutes?",
+							"The museum café opened yesterday."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-roleplay"
+				},
+				{
+					"id": "01M8K2ZS5ZH6HCK8B70SRDEFWB",
+					"slug": "e8-roleplay-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can you check what a partner means by “nearby” without interrupting the discussion?",
+					"concept": "Ask a specific clarification question, for example “Do you mean somewhere we can walk to in ten minutes?”",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask a specific clarification question, for example “Do you mean somewhere we can walk to in ten minutes?”"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-roleplay"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZQCDE3W3227PQX4TT",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZQCDE3W3227PQX4TT",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-london-talk",
+			"title": "Give a London mini-tour",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london-talk",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5Z00Y7VJDG706BN574",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from A city shaped by its river."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZSZQ71V9841HJZSE3",
+					"slug": "e8-london-talk-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which phrase points the audience to a place on a map?",
+					"concept": "Across the river you can see the South Bank.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Across the river you can see the South Bank.",
+							"On the whole, I enjoyed the trip."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london-talk"
+				},
+				{
+					"id": "01M8K2ZS5ZVTF9429M9XFJTCYV",
+					"slug": "e8-london-talk-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What makes a London map useful during a short talk?",
+					"concept": "Point to the relevant place as you name it and use position language such as “across the Thames” to guide listeners.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Point to the relevant place as you name it and use position language such as “across the Thames” to guide listeners."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london-talk"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZZHTD19BB0ZG1MEES",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZZHTD19BB0ZG1MEES",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-oral-mediation",
+			"title": "Pass on what matters",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-oral-mediation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z3T19GTYZ7CEAX2R8",
+					"slug": "e8-oral-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which answer helps a guest find the moved welcome meeting?",
+					"concept": "It starts at one in the library next to the school office.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It starts at one in the library next to the school office.",
+							"An activity group is showing photos later."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-oral-mediation"
+				},
+				{
+					"id": "01M8K2ZS5ZGQ3ZETXMCFYCBXD6",
+					"slug": "e8-oral-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What information should you keep when mediating a notice for someone who needs to find a moved meeting?",
+					"concept": "Keep the new time and location and a landmark that helps them get there.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Keep the new time and location and a landmark that helps them get there."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-oral-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z49ZYFMCNP52K67CJ",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z49ZYFMCNP52K67CJ",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-written-mediation",
+			"title": "Mediate for your reader",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-written-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZZHTD19BB0ZG1MEES",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Pass on what matters."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZQ4WQAD8C3QP3TSCP",
+					"slug": "e8-written-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In a message for a visitor using a wheelchair, which opening is most useful?",
+					"concept": "Use the step-free entrance in the courtyard.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Use the step-free entrance in the courtyard.",
+							"The band plays at the opening."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-written-mediation"
+				},
+				{
+					"id": "01M8K2ZS5ZE7V2FN2B6GMC0MJZ",
+					"slug": "e8-written-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A visitor needs step-free access and plans to attend a workshop. Which two details should you look for first in a German notice?",
+					"concept": "Find the accessible entrance and the workshop’s time and sign-up requirements.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Find the accessible entrance and the workshop’s time and sign-up requirements."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-written-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZGZJK3ZGENM9VQ4JK",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZGZJK3ZGENM9VQ4JK",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-articles",
+			"title": "School or the school?",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-articles",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZMDB1DJMVR7J8VY4X",
+					"slug": "e8-articles-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence talks about museums in general?",
+					"concept": "Museums can tell us about a city’s past.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Museums can tell us about a city’s past.",
+							"The museum on this map opened last month."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-articles"
+				},
+				{
+					"id": "01M8K2ZS5Z723EYWJGAH2B0C60",
+					"slug": "e8-articles-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How does go to school differ from go to the school?",
+					"concept": "Go to school usually means attend school. Go to the school points to a particular school building.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Go to school usually means attend school. Go to the school points to a particular school building."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-articles"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZNM5TFE7PBGQ8K2GC",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZNM5TFE7PBGQ8K2GC",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-agreement",
+			"title": "The young are joining in",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-agreement",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZFJC6BPTXMDP8943J",
+					"slug": "e8-agreement-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence agrees with the subject?",
+					"concept": "A list of clubs is on the wall.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A list of clubs is on the wall.",
+							"A list of clubs are on the wall."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-agreement"
+				},
+				{
+					"id": "01M8K2ZS5Z8Z2NNKAD79BBCABX",
+					"slug": "e8-agreement-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why does ‘A list of names is ready’ use is?",
+					"concept": "The head noun is list, which is singular. The phrase of names describes the list.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The head noun is list, which is singular. The phrase of names describes the list."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-agreement"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZGW8VJHKNPHVPRRY9",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZGW8VJHKNPHVPRRY9",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-adverb-position",
+			"title": "Where does usually go?",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-adverb-position",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZKNNY017Q1W9MV1PK",
+					"slug": "e8-adverb-position-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which order is typical for an adverb of frequency with be?",
+					"concept": "The hall is usually quiet.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The hall is usually quiet.",
+							"Usually is the hall quiet."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-adverb-position"
+				},
+				{
+					"id": "01M8K2ZS5ZZB648P90EQKMCAT1",
+					"slug": "e8-adverb-position-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Where does usually typically go with a main verb and with be?",
+					"concept": "Before a main verb, as in ‘We usually walk’, and after be, as in ‘We are usually early’.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Before a main verb, as in ‘We usually walk’, and after be, as in ‘We are usually early’."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-adverb-position"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z1TTM2MW1A5B9M33S",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z1TTM2MW1A5B9M33S",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-gerund-subject",
+			"title": "Exploring takes time",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-subject",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZT01BFZ7N1ARXTFAH",
+					"slug": "e8-gerund-subject-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses an -ing group as the subject?",
+					"concept": "Keeping a diary helps me remember.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Keeping a diary helps me remember.",
+							"I avoid keeping notes in my pocket."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-subject"
+				},
+				{
+					"id": "01M8K2ZS5ZAY703RRAN6314C5H",
+					"slug": "e8-gerund-subject-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why is ‘I look forward to meeting you’ correct?",
+					"concept": "To is a preposition in look forward to, so a following action takes the -ing form.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "To is a preposition in look forward to, so a following action takes the -ing form."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-subject"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z13WQNS3N3Z5ZT23M",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z13WQNS3N3Z5ZT23M",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-infinitive-patterns",
+			"title": "A plan with a purpose",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-infinitive-patterns",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z2J7V7FEQ3W6X5K5S",
+					"slug": "e8-infinitive-patterns-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence tells us why the group left early?",
+					"concept": "They left early in order to find seats.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"They left early in order to find seats.",
+							"It was easy for them to leave early."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-infinitive-patterns"
+				},
+				{
+					"id": "01M8K2ZS5Z8H5NH5PV7CFX4EYY",
+					"slug": "e8-infinitive-patterns-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Give one way to show purpose and one way to say who did something first.",
+					"concept": "Use in order to + base verb for purpose and the first to + base verb for the first person to act.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use in order to + base verb for purpose and the first to + base verb for the first person to act."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-infinitive-patterns"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZGS9S951HWV7C1SW3",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZGS9S951HWV7C1SW3",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-gerund-infinitive-meaning",
+			"title": "Stop filming or stop to film?",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-infinitive-meaning",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5Z1TTM2MW1A5B9M33S",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Exploring takes time."
+				},
+				{
+					"atom_id": "01M8K2ZS5Z13WQNS3N3Z5ZT23M",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from A plan with a purpose."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZB63M656REJY7ZNNS",
+					"slug": "e8-gerund-infinitive-meaning-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "You are running and pause so you can take a photo. Which sentence fits?",
+					"concept": "I stopped to take a photo.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I stopped to take a photo.",
+							"I stopped taking photos."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-infinitive-meaning"
+				},
+				{
+					"id": "01M8K2ZS5Z23STV8ED7WPF9HVG",
+					"slug": "e8-gerund-infinitive-meaning-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do ‘stop singing’ and ‘stop to sing’ differ?",
+					"concept": "Stop singing means end the singing. Stop to sing means pause another activity in order to sing.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Stop singing means end the singing. Stop to sing means pause another activity in order to sing."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-gerund-infinitive-meaning"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z9Y2VKSVT5PKTZ8X7",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z9Y2VKSVT5PKTZ8X7",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-two-object-verbs",
+			"title": "Who gets the ticket?",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-two-object-verbs",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZSPXZE6TKP23WRYKJ",
+					"slug": "e8-two-object-verbs-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Put the visitors first: A volunteer gave the visitors two maps.",
+					"concept": "The visitors were given two maps.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The visitors were given two maps.",
+							"The visitors was given two maps."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-two-object-verbs"
+				},
+				{
+					"id": "01M8K2ZS5Z3T47A5DR7CRK566K",
+					"slug": "e8-two-object-verbs-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite ‘The guide showed them a photo’ with They and with A photo as the first words.",
+					"concept": "They were shown a photo. A photo was shown to them.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "They were shown a photo. A photo was shown to them."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-two-object-verbs"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZK554SHE23TWH3JWQ",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZK554SHE23TWH3JWQ",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-passive-across-tenses",
+			"title": "What happened to the tickets?",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-passive-across-tenses",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5Z9Y2VKSVT5PKTZ8X7",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Who gets the ticket?."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "structures",
+					"topic_title": "Change the sentence"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z219JP83YTZ2GJCX8",
+					"slug": "e8-passive-across-tenses-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "The box office finishes the work tomorrow. Which sentence announces that in the passive?",
+					"concept": "The tickets will be printed tomorrow.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The tickets will be printed tomorrow.",
+							"The tickets were printed tomorrow."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-passive-across-tenses"
+				},
+				{
+					"id": "01M8K2ZS5ZMYM92Y9Y3D010FEG",
+					"slug": "e8-passive-across-tenses-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write passive updates about a ticket: print yesterday and print tomorrow.",
+					"concept": "The ticket was printed yesterday. The ticket will be printed tomorrow.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The ticket was printed yesterday. The ticket will be printed tomorrow."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-passive-across-tenses"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z53D5X28ZCD3SSGPR",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z53D5X28ZCD3SSGPR",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-exchange",
+			"title": "Ask before you assume",
+			"domain": "englisch/culture",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-exchange",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "culture",
+					"topic_title": "Compare experiences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z4C7FSAGYJ0AFRDB4",
+					"slug": "e8-exchange-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a fair comparison of the three clubs?",
+					"concept": "Their meeting times depend on the needs of those particular groups.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Their meeting times depend on the needs of those particular groups.",
+							"All Canadians meet friends only on Saturdays."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-exchange"
+				},
+				{
+					"id": "01M8K2ZS5Z0NRMSXGM3K58F4CC",
+					"slug": "e8-exchange-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why should you distinguish an observation from an interpretation in an exchange visit?",
+					"concept": "An observation describes what happened. An interpretation is one possible reason. Consider alternatives and ask politely before deciding.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "An observation describes what happened. An interpretation is one possible reason. Consider alternatives and ask politely before deciding."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-exchange"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z00Y7VJDG706BN574",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z00Y7VJDG706BN574",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-london",
+			"title": "A city shaped by its river",
+			"domain": "englisch/places",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "places",
+					"topic_title": "Across the Atlantic"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZPQAFETFSPQHEBDMK",
+					"slug": "e8-london-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which London area is associated with old docks and a museum in a former warehouse?",
+					"concept": "Docklands",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Docklands",
+							"Westminster"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london"
+				},
+				{
+					"id": "01M8K2ZS5Z3N373T3XK5A57NCW",
+					"slug": "e8-london-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do the London Docklands show urban change?",
+					"concept": "Former docks and warehouses served maritime trade. Some now house a museum, while the area also includes offices and homes.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Former docks and warehouses served maritime trade. Some now house a museum, while the area also includes offices and homes."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-london"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZTVB9RX6MW4VGXJ3W",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZTVB9RX6MW4VGXJ3W",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-seacole",
+			"title": "Mary Seacole, Jamaica and London",
+			"domain": "englisch/places",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-seacole",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "places",
+					"topic_title": "Across the Atlantic"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZM6VTZD3G9M1C5S7C",
+					"slug": "e8-seacole-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why did Mary Seacole pay for her own journey to the Crimea?",
+					"concept": "She was not accepted as an army nurse and still wanted to help.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She was not accepted as an army nurse and still wanted to help.",
+							"The war had already ended."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-seacole"
+				},
+				{
+					"id": "01M8K2ZS5Z1MK2FJ0RC38HG6YP",
+					"slug": "e8-seacole-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What connects Mary Seacole’s experiences in Jamaica, London and the Crimea?",
+					"concept": "She gained care experience in Jamaica, offered to help in London, then travelled independently to the Crimea and cared for injured soldiers.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "She gained care experience in Jamaica, offered to help in London, then travelled independently to the Crimea and cared for injured soldiers."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-seacole"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZJ3GQ7T7A136S03P4",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZJ3GQ7T7A136S03P4",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-governments",
+			"title": "Who does what?",
+			"domain": "englisch/places",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-governments",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "places",
+					"topic_title": "Across the Atlantic"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z61AECPG6QA6EB2GD",
+					"slug": "e8-governments-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Who leads the executive branch in the United States?",
+					"concept": "The president",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The president",
+							"The British monarch"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-governments"
+				},
+				{
+					"id": "01M8K2ZS5Z85ZP50671WDC2DKZ",
+					"slug": "e8-governments-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the main contrast between the UK monarch and the US president?",
+					"concept": "Both are heads of state. The US president also leads the executive, while the UK prime minister leads the government.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Both are heads of state. The US president also leads the executive, while the UK prime minister leads the government."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-governments"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZY5TYTKXBX417Z8CV",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZY5TYTKXBX417Z8CV",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-canada",
+			"title": "Canada on the map",
+			"domain": "englisch/places",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-canada",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "places",
+					"topic_title": "Across the Atlantic"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZV1ABCZA7S7KSC98C",
+					"slug": "e8-canada-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which city is Canada’s capital?",
+					"concept": "Ottawa",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ottawa",
+							"Toronto"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-canada"
+				},
+				{
+					"id": "01M8K2ZS5ZDWNKE0SS4CZZHFJY",
+					"slug": "e8-canada-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can you place Vancouver, Ottawa and Nunavut on a mental map of Canada?",
+					"concept": "Vancouver is in the Pacific west, Ottawa in the southeast near Ontario and Quebec, and Nunavut in the Arctic north.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Vancouver is in the Pacific west, Ottawa in the southeast near Ontario and Quebec, and Nunavut in the Arctic north."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-canada"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZX0784DMDDWMAMM9J",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZX0784DMDDWMAMM9J",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-inuit-and-first-nations",
+			"title": "Whose voices are we hearing?",
+			"domain": "englisch/places",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-inuit-and-first-nations",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZY5TYTKXBX417Z8CV",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Canada on the map."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "places",
+					"topic_title": "Across the Atlantic"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z81N7JZ5XQX0X6V35",
+					"slug": "e8-inuit-and-first-nations-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does Inuit Nunangat refer to?",
+					"concept": "The Inuit homeland in Canada, including land, water and ice.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Inuit homeland in Canada, including land, water and ice.",
+							"All Canadian provinces on the Pacific coast."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-inuit-and-first-nations"
+				},
+				{
+					"id": "01M8K2ZS5ZSDAFTMEGK8Y748ZE",
+					"slug": "e8-inuit-and-first-nations-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why is First Nations not a synonym for Indigenous Peoples in Canada?",
+					"concept": "Indigenous Peoples includes First Nations, Inuit and Métis. First Nations refers to many distinct nations within that broader term.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Indigenous Peoples includes First Nations, Inuit and Métis. First Nations refers to many distinct nations within that broader term."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-inuit-and-first-nations"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z8WQVCMDX37AKXAXP",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z8WQVCMDX37AKXAXP",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-independence",
+			"title": "From protest to independence",
+			"domain": "englisch/history",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-independence",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "history",
+					"topic_title": "Read the past"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z1KVSQKT316WRBQ81",
+					"slug": "e8-independence-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What happened on 4 July 1776?",
+					"concept": "The Continental Congress adopted the Declaration of Independence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Continental Congress adopted the Declaration of Independence.",
+							"Protesters threw tea into Boston Harbor."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-independence"
+				},
+				{
+					"id": "01M8K2ZS5ZXPWDK85DZ2ZCP0B5",
+					"slug": "e8-independence-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the difference between the Boston Tea Party and the Declaration of Independence?",
+					"concept": "The Boston Tea Party was a protest against British tea policy in 1773. The Declaration, adopted in 1776, announced political separation from Britain.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The Boston Tea Party was a protest against British tea policy in 1773. The Declaration, adopted in 1776, announced political separation from Britain."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-independence"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z31N6KNGKCYCF57VK",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z31N6KNGKCYCF57VK",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-westward",
+			"title": "Westward, from different viewpoints",
+			"domain": "englisch/history",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-westward",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5Z8WQVCMDX37AKXAXP",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from From protest to independence."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "history",
+					"topic_title": "Read the past"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZG1K47ZXG180KG9K6",
+					"slug": "e8-westward-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which statement describes the Cherokee removals starting in 1838?",
+					"concept": "Many Cherokee were forced west despite opposition.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Many Cherokee were forced west despite opposition.",
+							"They chose Oregon as their destination for new farms."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-westward"
+				},
+				{
+					"id": "01M8K2ZS5ZFYCCTV7PNT5KGXCT",
+					"slug": "e8-westward-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How did movement on the Oregon Trail differ from the Trail of Tears?",
+					"concept": "Many Oregon Trail settlers chose to go west. U.S. authorities forced many Cherokee and other Native peoples from their homelands despite resistance.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Many Oregon Trail settlers chose to go west. U.S. authorities forced many Cherokee and other Native peoples from their homelands despite resistance."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-westward"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z9XNBGM2SW8WF3MEW",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z9XNBGM2SW8WF3MEW",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-mystery",
+			"title": "The missing key",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-mystery",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZTB2D4VYEQVH4M0E4",
+					"slug": "e8-mystery-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you mark a plausible inference in a mystery?",
+					"concept": "Say what might have happened and name the clue.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Say what might have happened and name the clue.",
+							"Present the inference as a fact without a clue."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-mystery"
+				},
+				{
+					"id": "01M8K2ZS5ZWN87ASTRBW4JX8TE",
+					"slug": "e8-mystery-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the difference between reading a mystery for gist and reading it intensively?",
+					"concept": "For gist, follow the main events and skip less important unknown words. Read the relevant part closely to find evidence for a specific question.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For gist, follow the main events and skip less important unknown words. Read the relevant part closely to find evidence for a specific question."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-mystery"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z2FWTHRMTNG179GQK",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z2FWTHRMTNG179GQK",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-creative-writing",
+			"title": "Change the point of view",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-creative-writing",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5Z9XNBGM2SW8WF3MEW",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from The missing key."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZZ92770C474PF0PKG",
+					"slug": "e8-creative-writing-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which line stays within Ben’s point of view?",
+					"concept": "I heard Nia gasp as the bus turned.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I heard Nia gasp as the bus turned.",
+							"I saw Nia lift the key behind the theatre."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-creative-writing"
+				},
+				{
+					"id": "01M8K2ZS5ZN30SX93HBQ9WT5B5",
+					"slug": "e8-creative-writing-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How does changing the point of view change what you can tell?",
+					"concept": "Keep to what the new narrator sees, hears, remembers or plausibly infers. Turn other characters’ private thoughts into clues or dialogue.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Keep to what the new narrator sees, hears, remembers or plausibly infers. Turn other characters’ private thoughts into clues or dialogue."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-creative-writing"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZNH8C15BVGM8F3Z7D",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZNH8C15BVGM8F3Z7D",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-hypertext",
+			"title": "Find your way through a hypertext",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-hypertext",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z6NX42XKN2WXGBAED",
+					"slug": "e8-hypertext-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which link would you try first for opening times of an accessible entrance?",
+					"concept": "Access",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Access",
+							"Stories"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-hypertext"
+				},
+				{
+					"id": "01M8K2ZS5Z0Q80F2XDP3FRWDVH",
+					"slug": "e8-hypertext-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which two steps help you find and report information from an online visitor guide?",
+					"concept": "Choose the link whose label answers your question, then paraphrase the relevant detail and identify the page.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Choose the link whose label answers your question, then paraphrase the relevant detail and identify the page."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-hypertext"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z9TRSYA046HB62A01",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z9TRSYA046HB62A01",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-travel-blog",
+			"title": "From notes to a travel blog",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-travel-blog",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5Z6DEXPY54K8Z4SKRA",
+					"slug": "e8-travel-blog-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which line gives readers a concrete detail and a reaction?",
+					"concept": "The bridge shook in the wind, and I felt nervous.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The bridge shook in the wind, and I felt nervous.",
+							"It was a place and it was good."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-travel-blog"
+				},
+				{
+					"id": "01M8K2ZS5ZV4BKWDKPM7341FDN",
+					"slug": "e8-travel-blog-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can you make a travel blog reaction convincing?",
+					"concept": "Connect your feeling or judgement to a concrete event or observation, for example ‘The wind rocked the boat, so I felt nervous.’",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Connect your feeling or judgement to a concrete event or observation, for example ‘The wind rocked the boat, so I felt nervous.’"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-travel-blog"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZFY5H2QK2YP3RQ7RM",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZFY5H2QK2YP3RQ7RM",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-formal-email",
+			"title": "Ask the museum",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-formal-email",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZGX5NNDYV2MTDEZRF",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from One language, different choices."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZNK3Z7TV6EMRDZJ8Y",
+					"slug": "e8-formal-email-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which is the natural word order in a polite embedded question?",
+					"concept": "Could you tell me when the tour begins?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Could you tell me when the tour begins?",
+							"Could you tell me when does the tour begin?"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-formal-email"
+				},
+				{
+					"id": "01M8K2ZS5Z5HF65WC4ARNCAYGV",
+					"slug": "e8-formal-email-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you turn ‘When does the tour start?’ into a polite embedded question?",
+					"concept": "Could you tell me when the tour starts? Use statement word order after when.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Could you tell me when the tour starts? Use statement word order after when."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-formal-email"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZYFW8XREJGPVXKJ9M",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZYFW8XREJGPVXKJ9M",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-film",
+			"title": "One scene, two moods",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-film",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZMVWS94W4PYD0PC4W",
+					"slug": "e8-film-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which shot draws attention to a small detail, such as a shaking hand?",
+					"concept": "A close-up.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A close-up.",
+							"A wide establishing shot."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-film"
+				},
+				{
+					"id": "01M8K2ZS5ZT88Z7GAR5QM2CT13",
+					"slug": "e8-film-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can a film change the mood of a scene without changing what happens?",
+					"concept": "Keep the action and vary the music, sound or framing. For example, slow low music may make a normal walk seem threatening.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Keep the action and vary the music, sound or framing. For example, slow low music may make a normal walk seem threatening."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-film"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5Z1MH9F53A7QDFV5NP",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5Z1MH9F53A7QDFV5NP",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-news",
+			"title": "Check the news before sharing",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-news",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZNH8C15BVGM8F3Z7D",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Find your way through a hypertext."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "texts-media",
+					"topic_title": "Read, write and check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS5ZDRTB9VQJHWQW0VHA",
+					"slug": "e8-news-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a reliable next step after seeing a surprising post about a new rule?",
+					"concept": "Compare the exact claim with a dated notice and another source.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Compare the exact claim with a dated notice and another source.",
+							"Share it if the headline sounds confident."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-news"
+				},
+				{
+					"id": "01M8K2ZS60037T9P3BFMBP6DGJ",
+					"slug": "e8-news-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What should you check before sharing a post that says a local trial is a permanent rule?",
+					"concept": "Check its exact wording against the dated official notice and independent reporting. Verify the places, time period and whether a permanent decision has been made.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Check its exact wording against the dated official notice and independent reporting. Verify the places, time period and whether a permanent decision has been made."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-news"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZHDG0YXTQ46FF63AK",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZHDG0YXTQ46FF63AK",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-word-partners",
+			"title": "Words that belong together",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-partners",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS60RCMMC84S6V9C9XFZ",
+					"slug": "e8-word-partners-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which expression means ‘eine Entscheidung treffen’?",
+					"concept": "Make a decision",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Make a decision",
+							"Do a decision"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-partners"
+				},
+				{
+					"id": "01M8K2ZS605E0GMJ7MJMXMPVD9",
+					"slug": "e8-word-partners-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What does break the ice mean at the start of an awkward meeting?",
+					"concept": "It means to make people feel comfortable enough to begin talking, for example by asking a friendly opening question.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "It means to make people feel comfortable enough to begin talking, for example by asking a friendly opening question."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-partners"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZGX5NNDYV2MTDEZRF",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZGX5NNDYV2MTDEZRF",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-varieties-register",
+			"title": "One language, different choices",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-varieties-register",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS6031DXWMTBVARATCCM",
+					"slug": "e8-varieties-register-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which pair is mainly a regional vocabulary contrast?",
+					"concept": "Pavement and sidewalk",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Pavement and sidewalk",
+							"Hi and Dear Visitor Team"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-varieties-register"
+				},
+				{
+					"id": "01M8K2ZS605HYWYBFQSMRCHX4N",
+					"slug": "e8-varieties-register-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why can elevator appear in both a casual question and a formal email?",
+					"concept": "Elevator is a regional word choice, while formality depends on the whole phrasing and the relationship with the audience.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Elevator is a regional word choice, while formality depends on the whole phrasing and the relationship with the audience."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-varieties-register"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZM2MDXNB3R02EDBMG",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZM2MDXNB3R02EDBMG",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-linking",
+			"title": "Connect reasons and perspectives",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-linking",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS60FZMEW3WHM536K3NF",
+					"slug": "e8-linking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which expression introduces a contrasting point after ‘On the one hand’?",
+					"concept": "On the other hand",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"On the other hand",
+							"Moreover"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-linking"
+				},
+				{
+					"id": "01M8K2ZS602ZVBG85EMD9P75B2",
+					"slug": "e8-linking-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "When is moreover useful, and when is on the other hand useful?",
+					"concept": "Use moreover to add support in the same direction. Use on the other hand to introduce a contrasting perspective.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use moreover to add support in the same direction. Use on the other hand to introduce a contrasting perspective."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-linking"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZWX9AX91XVM05R9JV",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZWX9AX91XVM05R9JV",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-context",
+			"title": "Find another way to say it",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-context",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS602N576HW3PC5E4PMY",
+					"slug": "e8-context-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In ‘We walked along the river bank’, what does bank mean?",
+					"concept": "Land at the edge of the river",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Land at the edge of the river",
+							"A place for keeping money"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-context"
+				},
+				{
+					"id": "01M8K2ZS60JVFX2QW7GKNQ2QB9",
+					"slug": "e8-context-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What should you check when a bilingual dictionary lists several senses of a word?",
+					"concept": "Check the word class and the surrounding words or example sentences. Choose the sense that fits that context.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Check the word class and the surrounding words or example sentences. Choose the sense that fits that context."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-context"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZB8DG52RFBWHMP92K",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZB8DG52RFBWHMP92K",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-word-web",
+			"title": "Make an error log useful",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-web",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZWX9AX91XVM05R9JV",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Find another way to say it."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS608QWF26YARBPNMP3V",
+					"slug": "e8-word-web-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a useful follow-up to an entry in an error log?",
+					"concept": "Try a fresh example without looking at the correction.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Try a fresh example without looking at the correction.",
+							"Copy the same correction ten times and stop."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-web"
+				},
+				{
+					"id": "01M8K2ZS604289M7AKC378YEM2",
+					"slug": "e8-word-web-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What three things make an error-log entry reusable?",
+					"concept": "Record the original error and correction, explain the cause, and prepare a different example to try later.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Record the original error and correction, explain the cause, and prepare a different example to try later."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-word-web"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZS4Y53BZB1118PA6S",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZS4Y53BZB1118PA6S",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-connected-speech",
+			"title": "Hear the stress",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-connected-speech",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS607HD7WYBW1EXJT30Z",
+					"slug": "e8-connected-speech-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Where is the stress in /əˈraɪv/?",
+					"concept": "On the second syllable.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"On the second syllable.",
+							"On the first syllable."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-connected-speech"
+				},
+				{
+					"id": "01M8K2ZS602BANV537PYMXQ9WK",
+					"slug": "e8-connected-speech-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you use the stress mark ˈ and how does sentence stress differ?",
+					"concept": "The mark stands before the stressed syllable of a word. Sentence stress highlights the most important information in the sentence.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The mark stands before the stressed syllable of a word. Sentence stress highlights the most important information in the sentence."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-connected-speech"
+				}
+			]
+		},
+		{
+			"id": "01M8K2ZS5ZGDK21MEZ239DR05A",
+			"atom_uri": "urn:zam:atom:01M8K2ZS5ZGDK21MEZ239DR05A",
+			"namespace": "zam-academy-englisch-gymnasium-8",
+			"slug": "e8-graphic-language",
+			"title": "Describe what a chart shows",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 13.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-graphic-language",
+			"prerequisites": [
+				{
+					"atom_id": "01M8K2ZS5ZQCDE3W3227PQX4TT",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Give a London mini-tour."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-8",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 8,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8K2ZS60AXG3PX4RK91BQSPE",
+					"slug": "e8-graphic-language-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence fits this fictional chart: ten walked, seven cycled and three came by car?",
+					"concept": "More pupils cycled than came by car.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"More pupils cycled than came by car.",
+							"More pupils came by car than walked."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-graphic-language"
+				},
+				{
+					"id": "01M8K2ZS601WBRKRAJ28176JBE",
+					"slug": "e8-graphic-language-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Name two things to say before interpreting a simple chart.",
+					"concept": "Say who or what the chart describes and when the data were collected. Then compare the figures before suggesting an explanation.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Say who or what the chart describes and when the data were collected. Then compare the figures before suggesting an explanation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-8/#lesson=e8-graphic-language"
+				}
+			]
+		}
+	]
+}

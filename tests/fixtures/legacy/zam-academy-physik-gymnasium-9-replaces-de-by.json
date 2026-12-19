@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-01",
+  "source": "Thomas, Claude Code session coordinating the Gymnasium 9 packages, 2026-11-30: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“ (given before the mapping was drawn up). Thomas confirmed the finished mapping on 2026-12-01 in the Claude Code session that reviewed and merged PR 244: „Freigabe für Kartenübernahme ist erteilt“. It covers the three A transfers and the 13 C rows as listed here.",
+  "note": "The approval covers three A replacements, all from the two neighbouring Grade 8 cells de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen (J01) and de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung (J01, J03), whose topics LehrplanPLUS now teaches in Grade 9; physik-gymnasium-8 lists them only as keep-active. The 13 C rows stay keep-active, including the three Grade 9 items that physik-gymnasium-8 already replaces. Nothing is retired. The Grade 10 cells are not part of this mapping: Kreisbewegung and Wellen belong to physik-gymnasium-11, Kernphysik to a future Grade 10 package.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen-kvt.json",
+      "tile_id": "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
+      "version": "2026.08.1",
+      "sha256": "8296dbe447e0016305ca12109d900a6100ebbfa8a47dd6e85e7e70677ec27673"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung-kvt.json",
+      "tile_id": "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
+      "version": "2026.08.1",
+      "sha256": "1cb37f3a2891e2358cec0b23bca133391c5bb5b0cee93ddf1b70639ac46f338a"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung-kvt.json",
+      "tile_id": "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
+      "version": "2026.08.1",
+      "sha256": "a6ca7b98961c030d5efc58bde16fc30d207023da5fda2cc54ce6e8572406c514"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome-kvt.json",
+      "tile_id": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "version": "2026.08.1",
+      "sha256": "efdeddb7dc57ba35ad8c2d047e4ad2bf8c0342a7f689d296a69bb3ed66f1183e"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
+      "de_by_id": "01K8G8C0000000000000000J01",
+      "de_by_question": "Wie lautet die fundamentale physikalische SI-Einheit für mechanische Arbeit und Energie?",
+      "category": "A",
+      "academy_slug": "ph9-einheit-energie-arbeit",
+      "action": "replace",
+      "reason": "Both prompts retrieve the joule (1 J = 1 N · m) as the SI unit of work and energy; the successor keeps the old binary choice against the watt. physik-gymnasium-8 lists this item as keep-active without a successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
+      "de_by_id": "01K8G8C0000000000000000J02",
+      "de_by_question": "Analysiere Energie, Arbeit, Leistung und den Energieerhaltungssatz: 1. Energieformen: * Lageenergie (potentielle Energie): E pot gleich m mal g mal h (g ungefähr 9,81 Meter pro Sekunde Quadrat). * Bew…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis spans energy forms including the spring-energy formula, work, conservation, power and efficiency. The new cell asks these as separate cards in four lessons, so no single successor carries the whole answer."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
+      "de_by_id": "01K8G8C0000000000000000J03",
+      "de_by_question": "Wie lautet der berühmte Leitsatz der 'Goldenen Regel der Mechanik' (nach Galileo Galilei)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The golden rule of mechanics for simple machines is not part of the LehrplanPLUS Grade 9 curriculum; the work lesson only treats the path independence of lifting work."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
+      "de_by_id": "01K8G8C0000000000000000J04",
+      "de_by_question": "Analysiere die Funktionsweise der klassischen Kraftwandler: 1. Das Hebelgesetz (Drehmoment-Gleichgewicht): * Ein zweiseitiger Hebel ist im Gleichgewicht, wenn die Summe aller linksdrehenden Drehmoment…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Levers, pulleys and inclined planes as force converters are not part of the checked Grade 8 or Grade 9 curriculum."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
+      "de_by_id": "01K8G8D0000000000000000J01",
+      "de_by_question": "Welcher absolute Nullpunkt in der Kelvin-Skala (0 Kelvin) entspricht dem Zustand völliger thermischer Teilchenruhe in Grad Celsius?",
+      "category": "A",
+      "academy_slug": "ph9-absoluter-nullpunkt",
+      "action": "replace",
+      "reason": "Both prompts ask which Celsius temperature corresponds to 0 K; the successor keeps the answer −273,15 °C and the distractor −100 °C. physik-gymnasium-8 lists this item as keep-active without a successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
+      "de_by_id": "01K8G8D0000000000000000J02",
+      "de_by_question": "Analysiere Temperatur, innere Energie und Wärmeübertragung: 1. Teilchenmodell & Temperatur: Die Temperatur T ist ein statistisches Maß für die mittlere kinetische Energie der ungerichteten Teilchenbew…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis combines the particle model, the heat equation, all three transport mechanisms and a calculation; the new cell asks them as separate cards in three lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
+      "de_by_id": "01K8G8D0000000000000000J03",
+      "de_by_question": "Warum bleibt die Temperatur von reinem Wasser während des gesamten Siede- und Verdampfungsvorgangs bei konstant 100 Grad Celsius (Plateau im Temperatur-Zeit-Diagramm)?",
+      "category": "A",
+      "academy_slug": "ph9-siedeplateau",
+      "action": "replace",
+      "reason": "Both prompts ask why boiling water stays at 100 °C although energy is still supplied; the successor gives the curriculum's reason (the energy raises the particles' potential energy) and keeps the old distractor. The old concept contains garbled characters, which the successor does not carry over. physik-gymnasium-8 lists this item as keep-active."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
+      "de_by_id": "01K8G8D0000000000000000J04",
+      "de_by_question": "Erkläre die Thermodynamik der Phasenübergänge und den 1. Hauptsatz: 1. Die 3 klassischen Aggregatzustände: fest (Gitterstruktur, formstabil), flüssig (nahgeordnet, verschiebbar), gasförmig (völlige Un…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis spans phase changes, latent-heat formulas that the curriculum does not require and the first law; no single successor carries the whole answer."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
+      "de_by_id": "01K8G9C0000000000000000J01",
+      "de_by_question": "Wie lautet die fundamentale physikalische Definition des elektrischen Widerstands R nach dem Ohmschen Gesetz?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already replaced by ph8-widerstand-definition in physik-gymnasium-8 (approved 2026-11-28). This package neither replaces nor retires it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
+      "de_by_id": "01K8G9C0000000000000000J02",
+      "de_by_question": "Analysiere das elektrische Feld und die Grundgrößen des Stromkreises: 1. Das elektrische Feld: * Zustand des Raumes um elektrische Ladungen; übt Kräfte auf andere Ladungen aus. * Feldlinien: Zeigen di…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis includes the electric field, Coulomb's law and wire resistance beyond the Grade 9 curriculum and combines several prompts; physik-gymnasium-8 also keeps it active."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
+      "de_by_id": "01K8G9C0000000000000000J03",
+      "de_by_question": "Wie verhalten sich die Teilströme I eins und I zwei in einer Parallelschaltung zweier Widerstände zum Gesamtstrom I ges (1. Kirchhoffsche Knotenregel)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already replaced by ph8-knotenregel in physik-gymnasium-8 (approved 2026-11-28). This package neither replaces nor retires it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
+      "de_by_id": "01K8G9C0000000000000000J04",
+      "de_by_question": "Systematisiere Reihen- und Parallelschaltungen sowie elektrische Energie und Leistung: 1. Reihenschaltung (Serienschaltung): * Stromstärke überall identisch: I ges gleich I eins gleich I zwei. * Spann…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis combines Grade 8 circuit rules, including the reciprocal rule for parallel resistance, with electrical energy, power and a kettle calculation; no single successor carries the whole answer, and physik-gymnasium-8 also keeps it active."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J01",
+      "de_by_question": "Welche physikalische Bedeutung hat die Fläche unter dem Graphen in einem Geschwindigkeits-Zeit-Diagramm (v-t-Diagramm)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The area under a velocity-time graph belongs to Grade 10 (Bewegungen und ihre Modellierung), not to Grade 9."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J02",
+      "de_by_question": "Analysiere die Bewegungsgesetze der Kinematik und ihre Diagramme: 1. Gleichförmige geradlinige Bewegung (v gleich konstant, a gleich 0): * Weg-Zeit-Gesetz: s von t gleich v mal t plus s null (lineare…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Kinematics with motion equations and free fall belongs to Grade 10, not to Grade 9."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J03",
+      "de_by_question": "Wie lautet das 2. Newtonsche Axiom (Grundgesetz der Dynamik / Aktionsprinzip)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Already replaced by ph8-zweites-newton in physik-gymnasium-8 (approved 2026-11-28). This package neither replaces nor retires it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J04",
+      "de_by_question": "Erkläre die drei fundamentalen Newtonschen Axiome der klassischen Mechanik: 1. 1. Newtonsches Axiom (Trägheitsprinzip / Lex Prima): * Ein Körper verharrt im Zustand der Ruhe oder der gleichförmigen ge…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis covers all three Newtonian laws, which LehrplanPLUS treats in Grade 8; physik-gymnasium-8 keeps it active and Grade 9 has no successor."
+    }
+  ]
+}

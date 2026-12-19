@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -38,9 +38,12 @@ import {
 // tests/kernel/zam-academy-englisch-realschule-8-cell.test.ts.
 // Biologie 8, Deutsch 8, Französisch 8, Geographie 8 and Geschichte 8 school
 // cells moved to tests/fixtures/legacy/ alongside their ZAM Academy
-// successors. Two grade-8 school cells remain bundled.
+// successors, and from 0.71.0 Wirtschaft und Recht 8 followed them to
+// zam-academy:wirtschaft-recht-realschule-8. One grade-8 school cell remains.
 const RS8_CELL_IDS = [
   "de-by:realschule-8-bwr-erfolgskonten-guv-werkstoffe-rabatte",
+];
+const RETIRED_RS8_IDS = [
   "de-by:realschule-8-wirtschaft-recht-konsum-geld-jugend",
 ];
 const ACADEMY_RS8_IDS = [
@@ -54,6 +57,7 @@ const ACADEMY_RS8_IDS = [
   "zam-academy:informatik-realschule-8",
   "zam-academy:mathematik-realschule-8",
   "zam-academy:physik-realschule-8",
+  "zam-academy:wirtschaft-recht-realschule-8",
 ];
 
 describe("Realschule Bayern 8 Curriculum Cells (Grundlagenstufe)", () => {
@@ -89,7 +93,7 @@ describe("Realschule Bayern 8 Curriculum Cells (Grundlagenstufe)", () => {
       schoolType: "realschule",
       grade: 8,
     });
-    // Eight school cells and the Academy cells listed above.
+    // The remaining school cell and the Academy cells listed above.
     expect(rs8Cells.length).toBeGreaterThanOrEqual(
       RS8_CELL_IDS.length + ACADEMY_RS8_IDS.length,
     );
@@ -97,6 +101,30 @@ describe("Realschule Bayern 8 Curriculum Cells (Grundlagenstufe)", () => {
       expect(
         rs8Cells.some((c) => c.id === cellId),
         `findBundledCellsForScope should include ${cellId}`,
+      ).toBe(true);
+    }
+  });
+
+  it("no longer bundles or offers the retired school cells", () => {
+    const cells = listBundledCells();
+    const offered = findBundledCellsForScope({
+      provider: "lehrplanplus-bayern",
+      schoolType: "realschule",
+      grade: 8,
+    });
+    for (const cellId of RETIRED_RS8_IDS) {
+      expect(
+        cells.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      expect(
+        offered.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      const file = `de-by-${cellId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
       ).toBe(true);
     }
   });
@@ -114,16 +142,7 @@ describe("Realschule Bayern 8 Curriculum Cells (Grundlagenstufe)", () => {
     expect(tile.atoms).toHaveLength(2);
   });
 
-  it("installs and enrols cleanly into Wirtschaft und Recht 8 Konsum und Geld", async () => {
-    const user = "learner-rs8-wur";
-    const cellId = "de-by:realschule-8-wirtschaft-recht-konsum-geld-jugend";
-
-    const result = await enrolBundledCell(db, user, cellId);
-    expect(result.success).toBe(true);
-    expect(result.cardsCreated).toBe(8); // 4 atoms * 2 items
-  });
-
-  it("supports simultaneous co-enrolment in the remaining Grade 8 school cells without conflict", async () => {
+  it("enrols the remaining Grade 8 school cell", async () => {
     const user = "complete-rs8-candidate";
 
     let totalCards = 0;
@@ -133,12 +152,12 @@ describe("Realschule Bayern 8 Curriculum Cells (Grundlagenstufe)", () => {
       totalCards += res.cardsCreated;
     }
 
-    // BwR 4 + Wirtschaft und Recht 8 = 12 cards
-    expect(totalCards).toBe(12);
+    // BwR 8: 2 atoms * 2 items = 4 cards
+    expect(totalCards).toBe(4);
 
     const cards = (await db
       .prepare(`SELECT COUNT(*) as count FROM cards WHERE user_id = ?`)
       .get(user)) as { count: number };
-    expect(cards.count).toBe(12);
+    expect(cards.count).toBe(4);
   });
 });

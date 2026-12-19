@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -16,7 +16,12 @@ const plainText = (value: string | CardText | undefined): string =>
   typeof value === "string" ? value : value ? plainProjection(value) : "";
 
 describe("Gymnasium Klasse 9 Bayern LehrplanPLUS Cells", () => {
+  // From 0.71.0 every Grade 9 subject with a ZAM Academy course retires its
+  // school cells to tests/fixtures/legacy/. Geography has no Grade 9 course.
   const gym9Cells = [
+    "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte",
+  ];
+  const retiredGym9Cells = [
     "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
     "de-by:gymnasium-9-mathematik-raumgeometrie-koerper-bedingte-wahrscheinlichkeit",
     "de-by:gymnasium-9-physik-elektrizitaetslehre-schaltungen-energie-leistung",
@@ -29,12 +34,11 @@ describe("Gymnasium Klasse 9 Bayern LehrplanPLUS Cells", () => {
     "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
     "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
     "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
-    "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte",
     "de-by:gymnasium-9-geschichte-weimarer-republik-nationalsozialismus-shoah",
     "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",
   ];
 
-  it("all 15 Gymnasium 9 cells are bundled and retrievable", () => {
+  it("the remaining Gymnasium 9 school cells are bundled and retrievable", () => {
     const allCells = listBundledCells();
     const cellIds = allCells.map((c) => c.tile_id);
 
@@ -67,6 +71,21 @@ describe("Gymnasium Klasse 9 Bayern LehrplanPLUS Cells", () => {
     }
   });
 
+  it("keeps the retired Gymnasium 9 school cells out of the bundle", () => {
+    const cellIds = listBundledCells().map((c) => c.tile_id);
+    for (const retiredId of retiredGym9Cells) {
+      expect(cellIds).not.toContain(retiredId);
+      const file = `de-by-${retiredId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+    expect(cellIds.filter((id) => id.startsWith("de-by:gymnasium-9-"))).toEqual(
+      gym9Cells,
+    );
+  });
+
   describe("enrolment", () => {
     let tempDir: string;
     let db: Database;
@@ -81,9 +100,9 @@ describe("Gymnasium Klasse 9 Bayern LehrplanPLUS Cells", () => {
       rmSync(tempDir, { recursive: true, force: true });
     });
 
-    it("installs and enrols a Klasse 9 Mathematik cell", async () => {
+    it("installs and enrols the remaining Klasse 9 Geographie cell", async () => {
       const cellId =
-        "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie";
+        "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte";
       const res = await enrolBundledCell(
         db,
         "01K4TESTUSERGYM90000000001",

@@ -1,0 +1,2526 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:politik-gymnasium-9",
+  "version": "2026.12.0",
+  "title": "Politik und Gesellschaft 9 Gymnasium (ZAM Academy)",
+  "description": "Politik und Gesellschaft 9 Gymnasium Bayern (SWG, LehrplanPLUS): Auswirkungen von Politik auf Jugendliche, Grundgesetz und Kinderrechte, gesellschaftlicher Wandel und Gleichheit, Kommune und Freistaat Bayern sowie Globalisierung. 28 Lektionen und 56 Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/pug",
+      "label": "ISB Bayern · LehrplanPLUS Politik und Gesellschaft 9 (SWG)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/",
+      "label": "bpb · Das Politiklexikon",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/soziale-situation-in-deutschland/",
+      "label": "bpb · Die soziale Situation in Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/globalisierung/",
+      "label": "bpb · Globalisierung (Zahlen und Fakten)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.shell.de/ueber-uns/initiativen/shell-jugendstudie-2024.html",
+      "label": "Shell · Shell Jugendstudie 2024",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_1.html",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_5.html",
+      "label": "Grundgesetz · Art. 5 (Meinungs- und Pressefreiheit)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_8.html",
+      "label": "Grundgesetz · Art. 8 (Versammlungsfreiheit)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_17.html",
+      "label": "Grundgesetz · Art. 17 (Petitionsrecht)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_20.html",
+      "label": "Grundgesetz · Art. 20 (Strukturprinzipien der Demokratie)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_28.html",
+      "label": "Grundgesetz · Art. 28 (Kommunale Selbstverwaltung)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_79.html",
+      "label": "Grundgesetz · Art. 79 (Ewigkeitsklausel)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/agg/",
+      "label": "Allgemeines Gleichbehandlungsgesetz (AGG)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/juschg/",
+      "label": "Jugendschutzgesetz (JuSchG)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/",
+      "label": "Sozialgesetzbuch Achtes Buch (SGB VIII · Kinder- und Jugendhilfe)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayVerf",
+      "label": "Bayerische Verfassung · amtliche Fassung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayGO",
+      "label": "Gemeindeordnung für den Freistaat Bayern (BayGO)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayLKrO",
+      "label": "Landkreisordnung für den Freistaat Bayern (BayLKrO)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayBezO",
+      "label": "Bezirksordnung für den Freistaat Bayern (BayBezO)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bayern.landtag.de/",
+      "label": "Bayerischer Landtag · Aufgaben und Gesetzgebung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bayern.de/",
+      "label": "Bayerisches Landesportal · Staatsregierung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bayern.verfassungsgerichtshof.de/bayverfgh/",
+      "label": "Bayerischer Verfassungsgerichtshof",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bjr.de/",
+      "label": "Bayerischer Jugendring (BJR)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.fsk.de/",
+      "label": "FSK · Freiwillige Selbstkontrolle der Filmwirtschaft",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://usk.de/",
+      "label": "USK · Unterhaltungssoftware Selbstkontrolle",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.kjm-online.de/",
+      "label": "KJM · Kommission für Jugendmedienschutz",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.unicef.de/informieren/ueber-uns/fuer-kinderrechte/un-kinderrechtskonvention",
+      "label": "UNICEF Deutschland · UN-Kinderrechtskonvention",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.kinderrechte.de/",
+      "label": "kinderrechte.de · Praxisportal für Kinderrechte",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html",
+      "label": "Statistisches Bundesamt · Bevölkerung in Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://unric.org/de/17ziele/",
+      "label": "UNRIC · 17 Ziele für nachhaltige Entwicklung (SDGs)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bmz.de/de",
+      "label": "BMZ · Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.amnesty.de/",
+      "label": "Amnesty International Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.aerzte-ohne-grenzen.de/",
+      "label": "Ärzte ohne Grenzen Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Grundgesetz",
+      "label": "Klexikon · Grundgesetz",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Kinderrechte",
+      "label": "Klexikon · Kinderrechte",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Globalisierung",
+      "label": "Klexikon · Globalisierung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Politische_Partizipation",
+      "label": "Wikipedia · Politische Partizipation",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Demonstration",
+      "label": "Wikipedia · Demonstration",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Online-Petition",
+      "label": "Wikipedia · Online-Petition",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland",
+      "label": "Wikipedia · Grundgesetz für die Bundesrepublik Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Staatsstrukturprinzip",
+      "label": "Wikipedia · Staatsstrukturprinzip",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/UN-Kinderrechtskonvention",
+      "label": "Wikipedia · UN-Kinderrechtskonvention",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Kinderarbeit",
+      "label": "Wikipedia · Kinderarbeit",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Jugendschutzgesetz_(Deutschland)",
+      "label": "Wikipedia · Jugendschutzgesetz (Deutschland)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Jugendmedienschutz-Staatsvertrag",
+      "label": "Wikipedia · Jugendmedienschutz-Staatsvertrag",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Jugendamt",
+      "label": "Wikipedia · Jugendamt",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Jugendparlament",
+      "label": "Wikipedia · Kinder- und Jugendparlament",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Landessch%C3%BClerrat_in_Bayern",
+      "label": "Wikipedia · Landesschülerrat in Bayern",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Sozialer_Wandel",
+      "label": "Wikipedia · Sozialer Wandel",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Geschlechterrolle",
+      "label": "Wikipedia · Geschlechterrolle",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Migrationshintergrund",
+      "label": "Wikipedia · Migrationshintergrund",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gleichheitssatz",
+      "label": "Wikipedia · Gleichheitssatz",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Generationengerechtigkeit",
+      "label": "Wikipedia · Generationengerechtigkeit",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gerechtigkeit",
+      "label": "Wikipedia · Gerechtigkeit",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Toleranz",
+      "label": "Wikipedia · Toleranz",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Empirische_Sozialforschung",
+      "label": "Wikipedia · Empirische Sozialforschung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Validit%C3%A4t",
+      "label": "Wikipedia · Validität",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Datenschutz",
+      "label": "Wikipedia · Datenschutz",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Kommunalpolitik",
+      "label": "Wikipedia · Kommunalpolitik",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gemeinde_(Deutschland)",
+      "label": "Wikipedia · Gemeinde (Deutschland)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Landkreis",
+      "label": "Wikipedia · Landkreis",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bezirk_(Bayern)",
+      "label": "Wikipedia · Bezirk (Bayern)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/B%C3%BCrgerbegehren",
+      "label": "Wikipedia · Bürgerbegehren",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Verfassung_des_Freistaates_Bayern",
+      "label": "Wikipedia · Verfassung des Freistaates Bayern",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bayerischer_Landtag",
+      "label": "Wikipedia · Bayerischer Landtag",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bayerische_Staatsregierung",
+      "label": "Wikipedia · Bayerische Staatsregierung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/F%C3%B6deralismus_in_Deutschland",
+      "label": "Wikipedia · Föderalismus in Deutschland",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t",
+      "label": "Wikipedia · Subsidiarität",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Globalisierung",
+      "label": "Wikipedia · Globalisierung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Ziele_f%C3%BCr_nachhaltige_Entwicklung",
+      "label": "Wikipedia · Ziele für nachhaltige Entwicklung",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Fairer_Handel",
+      "label": "Wikipedia · Fairer Handel",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Entwicklungspolitik",
+      "label": "Wikipedia · Entwicklungspolitik",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Nichtregierungsorganisation",
+      "label": "Wikipedia · Nichtregierungsorganisation",
+      "checked": "2026-12-01"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8SD7RNPW7A8DKJT1608V9VV",
+      "atom_uri": "urn:zam:atom:01M8SD7RNPW7A8DKJT1608V9VV",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-politik-alltag-jugend",
+      "title": "Wo Politik deinen Alltag prägt",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-politik-alltag-jugend",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPJEMNN44NY254KWQ76",
+          "slug": "pg9-politik-alltag-jugend-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum prägen mehrere politische Ebenen gleichzeitig den Alltag Jugendlicher?",
+          "concept": "Weil Kommune, Land, Bund und internationale Ebene unterschiedliche Aufgaben regeln.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-politik-alltag-jugend",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Kommune, Land, Bund und internationale Ebene unterschiedliche Aufgaben regeln.",
+              "Weil alle Entscheidungen zu Schule, Freizeit und Medien ausschließlich vom Rathaus stammen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Jugendliche bis zum achtzehnten Geburtstag von keinen Gesetzen betroffen sind.",
+              "reason": "Verkennt, dass Schulpflicht, Jugendschutz und kommunale Angebote direkt Minderjährige betreffen."
+            },
+            {
+              "text": "Weil Parteien vor jeder Maßnahme alle Schülerinnen bundesweit direkt abstimmen lassen.",
+              "reason": "Verwechselt mittelbare politische Betroffenheit mit direkter bundesweiter Schülerabstimmung."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPK126VA1EF40T36RAT",
+          "slug": "pg9-politik-alltag-jugend-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Weshalb gehören in einer Demokratie „Politik für Jugendliche“ und „Politik von Jugendlichen“ zusammen?",
+          "concept": "Erwachsene entscheiden über Haushalt und Gesetze für junge Menschen, doch erst eigene Mitsprache bringt jugendliche Alltagserfahrung ein und verhindert Beschlüsse an jungen Bedürfnissen vorbei.",
+          "sample_solution": "Erwachsene entscheiden über Haushalt und Gesetze für junge Menschen, doch erst eigene Mitsprache bringt jugendliche Alltagserfahrung ein und verhindert Beschlüsse an jungen Bedürfnissen vorbei.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-politik-alltag-jugend"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNQQDF5CFEEDPF4G42P",
+      "atom_uri": "urn:zam:atom:01M8SD7RNQQDF5CFEEDPF4G42P",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-jugend-interesse-studien",
+      "title": "Politisches Interesse Jugendlicher: Alter, Sozialisation und Studien",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugend-interesse-studien",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNPW7A8DKJT1608V9VV",
+          "reason": "Baut auf pg9-politik-alltag-jugend auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPM050FFDFC4WSR4AB9",
+          "slug": "pg9-jugend-interesse-studien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was erklärt beim politischen Interesse Jugendlicher die sogenannte Sozialisationsabhängigkeit?",
+          "concept": "Gesprächsklima in Familie, Schule und Peergroup prägt stark, ob Politik zugänglich wirkt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugend-interesse-studien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesprächsklima in Familie, Schule und Peergroup prägt stark, ob Politik zugänglich wirkt.",
+              "Politisches Interesse wird ausschließlich durch das biologische Geburtsjahr festgelegt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur wer Mitglied einer Jugendpartei ist, besitzt laut Studien politisches Interesse.",
+              "reason": "Setzt formale Parteimitgliedschaft mit politischem Interesse gleich und übersieht Themenengagement."
+            },
+            {
+              "text": "Sozialisation wirkt erst nach Abschluss der Berufsausbildung im Erwachsenenalter.",
+              "reason": "Übersieht, dass Familie, Schule und Freundeskreis schon im Jugendalter prägen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPN4PNZXTQ3YYQMQNSP",
+          "slug": "pg9-jugend-interesse-studien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum greift der Schluss „kaum Jugendliche in Parteien = völlig unpolitische Jugend“ bei Jugendstudien meist zu kurz?",
+          "concept": "Viele Jugendliche meiden zwar langfristige Parteibindungen, engagieren sich aber deutlich stärker themen- und projektbezogen etwa bei Klima-, Schul- oder Netzfragen.",
+          "sample_solution": "Viele Jugendliche meiden zwar langfristige Parteibindungen, engagieren sich aber deutlich stärker themen- und projektbezogen etwa bei Klima-, Schul- oder Netzfragen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugend-interesse-studien"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNRWY6RDZ7G5W3D8ZPJ",
+      "atom_uri": "urn:zam:atom:01M8SD7RNRWY6RDZ7G5W3D8ZPJ",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-mitwirkung-jugendliche",
+      "title": "Mitwirkung Jugendlicher im demokratischen Staat",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-mitwirkung-jugendliche",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNPW7A8DKJT1608V9VV",
+          "reason": "Baut auf pg9-politik-alltag-jugend auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPP03JPXSD3VZ3AM6JB",
+          "slug": "pg9-mitwirkung-jugendliche-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheidet sich ein kommunales Jugendparlament vom gewählten Gemeinderat?",
+          "concept": "Es bringt Jugendinteressen über Anträge und Budgets ein, hat aber keine volle Ratsmacht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-mitwirkung-jugendliche",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es bringt Jugendinteressen über Anträge und Budgets ein, hat aber keine volle Ratsmacht.",
+              "Es bestimmt allein und ohne Rat über alle Steuersätze und Bebauungspläne der Stadt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es darf nur von Personen über einundzwanzig Jahren besetzt werden.",
+              "reason": "Verwechselt Jugendparlamente mit Gremien für Volljährige."
+            },
+            {
+              "text": "Es berät ausschließlich über Lehrpläne der Kultusministerien im Bundesrat.",
+              "reason": "Vermischt ein kommunales Jugendgremium mit schulischer Landespolitik."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPQ42TCDR54GTM6FJJD",
+          "slug": "pg9-mitwirkung-jugendliche-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Mitwirkungswege stehen Schülerinnen und Schülern in Bayern schon vor dem 18. Geburtstag offen?",
+          "concept": "Sie wirken in der Schule über SMV und Schulforum, auf Landesebene über den Landesschülerrat, in Kommunen über Jugendparlamente oder SGB VIII sowie jederzeit über Petitionen (Art. 17 GG) mit.",
+          "sample_solution": "Sie wirken in der Schule über SMV und Schulforum, auf Landesebene über den Landesschülerrat, in Kommunen über Jugendparlamente oder SGB VIII sowie jederzeit über Petitionen (Art. 17 GG) mit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-mitwirkung-jugendliche"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNS2FWWXTAYE8GTTCZ2",
+      "atom_uri": "urn:zam:atom:01M8SD7RNS2FWWXTAYE8GTTCZ2",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-konfliktaustragung-methoden",
+      "title": "Methoden politischer Konfliktaustragung: Demonstration bis Online-Petition",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-konfliktaustragung-methoden",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNRWY6RDZ7G5W3D8ZPJ",
+          "reason": "Baut auf pg9-mitwirkung-jugendliche auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPRJ3X4G3Y548JP63Q7",
+          "slug": "pg9-konfliktaustragung-methoden-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was garantiert das Petitionsrecht nach Art. 17 GG im Unterschied zu einer privaten Online-Petition?",
+          "concept": "Volksvertretungen oder zuständige Stellen müssen die schriftliche Eingabe prüfen und beantworten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-konfliktaustragung-methoden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Volksvertretungen oder zuständige Stellen müssen die schriftliche Eingabe prüfen und beantworten.",
+              "Sobald hundert Menschen online klicken, tritt sofort ein neues Bundesgesetz in Kraft."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Formelle Petitionen dürfen erst ab achtzehn Jahren beim Gericht eingereicht werden.",
+              "reason": "Art. 17 GG gilt für jedermann, ausdrücklich auch für Kinder und Jugendliche."
+            },
+            {
+              "text": "Private Plattform-Petitionen ersetzen in Deutschland alle parlamentarischen Abstimmungen.",
+              "reason": "Überschätzt unverbindliche Unterschriftensammlungen im Netz als Gesetzgebungsakt."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPSR5X1VWMXJJTKMKNR",
+          "slug": "pg9-konfliktaustragung-methoden-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche Chancen und Grenzen von Demonstrationen (Art. 8 GG) und Online-Petitionen als Methoden politischer Konfliktaustragung.",
+          "concept": "Demonstrationen schaffen hohe öffentliche Sichtbarkeit auf der Straße, erfordern Organisation und bleiben strikt an Friedlichkeit gebunden; Online-Petitionen erreichen schnell breite Unterstützung, sind rechtlich aber unverbindlich.",
+          "sample_solution": "Demonstrationen schaffen hohe öffentliche Sichtbarkeit auf der Straße, erfordern Organisation und bleiben strikt an Friedlichkeit gebunden; Online-Petitionen erreichen schnell breite Unterstützung, sind rechtlich aber unverbindlich.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-konfliktaustragung-methoden"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNTRH38D49C26NWH25F",
+      "atom_uri": "urn:zam:atom:01M8SD7RNTRH38D49C26NWH25F",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-grundgesetz-strukturprinzipien",
+      "title": "Das Grundgesetz: Vier Strukturprinzipien unserer Demokratie",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-grundgesetz-strukturprinzipien",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNPW7A8DKJT1608V9VV",
+          "reason": "Baut auf pg9-politik-alltag-jugend auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPTW2JBJHYE90ZZQ4ZC",
+          "slug": "pg9-grundgesetz-strukturprinzipien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Strukturprinzipien verankert Artikel 20 des Grundgesetzes?",
+          "concept": "Demokratie, Bundesstaat, Rechtsstaat und Sozialstaat im Grundgesetz.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-grundgesetz-strukturprinzipien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Demokratie, Bundesstaat, Rechtsstaat und Sozialstaat im Grundgesetz.",
+              "Zentralstaat, Monarchie, Marktwirtschaft und allgemeine Wehrpflicht für alle."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gemeindehoheit, Länderverbot, Einheitsliste und Pressepflicht.",
+              "reason": "Widerspricht dem Föderalismus und der freien demokratischen Grundordnung."
+            },
+            {
+              "text": "Steuerfreiheit, Schulpflicht, Vereinsrecht und Parteiverbot.",
+              "reason": "Nennt Einzelregelungen statt der vier tragenden Staatsstrukturprinzipien des Art. 20 GG."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPVADNE7WVWFH33DZG7",
+          "slug": "pg9-grundgesetz-strukturprinzipien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum schützt die Ewigkeitsklausel (Art. 79 Abs. 3 GG) Demokratie, Bundesstaat, Rechtsstaat, Sozialstaat und Menschenwürde besonders?",
+          "concept": "Als Lehre aus dem Untergang der Weimarer Republik verhindert Art. 79 Abs. 3 GG, dass selbst verfassungsändernde Zweidrittelmehrheiten die tragenden Grundprinzipien der Demokratie legal beseitigen.",
+          "sample_solution": "Als Lehre aus dem Untergang der Weimarer Republik verhindert Art. 79 Abs. 3 GG, dass selbst verfassungsändernde Zweidrittelmehrheiten die tragenden Grundprinzipien der Demokratie legal beseitigen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-grundgesetz-strukturprinzipien"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNVYEPHE0HJH9VSHVBB",
+      "atom_uri": "urn:zam:atom:01M8SD7RNVYEPHE0HJH9VSHVBB",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-menschenwuerde-grundrechte",
+      "title": "Menschenwürde und Grundrechte als unverzichtbare Basis",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-menschenwuerde-grundrechte",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNTRH38D49C26NWH25F",
+          "reason": "Baut auf pg9-grundgesetz-strukturprinzipien auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPWWVHH8ZA64FAQ4C1N",
+          "slug": "pg9-menschenwuerde-grundrechte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ordnet Art. 1 Abs. 3 GG für die nachfolgenden Grundrechte an?",
+          "concept": "Sie binden Gesetzgebung, Verwaltung und Gerichte unmittelbar als geltendes Recht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-menschenwuerde-grundrechte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie binden Gesetzgebung, Verwaltung und Gerichte unmittelbar als geltendes Recht.",
+              "Sie sind unverbindliche Wünsche, die Behörden freiwillig berücksichtigen können."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie gelten nur zwischen Privatpersonen, niemals aber gegenüber staatlicher Gewalt.",
+              "reason": "Kehrt die klassische Funktion der Grundrechte als Abwehrrechte gegen den Staat um."
+            },
+            {
+              "text": "Sie treten erst nach persönlicher Antragstellung beim Rathaus in Kraft.",
+              "reason": "Verkennt die unmittelbare Geltung ab Geburt bzw. Staatsangehörigkeit je nach Grundrecht."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPX7038N59VTGEKXNT2",
+          "slug": "pg9-menschenwuerde-grundrechte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum gelten Freiheitsrechte wie die Meinungsfreiheit (Art. 5 GG) zwar als unverzichtbare Basis der Demokratie, aber nicht schrankenlos?",
+          "concept": "Ohne Meinungsfreiheit fehlen offene Debatte und Machtkontrolle; sie endet jedoch verhältnismäßig dort, wo Beleidigungen, Drohungen oder Gewaltaufrufe die Menschenwürde und Rechte anderer verletzen.",
+          "sample_solution": "Ohne Meinungsfreiheit fehlen offene Debatte und Machtkontrolle; sie endet jedoch verhältnismäßig dort, wo Beleidigungen, Drohungen oder Gewaltaufrufe die Menschenwürde und Rechte anderer verletzen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-menschenwuerde-grundrechte"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNWDGREA98MZG4YPQKE",
+      "atom_uri": "urn:zam:atom:01M8SD7RNWDGREA98MZG4YPQKE",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-un-kinderrechte",
+      "title": "UN-Kinderrechtskonvention: Rechte von Kindern weltweit",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-un-kinderrechte",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNVYEPHE0HJH9VSHVBB",
+          "reason": "Baut auf pg9-menschenwuerde-grundrechte auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RPYPC8BYSC50V3F31D6",
+          "slug": "pg9-un-kinderrechte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Säulen bündeln die Rechte der UN-Kinderrechtskonvention unter dem Vorrang des Kindeswohls?",
+          "concept": "Schutzrechte, Förderrechte und Beteiligungsrechte für alle Menschen unter 18 Jahren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-un-kinderrechte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schutzrechte, Förderrechte und Beteiligungsrechte für alle Menschen unter 18 Jahren.",
+              "Steuerrechte, Wahlpflichtrechte und alleinige Handelsrechte für Grundschulkinder."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Pflichten zur Erwerbsarbeit, Medienverbot und unbegrenzte elterliche Gewalt.",
+              "reason": "Steht im direkten Widerspruch zu Schutz vor Kinderarbeit und Beteiligung."
+            },
+            {
+              "text": "Grundschulpflicht bis zehn Jahre ohne Berücksichtigung von Jugendjahren.",
+              "reason": "Art. 1 der Konvention schützt grundsätzlich alle Menschen bis zum 18. Lebensjahr."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RPZ0BRZYPFATZSV28FE",
+          "slug": "pg9-un-kinderrechte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum bestehen trotz fast weltweiter Ratifizierung der UN-Kinderrechtskonvention große Unterschiede bei ihrer Umsetzung?",
+          "concept": "Ein völkerrechtlicher Vertrag wirkt erst durch nationale Gesetze, finanzielle Mittel für Bildung und Gesundheit, funktionierende Kontrollen und Frieden – in Armuts- oder Krisenregionen fehlen oft genau diese Voraussetzungen.",
+          "sample_solution": "Ein völkerrechtlicher Vertrag wirkt erst durch nationale Gesetze, finanzielle Mittel für Bildung und Gesundheit, funktionierende Kontrollen und Frieden – in Armuts- oder Krisenregionen fehlen oft genau diese Voraussetzungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-un-kinderrechte"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNXA8PC4DQ0Y72QQPCG",
+      "atom_uri": "urn:zam:atom:01M8SD7RNXA8PC4DQ0Y72QQPCG",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-jugendschutz-recht-medien",
+      "title": "Jugendschutz im Alltag und in den Medien (JuSchG, FSK, USK)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugendschutz-recht-medien",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNWDGREA98MZG4YPQKE",
+          "reason": "Baut auf pg9-un-kinderrechte auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQ0TV3CRPSSG17ZM6E9",
+          "slug": "pg9-jugendschutz-recht-medien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Altersgrenze legt § 10 JuSchG für die Abgabe von Tabak und nikotinhaltigen Erzeugnissen in der Öffentlichkeit fest?",
+          "concept": "Unter 18 Jahren ist Abgabe und Konsum in der Öffentlichkeit grundsätzlich verboten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugendschutz-recht-medien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unter 18 Jahren ist Abgabe und Konsum in der Öffentlichkeit grundsätzlich verboten.",
+              "Bereits ab 16 Jahren sind Tabak und E-Zigaretten in Geschäften frei verkäuflich."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ab 14 Jahren dürfen Jugendliche Tabak in Begleitung ihrer Eltern im Lokal kaufen.",
+              "reason": "Verwechselt § 10 JuSchG (Tabak ab 18 ohne Eltern-Ausnahme) mit § 9 JuSchG bei Bier/Wein."
+            },
+            {
+              "text": "Das Jugendschutzgesetz regelt ausschließlich Kinofilme, aber keine Suchtmittel.",
+              "reason": "Übergeht §§ 9 und 10 JuSchG für Alkohol und Tabak."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQ1TF0EBA1VBV8WMKNS",
+          "slug": "pg9-jugendschutz-recht-medien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum genügt gesetzlicher Jugendschutz (JuSchG, FSK, USK) im digitalen Raum nicht allein und muss durch eigenes Handeln ergänzt werden?",
+          "concept": "Einfache Altersabfragen im Netz lassen sich leicht umgehen und Algorithmen verbreiten teils problematische Inhalte; wirksamer Schutz verbindet daher Plattformregeln und KJM-Aufsicht mit eigener kritischer Medienkompetenz.",
+          "sample_solution": "Einfache Altersabfragen im Netz lassen sich leicht umgehen und Algorithmen verbreiten teils problematische Inhalte; wirksamer Schutz verbindet daher Plattformregeln und KJM-Aufsicht mit eigener kritischer Medienkompetenz.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-jugendschutz-recht-medien"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNYHEQ0C9B8XWJKGMXH",
+      "atom_uri": "urn:zam:atom:01M8SD7RNYHEQ0C9B8XWJKGMXH",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-lokale-jugendpolitik",
+      "title": "Lokale Jugendpolitik: Akteure, Themen und Expertenbefragung",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokale-jugendpolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNRWY6RDZ7G5W3D8ZPJ",
+          "reason": "Baut auf pg9-mitwirkung-jugendliche auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQ28GSHQG646HP850D2",
+          "slug": "pg9-lokale-jugendpolitik-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zentrale Aufgabe erfüllt das kommunale Jugendamt im Unterschied zu einem Jugendparlament?",
+          "concept": "Es setzt als kommunale Fachbehörde gesetzliche Aufgaben der Kinder- und Jugendhilfe um.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokale-jugendpolitik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es setzt als kommunale Fachbehörde gesetzliche Aufgaben der Kinder- und Jugendhilfe um.",
+              "Es wird von Schulklassen geheim gewählt, um Bundesgesetze zu verabschieden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es ersetzt in Bayern sämtliche Schülersprecher und den Landesschülerrat.",
+              "reason": "Verwechselt die Jugendhilfebehörde mit gewählten Schülervertretungen."
+            },
+            {
+              "text": "Es darf nur private Sportvereine gründen, nicht aber Jugendprojekte fördern.",
+              "reason": "Verkennt den breiten Förder- und Schutzauftrag nach dem SGB VIII."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQ3VQ00ZYR1RVBXS3GW",
+          "slug": "pg9-lokale-jugendpolitik-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worauf musst du bei einer Expertenbefragung zur lokalen Jugendpolitik und ihrer Auswertung im Schulblog achten?",
+          "concept": "Man recherchiert vorab die Zuständigkeit des Akteurs, stellt offene Leitfragen, klärt das Einverständnis für Zitate und trennt im Artikel Aussagen des Experten sauber von Faktenprüfung und eigener Bewertung.",
+          "sample_solution": "Man recherchiert vorab die Zuständigkeit des Akteurs, stellt offene Leitfragen, klärt das Einverständnis für Zitate und trennt im Artikel Aussagen des Experten sauber von Faktenprüfung und eigener Bewertung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokale-jugendpolitik"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RNZW6SS7D8NEKHJ4B5R",
+      "atom_uri": "urn:zam:atom:01M8SD7RNZW6SS7D8NEKHJ4B5R",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-rollenbilder-wandel",
+      "title": "Gesellschaftliche Rollenbilder im zeitlichen Wandel",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-rollenbilder-wandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNVYEPHE0HJH9VSHVBB",
+          "reason": "Baut auf pg9-menschenwuerde-grundrechte auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQ453DS29CY6TFD47ZM",
+          "slug": "pg9-rollenbilder-wandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was änderte die Eherechtsreform von 1977 grundlegend am gesetzlichen Rollenbild?",
+          "concept": "Sie schaffte die gesetzliche Hausfrauenehe ab und stellte Beruf und Haushalt ins gemeinsame Ermessen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-rollenbilder-wandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie schaffte die gesetzliche Hausfrauenehe ab und stellte Beruf und Haushalt ins gemeinsame Ermessen.",
+              "Sie führte erstmals die Verpflichtung ein, dass Männer keine Erwerbsarbeit annehmen dürfen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie strich Artikel 3 Absatz 2 aus dem Grundgesetz als überholt.",
+              "reason": "Art. 3 Abs. 2 GG wurde 1977 nicht gestrichen, sondern 1994 sogar um den Förderauftrag ergänzt."
+            },
+            {
+              "text": "Sie verbot Ehepaaren vor dem dreißigsten Lebensjahr jede berufliche Veränderung.",
+              "reason": "Kehrt den Freiheitsgewinn partnerschaftlicher Aufgabenteilung ins Gegenteil."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQ5MCWYFTFYH32N872A",
+          "slug": "pg9-rollenbilder-wandel-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum entstehen aus dem historischen Wandel von Rollenbildern immer wieder neue politische Handlungsfelder?",
+          "concept": "Obwohl rechtliche Gleichstellung weitgehend verankert ist, werfen ungleiche Einkommen, Vereinbarkeit von Beruf und Pflege sowie fehlende Betreuungsplätze fortlaufend Fragen für Familien- und Sozialpolitik auf.",
+          "sample_solution": "Obwohl rechtliche Gleichstellung weitgehend verankert ist, werfen ungleiche Einkommen, Vereinbarkeit von Beruf und Pflege sowie fehlende Betreuungsplätze fortlaufend Fragen für Familien- und Sozialpolitik auf.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-rollenbilder-wandel"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP015NZ1G1DZCSKBKTG",
+      "atom_uri": "urn:zam:atom:01M8SD7RP015NZ1G1DZCSKBKTG",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-migration-teilhabe-wandel",
+      "title": "Gesellschaft im Wandel: Migration, Vielfalt und soziale Einbindung",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-migration-teilhabe-wandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNZW6SS7D8NEKHJ4B5R",
+          "reason": "Baut auf pg9-rollenbilder-wandel auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQ6H9ZA1EC4J1DHVTPK",
+          "slug": "pg9-migration-teilhabe-wandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum gilt gesellschaftliche Integration in einer vielfältigen Demokratie als wechselseitiger Prozess?",
+          "concept": "Zugewanderte lernen Sprache und Verfassungsregeln, während die Gesellschaft faire Zugänge öffnet.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-migration-teilhabe-wandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zugewanderte lernen Sprache und Verfassungsregeln, während die Gesellschaft faire Zugänge öffnet.",
+              "Integration gelingt am besten durch strikte Trennung von Wohnvierteln und Schulen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es genügt, wenn Zugewanderte warten, bis Behörden ihre Sprache erlernen.",
+              "reason": "Übersieht die eigene Rolle von Spracherwerb und Beteiligung."
+            },
+            {
+              "text": "Der Staat braucht weder Sprachkurse noch Anerkennung von Abschlüssen zu fördern.",
+              "reason": "Verkennt strukturelle Startbedingungen für Ausbildung und Arbeit."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQ7F0JY0QZ6RTPVS27B",
+          "slug": "pg9-migration-teilhabe-wandel-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche konkreten Faktoren entscheiden darüber, ob soziale Einbindung im Zusammenhang mit Migration vor Ort gelingt?",
+          "concept": "Entscheidend sind gezielte Sprachförderung, faire Bildungschancen, schnelle Anerkennung ausländischer Berufsabschlüsse, offene Vereine im Alltag sowie konsequenter Schutz vor Ausgrenzung.",
+          "sample_solution": "Entscheidend sind gezielte Sprachförderung, faire Bildungschancen, schnelle Anerkennung ausländischer Berufsabschlüsse, offene Vereine im Alltag sowie konsequenter Schutz vor Ausgrenzung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-migration-teilhabe-wandel"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP19FKKC6N2BQBJ57QJ",
+      "atom_uri": "urn:zam:atom:01M8SD7RP19FKKC6N2BQBJ57QJ",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-lebenslaeufe-entwuerfe",
+      "title": "Lebensläufe und Lebensentwürfe im Vergleich",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lebenslaeufe-entwuerfe",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNZW6SS7D8NEKHJ4B5R",
+          "reason": "Baut auf pg9-rollenbilder-wandel auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQ8YP71V2YVMTTHDJS2",
+          "slug": "pg9-lebenslaeufe-entwuerfe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet die Pluralisierung heutiger Lebensentwürfe gegenüber der früheren Normalbiografie?",
+          "concept": "Längere Bildungswege, häufigere Berufswechsel und vielfältige Partnerschafts- und Familienformen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lebenslaeufe-entwuerfe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Längere Bildungswege, häufigere Berufswechsel und vielfältige Partnerschafts- und Familienformen.",
+              "Alle Jugendlichen ergreifen denselben Lehrberuf und heiraten spätestens mit zwanzig."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Heutige Lebensläufe verbieten jede berufliche Weiterbildung nach dem Schulabschluss.",
+              "reason": "Steht im Gegensatz zum heute typischen lebenslangen Lernen."
+            },
+            {
+              "text": "Die Zahl der Einpersonenhaushalte ist seit den 1960er-Jahren nahezu auf null gesunken.",
+              "reason": "Verwechselt die tatsächliche Zunahme vielfältiger Lebensformen mit einem Rückgang."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQ9EHF7QTRDRYXZNKGR",
+          "slug": "pg9-lebenslaeufe-entwuerfe-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Faktoren erklären die Veränderung sozialen Verhaltens bei Lebensläufen – und welche Ambivalenz entsteht dadurch?",
+          "concept": "Längere Qualifikationszeiten, rechtliche Gleichberechtigung und ein Wertewandel zu Selbstverwirklichung erweitern die persönliche Wahlfreiheit, können bei befristeten Verträgen oder hohen Wohnkosten aber auch Planungsunsicherheit erzeugen.",
+          "sample_solution": "Längere Qualifikationszeiten, rechtliche Gleichberechtigung und ein Wertewandel zu Selbstverwirklichung erweitern die persönliche Wahlfreiheit, können bei befristeten Verträgen oder hohen Wohnkosten aber auch Planungsunsicherheit erzeugen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lebenslaeufe-entwuerfe"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP2XX5XBCG2KA6YC1XE",
+      "atom_uri": "urn:zam:atom:01M8SD7RP2XX5XBCG2KA6YC1XE",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-gleichheit-vor-dem-gesetz",
+      "title": "Gleichheit vor dem Gesetz (Art. 3 GG) und politische Handlungsfelder",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-gleichheit-vor-dem-gesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNVYEPHE0HJH9VSHVBB",
+          "reason": "Baut auf pg9-menschenwuerde-grundrechte auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQA9EYMRCX3X1CR0PQM",
+          "slug": "pg9-gleichheit-vor-dem-gesetz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann ist eine unterschiedliche rechtliche Behandlung mit Art. 3 Abs. 1 GG vereinbar?",
+          "concept": "Wenn ein einleuchtender Sachgrund vorliegt – etwa beim Nachteilsausgleich oder Jugendschutz.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-gleichheit-vor-dem-gesetz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn ein einleuchtender Sachgrund vorliegt – etwa beim Nachteilsausgleich oder Jugendschutz.",
+              "Sobald eine Behörde willkürlich ohne jeden Sachgrund nach Herkunft entscheidet."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Niemals: Artikel 3 verbietet selbst unterschiedliche Steuersätze oder Altersgrenzen.",
+              "reason": "Verwechselt rechtliches Willkürverbot mit schematischer Gleichmacherei."
+            },
+            {
+              "text": "Immer dann, wenn ein Betrieb Bewerberinnen wegen ihres Geschlechts ablehnt.",
+              "reason": "Genau solche Benachteiligungen verbieten Art. 3 Abs. 2 und 3 GG sowie das AGG."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQB8YRTKJ13DVTFVPCN",
+          "slug": "pg9-gleichheit-vor-dem-gesetz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen politischen Zusammenhang bildet Generationengerechtigkeit zum Gleichheitsgrundsatz in Art. 3 GG?",
+          "concept": "Generationengerechtigkeit prüft, ob heutige Entscheidungen bei Staatsverschuldung, Rente, Bildung und Klimaschutz faire Lebenschancen zwischen heutigen und künftigen Altersgruppen wahren statt Lasten einseitig zu verschieben.",
+          "sample_solution": "Generationengerechtigkeit prüft, ob heutige Entscheidungen bei Staatsverschuldung, Rente, Bildung und Klimaschutz faire Lebenschancen zwischen heutigen und künftigen Altersgruppen wahren statt Lasten einseitig zu verschieben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-gleichheit-vor-dem-gesetz"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP3BGNFTMSKQVM17V5B",
+      "atom_uri": "urn:zam:atom:01M8SD7RP3BGNFTMSKQVM17V5B",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-recht-und-gerechtigkeit",
+      "title": "Spannungsfeld zwischen Recht und Gerechtigkeit",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-recht-und-gerechtigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP2XX5XBCG2KA6YC1XE",
+          "reason": "Baut auf pg9-gleichheit-vor-dem-gesetz auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQC13P2H9STX7DZQMRM",
+          "slug": "pg9-recht-und-gerechtigkeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum decken sich geltendes Recht und Gerechtigkeitsempfinden nicht automatisch in jedem Einzelfall?",
+          "concept": "Allgemeine Gesetze sichern Rechtssicherheit, während verschiedene Gerechtigkeitsprinzipien kollidieren können.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-recht-und-gerechtigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Allgemeine Gesetze sichern Rechtssicherheit, während verschiedene Gerechtigkeitsprinzipien kollidieren können.",
+              "Gerichte dürfen geltende Gesetze nach persönlichem Bauchgefühl vollständig missachten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "In der Demokratie zählt allein das Leistungsprinzip, andere Maßstäbe existieren nicht.",
+              "reason": "Übergeht Bedarfs-, Chancen- und Verfahrensgerechtigkeit als gleichwertige Leitfragen."
+            },
+            {
+              "text": "Gesetze werden für jede Einzelperson rückwirkend maßgeschneidert geschrieben.",
+              "reason": "Verkennt das rechtsstaatliche Gebot allgemeiner und vorhersehbarer Normen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQDE77T60PKY7DDKP8J",
+          "slug": "pg9-recht-und-gerechtigkeit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Gerechtigkeitsprinzipien geraten bei politischen Verteilungsfragen häufig miteinander in Spannung?",
+          "concept": "Leistungsprinzip (Anerkennung nach Einsatz), Bedarfsprinzip (Hilfe nach Notlage), Chancenprinzip (gleiche Startbedingungen) und Verfahrensgerechtigkeit (transparente, faire Abläufe) setzen teils unterschiedliche Prioritäten.",
+          "sample_solution": "Leistungsprinzip (Anerkennung nach Einsatz), Bedarfsprinzip (Hilfe nach Notlage), Chancenprinzip (gleiche Startbedingungen) und Verfahrensgerechtigkeit (transparente, faire Abläufe) setzen teils unterschiedliche Prioritäten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-recht-und-gerechtigkeit"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP41M8ERWJ7AYS1KFY9",
+      "atom_uri": "urn:zam:atom:01M8SD7RP41M8ERWJ7AYS1KFY9",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-toleranz-partnerschaft",
+      "title": "Toleranz und partnerschaftliches Handeln für den Zusammenhalt",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-toleranz-partnerschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP2XX5XBCG2KA6YC1XE",
+          "reason": "Baut auf pg9-gleichheit-vor-dem-gesetz auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQE7M7R9EAK4FKH4THP",
+          "slug": "pg9-toleranz-partnerschaft-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der Kernunterschied zwischen demokratischer Toleranz und bloßer Gleichgültigkeit?",
+          "concept": "Toleranz achtet andere Lebensweisen bewusst trotz eigener Meinung, endet aber bei Menschenverachtung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-toleranz-partnerschaft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Toleranz achtet andere Lebensweisen bewusst trotz eigener Meinung, endet aber bei Menschenverachtung.",
+              "Toleranz verlangt, Beleidigungen und Gewalt im Klassenchat kommentarlos hinzunehmen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Tolerant sein bedeutet, überhaupt keine eigene Haltung zu gesellschaftlichen Fragen zu bilden.",
+              "reason": "Verwechselt tolerantes Aushalten von Unterschieden mit fehlender Urteilsfähigkeit."
+            },
+            {
+              "text": "Gleichgültigkeit schützt Minderheiten wirksamer als respektvoller Austausch auf Augenhöhe.",
+              "reason": "Wegsehen stärkt Ausgrenzung, statt Vertrauen und Zusammenhalt zu fördern."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQFDA25F6BJAY40QX4D",
+          "slug": "pg9-toleranz-partnerschaft-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wo endet Toleranz in einer Demokratie, und wie zeigt sich partnerschaftliches Handeln im Schulalltag?",
+          "concept": "Toleranz endet dort, wo Menschenwürde, Grundrechte anderer oder Gewaltfreiheit verletzt werden; partnerschaftliches Handeln zeigt sich im Zuhören, fairer Aufgabenverteilung, sachlicher Kritik ohne Spott und Zivilcourage gegen Mobbing.",
+          "sample_solution": "Toleranz endet dort, wo Menschenwürde, Grundrechte anderer oder Gewaltfreiheit verletzt werden; partnerschaftliches Handeln zeigt sich im Zuhören, fairer Aufgabenverteilung, sachlicher Kritik ohne Spott und Zivilcourage gegen Mobbing.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-toleranz-partnerschaft"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP5NN7R1CW8BZFQ0R2B",
+      "atom_uri": "urn:zam:atom:01M8SD7RP5NN7R1CW8BZFQ0R2B",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-soziologische-erhebung",
+      "title": "Sozialwissenschaftliche Erhebung: Validität, Diagramme und Datenschutz",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-soziologische-erhebung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNQQDF5CFEEDPF4G42P",
+          "reason": "Baut auf pg9-jugend-interesse-studien auf."
+        },
+        {
+          "atom_id": "01M8SD7RNZW6SS7D8NEKHJ4B5R",
+          "reason": "Baut auf pg9-rollenbilder-wandel auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQG6KKRN2Q4Z4GW3S2D",
+          "slug": "pg9-soziologische-erhebung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bezeichnet das Gütekriterium der Validität bei einer sozialwissenschaftlichen Umfrage?",
+          "concept": "Dass eine Frage wirklich genau die gemeinte Einstellung misst, ohne durch Suggestion zu verzerren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-soziologische-erhebung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass eine Frage wirklich genau die gemeinte Einstellung misst, ohne durch Suggestion zu verzerren.",
+              "Dass jedes Ergebnisdiagramm auf der Y-Achse erst bei fünfzig Prozent beginnen muss."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass die Befragten ihren vollständigen Namen und das Geburtsdatum eintragen müssen.",
+              "reason": "Vermischt Validität mit Datenschutzverstößen; Anonymität fördert ehrliche Antworten."
+            },
+            {
+              "text": "Dass möglichst wenige Personen aus demselben Freundeskreis befragt werden.",
+              "reason": "Zu kleine und einseitige Stichproben schränken die Aussagekraft stark ein."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQHB01XWXA7145JNYMM",
+          "slug": "pg9-soziologische-erhebung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Anforderungen machen eine eigene Schülerumfrage und ihre Diagrammdarstellung wissenschaftlich sauber und datenschutzkonform?",
+          "concept": "Man vermeidet Suggestivfragen (Validität), dokumentiert Stichprobengröße n und Grenzen ehrlich, sichert Freiwilligkeit und Anonymisierung ohne rückverfolgbare Personendaten und startet Prozentachsen im Diagramm bei null.",
+          "sample_solution": "Man vermeidet Suggestivfragen (Validität), dokumentiert Stichprobengröße n und Grenzen ehrlich, sichert Freiwilligkeit und Anonymisierung ohne rückverfolgbare Personendaten und startet Prozentachsen im Diagramm bei null.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-soziologische-erhebung"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP6WWYD79WMAJZ27AVX",
+      "atom_uri": "urn:zam:atom:01M8SD7RP6WWYD79WMAJZ27AVX",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-kommunale-selbstverwaltung",
+      "title": "Kommunale Ebene: Gemeinde, Bürgermeister und Gemeinderat",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-selbstverwaltung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNTRH38D49C26NWH25F",
+          "reason": "Baut auf pg9-grundgesetz-strukturprinzipien auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQJ34X30HN80XRBPCEP",
+          "slug": "pg9-kommunale-selbstverwaltung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden gewählten Hauptorgane tragen die Politik in einer bayerischen Gemeinde?",
+          "concept": "Der Gemeinderat als Beschlussorgan und der Erste Bürgermeister als Verwaltungsspitze.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-selbstverwaltung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Gemeinderat als Beschlussorgan und der Erste Bürgermeister als Verwaltungsspitze.",
+              "Der Bayerische Landtag und der Verfassungsgerichtshof in München."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Bezirkstag und das kommunale Jugendamt allein ohne Ratsbeschlüsse.",
+              "reason": "Verwechselt das Beschlussgremium der Gemeinde mit Bezirksebene und Fachbehörde."
+            },
+            {
+              "text": "Vom Ministerpräsidenten ernannte Beamte ohne kommunale Wahlen.",
+              "reason": "Widerspricht Art. 28 Abs. 1 und 2 GG sowie Art. 11 BayVerf."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQKW1P1K8RNAZA6969Y",
+          "slug": "pg9-kommunale-selbstverwaltung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was garantiert die kommunale Selbstverwaltung (Art. 28 Abs. 2 GG, Art. 11 BayVerf), und welche direkte Beteiligung steht Einwohnern in Bayern zu?",
+          "concept": "Gemeinden regeln örtliche Angelegenheiten im Rahmen der Gesetze eigenverantwortlich; Bürgerinnen können sich zudem über Bürgerversammlungen, Bürgerbegehren und verbindliche Bürgerentscheide direkt einbringen.",
+          "sample_solution": "Gemeinden regeln örtliche Angelegenheiten im Rahmen der Gesetze eigenverantwortlich; Bürgerinnen können sich zudem über Bürgerversammlungen, Bürgerbegehren und verbindliche Bürgerentscheide direkt einbringen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-selbstverwaltung"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP7TNYJK9GSK0XVEWYV",
+      "atom_uri": "urn:zam:atom:01M8SD7RP7TNYJK9GSK0XVEWYV",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-landkreis-bezirk-bayern",
+      "title": "Dreistufige Kommunalverwaltung in Bayern: Gemeinde, Landkreis, Bezirk",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-landkreis-bezirk-bayern",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP6WWYD79WMAJZ27AVX",
+          "reason": "Baut auf pg9-kommunale-selbstverwaltung auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQMB68RCPJYF3H9220T",
+          "slug": "pg9-landkreis-bezirk-bayern-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie gliedert sich die kommunale Selbstverwaltung im Freistaat Bayern stufenweise?",
+          "concept": "Dreistufig in Gemeinden, Landkreise und sieben bayerische Bezirke.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-landkreis-bezirk-bayern",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dreistufig in Gemeinden, Landkreise und sieben bayerische Bezirke.",
+              "Einstufig allein über das bayerische Innenministerium ohne Landkreise."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "In zwei Stufen, weil Bayern als einziger Flächenstaat keine Bezirke besitzt.",
+              "reason": "Gerade die sieben Bezirke mit gewählten Bezirkstagen sind die dritte kommunale Ebene in Bayern."
+            },
+            {
+              "text": "In Kreise, die ausschließlich Bundesgesetze ohne eigene Organe verabschieden.",
+              "reason": "Landkreise haben mit Kreistag und Landrat eigene gewählte Selbstverwaltungsorgane."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQNTMGMX8ADEGQ2GYZ2",
+          "slug": "pg9-landkreis-bezirk-bayern-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Aufgaben übernehmen Landkreise und Bezirke in Bayern jeweils über die Möglichkeiten einer einzelnen kleinen Gemeinde hinaus?",
+          "concept": "Landkreise (Kreistag und Landrat) tragen etwa weiterführende Schulen, Kreisstraßen, Abfallwirtschaft und ÖPNV; die sieben Bezirke (Bezirkstag) übernehmen überörtliche Sozial- und Pflegehilfen, Fachkliniken und regionale Kulturpflege.",
+          "sample_solution": "Landkreise (Kreistag und Landrat) tragen etwa weiterführende Schulen, Kreisstraßen, Abfallwirtschaft und ÖPNV; die sieben Bezirke (Bezirkstag) übernehmen überörtliche Sozial- und Pflegehilfen, Fachkliniken und regionale Kulturpflege.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-landkreis-bezirk-bayern"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP8QGP6RF2RKEMKHHPT",
+      "atom_uri": "urn:zam:atom:01M8SD7RP8QGP6RF2RKEMKHHPT",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-bayerische-verfassung-organe",
+      "title": "Bayerische Verfassung: Landtag, Staatsregierung und Verfassungsgerichtshof",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-bayerische-verfassung-organe",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNTRH38D49C26NWH25F",
+          "reason": "Baut auf pg9-grundgesetz-strukturprinzipien auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQP149NENCG4Y32V3C8",
+          "slug": "pg9-bayerische-verfassung-organe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei zentralen Verfassungsorgane üben auf bayerischer Landesebene die Staatsgewalt nach Art. 5 BayVerf aus?",
+          "concept": "Bayerischer Landtag, Bayerische Staatsregierung und Gerichte mit dem Verfassungsgerichtshof.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-bayerische-verfassung-organe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bayerischer Landtag, Bayerische Staatsregierung und Gerichte mit dem Verfassungsgerichtshof.",
+              "Gemeinderat, Kreisjugendring und Industrie- und Handelskammer."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur der Ministerpräsident allein ohne parlamentarische oder richterliche Kontrolle.",
+              "reason": "Widerspricht der Gewaltenteilung in Art. 5 BayVerf."
+            },
+            {
+              "text": "Ausschließlich die sieben Bezirke durch Mehrheitsbeschluss ihrer Präsidenten.",
+              "reason": "Verwechselt kommunale Bezirke mit den Verfassungsorganen des Freistaats."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQQVGGY3B1BR17K666R",
+          "slug": "pg9-bayerische-verfassung-organe-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Besonderheit schützt Bürgerrechte in Bayern vor dem Bayerischen Verfassungsgerichtshof?",
+          "concept": "Neben Verfassungsbeschwerden kennt die Bayerische Verfassung die Popularklage, mit der grundsätzlich jede Person ein bayerisches Landesgesetz wegen Verstoßes gegen Grundrechte der BayVerf überprüfen lassen kann.",
+          "sample_solution": "Neben Verfassungsbeschwerden kennt die Bayerische Verfassung die Popularklage, mit der grundsätzlich jede Person ein bayerisches Landesgesetz wegen Verstoßes gegen Grundrechte der BayVerf überprüfen lassen kann.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-bayerische-verfassung-organe"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RP9ZK4M6Q4971B0H5XQ",
+      "atom_uri": "urn:zam:atom:01M8SD7RP9ZK4M6Q4971B0H5XQ",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-zusammenwirken-freistaat",
+      "title": "Zusammenwirken der Organe und Gesetzgebung im Freistaat Bayern",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-zusammenwirken-freistaat",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP8QGP6RF2RKEMKHHPT",
+          "reason": "Baut auf pg9-bayerische-verfassung-organe auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQR3J909F68V02K6HJK",
+          "slug": "pg9-zusammenwirken-freistaat-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Quorum verlangt Art. 74 Abs. 1 BayVerf beim bayerischen Volksbegehren vor einem Volksentscheid?",
+          "concept": "Mindestens ein Zehntel der stimmberechtigten Staatsbürgerinnen muss sich eintragen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-zusammenwirken-freistaat",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens ein Zehntel der stimmberechtigten Staatsbürgerinnen muss sich eintragen.",
+              "Bereits fünfhundert Unterschriften reichen direkt für ein neues Landesgesetz."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jedes Volksbegehren erfordert zwingend die Zustimmung von neunzig Prozent des Landtags vorab.",
+              "reason": "Das Volksbegehren kann gerade auch gegen eine ablehnende Landtagsmehrheit zum Volksentscheid führen."
+            },
+            {
+              "text": "Ein Volksentscheid findet automatisch statt, sobald eine Online-Petition erstellt wird.",
+              "reason": "Art. 74 BayVerf verlangt einen formalen Gesetzentwurf, 25 000 Antragsunterschriften und die 10-%-Eintragung."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQSCSMB297GMEZ905GT",
+          "slug": "pg9-zusammenwirken-freistaat-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie greifen Staatsregierung, Bayerischer Landtag, Volk und Verfassungsgerichtshof bei der Landesgesetzgebung zusammen?",
+          "concept": "Gesetzentwürfe kommen von Regierung, Abgeordneten oder Volksbegehren; Fachausschüsse und Plenum des Landtags beraten und beschließen, bei Ablehnung eines Volksbegehrens entscheidet das Volk im Volksentscheid, und der Verfassungsgerichtshof prüft im Streitfall die Verfassungsmäßigkeit.",
+          "sample_solution": "Gesetzentwürfe kommen von Regierung, Abgeordneten oder Volksbegehren; Fachausschüsse und Plenum des Landtags beraten und beschließen, bei Ablehnung eines Volksbegehrens entscheidet das Volk im Volksentscheid, und der Verfassungsgerichtshof prüft im Streitfall die Verfassungsmäßigkeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-zusammenwirken-freistaat"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPA74MGJMB1ZPV28ND0",
+      "atom_uri": "urn:zam:atom:01M8SD7RPA74MGJMB1ZPV28ND0",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-aufgabenverteilung-foederalismus",
+      "title": "Aufgabenverteilung: Kommune vs. Freistaat – zentral oder dezentral?",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-aufgabenverteilung-foederalismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP7TNYJK9GSK0XVEWYV",
+          "reason": "Baut auf pg9-landkreis-bezirk-bayern auf."
+        },
+        {
+          "atom_id": "01M8SD7RP8QGP6RF2RKEMKHHPT",
+          "reason": "Baut auf pg9-bayerische-verfassung-organe auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQTC2CQ7A3XGWZ3FNT5",
+          "slug": "pg9-aufgabenverteilung-foederalismus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet das Subsidiaritätsprinzip für die Aufgabenverteilung zwischen Kommune und Land?",
+          "concept": "Was Gemeinden oder Kreise bürgernah selbst lösen können, soll nicht nach oben gezogen werden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-aufgabenverteilung-foederalismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was Gemeinden oder Kreise bürgernah selbst lösen können, soll nicht nach oben gezogen werden.",
+              "Die Landesregierung regelt jedes Detail vor Ort besser als die jeweilige Gemeinde."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Kommunen dürfen überhaupt keine freiwilligen Aufgaben für Jugendliche anbieten.",
+              "reason": "Gerade freiwillige Angebote vor Ort sind Kern des eigenen Wirkungskreises."
+            },
+            {
+              "text": "Das Land greift nur noch durch unverbindliche Empfehlungen ohne Schulgesetze ein.",
+              "reason": "Übergeht notwendige landeseinheitliche Rahmenregeln etwa bei Abschlüssen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQV5P2XADWSC5MHBW86",
+          "slug": "pg9-aufgabenverteilung-foederalismus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Vor- und Nachteile stehen sich bei dezentraler (kommunaler) versus zentraler (landesweiter) Aufgabenverteilung gegenüber?",
+          "concept": "Dezentrale Entscheidungen bieten Ortskenntnis, Bürgernähe und Vielfalt, riskieren aber Unterschiede durch ungleiche Finanzkraft; zentrale Landesregeln sichern gleiche Standards und Rechtssicherheit, wirken vor Ort aber teils starrer.",
+          "sample_solution": "Dezentrale Entscheidungen bieten Ortskenntnis, Bürgernähe und Vielfalt, riskieren aber Unterschiede durch ungleiche Finanzkraft; zentrale Landesregeln sichern gleiche Standards und Rechtssicherheit, wirken vor Ort aber teils starrer.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-aufgabenverteilung-foederalismus"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPBJ8DYNVWR9QRVMZWD",
+      "atom_uri": "urn:zam:atom:01M8SD7RPBJ8DYNVWR9QRVMZWD",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-kommunale-aufgaben-finanzierung",
+      "title": "Kommunale Aufgaben und Finanzierung am konkreten Streitfall",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-aufgaben-finanzierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RP6WWYD79WMAJZ27AVX",
+          "reason": "Baut auf pg9-kommunale-selbstverwaltung auf."
+        },
+        {
+          "atom_id": "01M8SD7RPA74MGJMB1ZPV28ND0",
+          "reason": "Baut auf pg9-aufgabenverteilung-foederalismus auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQW2WPCTKWHR7K5H73Y",
+          "slug": "pg9-kommunale-aufgaben-finanzierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum treffen kommunale Sparmaßnahmen oft zuerst Jugendtreffs, Büchereien oder Freibäder?",
+          "concept": "Sie zählen meist zu den freiwilligen Aufgaben, während gesetzliche Pflichtaufgaben Vorrang haben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-aufgaben-finanzierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zählen meist zu den freiwilligen Aufgaben, während gesetzliche Pflichtaufgaben Vorrang haben.",
+              "Weil Gemeinden rechtlich keine öffentlichen Freizeiteinrichtungen besitzen dürfen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Gewerbesteuer und Grundsteuer ausschließlich für Jugendzentren verwendet werden dürfen.",
+              "reason": "Pflichtaufgaben wie Grundschulen, Feuerwehr und Straßen binden den Großteil des Haushalts."
+            },
+            {
+              "text": "Weil freiwillige Aufgaben immer vollständig vom Bund bezahlt werden müssen.",
+              "reason": "Kommunen finanzieren freiwillige Leistungen aus ihrem eigenen kommunalen Haushalt."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQXNFQBD04307HPNJ2M",
+          "slug": "pg9-kommunale-aufgaben-finanzierung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Aus welchen Hauptquellen speist sich ein bayerischer Gemeindehaushalt, und welches Dilemma entsteht bei knappen Kassen?",
+          "concept": "Gemeinden nehmen eigene Steuern (Gewerbe- und Grundsteuer), Einkommensteueranteile, Gebühren sowie Landeszuweisungen ein; bei knappen Mitteln konkurrieren Pflichtaufgaben (Schulen, Straßen, Feuerwehr) direkt mit freiwilligen Jugend- und Freizeitangeboten.",
+          "sample_solution": "Gemeinden nehmen eigene Steuern (Gewerbe- und Grundsteuer), Einkommensteueranteile, Gebühren sowie Landeszuweisungen ein; bei knappen Mitteln konkurrieren Pflichtaufgaben (Schulen, Straßen, Feuerwehr) direkt mit freiwilligen Jugend- und Freizeitangeboten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-kommunale-aufgaben-finanzierung"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPCRM4X0NHV890EN3P3",
+      "atom_uri": "urn:zam:atom:01M8SD7RPCRM4X0NHV890EN3P3",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-lokalpolitisches-engagement",
+      "title": "Lokalpolitisches Engagement und Erkundung eines politischen Organs",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokalpolitisches-engagement",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RPBJ8DYNVWR9QRVMZWD",
+          "reason": "Baut auf pg9-kommunale-aufgaben-finanzierung auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RQYDZ4YGER69RRWHDJC",
+          "slug": "pg9-lokalpolitisches-engagement-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zu einer überzeugenden Organ-Erkundung und Schautafel im Schulgebäude?",
+          "concept": "Klare Zuständigkeiten, konkretes Regionalbeispiel, Übersichtsgrafik, Mitwirkungshinweis und geprüfte Quellen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokalpolitisches-engagement",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Klare Zuständigkeiten, konkretes Regionalbeispiel, Übersichtsgrafik, Mitwirkungshinweis und geprüfte Quellen.",
+              "Möglichst lange unstrukturierte Gesetzestexte ohne Bezug zum eigenen Landkreis."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Persönliche Beleidigungen lokaler Politikerinnen für möglichst hohe Aufmerksamkeit.",
+              "reason": "Widerspricht sachlicher demokratischer Streitkultur und schadet dem Anliegen."
+            },
+            {
+              "text": "Verzicht auf jede Quellenangabe, damit Fakten nicht überprüfbar sind.",
+              "reason": "Ohne Belege fehlt einer politischen Schautafel wissenschaftliche Glaubwürdigkeit."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RQZ2T0EHQAVZD5C1932",
+          "slug": "pg9-lokalpolitisches-engagement-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lässt sich lokalpolitisches Engagement – etwa über einen Social-Media-Aufruf oder eine Informationsveranstaltung – wirksam und fair gestalten?",
+          "concept": "Man wählt ein klares, adressierbares Thema vor Ort, prüft Zuständigkeiten und Finanzierung vorab, argumentiert faktenbasiert und respektvoll und bindet Betroffene wie Entscheidungsträger in einen konstruktiven Austausch ein.",
+          "sample_solution": "Man wählt ein klares, adressierbares Thema vor Ort, prüft Zuständigkeiten und Finanzierung vorab, argumentiert faktenbasiert und respektvoll und bindet Betroffene wie Entscheidungsträger in einen konstruktiven Austausch ein.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-lokalpolitisches-engagement"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPDP6AB758BQ2622C8H",
+      "atom_uri": "urn:zam:atom:01M8SD7RPDP6AB758BQ2622C8H",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-globalisierung-dimensionen",
+      "title": "Globalisierung: Politische und gesellschaftliche Dimensionen",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-dimensionen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RNPW7A8DKJT1608V9VV",
+          "reason": "Baut auf pg9-politik-alltag-jugend auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RR0V1YRXT27DWMCH4VP",
+          "slug": "pg9-globalisierung-dimensionen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt der Fachbegriff „Interdependenz“ in der politischen Dimension der Globalisierung?",
+          "concept": "Wechselseitige Abhängigkeit von Staaten, sodass globale Probleme gemeinsame Regeln verlangen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-dimensionen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wechselseitige Abhängigkeit von Staaten, sodass globale Probleme gemeinsame Regeln verlangen.",
+              "Vollständige wirtschaftliche und kulturelle Abschottung jedes einzelnen Nationalstaats."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass Globalisierung ausschließlich den internationalen Handel mit Rohstoffen betrifft.",
+              "reason": "Übersieht politische Zusammenarbeit sowie gesellschaftlich-kulturelle Vernetzung im Alltag."
+            },
+            {
+              "text": "Dass nationale Verfassungen durch jeden Einkauf im Internet automatisch erlöschen.",
+              "reason": "Staaten behalten ihre Verfassungsordnung, müssen aber grenzüberschreitend kooperieren."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RR1PG6RQ2H93V4PAQW2",
+          "slug": "pg9-globalisierung-dimensionen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lassen sich politische und gesellschaftliche Dimensionen von Globalisierung anhand von Alltagsbeispielen unterscheiden?",
+          "concept": "Politisch entsteht weltweiter Abstimmungsbedarf durch grenzüberschreitende Themen wie Klimaschutz, Datenschutz oder Lieferketten; gesellschaftlich vernetzen digitale Kommunikation, Migration, Sport und Kultur Lebenswelten über Kontinente hinweg.",
+          "sample_solution": "Politisch entsteht weltweiter Abstimmungsbedarf durch grenzüberschreitende Themen wie Klimaschutz, Datenschutz oder Lieferketten; gesellschaftlich vernetzen digitale Kommunikation, Migration, Sport und Kultur Lebenswelten über Kontinente hinweg.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-dimensionen"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPE821XKRPQWHH5AR26",
+      "atom_uri": "urn:zam:atom:01M8SD7RPE821XKRPQWHH5AR26",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-globalisierung-chancen-risiken",
+      "title": "Chancen und Herausforderungen für Einzelne und Gesellschaft",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-chancen-risiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RPDP6AB758BQ2622C8H",
+          "reason": "Baut auf pg9-globalisierung-dimensionen auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RR26Y91Y7T90V8NW9PE",
+          "slug": "pg9-globalisierung-chancen-risiken-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum spaltet die Bewertung der Globalisierung oft zwischen Chancen und Kritik?",
+          "concept": "Weil Vorteile wie Austausch und Vielfalt und Risiken wie Lohndruck ungleich verteilt sind.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-chancen-risiken",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Vorteile wie Austausch und Vielfalt und Risiken wie Lohndruck ungleich verteilt sind.",
+              "Weil alle Staaten und Berufsgruppen ausnahmslos denselben Gewinn aus dem Welthandel ziehen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Globalisierung ein unveränderliches Naturgesetz ohne politische Regeln darstellt.",
+              "reason": "Verkennt, dass Gesetze, Handelsabkommen und Standards die Verteilung maßgeblich steuern."
+            },
+            {
+              "text": "Weil internationale Lieferketten grundsätzlich klimaneutral ohne Emissionen arbeiten.",
+              "reason": "Lange Transportwege und Ressourcenverbrauch zählen zu zentralen ökologischen Risiken."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RR3GB6FCC78QD0XNB66",
+          "slug": "pg9-globalisierung-chancen-risiken-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Chancen und Herausforderungen bringt Globalisierung bei Produkten wie Kleidung oder Smartphones für Jugendliche hier und Beschäftigte in Produktionsländern?",
+          "concept": "Jugendliche erhalten breite Auswahl und technischen Austausch, und in Produktionsländern entstehen Arbeitsplätze; zugleich drohen hier Strukturwandel und Wegwerfkonsum, dort niedrige Löhne, fehlender Arbeitsschutz und Umweltschäden.",
+          "sample_solution": "Jugendliche erhalten breite Auswahl und technischen Austausch, und in Produktionsländern entstehen Arbeitsplätze; zugleich drohen hier Strukturwandel und Wegwerfkonsum, dort niedrige Löhne, fehlender Arbeitsschutz und Umweltschäden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globalisierung-chancen-risiken"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPFRT63XSPZRRZWPEVM",
+      "atom_uri": "urn:zam:atom:01M8SD7RPFRT63XSPZRRZWPEVM",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-globale-handlungsfelder-sdgs",
+      "title": "Globale Handlungsfelder und die 17 UN-Nachhaltigkeitsziele (SDGs)",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globale-handlungsfelder-sdgs",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RPE821XKRPQWHH5AR26",
+          "reason": "Baut auf pg9-globalisierung-chancen-risiken auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RR4XQZ3P94VHJCJ76E4",
+          "slug": "pg9-globale-handlungsfelder-sdgs-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Weshalb erschwert das Freifahrerproblem rein nationale Lösungen bei globalen Zielen wie dem Klimaschutz?",
+          "concept": "Ein einzelner Vorreiter trägt Kosten allein, während Untätige von der globalen Wirkung mitprofitieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globale-handlungsfelder-sdgs",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein einzelner Vorreiter trägt Kosten allein, während Untätige von der globalen Wirkung mitprofitieren.",
+              "Weil die 17 UN-Nachhaltigkeitsziele ausschließlich in Deutschland rechtlich gelten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil jedes SDG vor dem Internationalen Gerichtshof gegen Einzelpersonen einklagbar ist.",
+              "reason": "Die Agenda 2030 ist ein politischer Zielrahmen ohne direkte individuelle Klagemöglichkeit."
+            },
+            {
+              "text": "Weil Wasserknappheit oder Erderwärmung exakt an Staatsgrenzen enden.",
+              "reason": "Genau die grenzüberschreitende Natur globaler Probleme macht Kooperation nötig."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RR5ZK1VJQ5ZSZSCDSS8",
+          "slug": "pg9-globale-handlungsfelder-sdgs-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin liegt die Bedeutung der 17 UN-Nachhaltigkeitsziele (SDGs) trotz fehlender direkter Einklagbarkeit?",
+          "concept": "Die SDGs verbinden soziale, ökologische und wirtschaftliche Ziele für alle Staaten der Welt, verpflichten auf messbare Berichte und liefern Parlamenten, Medien und Zivilgesellschaft verlässliche Maßstäbe zur Kontrolle von Regierungen.",
+          "sample_solution": "Die SDGs verbinden soziale, ökologische und wirtschaftliche Ziele für alle Staaten der Welt, verpflichten auf messbare Berichte und liefern Parlamenten, Medien und Zivilgesellschaft verlässliche Maßstäbe zur Kontrolle von Regierungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-globale-handlungsfelder-sdgs"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPGNK5S378BQT3X5ST7",
+      "atom_uri": "urn:zam:atom:01M8SD7RPGNK5S378BQT3X5ST7",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-einflussnahme-global",
+      "title": "Eigene Einflussnahme in einer globalisierten Welt",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-einflussnahme-global",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RPFRT63XSPZRRZWPEVM",
+          "reason": "Baut auf pg9-globale-handlungsfelder-sdgs auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RR6J7PCM9066X9XTAQV",
+          "slug": "pg9-einflussnahme-global-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ersetzt individuelles Einkaufsverhalten allein keine politischen Regeln für globale Lieferketten?",
+          "concept": "Käuferinnen haben unterschiedliche Budgets und können Lieferketten im Markt kaum voll prüfen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-einflussnahme-global",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Käuferinnen haben unterschiedliche Budgets und können Lieferketten im Markt kaum voll prüfen.",
+              "Weil eigene Entscheidungen zu Reparatur, Konsum oder Petitionen keinerlei Wirkung entfalten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Jugendliche vor dem achtzehnten Lebensjahr rechtlich nichts fair einkaufen dürfen.",
+              "reason": "Auch Minderjährige treffen Konsumentscheidungen und können sich beteiligen."
+            },
+            {
+              "text": "Weil Fair-Trade-Siegel gesetzlich jede politische Beteiligung im Wahlkreis verbieten.",
+              "reason": "Bewusster Alltag und politische Forderungen verstärken sich gegenseitig."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RR7HMA84XM199CTVN0N",
+          "slug": "pg9-einflussnahme-global-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lassen sich persönliche Einflussmöglichkeiten auf ein Handlungsfeld der Globalisierung realistisch verbinden?",
+          "concept": "Im Alltag helfen längere Nutzung, Reparatur und geprüfte Siegel; in der Schule bündeln Tauschbörsen oder Fair-Trade-Projekte Kräfte; politisch wirken Petitionen und Anfragen an Abgeordnete auf verbindliche Unternehmensregeln hin.",
+          "sample_solution": "Im Alltag helfen längere Nutzung, Reparatur und geprüfte Siegel; in der Schule bündeln Tauschbörsen oder Fair-Trade-Projekte Kräfte; politisch wirken Petitionen und Anfragen an Abgeordnete auf verbindliche Unternehmensregeln hin.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-einflussnahme-global"
+        }
+      ]
+    },
+    {
+      "id": "01M8SD7RPHDW9Y9N0RFDWE78XJ",
+      "atom_uri": "urn:zam:atom:01M8SD7RPHDW9Y9N0RFDWE78XJ",
+      "namespace": "zam-academy-politik-gymnasium-9",
+      "slug": "pg9-staat-und-zivilgesellschaft-global",
+      "title": "Staatliche und zivilgesellschaftliche Akteure im Globalisierungsprozess",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-staat-und-zivilgesellschaft-global",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SD7RPFRT63XSPZRRZWPEVM",
+          "reason": "Baut auf pg9-globale-handlungsfelder-sdgs auf."
+        },
+        {
+          "atom_id": "01M8SD7RPGNK5S378BQT3X5ST7",
+          "reason": "Baut auf pg9-einflussnahme-global auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "pug",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Globalisierung verstehen und mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SD7RR8AXB3SBG5CMCE6PT7",
+          "slug": "pg9-staat-und-zivilgesellschaft-global-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Stärke besitzen NGOs wie Amnesty International oder Ärzte ohne Grenzen gegenüber staatlichen Ministerien?",
+          "concept": "Sie handeln unabhängig von Regierungen, können öffentlich kritisieren und helfen flexibel vor Ort.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-staat-und-zivilgesellschaft-global",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie handeln unabhängig von Regierungen, können öffentlich kritisieren und helfen flexibel vor Ort.",
+              "Sie erlassen weltweit verbindliche Gesetze für Partnerstaaten ohne diplomatische Abkommen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie werden automatisch direkt aus dem regulären Ministeriumshaushalt finanziert.",
+              "reason": "Unabhängige NGOs finanzieren sich teils bewusst aus Spenden, um staatsfern zu bleiben."
+            },
+            {
+              "text": "Sie ersetzen sämtliche Aufgaben des BMZ bei langfristigen Regierungsabkommen.",
+              "reason": "Staatliche Entwicklungspolitik und Zivilgesellschaft haben unterschiedliche Stärken und Grenzen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SD7RR9GBKP444XSXZTZ978",
+          "slug": "pg9-staat-und-zivilgesellschaft-global-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie ergänzen sich staatliche Entwicklungspolitik (BMZ), kirchliche Hilfswerke und NGOs bei globalen Krisen – und wo liegen ihre Grenzen?",
+          "concept": "Das BMZ bringt große Steuermittel und langfristige Staatsverträge ein, ist aber diplomatisch gebunden; kirchliche Hilfswerke nutzen lokale Gemeindestrukturen, während NGOs unabhängig Missstände anprangern und rasch Nothilfe leisten, jedoch auf Spenden und Zugang angewiesen bleiben.",
+          "sample_solution": "Das BMZ bringt große Steuermittel und langfristige Staatsverträge ein, ist aber diplomatisch gebunden; kirchliche Hilfswerke nutzen lokale Gemeindestrukturen, während NGOs unabhängig Missstände anprangern und rasch Nothilfe leisten, jedoch auf Spenden und Zugang angewiesen bleiben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-9/#lesson=pg9-staat-und-zivilgesellschaft-global"
+        }
+      ]
+    }
+  ]
+}

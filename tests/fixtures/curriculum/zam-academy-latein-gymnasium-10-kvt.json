@@ -1,0 +1,3398 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:latein-gymnasium-10",
+  "version": "2026.12.2",
+  "title": "Latein 10 Gymnasium · 1./2. Fremdsprache (ZAM Academy)",
+  "description": "Originallektüre mit Cicero, Plinius, Catull, Ovid, Einhard, Legenda aurea, Carmina Burana, Piccolomini und dem Augsburger Siegesaltar. 41 Lektionen zu Text, Kultur, Sprache und Methode mit 123 verknüpften ZAM-Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+      "label": "LehrplanPLUS · Latein 10 Gymnasium",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/inventione1.shtml",
+      "label": "Cicero · De inventione, Buch 1 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/milo.shtml",
+      "label": "Cicero · Pro Milone (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/ver1.shtml",
+      "label": "Cicero · In Verrem, actio prima (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/arch.shtml",
+      "label": "Cicero · Pro Archia (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/lig.shtml",
+      "label": "Cicero · Pro Ligario (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/cael.shtml",
+      "label": "Cicero · Pro Caelio (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "label": "Cesare Maccari · Cicero denuncia Catilina, Fresko (Wikimedia Commons)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://en.wikisource.org/wiki/Ich_bin_ein_Berliner",
+      "label": "John F. Kennedy · Ich bin ein Berliner, 1963 (Wikisource)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://obamawhitehouse.archives.gov/blog/2009/01/21/president-barack-obamas-inaugural-address",
+      "label": "Barack Obama · First Inaugural Address, 2009 (whitehouse.gov Archiv)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep2.html",
+      "label": "Plinius d. J. · Epistulae, Buch 2 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep1.html",
+      "label": "Plinius d. J. · Epistulae, Buch 1 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep4.html",
+      "label": "Plinius d. J. · Epistulae, Buch 4 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep6.html",
+      "label": "Plinius d. J. · Epistulae, Buch 6 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep8.html",
+      "label": "Plinius d. J. · Epistulae, Buch 8 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/pliny.ep10.html",
+      "label": "Plinius d. J. · Epistulae, Buch 10 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/catullus.shtml",
+      "label": "Catull · Carmina (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://de.wikisource.org/wiki/Uebersetzungen_aus_Catull",
+      "label": "Konrad Schwenck · Übersetzungen aus Catull, 1818 (Wikisource)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://de.wikisource.org/wiki/Zwei_Gedichte_Catulls",
+      "label": "Konrad Schwenck · Zwei Gedichte Catulls, 1818 (Wikisource)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.artis1.shtml",
+      "label": "Ovid · Ars amatoria, Buch 1 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.artis2.shtml",
+      "label": "Ovid · Ars amatoria, Buch 2 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.artis3.shtml",
+      "label": "Ovid · Ars amatoria, Buch 3 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.tristia2.shtml",
+      "label": "Ovid · Tristia, Buch 2 (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Ovide_chez_les_Scythes_(1862).jpg",
+      "label": "Eugène Delacroix · Ovide chez les Scythes, 1862 (Wikimedia Commons)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ein.html",
+      "label": "Einhard · Vita Karoli Magni (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://la.wikisource.org/wiki/Legenda_aurea/De_sancto_Georgio",
+      "label": "Jacobus de Voragine · Legenda aurea, De sancto Georgio (Wikisource)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/carm.bur.html",
+      "label": "Carmina Burana · In taberna quando sumus (The Latin Library)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://faculty.georgetown.edu/jod/texts/pius2.html",
+      "label": "Enea Silvio Piccolomini · Historia de duobus amantibus (Georgetown University)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://sage.uni-heidelberg.de/de/sog-augsburger-siegesaltar",
+      "label": "Augsburger Siegesaltar · Inschrift (Universität Heidelberg)",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M926YH43QDXTX9B48ZMTW1FF",
+      "atom_uri": "urn:zam:atom:01M926YH43QDXTX9B48ZMTW1FF",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-system",
+      "title": "Wie eine Rede gebaut ist",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-system",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH44HAP9TFDD70JSA0XD",
+          "slug": "l10-cicero-system-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe des Redners gehört zum Vortrag mit Stimme und Körper?",
+          "concept": "pronuntiatio",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-system",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "pronuntiatio",
+              "dispositio"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH45PCKN30SV1DTEDEEM",
+          "slug": "l10-cicero-system-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche fünf Aufgaben (officia oratoris) nennt Cicero für den Redner?",
+          "concept": "inventio, dispositio, elocutio, memoria, pronuntiatio: Stoff finden, ordnen, sprachlich gestalten, behalten und vortragen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-system",
+          "sample_solution": "inventio, dispositio, elocutio, memoria, pronuntiatio: Stoff finden, ordnen, sprachlich gestalten, behalten und vortragen."
+        },
+        {
+          "id": "01M926YH46JH9C2YDAEQK6MYKV",
+          "slug": "l10-cicero-system-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wozu dient das exordium nach De inventione 1,20?",
+          "concept": "Es bereitet die Hörer auf den Rest der Rede vor, indem es sie wohlgesinnt (benivolum), aufmerksam (attentum) und lernbereit (docilem) macht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-system",
+          "sample_solution": "Es bereitet die Hörer auf den Rest der Rede vor, indem es sie wohlgesinnt (benivolum), aufmerksam (attentum) und lernbereit (docilem) macht."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH477XMHQW4NYRXGTWPQ",
+      "atom_uri": "urn:zam:atom:01M926YH477XMHQW4NYRXGTWPQ",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-leben",
+      "title": "Cicero und seine Zeit",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-leben",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH43QDXTX9B48ZMTW1FF",
+          "type": "soft",
+          "rationale": "Baut auf „Wie eine Rede gebaut ist“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH48M01VR6ATC7VRM9AE",
+          "slug": "l10-cicero-leben-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Eindruck schildert Cicero von Italien zu Archias' Zeit?",
+          "concept": "Italien war voll griechischer Künste und Lehren.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-leben",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Italien war voll griechischer Künste und Lehren.",
+              "In Rom wurden alle Studien vernachlässigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH49WHR1XGZTTH88YXQ6",
+          "slug": "l10-cicero-leben-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In welchem Jahr wurde Cicero Konsul?",
+          "concept": "63 v. Chr. Als Konsul deckte er die Verschwörung Catilinas auf.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-leben",
+          "sample_solution": "63 v. Chr. Als Konsul deckte er die Verschwörung Catilinas auf."
+        },
+        {
+          "id": "01M926YH4A5ST4AK704DY3MMCS",
+          "slug": "l10-cicero-leben-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie schildert Cicero in Pro Archia 5 Italien zur Jugend des Archias?",
+          "concept": "Italien war voll griechischer Künste und Lehren (plena Graecarum artium ac disciplinarum); in Rom wurden die Studien wegen der Ruhe des Staates nicht vernachlässigt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-leben",
+          "sample_solution": "Italien war voll griechischer Künste und Lehren (plena Graecarum artium ac disciplinarum); in Rom wurden die Studien wegen der Ruhe des Staates nicht vernachlässigt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4B3B98MBS1MN3FM2Q7",
+      "atom_uri": "urn:zam:atom:01M926YH4B3B98MBS1MN3FM2Q7",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-exordium",
+      "title": "Angst am Anfang",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-exordium",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH477XMHQW4NYRXGTWPQ",
+          "type": "soft",
+          "rationale": "Baut auf „Cicero und seine Zeit“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH4CZWGAFX8E0Y3EPEBZ",
+          "slug": "l10-cicero-exordium-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum nennt Cicero seine Angst am Anfang?",
+          "concept": "Sie belegt, wie ungewöhnlich das Verfahren ist.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-exordium",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie belegt, wie ungewöhnlich das Verfahren ist.",
+              "Er will von Milos Tat ablenken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH4DDYRVQB4539XF37VJ",
+          "slug": "l10-cicero-exordium-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie beginnt Ciceros Pro Milone, und was leitet tamen ein?",
+          "concept": "Zwar fürchte ich, ihr Richter (etsi vereor, iudices) …; tamen führt den Hauptgedanken ein: Die neue Form des Verfahrens erschreckt alle Beteiligten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-exordium",
+          "sample_solution": "Zwar fürchte ich, ihr Richter (etsi vereor, iudices) …; tamen führt den Hauptgedanken ein: Die neue Form des Verfahrens erschreckt alle Beteiligten."
+        },
+        {
+          "id": "01M926YH4EBCRVXPT16EQMHQDP",
+          "slug": "l10-cicero-exordium-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wozu dient das doppelte non … non am Anfang der Pro Milone?",
+          "concept": "Es zeigt an zwei Beobachtungen (fehlender Zuschauerkreis, unübliche Menge), was an diesem Verfahren ungewohnt ist.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-exordium",
+          "sample_solution": "Es zeigt an zwei Beobachtungen (fehlender Zuschauerkreis, unübliche Menge), was an diesem Verfahren ungewohnt ist."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4F25ZHPX4XW50VVS64",
+      "atom_uri": "urn:zam:atom:01M926YH4F25ZHPX4XW50VVS64",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-verres",
+      "title": "Korruption vor Gericht",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-verres",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4B3B98MBS1MN3FM2Q7",
+          "type": "soft",
+          "rationale": "Baut auf „Angst am Anfang“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH4GKC2CQYEGVA0M75QW",
+          "slug": "l10-cicero-verres-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was will Cicero mit dem Hinweis auf das Vorurteil erreichen?",
+          "concept": "Die Richter sollen es durch ein rechtes Urteil widerlegen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-verres",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Richter sollen es durch ein rechtes Urteil widerlegen.",
+              "Das Urteil soll schon vorher feststehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH4HKZKS65ST8Y1KCBV5",
+          "slug": "l10-cicero-verres-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Ansicht gibt Cicero In Verrem 1,1 für Verres wieder?",
+          "concept": "Nichts sei so heilig, dass es nicht verletzt, nichts so fest, dass es nicht mit Geld erobert werden könne (nihil tam sanctum … nihil tam munitum).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-verres",
+          "sample_solution": "Nichts sei so heilig, dass es nicht verletzt, nichts so fest, dass es nicht mit Geld erobert werden könne (nihil tam sanctum … nihil tam munitum)."
+        },
+        {
+          "id": "01M926YH4J5ATH3VDFJYRAQFQ8",
+          "slug": "l10-cicero-verres-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie geht Cicero In Verrem 1,1 mit dem Vorurteil um, reiche Menschen könnten nie verurteilt werden?",
+          "concept": "Er nennt es offen als weit verbreitete Meinung (opinio … percrebruit) und stellt den Prozess als Chance dar, dass die Richter es durch ein rechtes Urteil widerlegen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-verres",
+          "sample_solution": "Er nennt es offen als weit verbreitete Meinung (opinio … percrebruit) und stellt den Prozess als Chance dar, dass die Richter es durch ein rechtes Urteil widerlegen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4KXC8M9VBKNWGFJJHQ",
+      "atom_uri": "urn:zam:atom:01M926YH4KXC8M9VBKNWGFJJHQ",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-archia",
+      "title": "Dichtung als Erholung",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-archia",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4F25ZHPX4XW50VVS64",
+          "type": "soft",
+          "rationale": "Baut auf „Korruption vor Gericht“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH4ME4YGW8WZ76JHG4G1",
+          "slug": "l10-cicero-archia-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verbindet nach Cicero alle Künste, die zur humanitas gehören?",
+          "concept": "ein gemeinsames Band wie eine Verwandtschaft",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-archia",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein gemeinsames Band wie eine Verwandtschaft",
+              "der Wettkampf um die Gunst des Publikums"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH4N30ZEVZP979CPTADB",
+          "slug": "l10-cicero-archia-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wozu dient Cicero die Dichtung nach Pro Archia 12?",
+          "concept": "Sie bietet seinem Geist Erholung vom Lärm des Forums (animus ex hoc forensi strepitu reficiatur) und lässt die ermüdeten Ohren zur Ruhe kommen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-archia",
+          "sample_solution": "Sie bietet seinem Geist Erholung vom Lärm des Forums (animus ex hoc forensi strepitu reficiatur) und lässt die ermüdeten Ohren zur Ruhe kommen."
+        },
+        {
+          "id": "01M926YH4P4JB9KETC0WVQVJ5Z",
+          "slug": "l10-cicero-archia-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie begründet Cicero in Pro Archia 2 den Zusammenhang der Künste?",
+          "concept": "Alle Künste, die zur humanitas gehören, haben ein gemeinsames Band (commune vinculum) und sind wie verwandt (quasi cognatione): Wer eine versteht, profitiert von allen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-archia",
+          "sample_solution": "Alle Künste, die zur humanitas gehören, haben ein gemeinsames Band (commune vinculum) und sind wie verwandt (quasi cognatione): Wer eine versteht, profitiert von allen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4Q4NA8750Q555MNSEF",
+      "atom_uri": "urn:zam:atom:01M926YH4Q4NA8750Q555MNSEF",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-ligario",
+      "title": "Um Gnade vor dem Diktator",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-ligario",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4KXC8M9VBKNWGFJJHQ",
+          "type": "soft",
+          "rationale": "Baut auf „Dichtung als Erholung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH4R9XQKSN45ZT9N0ZGQ",
+          "slug": "l10-cicero-ligario-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "An wen richtet sich das Lob am Ende der Rede?",
+          "concept": "An Caesar als Richter, der begnadigen soll.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-ligario",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An Caesar als Richter, der begnadigen soll.",
+              "An den Ankläger Tubero."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH4S2DWQDVBECP97EQGA",
+          "slug": "l10-cicero-ligario-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lautet Ciceros Vergleich über bonitas und misericordia am Ende der Pro Ligario?",
+          "concept": "Nichts ist so volksfreundlich wie Güte; keine von Caesars vielen Tugenden ist bewundernswerter und willkommener als die Barmherzigkeit (Nihil est tam populare quam bonitas …).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-ligario",
+          "sample_solution": "Nichts ist so volksfreundlich wie Güte; keine von Caesars vielen Tugenden ist bewundernswerter und willkommener als die Barmherzigkeit (Nihil est tam populare quam bonitas …)."
+        },
+        {
+          "id": "01M926YH4TY8NB3DNJ4P13EC68",
+          "slug": "l10-cicero-ligario-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verteidigt Cicero den Ligarius, obwohl die Tat feststeht?",
+          "concept": "Er zerlegt das Leben des Angeklagten in Abschnitte, die bis zur Entscheidung frei von Schuld sind (Adhuc … omni culpa vacat), und preist dann Caesars Barmherzigkeit, um Gnade zu erreichen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-ligario",
+          "sample_solution": "Er zerlegt das Leben des Angeklagten in Abschnitte, die bis zur Entscheidung frei von Schuld sind (Adhuc … omni culpa vacat), und preist dann Caesars Barmherzigkeit, um Gnade zu erreichen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4VE6JNVBX15FQYAZ5T",
+      "atom_uri": "urn:zam:atom:01M926YH4VE6JNVBX15FQYAZ5T",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-peroratio",
+      "title": "Tränen am Schluss",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-peroratio",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4Q4NA8750Q555MNSEF",
+          "type": "soft",
+          "rationale": "Baut auf „Um Gnade vor dem Diktator“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH4WC87TEFBVD7WGFM6Y",
+          "slug": "l10-cicero-peroratio-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Stilmittel ist „O terram illam beatam“?",
+          "concept": "Ausruf (Exclamatio) mit Apostrophe",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-peroratio",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausruf (Exclamatio) mit Apostrophe",
+              "eine rhetorische Frage"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH4XPYV97A7GW9CMW15T",
+          "slug": "l10-cicero-peroratio-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begründet Cicero den Abbruch seiner Rede am Ende der Pro Milone?",
+          "concept": "Er könne vor Tränen nicht mehr sprechen (prae lacrimis iam loqui possum), und Milo selbst verbiete, sich durch Tränen zu verteidigen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-peroratio",
+          "sample_solution": "Er könne vor Tränen nicht mehr sprechen (prae lacrimis iam loqui possum), und Milo selbst verbiete, sich durch Tränen zu verteidigen."
+        },
+        {
+          "id": "01M926YH4YYH78B18M9Y0PC2K1",
+          "slug": "l10-cicero-peroratio-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie wirkt die Dreiergruppe beatam – ingratam – miseram am Ende der Pro Milone?",
+          "concept": "Sie wertet das Land, das Milo aufnimmt, als glücklich und das Land, das ihn ausstößt oder verliert, als undankbar und elend; die Steigerung macht die Verbannung zum Verlust für alle.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-peroratio",
+          "sample_solution": "Sie wertet das Land, das Milo aufnimmt, als glücklich und das Land, das ihn ausstößt oder verliert, als undankbar und elend; die Steigerung macht die Verbannung zum Verlust für alle."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH4ZJG8CZZTH7AGPYVC1",
+      "atom_uri": "urn:zam:atom:01M926YH4ZJG8CZZTH7AGPYVC1",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-cicero-heute",
+      "title": "Reden im 20. und 21. Jahrhundert",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-heute",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4VE6JNVBX15FQYAZ5T",
+          "type": "soft",
+          "rationale": "Baut auf „Tränen am Schluss“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH50EBM2532XNRGDP97M",
+          "slug": "l10-cicero-heute-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient die Anapher si umquam in Ciceros Appell?",
+          "concept": "Sie steigert die Bedeutung des Augenblicks: Jetzt können die Richter Tugend belohnen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-heute",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie steigert die Bedeutung des Augenblicks: Jetzt können die Richter Tugend belohnen.",
+              "Sie verneint, dass es je gute Bürger gab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH51AM01SASHYT9HERCB",
+          "slug": "l10-cicero-heute-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Wahl stellt Cicero den Richtern in Pro Milone 4?",
+          "concept": "Ob wir immer unglücklich trauern wollen oder uns endlich durch die Richter und deren Treue, Tugend und Weisheit erholen (utrum … lugeamus an … recreemur).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-heute",
+          "sample_solution": "Ob wir immer unglücklich trauern wollen oder uns endlich durch die Richter und deren Treue, Tugend und Weisheit erholen (utrum … lugeamus an … recreemur)."
+        },
+        {
+          "id": "01M926YH52AP3KCPYPT5G8GFW3",
+          "slug": "l10-cicero-heute-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Mittel der Beeinflussung zeigt Pro Milone 4, und wo liegt die Gefahr?",
+          "concept": "Direkte Anrede, Anapher (si umquam), Antithese (lugeamus – recreemur) und Trikolon (fidem, virtutem, sapientiam) richten den Appell an die Richter; die Gefahr liegt darin, dass Begeisterung von der Prüfung der Argumente ablenkt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-cicero-heute",
+          "sample_solution": "Direkte Anrede, Anapher (si umquam), Antithese (lugeamus – recreemur) und Trikolon (fidem, virtutem, sapientiam) richten den Appell an die Richter; die Gefahr liegt darin, dass Begeisterung von der Prüfung der Argumente ablenkt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH536KQ0BB91AWCBKY45",
+      "atom_uri": "urn:zam:atom:01M926YH536KQ0BB91AWCBKY45",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-sammlung",
+      "title": "Ein Buch aus Briefen",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-sammlung",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH4ZJG8CZZTH7AGPYVC1",
+          "type": "soft",
+          "rationale": "Baut auf „Reden im 20. und 21. Jahrhundert“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5466589MYCPA2GVSDK",
+          "slug": "l10-plinius-sammlung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ordnet Plinius die Briefe nicht nach der Zeit?",
+          "concept": "Weil er keine Geschichte schreiben will, sondern eine Sammlung vorlegt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-sammlung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil er keine Geschichte schreiben will, sondern eine Sammlung vorlegt.",
+              "Weil er die Jahreszahlen vergessen hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH55SKKD78G365XCK5XA",
+          "slug": "l10-plinius-sammlung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begründet Plinius die Reihenfolge seiner Briefsammlung in epistula 1,1?",
+          "concept": "Er wahrt die zeitliche Reihenfolge nicht (non servato temporis ordine), weil er keine Geschichte schreibt, sondern die Briefe herausgibt, wie sie ihm in die Hände kamen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-sammlung",
+          "sample_solution": "Er wahrt die zeitliche Reihenfolge nicht (non servato temporis ordine), weil er keine Geschichte schreibt, sondern die Briefe herausgibt, wie sie ihm in die Hände kamen."
+        },
+        {
+          "id": "01M926YH5663BH8P69M6SB4M40",
+          "slug": "l10-plinius-sammlung-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was verrät epistula 1,1 über den Unterschied zwischen Briefsammlung und Geschichtsschreibung?",
+          "concept": "Die Sammlung ist literarisch gestaltet: eine Auswahl sorgfältiger Briefe ohne Chronologie (neque enim historiam componebam), die zum Lesen veröffentlicht wird.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-sammlung",
+          "sample_solution": "Die Sammlung ist literarisch gestaltet: eine Auswahl sorgfältiger Briefe ohne Chronologie (neque enim historiam componebam), die zum Lesen veröffentlicht wird."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH57B0Z1NF9FVR3D6B1R",
+      "atom_uri": "urn:zam:atom:01M926YH57B0Z1NF9FVR3D6B1R",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-comum",
+      "title": "Plinius, der Mann aus Comum",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-comum",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH536KQ0BB91AWCBKY45",
+          "type": "soft",
+          "rationale": "Baut auf „Ein Buch aus Briefen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH58GH7GAPM8XAMTMFDD",
+          "slug": "l10-plinius-comum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum besucht der Junge die Schule in Mediolanum?",
+          "concept": "Weil es in Comum keine Lehrer gibt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-comum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil es in Comum keine Lehrer gibt.",
+              "Weil die Schule in Comum zu teuer ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH59ZGSJ4Q7JMSQ9FD7T",
+          "slug": "l10-plinius-comum-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wofür wirbt Plinius in epistula 4,13 bei den Vätern von Comum?",
+          "concept": "Dass ihre Kinder in der Heimatstadt lernen (liberos vestros hic potissimum discere) und dass gemeinsames Geld für Lehrer aufgebracht wird, statt nach Mediolanum zu pendeln.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-comum",
+          "sample_solution": "Dass ihre Kinder in der Heimatstadt lernen (liberos vestros hic potissimum discere) und dass gemeinsames Geld für Lehrer aufgebracht wird, statt nach Mediolanum zu pendeln."
+        },
+        {
+          "id": "01M926YH5AFQDZ238TGV13RRJH",
+          "slug": "l10-plinius-comum-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Lebensstationen verbindet epistula 4,13 mit Plinius?",
+          "concept": "Comum als Vaterstadt (in patria mea), für deren Schule er finanziell eintritt, und Rom als Ort seiner Karriere, wo er über Tacitus Lehrer sucht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-comum",
+          "sample_solution": "Comum als Vaterstadt (in patria mea), für deren Schule er finanziell eintritt, und Rom als Ort seiner Karriere, wo er über Tacitus Lehrer sucht."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5BXB258RMG6CHRB0Y8",
+      "atom_uri": "urn:zam:atom:01M926YH5BXB258RMG6CHRB0Y8",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-calpurnia",
+      "title": "Ein Brief an die ferne Frau",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-calpurnia",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH57B0Z1NF9FVR3D6B1R",
+          "type": "soft",
+          "rationale": "Baut auf „Plinius, der Mann aus Comum“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5CFRN3J35XTHJ8AS5Y",
+          "slug": "l10-plinius-calpurnia-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geschieht mit Plinius' Sorge nach dem Lesen des Briefes?",
+          "concept": "Sie kommt sofort zurück.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-calpurnia",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kommt sofort zurück.",
+              "Sie verschwindet für immer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH5DJ9W3BR3BWE7JPRAX",
+          "slug": "l10-plinius-calpurnia-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Wechsel beschreibt Plinius in epistula 6,4 zwischen dem Lesen und der Zeit danach?",
+          "concept": "Solange er liest, ist er ruhiger (securior dum lego); sobald er gelesen hat, fürchtet er wieder (statimque timebo cum legero).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-calpurnia",
+          "sample_solution": "Solange er liest, ist er ruhiger (securior dum lego); sobald er gelesen hat, fürchtet er wieder (statimque timebo cum legero)."
+        },
+        {
+          "id": "01M926YH5EH1QGZ25F1DERXYCY",
+          "slug": "l10-plinius-calpurnia-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worum bittet Plinius seine Frau in epistula 6,4?",
+          "concept": "Ihm täglich mit einem oder sogar zwei Briefen zu helfen (cottidie singulis vel etiam binis epistulis), weil ihn Abwesenheit und ihre Krankheit in ungewisser Sorge halten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-calpurnia",
+          "sample_solution": "Ihm täglich mit einem oder sogar zwei Briefen zu helfen (cottidie singulis vel etiam binis epistulis), weil ihn Abwesenheit und ihre Krankheit in ungewisser Sorge halten."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5FWK3N31J8JFNKZ438",
+      "atom_uri": "urn:zam:atom:01M926YH5FWK3N31J8JFNKZ438",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-christen",
+      "title": "Plinius fragt den Kaiser",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-christen",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH5BXB258RMG6CHRB0Y8",
+          "type": "soft",
+          "rationale": "Baut auf „Ein Brief an die ferne Frau“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5G4VG26TG8KP7D1A9D",
+          "slug": "l10-plinius-christen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was regelt Trajan für die Christen?",
+          "concept": "Sie sollen nicht aufgespürt werden; wer aber angeklagt und überführt wird, wird bestraft.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-christen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sollen nicht aufgespürt werden; wer aber angeklagt und überführt wird, wird bestraft.",
+              "Sie sollen alle sofort hingerichtet werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH5HTVJHXG0G2QA9CS94",
+          "slug": "l10-plinius-christen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begründet Plinius in epistula 10,96, dass er Trajan um Rat fragt?",
+          "concept": "Er hat nie an Christenprozessen teilgenommen (cognitionibus de Christianis interfui numquam) und weiß daher nicht, was und wie weit bestraft oder untersucht zu werden pflegt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-christen",
+          "sample_solution": "Er hat nie an Christenprozessen teilgenommen (cognitionibus de Christianis interfui numquam) und weiß daher nicht, was und wie weit bestraft oder untersucht zu werden pflegt."
+        },
+        {
+          "id": "01M926YH5JDTHJC9BT5YVAE9XX",
+          "slug": "l10-plinius-christen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was verrät der Briefwechsel 10,96–97 über das Verhältnis von Statthalter und Kaiser?",
+          "concept": "Der Statthalter legt jeden Zweifel dem Kaiser vor (omnia de quibus dubito ad te referre); der Kaiser setzt keine allgemeine Regel, sondern entscheidet den Fall: nicht aufspüren, aber bestrafen, wer nach Anklage nicht abschwört.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-christen",
+          "sample_solution": "Der Statthalter legt jeden Zweifel dem Kaiser vor (omnia de quibus dubito ad te referre); der Kaiser setzt keine allgemeine Regel, sondern entscheidet den Fall: nicht aufspüren, aber bestrafen, wer nach Anklage nicht abschwört."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5K07SMRNB3QCVPWPPQ",
+      "atom_uri": "urn:zam:atom:01M926YH5K07SMRNB3QCVPWPPQ",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-menschen",
+      "title": "Menschen sind keine Sachen",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-menschen",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH5FWK3N31J8JFNKZ438",
+          "type": "soft",
+          "rationale": "Baut auf „Plinius fragt den Kaiser“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5MZTT4YYDKBMWF44V6",
+          "slug": "l10-plinius-menschen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wen meint Plinius mit „homines non sunt“?",
+          "concept": "Menschen, die den Tod nur als Schaden (damnum) betrachten",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-menschen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen, die den Tod nur als Schaden (damnum) betrachten",
+              "die Sklaven, die gestorben sind"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH5NZGMVH5TDYXE4PJ6V",
+          "slug": "l10-plinius-menschen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeutet humanitas in epistula 8,16?",
+          "concept": "Die Menschlichkeit, die Plinius bewog, seinen Sklaven und Freigelassenen Erleichterungen zu erlauben (ut hoc ipsum permitterem), und die ihn nun selbst schwächt und bricht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-menschen",
+          "sample_solution": "Die Menschlichkeit, die Plinius bewog, seinen Sklaven und Freigelassenen Erleichterungen zu erlauben (ut hoc ipsum permitterem), und die ihn nun selbst schwächt und bricht."
+        },
+        {
+          "id": "01M926YH5PBVNMCG79VMR69TEJ",
+          "slug": "l10-plinius-menschen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie definiert Plinius in epistula 8,16, was zum Menschen gehört?",
+          "concept": "Vom Schmerz ergriffen zu werden und ihn zu fühlen, dennoch zu widerstehen und Tröstungen zuzulassen, nicht ihrer nicht zu bedürfen (Hominis est affici dolore sentire, resistere tamen …).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-menschen",
+          "sample_solution": "Vom Schmerz ergriffen zu werden und ihn zu fühlen, dennoch zu widerstehen und Tröstungen zuzulassen, nicht ihrer nicht zu bedürfen (Hominis est affici dolore sentire, resistere tamen …)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5QJKXJ7AQEBRNJMTHP",
+      "atom_uri": "urn:zam:atom:01M926YH5QJKXJ7AQEBRNJMTHP",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-plinius-amicitia",
+      "title": "Vergessen am Grab",
+      "domain": "latein/rede",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-amicitia",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH5K07SMRNB3QCVPWPPQ",
+          "type": "soft",
+          "rationale": "Baut auf „Menschen sind keine Sachen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "rede",
+          "topic_title": "Rede und Brief"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5RSN5Q2H7N9SPJF9YE",
+          "slug": "l10-plinius-amicitia-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Erfahrungen hält Plinius für verbreitet?",
+          "concept": "Treue in Freundschaften ist selten, das Vergessen der Toten schnell.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-amicitia",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Treue in Freundschaften ist selten, das Vergessen der Toten schnell.",
+              "Reichtum und Berühmtheit sind verachtet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH5S0FCN6P8J0JS3QE0N",
+          "slug": "l10-plinius-amicitia-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was steht in Verginius Rufus' Grabdistichon nach Plinius, epistula 6,10?",
+          "concept": "Hic situs est Rufus, pulso qui Vindice quondam / imperium asseruit non sibi sed patriae: Hier liegt Rufus, der nach Vindex' Niederlage die Herrschaft nicht für sich, sondern für das Vaterland behauptete.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-amicitia",
+          "sample_solution": "Hic situs est Rufus, pulso qui Vindice quondam / imperium asseruit non sibi sed patriae: Hier liegt Rufus, der nach Vindex' Niederlage die Herrschaft nicht für sich, sondern für das Vaterland behauptete."
+        },
+        {
+          "id": "01M926YH5TQQ4RHJXZMF57PB3R",
+          "slug": "l10-plinius-amicitia-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Folgerung zieht Plinius aus dem Zustand am Grab des Verginius Rufus?",
+          "concept": "Weil Treue in Freundschaften selten und das Vergessen der Toten schnell bereit ist (tam rara … fides, tam parata oblivio mortuorum), müssen wir selbst unsere Gräber bauen und alle Pflichten der Erben vorwegnehmen (praesumere).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-plinius-amicitia",
+          "sample_solution": "Weil Treue in Freundschaften selten und das Vergessen der Toten schnell bereit ist (tam rara … fides, tam parata oblivio mortuorum), müssen wir selbst unsere Gräber bauen und alle Pflichten der Erben vorwegnehmen (praesumere)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5V98H0KK0VE94RYKQ3",
+      "atom_uri": "urn:zam:atom:01M926YH5V98H0KK0VE94RYKQ3",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-basia",
+      "title": "Küsse ohne Zahl",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-basia",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH5WRJ617VYMVDEZYCGT",
+          "slug": "l10-catull-basia-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sollen die Küsse gezählt und dann verwirrt werden?",
+          "concept": "Damit Catull und Lesbia selbst die Zahl nicht kennen und niemand sie beneiden kann.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-basia",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Damit Catull und Lesbia selbst die Zahl nicht kennen und niemand sie beneiden kann.",
+              "Weil Lesbia nur eine bestimmte Zahl küsst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH5XPQ6SAR069YQ0TYVF",
+          "slug": "l10-catull-basia-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begründet Catull in c. 5, dass er und Lesbia lieben sollen?",
+          "concept": "Das Leben ist kurz: Sonnen kehren zurück, aber wenn ihr kurzes Licht einmal untergegangen ist, müssen sie eine ewige Nacht schlafen (nox est perpetua una dormienda).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-basia",
+          "sample_solution": "Das Leben ist kurz: Sonnen kehren zurück, aber wenn ihr kurzes Licht einmal untergegangen ist, müssen sie eine ewige Nacht schlafen (nox est perpetua una dormienda)."
+        },
+        {
+          "id": "01M926YH5YP49VKRJRJQVHA6MQ",
+          "slug": "l10-catull-basia-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Rolle spielen die rumores senum severiorum in c. 5?",
+          "concept": "Catull erklärt die Gerüchte der strengen Alten für wertlos: Alle zusammen sollen nur einen einzigen As gelten (omnes unius aestimemus assis).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-basia",
+          "sample_solution": "Catull erklärt die Gerüchte der strengen Alten für wertlos: Alle zusammen sollen nur einen einzigen As gelten (omnes unius aestimemus assis)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH5ZDTESTSJ1236Z807B",
+      "atom_uri": "urn:zam:atom:01M926YH5ZDTESTSJ1236Z807B",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-sappho",
+      "title": "Der Mann neben ihr",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-sappho",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH5V98H0KK0VE94RYKQ3",
+          "type": "soft",
+          "rationale": "Baut auf „Küsse ohne Zahl“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH60SJQ4GRY8YDVH956V",
+          "slug": "l10-catull-sappho-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Folgen hatte die otium nach Catulls Schlussstrophe?",
+          "concept": "Sie hat Könige und Städte zugrunde gerichtet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-sappho",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie hat Könige und Städte zugrunde gerichtet.",
+              "Sie ist die Voraussetzung für Dichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH617XFFT6YQTCMMYR5X",
+          "slug": "l10-catull-sappho-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wen beschreibt Catull in c. 51 als einem Gott gleich?",
+          "concept": "Den Mann, der Lesbia gegenüber sitzt, sie immer wieder ansieht und ihrem süßen Lachen zuhört (ille mi par esse deo videtur).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-sappho",
+          "sample_solution": "Den Mann, der Lesbia gegenüber sitzt, sie immer wieder ansieht und ihrem süßen Lachen zuhört (ille mi par esse deo videtur)."
+        },
+        {
+          "id": "01M926YH62G1DB8QCZ2H43PKA7",
+          "slug": "l10-catull-sappho-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verändert Catull in c. 51 das Vorbild der Sappho?",
+          "concept": "Er überträgt Sapphos Szene in eigene hendekasyllabische Verse und fügt eine Schlussstrophe an, die das eigene otium als Ursache des Leidens anklagt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-sappho",
+          "sample_solution": "Er überträgt Sapphos Szene in eigene hendekasyllabische Verse und fügt eine Schlussstrophe an, die das eigene otium als Ursache des Leidens anklagt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH633RA7MJZZ3WTCRZKR",
+      "atom_uri": "urn:zam:atom:01M926YH633RA7MJZZ3WTCRZKR",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-odi",
+      "title": "Hassen und lieben",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-odi",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH5ZDTESTSJ1236Z807B",
+          "type": "soft",
+          "rationale": "Baut auf „Der Mann neben ihr“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH64QJWKDTTDEADK6VBR",
+          "slug": "l10-catull-odi-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Zeitform hat odi und was bedeutet sie?",
+          "concept": "Perfekt mit Präsensbedeutung: ich hasse",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-odi",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Perfekt mit Präsensbedeutung: ich hasse",
+              "Plusquamperfekt: ich hatte gehasst"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6536YQMGB3PZW1W7AG",
+          "slug": "l10-catull-odi-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lautet Catulls Antwort auf die Frage quare id faciam in c. 85?",
+          "concept": "nescio, sed fieri sentio et excrucior: Ich weiß es nicht, aber ich fühle, dass es geschieht, und werde zerrissen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-odi",
+          "sample_solution": "nescio, sed fieri sentio et excrucior: Ich weiß es nicht, aber ich fühle, dass es geschieht, und werde zerrissen."
+        },
+        {
+          "id": "01M926YH66T26Z78DNVS2YM0AM",
+          "slug": "l10-catull-odi-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie unterstützt die Form des Distichons in c. 85 den Inhalt?",
+          "concept": "Der Hexameter stellt mit odi et amo den Widerspruch an den Anfang und endet mit der Frage; der Pentameter antwortet mit nescio und endet auf excrucior – die Kürze und die paarweise Wiederholung spiegeln die Zerrissenheit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-odi",
+          "sample_solution": "Der Hexameter stellt mit odi et amo den Widerspruch an den Anfang und endet mit der Frage; der Pentameter antwortet mit nescio und endet auf excrucior – die Kürze und die paarweise Wiederholung spiegeln die Zerrissenheit."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH67RF4KWPVW14YJS5Y0",
+      "atom_uri": "urn:zam:atom:01M926YH67RF4KWPVW14YJS5Y0",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-schwenck",
+      "title": "Catull auf Deutsch im Jahr 1818",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-schwenck",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH633RA7MJZZ3WTCRZKR",
+          "type": "soft",
+          "rationale": "Baut auf „Hassen und lieben“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH68WA4XGJ24YTGSX15T",
+          "slug": "l10-catull-schwenck-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf bezieht sich „Batti veteris sacrum sepulcrum“?",
+          "concept": "Auf das Grab des Battus, des Gründers von Kyrene und Ahnherrn des Dichters Kallimachos",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-schwenck",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf das Grab des Battus, des Gründers von Kyrene und Ahnherrn des Dichters Kallimachos",
+              "Auf das Grab von Catulls Vater"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH69RW5W81W4B08MZ54H",
+          "slug": "l10-catull-schwenck-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchen zwei Bildern vergleicht Catull in c. 7 die Zahl der Küsse?",
+          "concept": "Mit der Sandmenge Kyrenes zwischen dem Tempel des Jupiter und dem Grab des Battus sowie mit der Zahl der Sterne, die in stiller Nacht die heimliche Liebe der Menschen sehen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-schwenck",
+          "sample_solution": "Mit der Sandmenge Kyrenes zwischen dem Tempel des Jupiter und dem Grab des Battus sowie mit der Zahl der Sterne, die in stiller Nacht die heimliche Liebe der Menschen sehen."
+        },
+        {
+          "id": "01M926YH6A083X0GTKVK2P90RQ",
+          "slug": "l10-catull-schwenck-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ändert Konrad Schwencks Übersetzung von 1818 an Catulls c. 7?",
+          "concept": "Er behält die zwölf Zeilen und den verschachtelten Satzbau bei, ersetzt aber das Versmaß und wählt Wörter wie „toll“ für vesanus und „Weissagtempel“ für oraclum Iovis.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-schwenck",
+          "sample_solution": "Er behält die zwölf Zeilen und den verschachtelten Satzbau bei, ersetzt aber das Versmaß und wählt Wörter wie „toll“ für vesanus und „Weissagtempel“ für oraclum Iovis."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6B9V2SN3ATVJS8CM7Z",
+      "atom_uri": "urn:zam:atom:01M926YH6B9V2SN3ATVJS8CM7Z",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-foedus",
+      "title": "Ein Bund der Freundschaft",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-foedus",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH67RF4KWPVW14YJS5Y0",
+          "type": "soft",
+          "rationale": "Baut auf „Catull auf Deutsch im Jahr 1818“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH6CW5GBX38232VSMK86",
+          "slug": "l10-catull-foedus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Bund wünscht sich Catull am Ende von c. 109?",
+          "concept": "einen ewigen Bund heiliger Freundschaft",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-foedus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "einen ewigen Bund heiliger Freundschaft",
+              "eine Heirat nach dem Gesetz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6DRSY58HJWBQZKR48E",
+          "slug": "l10-catull-foedus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie beschreibt Catull in c. 87 seine Liebe zu Lesbia?",
+          "concept": "Keine Frau könne wahrhaft sagen, so geliebt worden zu sein wie Lesbia von ihm; nie gab es so große Treue in einem Bündnis (nulla fides ullo … foedere tanta).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-foedus",
+          "sample_solution": "Keine Frau könne wahrhaft sagen, so geliebt worden zu sein wie Lesbia von ihm; nie gab es so große Treue in einem Bündnis (nulla fides ullo … foedere tanta)."
+        },
+        {
+          "id": "01M926YH6E4M96H2TBQXV3A18C",
+          "slug": "l10-catull-foedus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum passt der Begriff foedus zur Liebesauffassung in c. 109?",
+          "concept": "Ein foedus ist ein feierlicher, verbindlicher Vertrag; Catull wünscht sich die Liebe als ewigen, heiligen Bund (aeternum sanctae foedus), der wie ein Vertrag Treue (fides) verlangt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-foedus",
+          "sample_solution": "Ein foedus ist ein feierlicher, verbindlicher Vertrag; Catull wünscht sich die Liebe als ewigen, heiligen Bund (aeternum sanctae foedus), der wie ein Vertrag Treue (fides) verlangt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6FB3QD77GXKQKSNH5K",
+      "atom_uri": "urn:zam:atom:01M926YH6FB3QD77GXKQKSNH5K",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-catull-miser",
+      "title": "Armer Catull",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-miser",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6B9V2SN3ATVJS8CM7Z",
+          "type": "soft",
+          "rationale": "Baut auf „Ein Bund der Freundschaft“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH6GFKCJMYK5WARK8W3F",
+          "slug": "l10-catull-miser-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wen redet Catull in c. 8 an?",
+          "concept": "sich selbst, in der zweiten und in der dritten Person",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-miser",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "sich selbst, in der zweiten und in der dritten Person",
+              "Lesbia, nur sie"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6H57PC1CD3SWFEWW21",
+          "slug": "l10-catull-miser-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie endet Catulls c. 8?",
+          "concept": "Mit einem Appell an sich selbst: at tu, Catulle, destinatus obdura – du aber, Catull, fest entschlossen, sei hart.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-miser",
+          "sample_solution": "Mit einem Appell an sich selbst: at tu, Catulle, destinatus obdura – du aber, Catull, fest entschlossen, sei hart."
+        },
+        {
+          "id": "01M926YH6JGFJDPVVMK9DDKWC0",
+          "slug": "l10-catull-miser-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie begründet Catull in c. 8 den Abschied?",
+          "concept": "Was verloren ist, soll als verloren gelten (quod vides perisse perditum ducas); die glückliche Zeit (fulsere candidi tibi soles) ist vorbei, und Catull will nicht mehr bitten (nec rogabit invitam).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-catull-miser",
+          "sample_solution": "Was verloren ist, soll als verloren gelten (quod vides perisse perditum ducas); die glückliche Zeit (fulsere candidi tibi soles) ist vorbei, und Catull will nicht mehr bitten (nec rogabit invitam)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6KPQ935F1JPVR6NQZ4",
+      "atom_uri": "urn:zam:atom:01M926YH6KPQ935F1JPVR6NQZ4",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-ovid-prooemium",
+      "title": "Liebe als Kunst",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-prooemium",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6FB3QD77GXKQKSNH5K",
+          "type": "soft",
+          "rationale": "Baut auf „Armer Catull“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH6MBZPTRRFHVM4VTZ6F",
+          "slug": "l10-ovid-prooemium-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Womit vergleicht Ovid die Kunst des Liebens?",
+          "concept": "mit dem Lenken von Schiffen und Wagen, die ebenfalls Kunst verlangen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-prooemium",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit dem Lenken von Schiffen und Wagen, die ebenfalls Kunst verlangen",
+              "mit dem Kriegführen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6N2CV41AB35X48EF0G",
+          "slug": "l10-ovid-prooemium-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wen nennt Ovid am Anfang der Ars amatoria als seinen Auftraggeber?",
+          "concept": "Venus: Sie setzte ihn als Künstler über den jungen Amor (Me Venus artificem tenero praefecit Amori); er will Tiphys und Automedon des Amor genannt werden (dicar).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-prooemium",
+          "sample_solution": "Venus: Sie setzte ihn als Künstler über den jungen Amor (Me Venus artificem tenero praefecit Amori); er will Tiphys und Automedon des Amor genannt werden (dicar)."
+        },
+        {
+          "id": "01M926YH6PE6XQ4N3D9KP80J8R",
+          "slug": "l10-ovid-prooemium-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie begründet Ovid in ars 1,3–4, dass Liebe Kunst brauche?",
+          "concept": "Wie schnelle Schiffe durch Segel und Ruder und leichte Wagen nur durch Kunst bewegt werden, sei auch Amor durch Kunst zu lenken (arte regendus amor).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-prooemium",
+          "sample_solution": "Wie schnelle Schiffe durch Segel und Ruder und leichte Wagen nur durch Kunst bewegt werden, sei auch Amor durch Kunst zu lenken (arte regendus amor)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6QXA08F8GHY8DQZ88E",
+      "atom_uri": "urn:zam:atom:01M926YH6QXA08F8GHY8DQZ88E",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-ovid-daedalus",
+      "title": "Flügel gegen Minos",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-daedalus",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6KPQ935F1JPVR6NQZ4",
+          "type": "soft",
+          "rationale": "Baut auf „Liebe als Kunst“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH6RWBWYM6MSK4HK9BAC",
+          "slug": "l10-ovid-daedalus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wen meint Ovid mit dem „Geflügelten der Götter“?",
+          "concept": "Amor, den geflügelten Liebesgott",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-daedalus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Amor, den geflügelten Liebesgott",
+              "Daedalus"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6S5D2F5A4K1KQ6TFPJ",
+          "slug": "l10-ovid-daedalus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Regel stellt Ovid in ars 2,43 auf?",
+          "concept": "Ingenium mala saepe movent: Not erregt oft den Erfindungsgeist – wie bei Daedalus, der einen Weg durch die Luft fand.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-daedalus",
+          "sample_solution": "Ingenium mala saepe movent: Not erregt oft den Erfindungsgeist – wie bei Daedalus, der einen Weg durch die Luft fand."
+        },
+        {
+          "id": "01M926YH6TSQBC8F4FSTMR4QTD",
+          "slug": "l10-ovid-daedalus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie benutzt Ovid den Daedalus-Mythos in ars 2 für seine Liebeslehre?",
+          "concept": "Wie Minos die Flügel Daedalus' nicht bändigen konnte, so lässt sich auch der geflügelte Amor nicht einsperren; Ovid kündigt an, ihn als Lehrer zu bändigen (Ipse deum volucrem detinuisse paro).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-daedalus",
+          "sample_solution": "Wie Minos die Flügel Daedalus' nicht bändigen konnte, so lässt sich auch der geflügelte Amor nicht einsperren; Ovid kündigt an, ihn als Lehrer zu bändigen (Ipse deum volucrem detinuisse paro)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6VSF1GYVCSP35472ZR",
+      "atom_uri": "urn:zam:atom:01M926YH6VSF1GYVCSP35472ZR",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-ovid-frauen",
+      "title": "Waffen für beide Seiten",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-frauen",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6QXA08F8GHY8DQZ88E",
+          "type": "soft",
+          "rationale": "Baut auf „Flügel gegen Minos“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH6WWVD2ARPMRSY08CQT",
+          "slug": "l10-ovid-frauen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wem widmet Ovid das dritte Buch der Ars amatoria?",
+          "concept": "den Frauen, die wie die Männer bewaffnet werden sollen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-frauen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "den Frauen, die wie die Männer bewaffnet werden sollen",
+              "den Männern aus Buch 1"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH6X4TQS338HRD980BGR",
+          "slug": "l10-ovid-frauen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchem Bild leitet Ovid das dritte Buch der Ars amatoria ein?",
+          "concept": "Er hat den Griechen (den Männern) Waffen gegeben; die übrigen gibt er Penthesilea und ihren Scharen (den Frauen): Geht als Ebenbürtige in den Kampf (Ite in bella pares).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-frauen",
+          "sample_solution": "Er hat den Griechen (den Männern) Waffen gegeben; die übrigen gibt er Penthesilea und ihren Scharen (den Frauen): Geht als Ebenbürtige in den Kampf (Ite in bella pares)."
+        },
+        {
+          "id": "01M926YH6Y3G5DNH6DBHPN3WAK",
+          "slug": "l10-ovid-frauen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was lehrt Ovid den Frauen nach ars 3,27–28?",
+          "concept": "Durch ihn werde nur die Kunst der Liebe gelehrt; er will zeigen, auf welche Weise eine Frau liebenswert ist (femina praecipiam quo sit amanda modo) – ein Lehrplan, der Frauen als Schülerinnen anspricht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-ovid-frauen",
+          "sample_solution": "Durch ihn werde nur die Kunst der Liebe gelehrt; er will zeigen, auf welche Weise eine Frau liebenswert ist (femina praecipiam quo sit amanda modo) – ein Lehrplan, der Frauen als Schülerinnen anspricht."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH6Z0E3N85QAADBET0H8",
+      "atom_uri": "urn:zam:atom:01M926YH6Z0E3N85QAADBET0H8",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-distichon",
+      "title": "Hexameter und Pentameter lesen",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-distichon",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6VSF1GYVCSP35472ZR",
+          "type": "soft",
+          "rationale": "Baut auf „Waffen für beide Seiten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH70AK0P7KB9Z42GC4DE",
+          "slug": "l10-distichon-check",
+          "replaces": [
+            "01K8GAC0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus wie vielen Füßen besteht ein daktylischer Hexameter?",
+          "concept": "aus sechs Füßen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-distichon",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "aus sechs Füßen",
+              "aus fünf Füßen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH71SK2T2Z54NH2BEG9T",
+          "slug": "l10-distichon-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Woraus besteht ein elegisches Distichon?",
+          "concept": "Aus einem Hexameter und einem Pentameter; der Pentameter hat nach der ersten Hälfte einen festen Einschnitt (in c. 85 nach rī).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-distichon",
+          "sample_solution": "Aus einem Hexameter und einem Pentameter; der Pentameter hat nach der ersten Hälfte einen festen Einschnitt (in c. 85 nach rī)."
+        },
+        {
+          "id": "01M926YH72ZZX2TNPP8TC0ZVG0",
+          "slug": "l10-distichon-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche zwei besonderen Erscheinungen zeigt der Pentameter von Catull c. 85?",
+          "concept": "Das -o von nescio ist gekürzt (nēs ci o), und das -o von sentio wird vor et elidiert; so entstehen die kurzen Silben der Daktylen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-distichon",
+          "sample_solution": "Das -o von nescio ist gekürzt (nēs ci o), und das -o von sentio wird vor et elidiert; so entstehen die kurzen Silben der Daktylen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH73FTA5M5XS70302KV3",
+      "atom_uri": "urn:zam:atom:01M926YH73FTA5M5XS70302KV3",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-liebe-rezeption",
+      "title": "Wirkung über Jahrhunderte",
+      "domain": "latein/liebe",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-liebe-rezeption",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH6Z0E3N85QAADBET0H8",
+          "type": "soft",
+          "rationale": "Baut auf „Hexameter und Pentameter lesen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "liebe",
+          "topic_title": "Liebe und Leidenschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7409FDBF3G99N1WMDK",
+          "slug": "l10-liebe-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Ursachen seines Exils nennt Ovid?",
+          "concept": "ein Gedicht und ein Irrtum (carmen et error)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-liebe-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein Gedicht und ein Irrtum (carmen et error)",
+              "eine Krankheit und ein Unfall"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH75HZ5TJPBWXX9F2X0G",
+          "slug": "l10-liebe-rezeption-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchen griechischen Vorbildern wird die römische Liebesdichtung verbunden?",
+          "concept": "Mit Sappho (Catull c. 51) und mit Kallimachos aus Alexandria, dessen feine, gelehrte Dichtung Catull als Battiades nennt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-liebe-rezeption",
+          "sample_solution": "Mit Sappho (Catull c. 51) und mit Kallimachos aus Alexandria, dessen feine, gelehrte Dichtung Catull als Battiades nennt."
+        },
+        {
+          "id": "01M926YH76FR6W0W8EMFFF1GTZ",
+          "slug": "l10-liebe-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie wirkt Ovids Verbannung in der Kunst nach?",
+          "concept": "Delacroix malt 1859 und 1862 „Ovid bei den Skythen“: den Dichter in blauem Mantel unter fremden Menschen am Schwarzen Meer – eine Vorstellung des 19. Jahrhunderts, die an carmen et error anknüpft.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-liebe-rezeption",
+          "sample_solution": "Delacroix malt 1859 und 1862 „Ovid bei den Skythen“: den Dichter in blauem Mantel unter fremden Menschen am Schwarzen Meer – eine Vorstellung des 19. Jahrhunderts, die an carmen et error anknüpft."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH77WZ1TJC3GJ6PM22DA",
+      "atom_uri": "urn:zam:atom:01M926YH77WZ1TJC3GJ6PM22DA",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-einhard-vorbild",
+      "title": "Ein König wie ein Kaiser",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-vorbild",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH78WC3S9DKGE41BD9Z3",
+          "slug": "l10-einhard-vorbild-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie groß war Karl nach Einhard?",
+          "concept": "sieben seiner eigenen Füße",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-vorbild",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "sieben seiner eigenen Füße",
+              "genau drei Meter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH790DVM7W6448N0EBC0",
+          "slug": "l10-einhard-vorbild-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie beschreibt Einhard Karls Aussehen?",
+          "concept": "Kräftiger Körperbau, hervorragende, aber das rechte Maß nicht überschreitende Größe (sieben eigene Füße), runder Scheitel, große lebendige Augen, leicht überdurchschnittliche Nase, schönes weißes Haar, heiteres Gesicht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-vorbild",
+          "sample_solution": "Kräftiger Körperbau, hervorragende, aber das rechte Maß nicht überschreitende Größe (sieben eigene Füße), runder Scheitel, große lebendige Augen, leicht überdurchschnittliche Nase, schönes weißes Haar, heiteres Gesicht."
+        },
+        {
+          "id": "01M926YH7A1GDE3Z35BB8AT6KZ",
+          "slug": "l10-einhard-vorbild-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Woran orientiert sich Einhard beim Aufbau seiner Vita Karoli Magni?",
+          "concept": "An den Kaiserbiografien Suetons: Nach den Taten folgen das private Leben, Aussehen und Charakter des Herrschers – eine antike Biografieform für einen fränkischen König.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-vorbild",
+          "sample_solution": "An den Kaiserbiografien Suetons: Nach den Taten folgen das private Leben, Aussehen und Charakter des Herrschers – eine antike Biografieform für einen fränkischen König."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7BBHCNHQZ6116PDMRA",
+      "atom_uri": "urn:zam:atom:01M926YH7BBHCNHQZ6116PDMRA",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-einhard-rom",
+      "title": "Säulen aus Rom",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-rom",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH77WZ1TJC3GJ6PM22DA",
+          "type": "soft",
+          "rationale": "Baut auf „Ein König wie ein Kaiser“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7CP1DV8F4GJC8D4VY7",
+          "slug": "l10-einhard-rom-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woher ließ Karl Säulen und Marmor für seine Kirche bringen?",
+          "concept": "aus Rom und Ravenna",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-rom",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "aus Rom und Ravenna",
+              "aus Byzanz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH7D01QH3J4VCJ16H2V9",
+          "slug": "l10-einhard-rom-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wer lehrte Karl nach Einhard die freien Künste?",
+          "concept": "Grammatik bei dem alten Diakon Petrus Pisanus, die übrigen Disziplinen bei Alkuin (Albinus) aus Britannien, dem überall gelehrtesten Mann (vir undecumque doctissimus).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-rom",
+          "sample_solution": "Grammatik bei dem alten Diakon Petrus Pisanus, die übrigen Disziplinen bei Alkuin (Albinus) aus Britannien, dem überall gelehrtesten Mann (vir undecumque doctissimus)."
+        },
+        {
+          "id": "01M926YH7EBR45QJDEDQ6H9T95",
+          "slug": "l10-einhard-rom-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigt Einhard über Karls Verhältnis zum Schreiben?",
+          "concept": "Er übte eifrig mit Tafeln unter dem Kopfkissen, aber die Mühe hatte wenig Erfolg, weil sie zu spät begonnen wurde (parum successit labor praeposterus ac sero inchoatus).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-einhard-rom",
+          "sample_solution": "Er übte eifrig mit Tafeln unter dem Kopfkissen, aber die Mühe hatte wenig Erfolg, weil sie zu spät begonnen wurde (parum successit labor praeposterus ac sero inchoatus)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7F49DRDPN5NAT5540B",
+      "atom_uri": "urn:zam:atom:01M926YH7F49DRDPN5NAT5540B",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-legenda-georg",
+      "title": "Der Drache am See",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-legenda-georg",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH7BBHCNHQZ6116PDMRA",
+          "type": "soft",
+          "rationale": "Baut auf „Säulen aus Rom“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7GC018WFAN9BSWNHQ3",
+          "slug": "l10-legenda-georg-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch besiegt Georg den Drachen?",
+          "concept": "mit Lanze, Kreuz und Gottvertrauen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-legenda-georg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit Lanze, Kreuz und Gottvertrauen",
+              "mit einem Gifttrank"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH7HHPPXDWKYE33BP0F5",
+          "slug": "l10-legenda-georg-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wer war Georg nach der Legenda aurea?",
+          "concept": "Ein Tribun aus kappadokischem Geschlecht (Georgius tribunus, genere Cappadox), der in eine Stadt Libyens kam, an der in einem seeartigen Gewässer ein Seuche bringender Drache lebte.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-legenda-georg",
+          "sample_solution": "Ein Tribun aus kappadokischem Geschlecht (Georgius tribunus, genere Cappadox), der in eine Stadt Libyens kam, an der in einem seeartigen Gewässer ein Seuche bringender Drache lebte."
+        },
+        {
+          "id": "01M926YH7JJR7CSZ3085YG60T6",
+          "slug": "l10-legenda-georg-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie wandelt die Legende das antike Motiv des Drachenkämpfers?",
+          "concept": "Der Held siegt nicht durch Stärke allein, sondern durch Kreuz und Gottvertrauen (crucem se muniens, se Deo commendens); aus einem Heldenstoff wird eine Heiligengeschichte, die zur Bekehrung führt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-legenda-georg",
+          "sample_solution": "Der Held siegt nicht durch Stärke allein, sondern durch Kreuz und Gottvertrauen (crucem se muniens, se Deo commendens); aus einem Heldenstoff wird eine Heiligengeschichte, die zur Bekehrung führt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7KJ9H9V7HQYKN09DDC",
+      "atom_uri": "urn:zam:atom:01M926YH7KJ9H9V7HQYKN09DDC",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-carmina-taberna",
+      "title": "In der Schenke",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-carmina-taberna",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH7F49DRDPN5NAT5540B",
+          "type": "soft",
+          "rationale": "Baut auf „Der Drache am See“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7M5XGFT99AN33HFDFN",
+          "slug": "l10-carmina-taberna-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche antike Gottheit erscheint im Lied?",
+          "concept": "Bacchus, der Gott des Weines",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-carmina-taberna",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bacchus, der Gott des Weines",
+              "Jupiter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH7NXHJSXS1XZMK4PF8P",
+          "slug": "l10-carmina-taberna-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie beginnt die Strophe über die Trinkenden in In taberna quando sumus?",
+          "concept": "Bibit hera, bibit herus, bibit miles, bibit clerus: Die Herrin, der Herr, der Soldat und der Kleriker trinken; fast jeder Vers beginnt mit bibit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-carmina-taberna",
+          "sample_solution": "Bibit hera, bibit herus, bibit miles, bibit clerus: Die Herrin, der Herr, der Soldat und der Kleriker trinken; fast jeder Vers beginnt mit bibit."
+        },
+        {
+          "id": "01M926YH7PD77HB0G1CPVT553K",
+          "slug": "l10-carmina-taberna-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Rolle spielt die Wiederholung von bibit im Tavernenlied der Carmina Burana?",
+          "concept": "Sie nennt Stände, Gegensätze und Gruppen (clerus, servus, pauper, puer …) in gleicher Form: Alle trinken; die Anapher hebt die Standesunterschiede in der Schenke auf.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-carmina-taberna",
+          "sample_solution": "Sie nennt Stände, Gegensätze und Gruppen (clerus, servus, pauper, puer …) in gleicher Form: Alle trinken; die Anapher hebt die Standesunterschiede in der Schenke auf."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7QN1DC6Z9BF5VW5R7F",
+      "atom_uri": "urn:zam:atom:01M926YH7QN1DC6Z9BF5VW5R7F",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-piccolomini-brief",
+      "title": "Liebesbriefe aus Siena",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-piccolomini-brief",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH7KJ9H9V7HQYKN09DDC",
+          "type": "soft",
+          "rationale": "Baut auf „In der Schenke“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Rede und Brief - Kommunikation in der Antike",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7RCJW63S3S246Q2WN3",
+          "slug": "l10-piccolomini-brief-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie endet Lucretias Antwortbrief?",
+          "concept": "mit Vale, wie ein echter Brief",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-piccolomini-brief",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit Vale, wie ein echter Brief",
+              "mit einer Unterschrift"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH7SDW5KRCMTFERHM3NA",
+          "slug": "l10-piccolomini-brief-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Womit begründet Lucretia in Piccolominis Historia de duobus amantibus ihre Abweisung?",
+          "concept": "Sie sei nicht, was er denke (non sum quam putas), und nur ehrenhafte Liebe (amor pudicus) dürfe ihr folgen; er solle nichts Unwürdiges verlangen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-piccolomini-brief",
+          "sample_solution": "Sie sei nicht, was er denke (non sum quam putas), und nur ehrenhafte Liebe (amor pudicus) dürfe ihr folgen; er solle nichts Unwürdiges verlangen."
+        },
+        {
+          "id": "01M926YH7TEXD038YV68HGMBN3",
+          "slug": "l10-piccolomini-brief-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ist an Piccolominis Briefen antik, was neu?",
+          "concept": "Antike Namen (Eurialus aus der Aeneis, Lucretia) und die Form des Briefes mit Gruß und Vale; neu ist die Verwendung als gedruckte, erfundene Liebesgeschichte der Renaissance, in der eine Frau selbst antwortet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-piccolomini-brief",
+          "sample_solution": "Antike Namen (Eurialus aus der Aeneis, Lucretia) und die Form des Briefes mit Gruß und Vale; neu ist die Verwendung als gedruckte, erfundene Liebesgeschichte der Renaissance, in der eine Frau selbst antwortet."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7VSCSG77MB0XP1WGS6",
+      "atom_uri": "urn:zam:atom:01M926YH7VSCSG77MB0XP1WGS6",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-inschrift-augsburg",
+      "title": "Der Stein aus der Lech",
+      "domain": "latein/europa",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-inschrift-augsburg",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH7QN1DC6Z9BF5VW5R7F",
+          "type": "soft",
+          "rationale": "Baut auf „Liebesbriefe aus Siena“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "europa",
+          "topic_title": "Rom und Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Rom und Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH7WP1MKR6C1ZFX7G7TC",
+          "slug": "l10-inschrift-augsburg-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wem ist der Altar geweiht?",
+          "concept": "der Siegesgöttin Victoria",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-inschrift-augsburg",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Siegesgöttin Victoria",
+              "dem Gott Mars"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH7XDBBMN3JZ913BCDK4",
+          "slug": "l10-inschrift-augsburg-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann wurde der Augsburger Siegesaltar aufgestellt und was feiert er?",
+          "concept": "260 n. Chr. in Augsburg: einen Sieg römischer Truppen und Einheimischer über Semnonen oder Iuthungen am 24. und 25. April und die Befreiung Tausender Gefangener aus Italien.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-inschrift-augsburg",
+          "sample_solution": "260 n. Chr. in Augsburg: einen Sieg römischer Truppen und Einheimischer über Semnonen oder Iuthungen am 24. und 25. April und die Befreiung Tausender Gefangener aus Italien."
+        },
+        {
+          "id": "01M926YH7YCP551RVP9B6T010E",
+          "slug": "l10-inschrift-augsburg-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche typischen Merkmale einer römischen Weiheinschrift zeigt der Augsburger Siegesaltar?",
+          "concept": "Widmung im Dativ (Deae sanctae Victoriae), Begründung mit ob und Akkusativ (ob barbaros … caesos), Kalenderdatum (VIII et VII Kalendas Maiarum), Abkürzungen und ein Ablativus absolutus (excussis multis milibus Italorum captivorum).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-inschrift-augsburg",
+          "sample_solution": "Widmung im Dativ (Deae sanctae Victoriae), Begründung mit ob und Akkusativ (ob barbaros … caesos), Kalenderdatum (VIII et VII Kalendas Maiarum), Abkürzungen und ein Ablativus absolutus (excussis multis milibus Italorum captivorum)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH7ZTT4N3QX00HME1X8Q",
+      "atom_uri": "urn:zam:atom:01M926YH7ZTT4N3QX00HME1X8Q",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-woerter-prozess",
+      "title": "Wörter des Prozesses",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-prozess",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8092BR4A3DQWX18EDB",
+          "slug": "l10-woerter-prozess-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet actor in Huic ego causae … actor accessi?",
+          "concept": "Ankläger",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-prozess",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ankläger",
+              "Schauspieler"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH81NVDXRA5T5W4S2M2Z",
+          "slug": "l10-woerter-prozess-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeuten aerarium und existimatio iudiciorum in In Verrem 1,1?",
+          "concept": "aerarium: Staatskasse (depeculator aerari: Plünderer der Staatskasse); existimatio iudiciorum: das Ansehen der Gerichte.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-prozess",
+          "sample_solution": "aerarium: Staatskasse (depeculator aerari: Plünderer der Staatskasse); existimatio iudiciorum: das Ansehen der Gerichte."
+        },
+        {
+          "id": "01M926YH82NVE9K178DMTCWZ9D",
+          "slug": "l10-woerter-prozess-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie sammelst du das Lektürevokabular eines Wortfelds?",
+          "concept": "Wörter nach Sachfeldern ordnen (Prozess: causa, actor, iudex, damnare), die Grundbedeutung und die Bedeutung im Text notieren und Kulturwörter wie aerarium oder corona mit erschließen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-prozess",
+          "sample_solution": "Wörter nach Sachfeldern ordnen (Prozess: causa, actor, iudex, damnare), die Grundbedeutung und die Bedeutung im Text notieren und Kulturwörter wie aerarium oder corona mit erschließen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH83EMNMG7XA4YV4HH1H",
+      "atom_uri": "urn:zam:atom:01M926YH83EMNMG7XA4YV4HH1H",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-woerter-kontext",
+      "title": "Welche Bedeutung passt?",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-kontext",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH7ZTT4N3QX00HME1X8Q",
+          "type": "soft",
+          "rationale": "Baut auf „Wörter des Prozesses“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH84Z7DWY62042VFPNY7",
+          "slug": "l10-woerter-kontext-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bedeutung hat causa in accipe causas rogandi?",
+          "concept": "Grund",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-kontext",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Grund",
+              "Rechtsfall"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH85P8JH6524GJNKM63G",
+          "slug": "l10-woerter-kontext-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei Bedeutungen von causa zeigen In Verrem 1,1 und Plinius, epistula 4,13?",
+          "concept": "Huic ego causae … actor accessi: causa = Rechtsfall; accipe causas rogandi: causa = Grund.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-kontext",
+          "sample_solution": "Huic ego causae … actor accessi: causa = Rechtsfall; accipe causas rogandi: causa = Grund."
+        },
+        {
+          "id": "01M926YH86EA0W4Z7PDE99F6KY",
+          "slug": "l10-woerter-kontext-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie findest du die passende Bedeutung eines mehrdeutigen Wortes?",
+          "concept": "Grundform bestimmen, Satzbau klären (Kasus und Bezüge), im Wörterbuch die Bedeutungen durchgehen und jede am Satz prüfen (z. B. sermone percrebruit: in aller Munde).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-kontext",
+          "sample_solution": "Grundform bestimmen, Satzbau klären (Kasus und Bezüge), im Wörterbuch die Bedeutungen durchgehen und jede am Satz prüfen (z. B. sermone percrebruit: in aller Munde)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH877P7NMPJY4D50P4J3",
+      "atom_uri": "urn:zam:atom:01M926YH877P7NMPJY4D50P4J3",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-woerter-wendungen",
+      "title": "Wörtlich und übertragen",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-wendungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH83EMNMG7XA4YV4HH1H",
+          "type": "soft",
+          "rationale": "Baut auf „Welche Bedeutung passt?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH88R9BP96KAH4M81Y8X",
+          "slug": "l10-woerter-wendungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet „in manibus esse“ bei Plinius?",
+          "concept": "in Umlauf sein, gelesen werden",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-wendungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "in Umlauf sein, gelesen werden",
+              "in Gefangenschaft sein"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH89JB26E3CM5S7CBK1J",
+          "slug": "l10-woerter-wendungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was meint Catull mit in vento et rapida scribere oportet aqua (c. 70)?",
+          "concept": "Was eine Frau einem Liebhaber verspricht, müsste man auf den Wind und in rasches Wasser schreiben: Es hält nicht, es ist vergänglich.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-wendungen",
+          "sample_solution": "Was eine Frau einem Liebhaber verspricht, müsste man auf den Wind und in rasches Wasser schreiben: Es hält nicht, es ist vergänglich."
+        },
+        {
+          "id": "01M926YH8AQPBNNHY7WSJRG8QN",
+          "slug": "l10-woerter-wendungen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie übersetzt du eine lateinische Wendung angemessen?",
+          "concept": "Zuerst wörtlich verstehen (Bild erkennen), dann die übertragene Bedeutung bestimmen und im Deutschen eine passende Wendung wählen: in manibus esse → in Umlauf sein.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerter-wendungen",
+          "sample_solution": "Zuerst wörtlich verstehen (Bild erkennen), dann die übertragene Bedeutung bestimmen und im Deutschen eine passende Wendung wählen: in manibus esse → in Umlauf sein."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8BWTDYAQEEJV3RSWXH",
+      "atom_uri": "urn:zam:atom:01M926YH8BWTDYAQEEJV3RSWXH",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-formen-besonderheiten",
+      "title": "Besonderheiten der Lektüre",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-formen-besonderheiten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8C51F6K0QSG1M6D9VC",
+          "slug": "l10-formen-besonderheiten-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Form verbirgt sich in fulsere?",
+          "concept": "fulserunt (3. Person Plural Perfekt)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-formen-besonderheiten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "fulserunt (3. Person Plural Perfekt)",
+              "fulgebant (Imperfekt)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH8D7DPM1H0Q6RZBTRX8",
+          "slug": "l10-formen-besonderheiten-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeuten die Kurzformen mi und di in Catulls Gedichten?",
+          "concept": "mi = mihi (Dativ, z. B. da mi basia mille) und di = dei (alter Nominativ Plural, z. B. di magni).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-formen-besonderheiten",
+          "sample_solution": "mi = mihi (Dativ, z. B. da mi basia mille) und di = dei (alter Nominativ Plural, z. B. di magni)."
+        },
+        {
+          "id": "01M926YH8EAWSV4KTMDFZ7ZAQ0",
+          "slug": "l10-formen-besonderheiten-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie ordnest du eine ungewohnte Form wie fulsere in das grammatische System ein?",
+          "concept": "Person, Numerus, Tempus und Diathese bestimmen, die übliche Form angeben (fulserunt) und die Erscheinung benennen: -ere statt -erunt gehört zur Formenlehre, attulit zur Lautlehre (Assimilation).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-formen-besonderheiten",
+          "sample_solution": "Person, Numerus, Tempus und Diathese bestimmen, die übliche Form angeben (fulserunt) und die Erscheinung benennen: -ere statt -erunt gehört zur Formenlehre, attulit zur Lautlehre (Assimilation)."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8FHETM0J7AKQZN5SQN",
+      "atom_uri": "urn:zam:atom:01M926YH8FHETM0J7AKQZN5SQN",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-satz-perioden",
+      "title": "Ein Satz, viele Ebenen",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-perioden",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH8BWTDYAQEEJV3RSWXH",
+          "type": "soft",
+          "rationale": "Baut auf „Besonderheiten der Lektüre“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8G24P9PQ59Y3MRRVXM",
+          "slug": "l10-satz-perioden-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Verb gehört zum Hauptsatz?",
+          "concept": "miretur",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-perioden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "miretur",
+              "adsit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH8H24W819546YYQADJY",
+          "slug": "l10-satz-perioden-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie ist der erste Satz der Pro Caelio gegliedert?",
+          "concept": "Eine Bedingung (Si quis … adsit) mit Beifügung (ignarus legum …), der Hauptsatz (miretur profecto), eine indirekte Frage (quae sit tanta atrocitas …) und ein kausaler quod-Satz mit Ablativ der Zeit und Ablativus absolutus.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-perioden",
+          "sample_solution": "Eine Bedingung (Si quis … adsit) mit Beifügung (ignarus legum …), der Hauptsatz (miretur profecto), eine indirekte Frage (quae sit tanta atrocitas …) und ein kausaler quod-Satz mit Ablativ der Zeit und Ablativus absolutus."
+        },
+        {
+          "id": "01M926YH8JYDKJ0CKY6RKA2E29",
+          "slug": "l10-satz-perioden-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie analysierst du eine lange Satzperiode?",
+          "concept": "Zuerst alle finiten Verben markieren, dann den Hauptsatz finden, danach die Nebensätze ihrem Einleitungswort zuordnen (si, quae, quod) und Einschübe sowie Ablativi absoluti als eigene Bausteine behandeln.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-perioden",
+          "sample_solution": "Zuerst alle finiten Verben markieren, dann den Hauptsatz finden, danach die Nebensätze ihrem Einleitungswort zuordnen (si, quae, quod) und Einschübe sowie Ablativi absoluti als eigene Bausteine behandeln."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8KQ3Q6CQ2M4EAY01NJ",
+      "atom_uri": "urn:zam:atom:01M926YH8KQ3Q6CQ2M4EAY01NJ",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-satz-sprachvergleich",
+      "title": "Latein und Deutsch im Vergleich",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-sprachvergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH8FHETM0J7AKQZN5SQN",
+          "type": "soft",
+          "rationale": "Baut auf „Ein Satz, viele Ebenen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8MHNPYPDYC48F7BFCW",
+          "slug": "l10-satz-sprachvergleich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie übersetzt du Educentur angemessen?",
+          "concept": "sie sollen erzogen werden",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-sprachvergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "sie sollen erzogen werden",
+              "sie erzogen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH8NCW31B6F5F14XXBTS",
+          "slug": "l10-satz-sprachvergleich-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gibt man non ut …, sed ut … im Deutschen wieder?",
+          "concept": "nicht um … zu …, sondern um … zu …: ut mit Konjunktiv als Ziel, wie Cicero in In Verrem 1,1 (non ut augerem invidiam ordinis, sed ut infamiae communi succurrerem).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-sprachvergleich",
+          "sample_solution": "nicht um … zu …, sondern um … zu …: ut mit Konjunktiv als Ziel, wie Cicero in In Verrem 1,1 (non ut augerem invidiam ordinis, sed ut infamiae communi succurrerem)."
+        },
+        {
+          "id": "01M926YH8PB8ENNM9TMWTJF4WE",
+          "slug": "l10-satz-sprachvergleich-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum muss das Deutsche bei lateinischen Partizipialkonstruktionen oft auf Nebensätze ausweichen?",
+          "concept": "Deutsch hat kaum vergleichbare Partizipial- und Appositionskonstruktionen; aus efflagitatus … praepositus est wird ein Passiv („bestellt worden war“), aus cum-Sätzen Nebensätze mit „als“.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-satz-sprachvergleich",
+          "sample_solution": "Deutsch hat kaum vergleichbare Partizipial- und Appositionskonstruktionen; aus efflagitatus … praepositus est wird ein Passiv („bestellt worden war“), aus cum-Sätzen Nebensätze mit „als“."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8QHGBR0SP9Y2DV9YJ2",
+      "atom_uri": "urn:zam:atom:01M926YH8QHGBR0SP9Y2DV9YJ2",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-kursorisch",
+      "title": "Erst überfliegen, dann lesen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-kursorisch",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8RB2CFXGXKW26E6P58",
+          "slug": "l10-kursorisch-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zum kursorischen Lesen?",
+          "concept": "Thema, Personen und Ort erfassen, ohne Formen zu bestimmen",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-kursorisch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Thema, Personen und Ort erfassen, ohne Formen zu bestimmen",
+              "jede Form vollständig bestimmen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH8S461FMWB3H8D2HDYT",
+          "slug": "l10-kursorisch-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Eindruck gewinnt Plinius in epistula 2,6 von seinem Gastgeber?",
+          "concept": "Der Gastgeber hielt sich für vornehm und sorgfältig (ut sibi videbatur, lautum et diligentem); Plinius fand ihn zugleich schäbig und verschwenderisch (ut mihi, sordidum simul et sumptuosum).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-kursorisch",
+          "sample_solution": "Der Gastgeber hielt sich für vornehm und sorgfältig (ut sibi videbatur, lautum et diligentem); Plinius fand ihn zugleich schäbig und verschwenderisch (ut mihi, sordidum simul et sumptuosum)."
+        },
+        {
+          "id": "01M926YH8T04DEHMB41DR0VWCJ",
+          "slug": "l10-kursorisch-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie liest du einen unbekannten Text kursorisch?",
+          "concept": "Erst überfliegen und mit W-Fragen Thema, Personen und Ort erfassen (z. B. cenarem apud quendam), dann eine Inhaltsvermutung bilden und sie beim genauen Lesen an Wörtern wie gradatim prüfen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-kursorisch",
+          "sample_solution": "Erst überfliegen und mit W-Fragen Thema, Personen und Ort erfassen (z. B. cenarem apud quendam), dann eine Inhaltsvermutung bilden und sie beim genauen Lesen an Wörtern wie gradatim prüfen."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8VBWZFXRW30PR90STR",
+      "atom_uri": "urn:zam:atom:01M926YH8VBWZFXRW30PR90STR",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-woerterbuch",
+      "title": "Wörterbuch und Grammatik als Werkzeuge",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerterbuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH8QHGBR0SP9Y2DV9YJ2",
+          "type": "soft",
+          "rationale": "Baut auf „Erst überfliegen, dann lesen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH8W97FJW1EDN0TFDCQT",
+          "slug": "l10-woerterbuch-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Kasus regiert uti in hoc uti genere dicendi?",
+          "concept": "Ablativ",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerterbuch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ablativ",
+              "Akkusativ"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH8XCSHCEC7S7HDC8H7Q",
+          "slug": "l10-woerterbuch-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeutet quaestio legitima in Pro Archia 3?",
+          "concept": "Ein regelrechtes Gerichtsverfahren (quaestio: Verfahren, Prozess; legitima: gesetzlich), vor dem Prätor in Rom.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerterbuch",
+          "sample_solution": "Ein regelrechtes Gerichtsverfahren (quaestio: Verfahren, Prozess; legitima: gesetzlich), vor dem Prätor in Rom."
+        },
+        {
+          "id": "01M926YH8YXCVAFSSX749BRH53",
+          "slug": "l10-woerterbuch-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie sicherst du grammatisches Wissen aus der Lektüre?",
+          "concept": "Eine Karte pro Erscheinung anlegen: Stichwort (z. B. uti + Ablativ), Konstruktion, deutsche Wiedergabe, Belegstelle (Pro Archia 3) und ein eigenes Beispiel – gesammelt und vor neuen Texten wiederholt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-woerterbuch",
+          "sample_solution": "Eine Karte pro Erscheinung anlegen: Stichwort (z. B. uti + Ablativ), Konstruktion, deutsche Wiedergabe, Belegstelle (Pro Archia 3) und ein eigenes Beispiel – gesammelt und vor neuen Texten wiederholt."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH8Z6R0A67XWMBF9R7PE",
+      "atom_uri": "urn:zam:atom:01M926YH8Z6R0A67XWMBF9R7PE",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-uebersetzungen",
+      "title": "Catull lädt zum Essen ein",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-uebersetzungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH8VBWZFXRW30PR90STR",
+          "type": "soft",
+          "rationale": "Baut auf „Wörterbuch und Grammatik als Werkzeuge“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Liebe und Leidenschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH90780T9W271W9BWX4M",
+          "slug": "l10-uebersetzungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum wird Fabullus bei Catull gut speisen?",
+          "concept": "weil er alles selbst mitbringt",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-uebersetzungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "weil er alles selbst mitbringt",
+              "weil Catull reich ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH91JKJZXN41N0MAX3F0",
+          "slug": "l10-uebersetzungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was verspricht Catull dem Fabullus als Gegenleistung in c. 13?",
+          "concept": "Reine Liebe oder etwas noch Süßeres und Feineres: ein Parfüm, das die Liebesgötter seinem Mädchen schenkten – daran wird Fabullus beten, ganz Nase zu werden (totum ut te faciant … nasum).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-uebersetzungen",
+          "sample_solution": "Reine Liebe oder etwas noch Süßeres und Feineres: ein Parfüm, das die Liebesgötter seinem Mädchen schenkten – daran wird Fabullus beten, ganz Nase zu werden (totum ut te faciant … nasum)."
+        },
+        {
+          "id": "01M926YH92C0D198TCEMZNHQCG",
+          "slug": "l10-uebersetzungen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie beurteilst du eine fremde Übersetzung wie die von Konrad Schwenck (1818)?",
+          "concept": "Nach vereinbarten Kriterien – äußere Form (Zeilen, Versmaß), Wortwahl (Seckel, Mägdlein), Satzbau (Stellung von „sag ich“) –; erst die eigene Übersetzung versuchen, dann vergleichen und die Unterschiede als Entscheidungen des Übersetzers erklären.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-uebersetzungen",
+          "sample_solution": "Nach vereinbarten Kriterien – äußere Form (Zeilen, Versmaß), Wortwahl (Seckel, Mägdlein), Satzbau (Stellung von „sag ich“) –; erst die eigene Übersetzung versuchen, dann vergleichen und die Unterschiede als Entscheidungen des Übersetzers erklären."
+        }
+      ]
+    },
+    {
+      "id": "01M926YH93JMJAGT2A4WPNTJ3M",
+      "atom_uri": "urn:zam:atom:01M926YH93JMJAGT2A4WPNTJ3M",
+      "namespace": "zam-academy-latein-gymnasium-10",
+      "slug": "l10-recherche-praesentation",
+      "title": "Recherchieren und präsentieren",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-recherche-praesentation",
+      "prerequisites": [
+        {
+          "atom_id": "01M926YH8Z6R0A67XWMBF9R7PE",
+          "type": "soft",
+          "rationale": "Baut auf „Catull lädt zum Essen ein“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-10",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M926YH947Q9PJ03M4RFYD7FR",
+          "slug": "l10-recherche-praesentation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf prüfst du eine Quelle zuerst?",
+          "concept": "Urheber, Datum und ob sie aus der Zeit selbst berichtet",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-recherche-praesentation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Urheber, Datum und ob sie aus der Zeit selbst berichtet",
+              "ob sie farbig gestaltet ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M926YH95CSF5R95C3Y64QP5Q",
+          "slug": "l10-recherche-praesentation-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was berichtet Plinius in epistula 10,96 über die Verbreitung des Christentums?",
+          "concept": "Menschen jeden Alters, jedes Standes und beide Geschlechter werden angeklagt; nicht nur Städte, sondern Dörfer und Fluren sind durchzogen – er nennt es die Ansteckung dieses Aberglaubens (superstitionis istius contagio).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-recherche-praesentation",
+          "sample_solution": "Menschen jeden Alters, jedes Standes und beide Geschlechter werden angeklagt; nicht nur Städte, sondern Dörfer und Fluren sind durchzogen – er nennt es die Ansteckung dieses Aberglaubens (superstitionis istius contagio)."
+        },
+        {
+          "id": "01M926YH96W0SXGEGDN7X16VZ1",
+          "slug": "l10-recherche-praesentation-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie baust du einen einminütigen Vortrag über ein Antike-Thema auf?",
+          "concept": "Frage nennen (exordium), ein lateinisches Zitat mit Übersetzung darbieten (narratio), eine zweite geprüfte Quelle beibringen (argumentatio) und mit einem Ergebnis und einer offenen Frage schließen (conclusio).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-10/#lesson=l10-recherche-praesentation",
+          "sample_solution": "Frage nennen (exordium), ein lateinisches Zitat mit Übersetzung darbieten (narratio), eine zweite geprüfte Quelle beibringen (argumentatio) und mit einem Ergebnis und einer offenen Frage schließen (conclusio)."
+        }
+      ]
+    }
+  ]
+}

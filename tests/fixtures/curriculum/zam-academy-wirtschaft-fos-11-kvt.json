@@ -1,0 +1,2383 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-fos-11",
+  "version": "2026.12.0",
+  "title": "Wirtschaft 11 Fachoberschule (ZAM Academy)",
+  "description": "Betriebswirtschaftslehre (gültig ab 2026/27) und Volkswirtschaftslehre der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule, Jahrgangsstufe 11: Unternehmen und Ziele, Materialbeschaffung, Bilanz und GuV, Vollkostenrechnung, ökonomisches Denken, vollkommener und unvollkommener Markt. Jede Karte verlinkt die Lektion mit Modell und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-07T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-fos-11/",
+      "title": "ZAM Academy · Wirtschaft 11 Fachoberschule",
+      "label": "ZAM Academy · Wirtschaft 11 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/betriebswirtschaftslehre",
+      "title": "LehrplanPLUS BWL 11 (W)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/volkswirtschaftslehre",
+      "title": "LehrplanPLUS VWL 11 (W)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M998MENDX00VKFWENABRTB73",
+      "atom_uri": "urn:zam:atom:01M998MENDX00VKFWENABRTB73",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw1-funktionsbereiche",
+      "title": "Grundfunktionen und Querschnittsfunktionen",
+      "domain": "bwl/unternehmensfuehrung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-funktionsbereiche",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENDYCVD9ZD48BYK9ACP",
+          "slug": "wfos11-bw1-funktionsbereiche-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Funktion gehört zu den Grundfunktionen eines Industriebetriebs?",
+          "concept": "Produktion",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-funktionsbereiche",
+          "materiality": "material",
+          "sample_solution": "Grundfunktionen sind Materialwirtschaft, Produktion und Absatz; Rechnungswesen und Personalwirtschaft sind Querschnittsfunktionen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Produktion",
+              "Rechnungswesen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENDPDQJ3VGM4DSDM3TZ",
+          "slug": "wfos11-bw1-funktionsbereiche-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum unterscheidet man Grund- und Querschnittsfunktionen?",
+          "concept": "Grundfunktionen erstellen die Leistung direkt, Querschnittsfunktionen unterstützen und steuern sie.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-funktionsbereiche",
+          "materiality": "material",
+          "sample_solution": "Ein Organigramm zeigt diesen funktionalen Aufbau: an der Spitze die Geschäftsleitung, darunter die Funktionsbereiche. Die fiktive Isarwerk AG fertigt Fahrräder. Ihre Materialwirtschaft kauft Rahmen und Speichen, die Produktion montiert, der Absatz verkauft an Händler. Rechnungswesen und Controlling liefern die Zahlen für die Steuerung, die Personalwirtschaft gewinnt die Beschäftigten. Wartet die Produktion oft auf Werkstoffe, müssen Materialwirtschaft und Produktion ihre Termine abstimmen."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDZZ71VJ57WCJCZSTS",
+      "atom_uri": "urn:zam:atom:01M998MENDZZ71VJ57WCJCZSTS",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw1-produktionsfaktoren",
+      "title": "Produktionsfaktoren kombinieren",
+      "domain": "bwl/unternehmensfuehrung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-produktionsfaktoren",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDX00VKFWENABRTB73"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENDS16AE6S4VQ8M32PA",
+          "slug": "wfos11-bw1-produktionsfaktoren-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Betriebsmittel?",
+          "concept": "Eine Maschine, die der Fertigung dient",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-produktionsfaktoren",
+          "materiality": "material",
+          "sample_solution": "Betriebsmittel sind die Anlagen und Werkzeuge; Rohstoffe sind Werkstoffe, die ausführende Arbeit ist ein eigener Elementarfaktor.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Maschine, die der Fertigung dient",
+              "Der Rohstoff, aus dem das Produkt entsteht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENDJENMFQR153K005A0",
+          "slug": "wfos11-bw1-produktionsfaktoren-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie entsteht Leistung aus Produktionsfaktoren?",
+          "concept": "Der dispositive Faktor Leitung kombiniert die Elementarfaktoren Betriebsmittel, Werkstoffe und ausführende Arbeit.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-produktionsfaktoren",
+          "materiality": "material",
+          "sample_solution": "Der dispositive Faktor – die Unternehmensführung – plant, entscheidet und kontrolliert den Einsatz der Elementarfaktoren; ohne ihn bleiben Maschinen und Werkstoffe ungenutzt. Die Isarwerk AG kauft Rahmen (Fremdbauteil), Schweißdraht (Hilfsstoff) und Strom (Betriebsstoff); die Monteure (ausführende Arbeit) fügen alles auf den Anlagen (Betriebsmittel) zusammen. Erst die Leitung entscheidet, wie viele Fahrräder in welcher Qualität gefertigt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDJ8BH9HDE7AEJPSDN",
+      "atom_uri": "urn:zam:atom:01M998MENDJ8BH9HDE7AEJPSDN",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw1-ziele",
+      "title": "Unternehmensziele und Nachhaltigkeit",
+      "domain": "bwl/unternehmensfuehrung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-ziele",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENDHSHBG8CX3XYJY61Y",
+          "slug": "wfos11-bw1-ziele-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet das M in SMART?",
+          "concept": "messbar",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-ziele",
+          "materiality": "material",
+          "sample_solution": "SMART steht für spezifisch, messbar, attraktiv, realistisch und terminiert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "messbar",
+              "monetär"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MEND1WCQEQX41E6W688N",
+          "slug": "wfos11-bw1-ziele-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was macht ein Unternehmensziel überprüfbar?",
+          "concept": "SMART: spezifisch, messbar, attraktiv, realistisch und terminiert; ESG und ESRS ordnen die Dimensionen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-ziele",
+          "materiality": "material",
+          "sample_solution": "Die European Sustainability Reporting Standards (ESRS) geben vor, worüber Unternehmen berichten müssen; eine doppelte Wesentlichkeitsanalyse prüft sowohl die Auswirkungen des Unternehmens auf Umwelt und Gesellschaft als auch die finanziellen Risiken durch Nachhaltigkeitsthemen. Ziele sollen SMART sein: spezifisch, messbar, attraktiv, realistisch und terminiert. ‚Wir wollen nachhaltiger werden‘ ist kein überprüfbares Ziel; ‚Wir senken den CO₂-Ausstoß je Fahrrad bis 2028 um 20 Prozent‘ schon."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDZCR5RGRK35MHC9R4",
+      "atom_uri": "urn:zam:atom:01M998MENDZCR5RGRK35MHC9R4",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw1-zielkonflikte",
+      "title": "Zielbeziehungen und Zielkonflikte",
+      "domain": "bwl/unternehmensfuehrung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-zielkonflikte",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDJ8BH9HDE7AEJPSDN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Unternehmen und Ziele",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEWMX6SHYJKXGC298R",
+          "slug": "wfos11-bw1-zielkonflikte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wenn höhere Löhne den Gewinn senken, liegt … vor.",
+          "concept": "ein Zielkonflikt",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-zielkonflikte",
+          "materiality": "material",
+          "sample_solution": "Die Erreichung des einen Ziels behindert das andere – das ist ein Zielkonflikt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein Zielkonflikt",
+              "eine Zielharmonie"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEDZDNK6YPRMNF70V4",
+          "slug": "wfos11-bw1-zielkonflikte-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie entscheidet die Führung bei Zielkonflikten?",
+          "concept": "Sie setzt begründete Prioritäten und wägt die Perspektiven ab, statt eine Kennzahl allein zu maximieren.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw1-zielkonflikte",
+          "materiality": "material",
+          "sample_solution": "In Zielkonflikten muss die Führung begründet Prioritäten setzen. Die Isarwerk AG will faire Löhne zahlen (sozial) und zugleich günstige Fahrräder anbieten (ökonomisch). Sie wählt einen Mittelweg: leicht höhere Löhne, dafür automatisierte Fertigung, die die Stückkosten senkt. Eine einzelne Kennzahl ersetzt dieses Urteil nicht; es braucht die Abwägung der Unternehmer-, Arbeitnehmer-, Konsumenten- und Staatsbürgerperspektive."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDRC4SZW7MGTEVKKKJ",
+      "atom_uri": "urn:zam:atom:01M998MENDRC4SZW7MGTEVKKKJ",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw2-abc",
+      "title": "ABC-Analyse auswerten",
+      "domain": "bwl/materialwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-abc",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEZN5J2893X1BE9FED",
+          "slug": "wfos11-bw2-abc-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Werkstoff hat einen hohen Wertanteil und einen geringen Mengenanteil. Er ist …",
+          "concept": "ein A-Gut",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-abc",
+          "materiality": "material",
+          "sample_solution": "A-Güter haben einen hohen Wert- und geringen Mengenanteil; C-Güter den umgekehrten Fall.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein A-Gut",
+              "ein C-Gut"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEVNA0CT8SGWDM0GG1",
+          "slug": "wfos11-bw2-abc-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welches Bereitstellungsprinzip folgt aus der ABC-Analyse?",
+          "concept": "A-Güter mit hohem Wertanteil eher fertigungssynchron, C-Güter mit geringem Wertanteil auf Vorrat.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-abc",
+          "materiality": "material",
+          "sample_solution": "Daraus folgt das Bereitstellungsprinzip. Teure A-Güter werden oft fertigungssynchron beschafft (Just-in-Time), weil sonst viel Kapital im Lager gebunden wäre; Just-in-Time ist aber anfällig für Lieferstörungen. Billige C-Güter beschafft man auf Vorrat, weil die Lagerkosten gering sind und eine Bevorratung die Lieferbereitschaft sichert. Die Isarwerk AG wertet eine vorgelegte Analyse aus: Rahmen (A) 70 Prozent des Werts bei 10 Prozent der Menge, Schrauben (C) 5 Prozent des Werts bei 60 Prozent der Menge – Rahmen fertigungssynchron, Schrauben auf Vorrat."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDNNBB4ABARHREM1H5",
+      "atom_uri": "urn:zam:atom:01M998MENDNNBB4ABARHREM1H5",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw2-bezugskalkulation",
+      "title": "Einstandspreis berechnen",
+      "domain": "bwl/materialwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bezugskalkulation",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEJDT5EDJQSV8J3D97",
+          "slug": "wfos11-bw2-bezugskalkulation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wovon wird das Skonto in der Bezugskalkulation abgezogen?",
+          "concept": "Vom Zieleinkaufspreis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bezugskalkulation",
+          "materiality": "material",
+          "sample_solution": "Skonto wird vom Zieleinkaufspreis (Listenpreis minus Rabatt) abgezogen; das ergibt den Bareinkaufspreis.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Zieleinkaufspreis",
+              "Vom Listenpreis"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEQF46NYDG9H54BA85",
+          "slug": "wfos11-bw2-bezugskalkulation-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie ermittelt man den Einstandspreis?",
+          "concept": "Liste minus Rabatt minus Skonto plus Bezugskosten, jeweils von der vorherigen Stufe.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bezugskalkulation",
+          "materiality": "material",
+          "sample_solution": "Beispiel der Isarwerk AG: Listeneinkaufspreis 10.000 Euro, 10 Prozent Rabatt (1.000 Euro) ergeben einen Zieleinkaufspreis von 9.000 Euro. 2 Prozent Skonto (180 Euro) ergeben einen Bareinkaufspreis von 8.820 Euro. Zuzüglich 200 Euro Bezugskosten beträgt der Einstandspreis 9.020 Euro. Rabatt und Skonto werden jeweils von der vorherigen Stufe abgezogen, nicht beide vom Listenpreis."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDFS7R8TSC4EGSR2EA",
+      "atom_uri": "urn:zam:atom:01M998MENDFS7R8TSC4EGSR2EA",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw2-bestellmenge",
+      "title": "Optimale Bestellmenge",
+      "domain": "bwl/materialwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bestellmenge",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDNNBB4ABARHREM1H5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEYEEQH6GEXW80KPK1",
+          "slug": "wfos11-bw2-bestellmenge-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was passiert mit den Lagerhaltungskosten, wenn die Bestellmenge steigt?",
+          "concept": "Sie steigen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bestellmenge",
+          "materiality": "material",
+          "sample_solution": "Größere Bestellmengen erhöhen den durchschnittlichen Lagerbestand und damit die Lagerhaltungskosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie steigen",
+              "Sie sinken"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENESFWV3T0EFMJ3WJWD",
+          "slug": "wfos11-bw2-bestellmenge-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum gibt es eine optimale Bestellmenge?",
+          "concept": "Weil Bestellkosten mit der Menge sinken und Lagerkosten steigen; das Minimum der Gesamtkosten ist das Optimum.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-bestellmenge",
+          "materiality": "material",
+          "sample_solution": "Rechnerisch liefert die Andler-Formel das Optimum: Bestellmenge = Wurzel aus (200 · Jahresbedarf · Bestellkosten je Bestellung) / (Einstandspreis · Lagerhaltungssatz in Prozent). Beispiel: Jahresbedarf 2.000 Stück, Bestellkosten 50 Euro, Einstandspreis 10 Euro, Lagerhaltungssatz 20 Prozent ergeben Wurzel(20.000.000 / 200) = Wurzel(100.000) ≈ 316,23 Stück. Tabellarisch und grafisch zeigt sich dasselbe Minimum, wenn man Bestell- und Lagerkosten für verschiedene Mengen addiert."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDJZ8FVDPTWK7EJZEX",
+      "atom_uri": "urn:zam:atom:01M998MENDJZ8FVDPTWK7EJZEX",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw2-nutzwertanalyse",
+      "title": "Lieferanten bewerten",
+      "domain": "bwl/materialwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-nutzwertanalyse",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEN719E9NMT7G10KN3",
+          "slug": "wfos11-bw2-nutzwertanalyse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wird der Nutzwert eines Lieferanten berechnet?",
+          "concept": "Als gewichtete Punktesumme",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-nutzwertanalyse",
+          "materiality": "material",
+          "sample_solution": "Der Nutzwert ist die Summe aus (Punkte · Gewicht) / 100; die Gewichte spiegeln die Bedeutung der Kriterien.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als gewichtete Punktesumme",
+              "Als reine Punktesumme ohne Gewichte"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEDM2T67VQPE6RF40H",
+          "slug": "wfos11-bw2-nutzwertanalyse-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie macht die Nutzwertanalyse Lieferanten vergleichbar?",
+          "concept": "Sie gewichtet Kriterien und Punkte zu einem Nutzwert und bezieht ESG-Kriterien ein.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-nutzwertanalyse",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Kriterien Preis (Gewicht 40), Qualität (35), Lieferzeit (25). Lieferant A erhält die Punkte 8, 6 und 7; sein Nutzwert ist (8·40 + 6·35 + 7·25)/100 = (320 + 210 + 175)/100 = 7,05. Die Beschaffungsmarktanalyse nutzt eine Lieferanten-Matrix und bezieht ESG-Kriterien ein, etwa Umweltverschmutzung und Arbeitsbedingungen. Ein Lieferant mit niedrigem Preis, aber schlechten Arbeitsbedingungen kann im Nutzwert hinter einem teureren, nachhaltigen Anbieter zurückbleiben."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDRJFYDDMH1BY5YAH0",
+      "atom_uri": "urn:zam:atom:01M998MENDRJFYDDMH1BY5YAH0",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw2-lagerkennzahlen",
+      "title": "Lagerhaltung analysieren",
+      "domain": "bwl/materialwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-lagerkennzahlen",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDFS7R8TSC4EGSR2EA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Material beschaffen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEYNZDAKJ6CKB0W4S7",
+          "slug": "wfos11-bw2-lagerkennzahlen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Eine hohe Lagerumschlagshäufigkeit bedeutet …",
+          "concept": "der Bestand wird oft verbraucht und ersetzt",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-lagerkennzahlen",
+          "materiality": "material",
+          "sample_solution": "Eine hohe Umschlagshäufigkeit heißt, dass der Bestand häufig verbraucht und erneuert wird – die Lagerdauer ist kurz.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Bestand wird oft verbraucht und ersetzt",
+              "der Bestand liegt sehr lange"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEVDCGMY96APGHHPNE",
+          "slug": "wfos11-bw2-lagerkennzahlen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigen die Lagerkennzahlen?",
+          "concept": "Durchschnittlicher Bestand, Umschlagshäufigkeit und Lagerdauer messen die Kapitalbindung im Lager.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw2-lagerkennzahlen",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Anfangsbestand 20.000 Euro, Endbestand 10.000 Euro, Jahresverbrauch 60.000 Euro. Durchschnittlicher Bestand = 15.000 Euro, Lagerumschlagshäufigkeit = 60.000 / 15.000 = 4, durchschnittliche Lagerdauer = 360 / 4 = 90 Tage. Eine lange Lagerdauer bindet Kapital und kostet. Maßnahmen zur Verbesserung sind Just-in-Time, kleinere Bestellmengen, ein Abbau von Sicherheitsbeständen oder die Straffung des Sortiments – jeweils abgewogen gegen die Lieferbereitschaft."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDGADW4JYWKCGV5HZH",
+      "atom_uri": "urn:zam:atom:01M998MENDGADW4JYWKCGV5HZH",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-rechnungskreise",
+      "title": "Externes und internes Rechnungswesen",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-rechnungskreise",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENET8QJAC8A82KWB049",
+          "slug": "wfos11-bw3-rechnungskreise-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer ist der wichtigste Adressat des externen Rechnungswesens?",
+          "concept": "Gläubiger und Investoren",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-rechnungskreise",
+          "materiality": "material",
+          "sample_solution": "Das externe Rechnungswesen informiert Außenstehende wie Gläubiger, Investoren und das Finanzamt; das interne richtet sich an das Management.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gläubiger und Investoren",
+              "Die Produktionsleitung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEDTG3Z4WK509MY1AC",
+          "slug": "wfos11-bw3-rechnungskreise-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worin unterscheiden sich externes und internes Rechnungswesen?",
+          "concept": "Extern rechenschaftet nach Gesetz für Außenstehende, intern steuert das Management mit Kosten und Leistungen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-rechnungskreise",
+          "materiality": "material",
+          "sample_solution": "Das interne Rechnungswesen (Kosten- und Leistungsrechnung) liefert dem Management Zahlen für Planung, Steuerung und Kontrolle. Es ist nicht an gesetzliche Gliederungen gebunden, kann zukunftsbezogen rechnen und nutzt Begriffe wie Kosten und Leistungen statt Aufwendungen und Erträge. Beide Kreise nutzen dieselben Grunddaten, stellen sie aber unterschiedlich zusammen: Die Isarwerk AG erstellt aus der Buchführung die Bilanz für die Gläubiger und aus derselben Datenbasis die Kalkulation für die eigene Preisentscheidung."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDGS02YK35Z4EQSBJF",
+      "atom_uri": "urn:zam:atom:01M998MENDGS02YK35Z4EQSBJF",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-bilanz",
+      "title": "Bilanz einer Aktiengesellschaft",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDGADW4JYWKCGV5HZH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEDTWSN0XR5NN0GD9M",
+          "slug": "wfos11-bw3-bilanz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt die Passivseite der Bilanz?",
+          "concept": "Die Mittelherkunft",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanz",
+          "materiality": "material",
+          "sample_solution": "Die Passivseite zeigt die Mittelherkunft: Eigenkapital, Rückstellungen und Verbindlichkeiten; die Aktivseite die Mittelverwendung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Mittelherkunft",
+              "Die Mittelverwendung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEZJJ6Z2T23V5WP32S",
+          "slug": "wfos11-bw3-bilanz-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist die Bilanz immer ausgeglichen?",
+          "concept": "Weil jede Mittelverwendung (Aktiva) eine Mittelherkunft (Passiva) hat.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanz",
+          "materiality": "material",
+          "sample_solution": "Die Bilanzgleichung lautet Aktiva = Passiva; sie gilt immer, weil jede Mittelverwendung eine Herkunft hat. Beispiel der Isarwerk AG: Aktiva 500.000 Euro (Anlagevermögen 300.000 + Umlaufvermögen 200.000) stehen Passiva von 500.000 Euro gegenüber (Eigenkapital 200.000 + Rückstellungen 50.000 + Verbindlichkeiten 250.000). Fehlt eine Größe, lässt sie sich aus der Gleichung bestimmen."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND28KEB37RXW0ETFFQ",
+      "atom_uri": "urn:zam:atom:01M998MEND28KEB37RXW0ETFFQ",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-bilanzveraenderungen",
+      "title": "Vier Arten der Bilanzveränderung",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanzveraenderungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDGS02YK35Z4EQSBJF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE5QYZFZPJYEQ8T1AC",
+          "slug": "wfos11-bw3-bilanzveraenderungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Kauf auf Ziel ist eine …",
+          "concept": "Aktiv-Passiv-Mehrung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanzveraenderungen",
+          "materiality": "material",
+          "sample_solution": "Beim Kauf auf Ziel steigen ein Aktivposten (Vorräte) und ein Passivposten (Verbindlichkeiten) – die Bilanz verlängert sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktiv-Passiv-Mehrung",
+              "Aktiv-Passiv-Minderung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEYB4H52VY8KARP0ZF",
+          "slug": "wfos11-bw3-bilanzveraenderungen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Bilanzveränderung ändert die Bilanzsumme?",
+          "concept": "Nur Aktiv-Passiv-Minderung und -Mehrung; Aktiv- und Passivtausch lassen sie gleich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-bilanzveraenderungen",
+          "materiality": "material",
+          "sample_solution": "Bei der Aktiv-Passiv-Minderung fallen ein Aktiv- und ein Passivposten (Zahlung einer Verbindlichkeit per Bank); die Bilanz verkürzt sich. Bei der Aktiv-Passiv-Mehrung steigen ein Aktiv- und ein Passivposten (Kauf auf Ziel); die Bilanz verlängert sich. Beispiel: Die Isarwerk AG begleicht eine Lieferantenschuld von 20.000 Euro per Bank – Bank und Verbindlichkeiten sinken, die Bilanzsumme schrumpft um 20.000 Euro."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDANKQCSRR89DDCW8R",
+      "atom_uri": "urn:zam:atom:01M998MENDANKQCSRR89DDCW8R",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-erfolgswirksam",
+      "title": "Erfolgsneutral und erfolgswirksam",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-erfolgswirksam",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MEND28KEB37RXW0ETFFQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE53Z68TDKMQ167GFJ",
+          "slug": "wfos11-bw3-erfolgswirksam-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vorgang ist erfolgswirksam?",
+          "concept": "Die Zahlung von Löhnen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-erfolgswirksam",
+          "materiality": "material",
+          "sample_solution": "Löhne sind ein Aufwand und ändern den Gewinn; Darlehensaufnahme und Aktivtausch sind erfolgsneutral.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahlung von Löhnen",
+              "Die Aufnahme eines Bankdarlehens"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENETYXH5QGCQVEE8QGT",
+          "slug": "wfos11-bw3-erfolgswirksam-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was macht einen Geschäftsvorfall erfolgswirksam?",
+          "concept": "Er erzeugt einen Aufwand oder Ertrag und ändert damit Gewinn und Eigenkapital.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-erfolgswirksam",
+          "materiality": "material",
+          "sample_solution": "Erfolgswirksame Vorgänge wirken auf die Gewinn- und Verlustrechnung und über den Jahresüberschuss auf das Eigenkapital der Bilanz. Beispiel: Die Isarwerk AG verkauft Fahrräder für 50.000 Euro (Ertrag, erfolgswirksam, Gewinn steigt) und zahlt Löhne von 20.000 Euro (Aufwand, erfolgswirksam, Gewinn sinkt). Die bloße Aufnahme eines Bankdarlehens über 30.000 Euro ist dagegen erfolgsneutral: Bank und Verbindlichkeiten steigen, der Gewinn bleibt unberührt."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDKS04QXZGHCDVDFZX",
+      "atom_uri": "urn:zam:atom:01M998MENDKS04QXZGHCDVDFZX",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-guv",
+      "title": "GuV im Umsatzkostenverfahren",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDGADW4JYWKCGV5HZH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEF00J2AE65QW422EP",
+          "slug": "wfos11-bw3-guv-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ergibt Umsatzerlöse minus Herstellungskosten?",
+          "concept": "Das Bruttoergebnis vom Umsatz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv",
+          "materiality": "material",
+          "sample_solution": "Umsatzerlöse minus Herstellungskosten ergeben das Bruttoergebnis vom Umsatz; der Jahresüberschuss steht erst nach allen Kosten und Steuern.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Bruttoergebnis vom Umsatz",
+              "Den Jahresüberschuss"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENECFZR272CD4XVHWRX",
+          "slug": "wfos11-bw3-guv-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie führt die GuV vom Umsatz zum Jahresüberschuss?",
+          "concept": "Über Brutto- und Betriebsergebnis, plus Finanzergebnis, minus Steuern.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv",
+          "materiality": "material",
+          "sample_solution": "Das Finanzergebnis (etwa Zinserträge minus Zinsaufwand) wird hinzugerechnet; nach Abzug der Steuern vom Einkommen und Ertrag bleibt der Jahresüberschuss oder Jahresfehlbetrag. Beispiel: Umsatzerlöse 1.000.000, Herstellungskosten 600.000 ergeben ein Bruttoergebnis von 400.000 Euro; minus Vertrieb 80.000 und Verwaltung 120.000, plus sonstige Erträge 20.000, minus sonstige Aufwendungen 10.000 ergibt ein Betriebsergebnis von 210.000 Euro; plus Finanzergebnis −10.000 und minus Steuern 50.000 bleibt ein Jahresüberschuss von 150.000 Euro. Wesentliche Einflussfaktoren sind Absatzmenge, Preise und die Kostenstruktur."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDDQGDV5S4BZADS2GV",
+      "atom_uri": "urn:zam:atom:01M998MENDDQGDV5S4BZADS2GV",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-guv-bilanz",
+      "title": "GuV und Bilanz im Zusammenhang",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv-bilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDKS04QXZGHCDVDFZX"
+        },
+        {
+          "atom_id": "01M998MENDGS02YK35Z4EQSBJF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEE2Z726VWZSP1SPRD",
+          "slug": "wfos11-bw3-guv-bilanz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wirkt ein Jahresüberschuss auf die Bilanz?",
+          "concept": "Er erhöht das Eigenkapital",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv-bilanz",
+          "materiality": "material",
+          "sample_solution": "Der Jahresüberschuss erhöht das Eigenkapital; eine Ausschüttung mindert es wieder.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er erhöht das Eigenkapital",
+              "Er erhöht die Verbindlichkeiten"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEM26VTNNS07XM0S1B",
+          "slug": "wfos11-bw3-guv-bilanz-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verbindet die GuV die Bilanzen zweier Stichtage?",
+          "concept": "Der Jahresüberschuss erhöht das Eigenkapital, eine Ausschüttung mindert es.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-guv-bilanz",
+          "materiality": "material",
+          "sample_solution": "Die Eigenkapitalentwicklung lautet: Anfangs-Eigenkapital + Jahresüberschuss − Ausschüttung = End-Eigenkapital. Beispiel: Die Isarwerk AG startet mit 200.000 Euro Eigenkapital, erzielt einen Jahresüberschuss von 150.000 Euro und schüttet 50.000 Euro aus; das End-Eigenkapital beträgt 300.000 Euro. So erklärt die GuV, warum sich das Eigenkapital zwischen zwei Bilanzstichtagen verändert hat."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDQAB85WHM3G9YMA5E",
+      "atom_uri": "urn:zam:atom:01M998MENDQAB85WHM3G9YMA5E",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw3-umsatzsteuer",
+      "title": "Umsatzsteuer und Vorsteuer",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-umsatzsteuer",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDGADW4JYWKCGV5HZH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Bilanz und GuV analysieren",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE3JWYQRRK0QNM6CQF",
+          "slug": "wfos11-bw3-umsatzsteuer-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer trägt die Umsatzsteuer wirtschaftlich?",
+          "concept": "Der Endverbraucher",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-umsatzsteuer",
+          "materiality": "material",
+          "sample_solution": "Die Umsatzsteuer ist eine indirekte Steuer; das Unternehmen führt sie nur ab, wirtschaftlich trägt sie der Endverbraucher.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Endverbraucher",
+              "Das Unternehmen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE0VVA6YP4FSQ13TEP",
+          "slug": "wfos11-bw3-umsatzsteuer-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum trägt das Unternehmen die Umsatzsteuer nicht selbst?",
+          "concept": "Es hebt sie vom Kunden ein und führt nach Vorsteuerabzug die Zahllast ab; der Endverbraucher trägt sie.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw3-umsatzsteuer",
+          "materiality": "material",
+          "sample_solution": "Der Rechnungsbetrag (brutto) besteht aus Warenwert (netto) und Umsatzsteuer. Der Regelsatz beträgt 19 Prozent, der ermäßigte Satz 7 Prozent (etwa für Lebensmittel und Bücher). Beispiel: Warenwert 1.000 Euro, 19 Prozent Umsatzsteuer sind 190 Euro, der Rechnungsbetrag beträgt 1.190 Euro. Aus einem Bruttopreis lässt sich der Nettowert durch Division durch 1,19 zurückrechnen."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDFHCHM3Z7GG8B8B0D",
+      "atom_uri": "urn:zam:atom:01M998MENDFHCHM3Z7GG8B8B0D",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-abgrenzung",
+      "title": "Kosten, Leistungen, Aufwendungen, Erträge",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abgrenzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDGADW4JYWKCGV5HZH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEDQ29N6RZVFMRG8C1",
+          "slug": "wfos11-bw4-abgrenzung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was sind Zusatzkosten?",
+          "concept": "Kosten ohne entsprechenden Aufwand",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abgrenzung",
+          "materiality": "material",
+          "sample_solution": "Zusatzkosten wie der kalkulatorische Unternehmerlohn haben keinen entsprechenden Aufwand in der Finanzbuchhaltung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kosten ohne entsprechenden Aufwand",
+              "Aufwendungen ohne Kostencharakter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEQ3H1VWY6TF07MP7F",
+          "slug": "wfos11-bw4-abgrenzung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum weichen Betriebs- und Gesamtergebnis voneinander ab?",
+          "concept": "Weil Anders- und Zusatzkosten sowie neutrale Posten intern und extern unterschiedlich bewertet werden.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abgrenzung",
+          "materiality": "material",
+          "sample_solution": "Neutrale Aufwendungen und Erträge (betriebsfremd, außerordentlich oder periodenfremd) sind keine Kosten oder Leistungen. Beispiel: Eine Maschine mit Wiederbeschaffungswert 100.000 Euro und 10 Jahren Nutzungsdauer hat eine kalkulatorische Abschreibung von 10.000 Euro; die buchmäßige Abschreibung von den Anschaffungskosten 80.000 Euro beträgt 8.000 Euro – die Differenz von 2.000 Euro sind Anderskosten. Kalkulatorische Zinsen auf das Durchschnittskapital (100.000/2 · 5 Prozent) betragen 2.500 Euro. So erklären sich die unterschiedlichen Zielsetzungen: Das Betriebsergebnis steuert intern, das Gesamtergebnis rechenschaftet extern."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDRFBDNZ7QBE89HFYJ",
+      "atom_uri": "urn:zam:atom:01M998MENDRFBDNZ7QBE89HFYJ",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-kostenarten",
+      "title": "Einzelkosten und Gemeinkosten",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kostenarten",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDFHCHM3Z7GG8B8B0D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEMNDA4VDHA6VWPYD0",
+          "slug": "wfos11-bw4-kostenarten-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kosten sind Gemeinkosten?",
+          "concept": "Die Miete der Fertigungshalle",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kostenarten",
+          "materiality": "material",
+          "sample_solution": "Die Hallenmiete ist nur mittelbar zurechenbar (Gemeinkosten); Rohstoff und Akkordlohn sind Einzelkosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Miete der Fertigungshalle",
+              "Der Rohstoff, der ins Produkt eingeht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENES7EE2X1S7WWEWKDN",
+          "slug": "wfos11-bw4-kostenarten-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie werden Gemeinkosten verrechnet?",
+          "concept": "Über Zuschlagssätze, weil sie dem Kostenträger nur mittelbar zurechenbar sind.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kostenarten",
+          "materiality": "material",
+          "sample_solution": "Sondereinzelkosten sind gesondert zurechenbar: Sondereinzelkosten der Fertigung (etwa Modelle und Vorrichtungen für einen Auftrag) und Sondereinzelkosten des Vertriebs (etwa Verpackung, Fracht und Provision je Auftrag). Beispiel: Für einen Auftrag fallen 5.000 Euro Materialeinzelkosten und 3.000 Euro Fertigungseinzelkosten an (Einzelkosten 8.000 Euro), dazu 2.000 Euro Gemeinkosten und 500 Euro Sondereinzelkosten. Die Einzelkosten gehen direkt in die Kalkulation ein, die Gemeinkosten über Zuschläge."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND2TYR3QHVZF6QNSDX",
+      "atom_uri": "urn:zam:atom:01M998MEND2TYR3QHVZF6QNSDX",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-bab",
+      "title": "Betriebsabrechnungsbogen",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-bab",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDRFBDNZ7QBE89HFYJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEY2TKD1NW9J2DWKNY",
+          "slug": "wfos11-bw4-bab-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet sich der Materialgemeinkostenzuschlagssatz?",
+          "concept": "Materialgemeinkosten / Materialeinzelkosten · 100",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-bab",
+          "materiality": "material",
+          "sample_solution": "Der Materialgemeinkostenzuschlag bezieht die Materialgemeinkosten auf die Materialeinzelkosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Materialgemeinkosten / Materialeinzelkosten · 100",
+              "Materialeinzelkosten / Materialgemeinkosten · 100"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE6D7815SMPR3PKV42",
+          "slug": "wfos11-bw4-bab-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was leistet der Betriebsabrechnungsbogen?",
+          "concept": "Er verteilt Gemeinkosten über Schlüssel auf Kostenstellen und ermittelt Zuschlagssätze.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-bab",
+          "materiality": "material",
+          "sample_solution": "Aus den Gemeinkosten je Kostenstelle und einer Bezugsgröße ergibt sich der Zuschlagssatz: Gemeinkosten / Bezugsgröße · 100. Materialgemeinkostenzuschlag = MGK / Materialeinzelkosten, Fertigungsgemeinkostenzuschlag = FGK / Fertigungseinzelkosten (lohnabhängig) oder FGK / Maschinenstunden (maschinenabhängig), Verwaltungs- und Vertriebsgemeinkostenzuschlag jeweils bezogen auf die Herstellkosten. Beispiel: Materialgemeinkosten 20.000 Euro bei Materialeinzelkosten 100.000 Euro ergeben einen Zuschlagssatz von 20 Prozent. Die Fertigungsgemeinkosten werden differenziert in lohn- und maschinenabhängige Kosten erfasst."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDE6GY1T5QSAC9V4DB",
+      "atom_uri": "urn:zam:atom:01M998MENDE6GY1T5QSAC9V4DB",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-maschinenstundensatz",
+      "title": "Maschinenkosten und Stundensatz",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-maschinenstundensatz",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDFHCHM3Z7GG8B8B0D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENECNXTCFPFRQCBNJT7",
+          "slug": "wfos11-bw4-maschinenstundensatz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wovon wird die kalkulatorische Abschreibung der Maschine berechnet?",
+          "concept": "Vom Wiederbeschaffungswert",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-maschinenstundensatz",
+          "materiality": "material",
+          "sample_solution": "Die kalkulatorische Abschreibung wird vom Wiederbeschaffungswert berechnet, nicht von den Anschaffungskosten oder dem Buchwert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Wiederbeschaffungswert",
+              "Vom Buchwert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEQXPXAMZNJV9XNS20",
+          "slug": "wfos11-bw4-maschinenstundensatz-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum verrechnet man Maschinenkosten je Stunde?",
+          "concept": "Damit jedes Produkt die von ihm beanspruchte Maschinenzeit verursachungsgerecht trägt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-maschinenstundensatz",
+          "materiality": "material",
+          "sample_solution": "Der Maschinenstundensatz ist die Summe der Maschinenkosten geteilt durch die Maschinenlaufstunden. Beispiel: Wiederbeschaffungswert 120.000 Euro, Nutzungsdauer 8 Jahre ergeben eine kalkulatorische Abschreibung von 15.000 Euro; bei 6 Prozent Zins sind die kalkulatorischen Zinsen 3.600 Euro. Mit Raumkosten 2.000, Energie 3.000, Instandhaltung 4.000 und sonstigen 1.000 Euro summieren sich 28.600 Euro; bei 1.600 Laufstunden beträgt der Stundensatz 17,88 Euro."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND95VHCVAF6AACAVKK",
+      "atom_uri": "urn:zam:atom:01M998MEND95VHCVAF6AACAVKK",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-abweichungen",
+      "title": "Vorkalkulation und Istkosten",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abweichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MEND2TYR3QHVZF6QNSDX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE8F0D32RPKPS6V5EK",
+          "slug": "wfos11-bw4-abweichungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie entstehen die Sollgemeinkosten der Vorkalkulation?",
+          "concept": "Bezugsgröße mal Zuschlagssatz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abweichungen",
+          "materiality": "material",
+          "sample_solution": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · Zuschlagssatz; die Istkosten werden erst später verglichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bezugsgröße mal Zuschlagssatz",
+              "Istkosten mal Zuschlagssatz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEHYNPW7E79RMZDGXA",
+          "slug": "wfos11-bw4-abweichungen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigt eine Kostenabweichung?",
+          "concept": "Die Differenz zwischen Ist- und Sollgemeinkosten, analysiert nach Verbrauchs- und Beschäftigungsursachen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-abweichungen",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Ein Fertigungsgemeinkostenzuschlag von 20 Prozent auf Fertigungseinzelkosten von 100.000 Euro ergibt Sollgemeinkosten von 20.000 Euro. Fallen tatsächlich 22.000 Euro an, beträgt die Abweichung +2.000 Euro (+10 Prozent). Solche Abweichungen werden analysiert: Eine Verbrauchsabweichung entsteht durch Mehrverbrauch bei gleicher Beschäftigung, eine Beschäftigungsabweichung durch abweichende Auslastung. Die Analyse mit Normalkosten macht die Ursachen sichtbar und steuert gegen."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDN8ADAPDJJJ1ZRGT0",
+      "atom_uri": "urn:zam:atom:01M998MENDN8ADAPDJJJ1ZRGT0",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-erfolg",
+      "title": "Kostenträgerzeitrechnung",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-erfolg",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDFHCHM3Z7GG8B8B0D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEJQVPPJ1S308ZBHTP",
+          "slug": "wfos11-bw4-erfolg-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört zur Gesamtleistung der kurzfristigen Erfolgsrechnung?",
+          "concept": "Umsatzerlöse plus Bestandsveränderungen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-erfolg",
+          "materiality": "material",
+          "sample_solution": "Die Gesamtleistung umfasst Umsatzerlöse, Bestandsveränderungen und aktivierte Eigenleistungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Umsatzerlöse plus Bestandsveränderungen",
+              "Nur die Umsatzerlöse"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE0Q9E4457B4ADMB3S",
+          "slug": "wfos11-bw4-erfolg-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ermittelt die Kostenträgerzeitrechnung?",
+          "concept": "Den Periodenerfolg aus Gesamtleistung minus Gesamtkosten, vorkalkuliert und tatsächlich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-erfolg",
+          "materiality": "material",
+          "sample_solution": "Man rechnet vorkalkuliert mit Normalkosten und tatsächlich mit Istkosten; die Differenz zeigt die Abweichung. Beispiel: Umsatzerlöse 500.000 Euro plus Bestandsveränderung 20.000 Euro ergeben eine Gesamtleistung von 520.000 Euro; minus Gesamtkosten 450.000 Euro beträgt das Betriebsergebnis 70.000 Euro. Bestandsmehrungen erhöhen die Leistung, Bestandsminderungen mindern sie, weil produzierte, aber nicht verkaufte Erzeugnisse im Lager bleiben."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND0KNY020MXT36MC8V",
+      "atom_uri": "urn:zam:atom:01M998MEND0KNY020MXT36MC8V",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-bw4-kalkulation",
+      "title": "Angebotskalkulation",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kalkulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDRFBDNZ7QBE89HFYJ"
+        },
+        {
+          "atom_id": "01M998MEND2TYR3QHVZF6QNSDX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Vollkostenrechnung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEHYXNHCR3PH3HE4NJ",
+          "slug": "wfos11-bw4-kalkulation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie sind Kundenskonto und Kundenrabatt in der Angebotskalkulation zu rechnen?",
+          "concept": "Im Hundert",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kalkulation",
+          "materiality": "material",
+          "sample_solution": "Skonto und Rabatt sind im Hundert: der Barverkaufspreis ist die Basis nach Abzug, man teilt durch (100 − Satz).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Hundert",
+              "Vom Hundert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE2H9HF2WJT9B6PTD9",
+          "slug": "wfos11-bw4-kalkulation-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie entsteht der Listenverkaufspreis?",
+          "concept": "Aus Selbstkosten plus Gewinn, zuzüglich Skonto und Rabatt im Hundert.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=bw4-kalkulation",
+          "materiality": "material",
+          "sample_solution": "Auf die Selbstkosten wird der Gewinnzuschlag gerechnet; das ergibt den Barverkaufspreis. Kundenskonto und Kundenrabatt sind im Hundert zu rechnen: Der Barverkaufspreis wird durch (100 − Skontosatz) und das Ergebnis durch (100 − Rabattsatz) geteilt, jeweils mal 100, bis der Listenverkaufspreis erreicht ist. Die Rückwärtskalkulation geht vom gegebenen Listenpreis zurück zu den Materialeinzelkosten, die Differenzkalkulation ermittelt bei gegebenem Listenpreis und Selbstkosten den Gewinn. Eine Tabellenkalkulationssoftware unterstützt diese Rechnung; das Labor dieses Pakets ist ein solches digitales Hilfsmittel."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDV6C0FQ63ET57JJV4",
+      "atom_uri": "urn:zam:atom:01M998MENDV6C0FQ63ET57JJV4",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw1-knappheit",
+      "title": "Knappheit und ökonomisches Prinzip",
+      "domain": "vwl/grundlagen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-knappheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEW8QTRQR36ETAXHHY",
+          "slug": "wfos11-vw1-knappheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was sind Opportunitätskosten?",
+          "concept": "Der entgangene beste Vorteil der nicht gewählten Alternative",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-knappheit",
+          "materiality": "material",
+          "sample_solution": "Opportunitätskosten sind der entgangene Nutzen der besten nicht gewählten Alternative, nicht die Geldkosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der entgangene beste Vorteil der nicht gewählten Alternative",
+              "Die Geldkosten einer Wahl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEPBN8JBQRJ2876JVJ",
+          "slug": "wfos11-vw1-knappheit-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum hat jede Wahl Opportunitätskosten?",
+          "concept": "Weil knappe Mittel den entgangenen besten Vorteil der nicht gewählten Alternative kosten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-knappheit",
+          "materiality": "material",
+          "sample_solution": "Jede Wahl hat Opportunitätskosten: den entgangenen Vorteil der besten nicht gewählten Alternative. Beispiel: Du hast 50 Euro und kannst ein Buch (Nutzen 40) oder ein Spiel (Nutzen 60) kaufen. Wählst du das Buch, sind die Opportunitätskosten 60 – der entgangene Nutzen des Spiels. Eine Kosten-Nutzen-Analyse wägt Vorteile und Kosten ab; das Prinzip der Nachhaltigkeit verlangt, auch ökologische und soziale Folgen einzubeziehen, nicht nur den eigenen kurzfristigen Nutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDAE87HJCK1K089YBY",
+      "atom_uri": "urn:zam:atom:01M998MENDAE87HJCK1K089YBY",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw1-konsum",
+      "title": "Reflektiert konsumieren",
+      "domain": "vwl/grundlagen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-konsum",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDV6C0FQ63ET57JJV4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEY9JWWKERFTWJDGX0",
+          "slug": "wfos11-vw1-konsum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet reflektierten Konsum?",
+          "concept": "Das Hinterfragen der eigenen Kaufentscheidung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-konsum",
+          "materiality": "material",
+          "sample_solution": "Reflektierter Konsum prüft die eigene Entscheidung nach Bedarf, Budget, Werten und Folgen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Hinterfragen der eigenen Kaufentscheidung",
+              "Den Kauf des billigsten Guts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE7957K7KP180ZQ71X",
+          "slug": "wfos11-vw1-konsum-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was heißt reflektiert konsumieren?",
+          "concept": "Die eigene Kaufentscheidung nach Bedarf, Budget, Werten und Folgen hinterfragen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-konsum",
+          "materiality": "material",
+          "sample_solution": "Reflektierter Konsum heißt, die eigenen Entscheidungen zu hinterfragen: Brauche ich das Gut, passt es zu meinem Budget und meinen Werten, welche ökologischen und sozialen Folgen hat es? Die Isarwerk-Kundin prüft vor einem Kauf, ob ein günstiges Angebot wirklich ihren Präferenzen entspricht oder nur ein Impuls ist. Wer seine Konsumentscheidungen an persönlichen Zielen und Nachhaltigkeit ausrichtet, handelt bewusster als ein reiner Impulskäufer."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDV06TZGPX6WE4CPT2",
+      "atom_uri": "urn:zam:atom:01M998MENDV06TZGPX6WE4CPT2",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw1-arbeitsteilung",
+      "title": "Arbeitsteilung und ihre Folgen",
+      "domain": "vwl/grundlagen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-arbeitsteilung",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDV6C0FQ63ET57JJV4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEZYG6T48WMPCPSTPN",
+          "slug": "wfos11-vw1-arbeitsteilung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum steigert Arbeitsteilung die Produktivität?",
+          "concept": "Durch Spezialisierung, Übung und Zeitersparnis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-arbeitsteilung",
+          "materiality": "material",
+          "sample_solution": "Spezialisierung bringt Übung, Zeitersparnis und Maschineneinsatz und steigert so die Produktivität.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Spezialisierung, Übung und Zeitersparnis",
+              "Durch höhere Löhne"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE3971YCDBCJ6X0AHH",
+          "slug": "wfos11-vw1-arbeitsteilung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche zwei Seiten hat Arbeitsteilung?",
+          "concept": "Sie steigert Produktivität und Wohlstand, schafft aber Abhängigkeit und Strukturwandel.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-arbeitsteilung",
+          "materiality": "material",
+          "sample_solution": "Doch Arbeitsteilung hat Risiken: Abhängigkeit von anderen (fällt ein Lieferant aus, steht die Produktion still), Strukturwandel (Berufe verschwinden), Monotonie der Arbeit und Verletzlichkeit bei Störungen. Die Isarwerk AG bezieht Speichen von einem einzigen Zulieferer – das ist effizient, aber riskant. Chancen (Wohlstand, Vielfalt, Effizienz) und Risiken (Abhängigkeit, Wandel) müssen gegeneinander abgewogen werden."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND2ABM5VXMY5EPAQSZ",
+      "atom_uri": "urn:zam:atom:01M998MEND2ABM5VXMY5EPAQSZ",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw1-wirtschaftsordnungen",
+      "title": "Wirtschaftsordnungen im Vergleich",
+      "domain": "vwl/grundlagen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-wirtschaftsordnungen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Ökonomisches Denken",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEZZVM1SCAJH7CQA09",
+          "slug": "wfos11-vw1-wirtschaftsordnungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet die Soziale Marktwirtschaft?",
+          "concept": "Markt plus Wettbewerbsschutz und sozialer Ausgleich",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-wirtschaftsordnungen",
+          "materiality": "material",
+          "sample_solution": "Die Soziale Marktwirtschaft verbindet den freien Markt mit Wettbewerbsschutz und sozialem Ausgleich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Markt plus Wettbewerbsschutz und sozialer Ausgleich",
+              "Reine staatliche Planung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEY9YMWE1YRVP27E3Z",
+          "slug": "wfos11-vw1-wirtschaftsordnungen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was kennzeichnet die Soziale Marktwirtschaft?",
+          "concept": "Freier Markt mit Wettbewerbsschutz und sozialem Ausgleich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw1-wirtschaftsordnungen",
+          "materiality": "material",
+          "sample_solution": "Die Soziale Marktwirtschaft – die Wirtschaftsordnung der Bundesrepublik Deutschland – verbindet den freien Markt mit sozialem Ausgleich: Wettbewerb und Privateigentum bleiben, der Staat schützt den Wettbewerb (Kartellverbot) und federt soziale Härten ab (Sozialpolitik, Arbeitnehmerrechte). Sie soll die Effizienz des Marktes mit sozialer Gerechtigkeit verbinden. Im Vergleich schneidet die reine freie Marktwirtschaft bei der Effizienz, aber nicht beim sozialen Schutz gut ab; die Zentralverwaltungswirtschaft plant, erstickt aber Initiative und Wettbewerb."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDXANPN491XW32MSY9",
+      "atom_uri": "urn:zam:atom:01M998MENDXANPN491XW32MSY9",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw2-nachfrage",
+      "title": "Nachfrage und Elastizität",
+      "domain": "vwl/mikrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-nachfrage",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDV6C0FQ63ET57JJV4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEH5QRC09XK9ESXQXD",
+          "slug": "wfos11-vw2-nachfrage-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Gut hat eine Preiselastizität von −0,5. Die Nachfrage ist …",
+          "concept": "unelastisch",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-nachfrage",
+          "materiality": "material",
+          "sample_solution": "Ist der Betrag der Elastizität kleiner als 1, reagiert die Menge schwächer als der Preis – unelastisch.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "unelastisch",
+              "elastisch"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEC8N9EGYY460JXKY2",
+          "slug": "wfos11-vw2-nachfrage-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was misst die Preiselastizität der Nachfrage?",
+          "concept": "Die Stärke der Mengenreaktion auf eine Preisänderung, in Prozent der Menge je Prozent des Preises.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-nachfrage",
+          "materiality": "material",
+          "sample_solution": "Die Preiselastizität misst die Stärke der Reaktion: Prozentänderung der Menge geteilt durch Prozentänderung des Preises. Ist der Betrag größer als 1, ist die Nachfrage elastisch, kleiner als 1 unelastisch. Beispiel: Steigt der Preis um 10 Prozent und sinkt die Menge um 20 Prozent, ist die Elastizität −20/10 = −2 (elastisch). Die Einkommenselastizität (Mengenänderung / Einkommensänderung) unterscheidet superiore Güter (positiv, Nachfrage steigt mit Einkommen) und inferiore Güter (negativ, Nachfrage sinkt mit Einkommen)."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDEC0S1DAP2Y7XNWQM",
+      "atom_uri": "urn:zam:atom:01M998MENDEC0S1DAP2Y7XNWQM",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw2-angebot",
+      "title": "Angebot und Anbieterverhalten",
+      "domain": "vwl/mikrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-angebot",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDXANPN491XW32MSY9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE63MW7KG22Z7PHTG6",
+          "slug": "wfos11-vw2-angebot-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was besagt das Gesetz des Angebots?",
+          "concept": "Steigt der Preis, steigt die angebotene Menge",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-angebot",
+          "materiality": "material",
+          "sample_solution": "Höhere Preise locken mehr Anbieter und Mehrproduktion an – das Angebot steigt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Steigt der Preis, steigt die angebotene Menge",
+              "Steigt der Preis, sinkt das Angebot"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEM9M8SADAC1BJYV16",
+          "slug": "wfos11-vw2-angebot-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum steigt das Angebot mit dem Preis?",
+          "concept": "Höhere Preise locken mehr Anbieter und Mehrproduktion an.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-angebot",
+          "materiality": "material",
+          "sample_solution": "Bestimmungsfaktoren des individuellen Angebots sind neben dem Preis die Produktionskosten, die Technik, Erwartungen und die Anzahl der Anbieter; das Gesamtangebot ist ihre Summe. Die Angebotselastizität (Prozentänderung der Menge / Prozentänderung des Preises) misst die Reaktionsstärke. Beispiel: Steigt der Preis um 10 Prozent und das Angebot um 15 Prozent, ist die Angebotselastizität 1,5 (elastisch). Kurzfristig ist das Angebot oft unelastischer, weil Kapazitäten nicht sofort angepasst werden können."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDMTV9F7FB9ZHEWFZA",
+      "atom_uri": "urn:zam:atom:01M998MENDMTV9F7FB9ZHEWFZA",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw2-markt",
+      "title": "Marktmodell und Gleichgewichtspreis",
+      "domain": "vwl/mikrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-markt",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDXANPN491XW32MSY9"
+        },
+        {
+          "atom_id": "01M998MENDEC0S1DAP2Y7XNWQM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE8EQMMHJBTWQWVP42",
+          "slug": "wfos11-vw2-markt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was entsteht bei einem Preis oberhalb des Gleichgewichtspreises?",
+          "concept": "Ein Angebotsüberschuss",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-markt",
+          "materiality": "material",
+          "sample_solution": "Oberhalb des Gleichgewichtspreises übersteigt das Angebot die Nachfrage – ein Überschuss.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Angebotsüberschuss",
+              "Ein Nachfragemangel"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENERRQ568W44R0EF3X1",
+          "slug": "wfos11-vw2-markt-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie entsteht der Gleichgewichtspreis?",
+          "concept": "Im Schnittpunkt von fallender Nachfrage und steigendem Angebot; Überschuss und Mangel treiben ihn zurück.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-markt",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Nachfrage Qd = 100 − 2·P, Angebot Qs = −20 + 4·P. Gleichsetzen: 100 − 2P = −20 + 4P, also 120 = 6P und P* = 20 Euro; Q* = 100 − 2·20 = 60 Stück. Die Prämissen sind in der Realität selten erfüllt (Information ist unvollkommen, Güter sind heterogen, es gibt Präferenzen); das Modell ist eine Idealisierung, die die Preisbildung dennoch erklärt."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDSKK0MT8T5QFFCM5G",
+      "atom_uri": "urn:zam:atom:01M998MENDSKK0MT8T5QFFCM5G",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw2-preiswirkungen",
+      "title": "Wirkungen des Gleichgewichtspreises",
+      "domain": "vwl/mikrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-preiswirkungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDMTV9F7FB9ZHEWFZA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Vollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE269ZGHYVSSXDBC6K",
+          "slug": "wfos11-vw2-preiswirkungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist die Konsumentenrente?",
+          "concept": "Die Differenz zwischen Zahlungsbereitschaft und Preis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-preiswirkungen",
+          "materiality": "material",
+          "sample_solution": "Die Konsumentenrente ist die Differenz zwischen der Zahlungsbereitschaft und dem tatsächlichen Preis.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Differenz zwischen Zahlungsbereitschaft und Preis",
+              "Der Gewinn der Anbieter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEEY8ADBX4EAZ6YMJD",
+          "slug": "wfos11-vw2-preiswirkungen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was sind Konsumenten- und Produzentenrente?",
+          "concept": "Die Differenz zwischen Zahlungsbereitschaft und Preis bzw. Preis und Mindestpreis der Anbieter.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw2-preiswirkungen",
+          "materiality": "material",
+          "sample_solution": "Ein Käufermarkt (Überangebot) gibt den Nachfragern Macht, ein Verkäufermarkt (Übernachfrage) den Anbietern. Verschieben sich Angebot oder Nachfrage, ändert sich der Gleichgewichtspreis und mit ihm die Renten. Beispiel: Bei Qd = 100 − 2P und Qs = −20 + 4P liegt P* = 20, Q* = 60; der höchste Zahlungsbereitschaftspreis ist 50 (Qd = 0), der niedrigste Anbieterpreis 5 (Qs = 0). Konsumentenrente = ½·60·(50 − 20) = 900, Produzentenrente = ½·60·(20 − 5) = 450. Unternehmer und Verbraucher leiten daraus ihre Preis- und Mengenpolitik ab."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDWQ8F8456Z2YJS8TA",
+      "atom_uri": "urn:zam:atom:01M998MENDWQ8F8456Z2YJS8TA",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw3-polypol",
+      "title": "Unvollkommenes Polypol",
+      "domain": "vwl/marktformen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-polypol",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDMTV9F7FB9ZHEWFZA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE1VPAM2YY8P6Q24JX",
+          "slug": "wfos11-vw3-polypol-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verschafft einem Anbieter im unvollkommenen Polypol einen Preisspielraum?",
+          "concept": "Präferenzen der Kunden",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-polypol",
+          "materiality": "material",
+          "sample_solution": "Präferenzen (persönlich, räumlich, zeitlich) binden Kunden und geben dem Anbieter einen Preisspielraum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Präferenzen der Kunden",
+              "Vollkommene Information"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENECVBC2W2TE1D5QZEY",
+          "slug": "wfos11-vw3-polypol-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Woher hat ein Anbieter im unvollkommenen Polypol Marktmacht?",
+          "concept": "Aus Präferenzen, die Kunden binden und einen Preisspielraum schaffen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-polypol",
+          "materiality": "material",
+          "sample_solution": "Das Marktmodell wird abgewandelt: Statt einer horizontalen Nachfragekurve (vollkommener Markt) steht jeder Anbieter einer fallenden individuellen Nachfragekurve gegenüber. Er kann den Preisin einem bestimmten Bereich über den Marktpreis heben, ohne dass alle Kunden abwandern – ein monopolistischer Bereich. Beispiel: Die Isarwerk AG verkauft Fahrräder in einem Markt mit vielen Händlern; weil Kunden ihre Nähe und Beratung schätzen, kann sie den Preis leicht über den Wettbewerbspreis heben, ohne alle Käufer zu verlieren."
+        }
+      ]
+    },
+    {
+      "id": "01M998MENDX6PY3K6VF2PR6H6J",
+      "atom_uri": "urn:zam:atom:01M998MENDX6PY3K6VF2PR6H6J",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw3-marktformen",
+      "title": "Monopol und Oligopol",
+      "domain": "vwl/marktformen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-marktformen",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDWQ8F8456Z2YJS8TA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENEM6DXMXX2KZ2TCX41",
+          "slug": "wfos11-vw3-marktformen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet ein Oligopol?",
+          "concept": "Wenige Anbieter, die aufeinander reagieren",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-marktformen",
+          "materiality": "material",
+          "sample_solution": "Ein Oligopol hat wenige Anbieter, deren Entscheidungen voneinander abhängen (Interdependenz).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenige Anbieter, die aufeinander reagieren",
+              "Ein einziger Anbieter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENESVZ3XXJZBN1PXM3G",
+          "slug": "wfos11-vw3-marktformen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie hängt Marktmacht von der Anbieterzahl ab?",
+          "concept": "Mit sinkender Anbieterzahl wächst die Marktmacht, vom Polypol über Oligopol zum Monopol.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-marktformen",
+          "materiality": "material",
+          "sample_solution": "Ein Monopolist kann Preisdifferenzierung betreiben – denselben Wert zu unterschiedlichen Preisen verkaufen, zeitlich (Frühbucher), räumlich (Länder) oder personell (Studentenrabatt). Im Oligopol besteht die Gefahr stillschweigender oder ausdrücklicher Absprachen, die den Wettbewerb ausschalten. Beispiel: Auf einem Markt mit nur zwei Anbietern für ein Spezialteil können beide die Preise hoch halten; die Nachfrager haben kaum Ausweichmöglichkeiten und tragen die Marktmacht."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND1MVMEA6QCSRAAA4J",
+      "atom_uri": "urn:zam:atom:01M998MEND1MVMEA6QCSRAAA4J",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw3-staatseingriffe",
+      "title": "Staatliche Eingriffe in die Preisbildung",
+      "domain": "vwl/marktformen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-staatseingriffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDMTV9F7FB9ZHEWFZA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE1H5A7374MJHG6JAJ",
+          "slug": "wfos11-vw3-staatseingriffe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was erzeugt ein Höchstpreis unter dem Gleichgewichtspreis?",
+          "concept": "Einen Nachfragemangel",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-staatseingriffe",
+          "materiality": "material",
+          "sample_solution": "Ein Höchstpreis unter P* lässt die Nachfrage das Angebot übersteigen – es entsteht ein Mangel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Nachfragemangel",
+              "Einen Angebotsüberschuss"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENEEGRX5SKWQZEY1DN1",
+          "slug": "wfos11-vw3-staatseingriffe-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was bewirkt ein Höchstpreis unter dem Gleichgewicht?",
+          "concept": "Einen Nachfragemangel, weil die Nachfrage das Angebot übersteigt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-staatseingriffe",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Nachfrage Qd = 100 − 2P, Angebot Qs = −20 + 4P, Gleichgewicht P* = 20. Ein Höchstpreis von 14 ergibt Qd = 72 und Qs = 36, also einen Mangel von 36 Stück. Solche Eingriffe werden aus Konsumenten- und Produzentensicht beurteilt und im Hinblick auf wirtschaftliche Effizienz und soziale Gerechtigkeit abgewogen: Ein Mietendeckel soll Wohnen bezahlbar machen (Gerechtigkeit), kann aber das Angebot verknappen (Effizienzverlust)."
+        }
+      ]
+    },
+    {
+      "id": "01M998MEND1NDDTF3G755CN8WZ",
+      "atom_uri": "urn:zam:atom:01M998MEND1NDDTF3G755CN8WZ",
+      "namespace": "zam-academy-wirtschaft-fos-11",
+      "slug": "wfos11-vw3-wettbewerbspolitik",
+      "title": "Wettbewerbspolitik",
+      "domain": "vwl/marktformen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-wettbewerbspolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M998MENDX6PY3K6VF2PR6H6J"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Unvollkommener Markt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M998MENE19JXHX4WVKV260CE",
+          "slug": "wfos11-vw3-wettbewerbspolitik-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verbietet § 1 GWB?",
+          "concept": "Kartelle",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-wettbewerbspolitik",
+          "materiality": "material",
+          "sample_solution": "§ 1 GWB verbietet Kartelle – Absprachen, die den Wettbewerb beschränken.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kartelle",
+              "Sozialpolitik"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M998MENE9VF4JH1QFXVW6A5S",
+          "slug": "wfos11-vw3-wettbewerbspolitik-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum braucht die Soziale Marktwirtschaft Wettbewerbspolitik?",
+          "concept": "Weil Monopole und Kartelle sonst Marktmacht zum Schaden der Verbraucher ausnutzen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-11/#lesson=vw3-wettbewerbspolitik",
+          "materiality": "material",
+          "sample_solution": "Ein einfaches Beispiel: Zwei Anbieter eines Spezialteils bilden ein Kartell und erhöhen gemeinsam den Preis. Die Nachfrager zahlen mehr, die gehandelte Menge sinkt, Konsumentenrente und Gesamtwohlfahrt gehen verloren. Ohne Wettbewerbspolitik könnten die Anbieter die Marktmacht dauerhaft ausnutzen; das Kartellverbot schützt die Marktteilnehmer und hält den Markt funktionsfähig. Wettbewerbspolitik ist damit kein Gegensatz zur Sozialen Marktwirtschaft, sondern ihre Voraussetzung."
+        }
+      ]
+    }
+  ]
+}

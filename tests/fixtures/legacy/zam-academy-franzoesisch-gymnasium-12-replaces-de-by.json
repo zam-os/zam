@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-09",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "source": "Thomas (@Josefczak) hat die Kartenzuordnung im Copilot-Chat zu zam-os/zam-academy#318 am 2026-12-09 ausdrücklich freigegeben: „Du darfst als Admin mergen. Mapping freigegeben.“",
+  "neighbouring_grade_review": "Thomas hat am 2026-12-09 die damals dargestellte Zuordnung einschließlich des A2/C6-Bestands freigegeben. Die vier Karten der Zelle de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun standen hier als C keep-active ohne Nachfolger. Am 2026-12-13 hat Thomas die Kartenübernahme für Französisch 13 freigegeben (zam-os/zam-academy#344); seitdem führt franzoesisch-gymnasium-13/replaces-de-by.json diese Zelle (J01 als A mit replaces auf fr13-francophonie-outre-mer-check, J02 bis J04 als C aktiv). Damit keine Karte in zwei Paketen steht, enthält diese Datei nur noch die Zelle der Jahrgangsstufe 12: A 2 / C 2.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-franzoesisch-societe-banlieue-immigration-integration-kvt.json",
+      "tile_id": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
+      "version": "2026.08.1",
+      "sha256": "cda884d9ebeed31d7bf06447c30ea54626834c6119cac15582aaee2c9336eb89",
+      "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
+      "de_by_id": "01K8GCD0000000000000000J01",
+      "category": "A",
+      "academy_slug": "fr12-la-haine-leitmotiv-check",
+      "action": "replace",
+      "reason": "Dieselbe atomare Retrieval-Frage nach dem Leitmotiv von La Haine wird in der dedizierten Filmlektion mit bytegleicher Frage, Antwort und binary fast_check aufgenommen. Thomas hat die Zuordnung am 2026-12-09 in PR #318 ausdrücklich freigegeben."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
+      "de_by_id": "01K8GCD0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Karte bündelt historische Banlieues, mehrteilige Filmanalyse und feste gesellschaftliche Zahlen in einer einzigen langformigen Antwort. Die aktuelle App korrigiert pauschale Zahlen und lässt den Filmfall begrenzt analysieren; die gesamte alte Historie würde dadurch verändert und darf nicht aufgeteilt oder verkürzt werden."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
+      "de_by_id": "01K8GCD0000000000000000J03",
+      "category": "A",
+      "academy_slug": "fr12-laicite-modeles-check",
+      "action": "replace",
+      "reason": "Der atomare Abruf fragt identisch nach dem Prinzip der laïcité als Neutralität des Staates und Trennung von Kirchen und Staat. Der Nachfolger übernimmt Frage, Antwort und binary fast_check bytegleich; Thomas hat die Zuordnung am 2026-12-09 in PR #318 ausdrücklich freigegeben."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
+      "de_by_id": "01K8GCD0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die gesamte Sammelkarte verbindet Recht, 1905er Gesetz, 2004er Schulgesetz, republikanischen Universalismus, Multikulturalismus und aktuelle Konflikte. Eine fachlich aktualisierte Antwort wäre kein identischer Whole-item-B-Nachfolger; die Historie bleibt aktiv."
+    }
+  ]
+}

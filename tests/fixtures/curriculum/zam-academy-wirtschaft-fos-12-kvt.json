@@ -1,0 +1,3453 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-fos-12",
+  "version": "2026.12.0",
+  "title": "Wirtschaft 12 Fachoberschule (ZAM Academy)",
+  "description": "Betriebswirtschaftslehre (gültig ab 2027/28, Fachabiturfach) und Volkswirtschaftslehre der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule, Jahrgangsstufe 12: Jahresabschluss und Bewertung, Teilkostenrechnung, Investition und Finanzierung, Personal, Wachstum, Verteilung, Geldpolitik und Außenwirtschaft. Jede Karte verlinkt die Lektion mit Schaubild, Labor und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-13T18:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-fos-12/",
+      "title": "ZAM Academy · Wirtschaft 12 Fachoberschule",
+      "label": "ZAM Academy · Wirtschaft 12 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/betriebswirtschaftslehre",
+      "title": "LehrplanPLUS BWL 12 (W)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/volkswirtschaftslehre",
+      "title": "LehrplanPLUS VWL 12 (W)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9R8GMNVT10RM2XRRXJK05K3",
+      "atom_uri": "urn:zam:atom:01M9R8GMNVT10RM2XRRXJK05K3",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw1-bewertungsmassstaebe",
+      "title": "Handelsrechtliche Bewertungsmaßstäbe",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb1",
+          "topic_title": "Jahresabschluss und Bewertung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Jahresabschluss und Bewertung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMPV000FYBKR3WPDST1J",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-ak-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnen sich die Anschaffungskosten nach § 255 Abs. 1 HGB?",
+          "concept": "Netto-Anschaffungspreis minus Rabatt und Skonto plus Anschaffungsnebenkosten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe",
+          "materiality": "material",
+          "sample_solution": "Anschaffungskosten = Anschaffungspreis (netto) − Anschaffungspreisminderungen (Rabatt, Skonto) + Anschaffungsnebenkosten (Fracht, Fundament, Montage).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Netto-Anschaffungspreis minus Rabatt und Skonto plus Anschaffungsnebenkosten",
+              "Brutto-Kaufpreis inklusive Umsatzsteuer ohne Abzug von Skonto"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Brutto-Kaufpreis inklusive Umsatzsteuer plus laufende Wartung",
+              "reason": "Abziehbare Vorsteuer und laufende Wartung gehören nicht zu den Anschaffungskosten."
+            },
+            {
+              "text": "Listenpreis ohne Rabatt- oder Skontoabzug",
+              "reason": "Anschaffungspreisminderungen müssen nach § 255 Abs. 1 HGB zwingend abgezogen werden."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMPWYXF0DW67ZAYXYKWP",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-nebenkosten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kosten zählen zu den aktivierungspflichtigen Anschaffungsnebenkosten einer Maschine?",
+          "concept": "Fracht, Fundament und Montage zur Betriebsbereitschaft",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe",
+          "materiality": "material",
+          "sample_solution": "Alle einzeln zurechenbaren Kosten, um die Anlage in den betriebsbereiten Zustand zu versetzen, erhöhen die Anschaffungskosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fracht, Fundament und Montage zur Betriebsbereitschaft",
+              "Laufende Wartungs- und Reparaturkosten im dritten Nutzungsjahr"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Laufende Wartungs- und Reparaturkosten späterer Jahre",
+              "reason": "Laufende Wartung ist Periodenaufwand und keine Anschaffungsnebenkosten."
+            },
+            {
+              "text": "Abziehbare Vorsteuer aus der Maschineneingangsrechnung",
+              "reason": "Vorsteuer ist eine Forderung an das Finanzamt, kein Kostenbestandteil."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMPXFMK6550KCB1AAGN4",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-obergrenze",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum dürfen steigende Marktpreise den Bilanzansatz einer Maschine nach HGB nicht über die Anschaffungskosten anheben?",
+          "concept": "Das Anschaffungskosten- und Realisationsprinzip schließt unrealisierte Gewinne aus.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe",
+          "materiality": "material",
+          "sample_solution": "Nach § 253 Abs. 1 HGB bilden die (fortgeführten) Anschaffungskosten die gesetzliche Bewertungsobergrenze. Ein höherer Marktpreis wäre ein noch nicht realisierter Gewinn und darf zum Schutz der Gläubiger nicht ausgewiesen werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNW8MVDG39CB030T082",
+      "atom_uri": "urn:zam:atom:01M9R8GMNW8MVDG39CB030T082",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw1-bilanzbewertung",
+      "title": "Bilanzpositionen nach HGB bewerten",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMNVT10RM2XRRXJK05K3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb1",
+          "topic_title": "Jahresabschluss und Bewertung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Jahresabschluss und Bewertung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMPY0CDR4GNX7496W0CB",
+          "slug": "wfos12-bw1-bilanzbewertung-nwp-uv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Bewertungsprinzip gilt nach § 253 Abs. 4 HGB für Roh-, Hilfs- und Betriebsstoffe im Umlaufvermögen?",
+          "concept": "Strenges Niederstwertprinzip",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung",
+          "materiality": "material",
+          "sample_solution": "Im Umlaufvermögen muss bei jedem niedrigeren Börsen- oder Marktpreis am Stichtag zwingend abgewertet werden – auch wenn die Wertminderung nur vorübergehend ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Strenges Niederstwertprinzip",
+              "Gemildertes Niederstwertprinzip mit Abschreibungswahlrecht"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gemildertes Niederstwertprinzip",
+              "reason": "Das gemilderte Niederstwertprinzip gilt im Anlagevermögen, nicht im Umlaufvermögen."
+            },
+            {
+              "text": "Tageswertprinzip ohne Obergrenze",
+              "reason": "Das HGB begrenzt Bilanzwerte durch die Anschaffungskosten und schreibt bei niedrigerem Marktpreis ab."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMPZN6G2DN32H7DSQRF1",
+          "slug": "wfos12-bw1-bilanzbewertung-finanz-aufholung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Bis zu welcher Obergrenze müssen Wertpapiere des Finanzanlagevermögens bei späterer Kurserholung zugeschrieben werden?",
+          "concept": "Bis maximal zu den ursprünglichen Anschaffungskosten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung",
+          "materiality": "material",
+          "sample_solution": "Entfällt der Grund einer früheren außerplanmäßigen Abschreibung bei Finanzanlagen, verlangt § 253 Abs. 5 HGB eine Wertaufholung – höchstens jedoch bis zu den Anschaffungskosten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bis maximal zu den ursprünglichen Anschaffungskosten",
+              "Bis zum aktuellen Börsenkurs ohne jede Obergrenze"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ohne jede Obergrenze bis zum aktuellen Börsenkurs",
+              "reason": "Über die Anschaffungskosten hinaus verbietet das Realisationsprinzip jede Zuschreibung."
+            },
+            {
+              "text": "Gar nicht, weil Abschreibungen dauerhaft bestehen bleiben",
+              "reason": "Für Finanzanlagen gilt das gesetzliche Wertaufholungsgebot nach § 253 Abs. 5 HGB."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ0VCTS64H1TE04Q4WX",
+          "slug": "wfos12-bw1-bilanzbewertung-rueckstellung-ausgabe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie unterscheiden sich Auszahlung, Ausgabe und die Bildung sowie Bewertung einer Pensionsrückstellung?",
+          "concept": "Die Bildung einer Pensionsrückstellung ist eine Ausgabe ohne sofortige Auszahlung (bewertet zum abgezinsten Erfüllungsbetrag); erst die spätere Rentenzahlung ist die Auszahlung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung",
+          "materiality": "material",
+          "sample_solution": "Eine Auszahlung verringert sofort den Zahlungsmittelbestand (Kasse/Bank). Eine Ausgabe mindert dagegen das Geldvermögen bereits beim Zugang einer Verbindlichkeit – genau das geschieht bei der Bildung einer Pensionsrückstellung (§ 249 HGB): Ausgabe ohne Auszahlung. Sie wird nach § 253 Abs. 1 Satz 2 und Abs. 2 HGB zum abgezinsten Erfüllungsbetrag (10-Jahres-Durchschnittszinssatz) bewertet; erst die spätere Rentenzahlung ist die Auszahlung und löst die Rückstellung auf."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNXDD6PRFC7HWCQYK1S",
+      "atom_uri": "urn:zam:atom:01M9R8GMNXDD6PRFC7HWCQYK1S",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw1-ergebnisverwendung",
+      "title": "Ergebnisverwendung einer Aktiengesellschaft",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMNW8MVDG39CB030T082"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb1",
+          "topic_title": "Jahresabschluss und Bewertung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Jahresabschluss und Bewertung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQ1WM6N1X8X6R7P2HXQ",
+          "slug": "wfos12-bw1-ergebnisverwendung-ges-ruecklage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie hoch ist die Pflichteinstellung in die gesetzliche Rücklage einer AG nach § 150 Abs. 2 AktG?",
+          "concept": "5 Prozent des bereinigten JÜ bis 10 Prozent des Grundkapitals",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung",
+          "materiality": "material",
+          "sample_solution": "Nach § 150 Abs. 2 AktG sind 5 % von (JÜ − Verlustvortrag) einzustellen, bis gesetzliche Rücklage und Kapitalrücklage zusammen 10 % des Grundkapitals erreichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "5 Prozent des bereinigten JÜ bis 10 Prozent des Grundkapitals",
+              "50 Prozent des gesamten Grundkapitals in jedem Geschäftsjahr"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "50 Prozent des gesamten Jahresüberschusses ohne Obergrenze",
+              "reason": "50 Prozent ist die Obergrenze für andere Gewinnrücklagen nach § 58 Abs. 2 AktG."
+            },
+            {
+              "text": "10 Prozent der jährlichen Umsatzerlöse unabhängig vom Gewinn",
+              "reason": "Bezugsgrößen sind bereinigter Jahresüberschuss (5 %) und Grundkapital (10 %-Grenze)."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ23MFFCWQ7Y7P7AYA8",
+          "slug": "wfos12-bw1-ergebnisverwendung-ek-ausweis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann sinkt die Summe des Eigenkapitals einer AG im Zuge der Ergebnisverwendung?",
+          "concept": "Erst nach vollständiger Ergebnisverwendung durch die Dividendenausschüttung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung",
+          "materiality": "material",
+          "sample_solution": "Vor und nach teilweiser Verwendung ist das Eigenkapital summengleich; erst die beschlossene Ausschüttung mindert das Eigenkapital.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst nach vollständiger Ergebnisverwendung durch die Dividendenausschüttung",
+              "Bereits durch die Einstellung in andere Gewinnrücklagen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Schon bei der teilweisen Verwendung durch Rücklagenbildung",
+              "reason": "Gewinnrücklagen bleiben Bestandteil des Eigenkapitals – es erfolgt nur eine Umgliederung."
+            },
+            {
+              "text": "Gar nicht, weil Dividenden den Gewinn erhöhen",
+              "reason": "Ausgeschüttete Dividenden fließen an Aktionäre ab und verringern das Eigenkapital."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ3MTW4K99786QF2XXH",
+          "slug": "wfos12-bw1-ergebnisverwendung-interessen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welcher Interessenkonflikt besteht bei der Verwendung des Jahresüberschusses einer AG?",
+          "concept": "Rücklagen stärken Selbstfinanzierung und Gläubigerschutz, Dividenden bedienen Renditewünsche der Aktionäre.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung",
+          "materiality": "material",
+          "sample_solution": "Vorstand, Gläubiger und Beschäftigte bevorzugen oft höhere Gewinnrücklagen (§ 58 AktG) für Investitionen und Krisenpuffer; viele Aktionäre wünschen dagegen eine attraktive Dividende. Ein tragfähiger Vorschlag balanciert Selbstfinanzierung, Liquidität und Ausschüttung."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNYYYT7A9Q8TF6MDS2H",
+      "atom_uri": "urn:zam:atom:01M9R8GMNYYYT7A9Q8TF6MDS2H",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw1-rechnungslegung",
+      "title": "Bestandteile der Rechnungslegung und ESG",
+      "domain": "bwl/rechnungswesen",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMNXDD6PRFC7HWCQYK1S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb1",
+          "topic_title": "Jahresabschluss und Bewertung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb1",
+          "topic_title": "Jahresabschluss und Bewertung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQ4FTPRZP8NY5S3GVEA",
+          "slug": "wfos12-bw1-rechnungslegung-bestandteile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Bestandteile umfasst die Rechnungslegung einer großen Kapitalgesellschaft nach HGB?",
+          "concept": "Bilanz, Gewinn- und Verlustrechnung, Anhang und Lagebericht",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung",
+          "materiality": "material",
+          "sample_solution": "Bilanz, GuV und Anhang bilden den Jahresabschluss (§ 264 HGB); der Lagebericht (§ 289 HGB) ergänzt Geschäftsverlauf, Chancen, Risiken und Nachhaltigkeitsangaben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bilanz, Gewinn- und Verlustrechnung, Anhang und Lagebericht",
+              "Nur Inventar und Kassenbuch ohne Lagebericht"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Inventar, Betriebsabrechnungsbogen, Kalkulation und Organigramm",
+              "reason": "BAB und Kalkulation gehören zum internen Rechnungswesen, nicht zur HGB-Rechnungslegung."
+            },
+            {
+              "text": "Nur Bilanz und GuV ohne Erläuterungen",
+              "reason": "Kapitalgesellschaften erstellen zwingend einen Anhang (§ 264 HGB) und größere zudem einen Lagebericht (§ 289 HGB)."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ5VVH2EJV690RWWSRW",
+          "slug": "wfos12-bw1-rechnungslegung-wesentlichkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei Perspektiven verbindet die doppelte Wesentlichkeitsanalyse nach ESRS?",
+          "concept": "Wirkung auf Umwelt/Gesellschaft und finanzielle Risiken für den Betrieb",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung",
+          "materiality": "material",
+          "sample_solution": "ESRS fordern sowohl die Berichterstattung über externe Auswirkungen des Betriebs (Inside-out) als auch über finanzielle Risiken und Chancen durch Nachhaltigkeitsthemen (Outside-in).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wirkung auf Umwelt/Gesellschaft und finanzielle Risiken für den Betrieb",
+              "Vergleich von Handelsbilanz und Steuerbilanz desselben Jahres"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Abgleich von Handelsbilanz und Steuerbilanz desselben Geschäftsjahres",
+              "reason": "Doppelte Wesentlichkeit betrifft Nachhaltigkeit nach ESRS, nicht Steuerrecht."
+            },
+            {
+              "text": "Vergleich von Umsatzerlösen und Jahresüberschuss zweier Geschäftsjahre",
+              "reason": "Doppelte Wesentlichkeit verbindet Inside-out- und Outside-in-Nachhaltigkeitsaspekte."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ67S28HQE5RMN7NT9N",
+          "slug": "wfos12-bw1-rechnungslegung-adressaten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum werten Banken und Investoren neben Bilanz und GuV auch Anhang, Lagebericht und ESG-Daten aus?",
+          "concept": "Bilanz und GuV sind vergangenheitsbezogen; Anhang, Lagebericht und ESG zeigen Methoden, Zukunftsrisiken und Übergangsrisiken.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung",
+          "materiality": "material",
+          "sample_solution": "Bilanz und GuV liefern Stichtags- und Vergangenheitszahlen. Erst Anhang (Bewertungsmethoden, Haftungsverhältnisse), Lagebericht (Prognosen, Risiken) und ESRS-Nachhaltigkeitsangaben machen künftige Ertragskraft und Risiken beurteilbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNZ4GW1HR6GA1P5WG1E",
+      "atom_uri": "urn:zam:atom:01M9R8GMNZ4GW1HR6GA1P5WG1E",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-kostenverhalten",
+      "title": "Kostenverhalten und Kostenaufspaltung",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQ7WJHNXG4JC0HBQ5B3",
+          "slug": "wfos12-bw2-kostenverhalten-diffquotient",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet das Differenzenquotientenverfahren die variablen Stückkosten kv aus zwei Beschäftigungspunkten?",
+          "concept": "Differenz der Gesamtkosten geteilt durch die Mengendifferenz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten",
+          "materiality": "material",
+          "sample_solution": "Da Fixkosten zwischen beiden Punkten konstant bleiben, entspricht die Gesamtkostenänderung geteilt durch die Mengenänderung genau den variablen Stückkosten kv; danach gilt Kf = K₁ − kv · x₁.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Differenz der Gesamtkosten geteilt durch die Mengendifferenz",
+              "kv = (K₁ + K₂) / 2"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gesamtkosten eines Monats geteilt durch die Ausbringungsmenge",
+              "reason": "Gesamtkosten durch Menge ergibt volle Stückkosten inklusive Fixkosten, nicht kv."
+            },
+            {
+              "text": "Mengendifferenz geteilt durch die Differenz der Gesamtkosten",
+              "reason": "Zähler und Nenner sind vertauscht; Kostenänderung steht immer im Zähler."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ8R2QDJK4BTMDJRE0J",
+          "slug": "wfos12-bw2-kostenverhalten-degression",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Fixkostendegression bei steigender Auslastung innerhalb der Kapazitätsgrenze?",
+          "concept": "Die fixen Kosten je Stück sinken bei steigender Menge.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten",
+          "materiality": "material",
+          "sample_solution": "Durch höhere Stückzahlen verteilt sich der konstante Fixkostenblock Kf auf mehr Einheiten, sodass kf = Kf / x und damit auch die gesamten Stückkosten sinken.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die fixen Kosten je Stück sinken bei steigender Menge.",
+              "Die gesamten Fixkosten des Unternehmens sinken auf null."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die gesamten Fixkosten sinken proportional zur Stückzahl.",
+              "reason": "Die gesamten Fixkosten Kf bleiben konstant; nur der Anteil je Stück fällt."
+            },
+            {
+              "text": "Die variablen Stückkosten steigen automatisch mit der Menge.",
+              "reason": "Proportionale variable Stückkosten bleiben konstant, während fixe Stückkosten fallen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQ9YMVAB86SW9343BVB",
+          "slug": "wfos12-bw2-kostenverhalten-grenzen-aufspaltung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wann liefert das Differenzenquotientenverfahren ungenaue Ergebnisse für Kf und kv?",
+          "concept": "Wenn zwischen den beiden Beobachtungspunkten Sprungfixkosten auftreten oder sich Faktorpreise ändern.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten",
+          "materiality": "material",
+          "sample_solution": "Das Verfahren unterstellt konstante Fixkosten, konstante Beschaffungspreise und lineare variable Kosten. Kommt eine neue Schicht oder Maschine hinzu (sprungfixe Kosten) oder steigen Rohstoffpreise, verzerrt das sowohl kv als auch Kf."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP08NZDRDDFJKKDT9A9",
+      "atom_uri": "urn:zam:atom:01M9R8GMP08NZDRDDFJKKDT9A9",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-vkr-tkr",
+      "title": "Voll- und Teilkostenrechnung im Vergleich",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMNZ4GW1HR6GA1P5WG1E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQAPNNTG3W4NE4APNXR",
+          "slug": "wfos12-bw2-vkr-tkr-proportionalisierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher zentrale Nachteil der Vollkostenrechnung kann zu Fehlentscheidungen im Sortiment führen?",
+          "concept": "Fixkostenproportionalisierung auf einzelne Stückzahlen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr",
+          "materiality": "material",
+          "sample_solution": "Durch Fixkostenproportionalisierung erscheinen Produkte mit positivem Deckungsbeitrag oft als Verlustbringer, obwohl ihre Streichung die weiterlaufenden Fixkosten ungedeckt lässt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fixkostenproportionalisierung auf einzelne Stückzahlen",
+              "Fehlende Erfassung von Materialeinzelkosten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Fehlende Erfassung von Materialeinzelkosten je Stück",
+              "reason": "Materialeinzelkosten werden in der Vollkostenrechnung vollständig erfasst."
+            },
+            {
+              "text": "Verzicht auf die Berechnung der vollen Herstellkosten",
+              "reason": "Die Vollkostenrechnung berechnet gerade vollständige Herstell- und Selbstkosten."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQBCVYYR53WA3PP0GNF",
+          "slug": "wfos12-bw2-vkr-tkr-einsatzbereich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wofür bleibt die Vollkostenrechnung trotz der Vorteile der Teilkostenrechnung unverzichtbar?",
+          "concept": "Langfristige Preisuntergrenzen und bilanzielle Bewertung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr",
+          "materiality": "material",
+          "sample_solution": "Langfristig müssen alle fixen und variablen Kosten über die Erlöse gedeckt werden – das sichert die Vollkostenrechnung ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Langfristige Preisuntergrenzen und bilanzielle Bewertung",
+              "Für die Entscheidung über einen einmaligen Zusatzauftrag bei freier Kapazität"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einmalige Zusatzaufträge bei freien Produktionskapazitäten",
+              "reason": "Hier entscheidet die Teilkostenrechnung über den zusätzlichen Deckungsbeitrag."
+            },
+            {
+              "text": "Schnelle Ermittlung der monatlichen Break-even-Menge",
+              "reason": "Die Break-even-Analyse erfordert die Trennung in Fixkosten und Deckungsbeitrag."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQCF71JJ33BG60E5C86",
+          "slug": "wfos12-bw2-vkr-tkr-ergaenzung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ersetzen Voll- und Teilkostenrechnung einander im Unternehmen nicht?",
+          "concept": "Die TKR steuert kurzfristige Entscheidungen über Deckungsbeiträge, die VKR sichert langfristig volle Kostendeckung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr",
+          "materiality": "material",
+          "sample_solution": "Wer nur nach TKR dauerhaft nahe den variablen Kosten anbietet, deckt seine Fixkosten nicht und gefährdet die Existenz; wer nur nach VKR entscheidet, lehnt lukrative Zusatzaufträge ab oder streicht Deckungsbeitragsträger. Beide Verfahren ergänzen sich."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP15PAQD5EZRTAVRYS8",
+      "atom_uri": "urn:zam:atom:01M9R8GMP15PAQD5EZRTAVRYS8",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-breakeven",
+      "title": "Deckungsbeitrag und Break-even-Analyse",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP08NZDRDDFJKKDT9A9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQDKXNDJWQVSTY3EDRR",
+          "slug": "wfos12-bw2-breakeven-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet die Formel für die Gewinnschwellenmenge (Break-even-Point) im Einproduktunternehmen?",
+          "concept": "Fixkosten geteilt durch den Stückdeckungsbeitrag",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven",
+          "materiality": "material",
+          "sample_solution": "An der Gewinnschwelle gilt Erlös = Gesamtkosten bzw. Gesamtdeckungsbeitrag = Fixkosten, also db · x = Kf und damit x_BEP = Kf / db.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fixkosten geteilt durch den Stückdeckungsbeitrag",
+              "x_BEP = Kf / p"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Fixkosten geteilt durch den Nettoverkaufspreis",
+              "reason": "Der Preis muss zuerst kv decken; erst der Stückdeckungsbeitrag deckt Fixkosten."
+            },
+            {
+              "text": "Stückdeckungsbeitrag geteilt durch die Fixkosten",
+              "reason": "Zähler und Nenner sind vertauscht; Fixkosten stehen im Zähler."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQEHRKXQN4JJZN4AV6M",
+          "slug": "wfos12-bw2-breakeven-einfluss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verschiebt sich die Gewinnschwellenmenge, wenn die Fixkosten steigen und Preis sowie kv gleich bleiben?",
+          "concept": "Die Gewinnschwellenmenge steigt an.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven",
+          "materiality": "material",
+          "sample_solution": "Steigen die Fixkosten bei unverändertem Stückdeckungsbeitrag, muss das Unternehmen mehr Stück absetzen, um die Verlustzone zu verlassen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gewinnschwellenmenge steigt an.",
+              "Die Gewinnschwellenmenge sinkt, weil mehr Deckungsbeitrag entsteht."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Gewinnschwellenmenge sinkt ab.",
+              "reason": "Höhere Fixkosten verlangen mehr verkaufte Stück bis zur Kostendeckung."
+            },
+            {
+              "text": "Die Gewinnschwellenmenge bleibt konstant.",
+              "reason": "Bei gleichem db im Nenner erhöht ein größeres Kf die Gewinnschwellenmenge."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQF9MQRKF1RVCHN9VXZ",
+          "slug": "wfos12-bw2-breakeven-sicherheit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigt der Sicherheitsabstand in der Break-even-Analyse für die Unternehmensführung?",
+          "concept": "Um wie viel Prozent der aktuelle Absatz sinken darf, bevor das Unternehmen in die Verlustzone gerät.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven",
+          "materiality": "material",
+          "sample_solution": "Der Sicherheitsabstand (Istmenge − x_BEP) / Istmenge · 100 misst den Risikopuffer über der Gewinnschwelle. Ein kleiner Sicherheitsabstand warnt vor hoher Krisenanfälligkeit bei Nachfragerückgängen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP23D9V81ZW5JN1PRNA",
+      "atom_uri": "urn:zam:atom:01M9R8GMP23D9V81ZW5JN1PRNA",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-zusatzauftrag",
+      "title": "Zusatzaufträge und Preisuntergrenzen",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP15PAQD5EZRTAVRYS8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQG9P9F02SZAJM4XX3V",
+          "slug": "wfos12-bw2-zusatzauftrag-pug-kurz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist die kurzfristige Preisuntergrenze bei freier Kapazität und ohne auftragsbedingte Zusatzfixkosten?",
+          "concept": "Die variablen Stückkosten kv",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag",
+          "materiality": "material",
+          "sample_solution": "Bei freier Kapazität ohne Zusatzfixkosten verbessert jeder Preis oberhalb von kv das Betriebsergebnis; fallen Zusatzfixkosten an, gilt PUG_kurz = kv + Kf_zusatz / x_zusatz.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die variablen Stückkosten kv",
+              "Die vollen Stückkosten (kv + Kf / x)"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die vollen Selbstkosten je Stück",
+              "reason": "Volle Stückkosten bilden die langfristige Preisuntergrenze, nicht die kurzfristige."
+            },
+            {
+              "text": "Die fixen Stückkosten Kf durch x",
+              "reason": "Mindestens die direkt verursachten variablen Kosten kv müssen gedeckt sein."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQH5SG6THMXRQ7H8Y5Z",
+          "slug": "wfos12-bw2-zusatzauftrag-annahme-bedingung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei rechnerischen Voraussetzungen müssen für die Annahme eines einmaligen Zusatzauftrags erfüllt sein?",
+          "concept": "Freie Kapazität und ein positiver zusätzlicher Deckungsbeitrag",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag",
+          "materiality": "material",
+          "sample_solution": "Rechnerisch lohnt der Zusatzauftrag bei freier Kapazität immer dann, wenn (Preis − kv) · Zusatzmenge − Zusatzfixkosten > 0 ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie Kapazität und ein positiver zusätzlicher Deckungsbeitrag",
+              "Vollauslastung der Maschinen und Preis unterhalb von kv"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Volle Kostendeckung inklusive aller regulären Unternehmensfixkosten",
+              "reason": "Kurzfristig genügt ein Preis über PUG_kurz, da reguläre Fixkosten ohnehin anfallen."
+            },
+            {
+              "text": "Steigender Gesamtumsatz ohne Berücksichtigung der variablen Kosten",
+              "reason": "Liegt der Preis unter kv, verursacht jedes Zusatzstück einen zusätzlichen Verlust."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQJ7QVJXDM2REN5RAD9",
+          "slug": "wfos12-bw2-zusatzauftrag-kritik-zusatz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche qualitativen Risiken können gegen einen rechnerisch gewinnbringenden Zusatzauftrag sprechen?",
+          "concept": "Preisverfall bei Stammkunden, Imageschaden und Überlastung der Beschäftigten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag",
+          "materiality": "material",
+          "sample_solution": "Erfahren Stammkunden von deutlich niedrigeren Sonderpreisen, drohen Rabattforderungen und langfristige Margenverluste; zudem müssen Arbeitsbelastung, Sonderschichten und Qualitätsrisiken kritisch abgewogen werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP30J92A654SQBJJ50G",
+      "atom_uri": "urn:zam:atom:01M9R8GMP30J92A654SQBJJ50G",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-make-or-buy-menge",
+      "title": "Eigenfertigung oder Fremdbezug: kritische Menge",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP15PAQD5EZRTAVRYS8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQKBJ4TCQ672NTVJR42",
+          "slug": "wfos12-bw2-make-or-buy-menge-formel-krit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet sich die kritische Menge zwischen Eigenfertigung und Fremdbezug?",
+          "concept": "Fixkosten der Eigenfertigung durch die variable Kostenersparnis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge",
+          "materiality": "material",
+          "sample_solution": "Am Schnittpunkt gilt Kf_Eigen + kv_Eigen · x = p_Fremd · x, aufgelöst also x_krit = Kf_Eigen / (p_Fremd − kv_Eigen).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fixkosten der Eigenfertigung durch die variable Kostenersparnis",
+              "x_krit = Kf_Eigen / p_Fremd"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Fixkosten der Eigenfertigung durch den Fremdbezugspreis allein",
+              "reason": "Man muss die Ersparnis (p_Fremd minus kv_Eigen) im Nenner verwenden."
+            },
+            {
+              "text": "Fixkosten der Eigenfertigung durch die variablen Eigenkosten",
+              "reason": "Der Vergleich mit dem Fremdbezugspreis fehlt in diesem Quotienten."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQMJXXDYAK4F7388CKK",
+          "slug": "wfos12-bw2-make-or-buy-menge-bereich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Option ist rechnerisch günstiger, wenn der Jahresbedarf kleiner als die kritische Menge ist?",
+          "concept": "Fremdbezug ohne eigene Fertigungsfixkosten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge",
+          "materiality": "material",
+          "sample_solution": "Links vom Schnittpunkt verläuft die Ursprungsgerade des Fremdbezugs unterhalb der Eigenfertigungsgeraden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fremdbezug ohne eigene Fertigungsfixkosten",
+              "Eigenfertigung wegen der höheren Fixkosten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eigenfertigung mit eigenen Fertigungsfixkosten",
+              "reason": "Unterhalb von x_krit reichen die variablen Ersparnisse noch nicht aus, um Kf_Eigen auszugleichen."
+            },
+            {
+              "text": "Gleichstand beider Gesamtkostenfunktionen",
+              "reason": "Gleichstand herrscht nur genau bei der kritischen Menge x_krit."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQNZY6ABCGT8WV4KS56",
+          "slug": "wfos12-bw2-make-or-buy-menge-nachfragerisiko",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum bleibt Fremdbezug bei stark schwankendem Bedarf oft attraktiv, selbst wenn der Durchschnittsbedarf knapp über x_krit liegt?",
+          "concept": "Fremdbezug vermeidet feste Fixkosten- und Kapitalbindung bei Absatzrückgängen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge",
+          "materiality": "material",
+          "sample_solution": "Eigenfertigung bindet Kapital und verursacht laufende Fixkosten, die bei Auftragseinbrüchen sofort Verluste erzeugen. Fremdbezug passt sich dagegen flexibel an wechselnde Mengen an."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP4JCQCBJV9X0FXV1H0",
+      "atom_uri": "urn:zam:atom:01M9R8GMP4JCQCBJV9X0FXV1H0",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-make-or-buy-nutzwert",
+      "title": "Make-or-Buy mit Nutzwertanalyse und ESG",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP30J92A654SQBJJ50G"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQPT8MGDN02DC8GG9RZ",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-prinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was leistet die Nutzwertanalyse (Scoring-Modell) bei Make-or-Buy-Entscheidungen?",
+          "concept": "Gewichtete Verbindung von Kosten-, Qualitäts- und ESG-Kriterien",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert",
+          "materiality": "material",
+          "sample_solution": "Jedes Kriterium erhält ein Prozentgewicht (Summe 100 %) und Punkte (z. B. 0–10); die Summe der gewichteten Teilnutzwerte ergibt die Rangfolge.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gewichtete Verbindung von Kosten-, Qualitäts- und ESG-Kriterien",
+              "Sie ersetzt den Kostenvergleich vollständig und verbietet jede Kostengewichtung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ausschließlicher Vergleich rein monetärer Kosten in Euro",
+              "reason": "Gerade nicht quantifizierbare Kriterien wie Qualität, Liefertreue und ESG werden einbezogen."
+            },
+            {
+              "text": "Rein mathematisches Verfahren völlig frei von Werturteilen",
+              "reason": "Gewichte und Punktzahlen enthalten immer begründungsbedürftige Wertungen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQQFDZ45DV18E2EGY2F",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-esg-kriterien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kriterien ergänzen nach dem Lehrplan die Make-or-Buy-Nutzwertanalyse im Sinne von ESG und ESRS?",
+          "concept": "Umweltbelastung, Arbeitsbedingungen und Unternehmensführung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert",
+          "materiality": "material",
+          "sample_solution": "Neben Kosten, Qualität und Lieferbereitschaft sichern ESG-Kriterien wie Umweltschutz und faire Arbeitsbedingungen nachhaltige Entscheidungen ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Umweltbelastung, Arbeitsbedingungen und Unternehmensführung",
+              "Nur die Farbgebung der Verpackung und die Bürogröße"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Kurzfristige Aktienkursschwankungen des Vorlieferanten",
+              "reason": "ESG umfasst Umwelt (E), Soziales (S) und verantwortungsvolle Führung (G)."
+            },
+            {
+              "text": "Steuerliche Abschreibungstabellen und Buchführungsfristen",
+              "reason": "ESG/ESRS betreffen ökologische, soziale und Governance-Aspekte der Wertschöpfung."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQRWNKKEMNKTA4BBJBM",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-subjektivitaet",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie lässt sich die Subjektivität einer Nutzwertanalyse im Betrieb sinnvoll begrenzen?",
+          "concept": "Durch transparente Gewichtung im Team und messbare Bewertungsmaßstäbe für die Punktvergabe.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert",
+          "materiality": "material",
+          "sample_solution": "Statt willkürlicher Punkte legt ein abteilungsübergreifendes Team die Gewichte vorab fest und koppelt Punktzahlen an überprüfbare Indikatoren wie Reklamationsquote, Lieferzeit oder CO₂-Ausstoß."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP5ST1QJRAWY5YPTQC2",
+      "atom_uri": "urn:zam:atom:01M9R8GMP5ST1QJRAWY5YPTQC2",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw2-mehrstufiger-db",
+      "title": "Mehrstufige Deckungsbeitragsrechnung",
+      "domain": "bwl/kostenrechnung",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP15PAQD5EZRTAVRYS8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb2",
+          "topic_title": "Teilkostenrechnung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb2",
+          "topic_title": "Teilkostenrechnung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQSH5FG6W7AFWPCZ00Z",
+          "slug": "wfos12-bw2-mehrstufiger-db-stufen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Fixkosten werden in der mehrstufigen Deckungsbeitragsrechnung vom DB I abgezogen, um DB II zu erhalten?",
+          "concept": "Direkt zurechenbare Erzeugnisfixkosten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db",
+          "materiality": "material",
+          "sample_solution": "Umsatz − variable Kosten = DB I; DB I − Erzeugnisfixkosten = DB II; Σ DB II − Bereichsfixkosten = DB III; DB III − Unternehmensfixkosten = Betriebsergebnis.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Direkt zurechenbare Erzeugnisfixkosten",
+              "Die gesamten allgemeinen Unternehmensfixkosten des Vorstands"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Allgemeine Unternehmensfixkosten gesamt",
+              "reason": "Unternehmensfixkosten werden erst ganz am Schluss von DB III abgezogen."
+            },
+            {
+              "text": "Proportionale variable Materialkosten",
+              "reason": "Variable Kosten werden bereits vor DB I vom Umsatz abgezogen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQTPDSBJJNJM614E2N2",
+          "slug": "wfos12-bw2-mehrstufiger-db-elimination",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann verbessert die Einstellung eines Produkts mit negativem DB II das Betriebsergebnis tatsächlich?",
+          "concept": "Wenn die zugehörigen Erzeugnisfixkosten bei Einstellung abgebaut werden können",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db",
+          "materiality": "material",
+          "sample_solution": "Fallen mit dem Produkt auch seine Erzeugnisfixkosten weg, entfällt der negative DB II und das Betriebsergebnis steigt um genau diesen Betrag.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die zugehörigen Erzeugnisfixkosten bei Einstellung abgebaut werden können",
+              "Immer sofort, auch wenn die Erzeugnisfixkosten unverändert weiterlaufen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Auch dann, wenn die Erzeugnisfixkosten nicht abbaubar sind und DB I positiv ist",
+              "reason": "Laufen die Fixkosten weiter, verliert der Betrieb sogar den positiven DB I."
+            },
+            {
+              "text": "Nur wenn der Umsatz des Produkts besonders hoch ist",
+              "reason": "Entscheidend sind Deckungsbeitrag und Abbaubarkeit der Erzeugnisfixkosten, nicht der Umsatz."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQVKE1MQ7X4WG4848DQ",
+          "slug": "wfos12-bw2-mehrstufiger-db-verbund",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sollte ein Produkt mit leicht negativem DB II nicht rein mechanisch gestrichen werden?",
+          "concept": "Mögliche Sanierungshebel (Preis, kv, Fixkosten), Abbaubarkeit und Sortimentsverbund müssen mitgeprüft werden.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db",
+          "materiality": "material",
+          "sample_solution": "Vor einer Einstellung prüft die Unternehmensleitung, ob Preis-, Kosten- oder Fixkostensenkungen DB II ins Positive drehen und ob das Produkt als Zugpferd Käufe margenstarker Produkte auslöst."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP6N3V5NJFMKD3R07HN",
+      "atom_uri": "urn:zam:atom:01M9R8GMP6N3V5NJFMKD3R07HN",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw3-investitionsanlaesse",
+      "title": "Investitionsanlässe für das Anlagevermögen",
+      "domain": "bwl/finanzwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb3",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQW80ETR7AP2H67A68D",
+          "slug": "wfos12-bw3-investitionsanlaesse-typen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Investitionsanlass verfolgt primär die Senkung der laufenden Kosten je Stück bei gleicher Kapazität?",
+          "concept": "Rationalisierungsinvestition",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse",
+          "materiality": "material",
+          "sample_solution": "Rationalisierungsinvestitionen steigern die Wirtschaftlichkeit durch niedrigere Energie-, Material- oder Arbeitskosten je Einheit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rationalisierungsinvestition",
+              "Erweiterungsinvestition"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Erweiterungsinvestition",
+              "reason": "Erweiterungsinvestitionen vergrößern vorrangig die Produktionskapazität."
+            },
+            {
+              "text": "Reine Ersatzinvestition",
+              "reason": "Eine reine Ersatzinvestition stellt lediglich die bisherige Leistung wieder her."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQXK169F0AN6T5D1JP0",
+          "slug": "wfos12-bw3-investitionsanlaesse-ersatz-erweiterung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich Ersatz- und Erweiterungsinvestition?",
+          "concept": "Ersatz erhält bestehende Kapazität; Erweiterung baut zusätzliche Kapazität für mehr Absatz auf.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse",
+          "materiality": "material",
+          "sample_solution": "Ersatzinvestitionen tauschen verbrauchte Anlagen leistungsgleich aus; Erweiterungsinvestitionen erhöhen das mögliche Produktionsvolumen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ersatz erhält bestehende Kapazität; Erweiterung baut zusätzliche Kapazität für mehr Absatz auf.",
+              "Ersatzinvestitionen betreffen nur Gebäude, Erweiterungen nur Software."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ersatzinvestitionen benötigen kein Kapital, Erweiterungen schon",
+              "reason": "Beide binden Kapital im Anlagevermögen; sie unterscheiden sich in ihrem Kapazitätsziel."
+            },
+            {
+              "text": "Ersatzinvestitionen sind kurzfristig, Erweiterungen immer steuerfrei",
+              "reason": "Beide sind langfristige Investitionen im Anlagevermögen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMQYYMA27APX69MD4Y59",
+          "slug": "wfos12-bw3-investitionsanlaesse-risiko-erweiterung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum bergen Erweiterungsinvestitionen meist ein höheres Beschäftigungsrisiko als Rationalisierungsinvestitionen?",
+          "concept": "Sie erhöhen die Fixkosten und erfordern zusätzlichen Absatz am Markt, um rentabel zu sein.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse",
+          "materiality": "material",
+          "sample_solution": "Rationalisierung spart bereits bei der bisherigen Absatzmenge Kosten; Erweiterung rechnet sich erst, wenn die zusätzliche Kapazität dauerhaft verkauft werden kann."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP7HAWJVS6T81NWMN54",
+      "atom_uri": "urn:zam:atom:01M9R8GMP7HAWJVS6T81NWMN54",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw3-investitionsrechnung",
+      "title": "Statische Investitionsrechnung und Scoring",
+      "domain": "bwl/finanzwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP6N3V5NJFMKD3R07HN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb3",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMQZ9K28RSVST9ZMR5Q9",
+          "slug": "wfos12-bw3-investitionsrechnung-rentabilitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet sich die Rentabilität einer Investition (vor Zinsen) nach bayerischem FOS-Standard?",
+          "concept": "Gewinn plus kalkulatorische Zinsen durch Ø Kapital mal 100",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung",
+          "materiality": "material",
+          "sample_solution": "Mit Ø Kapital = (A₀ + R) / 2 zeigt (Gewinn + kalk. Zinsen) / Ø Kapital · 100 die Gesamtkapitalverzinsung der Investition.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gewinn plus kalkulatorische Zinsen durch Ø Kapital mal 100",
+              "Anschaffungskosten / Nutzungsdauer · 100"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jährliche Umsatzerlöse durch Anschaffungskosten mal 100",
+              "reason": "Im Zähler steht der Erfolg (Gewinn + kalk. Zinsen), im Nenner das Ø gebundene Kapital."
+            },
+            {
+              "text": "Jährliche Gesamtkosten durch den Jahresgewinn mal 100",
+              "reason": "Rentabilität misst die prozentuale Verzinsung des durchschnittlich gebundenen Kapitals."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR0CRSXP50P26GGE1P5",
+          "slug": "wfos12-bw3-investitionsrechnung-amortisation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kennzahl steht in der statischen Amortisationsrechnung im Nenner (jährlicher Rückfluss)?",
+          "concept": "Jahresgewinn plus kalkulatorische Abschreibung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung",
+          "materiality": "material",
+          "sample_solution": "Amortisationsdauer t_A = (A₀ − R) / (Jahresgewinn + kalk. AfA) zeigt, nach wie vielen Jahren das investierte Kapital zurückgeflossen ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jahresgewinn plus kalkulatorische Abschreibung",
+              "Nur die jährlichen kalkulatorischen Zinsen allein"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur der reine Jahresgewinn ohne Abschreibungen",
+              "reason": "Kalkulatorische Abschreibungen sind nicht auszahlungswirksam und fließen als Rückfluss zurück."
+            },
+            {
+              "text": "Die gesamten jährlichen Betriebskosten der Anlage",
+              "reason": "Amortisation vergleicht den Kapitaleinsatz (A₀ − R) mit dem jährlichen Rückfluss (Gewinn + AfA)."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR1H79NDE0PG1RNPQ9E",
+          "slug": "wfos12-bw3-investitionsrechnung-scoring-invest",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kombiniert man statische Investitionsrechenverfahren mit einer Nutzwertanalyse inklusive ESG-Kriterien?",
+          "concept": "Statische Kennzahlen erfassen zeitliche Risiken sowie Qualität, Lieferbereitschaft und Nachhaltigkeitsfolgen nicht vollständig.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung",
+          "materiality": "material",
+          "sample_solution": "Kosten-, Gewinn-, Rentabilitäts- und Amortisationsrechnung können sich widersprechen und blenden qualitative sowie ökologische/soziale Faktoren (ESRS) aus. Das Scoring-Modell führt alle Ziele transparent zusammen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP8N9859W1JG10Y1HM4",
+      "atom_uri": "urn:zam:atom:01M9R8GMP8N9859W1JG10Y1HM4",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw3-investition-visualisieren",
+      "title": "Investitionen grafisch in der Gesamtbetrachtung prüfen",
+      "domain": "bwl/finanzwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP7HAWJVS6T81NWMN54"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb3",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMR2XZ4FAYA7J25TM0NB",
+          "slug": "wfos12-bw3-investition-visualisieren-krit-auslastung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet die Formel für die kritische Auslastungsmenge zweier Investitionsanlagen A und B?",
+          "concept": "x_krit = (Kf_B − Kf_A) / (kv_A − kv_B)",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren",
+          "materiality": "material",
+          "sample_solution": "Gleichsetzen der Gesamtkostenfunktionen liefert x_krit = (Kf_B − Kf_A) / (kv_A − kv_B) – vorausgesetzt, die fixkostenstärkere Anlage hat niedrigere kv.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "x_krit = (Kf_B − Kf_A) / (kv_A − kv_B)",
+              "x_krit = (Kf_A + Kf_B) / (kv_A + kv_B)"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "x_krit = (Kf_A + Kf_B) / 2",
+              "reason": "Der Schnittpunkt ergibt sich aus dem Gleichsetzen von Kf_A + kv_A·x = Kf_B + kv_B·x."
+            },
+            {
+              "text": "x_krit = (kv_A − kv_B) / (Kf_B − Kf_A)",
+              "reason": "Fixkostendifferenz steht im Zähler, Differenz der variablen Stückkosten im Nenner."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR3ZVAW9K06GCRWP5FN",
+          "slug": "wfos12-bw3-investition-visualisieren-schnittpunkt-lesen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Anlage ist rechts von der kritischen Auslastungsmenge günstiger?",
+          "concept": "Die Anlage mit höheren Fixkosten und niedrigeren kv",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren",
+          "materiality": "material",
+          "sample_solution": "Bei hoher Auslastung überkompensiert die Ersparnis bei den variablen Stückkosten den höheren Fixkostenblock.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anlage mit höheren Fixkosten und niedrigeren kv",
+              "Immer die Anlage mit den niedrigeren Fixkosten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Anlage mit niedrigeren Fixkosten und höheren kv",
+              "reason": "Höhere kv lassen die Kostengerade steiler ansteigen, sodass sie rechts von x_krit oben liegt."
+            },
+            {
+              "text": "Beide Anlagen bleiben rechts von x_krit gleich teuer",
+              "reason": "Gleichstand besteht nur genau im Schnittpunkt x_krit."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR480WCRKKNH25Q0XVK",
+          "slug": "wfos12-bw3-investition-visualisieren-visualisierung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welchen Mehrwert bietet die grafische Gesamtkosten-Visualisierung per Software gegenüber einer einzelnen Tabellenzeile?",
+          "concept": "Sie zeigt den Abstand zur kritischen Menge und macht Auslastungs- sowie Kostenänderungen sofort sichtbar.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren",
+          "materiality": "material",
+          "sample_solution": "Ein Diagramm deckt auf, ob die Planmenge sicher weit vom Schnittpunkt liegt oder im sensiblen Grenzbereich, und erlaubt schnelle Was-wäre-wenn-Tests bei Energie- oder Nachfrageänderungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP9W56WH0N75AA7ZT91",
+      "atom_uri": "urn:zam:atom:01M9R8GMP9W56WH0N75AA7ZT91",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw3-finanzierung",
+      "title": "Finanzierungsarten und finanzwirtschaftliche Ziele",
+      "domain": "bwl/finanzwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMP7HAWJVS6T81NWMN54"
+        },
+        {
+          "atom_id": "01M9R8GMNXDD6PRFC7HWCQYK1S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb3",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb3",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMR58BS9P5Y7XXTR6ZBK",
+          "slug": "wfos12-bw3-finanzierung-systematik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Finanzierungsart gehört die Bildung langfristiger Pensionsrückstellungen an?",
+          "concept": "Innenfinanzierung mit Fremdkapital",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung",
+          "materiality": "material",
+          "sample_solution": "Pensionsrückstellungen binden verdiente Mittel im Betrieb (Innenfinanzierung) für künftige Rentenansprüche (Fremdkapital).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Innenfinanzierung mit Fremdkapital",
+              "Außenfinanzierung mit Eigenkapital"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Außenfinanzierung mit Eigenkapital",
+              "reason": "Das Kapital stammt aus dem eigenen Umsatzprozess (innen) und begründet künftige Ansprüche der Beschäftigten (FK)."
+            },
+            {
+              "text": "Innenfinanzierung mit Eigenkapital",
+              "reason": "Innenfinanzierung mit EK ist die offene Selbstfinanzierung über Gewinnrücklagen, nicht Rückstellungen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR62TJQNE8DWB1AF8NW",
+          "slug": "wfos12-bw3-finanzierung-bezugsrecht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet sich der rechnerische Wert des Bezugsrechts bei einer ordentlichen Kapitalerhöhung?",
+          "concept": "Kursdifferenz geteilt durch Bezugsverhältnis plus eins",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung",
+          "materiality": "material",
+          "sample_solution": "Das Bezugsrecht nach § 186 AktG schützt Altaktionäre vor Stimmrechts- und Vermögensverwässerung; der Mischkurs beträgt K_m = K_a − B.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kursdifferenz geteilt durch Bezugsverhältnis plus eins",
+              "B = (K_a + K_n) / 2"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Kursdifferenz ohne Division durch das Bezugsverhältnis",
+              "reason": "Die Kursdifferenz verteilt sich auf das Bezugsverhältnis m/n plus eine junge Aktie."
+            },
+            {
+              "text": "Ausgabekurs geteilt durch die Anzahl der alten Aktien",
+              "reason": "Maßgeblich ist der Kursabschlag (K_a − K_n) geteilt durch (m/n + 1)."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR73P4BSN3W2EJ6SSYD",
+          "slug": "wfos12-bw3-finanzierung-zielkonflikte",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie stehen Liquidität, Sicherheit, Rentabilität und Unabhängigkeit bei Kredit- vs. Beteiligungsfinanzierung zueinander?",
+          "concept": "Kredite wahren Stimmrechte, belasten aber Liquidität und Sicherheit; Eigenkapital stärkt Sicherheit, teilt aber Mitsprache.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung",
+          "materiality": "material",
+          "sample_solution": "Ein Annuitätendarlehen verlangt feste Zins- und Tilgungsraten sowie Sicherheiten (Liquiditäts- und Risikodruck), lässt aber Eigentumsanteile unangetastet. Eine Kapitalerhöhung stärkt Eigenkapitalquote und Liquidität, erweitert aber den Kreis stimmberechtigter Aktionäre."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPAX35QS8Y4V758NYW6",
+      "atom_uri": "urn:zam:atom:01M9R8GMPAX35QS8Y4V758NYW6",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw4-personalportfolio",
+      "title": "Personalportfolio und Menschenbild nach McGregor",
+      "domain": "bwl/personalwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb4",
+          "topic_title": "Personal führen und entwickeln"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Personal führen und entwickeln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMR81XY9P6KT8YZ7RQM6",
+          "slug": "wfos12-bw4-personalportfolio-normstrategien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Normstrategien gehören zu den Feldern des Personalportfolios?",
+          "concept": "Aufbauen, Ausbauen, Ernten und Abbauen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio",
+          "materiality": "material",
+          "sample_solution": "Nach Leistung und Potenzial ergeben sich: Fragezeichen (Aufbauen), Stars (Ausbauen), Arbeitspferde (Ernten) und Defizitkräfte (Abbauen/Klären).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufbauen, Ausbauen, Ernten und Abbauen",
+              "Kaufen, Mieten, Verkaufen und Abschreiben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sammeln, Lagern, Prüfen und Versenden",
+              "reason": "Das sind Materialwirtschaftsprozesse, keine Personalportfolio-Strategien."
+            },
+            {
+              "text": "Planen, Buchen, Bilanzieren und Ausschütten",
+              "reason": "Im Personalportfolio heißen die vier Normstrategien Aufbauen, Ausbauen, Ernten und Abbauen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMR9H33H7QAAVFZXXRER",
+          "slug": "wfos12-bw4-personalportfolio-mcgregor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Menschenbild beschreibt Douglas McGregor mit der Theorie Y?",
+          "concept": "Menschen sind leistungsbereit und übernehmen gern Verantwortung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio",
+          "materiality": "material",
+          "sample_solution": "Theorie X setzt auf Misstrauen und Kontrolle; Theorie Y bildet die Grundlage für vertrauensvolle Führung und Personalentwicklung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen sind leistungsbereit und übernehmen gern Verantwortung.",
+              "Menschen meiden Arbeit von Natur aus und müssen ständig streng kontrolliert werden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Menschen scheuen Verantwortung und arbeiten nur unter Zwang.",
+              "reason": "Das ist die Theorie X nach McGregor, nicht die Theorie Y."
+            },
+            {
+              "text": "Menschen lassen sich ausschließlich über Akkordlohn motivieren.",
+              "reason": "Theorie Y betont intrinsische Motivation, Eigenverantwortung und Entwicklungswillen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRA52AMJ5FY1TEZTHW4",
+          "slug": "wfos12-bw4-personalportfolio-portfolio-kritik",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worauf muss eine Führungskraft beim Einsatz des Personalportfolios achten, um Demotivation zu vermeiden?",
+          "concept": "Transparente Kriterien, offene Entwicklungsgespräche und wertschätzender Umgang ohne abwertende Etiketten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio",
+          "materiality": "material",
+          "sample_solution": "Begriffe wie ‚Ernten‘ oder ‚Abbauen‘ wirken entwertend, wenn das Portfolio geheim oder starr angewendet wird. Auf Basis von Theorie Y werden Kriterien offen erklärt, Stärken gewürdigt und Entwicklungswege gemeinsam vereinbart."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPBKYV1AEJN2DBPGJKN",
+      "atom_uri": "urn:zam:atom:01M9R8GMPBKYV1AEJN2DBPGJKN",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw4-personalentwicklung",
+      "title": "Personalentwicklungskonzept erstellen",
+      "domain": "bwl/personalwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPAX35QS8Y4V758NYW6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb4",
+          "topic_title": "Personal führen und entwickeln"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Personal führen und entwickeln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRB8HYE3F84S6VCWRX9",
+          "slug": "wfos12-bw4-personalentwicklung-kompetenzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Kompetenzbereiche verfolgt die Personalentwicklung?",
+          "concept": "Fachliche, methodische und soziale Kompetenz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung",
+          "materiality": "material",
+          "sample_solution": "Personalentwicklung fördert Fachwissen (Fachkompetenz), planvolle Arbeitstechniken (Methodenkompetenz) und Team- sowie Kommunikationsfähigkeit (Sozialkompetenz).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fachliche, methodische und soziale Kompetenz",
+              "Nur körperliche, rechtliche und steuerliche Kompetenz"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur Fachkompetenz, weil Soft Skills nicht lernbar sind",
+              "reason": "Methoden- und Sozialkompetenz sind ausdrückliche Kernziele moderner Personalentwicklung."
+            },
+            {
+              "text": "Liquiditäts-, Rentabilitäts- und Sicherheitskompetenz",
+              "reason": "Das sind finanzwirtschaftliche Ziele, keine PE-Kompetenzziele."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRCVP064JPD6AX2C9XM",
+          "slug": "wfos12-bw4-personalentwicklung-massnahmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich berufliche Fort- und Weiterbildung von einer Umschulung?",
+          "concept": "Weiterbildung vertieft im Beruf; Umschulung führt in neuen Beruf.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung",
+          "materiality": "material",
+          "sample_solution": "Ausbildung (Erstberuf), Fort-/Weiterbildung (Anpassung/Aufstieg im Beruf) und Umschulung (Berufswechsel) decken unterschiedliche Bedarfslagen ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weiterbildung vertieft im Beruf; Umschulung führt in neuen Beruf.",
+              "Umschulung dauert nur einen Nachmittag, Fortbildung immer drei Jahre."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weiterbildung richtet sich nur an Jugendliche ohne Berufsabschluss.",
+              "reason": "Erstqualifizierung von Berufseinsteigern ist die Ausbildung, nicht die Weiterbildung."
+            },
+            {
+              "text": "Weiterbildung und Umschulung bezeichnen exakt dieselbe Maßnahme.",
+              "reason": "Fort-/Weiterbildung baut auf dem bisherigen Beruf auf; Umschulung eröffnet ein neues Berufsfeld."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRDPJBCHHFM1XB4852E",
+          "slug": "wfos12-bw4-personalentwicklung-konzept-struktur",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Bausteine braucht ein überzeugendes Personalentwicklungskonzept gegen künftige Fähigkeitsdefizite?",
+          "concept": "Bedarfsanalyse, klare Kompetenzziele, passende Maßnahmen, Zeit-/Budgetplan und Transfer-Erfolgskontrolle.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung",
+          "materiality": "material",
+          "sample_solution": "Erst der Abgleich von heutigem und künftigem Qualifikationsbedarf begründet Auswahl, Kosten und Terminplan der Maßnahmen; eine Erfolgskontrolle im Arbeitsalltag sichert den nachhaltigen Nutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPCHJPSGGMR0CFPY0YP",
+      "atom_uri": "urn:zam:atom:01M9R8GMPCHJPSGGMR0CFPY0YP",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw4-personaleinsatz",
+      "title": "Personaleinsatz und flexible Arbeitsmodelle",
+      "domain": "bwl/personalwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPBKYV1AEJN2DBPGJKN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb4",
+          "topic_title": "Personal führen und entwickeln"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Personal führen und entwickeln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMREWSS7WE285B0SY86R",
+          "slug": "wfos12-bw4-personaleinsatz-job-gestaltung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Job-Enrichment als Gestaltungsform des flexiblen Personaleinsatzes?",
+          "concept": "Vertikale Bereicherung um Planungs- und Kontrollaufgaben",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz",
+          "materiality": "material",
+          "sample_solution": "Job-Enrichment steigert Verantwortung und Entscheidungsbefugnis (vertikal), Job-Enlargement verbreitert gleichwertige Aufgaben (horizontal), Job-Rotation wechselt Arbeitsplätze.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vertikale Bereicherung um Planungs- und Kontrollaufgaben",
+              "Planmäßiger Wechsel zwischen gleichartigen Arbeitsplätzen ohne neue Verantwortung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Planmäßiger Wechsel zwischen bestehenden Arbeitsplätzen",
+              "reason": "Das ist Job-Rotation, nicht Job-Enrichment."
+            },
+            {
+              "text": "Horizontale Ausweitung um gleichwertige Routinetätigkeiten",
+              "reason": "Horizontale Ausweitung auf demselben Niveau heißt Job-Enlargement."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRF94FNQE0ETZZSCF5R",
+          "slug": "wfos12-bw4-personaleinsatz-ort-zeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei zentralen Dimensionen decken flexible Arbeitsmodelle im Personaleinsatz ab?",
+          "concept": "Flexibilität bei Arbeitsort und Arbeitszeitmodellen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz",
+          "materiality": "material",
+          "sample_solution": "Zeitmodelle (Gleitzeit, Teilzeit, Schicht) und Ortsmodelle (Homeoffice) werden mit Arbeitsgestaltung (Rotation, Enrichment, teilautonome Gruppen) verknüpft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Flexibilität bei Arbeitsort und Arbeitszeitmodellen",
+              "Nur die Höhe des Urlaubsgeldes und die Kantinenauswahl"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Änderung von Unternehmensrechtsform und Firmensitz",
+              "reason": "Flexible Arbeitsmodelle regeln, wann (Zeit) und wo (Ort) gearbeitet wird."
+            },
+            {
+              "text": "Reine Erhöhung der Maschinenlaufzeit ohne Personalbezug",
+              "reason": "Personaleinsatzplanung wägt betriebliche Anforderungen und Beschäftigteninteressen ab."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRGGNCSNGEQ0Z6ZYD8G",
+          "slug": "wfos12-bw4-personaleinsatz-perspektiven",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Vor- und Nachteile hat Homeoffice aus Arbeitnehmer- und Unternehmerperspektive?",
+          "concept": "Weniger Pendelzeit und höhere Attraktivität stehen Risiken bei Teamkontakt, Abgrenzung, Datenschutz und Führung gegenüber.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz",
+          "materiality": "material",
+          "sample_solution": "Beschäftigte gewinnen Zeit und Vereinbarkeit, riskieren aber Isolation und Entgrenzung; Unternehmen steigern Zufriedenheit und sparen Fläche, müssen aber IT-Sicherheit, digitale Führung und Fairness gegenüber ortsgebundenen Teams sichern."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPD801BCTV1NXZRK7J9",
+      "atom_uri": "urn:zam:atom:01M9R8GMPD801BCTV1NXZRK7J9",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw4-motivation",
+      "title": "Mitarbeitermotivation nach Locke und Latham",
+      "domain": "bwl/personalwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPAX35QS8Y4V758NYW6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb4",
+          "topic_title": "Personal führen und entwickeln"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Personal führen und entwickeln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRHYQVV66P9KDM7HYN1",
+          "slug": "wfos12-bw4-motivation-locke-latham",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist die Kernaussage der Zielsetzungstheorie von Edwin Locke und Gary Latham?",
+          "concept": "Klare, anspruchsvolle Ziele mit Feedback steigern die Leistung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation",
+          "materiality": "material",
+          "sample_solution": "Konkrete, herausfordernde Ziele bündeln Anstrengung und Ausdauer – vorausgesetzt, Fähigkeiten passen, das Ziel wird akzeptiert und Fortschritte werden rückgemeldet.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Klare, anspruchsvolle Ziele mit Feedback steigern die Leistung.",
+              "Möglichst ungenaue und sehr leichte Ziele erzeugen die höchste Motivation."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Heimliche Ziele ohne Wissen der Beschäftigten wirken am besten.",
+              "reason": "Zielklarheit, Akzeptanz und Feedback sind Grundbedingungen der Zielsetzungstheorie."
+            },
+            {
+              "text": "Allein strenge finanzielle Strafen steigern die Arbeitsleistung.",
+              "reason": "Locke und Latham betonen zielgerichtete Aufmerksamkeit, Ausdauer, Bindung und Rückmeldung."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRJWCQ6T9ES1KDE1QTW",
+          "slug": "wfos12-bw4-motivation-smart",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen die fünf Buchstaben der SMART-Zielformulierung?",
+          "concept": "Spezifisch, Messbar, Attraktiv/Akzeptiert, Realistisch und Terminiert",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation",
+          "materiality": "material",
+          "sample_solution": "Nur wenn alle fünf SMART-Kriterien erfüllt sind, ist eine Zielvereinbarung eindeutig und fair überprüfbar.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Spezifisch, Messbar, Attraktiv/Akzeptiert, Realistisch und Terminiert",
+              "Schnell, Minimal, Autoritär, Rentabel und Teuer"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Strategisch, Marktgerecht, Analog, Risikofrei, Technisch",
+              "reason": "SMART prüft Klarheit, Messbarkeit, Akzeptanz, Erreichbarkeit und Termin."
+            },
+            {
+              "text": "Sozial, Modern, Aktiv, Rational, Transparent",
+              "reason": "Die fünf verbindlichen Kriterien lauten Spezifisch, Messbar, Attraktiv/Akzeptiert, Realistisch, Terminiert."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRK1P1K8RD97HXDHNRW",
+          "slug": "wfos12-bw4-motivation-grenzen-ziele",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Risiken entstehen, wenn Zielvereinbarungen zu einseitig auf enge Mengenkennzahlen ausgerichtet sind?",
+          "concept": "Tunnelblick zulasten von Qualität, Zusammenarbeit und Gesundheit sowie Verlust intrinsischer Motivation.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation",
+          "materiality": "material",
+          "sample_solution": "Starre Einzelkennzahlen verleiten dazu, Qualität, Sicherheit oder Teamhilfe zu vernachlässigen. Ausgewogene, gemeinsam vereinbarte Ziele mit konstruktivem Feedback beugen solchen Fehlanreizen vor."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPETR0D70JRPMS368ZY",
+      "atom_uri": "urn:zam:atom:01M9R8GMPETR0D70JRPMS368ZY",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-bw4-fuehrungsstile",
+      "title": "Führungsstile und Verhaltensgitter",
+      "domain": "bwl/personalwirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPD801BCTV1NXZRK7J9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "bwl-lb4",
+          "topic_title": "Personal führen und entwickeln"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "bwl",
+          "topic_code": "lb4",
+          "topic_title": "Personal führen und entwickeln",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRM59R8BDFK4KESFWHT",
+          "slug": "wfos12-bw4-fuehrungsstile-gitter-achsen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Dimensionen bilden die Achsen des Verhaltensgitters nach Blake und Mouton?",
+          "concept": "Sachorientierung und Mitarbeiterorientierung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile",
+          "materiality": "material",
+          "sample_solution": "Aus den beiden Achsen ergeben sich die fünf Grundstile 1/1 (Überleben), 9/1 (Befehl-Gehorsam), 1/9 (Glacéhandschuh), 5/5 (Organisation) und 9/9 (Teammanagement).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sachorientierung und Mitarbeiterorientierung",
+              "Umsatzhöhe und Firmenalter"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gehaltshöhe und wöchentliche Arbeitszeit",
+              "reason": "Das Verhaltensgitter bewertet Führungsverhalten nach Sach- und Mitarbeiterorientierung."
+            },
+            {
+              "text": "Kundenanzahl und betrieblicher Marktanteil",
+              "reason": "Beide Achsen beschreiben die Ausrichtung der Führungskraft auf Aufgaben und Menschen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRNBGDH42HCR2W6HXPB",
+          "slug": "wfos12-bw4-fuehrungsstile-stile-erkennen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Stil im Verhaltensgitter steht für maximale Harmonie bei geringer Leistungskonsequenz?",
+          "concept": "1/9 Glacéhandschuh-Management",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile",
+          "materiality": "material",
+          "sample_solution": "1 bedeutet minimale Sachorientierung, 9 maximale Mitarbeiterorientierung – angenehmes Klima, aber schwache Zielerreichung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1/9 Glacéhandschuh-Management",
+              "9/1 Befehl-Gehorsam-Management"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "9/1 Befehl-Gehorsam-Management",
+              "reason": "9/1 steht für hohe Sachorientierung und geringe Mitarbeiterorientierung."
+            },
+            {
+              "text": "9/9 Teammanagement-Führungsstil",
+              "reason": "9/9 vereint hohe Mitarbeiter- und hohe Sachorientierung."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRPNKZHQJRD3KNSQTQ9",
+          "slug": "wfos12-bw4-fuehrungsstile-kultur-situation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum hängt die Wahl des passenden Führungsstils von Unternehmenskultur und Situation ab?",
+          "concept": "Kooperatives Teammanagement (9/9) trägt langfristig am weitesten, doch akute Krisen oder Einarbeitung können kurzfristig klare Anweisungen erfordern.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile",
+          "materiality": "material",
+          "sample_solution": "Ein Führungsstil wirkt nur glaubwürdig, wenn er zur gelebten Unternehmenskultur passt. In Notlagen oder bei starkem Zeitdruck braucht es klare Ansagen, im anspruchsvollen Arbeitsalltag dagegen Beteiligung und Vertrauen (9/9)."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPFZT3NXSCWMXDA3T73",
+      "atom_uri": "urn:zam:atom:01M9R8GMPFZT3NXSCWMXDA3T73",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw1-konjunktur",
+      "title": "Konjunkturphasen und Konjunkturindikatoren",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb1",
+          "topic_title": "Wirtschaftswachstum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Wirtschaftswachstum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRQXTY4DW7KNTFYBE13",
+          "slug": "wfos12-vw1-konjunktur-indikatoren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Indikator zählt zu den Frühindikatoren der Konjunktur?",
+          "concept": "Auftragseingänge in der Industrie",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur",
+          "materiality": "material",
+          "sample_solution": "Frühindikatoren laufen der Produktion voraus und zeigen konjunkturelle Wendepunkte an, bevor sie im BIP oder am Arbeitsmarkt sichtbar werden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auftragseingänge in der Industrie",
+              "Die Arbeitslosenquote"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Aktuelle offizielle Arbeitslosenquote",
+              "reason": "Die Arbeitslosenquote reagiert zeitverzögert und ist ein Spätindikator."
+            },
+            {
+              "text": "Bereits veröffentlichtes Vorjahres-BIP",
+              "reason": "Das BIP ist ein Präsenzindikator für die laufende Entwicklung, kein Frühindikator."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRRPE6DZT7X9BJ5KVDR",
+          "slug": "wfos12-vw1-konjunktur-phasen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Phasen durchläuft ein idealtypischer Konjunkturzyklus?",
+          "concept": "Aufschwung, Boom, Abschwung und Depression",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur",
+          "materiality": "material",
+          "sample_solution": "Konjunkturschwankungen bewegen sich wellenförmig um den langfristigen Wachstumstrend über Aufschwung, Boom, Abschwung/Rezession und Depression.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufschwung, Boom, Abschwung und Depression",
+              "Inflation, Deflation, Stagflation und Aufwertung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gründung, Wachstum, Reife und Liquidation",
+              "reason": "Das ist ein Produkt- oder Unternehmenslebenszyklus, kein Konjunkturzyklus."
+            },
+            {
+              "text": "Primärverteilung, Steuer, Transfer und Konsum",
+              "reason": "Diese Begriffe gehören zur Verteilungspolitik, nicht zu den Konjunkturphasen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRSVDQJYNDV454TF2PM",
+          "slug": "wfos12-vw1-konjunktur-diagnose",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum reicht ein einzelner Monatswert eines Indikators für eine verlässliche Konjunkturdiagnose nicht aus?",
+          "concept": "Saison- und Einmaleffekte verzerren Einzelwerte; erst mehrere bereinigte Indikatoren über mehrere Quartale zeigen den Trend.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur",
+          "materiality": "material",
+          "sample_solution": "Für eine tragfähige Einschätzung aus amtlichen Quellen müssen Preis- und Saisonbereinigung geprüft sowie Früh-, Präsenz- und Spätindikatoren zusammen ausgewertet werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPGGFWA82R8BCMEGBNA",
+      "atom_uri": "urn:zam:atom:01M9R8GMPGGFWA82R8BCMEGBNA",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw1-bip",
+      "title": "Bruttoinlandsprodukt und Grenzen des Wachstums",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPFZT3NXSCWMXDA3T73"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb1",
+          "topic_title": "Wirtschaftswachstum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Wirtschaftswachstum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRT6YP8J1MRXF5V7N38",
+          "slug": "wfos12-vw1-bip-verwendung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet die Formel für das Bruttoinlandsprodukt nach der Verwendungsrechnung?",
+          "concept": "Privater Konsum, Staatskonsum, Investitionen und Außenbeitrag",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip",
+          "materiality": "material",
+          "sample_solution": "Alle im Inland hergestellten Endgüter fließen in privaten Konsum (C), Staatskonsum (G), Investitionen (I) oder den Außenbeitrag (Exporte X minus Importe M).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Privater Konsum, Staatskonsum, Investitionen und Außenbeitrag",
+              "BIP = C + G + I + M − X"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Exporte plus Importe ohne inländischen Konsum und Investitionen",
+              "reason": "Konsum und Investitionen tragen den Hauptteil, und Importe werden von Exporten abgezogen."
+            },
+            {
+              "text": "Arbeitnehmerlöhne minus Einkommensteuern und Sozialabgaben",
+              "reason": "Die Verwendungsrechnung addiert C, G, I und den Außenbeitrag (X − M)."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRV7SPRQ9JTWBYD587D",
+          "slug": "wfos12-vw1-bip-real-nominal",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie rechnet man das nominale BIP mithilfe eines Preisindex (Basis = 100) in das reale BIP um?",
+          "concept": "Nominales BIP durch den Preisindex mal 100",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip",
+          "materiality": "material",
+          "sample_solution": "Nur das reale (preisbereinigte) BIP trennt echtes Mengenwachstum von bloßen Preissteigerungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nominales BIP durch den Preisindex mal 100",
+              "BIP_real = BIP_nominal · Preisindex"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nominales BIP plus den aktuellen Preisindex",
+              "reason": "Die Preisbereinigung erfolgt durch Division durch den Preisindex (mal 100), nicht durch Addition."
+            },
+            {
+              "text": "Preisindex durch das nominale BIP mal 100",
+              "reason": "Das nominale BIP steht im Zähler, der Preisindex im Nenner."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRWF086GJR7C3SMYQKT",
+          "slug": "wfos12-vw1-bip-qualitativ",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worin unterscheidet sich qualitatives Wachstum von rein quantitativem BIP-Wachstum?",
+          "concept": "Qualitatives Wachstum steigert Lebensqualität und Wertschöpfung bei sinkendem Umwelt- und Ressourcenverbrauch.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip",
+          "materiality": "material",
+          "sample_solution": "Rein quantitatives Wachstum erhöht Gütermengen oft zulasten von Klima, Ressourcen und sozialem Zusammenhalt; qualitatives Wachstum entkoppelt Wohlstand von Umweltbelastungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPHVN0QYN5N41MV0KJK",
+      "atom_uri": "urn:zam:atom:01M9R8GMPHVN0QYN5N41MV0KJK",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw1-wohlstand",
+      "title": "BIP-Kritik und alternative Wohlstandsmessung",
+      "domain": "vwl/wirtschaftsethik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPGGFWA82R8BCMEGBNA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb1",
+          "topic_title": "Wirtschaftswachstum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb1",
+          "topic_title": "Wirtschaftswachstum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMRXVNB26DVRWXRKDD8S",
+          "slug": "wfos12-vw1-wohlstand-blinde-flecken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher zentrale Bereich bleibt bei der Berechnung des BIP vollständig unberücksichtigt?",
+          "concept": "Unbezahlte Sorgearbeit, Freizeit und Verteilung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand",
+          "materiality": "material",
+          "sample_solution": "Das BIP erfasst nur marktlich entlohnte Transaktionen; unbezahlte Sorgearbeit, Freizeit, Verteilung und Umweltschäden werden nicht oder sogar verzerrt (defensive Kosten) abgebildet.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unbezahlte Sorgearbeit, Freizeit und Verteilung",
+              "Verkaufte Maschinen und Dienstleistungen inländischer Unternehmen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Inländische Industrieproduktion und Exporte",
+              "reason": "Beide gehören zum Kern des Bruttoinlandsprodukts."
+            },
+            {
+              "text": "Staatliche Ausgaben für Schulen und Straßen",
+              "reason": "Staatlicher Konsum und öffentliche Investitionen gehen direkt ins BIP ein."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRYJH7NDYRMK3H1N816",
+          "slug": "wfos12-vw1-wohlstand-hdi",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Dimensionen verbindet der Human Development Index (HDI) als Alternative zum reinen BIP?",
+          "concept": "Einkommen pro Kopf, Lebenserwartung und Bildung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand",
+          "materiality": "material",
+          "sample_solution": "HDI, OECD Better Life Index und Nachhaltigkeitsindikatoren der Weltbank erweitern die Einkommenssicht um zentrale Lebensqualitäts- und Umweltmaße.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einkommen pro Kopf, Lebenserwartung und Bildung",
+              "Exportquote, Leitzins und Aktienkurs"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Staatsverschuldung, Inflationsrate und Wechselkurs",
+              "reason": "Das sind makroökonomische Stabilitätskennzahlen, nicht die drei HDI-Säulen."
+            },
+            {
+              "text": "Exportquote, Leitzins und Industrieproduktion",
+              "reason": "Der HDI ergänzt Einkommen gezielt um Lebenserwartung und Bildungsdauer."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMRZCT4Z92A9ENB13QGJ",
+          "slug": "wfos12-vw1-wohlstand-glueck",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigt die Glücksforschung über den Zusammenhang zwischen Einkommen und Lebenszufriedenheit?",
+          "concept": "Nach Deckung der Grundbedürfnisse zählen Gesundheit, soziale Bindungen, Sicherheit und Sinn oft stärker als weiteres Einkommen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand",
+          "materiality": "material",
+          "sample_solution": "Bei niedrigen Einkommen steigert mehr Geld die Zufriedenheit stark; ab einem soliden Niveau nimmt der Zusatznutzen ab, sodass nicht-materielle Faktoren den Wohlstand entscheidend prägen."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPJKD9C67GPNJ40F2BM",
+      "atom_uri": "urn:zam:atom:01M9R8GMPJKD9C67GPNJ40F2BM",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw2-gerechtigkeit",
+      "title": "Leitbilder gerechter Verteilung",
+      "domain": "vwl/wirtschaftspolitik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb2",
+          "topic_title": "Einkommen und Vermögen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Einkommen und Vermögen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMS0VGSKTDTYDNFJ4C9E",
+          "slug": "wfos12-vw2-gerechtigkeit-drei-prinzipien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei klassischen Leitbilder einer gerechten Einkommensverteilung unterscheidet der Lehrplan?",
+          "concept": "Gleichheitsprinzip, Leistungsprinzip und Bedarfsprinzip",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit",
+          "materiality": "material",
+          "sample_solution": "Leistungsprinzip (Marktergebnis), Bedarfsprinzip (Lebensbedarf) und Gleichheitsprinzip (Chancen- bzw. Ergebnisgleichheit) werden in der Sozialen Marktwirtschaft kombiniert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleichheitsprinzip, Leistungsprinzip und Bedarfsprinzip",
+              "Monopol-, Oligopol- und Polypolprinzip"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Vorsichts-, Imparitäts- und Niederstwertprinzip",
+              "reason": "Das sind handelsrechtliche Bewertungsprinzipien nach HGB, keine Verteilungsleitbilder."
+            },
+            {
+              "text": "Maximal-, Minimal- und Optimalprinzip",
+              "reason": "Das sind Ausprägungen des ökonomischen Prinzips, nicht der Verteilungsgerechtigkeit."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS1AN6AW225MEFXSQ9X",
+          "slug": "wfos12-vw2-gerechtigkeit-chancen-ergebnis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Form des Gleichheitsprinzips steht mit der Leistungsgesellschaft der Sozialen Marktwirtschaft am ehesten im Einklang?",
+          "concept": "Startchancengleichheit durch offenen Bildungszugang",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit",
+          "materiality": "material",
+          "sample_solution": "Startchancengleichheit eröffnet faire Aufstiegswege, lässt aber leistungsbezogene Einkommensunterschiede zu.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Startchancengleichheit durch offenen Bildungszugang",
+              "Gesetzliche Festschreibung identischer Nettolöhne für alle Berufe"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Strikte Ergebnisgleichheit aller Nettoeinkommen",
+              "reason": "Strikte Ergebnisgleichheit untergräbt Leistungsanreize und wirtschaftliche Freiheit."
+            },
+            {
+              "text": "Verzicht auf jedes staatliche Bildungssystem",
+              "reason": "Öffentliche Bildung ist ein Hauptinstrument für faire Startchancen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS2X6GM6PWPA3C1XM4J",
+          "slug": "wfos12-vw2-gerechtigkeit-abwaegung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum reicht keines der drei Verteilungsleitbilder allein für eine stabile Gesellschaft aus?",
+          "concept": "Reine Leistung schützt Bedürftige nicht, reiner Bedarf oder Ergebnisgleichheit schwächt Leistungsanreize.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit",
+          "materiality": "material",
+          "sample_solution": "Erst die bewusste Balance aus Leistungsmotivation, Chancengleichheit und solidarischer Bedarfsabsicherung sichert sowohl Wohlstand als auch sozialen Frieden."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPKKSYV38J53KVKDJ1B",
+      "atom_uri": "urn:zam:atom:01M9R8GMPKKSYV38J53KVKDJ1B",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw2-verteilungsmessung",
+      "title": "Einkommens- und Vermögensverteilung messen",
+      "domain": "vwl/wirtschaftspolitik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPJKD9C67GPNJ40F2BM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb2",
+          "topic_title": "Einkommen und Vermögen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Einkommen und Vermögen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMS3KYNYEDZZSJ7GMK3M",
+          "slug": "wfos12-vw2-verteilungsmessung-primaer-sekundaer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich Primärverteilung und Sekundärverteilung des Einkommens?",
+          "concept": "Markteinkommen vor Staat vs. verfügbare Einkommen nach Staat",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung",
+          "materiality": "material",
+          "sample_solution": "Durch progressive Steuern und Sozialtransfers ist die Sekundärverteilung regelmäßig deutlich gleicher als die Primärverteilung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Markteinkommen vor Staat vs. verfügbare Einkommen nach Staat",
+              "Primärverteilung erfasst nur Männer, Sekundärverteilung nur Frauen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Privates Geldvermögen vor Inflation vs. Schulden nach Inflation",
+              "reason": "Beide Begriffe beziehen sich auf Einkommen vor und nach staatlicher Umverteilung."
+            },
+            {
+              "text": "Inländische Lohneinkommen vs. ausländische Exporterlöse",
+              "reason": "Die Unterscheidung trennt Markteinkommen und verfügbare Nettoeinkommen nach Umverteilung."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS47CFKGGR9AXWY64BA",
+          "slug": "wfos12-vw2-verteilungsmessung-gini-skala",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Bedeutung haben die Grenzwerte 0 und 1 beim Gini-Koeffizienten?",
+          "concept": "0 für völlige Gleichheit, 1 für maximale Ungleichheit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung",
+          "materiality": "material",
+          "sample_solution": "Je stärker sich die Lorenz-Kurve von der 45-Grad-Diagonale entfernt, desto größer wird der Gini-Koeffizient (G = 1 − 2 · Fläche unter der Kurve).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "0 für völlige Gleichheit, 1 für maximale Ungleichheit",
+              "0 steht für maximale Ungleichheit und 1 für völlige Gleichheit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "0 für maximale Ungleichheit, 1 für völlige Gleichheit",
+              "reason": "Die Skala läuft genau umgekehrt: je näher an 0, desto gleicher die Verteilung."
+            },
+            {
+              "text": "0 für kein BIP, 1 für 100 Prozent Lohnquote",
+              "reason": "Der Gini-Koeffizient misst die Fläche zwischen Gleichverteilungsgerade und Lorenz-Kurve."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS5FT7M36BWDXSNQHJA",
+          "slug": "wfos12-vw2-verteilungsmessung-vermoegen-einkommen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist die Vermögensverteilung in Industrieländern meist deutlich ungleicher als die Einkommensverteilung?",
+          "concept": "Vermögen wächst kumulativ über Sparen, Erbschaften und Kapitalerträge und wird weniger laufend umverteilt als Einkommen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung",
+          "materiality": "material",
+          "sample_solution": "Während progressive Einkommensteuern und Transfers laufende Einkommen merklich glätten, akkumulieren sich Betriebs-, Immobilien- und Finanzvermögen über Generationen hinweg deutlich stärker."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPMSN6ED62J0V212BG4",
+      "atom_uri": "urn:zam:atom:01M9R8GMPMSN6ED62J0V212BG4",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw2-umverteilung",
+      "title": "Steuer-, Sozialpolitik und Grenzen der Umverteilung",
+      "domain": "vwl/wirtschaftspolitik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPKKSYV38J53KVKDJ1B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb2",
+          "topic_title": "Einkommen und Vermögen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb2",
+          "topic_title": "Einkommen und Vermögen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMS6ZWACVMCF4S6EYSXJ",
+          "slug": "wfos12-vw2-umverteilung-progression",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet einen progressiven Einkommensteuertarif?",
+          "concept": "Mit steigendem Einkommen wächst der prozentuale Steuersatz nach dem Leistungsfähigkeitsprinzip.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung",
+          "materiality": "material",
+          "sample_solution": "Die Steuerprogression entlastet niedrige Einkommen und zieht höhere Einkommen überproportional zur Finanzierung des Gemeinwesens heran.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit steigendem Einkommen wächst der prozentuale Steuersatz nach dem Leistungsfähigkeitsprinzip.",
+              "Alle Haushalte zahlen unabhängig vom Einkommen denselben Euro-Betrag."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Mit steigendem Einkommen sinkt der prozentuale Steuersatz",
+              "reason": "Ein sinkender Satz wäre regressiv; Progression bedeutet steigender Steuersatz."
+            },
+            {
+              "text": "Jeder Euro Einkommen wird ab dem ersten Cent mit 45 Prozent besteuert",
+              "reason": "Der Grundfreibetrag bleibt steuerfrei und der Satz steigt schrittweise an."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS7XF2766WQY8A26DEP",
+          "slug": "wfos12-vw2-umverteilung-grenzen-sozialstaat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Faktoren begrenzen die staatliche Umverteilung im Sozialstaat?",
+          "concept": "Leistungsanreize, Finanzierbarkeit und Standortwettbewerb",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung",
+          "materiality": "material",
+          "sample_solution": "Zu hohe Abgabenlasten und Transferentzugsraten schwächen Erwerbs- und Investitionsanreize und gefährden langfristig genau die Wertschöpfung, die den Sozialstaat finanziert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Leistungsanreize, Finanzierbarkeit und Standortwettbewerb",
+              "Fehlende statistische Messverfahren für Steuern"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein gesetzliches Verbot der Einkommensteuer in Europa",
+              "reason": "Einkommensteuern sind zulässig; die Grenzen sind ökonomischer und demografischer Natur."
+            },
+            {
+              "text": "Völliger Wegfall der privaten Konsumnachfrage im Inland",
+              "reason": "Grenzen entstehen vor allem durch Anreizverluste, Standortdruck und Finanzierbarkeit."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMS88NAHDP7DKV90T1D2",
+          "slug": "wfos12-vw2-umverteilung-zielgenauigkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie lässt sich das Spannungsfeld zwischen sozialer Gerechtigkeit und wirtschaftlicher Effizienz abmildern?",
+          "concept": "Durch zielgenaue Hilfen für Bedürftige, niedrige Transferentzugsraten bei Erwerbsaufnahme und Investitionen in Bildung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung",
+          "materiality": "material",
+          "sample_solution": "Wenn sich Mehrarbeit netto spürbar lohnt und Bildung Aufstiegschancen eröffnet, stärkt das gleichzeitig die soziale Teilhabe und die wirtschaftliche Finanzierungsbasis."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPN1V44P3YR06TH0NV4",
+      "atom_uri": "urn:zam:atom:01M9R8GMPN1V44P3YR06TH0NV4",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw3-geldschoepfung",
+      "title": "Geldschöpfung und Preisniveau",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb3",
+          "topic_title": "Geldpolitik und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Geldpolitik und Preisniveau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMS99SVZ42BAFG5YTX4R",
+          "slug": "wfos12-vw3-geldschoepfung-multiplikator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet der theoretische Geldschöpfungsmultiplikator bei einem Mindestreservesatz r?",
+          "concept": "Kehrwert des Mindestreservesatzes (1 geteilt durch r)",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung",
+          "materiality": "material",
+          "sample_solution": "Bei r = 10 % (= 0,10) ergibt sich m = 1 / 0,10 = 10; aus einer Überschussreserve entsteht theoretisch ein Vielfaches an Buchgeld.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kehrwert des Mindestreservesatzes (1 geteilt durch r)",
+              "m = 1 − r"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Hundertfacher Mindestreservesatz (r mal 100)",
+              "reason": "Ein höherer Mindestreservesatz verkleinert die Geldschöpfung, da r im Nenner steht."
+            },
+            {
+              "text": "Überschussanteil der ersten Runde (100 Prozent minus r)",
+              "reason": "Das gibt nur den Anteil der Überschussreserve in Runde 1 an, nicht die Summe über alle Runden."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSAV3857WVK1MMK2FB1",
+          "slug": "wfos12-vw3-geldschoepfung-quantitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet die Quantitätsgleichung zwischen Geldmenge (M), Umlaufgeschwindigkeit (v), realer Gütermenge (Y) und Preisniveau (P)?",
+          "concept": "Geldmenge mal Umlaufgeschwindigkeit gleich Gütermenge mal Preisniveau",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung",
+          "materiality": "material",
+          "sample_solution": "Wächst M bei konstantem v stärker als das reale Güterangebot Y, steigt das Preisniveau P.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Geldmenge mal Umlaufgeschwindigkeit gleich Gütermenge mal Preisniveau",
+              "M + Y = P + v"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Geldmenge mal Preisniveau gleich Gütermenge mal Umlaufgeschwindigkeit",
+              "reason": "Geldseite (M · v) steht der Güterseite (Y · P) gegenüber."
+            },
+            {
+              "text": "Geldmenge plus Gütermenge gleich Preisniveau plus Leitzins",
+              "reason": "Die Quantitätsgleichung verknüpft die Produkte M · v und Y · P."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSB6ABF1TTTHS903R43",
+          "slug": "wfos12-vw3-geldschoepfung-reale-grenzen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum schaffen Geschäftsbanken in der Praxis deutlich weniger Buchgeld als der theoretische Multiplikator 1 / r nahelegt?",
+          "concept": "Bargeldabfluss, begrenzte Kreditnachfrage, Bonitätsprüfung und Eigenkapitalvorschriften bremsen die Kreditvergabe.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung",
+          "materiality": "material",
+          "sample_solution": "Nicht jeder Kredit fließt vollständig als Giroeinlage zurück; zudem vergeben Banken Kredite nur bei ausreichender Kreditwürdigkeit, Nachfrage und Eigenkapitaldeckung."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPPGSMJRGNZ14MYTHX6",
+      "atom_uri": "urn:zam:atom:01M9R8GMPPGSMJRGNZ14MYTHX6",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw3-geldwert",
+      "title": "Geldwertschwankungen: Inflation und Deflation",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPN1V44P3YR06TH0NV4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb3",
+          "topic_title": "Geldpolitik und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Geldpolitik und Preisniveau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMSCBN71GFRX0GGZME26",
+          "slug": "wfos12-vw3-geldwert-vpi-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnet sich die Inflationsrate aus dem Verbraucherpreisindex (VPI)?",
+          "concept": "((VPI_aktuell − VPI_Vorjahr) / VPI_Vorjahr) · 100",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert",
+          "materiality": "material",
+          "sample_solution": "Die Inflationsrate misst die relative prozentuale Veränderung des gewichteten Warenkorb-Preisindex gegenüber dem Vorjahr.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "((VPI_aktuell − VPI_Vorjahr) / VPI_Vorjahr) · 100",
+              "VPI_aktuell − VPI_Vorjahr ohne Division durch VPI_Vorjahr"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einfache Differenz VPI_aktuell − VPI_Vorjahr",
+              "reason": "Die bloße Differenz ergibt Indexpunkte, nicht die prozentuale Inflationsrate bezogen auf das Vorjahr."
+            },
+            {
+              "text": "(VPI_Vorjahr / VPI_aktuell) · 100",
+              "reason": "Die prozentuale Änderungsrate benötigt (neu − alt) / alt · 100."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSDVQZQV1GP2X6388YA",
+          "slug": "wfos12-vw3-geldwert-realzins",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann verliert ein Sparguthaben trotz positiver Zinsen real an Kaufkraft?",
+          "concept": "Wenn die Inflationsrate über dem Nominalzins liegt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert",
+          "materiality": "material",
+          "sample_solution": "Realzins ≈ Nominalzins − Inflationsrate: Steigen die Preise schneller als der Zins, sinkt die reale Kaufkraft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Inflationsrate über dem Nominalzins liegt.",
+              "Sobald die Inflationsrate unter 1 Prozent fällt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Wenn der Nominalzins über der Inflationsrate liegt.",
+              "reason": "Dann ist der Realzins positiv und die Kaufkraft wächst."
+            },
+            {
+              "text": "Nie, solange der Nominalzins positiv bleibt.",
+              "reason": "Ohne Abzug der Inflation betrachtet man nur den Geldwert nominal, nicht die reale Kaufkraft."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSE2M5EH4HFX2J45MTH",
+          "slug": "wfos12-vw3-geldwert-deflation-gefahr",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist eine anhaltende Deflation volkswirtschaftlich ebenso gefährlich wie hohe Inflation?",
+          "concept": "Erwartet fallende Preise lösen Kaufzurückhaltung, Umsatzeinbrüche, Arbeitslosigkeit und steigende Realschulden aus.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert",
+          "materiality": "material",
+          "sample_solution": "In einer Deflationsspirale verschieben Haushalte und Betriebe Käufe, Gewinne und Löhne sinken, während nominale Schulden real schwerer drücken – historische Krisen wie ab 1929 zeigen die zerstörerische Wirkung."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPQ7K8GTA8V469H73MS",
+      "atom_uri": "urn:zam:atom:01M9R8GMPQ7K8GTA8V469H73MS",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw3-ezb-politik",
+      "title": "Geldpolitische Instrumente der EZB",
+      "domain": "vwl/wirtschaftspolitik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPPGSMJRGNZ14MYTHX6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb3",
+          "topic_title": "Geldpolitik und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb3",
+          "topic_title": "Geldpolitik und Preisniveau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMSFJ7BTHQ4X3SW5QBTE",
+          "slug": "wfos12-vw3-ezb-politik-instrumente",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei klassischen Instrumentengruppen stehen der EZB zur Steuerung der Geldpolitik zur Verfügung?",
+          "concept": "Offenmarktgeschäfte, Fazilitäten und Mindestreserve",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik",
+          "materiality": "material",
+          "sample_solution": "Über Offenmarktgeschäfte, Zinskorridor (Fazilitäten) und Mindestreserve beeinflusst die EZB Liquidität und Zinsniveau im Euroraum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offenmarktgeschäfte, Fazilitäten und Mindestreserve",
+              "Einkommensteuer, Zölle und Mindestlöhne"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einkommensteuer, Umsatzsteuer und Kindergeld",
+              "reason": "Steuern und Transfers sind Fiskalpolitik der Staaten, nicht Geldpolitik der EZB."
+            },
+            {
+              "text": "Einfuhrzölle, Kontingente und Exportsubventionen",
+              "reason": "Das sind Instrumente der Außenwirtschaftspolitik."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSG71NGSB5GM3WDNH78",
+          "slug": "wfos12-vw3-ezb-politik-wirkungskette",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wirkt eine Leitzinssenkung der EZB (expansive Geldpolitik) in der Ursache-Wirkungskette?",
+          "concept": "Billigere Kredite beleben Investitionen, Konsum und Nachfrage.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik",
+          "materiality": "material",
+          "sample_solution": "Niedrigere Leitzinsen senken Refinanzierungskosten der Banken und erleichtern Kredite für Unternehmen und Haushalte.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Billigere Kredite beleben Investitionen, Konsum und Nachfrage.",
+              "Kredite werden teurer → Unternehmen streichen sofort alle Investitionen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Teurere Bankkredite bremsen sofort Investitionen und Nachfrage.",
+              "reason": "Das ist die Wirkung einer Leitzinserhöhung (restriktiv), nicht einer Senkung."
+            },
+            {
+              "text": "Verbraucherpreise fallen innerhalb weniger Tage auf null.",
+              "reason": "Expansive Geldpolitik stützt die Nachfrage und wirkt eher gegen Deflation."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSH7NVZQ88TWSWK8V2E",
+          "slug": "wfos12-vw3-ezb-politik-grenzen-ezb",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Grenzen und Probleme erschweren die Geldpolitik der EZB im Euroraum?",
+          "concept": "Wirkungsverzögerungen (Time Lags), externe Angebotsschocks und unterschiedliche Konjunkturlagen der Euro-Länder.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik",
+          "materiality": "material",
+          "sample_solution": "Zinsentscheidungen wirken erst nach Monaten, lösen keine Energie- oder Lieferengpässe direkt und müssen mit einem einheitlichen Leitzins sehr verschiedene Volkswirtschaften steuern."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPRS6JXCPPYMM0DB0RN",
+      "atom_uri": "urn:zam:atom:01M9R8GMPRS6JXCPPYMM0DB0RN",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw4-globalisierung",
+      "title": "Globalisierung und komparative Kostenvorteile",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb4",
+          "topic_title": "Internationale Verflechtungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Verflechtungen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMSJM80YQ1J18000H6M1",
+          "slug": "wfos12-vw4-globalisierung-ricardo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin liegt die Kernaussage der Theorie der komparativen Kostenvorteile nach David Ricardo?",
+          "concept": "Niedrigere Opportunitätskosten ermöglichen beiderseitigen Handelsgewinn.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung",
+          "materiality": "material",
+          "sample_solution": "Spezialisiert sich jedes Land auf das Gut mit dem geringeren relativen Verzicht auf das andere Gut, wächst die gemeinsame Gütermenge.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Niedrigere Opportunitätskosten ermöglichen beiderseitigen Handelsgewinn.",
+              "Handel ist nur möglich, wenn jedes Land bei mindestens einem Gut absolut billiger ist."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Handel lohnt nur bei absolutem Kostenvorteil jedes Landes.",
+              "reason": "Das war die ältere These von Adam Smith; Ricardo zeigte, dass relative Vorteile genügen."
+            },
+            {
+              "text": "Zwei Länder profitieren nur bei identischen Opportunitätskosten.",
+              "reason": "Gerade unterschiedliche Opportunitätskosten erzeugen Spezialisierungsgewinne."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSKBQCDF1ZXJ9N67M8Q",
+          "slug": "wfos12-vw4-globalisierung-chancen-risiken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Beispiel beschreibt ein zentrales Risiko der wirtschaftlichen Globalisierung?",
+          "concept": "Lieferkettenabhängigkeit und Druck auf Umweltstandards",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung",
+          "materiality": "material",
+          "sample_solution": "Hohe internationale Verflechtung steigert Wohlstand, macht aber verwundbar für Lieferausfälle, Handelsungleichgewichte und mangelnde globale Standards.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lieferkettenabhängigkeit und Druck auf Umweltstandards",
+              "Größere Produktvielfalt und niedrigere Preise durch Arbeitsteilung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Zugang zu weltweiten Absatzmärkten und Wachstum",
+              "reason": "Das ist eine wirtschaftliche Chance der Globalisierung."
+            },
+            {
+              "text": "Schnellerer internationaler Technologie- und Wissenstransfer",
+              "reason": "Technologietransfer gehört zu den Chancen offener Märkte."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSMHM27Q5DPRAT35143",
+          "slug": "wfos12-vw4-globalisierung-strategie-global",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ist Diversifizierung von Lieferketten wirtschaftlich sinnvoller als vollständige Abschottung?",
+          "concept": "Diversifizierung senkt Klumpenrisiken, bewahrt aber Spezialisierungs- und Wohlstandsgewinne des Welthandels.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung",
+          "materiality": "material",
+          "sample_solution": "Vollständige Autarkie würde Güter massiv verteuern und Exportarbeitsplätze zerstören; breiter gestreute Lieferländer und nachhaltige Standards verbinden Sicherheit mit Offenheit."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPSQYSKAQ5CHGZHY6KR",
+      "atom_uri": "urn:zam:atom:01M9R8GMPSQYSKAQ5CHGZHY6KR",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw4-devisenmarkt",
+      "title": "Devisenmarkt und flexible Wechselkurse",
+      "domain": "vwl/makrooekonomik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPRS6JXCPPYMM0DB0RN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb4",
+          "topic_title": "Internationale Verflechtungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Verflechtungen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMSN93W33Q7CH08MBG3D",
+          "slug": "wfos12-vw4-devisenmarkt-aufwertung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wirkt eine Aufwertung des Euro (z. B. von 1,050 auf 1,200 USD/Euro) auf europäische Exporte und Importe?",
+          "concept": "US-Importe werden in Euro billiger, Exporte in Dollar teurer.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt",
+          "materiality": "material",
+          "sample_solution": "Bei mehr Dollar je Euro sinkt der Euro-Preis von US-Waren (USD / Kurs), während der Dollar-Preis von Euro-Waren (Euro · Kurs) steigt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "US-Importe werden in Euro billiger, Exporte in Dollar teurer.",
+              "Europäische Exporte in die USA werden billiger und Importe teurer."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Exporte werden in Dollar billiger, US-Importe in Euro teurer.",
+              "reason": "Das ist die Folge einer Euro-Abwertung, nicht einer Aufwertung."
+            },
+            {
+              "text": "Weder Exportpreise in Dollar noch Importpreise in Euro ändern sich.",
+              "reason": "Wechselkursänderungen verschieben direkt die Umrechnungspreise zwischen beiden Währungen."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSPEK88CXHF2VY5W33C",
+          "slug": "wfos12-vw4-devisenmarkt-nachfrage-euro",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vorgang erhöht auf dem Devisenmarkt die Nachfrage nach Euro und lässt den Euro-Kurs steigen?",
+          "concept": "Steigende europäische Exporte und Kapitalzuflüsse",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt",
+          "materiality": "material",
+          "sample_solution": "Ausländische Käufer europäischer Güter und Anleger müssen Euro nachfragen – die Nachfragekurve verschiebt sich nach rechts.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Steigende europäische Exporte und Kapitalzuflüsse",
+              "Stark steigende Importe Europas aus den USA"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Mehr Urlaubsreisen von Europäern in die USA",
+              "reason": "Europäische USA-Reisende bieten Euro an und fragen Dollar nach."
+            },
+            {
+              "text": "Höhere Rohstoffimporte Europas in US-Dollar",
+              "reason": "Importeure verkaufen Euro gegen Dollar, erhöhen also das Euro-Angebot."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSQZNTEVM03B89B36DW",
+          "slug": "wfos12-vw4-devisenmarkt-flexibel-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Vor- und Nachteile haben flexible Wechselkurse für Volkswirtschaften und Unternehmen?",
+          "concept": "Automatischer Ausgleich und geldpolitische Freiheit stehen Kursschwankungen und Kalkulationsrisiken gegenüber.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt",
+          "materiality": "material",
+          "sample_solution": "Flexible Kurse bauen Handelsungleichgewichte tendenziell selbst ab und erlauben der EZB eine unabhängige Zinspolitik, erschweren Unternehmen aber die Kalkulation langfristiger Auslandsverträge."
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPTBHWSCEP60YT3T8RB",
+      "atom_uri": "urn:zam:atom:01M9R8GMPTBHWSCEP60YT3T8RB",
+      "namespace": "zam-academy-wirtschaft-fos-12",
+      "slug": "wfos12-vw4-aussenwirtschaftspolitik",
+      "title": "Außenwirtschaftspolitik und internationale Abkommen",
+      "domain": "vwl/wirtschaftspolitik",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9R8GMPSQYSKAQ5CHGZHY6KR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-fos-12",
+          "topic_code": "vwl-lb4",
+          "topic_title": "Internationale Verflechtungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 12,
+          "track": "W",
+          "subject": "vwl",
+          "topic_code": "lb4",
+          "topic_title": "Internationale Verflechtungen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9R8GMSRCET1C7H0DGPN2PVB",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-protektionismus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Instrumente gehören zum Protektionismus in der Außenwirtschaftspolitik?",
+          "concept": "Zölle, Kontingente und nichttarifäre Handelshemmnisse",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik",
+          "materiality": "material",
+          "sample_solution": "Protektionismus schützt heimische Anbieter durch tarifäre (Zölle) und nichttarifäre Hürden (Normen, Kontingente), verteuert aber Importe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zölle, Kontingente und nichttarifäre Handelshemmnisse",
+              "Zollabbau, Binnenmarkt und Meistbegünstigung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Zollabbau und offene Grenzen im Binnenmarkt",
+              "reason": "Das sind Merkmale von Freihandel, nicht von Protektionismus."
+            },
+            {
+              "text": "Lineare Abschreibung und gesetzliche Gewinnrücklage",
+              "reason": "Das sind Instrumente der betrieblichen Rechnungslegung."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMSSTKV0SP3NNDQ4KYWK",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-organisationen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich die Kernaufgaben von WTO und IWF?",
+          "concept": "WTO regelt Welthandel; IWF sichert Währungsstabilität.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik",
+          "materiality": "material",
+          "sample_solution": "WTO (Handelsregeln), IWF (Währungs- und Finanzstabilität) und EWWU (europäischer Binnenmarkt und Euro) ergänzen einander.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "WTO regelt Welthandel; IWF sichert Währungsstabilität.",
+              "Beide sind Teil der Europäischen Zentralbank und drucken Euro-Scheine."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "WTO vergibt Notkredite; IWF setzt Einfuhrzölle fest.",
+              "reason": "Die Aufgaben sind genau umgekehrt verteilt."
+            },
+            {
+              "text": "WTO und IWF gelten ausschließlich für die Eurozone.",
+              "reason": "WTO und IWF sind weltweite Organisationen; die Eurozone bildet die EWWU."
+            }
+          ]
+        },
+        {
+          "id": "01M9R8GMST2XBKNZM0M6CMC436",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-zoll-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum erreichen Schutzzölle ihr wirtschaftspolitisches Ziel häufig nur um den Preis hoher Nebenwirkungen?",
+          "concept": "Sie verteuern Vorprodukte und Konsumgüter im Inland und provozieren oft Gegenzölle gegen eigene Exportbranchen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik",
+          "materiality": "material",
+          "sample_solution": "Kurzfristig schützen Zölle zwar bedrängte Inlandsbranchen, doch zahlen Verbraucher und weiterverarbeitende Betriebe höhere Preise, der Innovationsdruck sinkt und Handelspartner reagieren meist mit Vergeltungszöllen."
+        }
+      ]
+    }
+  ]
+}

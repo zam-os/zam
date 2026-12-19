@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-07",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #306, 2026-12-07: „Zuordnung freigeben“ — his answer to the question whether he approves the proposed card mapping (4 A, 8 C) as proposed. It settles the open questions as proposed: Grade 12 J03 and Grade 13 J03 move into this cell. Later the same day, in the same chat, „Mit Zelle stilllegen“ — his answer to the question whether Grade 11 J02 and J04 should stay active although ZAM retires the whole Grade 11 cell when it bundles this one: they leave active reviews with that cell.",
+  "note": "Approved: 4 A, 0 B, 8 C. Grade 11 J01 (real GDP) and J03 (ECB objective) and the neighbouring-grade items Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) move their histories to one successor each (replaces). Grade 11 J02 and J04 (C, retire-with-cell) leave active reviews when ZAM retires the Grade 11 cell under its school-cell rule; this cell declares no retired_items for them. The six C items of Grades 12 and 13 stay active.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik-kvt.json",
+      "sha256": "7ceb2077deb1b900e42df6533cea76a584dcf77d1226a347603ac1929c4f809e",
+      "tile_id": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen-kvt.json",
+      "sha256": "9d65f8e72a17cec28dc9c55cd84b73bc1f34ef86b3cda779fa4f64417dbf8c85",
+      "tile_id": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "version": "2026.08.1"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json",
+      "sha256": "ca808533f20a1cefa48c82dd629287baa357f20be02c305009bec37e967740ac",
+      "tile_id": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
+      "de_by_id": "01K8GBM0000000000000000J01",
+      "de_by_question": "Warum ist das reale Bruttoinlandsprodukt (reales BIP) für den volkswirtschaftlichen Zeitvergleich besser geeignet als das nominale BIP?",
+      "category": "A",
+      "academy_slug": "wrg11-bruttoinlandsprodukt-real",
+      "action": "replace",
+      "reason": "Same atomic retrieval: the real GDP is adjusted for price increases and shows the change in quantities. WR 11 LB 1 (both plans) teaches the concept of GDP with nominal and real GDP in lesson bruttoinlandsprodukt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
+      "de_by_id": "01K8GBM0000000000000000J02",
+      "de_by_question": "(tier2_synthesis without a question text; concept: VGR 11: BIP-Definition (Inlandskonzept); Nominales vs. Reales BIP; 3 Berechnungswege …)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire-with-cell",
+      "reason": "Multi-part synthesis: GDP definition, nominal and real GDP, the three calculation methods of national accounts and welfare criticism. WR 11 teaches the GDP concept and its limits, not the production, expenditure and income approaches, so no single successor keeps the whole retrieval. Thomas decided on 2026-12-07 that it leaves active reviews together with the Grade 11 cell, which ZAM retires when it bundles this Academy cell."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
+      "de_by_id": "01K8GBM0000000000000000J03",
+      "de_by_question": "Was ist das primäre, im Vertrag von Maastricht völkerrechtlich festgeschriebene Ziel der Europäischen Zentralbank (EZB)?",
+      "category": "A",
+      "academy_slug": "wrg11-waehrungsunion-ezb",
+      "action": "replace",
+      "reason": "Same atomic retrieval: the primary objective of the ECB is price stability in the euro area, a medium-term inflation rate of 2 %. WR 11 LB 3 (both plans) teaches it with the monetary union; the ECB's monetary policy itself follows in WR 13."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
+      "de_by_id": "01K8GBM0000000000000000J04",
+      "de_by_question": "(tier2_synthesis without a question text; concept: Geld- & Fiskalpolitik 11: EZB, Leitzinsen, magisches Viereck, Keynes vs. Friedman …)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "retire-with-cell",
+      "reason": "Multi-part synthesis on monetary and fiscal policy (ECB instruments, magic square, demand- and supply-side policy). The LehrplanPLUS teaches these in WR 12 LB 2 and WR 13 LB 2, not in WR 11. Thomas decided on 2026-12-07 that it leaves active reviews together with the Grade 11 cell, which ZAM retires when it bundles this Academy cell."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J01",
+      "de_by_question": "Welche mathematische Gewinnmaximum-Bedingung bestimmt die gewinnoptimale Produktionsmenge eines Monopolisten (E'(x) = K'(x))?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Monopoly profit maximisation (marginal revenue equals marginal cost) is not part of WR 11; WR 11 names imperfect competition only as a limit of market coordination. Left to a later package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J02",
+      "de_by_question": "(tier2_synthesis: perfect market versus monopoly and the Cournot point)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis on perfect competition, monopoly pricing and the Cournot point; not taught in WR 11."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J03",
+      "de_by_question": "Welche beiden ökonomischen Eigenschaften kennzeichnen ein 'Reines Öffentliches Gut' (z. B. Deichbau, Landesverteidigung, Straßenbeleuchtung)?",
+      "category": "A",
+      "academy_slug": "wrg11-oeffentliche-gueter-merkmale",
+      "action": "replace",
+      "reason": "Same atomic retrieval: non-rivalry and non-excludability. The LehrplanPLUS teaches public goods as a limit of market coordination in WR 11 LB 1 (both plans), lesson oeffentliche-gueter. Neighbouring-grade cell; Thomas approved the move on 2026-12-07."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
+      "de_by_id": "01K8GCJ0000000000000000J04",
+      "de_by_question": "(tier2_synthesis: externalities with Pigou tax and emissions trading, public goods, asymmetric information)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis across three causes of market failure. WR 11 teaches them in different lessons and asymmetric information only in the WWG plan, so no single successor for all learners keeps the whole retrieval."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J01",
+      "de_by_question": "Welche 4 gesamtwirtschaftlichen Ziele verankert § 1 des deutschen Stabilitäts- und Wachstumsgesetzes (StabG von 1967) im sogenannten 'Magischen Viereck'?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The magic square is a WR 12 LB 2 competence (overall economic situation), not WR 11."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J02",
+      "de_by_question": "(tier2_synthesis: magic square, demand- and supply-side economic policy)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis on economic policy concepts taught in WR 12 LB 2."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J03",
+      "de_by_question": "Was besagt das Theorem der komparativen Kostenvorteile von David Ricardo (1817) über den internationalen Handel?",
+      "category": "A",
+      "academy_slug": "wrg11-kostenvorteile-komparativ",
+      "action": "replace",
+      "reason": "Same atomic retrieval: trade pays for both countries if each specialises in the good with lower opportunity costs. The LehrplanPLUS teaches absolute and comparative cost advantages in WR 11 LB 3 (both plans), lesson kostenvorteile. Neighbouring-grade cell; Thomas approved the move on 2026-12-07."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",
+      "de_by_id": "01K8GDH0000000000000000J04",
+      "de_by_question": "(tier2_synthesis: Ricardo, free trade versus protectionism, WTO principles)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis that includes the WTO principles of most-favoured nation and national treatment, which WR 11 does not teach; no single successor keeps the whole retrieval."
+    }
+  ]
+}

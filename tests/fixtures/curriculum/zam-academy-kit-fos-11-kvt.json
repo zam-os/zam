@@ -1,0 +1,2377 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:kit-fos-11",
+  "version": "2026.12.0",
+  "title": "KIT 11 Fachoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Künstliche Intelligenz, Informatik und Technologie 11 an der Fachoberschule (Bayern, LehrplanPLUS, gültig ab Schuljahr 2026/27) geübt hast: Arbeiten und Lernen mit KI, Tabellenkalkulation, Maschinenbau, Elektrotechnik, Bautechnik, Informations- und Kommunikationstechnik und eine einfache Projektarbeit. Jede Karte verlinkt die Lektion mit Werkstatt und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-06T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/kit-fos-11/",
+      "checked": "2026-12-06",
+      "label": "ZAM Academy · KIT 11 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/kuenstliche_intelligenz_informatik_u_technologie",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS · Künstliche Intelligenz, Informatik und Technologie 11"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M95KKAG10003MD6ECE0FR2Y5",
+      "atom_uri": "urn:zam:atom:01M95KKAG10003MD6ECE0FR2Y5",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-ki-begriff",
+      "title": "Was ist Künstliche Intelligenz?",
+      "domain": "kit/ki",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-begriff",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAG2000C0PK7F18DS60T",
+          "slug": "kit11-ki-begriff-schwache-starke-ki",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-begriff",
+          "question": "Worin unterscheidet sich schwache von starker KI?",
+          "concept": "Schwache KI löst eine begrenzte Aufgabe; starke KI wäre ein System, das in allen Bereichen so denkt und lernt wie ein Mensch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schwache KI löst eine begrenzte Aufgabe; starke KI wäre ein System, das in allen Bereichen so denkt und lernt wie ein Mensch.",
+              "Schwache KI rechnet schneller, starke KI speichert mehr Daten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAG30009WCPDYYA86W5X",
+          "slug": "kit11-ki-begriff-spamfilter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-begriff",
+          "question": "Ein Spamfilter lernt aus E-Mails, die als Spam oder harmlos markiert sind. Welches Lernverfahren ist das?",
+          "concept": "Überwachtes Lernen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Überwachtes Lernen.",
+              "Unüberwachtes Lernen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAG4000AEXJZF5QG1EZF",
+          "slug": "kit11-ki-begriff-kundengruppen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-begriff",
+          "question": "Ein Online-Shop gruppiert 50 000 Kundinnen und Kunden nach ähnlichem Kaufverhalten, ohne dass jemand Gruppen vorgibt. Begründe, welches Lernverfahren das ist.",
+          "concept": "Unüberwachtes Lernen, weil das Verfahren ohne vorgegebene Zielwerte selbst Muster in den Daten sucht.",
+          "materiality": "material",
+          "sample_solution": "Es gibt keine markierten Beispiele und keine vorgegebenen Kategorien. Das Verfahren bildet die Gruppen selbst: unüberwachtes Lernen."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAG5000BQES3ZSMJ3ZJJ",
+      "atom_uri": "urn:zam:atom:01M95KKAG5000BQES3ZSMJ3ZJJ",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-sprachmodelle",
+      "title": "Sprachmodelle und gute Prompts",
+      "domain": "kit/ki",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-sprachmodelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAG10003MD6ECE0FR2Y5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAG60005QW633JPF3RBZ",
+          "slug": "kit11-sprachmodelle-prompt-bausteine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-sprachmodelle",
+          "question": "Welche vier Bausteine nennt ein guter Prompt?",
+          "concept": "Rolle, Aufgabe, Kontext und Format.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rolle, Aufgabe, Kontext und Format.",
+              "Rolle, Aufgabe, Kosten und Tempo."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAG70003W680MS99QR23",
+          "slug": "kit11-sprachmodelle-naechstes-wort",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-sprachmodelle",
+          "question": "Was berechnet ein Sprachmodell für das nächste Wort eines Textes?",
+          "concept": "Eine Wahrscheinlichkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Wahrscheinlichkeit.",
+              "Eine Datenbankabfrage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAG80002M5PDKVA29TGY",
+          "slug": "kit11-sprachmodelle-modellvergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-sprachmodelle",
+          "question": "Du vergleichst zwei Sprachmodelle mit derselben Aufgabe. Nach welchen Kriterien bewertest du die Antworten?",
+          "concept": "Nach Inhalt, Passung zur Aufgabe und überprüfbaren Quellen.",
+          "materiality": "material",
+          "sample_solution": "Beide Modelle beantworten dieselbe Frage. Bewertet werden der Inhalt, die Passung zur Aufgabe und ob die genannten Quellen überprüfbar sind; Länge und Antwortzeit sind keine Qualitätskriterien."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAG90005F5CK25211R28",
+      "atom_uri": "urn:zam:atom:01M95KKAG90005F5CK25211R28",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-ki-grenzen",
+      "title": "Grenzen von KI-Systemen",
+      "domain": "kit/ki",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-grenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAG10003MD6ECE0FR2Y5"
+        },
+        {
+          "atom_id": "01M95KKAG5000BQES3ZSMJ3ZJJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGA0000MAFNZRYZ6MFG",
+          "slug": "kit11-ki-grenzen-halluzination",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-grenzen",
+          "question": "Eine KI erfindet eine Studie, die es nicht gibt. Wie nennt man das?",
+          "concept": "Halluzination.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Halluzination.",
+              "Bias."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGB0001PJ4QW1WGB6PJ",
+          "slug": "kit11-ki-grenzen-trainingsstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-grenzen",
+          "question": "Ein Modell kennt nur Daten bis zu einem bestimmten Zeitpunkt. Welche Grenze ist das?",
+          "concept": "Der Stand der Trainingsdaten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Stand der Trainingsdaten.",
+              "Eine Halluzination."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGC0002V76HF74Y84Q1",
+          "slug": "kit11-ki-grenzen-bias",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-grenzen",
+          "question": "Ein Verfahren sortiert Bewerbungen und bevorzugt eine Gruppe, weil die Trainingsdaten nur Beispiele einer anderen Gruppe enthalten. Begründe, welche Grenze wirkt.",
+          "concept": "Bias: verzerrte Trainingsdaten führen zu verzerrten Ergebnissen.",
+          "materiality": "material",
+          "sample_solution": "Die Trainingsdaten bilden die Wirklichkeit verzerrt ab. Das System übernimmt diese Verzerrung und benachteiligt eine Gruppe: Bias."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAGD00032PA92WYH5XZ0",
+      "atom_uri": "urn:zam:atom:01M95KKAGD00032PA92WYH5XZ0",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-ki-chancen-risiken",
+      "title": "Chancen und Risiken von KI",
+      "domain": "kit/ki",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-chancen-risiken",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAG90005F5CK25211R28"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb1",
+          "topic_title": "Arbeiten und Lernen mit KI",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGE0007RTDKATVJPR3F",
+          "slug": "kit11-ki-chancen-risiken-beurteilen-bewerten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-chancen-risiken",
+          "question": "Worin unterscheidet sich das Bewerten vom Beurteilen eines KI-Einsatzes?",
+          "concept": "Beim Bewerten fließen gesellschaftliche Werte und Normen ein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Bewerten fließen gesellschaftliche Werte und Normen ein.",
+              "Beim Bewerten zählt nur die Geschwindigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGF000BDV0HZ35AKTYF",
+          "slug": "kit11-ki-chancen-risiken-privatsphaere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-chancen-risiken",
+          "question": "Welches Kriterium ist betroffen, wenn ein Sprachassistent viele Daten sammelt, um Antworten zu personalisieren?",
+          "concept": "Der Schutz der Privatsphäre.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Schutz der Privatsphäre.",
+              "Die Rechenleistung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGG000887G3P7PS5XSM",
+          "slug": "kit11-ki-chancen-risiken-bewerbungsauswahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-ki-chancen-risiken",
+          "question": "Eine Bewerbungs-Vorauswahl mit KI hat eine hohe Trefferquote. Reicht das für ein Urteil über den Einsatz? Begründe.",
+          "concept": "Nein: Zur fachlichen Beurteilung kommt die Bewertung mit Werten und Normen wie Transparenz und Fairness.",
+          "materiality": "material",
+          "sample_solution": "Die Trefferquote ist das fachliche Urteil. Ob der Einsatz vertretbar ist, entscheiden Werte und Normen: Ist das Verfahren transparent? Werden Gruppen benachteiligt? Kann eine abgelehnte Person die Entscheidung anfechten?"
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAGH0008H655VWNT5BMS",
+      "atom_uri": "urn:zam:atom:01M95KKAGH0008H655VWNT5BMS",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-tabellenaufbau",
+      "title": "Tabellen aufbauen",
+      "domain": "kit/tabellen",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-tabellenaufbau",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGJ000FG47YM2F7XTN5",
+          "slug": "kit11-tabellenaufbau-formeln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-tabellenaufbau",
+          "question": "In welchen Bereich einer Tabelle gehören die Formeln?",
+          "concept": "In den Verarbeitungsbereich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In den Verarbeitungsbereich.",
+              "In den Eingabebereich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGK0002F9BDWCNPN19C",
+          "slug": "kit11-tabellenaufbau-zelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-tabellenaufbau",
+          "question": "Was ist eine Zelle?",
+          "concept": "Der kleinste Baustein der Tabelle; sie trägt genau einen Wert oder eine Formel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der kleinste Baustein der Tabelle; sie trägt genau einen Wert oder eine Formel.",
+              "Eine ganze Spalte mit ihrer Überschrift."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGM0001879WVTSA6A57",
+          "slug": "kit11-tabellenaufbau-eva",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-tabellenaufbau",
+          "question": "Du baust eine Tabelle für die Kosten einer Klassenfahrt. Begründe, warum du Eingabe-, Verarbeitungs- und Ausgabebereich trennst.",
+          "concept": "Damit klar ist, welche Werte eingegeben werden, was daraus berechnet wird und welches Ergebnis herauskommt.",
+          "materiality": "material",
+          "sample_solution": "Der Eingabebereich enthält nur Werte, die man einträgt, der Verarbeitungsbereich die Formeln und der Ausgabebereich das Ergebnis. So bleibt die Tabelle lesbar und erweiterbar."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAGN000FMV3R9HP5KG0F",
+      "atom_uri": "urn:zam:atom:01M95KKAGN000FMV3R9HP5KG0F",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-adressierung",
+      "title": "Bezüge setzen",
+      "domain": "kit/tabellen",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-adressierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAGH0008H655VWNT5BMS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGP0006QE60PA0M1DTZ",
+          "slug": "kit11-adressierung-kopieren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-adressierung",
+          "question": "Eine Formel enthält einen relativen Bezug auf A1 und einen absoluten Bezug auf B2. Was passiert, wenn du die Formel eine Zeile nach unten kopierst?",
+          "concept": "Der relative Bezug wird zu A2, der absolute bleibt stehen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der relative Bezug wird zu A2, der absolute bleibt stehen.",
+              "Beide Bezüge verschieben sich um eine Zeile."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGQ000B6HMVNTNWYQXC",
+          "slug": "kit11-adressierung-absolut",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-adressierung",
+          "question": "Woran erkennst du einen absoluten Bezug?",
+          "concept": "Am Dollarzeichen vor Spalte und Zeile.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Dollarzeichen vor Spalte und Zeile.",
+              "Am Doppelpunkt zwischen zwei Zellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGR000C0ERTZ5MTK0DR",
+          "slug": "kit11-adressierung-steuersatz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-adressierung",
+          "question": "Eine Formel soll beim Kopieren immer denselben Steuersatz aus einer festen Zelle verwenden. Begründe, wie du den Bezug schreibst.",
+          "concept": "Als absoluten Bezug mit Dollarzeichen, damit er beim Kopieren an derselben Stelle bleibt.",
+          "materiality": "material",
+          "sample_solution": "Ein Bezug ohne Dollarzeichen wandert beim Kopieren mit. Nur der absolute Bezug bleibt stehen, deshalb wird der Steuersatz so festgehalten."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAGS000ERZ4S2H5Y5B06",
+      "atom_uri": "urn:zam:atom:01M95KKAGS000ERZ4S2H5Y5B06",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-funktionen-verzweigung",
+      "title": "Funktionen und Verzweigungen",
+      "domain": "kit/tabellen",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-funktionen-verzweigung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAGN000FMV3R9HP5KG0F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGT00055BT01QNQQ7DE",
+          "slug": "kit11-funktionen-verzweigung-mittelwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-funktionen-verzweigung",
+          "question": "Welche Funktion liefert den Durchschnitt der Werte eines Bereichs?",
+          "concept": "MITTELWERT",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "MITTELWERT",
+              "ANZAHL"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGV0004WF2MYBTHY7H8",
+          "slug": "kit11-funktionen-verzweigung-wenn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-funktionen-verzweigung",
+          "question": "Was liefert die Funktion WENN?",
+          "concept": "Sie prüft eine Bedingung und gibt je nach Ergebnis einen von zwei Werten zurück.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie prüft eine Bedingung und gibt je nach Ergebnis einen von zwei Werten zurück.",
+              "Sie addiert alle Werte eines Bereichs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGW0007K4C21GGK93DA",
+          "slug": "kit11-funktionen-verzweigung-und",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-funktionen-verzweigung",
+          "question": "Eine Prüfung ist bestanden, wenn beide Kriterien erfüllt sind. Begründe, wie du das mit logischen Funktionen ausdrückst.",
+          "concept": "Mit UND: Die Gesamtaussage ist nur wahr, wenn beide Teilbedingungen wahr sind.",
+          "materiality": "material",
+          "sample_solution": "UND verknüpft zwei Bedingungen zu einer Gesamtaussage, die nur dann wahr ist, wenn beide zutreffen. ODER würde schon bei einer erfüllten Bedingung wahr."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAGX0001DZD5HX30CDVW",
+      "atom_uri": "urn:zam:atom:01M95KKAGX0001DZD5HX30CDVW",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-diagramme",
+      "title": "Diagramme auswerten",
+      "domain": "kit/tabellen",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAGH0008H655VWNT5BMS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb2",
+          "topic_title": "Tabellenkalkulation",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAGY0001YASVHV1NS7KK",
+          "slug": "kit11-diagramme-anteile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-diagramme",
+          "question": "Welche Diagrammform eignet sich für die Anteile eines Haushaltsbudgets?",
+          "concept": "Kreisdiagramm",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kreisdiagramm",
+              "Liniendiagramm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAGZ0008HEG15WRHGZNG",
+          "slug": "kit11-diagramme-beschriftung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-diagramme",
+          "question": "Was muss ein Diagramm enthalten, damit ein Wert ablesbar ist?",
+          "concept": "Titel, Achsenbeschriftung und Einheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Titel, Achsenbeschriftung und Einheit.",
+              "Nur die Farben der Säulen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAH00003G5BCEV732VD2",
+          "slug": "kit11-diagramme-tabelle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-diagramme",
+          "question": "Wann ist eine Tabelle besser als ein Diagramm? Begründe.",
+          "concept": "Wenn genaue Einzelwerte abgelesen werden sollen; das Diagramm zeigt dagegen Entwicklungen und Anteile.",
+          "materiality": "material",
+          "sample_solution": "Ein Diagramm macht Entwicklungen und Anteile sichtbar. Für genaue Einzelwerte bleibt die Tabelle besser, weil dort jeder Wert direkt ablesbar ist."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAH10005D31TQS87Z6E9",
+      "atom_uri": "urn:zam:atom:01M95KKAH10005D31TQS87Z6E9",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-belastung-beanspruchung",
+      "title": "Belastung und Beanspruchung",
+      "domain": "kit/maschinenbau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-belastung-beanspruchung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAH2000FQEABKHDA6QW5",
+          "slug": "kit11-belastung-beanspruchung-seil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-belastung-beanspruchung",
+          "question": "Ein Seil wird in seiner Längsrichtung gezogen. Welche Beanspruchung entsteht im Inneren?",
+          "concept": "Zugbeanspruchung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zugbeanspruchung",
+              "Schubbeanspruchung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAH300066NYMSR2P9WBD",
+          "slug": "kit11-belastung-beanspruchung-normalspannung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-belastung-beanspruchung",
+          "question": "Wie entsteht die Normalspannung aus Kraft und Querschnittsfläche?",
+          "concept": "σ = F / A",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "σ = F / A",
+              "σ = A / F"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAH400080YWEHCH5TM3C",
+          "slug": "kit11-belastung-beanspruchung-unterschied",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-belastung-beanspruchung",
+          "question": "Worin unterscheiden sich Belastung und Beanspruchung? Begründe.",
+          "concept": "Belastung ist die äußere Wirkung einer Kraft, Beanspruchung die innere Wirkung im Bauteil.",
+          "materiality": "material",
+          "sample_solution": "Die Kraft greift außen an: Das ist die Belastung. Im Inneren des Bauteils wirkt sie als Spannung: Das ist die Beanspruchung."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAH5000EJKEQP72HXZ1K",
+      "atom_uri": "urn:zam:atom:01M95KKAH5000EJKEQP72HXZ1K",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-werkstoffe",
+      "title": "Werkstoffe und ihre Prüfung",
+      "domain": "kit/maschinenbau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-werkstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAH10005D31TQS87Z6E9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAH6000CF20RT67MEV2T",
+          "slug": "kit11-werkstoffe-e-modul",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-werkstoffe",
+          "question": "Was zeigt die Steigung der Geraden im elastischen Bereich des Spannungs-Dehnungs-Diagramms?",
+          "concept": "Den E-Modul.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den E-Modul.",
+              "Die Bruchdehnung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAH7000AZQBZCG6FPCA7",
+          "slug": "kit11-werkstoffe-haertepruefung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-werkstoffe",
+          "question": "Was prüft eine Härteprüfung?",
+          "concept": "Den Widerstand der Oberfläche gegen das Eindringen eines Eindruckkörpers.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Widerstand der Oberfläche gegen das Eindringen eines Eindruckkörpers.",
+              "Die Dehnung bis zum Bruch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAH80008HS0GTXYV8KJR",
+          "slug": "kit11-werkstoffe-auswahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-werkstoffe",
+          "question": "Warum reicht ein einzelner Kennwert nicht für die Werkstoffauswahl? Begründe.",
+          "concept": "Erst die Kennwerte zusammen mit den Einsatzbedingungen ergeben die Werkstoffauswahl.",
+          "materiality": "material",
+          "sample_solution": "Der Zugversuch liefert E-Modul, Streckgrenze, Zugfestigkeit und Bruchdehnung, die Härteprüfung den Widerstand gegen Eindringen. Welcher Werkstoff passt, hängt zusätzlich von den Einsatzbedingungen ab."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAH9000011RTH73Y2JEJ",
+      "atom_uri": "urn:zam:atom:01M95KKAH9000011RTH73Y2JEJ",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-spannung-dimensionierung",
+      "title": "Spannung und Dimensionierung",
+      "domain": "kit/maschinenbau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-spannung-dimensionierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAH10005D31TQS87Z6E9"
+        },
+        {
+          "atom_id": "01M95KKAH5000EJKEQP72HXZ1K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHA000C6AHQTWTTD9E3",
+          "slug": "kit11-spannung-dimensionierung-zulaessig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-spannung-dimensionierung",
+          "question": "Wie berechnest du die zulässige Spannung?",
+          "concept": "Streckgrenze geteilt durch den Sicherheitsfaktor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Streckgrenze geteilt durch den Sicherheitsfaktor.",
+              "Streckgrenze mal Sicherheitsfaktor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHB0009G56DX35SKHN2",
+          "slug": "kit11-spannung-dimensionierung-auslastung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-spannung-dimensionierung",
+          "question": "Was bedeutet eine Auslastung über 1?",
+          "concept": "Die Dimensionierung ist zu schwach.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Dimensionierung ist zu schwach.",
+              "Das Bauteil hat Reserve."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHC0004KYXQP314M4A6",
+          "slug": "kit11-spannung-dimensionierung-querschnitt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-spannung-dimensionierung",
+          "question": "Ein Bauteil ist mit 120 000 N belastet, die Streckgrenze beträgt 360 N/mm², der Sicherheitsfaktor 1,5. Begründe, wie du den erforderlichen Querschnitt bestimmst.",
+          "concept": "A erf = F · S / Rp0,2 = 120 000 · 1,5 / 360 = 500 mm²; danach wird das nächstgrößere Profil aus der Tabelle gewählt.",
+          "materiality": "material",
+          "sample_solution": "Der erforderliche Querschnitt folgt aus Kraft, Sicherheitsfaktor und Streckgrenze: 120 000 N · 1,5 / 360 N/mm² = 500 mm². Aus der Tabelle wird das nächstgrößere Profil gewählt."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAHD000EV4TCS64DFQAX",
+      "atom_uri": "urn:zam:atom:01M95KKAHD000EV4TCS64DFQAX",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-maschinen-funktion",
+      "title": "Aufbau und Funktion einer Maschine",
+      "domain": "kit/maschinenbau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-maschinen-funktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAH5000EJKEQP72HXZ1K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb3",
+          "topic_title": "Maschinenbau",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHE0005SQ2AVQF6Q49X",
+          "slug": "kit11-maschinen-funktion-generator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-maschinen-funktion",
+          "question": "Welche Baugruppe eines Windrads wandelt die mechanische Leistung der Hauptwelle in elektrische Leistung um?",
+          "concept": "Der Generator",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Generator",
+              "Das Getriebe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHF000A2W4ENBS6SYY9",
+          "slug": "kit11-maschinen-funktion-windleistung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-maschinen-funktion",
+          "question": "Wovon hängt die Windleistung ab?",
+          "concept": "Von der Rotormfläche, der Dichte der Luft und der dritten Potenz der Windgeschwindigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Rotormfläche, der Dichte der Luft und der dritten Potenz der Windgeschwindigkeit.",
+              "Nur von der Drehzahl des Rotors."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHG000AEA8A0S6QKPX7",
+          "slug": "kit11-maschinen-funktion-energiekette",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-maschinen-funktion",
+          "question": "Erkläre die Energiekette einer Maschine an einem Beispiel.",
+          "concept": "Energiequelle, Bewegungsumformer, Übertragung und Arbeitsmaschine; beim Windrad wandelt der Rotor die Windenergie, das Getriebe passt Drehmoment und Drehzahl an, der Generator liefert Strom.",
+          "materiality": "material",
+          "sample_solution": "Jede Maschine folgt derselben Kette: Energiequelle, Bewegungsumformer, Übertragung, Arbeitsmaschine. Wer die Kette kennt, erkennt die Funktion jedes Bauteils und kann die nutzbare Leistung ausrechnen."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAHH0007VVT9K8GAAVH6",
+      "atom_uri": "urn:zam:atom:01M95KKAHH0007VVT9K8GAAVH6",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-reihen-parallel",
+      "title": "Reihen- und Parallelschaltung",
+      "domain": "kit/elektrotechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-reihen-parallel",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHJ00010X9JVT8VZPVZ",
+          "slug": "kit11-reihen-parallel-reihe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-reihen-parallel",
+          "question": "Was gilt in der Reihenschaltung?",
+          "concept": "Durch alle Bauteile fließt derselbe Strom, die Widerstände und die Spannungen addieren sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch alle Bauteile fließt derselbe Strom, die Widerstände und die Spannungen addieren sich.",
+              "An allen Bauteilen liegt dieselbe Spannung an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHK000B073ME3R53CEH",
+          "slug": "kit11-reihen-parallel-strom",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-reihen-parallel",
+          "question": "Zwei Widerstände von 100 Ω und 400 Ω liegen in Reihe an 10 V. Welcher Strom fließt?",
+          "concept": "20 mA",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "20 mA",
+              "2 A"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHM000AZXKW4NZ38GGQ",
+          "slug": "kit11-reihen-parallel-parallel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-reihen-parallel",
+          "question": "Begründe, warum sich in der Parallelschaltung die Kehrwerte der Widerstände addieren.",
+          "concept": "Weil an allen Zweigen dieselbe Spannung anliegt und sich die Teilströme zum Gesamtstrom addieren.",
+          "materiality": "material",
+          "sample_solution": "In der Parallelschaltung liegt an allen Zweigen dieselbe Spannung an. Die Teilströme addieren sich zum Gesamtstrom, daraus folgt 1/Rges = 1/R1 + 1/R2."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAHN00004XTEXMPAR54Q",
+      "atom_uri": "urn:zam:atom:01M95KKAHN00004XTEXMPAR54Q",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-kirchhoff",
+      "title": "Knotenregel und Maschenregel",
+      "domain": "kit/elektrotechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-kirchhoff",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAHH0007VVT9K8GAAVH6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHP000CA70J85929VK3",
+          "slug": "kit11-kirchhoff-knotenregel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-kirchhoff",
+          "question": "Was sagt die Knotenregel?",
+          "concept": "Die Summe der zufließenden Ströme ist gleich der Summe der abfließenden Ströme.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Summe der zufließenden Ströme ist gleich der Summe der abfließenden Ströme.",
+              "Die Summe aller Spannungen in einer Masche ist null."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHQ0000TFR9PHJ9MHVX",
+          "slug": "kit11-kirchhoff-strom",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-kirchhoff",
+          "question": "An einem Knoten fließen 0,4 A und 0,25 A hinein. Wie groß ist der abfließende Strom?",
+          "concept": "0,65 A",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "0,65 A",
+              "0,15 A"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHR000ABH29ASKJRMWC",
+          "slug": "kit11-kirchhoff-maschenregel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-kirchhoff",
+          "question": "Wende die Maschenregel auf eine Masche mit zwei Widerständen an und begründe das Vorzeichen.",
+          "concept": "Die Summe aller Spannungen in einer Masche ist null; die Quellenspannung ist gleich der Summe der Teilspannungen.",
+          "materiality": "material",
+          "sample_solution": "In einer geschlossenen Masche ist die Summe der Spannungen null. Die Quellenspannung treibt den Strom an, die Teilspannungen an den Widerständen sind ihr entgegengerichtet."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAHS0007QP42NZET4CK1",
+      "atom_uri": "urn:zam:atom:01M95KKAHS0007QP42NZET4CK1",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-schaltkreis-dimensionierung",
+      "title": "Schaltkreise untersuchen und Bauteile dimensionieren",
+      "domain": "kit/elektrotechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-schaltkreis-dimensionierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAHN00004XTEXMPAR54Q"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHT000894Q8DZQQNZ80",
+          "slug": "kit11-schaltkreis-dimensionierung-vorwiderstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-schaltkreis-dimensionierung",
+          "question": "Wie berechnest du den Vorwiderstand einer LED?",
+          "concept": "R = (U − U LED) / I",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "R = (U − U LED) / I",
+              "R = U · I"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHV0000ZKAHBAFWQ93A",
+          "slug": "kit11-schaltkreis-dimensionierung-belastbarkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-schaltkreis-dimensionierung",
+          "question": "Ein Widerstand gibt 0,4 W ab und ist mit 0,25 W belastbar. Was gilt?",
+          "concept": "Er ist überlastet und wird zu heiß.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er ist überlastet und wird zu heiß.",
+              "Er ist im Rahmen, weil die Belastbarkeit größer ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHW000B37J25RMHCK6X",
+          "slug": "kit11-schaltkreis-dimensionierung-leistung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-schaltkreis-dimensionierung",
+          "question": "Begründe, warum du die Leistung am Vorwiderstand prüfst.",
+          "concept": "Der Widerstand darf nur so viel Leistung abgeben, wie seine Belastbarkeit erlaubt.",
+          "materiality": "material",
+          "sample_solution": "Die Leistung am Widerstand beträgt P = U · I. Liegt sie über der Belastbarkeit, wird das Bauteil zu heiß und kann ausfallen."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAHX00011KD2V9N6TG53",
+      "atom_uri": "urn:zam:atom:01M95KKAHX00011KD2V9N6TG53",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-elektrosysteme",
+      "title": "Entwicklungsstufen und Funktionsweise elektrotechnischer Systeme",
+      "domain": "kit/elektrotechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-elektrosysteme",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAHS0007QP42NZET4CK1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb4",
+          "topic_title": "Elektrotechnik – Gleichstromtechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAHY000ETMAYG9H5SWE7",
+          "slug": "kit11-elektrosysteme-baugruppen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-elektrosysteme",
+          "question": "Aus welchen Baugruppen besteht ein elektrotechnisches System?",
+          "concept": "Energieversorgung, Steuereinheit, Sensor und Aktor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Energieversorgung, Steuereinheit, Sensor und Aktor.",
+              "Nur aus einem Schalter und einer Lampe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAHZ000EHX2QYE3RPW9S",
+          "slug": "kit11-elektrosysteme-sensor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-elektrosysteme",
+          "question": "Welche Aufgabe hat ein Sensor?",
+          "concept": "Er misst den Istwert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er misst den Istwert.",
+              "Er setzt den Sollwert um."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJ00004PZBZ626EP1VN",
+          "slug": "kit11-elektrosysteme-regelung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-elektrosysteme",
+          "question": "Ein Heizkessel misst die Raumtemperatur und hält sie konstant. Ordne das einer Entwicklungsstufe zu und begründe.",
+          "concept": "Stufe 4 (Regelung): Der Sensor misst die Raumtemperatur, die Regelung vergleicht sie mit dem Sollwert und steuert den Aktor.",
+          "materiality": "material",
+          "sample_solution": "Weil die Anlage den Istwert misst und selbst nachregelt, ist das eine Regelung. Handbetrieb und elektrischer Handbetrieb steuern ohne Rückmeldung."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJ10005Q0ZNXDR54FE8",
+      "atom_uri": "urn:zam:atom:01M95KKAJ10005Q0ZNXDR54FE8",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-gewerke",
+      "title": "Gewerke und Anforderungsprofile",
+      "domain": "kit/bautechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-gewerke",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJ20005KVB5BXNEH634",
+          "slug": "kit11-gewerke-fundament",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-gewerke",
+          "question": "Welchem Gewerk gehört das Herstellen von Fundament und Bodenplatte?",
+          "concept": "Rohbau",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rohbau",
+              "Innenausbau"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJ3000DXN4HJK5ZGDC5",
+          "slug": "kit11-gewerke-schnittstelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-gewerke",
+          "question": "Was ist eine Schnittstelle zwischen zwei Gewerken?",
+          "concept": "Die Stelle, an der die Anforderungen zweier Gewerke aufeinandertreffen und vereinbart werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Stelle, an der die Anforderungen zweier Gewerke aufeinandertreffen und vereinbart werden.",
+              "Die Rechnung am Ende eines Bauvorhabens."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJ40000ZSWWX4Q8D7V2",
+          "slug": "kit11-gewerke-anforderungsprofil",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-gewerke",
+          "question": "Begründe, warum ein Gewerk ein eigenes Anforderungsprofil hat.",
+          "concept": "Weil die Tätigkeiten eines Gewerks bestimmte Baustoffe, Qualifikationen, Termine und Toleranzen verlangen.",
+          "materiality": "material",
+          "sample_solution": "Ein Gewerk bündelt Tätigkeiten mit gemeinsamer Qualifikation. Daraus folgen Anforderungen an Baustoffe, Personal, Termine und Toleranzen, die an der Schnittstelle mit dem Nachbargewerk vereinbart werden."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJ5000DKF14GK5FNQDE",
+      "atom_uri": "urn:zam:atom:01M95KKAJ5000DKF14GK5FNQDE",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-baulogistik",
+      "title": "Baulogistik und Bauablaufplan",
+      "domain": "kit/bautechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-baulogistik",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAJ10005Q0ZNXDR54FE8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJ60009XKSHPWYZHE0M",
+          "slug": "kit11-baulogistik-kritischer-pfad",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-baulogistik",
+          "question": "Was ist der kritische Pfad?",
+          "concept": "Die längste Kette abhängiger Gewerke; sie allein bestimmt die Bauzeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die längste Kette abhängiger Gewerke; sie allein bestimmt die Bauzeit.",
+              "Die Liste aller Gewerke mit ihren Kosten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJ70002GNEDDY510HHK",
+          "slug": "kit11-baulogistik-bauzeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-baulogistik",
+          "question": "Welche Änderung verkürzt die Gesamtbauzeit?",
+          "concept": "Die Dauer eines Gewerks auf dem kritischen Pfad verkürzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Dauer eines Gewerks auf dem kritischen Pfad verkürzen.",
+              "Die Dauer eines Gewerks mit großem Puffer verkürzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJ800040JHM8TBFJVD5",
+          "slug": "kit11-baulogistik-puffer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-baulogistik",
+          "question": "Begründe, warum ein Gewerk mit großem Puffer die Bauzeit nicht verschiebt.",
+          "concept": "Nur die Gewerke auf dem kritischen Pfad verschieben die Bauzeit; alles andere fängt der Puffer auf.",
+          "materiality": "material",
+          "sample_solution": "Ein Gewerk mit Puffer kann sich verspäten, ohne den Endtermin zu gefährden. Erst wenn die Kette ohne Puffer länger wird, verschiebt sich die Bauzeit."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJ9000EC06VGBGM46RG",
+      "atom_uri": "urn:zam:atom:01M95KKAJ9000EC06VGBGM46RG",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-u-wert",
+      "title": "U-Wert und Wärmeschutz der Bauteile",
+      "domain": "kit/bautechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-u-wert",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJA0000MCCC3A8HM68W",
+          "slug": "kit11-u-wert-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-u-wert",
+          "question": "Was gibt der U-Wert an?",
+          "concept": "Den Wärmeverlust je Quadratmeter und Kelvin durch ein Bauteil.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Wärmeverlust je Quadratmeter und Kelvin durch ein Bauteil.",
+              "Die Dicke einer Dämmschicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJB000DPYAKACPRH8TQ",
+          "slug": "kit11-u-wert-widerstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-u-wert",
+          "question": "Wie berechnest du den Wärmedurchgangswiderstand einer Schicht?",
+          "concept": "R = d / λ",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "R = d / λ",
+              "R = λ / d"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJC000AE786T9HF6CXX",
+          "slug": "kit11-u-wert-daemmung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-u-wert",
+          "question": "Begründe, warum eine dickere Dämmschicht mit kleiner Wärmeleitfähigkeit den U-Wert am stärksten verbessert.",
+          "concept": "Der Widerstand einer Schicht ist R = d/λ; er wird groß, wenn die Schicht dick und die Wärmeleitfähigkeit klein ist, und der U-Wert ist der Kehrwert der Summe aller Widerstände.",
+          "materiality": "material",
+          "sample_solution": "Der U-Wert ist der Kehrwert des gesamten Wärmedurchgangswiderstands. Eine dicke Schicht mit kleiner Wärmeleitfähigkeit liefert den größten Beitrag zum Widerstand und senkt damit den U-Wert am stärksten."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJD000B96FJH8VRNCBD",
+      "atom_uri": "urn:zam:atom:01M95KKAJD000B96FJH8VRNCBD",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-heizlast-nachhaltigkeit",
+      "title": "Heizlast, Energieeffizienz und Nachhaltigkeit",
+      "domain": "kit/bautechnik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-heizlast-nachhaltigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAJ9000EC06VGBGM46RG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb5",
+          "topic_title": "Bautechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJE000FSNJ32Q4N0KPQ",
+          "slug": "kit11-heizlast-nachhaltigkeit-heizlast",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-heizlast-nachhaltigkeit",
+          "question": "Wie berechnest du die Heizlast vereinfacht?",
+          "concept": "Kennwert mal Fläche, dazu der Auslegungszuschlag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kennwert mal Fläche, dazu der Auslegungszuschlag.",
+              "Fläche geteilt durch den Kennwert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJF000CM6XD54X2275M",
+          "slug": "kit11-heizlast-nachhaltigkeit-waermepumpe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-heizlast-nachhaltigkeit",
+          "question": "Welche Maßnahme senkt den Energieeinsatz, ohne die Heizlast zu verändern?",
+          "concept": "Der Einsatz einer Wärmepumpe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Einsatz einer Wärmepumpe.",
+              "Ein größerer Heizkörper."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJG0004ASNDZRSTTSX4",
+          "slug": "kit11-heizlast-nachhaltigkeit-daemmung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-heizlast-nachhaltigkeit",
+          "question": "Begründe, warum Dämmung und Fenster die Heizlast senken, eine Wärmepumpe aber nicht.",
+          "concept": "Dämmung und Fenster verringern den Wärmeverlust des Gebäudes, die Wärmepumpe senkt den Energieeinsatz bei gleicher Heizlast.",
+          "materiality": "material",
+          "sample_solution": "Die Heizlast ist der Wärmeverlust des Gebäudes. Dämmung und bessere Fenster verringern ihn. Eine Wärmepumpe liefert dieselbe Wärme mit weniger eingesetzter Energie, die Heizlast bleibt gleich."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJH0005M21GQW3V0QAS",
+      "atom_uri": "urn:zam:atom:01M95KKAJH0005M21GQW3V0QAS",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-digitalisierung-formate",
+      "title": "Digitalisierung: von analog zu digital",
+      "domain": "kit/iuk",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-digitalisierung-formate",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJJ000AJ2RQM91SQ621",
+          "slug": "kit11-digitalisierung-formate-analog-digital",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-digitalisierung-formate",
+          "question": "Worin unterscheiden sich digitale von analogen Daten?",
+          "concept": "Digitale Daten liegen als Folge diskreter Werte vor, analoge als stufenloser Verlauf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Digitale Daten liegen als Folge diskreter Werte vor, analoge als stufenloser Verlauf.",
+              "Digitale Daten sind immer kleiner als analoge Daten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJK0000R8KR05RCNJA6",
+          "slug": "kit11-digitalisierung-formate-jpeg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-digitalisierung-formate",
+          "question": "Welches gängige Format speichert ein Foto mit verlustbehafteter Kompression?",
+          "concept": "JPEG.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "JPEG.",
+              "PDF."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJM00054Z9212FG9T3B",
+          "slug": "kit11-digitalisierung-formate-vorteile-herausforderungen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-digitalisierung-formate",
+          "question": "Nenne zwei Vorteile und zwei Herausforderungen der Digitalisierung und begründe sie.",
+          "concept": "Vorteile sind unter anderem platzsparende Speicherung und schnelle Übertragung, Herausforderungen unter anderem Datenschutz und Datensicherheit.",
+          "materiality": "material",
+          "sample_solution": "Vorteile: Digitale Daten lassen sich platzsparend speichern, schnell übertragen und leicht vervielfältigen. Herausforderungen: Personenbezogene Daten brauchen Schutz, und ein Ausfall von Geräten oder Strom macht die Daten unzugänglich."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJN0005WV9F5P4PKT7Z",
+      "atom_uri": "urn:zam:atom:01M95KKAJN0005WV9F5P4PKT7Z",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-zahlensysteme",
+      "title": "Zahlensysteme: Binär, Hexadezimal und das Byte",
+      "domain": "kit/iuk",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-zahlensysteme",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAJH0005M21GQW3V0QAS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJP000EXKTR3AJ0B2SH",
+          "slug": "kit11-zahlensysteme-bit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-zahlensysteme",
+          "question": "Wie viele verschiedene Werte kann ein Bit darstellen?",
+          "concept": "Zwei: 0 und 1.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei: 0 und 1.",
+              "Zehn, wie eine Dezimalstelle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJQ000F8A8JA0BWV75W",
+          "slug": "kit11-zahlensysteme-dual-1011",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-zahlensysteme",
+          "question": "Welcher Dezimalzahl entspricht die Dualzahl 1011?",
+          "concept": "11.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "11.",
+              "9."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJR00032XB47EJF41Z7",
+          "slug": "kit11-zahlensysteme-umrechnung-37",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-zahlensysteme",
+          "question": "Rechne die Dezimalzahl 37 in das Dualsystem und in das Hexadezimalsystem um und erkläre den Rechenweg.",
+          "concept": "37 ist im Dualsystem 100101 und im Hexadezimalsystem 25.",
+          "materiality": "material",
+          "sample_solution": "Im Dualsystem gilt 37 = 32 + 4 + 1, also 100101. Im Hexadezimalsystem gilt 37 = 2 · 16 + 5, also 25. Jede Stelle hat den Wert einer Zweier- beziehungsweise Sechzehnerpotenz."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJS0009TYEDC9YDWHQX",
+      "atom_uri": "urn:zam:atom:01M95KKAJS0009TYEDC9YDWHQX",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-codierung-pruefsummen",
+      "title": "Codierung und Prüfsummen",
+      "domain": "kit/iuk",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-codierung-pruefsummen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAJN0005WV9F5P4PKT7Z"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJT0001GB8G37QEJ783",
+          "slug": "kit11-codierung-pruefsummen-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-codierung-pruefsummen",
+          "question": "Wozu dient eine Prüfsumme bei einem Strichcode?",
+          "concept": "Sie deckt Lese- und Tippfehler auf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie deckt Lese- und Tippfehler auf.",
+              "Sie verschlüsselt den Preis des Produkts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJV00017YTHF570HNFY",
+          "slug": "kit11-codierung-pruefsummen-rgb",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-codierung-pruefsummen",
+          "question": "Welche Information enthält ein RGB-Farbcode?",
+          "concept": "Die Anteile der Farben Rot, Grün und Blau.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anteile der Farben Rot, Grün und Blau.",
+              "Die Auflösung des Bildes."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJW000D15WH91FP5K3D",
+          "slug": "kit11-codierung-pruefsummen-grenzen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-codierung-pruefsummen",
+          "question": "Erkläre, warum eine Prüfziffer eine Nummer nicht fälschungssicher macht.",
+          "concept": "Eine Prüfziffer wird aus den übrigen Ziffern berechnet und schützt vor zufälligen Fehlern, nicht vor absichtlicher Fälschung.",
+          "materiality": "material",
+          "sample_solution": "Die Prüfziffer folgt aus den übrigen Ziffern. Wer die Nummer kennt, kann die passende Prüfziffer berechnen. Sie fängt also Lese- und Tippfehler ab, verhindert aber keine absichtlich falsche Nummer."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAJX000CBMM43FDZT5Y7",
+      "atom_uri": "urn:zam:atom:01M95KKAJX000CBMM43FDZT5Y7",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-iuk-aufgaben",
+      "title": "Aufgaben und Technik der IuK-Systeme",
+      "domain": "kit/iuk",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-iuk-aufgaben",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAJS0009TYEDC9YDWHQX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb6",
+          "topic_title": "Informations- und Kommunikationstechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAJY00008JWJ57ZFK7HB",
+          "slug": "kit11-iuk-aufgaben-hauptaufgaben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-iuk-aufgaben",
+          "question": "Welche drei Hauptaufgaben hat ein IuK-System?",
+          "concept": "Datenübertragung, Datenspeicherung und Datenverarbeitung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Datenübertragung, Datenspeicherung und Datenverarbeitung.",
+              "Stromversorgung, Kühlung und Verdrahtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAJZ0005CE56EJN6EZTD",
+          "slug": "kit11-iuk-aufgaben-uebertragungsdauer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-iuk-aufgaben",
+          "question": "Eine Datei ist 8 MB groß, die Übertragungsrate beträgt 16 MB/s. Wie lange dauert die Übertragung?",
+          "concept": "0,5 s.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "0,5 s.",
+              "2 s."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAK00007QDTP7E1Q3WVD",
+          "slug": "kit11-iuk-aufgaben-rechenweg",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-iuk-aufgaben",
+          "question": "Eine Datei mit 12 MB soll über eine Verbindung mit 4 MB/s übertragen werden. Berechne die Dauer und erkläre den Rechenweg.",
+          "concept": "Die Dauer ist 3 s, weil die Dateigröße durch die Übertragungsrate geteilt wird.",
+          "materiality": "material",
+          "sample_solution": "Dauer = Dateigröße geteilt durch Übertragungsrate. 12 MB geteilt durch 4 MB/s ergibt 3 s; die Einheiten kürzen sich zu Sekunden."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAK10009XEWFBKQ4M645",
+      "atom_uri": "urn:zam:atom:01M95KKAK10009XEWFBKQ4M645",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-projektentstehung",
+      "title": "Themen finden und Ziele formulieren",
+      "domain": "kit/projekt",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektentstehung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAK20005C44FKMTJAC1Z",
+          "slug": "kit11-projektentstehung-zielmerkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektentstehung",
+          "question": "Welche fünf Merkmale soll eine gute Zielformulierung im Projekt haben?",
+          "concept": "Spezifisch, messbar, erreichbar, relevant und terminiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Spezifisch, messbar, erreichbar, relevant und terminiert.",
+              "Schnell, billig, einfach, beliebt und unbefristet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAK30001ZEFVGPRH09KF",
+          "slug": "kit11-projektentstehung-eingrenzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektentstehung",
+          "question": "Warum muss ein Projektthema eingegrenzt werden?",
+          "concept": "Weil ein zu breites Thema in der Projektzeit nicht bearbeitbar ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil ein zu breites Thema in der Projektzeit nicht bearbeitbar ist.",
+              "Weil ein breites Thema mehr Material verbraucht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAK4000FG5676QPETG1E",
+          "slug": "kit11-projektentstehung-ziel-wetterstation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektentstehung",
+          "question": "Formuliere für das Thema „Wetterstation für den Schulhof“ ein überprüfbares Projektziel.",
+          "concept": "Ein gutes Ziel nennt Ergebnis, Messgröße und Termin und ist damit überprüfbar.",
+          "materiality": "material",
+          "sample_solution": "Die Wetterstation misst bis zum Projekttag Temperatur und Luftfeuchte auf dem Schulhof und zeichnet beide Größen eine Woche lang auf. Das Ziel ist spezifisch, messbar, erreichbar, relevant und terminiert."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAK50009K5JK3QZ7JQ60",
+      "atom_uri": "urn:zam:atom:01M95KKAK50009K5JK3QZ7JQ60",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-projektmanagement",
+      "title": "Projektmanagement: Phasen, Meilensteine, Feedback",
+      "domain": "kit/projekt",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektmanagement",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAK10009XEWFBKQ4M645"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAK60000093PQWNFQ662",
+          "slug": "kit11-projektmanagement-meilenstein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektmanagement",
+          "question": "Was ist ein Meilenstein im Projekt?",
+          "concept": "Ein überprüfbares Ergebnis an einem festen Termin im Ablaufplan.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein überprüfbares Ergebnis an einem festen Termin im Ablaufplan.",
+              "Ein freier Tag im Projektkalender."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAK700032G5PV8PT1TWF",
+          "slug": "kit11-projektmanagement-zeitpuffer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektmanagement",
+          "question": "Wozu dient ein Zeitpuffer im Ablaufplan?",
+          "concept": "Er fängt Verzögerungen auf, ohne dass der Endtermin gefährdet wird.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er fängt Verzögerungen auf, ohne dass der Endtermin gefährdet wird.",
+              "Er verkürzt die gesamte Projektzeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAK8000AKYV0G54BDCQP",
+          "slug": "kit11-projektmanagement-gesamtdauer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektmanagement",
+          "question": "Ein Projekt umfasst 4 Wochen Planung, 6 Wochen Durchführung und 2 Wochen Abschluss. Berechne die Gesamtdauer und begründe, warum ein Puffer sinnvoll ist.",
+          "concept": "Die Gesamtdauer beträgt 12 Wochen; ein Puffer fängt Verzögerungen auf.",
+          "materiality": "material",
+          "sample_solution": "4 Wochen plus 6 Wochen plus 2 Wochen ergeben 12 Wochen. Ein Puffer ist sinnvoll, weil in fast jedem Projekt Verzögerungen entstehen und der Endtermin sonst gefährdet ist."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAK9000AG3KCAPGWXM2E",
+      "atom_uri": "urn:zam:atom:01M95KKAK9000AG3KCAPGWXM2E",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-projektdokumentation",
+      "title": "Dokumentieren: Lastenheft, Pflichtenheft, Portfolio",
+      "domain": "kit/projekt",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektdokumentation",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAK50009K5JK3QZ7JQ60"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAKA000FF2VGH1BFB5DA",
+          "slug": "kit11-projektdokumentation-lastenheft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektdokumentation",
+          "question": "Was steht im Lastenheft?",
+          "concept": "Die Anforderungen des Auftraggebers: was das Ergebnis leisten soll.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anforderungen des Auftraggebers: was das Ergebnis leisten soll.",
+              "Die genaue technische Umsetzung der Lösung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAKB000CJR9N54K5TY57",
+          "slug": "kit11-projektdokumentation-pflichtenheft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektdokumentation",
+          "question": "Was steht im Pflichtenheft?",
+          "concept": "Wie die Anforderungen aus dem Lastenheft umgesetzt werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie die Anforderungen aus dem Lastenheft umgesetzt werden.",
+              "Welche Kosten der Auftraggeber trägt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAKC000E0D336A5TJWB2",
+          "slug": "kit11-projektdokumentation-portfolio",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-projektdokumentation",
+          "question": "Warum gehört in ein Portfolio auch ein Protokoll der Bearbeitungsschritte?",
+          "concept": "Das Protokoll macht den Weg zum Ergebnis nachvollziehbar und unterstützt die Reflexion.",
+          "materiality": "material",
+          "sample_solution": "Ein Portfolio sammelt die Arbeitsergebnisse. Das Protokoll der Schritte zeigt, wie das Ergebnis entstanden ist, macht Entscheidungen nachvollziehbar und hilft bei der Reflexion des eigenen Vorgehens."
+        }
+      ]
+    },
+    {
+      "id": "01M95KKAKD0007F8BAXFTR585P",
+      "atom_uri": "urn:zam:atom:01M95KKAKD0007F8BAXFTR585P",
+      "namespace": "zam-academy-kit-fos-11",
+      "slug": "kit11-praesentation-reflexion",
+      "title": "Präsentieren und reflektieren",
+      "domain": "kit/projekt",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-praesentation-reflexion",
+      "prerequisites": [
+        {
+          "atom_id": "01M95KKAK9000AG3KCAPGWXM2E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "kit-fos-11",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "kit",
+          "topic_code": "lb7",
+          "topic_title": "Einfache kompetenzorientierte Projektarbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95KKAKE00096KN0MF869NV0",
+          "slug": "kit11-praesentation-reflexion-formwahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-praesentation-reflexion",
+          "question": "Wovon hängt ab, welche Präsentationsform zu einem Projekt passt?",
+          "concept": "Von der Zielgruppe, ihrem Vorwissen und der zur Verfügung stehenden Zeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Zielgruppe, ihrem Vorwissen und der zur Verfügung stehenden Zeit.",
+              "Von der Größe des Projektraums."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAKF000ANEX9JZ84W8VH",
+          "slug": "kit11-praesentation-reflexion-plakat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-praesentation-reflexion",
+          "question": "Was zeichnet ein wissenschaftliches Plakat aus?",
+          "concept": "Es wird im Vorbeigehen gelesen und lebt von großer Schrift, wenig Text und einer klaren Aussage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wird im Vorbeigehen gelesen und lebt von großer Schrift, wenig Text und einer klaren Aussage.",
+              "Es zeigt möglichst viele Bilder ohne Text."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95KKAKG0003XRSWKD6MFNA7",
+          "slug": "kit11-praesentation-reflexion-selbstreflexion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/kit-fos-11/#lesson=kit11-praesentation-reflexion",
+          "question": "Nenne drei Fragen, die zu einer kritischen Selbstreflexion des eigenen Projekts gehören.",
+          "concept": "Gefragt wird nach dem, was gut lief, was beim nächsten Mal anders wäre und was gelernt wurde.",
+          "materiality": "material",
+          "sample_solution": "Was ist gut gelaufen und warum? Was würde ich beim nächsten Mal anders machen? Was habe ich fachlich und über die Zusammenarbeit gelernt? Aus den Antworten folgt, was am Vorgehen geändert werden sollte."
+        }
+      ]
+    }
+  ]
+}

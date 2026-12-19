@@ -23,7 +23,7 @@ import {
 // (preview, approved 8 transfers + 5 retirements across its two archived
 // school cells), Biologie 11 Einführungsklasse (preview, approved 1 transfer
 // keeping its two Gymnasium 11 school cells active), Physik 11 Gymnasium
-// (approved 3 transfers keeping its five Gymnasium 10/11 school cells active),
+// (four transfers including the Grade 13 time dilation item since 0.72.0),
 // and the eight Deutsch/Mathematik 5–8 Mittelschule cells (with R/M <->
 // regelklasse/mittlere-reife-klasse track matching in grades 7–8).
 
@@ -70,22 +70,24 @@ const MAPPED_CELLS = [
     transfers: 1,
     retired: 0,
     kept: 7,
-    oldCellsRetired: false,
+    // Retired in 0.71.0, once every Academy course covers its school cells.
+    oldCellsRetired: true,
   },
   {
     app: "physik-gymnasium-11",
-    version: "2026.11.1",
+    version: "2026.12.1",
     atoms: 34,
     items: 102,
     provider: "lehrplanplus-bayern",
     schoolType: "gymnasium",
     grade: 11,
     subject: "physik",
-    approved: "2026-11-10",
-    transfers: 3,
+    approved: "2026-12-12",
+    transfers: 4,
     retired: 0,
-    kept: 17,
-    oldCellsRetired: false,
+    kept: 20,
+    // The last source (relativity) retired in 0.72.0.
+    oldCellsRetired: true,
   },
 ] as const;
 

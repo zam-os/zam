@@ -1,0 +1,1878 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-recht-gymnasium-9",
+  "version": "2026.12.0",
+  "title": "Wirtschaft und Recht 9 Gymnasium (ZAM Academy)",
+  "description": "Wirtschaft und Recht 9 am bayerischen Wirtschaftswissenschaftlichen Gymnasium (WWG). 21 Lektionen zu Kaufrecht, Geschäftsmodellentwicklung und Jahresabschluss mit 63 Lernkarten.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-02T00:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/",
+      "checked": "2026-12-02",
+      "label": "ZAM Academy · Wirtschaft und Recht 9 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/wirtschaft-und-recht",
+      "checked": "2026-12-02",
+      "label": "LehrplanPLUS · Wirtschaft und Recht 9 (WWG)"
+    }
+  ],
+  "retired_items": [
+    {
+      "id": "01K8GAH0000000000000000J01",
+      "reason": "The old wording specifies no immediate cash payment, which does not rule out complete payment by another means. The new invoice case explicitly says no payment has been made. The corrected case does not inherit mastery automatically."
+    },
+    {
+      "id": "01K8GAH0000000000000000J02",
+      "reason": "This synthesis is split across contract formation, capacity and consumer rights. Its shorthand on cure and subsequent remedies does not cover the current rules for consumer sales."
+    },
+    {
+      "id": "01K8GAH0000000000000000J03",
+      "reason": "The old answer conflates a shareholder’s contribution with company assets. The new item asks which assets generally answer for liabilities of the incorporated company."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8TQ580SH9HPM81J8HEW4EHX",
+      "atom_uri": "urn:zam:atom:01M8TQ580SH9HPM81J8HEW4EHX",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-kaufvertrag",
+      "title": "Wie ein Kaufvertrag entsteht",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kaufvertrag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TBMV6PTVNE6K2FMZN",
+          "slug": "wrg9-kaufvertrag-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kaufvertrag",
+          "question": "Was braucht es für einen Vertrag?",
+          "concept": "Ein übereinstimmendes Angebot und eine Annahme.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein übereinstimmendes Angebot und eine Annahme.",
+              "Die spätere Zahlung und ein Beleg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TJQ9R2H2RYF0KD0R9",
+          "slug": "wrg9-kaufvertrag-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kaufvertrag",
+          "question": "Welche Rolle hat ein Preisschild am Warenregal im Selbstbedienungsladen normalerweise?",
+          "concept": "Es lädt zur Abgabe eines Angebots ein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es lädt zur Abgabe eines Angebots ein.",
+              "Es ist bereits ein geschlossener Vertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TNCECWFQ1X67E632D",
+          "slug": "wrg9-kaufvertrag-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kaufvertrag",
+          "question": "Ein Verkäufer bietet eine Pumpe für 22 € an. Die Käuferin nennt 20 €. Was fehlt für den Kauf zu 20 €?",
+          "concept": "Die Annahme des neuen Angebots durch den Verkäufer.",
+          "materiality": "material",
+          "sample_solution": "Die Antwort ändert den Preis. Sie ist Ablehnung und zugleich neues Angebot über 20 €. Erst wenn der Verkäufer zustimmt, bindet der Kaufvertrag zu 20 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TEDD6195BQHXWSVFN",
+      "atom_uri": "urn:zam:atom:01M8TQ580TEDD6195BQHXWSVFN",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-besitz-eigentum",
+      "title": "Besitz, Eigentum und Erfüllung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=besitz-eigentum",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580SH9HPM81J8HEW4EHX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T0JM3DDZ2ZRT640QW",
+          "slug": "wrg9-besitz-eigentum-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=besitz-eigentum",
+          "question": "Was bedeutet Besitz?",
+          "concept": "Tatsächliche Herrschaft über eine Sache.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tatsächliche Herrschaft über eine Sache.",
+              "Rechtliche Zuordnung einer Sache."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TRFSE6FVCQESCVX8E",
+          "slug": "wrg9-besitz-eigentum-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=besitz-eigentum",
+          "question": "Was bewirkt ein Kaufvertrag vor der Übergabe?",
+          "concept": "Er begründet Leistungspflichten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er begründet Leistungspflichten.",
+              "Er verschafft stets sofort Eigentum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TE4KFWQ2T7K506CNK",
+          "slug": "wrg9-besitz-eigentum-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=besitz-eigentum",
+          "question": "Eine Werkstatt nimmt ein geliehenes Rad zur Reparatur an. Wer hat danach unmittelbaren Besitz und wer bleibt Eigentümerin?",
+          "concept": "Die Werkstatt hat unmittelbaren Besitz. Die Verleiherin bleibt Eigentümerin.",
+          "materiality": "material",
+          "sample_solution": "Die Werkstatt hat das Rad tatsächlich bei sich. Durch die Reparatur wird das Rad weder auf die Werkstatt noch auf die Person, die es geliehen hat, übereignet."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580T5J38XNG9J9E4YGNS",
+      "atom_uri": "urn:zam:atom:01M8TQ580T5J38XNG9J9E4YGNS",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-geschaeftsfaehigkeit",
+      "title": "Kaufen als Minderjährige oder Minderjähriger",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsfaehigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580SH9HPM81J8HEW4EHX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T23M1QWMTF3EVWRSG",
+          "slug": "wrg9-geschaeftsfaehigkeit-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsfaehigkeit",
+          "question": "Wie heißt die Geschäftsfähigkeitsstufe im Regelfall von 7 bis einschließlich 17 Jahren?",
+          "concept": "Beschränkt geschäftsfähig",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beschränkt geschäftsfähig",
+              "Geschäftsunfähig"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T191TKDY8CHVG4615",
+          "slug": "wrg9-geschaeftsfaehigkeit-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsfaehigkeit",
+          "question": "Was setzt § 110 BGB bei einem Kauf ohne Einwilligung voraus?",
+          "concept": "Vollständige Leistung mit dafür oder zur freien Verfügung überlassenen Mitteln.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vollständige Leistung mit dafür oder zur freien Verfügung überlassenen Mitteln.",
+              "Eine erste Rate mit dafür oder zur freien Verfügung überlassenen Mitteln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T8C1MF18AWMBRX9HS",
+          "slug": "wrg9-geschaeftsfaehigkeit-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsfaehigkeit",
+          "question": "Ein 15-Jähriger bestellt ohne Einwilligung ein Smartphone für 500 € auf Rechnung. Er hat nichts bezahlt. Wie ist der Vertrag bis zur Entscheidung der gesetzlichen Vertreter einzuordnen?",
+          "concept": "Schwebend unwirksam. Die Wirksamkeit hängt von der Genehmigung ab.",
+          "materiality": "material",
+          "sample_solution": "Der Käufer ist beschränkt geschäftsfähig. Die Zahlungspflicht ist ein rechtlicher Nachteil, § 110 BGB greift ohne vollständige Zahlung nicht. Eine Genehmigung nach § 108 BGB kann den Vertrag wirksam machen."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TNJ09E6KAP3V1J003",
+      "atom_uri": "urn:zam:atom:01M8TQ580TNJ09E6KAP3V1J003",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-sachmangel",
+      "title": "Sachmangel und Nacherfüllung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=sachmangel",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580SH9HPM81J8HEW4EHX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TV66AJ8D54KTESX3V",
+          "slug": "wrg9-sachmangel-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=sachmangel",
+          "question": "Welches Mängelrecht steht bei einem behebbaren Sachmangel zunächst im Vordergrund?",
+          "concept": "Nacherfüllung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nacherfüllung",
+              "Sofortiger Rücktritt in jedem Fall"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TFQPWJ6CCZ5E0GYK3",
+          "slug": "wrg9-sachmangel-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=sachmangel",
+          "question": "Gegen wen richten sich die gesetzlichen Mängelrechte aus einem Kauf?",
+          "concept": "Gegen den Verkäufer",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen den Verkäufer",
+              "Ausschließlich gegen den Hersteller"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T1RZVAPMNR8Z3XRD2",
+          "slug": "wrg9-sachmangel-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=sachmangel",
+          "question": "Eine neue Fahrradlampe geht wegen eines klemmenden Schalters nicht an. Welche zwei Arten der Nacherfüllung kommen grundsätzlich in Frage?",
+          "concept": "Reparatur oder mangelfreie Ersatzlieferung.",
+          "materiality": "material",
+          "sample_solution": "Der Schalter kann repariert werden oder der Verkäufer liefert eine funktionierende Lampe. Unter gesetzlichen Voraussetzungen kann er die gewählte Art verweigern."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580T4WH8DXCSFVWMWHYP",
+      "atom_uri": "urn:zam:atom:01M8TQ580T4WH8DXCSFVWMWHYP",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-widerruf-beweislast",
+      "title": "Widerruf und Beweislastumkehr",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=widerruf-beweislast",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TNJ09E6KAP3V1J003",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T3SEMG35299EAA7S3",
+          "slug": "wrg9-widerruf-beweislast-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=widerruf-beweislast",
+          "question": "Wann beginnt bei einem gewöhnlichen Onlinewarenkauf die reguläre Widerrufsfrist bei ordnungsgemäßer Information?",
+          "concept": "Regelmäßig mit Erhalt der Ware.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Regelmäßig mit Erhalt der Ware.",
+              "Stets mit der Bestellung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TWHG2WRMP4SY61V91",
+          "slug": "wrg9-widerruf-beweislast-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=widerruf-beweislast",
+          "question": "Wie lange gilt beim Kauf einer gewöhnlichen Ware vom Unternehmen grundsätzlich die Vermutung nach § 477 BGB für einen zutage getretenen Mangel?",
+          "concept": "Ein Jahr ab Gefahrübergang.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Jahr ab Gefahrübergang.",
+              "14 Tage ab Gefahrübergang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TKJ809EKA5KPGS32R",
+          "slug": "wrg9-widerruf-beweislast-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=widerruf-beweislast",
+          "question": "Eine ordnungsgemäß gelieferte Onlinejacke gefällt dir nach fünf Tagen nicht. Ein Ladenschloss hat nach vier Monaten einen sichtbaren Defekt. Was prüfst du jeweils?",
+          "concept": "Widerruf bei der Jacke, Mängelrechte und Beweislastumkehr beim Schloss.",
+          "materiality": "material",
+          "sample_solution": "Bei der gewöhnlichen Onlinejacke greift grundsätzlich das Widerrufsrecht. Beim gewöhnlichen Verbrauchsgüterkauf des Schlosses wird im Regelfall vermutet, dass der Mangel bereits bei Übergabe vorlag."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580T2JKNDMTSCZSZ3DYM",
+      "atom_uri": "urn:zam:atom:01M8TQ580T2JKNDMTSCZSZ3DYM",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-rechtsnorm",
+      "title": "Rechtsnormen prüfen und Rechtsfunktionen erklären",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsnorm",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580T5J38XNG9J9E4YGNS",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580TNJ09E6KAP3V1J003",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb1",
+          "topic_title": "Recht als Handlungsrahmen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TQ98FY8NG0J13QKVD",
+          "slug": "wrg9-rechtsnorm-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsnorm",
+          "question": "Was ist ein Tatbestandsmerkmal?",
+          "concept": "Eine Voraussetzung, die der Sachverhalt erfüllen muss.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Voraussetzung, die der Sachverhalt erfüllen muss.",
+              "Das Ergebnis, das die Norm festlegt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TV8C7C90D2C8K4F9A",
+          "slug": "wrg9-rechtsnorm-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsnorm",
+          "question": "Wann ziehst du die Rechtsfolge einer Norm?",
+          "concept": "Wenn die geprüften Merkmale alle erfüllt sind.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die geprüften Merkmale alle erfüllt sind.",
+              "Sobald ein beliebiges Merkmal erfüllt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T9SVHKNN0JTFWGKCV",
+          "slug": "wrg9-rechtsnorm-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsnorm",
+          "question": "Eine 15-Jährige zahlt bei einem Kauf ohne Zustimmung nur die erste Rate mit frei verfügbarem Geld. Welches Merkmal von § 110 BGB fehlt und welchem Schutzzweck dient es?",
+          "concept": "Die vollständige Leistung fehlt. Die Regel schützt vor offenen Verpflichtungen.",
+          "materiality": "material",
+          "sample_solution": "Die Zahlung aus freigegebenen Mitteln reicht bei offener Restschuld nicht. Das Erfordernis der vollständigen Leistung lässt Käufe zu, bei denen keine Restzahlung droht."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TC2EV4KSNYZ81WJGT",
+      "atom_uri": "urn:zam:atom:01M8TQ580TC2EV4KSNYZ81WJGT",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-geschaeftsidee",
+      "title": "Geschäftsidee, Zielgruppe und Marktchancen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsidee",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T27ARWAB3ABRD1C62",
+          "slug": "wrg9-geschaeftsidee-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsidee",
+          "question": "Was beschreibt ein Nutzenversprechen?",
+          "concept": "Welches Problem das Angebot für die Zielgruppe löst.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welches Problem das Angebot für die Zielgruppe löst.",
+              "Wie der Jahresgewinn verbucht wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TVXMPDVEXD394V6H6",
+          "slug": "wrg9-geschaeftsidee-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsidee",
+          "question": "Welcher Hinweis stützt eine Annahme zur Nachfrage stärker?",
+          "concept": "Gezählte bezahlte Testaufträge",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gezählte bezahlte Testaufträge",
+              "Unbelegte Begeisterung des eigenen Teams"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TYQR387BM818KD0RB",
+          "slug": "wrg9-geschaeftsidee-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=geschaeftsidee",
+          "question": "Bei einem Test nutzen viele eine kostenlose Pumpe, nur drei buchen eine bezahlte Reparatur. Was darfst du daraus ableiten?",
+          "concept": "Die Pumpennutzung zeigt Interesse. Die bezahlten Buchungen geben den direkteren Hinweis auf zahlende Nachfrage.",
+          "materiality": "material",
+          "sample_solution": "Beides ist eine Beobachtung des Tests. Die Pumpe allein zeigt noch keine Zahlungsbereitschaft für Reparaturen. Für weitere Entscheidungen sollte das Team zusätzliche bezahlte Aufträge erfassen."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TVVZ396VSB65CBT8J",
+      "atom_uri": "urn:zam:atom:01M8TQ580TVVZ396VSB65CBT8J",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-kernprozess",
+      "title": "Kernprozess und Organisation der Leistung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kernprozess",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TC2EV4KSNYZ81WJGT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T28S1F5VN8YVP64WB",
+          "slug": "wrg9-kernprozess-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kernprozess",
+          "question": "Woran erkennst du einen Kernprozess?",
+          "concept": "Er erzeugt unmittelbar den versprochenen Kundennutzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er erzeugt unmittelbar den versprochenen Kundennutzen.",
+              "Er ist stets die teuerste Nebenaufgabe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TJKZE4ERSCGQDXQ0T",
+          "slug": "wrg9-kernprozess-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kernprozess",
+          "question": "Was ist ein Engpass?",
+          "concept": "Der Schritt, dessen knappe Kapazität den Gesamtdurchsatz begrenzt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Schritt, dessen knappe Kapazität den Gesamtdurchsatz begrenzt.",
+              "Der Schritt mit der kürzesten Wartezeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TAT5X35EYQYG0D0E7",
+          "slug": "wrg9-kernprozess-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kernprozess",
+          "question": "Radklar schafft sechs Reparaturen und vier Endkontrollen pro Stunde. Wo setzt du an, um mehr fertige Räder zu übergeben?",
+          "concept": "Bei der Endkontrolle, die auf vier Räder pro Stunde begrenzt ist.",
+          "materiality": "material",
+          "sample_solution": "Eine zweite Kontrollperson könnte helfen. Prüfe danach, ob je Stunde mehr vollständig kontrollierte Räder übergeben werden."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TY7ABDN0AS82YXGHX",
+      "atom_uri": "urn:zam:atom:01M8TQ580TY7ABDN0AS82YXGHX",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-standort-marketing",
+      "title": "Standort und Marketing entscheiden",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=standort-marketing",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TC2EV4KSNYZ81WJGT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580T5CV8BHEXXJ4J6T4V",
+          "slug": "wrg9-standort-marketing-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=standort-marketing",
+          "question": "Welches Standortkriterium prüft direkt die Erreichbarkeit für Radfahrer an der Schule?",
+          "concept": "Den Weg vom Fahrradständer zur Werkstatt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Weg vom Fahrradständer zur Werkstatt.",
+              "Die Farbe des Aushangs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T34WNDFFGGNTC6WNW",
+          "slug": "wrg9-standort-marketing-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=standort-marketing",
+          "question": "Welcher Teil des Marketings ist ein Aushang mit Preisen und Öffnungszeiten?",
+          "concept": "Kommunikation",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kommunikation",
+              "Der eigentliche Vertriebsweg"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TX8J79GDCYM4KNPYX",
+          "slug": "wrg9-standort-marketing-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=standort-marketing",
+          "question": "Der wetterfeste Werkraum kostet Miete, der Schulhof ist gratis. Begründe ein Kriterium für die Entscheidung.",
+          "concept": "Mehr verlässliche Öffnungstage können die Miete rechtfertigen, sofern genug Aufträge die Kosten decken.",
+          "materiality": "material",
+          "sample_solution": "Der Regenschutz erhöht die Zahl möglicher Öffnungstage. Vergleiche den erwarteten zusätzlichen Ertrag mit der Miete und berücksichtige den Weg für die Kundschaft."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TW914Q21YW2ECE7TW",
+      "atom_uri": "urn:zam:atom:01M8TQ580TW914Q21YW2ECE7TW",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-preiskalkulation",
+      "title": "Einen Reparaturpreis kalkulieren",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=preiskalkulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TVVZ396VSB65CBT8J",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TDFW914ND73ZG8D4R",
+          "slug": "wrg9-preiskalkulation-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=preiskalkulation",
+          "question": "Was ist bei einem festen wöchentlichen Mietpreis ein Beispiel für Fixkosten?",
+          "concept": "Die vereinbarte Wochenmiete",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die vereinbarte Wochenmiete",
+              "Der verbrauchte Schlauch je Reparatur"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TCSDS53PSXJMXD876",
+          "slug": "wrg9-preiskalkulation-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=preiskalkulation",
+          "question": "Was passiert bei weniger Aufträgen mit dem Fixkostenanteil je Auftrag?",
+          "concept": "Er steigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er steigt.",
+              "Er fällt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TFWB0DKEJAYV842CA",
+          "slug": "wrg9-preiskalkulation-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=preiskalkulation",
+          "question": "Bei 80 € Fixkosten, 10 € Material und 18 € Preis je Auftrag: Wie viele Reparaturen decken genau die Wochenkosten?",
+          "concept": "Zehn Reparaturen",
+          "materiality": "material",
+          "sample_solution": "Je Auftrag bleiben nach Material 8 €. Bei zehn Aufträgen ergeben sich 80 €, die genau die Fixkosten decken."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580T0VJXQC8MSTJ0RDSD",
+      "atom_uri": "urn:zam:atom:01M8TQ580T0VJXQC8MSTJ0RDSD",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-kapitalbedarf",
+      "title": "Kapitalbedarf und Finanzierung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kapitalbedarf",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TC2EV4KSNYZ81WJGT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TCBKNEFDTKGSJ4NCR",
+          "slug": "wrg9-kapitalbedarf-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kapitalbedarf",
+          "question": "Was gehört zum Kapitalbedarf vor der Eröffnung?",
+          "concept": "Anschaffungen, Startvorrat und Zahlungsreserve.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anschaffungen, Startvorrat und Zahlungsreserve.",
+              "Nur der zukünftig geplante Umsatz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TMFQ3H6V7SDHPBFG7",
+          "slug": "wrg9-kapitalbedarf-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kapitalbedarf",
+          "question": "Wie ordnest du einen aufgenommenen Bankkredit ein?",
+          "concept": "Fremdkapital",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fremdkapital",
+              "Eigenkapital"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TQ3PKMP6S5KDRTP4Y",
+          "slug": "wrg9-kapitalbedarf-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kapitalbedarf",
+          "question": "Die Werkstatt braucht 800 € und hat 500 € Eigenmittel. Sie spart 120 € bei Werkzeug. Welche Finanzierungslücke bleibt?",
+          "concept": "180 €",
+          "materiality": "material",
+          "sample_solution": "Der Bedarf sinkt auf 680 €. Abzüglich 500 € Eigenmitteln fehlen noch 180 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580T50GV3XT8X9XNQWSG",
+      "atom_uri": "urn:zam:atom:01M8TQ580T50GV3XT8X9XNQWSG",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-rechtsform",
+      "title": "Rechtsformen und Haftung abwägen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsform",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580T0VJXQC8MSTJ0RDSD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TDAPTPQ049543ECTH",
+          "slug": "wrg9-rechtsform-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsform",
+          "question": "Welches Vermögen haftet grundsätzlich für die Verbindlichkeiten einer eingetragenen GmbH?",
+          "concept": "Das Gesellschaftsvermögen",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Gesellschaftsvermögen",
+              "Das gesamte Privatvermögen aller Gesellschafter"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TG763PNNX7PA7QQE9",
+          "slug": "wrg9-rechtsform-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsform",
+          "question": "Wie haftet der Inhaber eines Einzelunternehmens grundsätzlich?",
+          "concept": "Persönlich",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Persönlich",
+              "Ausschließlich mit dem Vermögen einer separaten Gesellschaft"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TDH8CWW5PVNGNKD71",
+          "slug": "wrg9-rechtsform-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=rechtsform",
+          "question": "Welche Abwägung ist für zwei Gründer mit geringem Kapital beim Vergleich von rechtsfähiger GbR und GmbH wichtig?",
+          "concept": "Persönliche Haftung bei der GbR gegenüber Stammkapital und Gründungsaufwand bei der GmbH.",
+          "materiality": "material",
+          "sample_solution": "Bei der rechtsfähigen GbR haften Gesellschafter grundsätzlich persönlich. Bei der eingetragenen GmbH haftet grundsätzlich das Gesellschaftsvermögen, dafür sind Stammkapital und formale Gründung erforderlich."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580TXN3X95DVHFZ5GXTX",
+      "atom_uri": "urn:zam:atom:01M8TQ580TXN3X95DVHFZ5GXTX",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-projektmanagement",
+      "title": "Geschäftsmodell im Team planen und auswerten",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=projektmanagement",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580TVVZ396VSB65CBT8J",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580TY7ABDN0AS82YXGHX",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580TW914Q21YW2ECE7TW",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580T50GV3XT8X9XNQWSG",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.1",
+          "topic_title": "Entwicklung eines Geschäftsmodells",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580TK97GHCR3AWXPQTAJ",
+          "slug": "wrg9-projektmanagement-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=projektmanagement",
+          "question": "Was hält ein einfacher Ablaufplan fest?",
+          "concept": "Reihenfolge, Fristen, Zuständigkeiten und Abhängigkeiten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reihenfolge, Fristen, Zuständigkeiten und Abhängigkeiten.",
+              "Nur den Namen der Projektidee."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580TD3C3H2056PVQCAS7",
+          "slug": "wrg9-projektmanagement-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=projektmanagement",
+          "question": "Was vergleichst du in der Projektevaluation?",
+          "concept": "Das gesetzte Ziel mit dem erreichten Ergebnis.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das gesetzte Ziel mit dem erreichten Ergebnis.",
+              "Die Projektidee mit der Lieblingsidee des Teams."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580T4KHA49XE02J4YMP9",
+          "slug": "wrg9-projektmanagement-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=projektmanagement",
+          "question": "Acht statt zehn Räder wurden kontrolliert übergeben. Wie leitest du einen überprüfbaren nächsten Schritt ab?",
+          "concept": "Den beobachteten Engpass der Endkontrolle bearbeiten und nochmals fertig übergebene Räder zählen.",
+          "materiality": "material",
+          "sample_solution": "Vergleiche das Soll von zehn mit dem Ist von acht. Wenn Räder vor der Endkontrolle warteten, verstärke dort das Team und vergleiche die fertigen Übergaben beim nächsten Test."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580V455X4Q637PWBME20",
+      "atom_uri": "urn:zam:atom:01M8TQ580V455X4Q637PWBME20",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-bilanzaufbau",
+      "title": "Eine Bilanz aufbauen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzaufbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580T0VJXQC8MSTJ0RDSD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VBFJEKQBDRW6P70VM",
+          "slug": "wrg9-bilanzaufbau-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzaufbau",
+          "question": "Welche Seite der Bilanz zeigt die Mittelverwendung?",
+          "concept": "Aktiva",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktiva",
+              "Passiva"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580V9S790K1P57MYPETX",
+          "slug": "wrg9-bilanzaufbau-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzaufbau",
+          "question": "Wo stehen Rückzahlungspflichten aus einem Darlehen?",
+          "concept": "Beim Fremdkapital auf der Passivseite",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Fremdkapital auf der Passivseite",
+              "Beim Umlaufvermögen auf der Aktivseite"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VK7CCWK3JKHWE9YNQ",
+          "slug": "wrg9-bilanzaufbau-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzaufbau",
+          "question": "Ein Betrieb hat 900 € Vermögen und 300 € Schulden. Wie hoch sind Eigenkapital und Bilanzsumme?",
+          "concept": "600 € Eigenkapital und 900 € Bilanzsumme",
+          "materiality": "material",
+          "sample_solution": "Vermögen minus Fremdkapital ergibt 600 € Eigenkapital. Insgesamt finanzieren 600 € Eigenkapital und 300 € Fremdkapital die 900 € Aktiva."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580VENDGE9KB827B7K5J",
+      "atom_uri": "urn:zam:atom:01M8TQ580VENDGE9KB827B7K5J",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-bilanzveraenderungen",
+      "title": "Vier Bilanzveränderungen unterscheiden",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzveraenderungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580V455X4Q637PWBME20",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VJ4DZYVRVKFDHH3EG",
+          "slug": "wrg9-bilanzveraenderungen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzveraenderungen",
+          "question": "Welche Bilanzveränderung entsteht beim sofort per Bank bezahlten Werkzeugkauf?",
+          "concept": "Aktivtausch",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aktivtausch",
+              "Passivtausch"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VJ618RYD6WSEPM9CT",
+          "slug": "wrg9-bilanzveraenderungen-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzveraenderungen",
+          "question": "Welche Bilanzveränderung entsteht bei Tilgung per Bank?",
+          "concept": "Bilanzverkürzung",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bilanzverkürzung",
+              "Bilanzverlängerung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580V4Y1V1HZGKQJ2TGKE",
+          "slug": "wrg9-bilanzveraenderungen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bilanzveraenderungen",
+          "question": "Ein Lieferant wandelt eine kurzfristige Schuld in ein gleich hohes langfristiges Darlehen um. Was ändert sich in der Bilanz?",
+          "concept": "Passivtausch bei unveränderter Bilanzsumme.",
+          "materiality": "material",
+          "sample_solution": "Die Verbindlichkeit sinkt und das langfristige Darlehen steigt um denselben Betrag. Die Aktiva bleiben unverändert."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580VFEWGPTKSC2AKKQCA",
+      "atom_uri": "urn:zam:atom:01M8TQ580VFEWGPTKSC2AKKQCA",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-bestandskonten",
+      "title": "Bestandskonten und Buchungssätze",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bestandskonten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580VENDGE9KB827B7K5J",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VXZ5XZNAJZTZN7FDK",
+          "slug": "wrg9-bestandskonten-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bestandskonten",
+          "question": "Auf welcher Seite buchst du Zugänge auf Aktivkonten?",
+          "concept": "Im Soll",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Soll",
+              "Im Haben"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VM2XMMN2QZFYB7DDK",
+          "slug": "wrg9-bestandskonten-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bestandskonten",
+          "question": "Auf welcher Seite buchst du Abgänge auf Passivkonten?",
+          "concept": "Im Soll",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Soll",
+              "Im Haben"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VCGBWCZ8DB589QRVG",
+          "slug": "wrg9-bestandskonten-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=bestandskonten",
+          "question": "Ein Darlehen über 300 € wird auf das Bankkonto ausgezahlt. Wie lautet der Buchungssatz?",
+          "concept": "Bank an Darlehen 300 €.",
+          "materiality": "material",
+          "sample_solution": "Bank ist ein Aktivkonto und steigt im Soll. Darlehen ist ein Passivkonto und steigt im Haben."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580VSXJTB66F1JD4S6XP",
+      "atom_uri": "urn:zam:atom:01M8TQ580VSXJTB66F1JD4S6XP",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-erfolgskonten",
+      "title": "Erfolgskonten und Eigenkapital",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=erfolgskonten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580VFEWGPTKSC2AKKQCA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VXH430706BS9YQNK1",
+          "slug": "wrg9-erfolgskonten-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=erfolgskonten",
+          "question": "Auf welcher Seite wächst ein Aufwandskonto?",
+          "concept": "Im Soll",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Soll",
+              "Im Haben"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VF49AVMNHPPFSHP1P",
+          "slug": "wrg9-erfolgskonten-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=erfolgskonten",
+          "question": "Was bewirkt eine Abschreibung für das Ergebnis?",
+          "concept": "Sie mindert das Ergebnis.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie mindert das Ergebnis.",
+              "Sie erhöht das Ergebnis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VHNEXPDYB8K3G32BZ",
+          "slug": "wrg9-erfolgskonten-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=erfolgskonten",
+          "question": "Eine Werkstatt stellt einen erledigten Auftrag in Rechnung und erhält das Geld später. Wann entsteht der Ertrag?",
+          "concept": "Bei der erbrachten Leistung auf Rechnung.",
+          "materiality": "material",
+          "sample_solution": "Mit der Leistung entstehen Ertrag und Forderung. Beim späteren Zahlungseingang steigt Bank und sinkt Forderung, ohne erneuten Ertrag."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580VBJS2JTY5MPHKZ92K",
+      "atom_uri": "urn:zam:atom:01M8TQ580VBJS2JTY5MPHKZ92K",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-guv-ergebnis",
+      "title": "Gewinn und Verlust ermitteln",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=guv-ergebnis",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580VSXJTB66F1JD4S6XP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VTQPF6AARGQ43CSD4",
+          "slug": "wrg9-guv-ergebnis-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=guv-ergebnis",
+          "question": "Was stellt die GuV gegenüber?",
+          "concept": "Erträge und Aufwendungen eines Zeitraums.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erträge und Aufwendungen eines Zeitraums.",
+              "Vermögen und Kapitalquellen an einem Stichtag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VS6DTNJ5ER0F1CW84",
+          "slug": "wrg9-guv-ergebnis-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=guv-ergebnis",
+          "question": "Ist ein ausgezahltes Darlehen in der GuV ein Ertrag?",
+          "concept": "Nein, es entsteht zugleich eine Schuld.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, es entsteht zugleich eine Schuld.",
+              "Ja, jeder Zahlungseingang ist ein Ertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VK0NTD0JTFHRCV147",
+          "slug": "wrg9-guv-ergebnis-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=guv-ergebnis",
+          "question": "Eine Werkstatt hat 600 € Umsatz, 500 € Materialaufwand und 180 € Personalaufwand. Die Bank zahlt 400 € Darlehen aus. Wie hoch ist das Ergebnis?",
+          "concept": "80 € Verlust",
+          "materiality": "material",
+          "sample_solution": "Die Aufwendungen betragen 680 €. Von 600 € Ertrag abgezogen ergibt das 80 € Verlust. Das Darlehen wirkt sich nicht auf den Erfolg aus."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580V0YHXW7PA0WZ9EQ90",
+      "atom_uri": "urn:zam:atom:01M8TQ580V0YHXW7PA0WZ9EQ90",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-kennzahlen",
+      "title": "Drei Kennzahlen berechnen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kennzahlen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580V455X4Q637PWBME20",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580VBJS2JTY5MPHKZ92K",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VXWDFW6RCCXJQDF3X",
+          "slug": "wrg9-kennzahlen-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kennzahlen",
+          "question": "Welcher Bezugswert steht im Nenner der Eigenkapitalquote?",
+          "concept": "Gesamtkapital am Stichtag",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesamtkapital am Stichtag",
+              "Umsatz des Jahres"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VCP5Y4VS67VM9PX56",
+          "slug": "wrg9-kennzahlen-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kennzahlen",
+          "question": "Welcher Bezugswert steht im Nenner der Eigenkapitalrentabilität im Modell?",
+          "concept": "Durchschnittliches Eigenkapital",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durchschnittliches Eigenkapital",
+              "Fremdkapital am Jahresende"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580V38CNNA8RENTADD2M",
+          "slug": "wrg9-kennzahlen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=kennzahlen",
+          "question": "Wie deutest du 8 % Umsatzrentabilität?",
+          "concept": "Der Betrieb erzielt 8 € Gewinn je 100 € Umsatz.",
+          "materiality": "material",
+          "sample_solution": "Der Gewinn wird durch den Umsatz geteilt und mit 100 multipliziert. 8 % können bei verschieden hohem Umsatz unterschiedliche Eurogewinne bedeuten."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580V5HWPTJ0QXSB0J7CR",
+      "atom_uri": "urn:zam:atom:01M8TQ580V5HWPTJ0QXSB0J7CR",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-branchenvergleich",
+      "title": "Bilanz und GuV im Branchenvergleich",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=branchenvergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580V0YHXW7PA0WZ9EQ90",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580V45QAVWY49SD73T7H",
+          "slug": "wrg9-branchenvergleich-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=branchenvergleich",
+          "question": "Bedeutet höhere Umsatzrentabilität zwingend mehr Gewinn in Euro?",
+          "concept": "Nein, der absolute Gewinn hängt auch vom Umsatz ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, der absolute Gewinn hängt auch vom Umsatz ab.",
+              "Ja, eine höhere Prozentzahl bedeutet immer mehr Euro."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580V7VTWKSXPSVWCD5NT",
+          "slug": "wrg9-branchenvergleich-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=branchenvergleich",
+          "question": "Welche Information brauchst du für einen faireren Vergleich von Aufwendungen zweier Branchen?",
+          "concept": "Die Kostenstruktur und das Geschäftsmodell.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kostenstruktur und das Geschäftsmodell.",
+              "Die alphabetische Reihenfolge der Firmennamen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VFXYK4G5JF2DMPKY6",
+          "slug": "wrg9-branchenvergleich-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=branchenvergleich",
+          "question": "Ein Kiosk erzielt 200 € Gewinn bei 2 000 € Umsatz, eine Werkstatt 240 € bei 4 000 €. Wer ist je Euro Umsatz rentabler?",
+          "concept": "Der Kiosk mit 10 % gegenüber 6 %.",
+          "materiality": "material",
+          "sample_solution": "Der absolute Gewinn ist in der Werkstatt höher. Der Kiosk erzielt 200 : 2 000, also 10 %, die Werkstatt 240 : 4 000, also 6 %."
+        }
+      ]
+    },
+    {
+      "id": "01M8TQ580VY41EZKZ4TCPWRSBG",
+      "atom_uri": "urn:zam:atom:01M8TQ580VY41EZKZ4TCPWRSBG",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-9",
+      "slug": "wrg9-diagramme",
+      "title": "Jahresabschlussdaten grafisch darstellen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01M8TQ580VBJS2JTY5MPHKZ92K",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8TQ580V455X4Q637PWBME20",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-9",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "wirtschaft-und-recht",
+          "track": "WWG",
+          "topic_code": "lb2.2",
+          "topic_title": "Der Jahresabschluss als Abbild des unternehmerischen Erfolgs",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8TQ580VAD9KS72NGJYJXYM6",
+          "slug": "wrg9-diagramme-grundlage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=diagramme",
+          "question": "Welcher Diagrammtyp macht den Gewinnverlauf über mehrere Jahre gut sichtbar?",
+          "concept": "Ein Liniendiagramm",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Liniendiagramm",
+              "Ein einzelnes Kreisdiagramm"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VZKQRKDN21MC1EXXE",
+          "slug": "wrg9-diagramme-unterscheiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=diagramme",
+          "question": "Wo sollte die Wertachse eines Säulendiagramms für einen fairen Größenvergleich beginnen?",
+          "concept": "Bei null",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei null",
+              "Beim kleinsten dargestellten Wert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8TQ580VKWEEDTS37TW5DMBV",
+          "slug": "wrg9-diagramme-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-9/#lesson=diagramme",
+          "question": "Wie zeigst du in einer Präsentation den Abstand zwischen Erlös und Aufwand desselben Jahres?",
+          "concept": "Zwei Säulen im gleichen Maßstab mit Wertachse ab null.",
+          "materiality": "material",
+          "sample_solution": "Beide Balken gehören zum selben Jahr. Beschrifte Umsatz und Aufwand, nenne Euro als Einheit und setze die Wertachse bei null an, damit die Säulenlängen vergleichbar sind."
+        }
+      ]
+    }
+  ]
+}

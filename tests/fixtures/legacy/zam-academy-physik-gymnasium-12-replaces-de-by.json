@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-09",
+  "source": "Thomas am 2026-12-09 im Antigravity-Chat zu zam-os/zam-academy#317 (nach Review-Korrektur cbdf207e auf 3 A / 0 B / 17 C): „Du darfst dann als Admin mergen. Mapping-Freigabe erteilt, falls nötig.“ Die Freigabe gilt den 20 Zuordnungen dieser Datei (3 A, 0 B, 17 C; keine Stilllegung).",
+  "authorization": "Thomas hat am 9. Dezember 2026 die hier dokumentierten 20 Zuordnungen ausdrücklich freigegeben. Die drei A-Ersetzungen (Induktion J01 → ph12-lenzsche-regel, Magnetfeld J01 → ph12-lorentzkraft-keine-arbeit, Magnetfeld J03 → ph12-wien-filter-bedingung) erscheinen mit der ersten Veröffentlichung der Zelle; die 17 C-Karten bleiben ohne Nachfolger aktiv. Persönliche Karten und Reviewhistorien bleiben erhalten.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-physik-elektrisches-feld-kondensator-millikan-kvt.json",
+      "tile_id": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+      "version": "2026.08.1",
+      "sha256": "e767d36bce68ea1875ed4c62d0c8c8cda76bf03cfb457619699da62e33cbc68d"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-physik-induktion-schwingkreis-wechselstrom-kvt.json",
+      "tile_id": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "version": "2026.08.1",
+      "sha256": "3d45c91fb1ec444bc439bc64566a99b9ce81c561a24618b1e80d87d76671829c"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron-kvt.json",
+      "tile_id": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "version": "2026.08.1",
+      "sha256": "de79c9e40083d89a0a6f05901c16b0efbc1eee5d967117e98eb912e84b926b98"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung-kvt.json",
+      "tile_id": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "version": "2026.08.1",
+      "sha256": "d45068f9dc00e0e70f5bf88686c4c8c261375785c8fdc7adaccb3c27f3ca6d4c"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg-kvt.json",
+      "tile_id": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "version": "2026.08.1",
+      "sha256": "827c0e87f46fcbfa3b2fd3e501606ee8e7580159399402bb36702a169b864de2"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+      "de_by_id": "01K8GB40000000000000000J01",
+      "de_by_question": "Wie ändert sich die elektrische Feldenergie W el gleich ein halb C U Quadrat eines aufgeladenen, von der Spannungsquelle getrennten Kondensators (Q gleich konstant), wenn der Plattenabstand d verdoppelt wird?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Die alte Frage prüft speziell die Verdopplung von W_el bei konstantem Q und doppeltem Plattenabstand d; ph12-kondensator-energie-abstand fragt allgemein nach W_el = 1/2·C·U² und C = ε₀·A/d, während ph12-kondensator-ziehen als tier2_synthesis mehrteilig nach C, U, W_el und Herkunft der Arbeit fragt. Kein identischer Einzelabruf (Kategorie C, bleibt aktiv)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+      "de_by_id": "01K8GB40000000000000000J02",
+      "de_by_question": "Analysiere das elektrische Feld und den Plattenkondensator: 1. Coulombsches Gesetz (Charles Augustin de Coulomb, 1785):   F C gleich 1 durch 4 Pi Epsilon null Epsilon r mal q eins mal q zwei durch r Quadrat, mit Epsilon null ungefähr 8,854 mal 10 hoch minus 12 Amperesekunden pro Voltmeter 2. Elektrische Feldstärke Vektor E & Potential Phi:   * Vektor E gleich Vektor F durch q (Kraft pro Probeladung; Einheit: Newton pro Coulomb gleich Volt pro Meter).   * Im homogenen Feld eines Plattenkondensators mit Plattenabstand d: E gleich U durch d, 3. Der Plattenkondensator:   * Kapazität C: C gleich Q durch U gleich Epsilon null mal Epsilon r mal A durch d (Einheit: 1 Farad gleich 1 Coulomb pro Volt).   * Gespeicherte Feldenergie: W el gleich ein halb C U Quadrat gleich ein halb Q U gleich Q Quadrat durch 2 C, 4. Ein Plattenkondensator mit Fläche A gleich 400 Quadratzentimeter und Plattenabstand d gleich 2 Millimeter im Vakuum (also Epsilon r gleich 1) ist an eine Spannung von U gleich 500 Volt angeschlossen. Berechne die Kapazität C und die elektrische Feldstärke E.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+      "de_by_id": "01K8GB40000000000000000J03",
+      "de_by_question": "Welches fundamentale Ergebnis lieferte der berühmte Öltröpfchenversuch von Robert Andrews Millikan (1909)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Gleichgewicht Schwerkraft = elektrische Kraft beim Millikan-Versuch bzw. spezielle Einzelfrage ohne direkte Ph12-Einzelkarte; bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
+      "de_by_id": "01K8GB40000000000000000J04",
+      "de_by_question": "Analysiere die Bewegung geladener Teilchen im E-Feld und den Millikan-Versuch: 1. Beschleunigung im elektrischen Längsfeld:   * Ein Elektron (q gleich minus e) durchläuft die Beschleunigungsspannung U:     W el gleich e mal U gleich E kin gleich ein halb m e v Quadrat daraus folgt v gleich Wurzel aus 2 e U durch m e   * Definition der Energieeinheit: 1 Elektronenvolt gleich 1,602 mal 10 hoch minus 19 Joule, 2. Ablenkung im elektrischen Querfeld (Braun'sche Röhre / Oszilloskop):   * In x-Richtung: gleichförmige Bewegung x von t gleich v x mal t.   * In y-Richtung: gleichmäßig beschleunigte Bewegung y von t gleich ein halb a y t Quadrat gleich e U y durch 2 m d mal t Quadrat, daraus folgt Wurfparabel, 3. Der Millikan-Öltröpfchenversuch:   * Schwebemethode: Elektrische Kraft kompensiert die effektive Gewichtskraft des Tröpfchens:     F el gleich F G minus F A, daraus folgt q mal U schweb durch d gleich, m Tropfen minus m Luft, mal g gleich vier Drittel Pi r hoch 3, mal Rho Öl minus Rho Luft, mal g   * Sinkmethode (Stokes'sche Reibung F R gleich 6 Pi Eta r v sink): Zur Bestimmung des Tröpfchenradius r.   * Ergebnis: Alle gemessenen Ladungen q sind ganzzahlige Vielfache q gleich n mal e mit der Elementarladung e ungefähr 1,602 mal 10 hoch minus 19 Coulomb.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J01",
+      "de_by_question": "Was besagt die Lenzsche Regel über die Richtung eines durch elektromagnetische Induktion hervorgerufenen Stroms?",
+      "category": "A",
+      "academy_slug": "ph12-lenzsche-regel",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Lenz'schen Regel als Energieerhaltungs- und Gegenwirkungsprinzip der Induktion; direkt abgedeckt durch in-induktionsgesetz (Kategorie A, freigegeben am 2026-12-09)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J02",
+      "de_by_question": "Analysiere das Induktionsgesetz, die Lenzsche Regel und die Selbstinduktion: 1. Magnetischer Fluss großes Phi:   * großes Phi gleich Vektor B mal Vektor A gleich B mal A mal Kosinus von Alpha (Einheit: 1 Weber gleich 1 Voltsekunde gleich 1 Tesla mal Quadratmeter), 2. Das Faradaysche Induktionsgesetz (Michael Faraday, 1831):   * In einer Leiterschleife (oder Spule mit N Windungen) wird eine Spannung induziert, sobald sich der von ihr umfasste magnetische Fluss zeitlich ändert:     U ind gleich minus N mal d großes Phi nach d t gleich minus N mal, d B nach d t mal A plus B mal d A nach d t   * Das negative Vorzeichen drückt die Lenzsche Regel aus, 3. Selbstinduktion & Induktivität L:   * Stromänderung in einer Spule erzeugt Änderung des eigenen Magnetfelds daraus folgt Selbstinduktionsspannung:     U ind gleich minus L mal d I nach d t   * Induktivität einer langen Spule: L gleich My null mal My r mal N Quadrat mal A durch l (Einheit: 1 Henry gleich 1 Voltsekunde pro Ampere).   * Magnetische Feldenergie: W mag gleich ein halb L I Quadrat.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J03",
+      "de_by_question": "Wie lautet die Thomsonsche Schwingungsgleichung für die Periodendauer T eines ungedämpften elektromagnetischen LC-Schwingkreises?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Die alte Frage fragt nach der Periodendauer T = 2π·√(L·C), während ph12-thomson-gleichung nach der Eigenfrequenz f₀ = 1/(2π·√(L·C)) fragt. Kein identischer Einzelabruf (Kategorie C, bleibt aktiv)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J04",
+      "de_by_question": "Analysiere den elektromagnetischen LC-Schwingkreis und den Übergang zum Hertzschen Dipol: 1. Der elektromagnetische Schwingungszyklus (LC-Kreis):   * t gleich 0: Kondensator voll geladen (Q gleich Q null, U gleich U null), Strom I gleich 0. Gesamte Energie im elektrischen Feld (W ges gleich ein halb C U null Quadrat).   * t gleich T durch 4: Kondensator entladen (Q gleich 0, U gleich 0), Strom maximal (I gleich I null). Gesamte Energie im magnetischen Feld der Spule (W ges gleich ein halb L I null Quadrat).   * t gleich T durch 2: Kondensator entgegengesetzt voll geladen (Q gleich minus Q null), I gleich 0.   * t gleich 3 T durch 4: Kondensator entladen, maximaler Strom in Gegenrichtung (minus I null).   * t gleich T: Ein voller Zyklus vollendet, 2. Differentialgleichung & Thomsonsche Formel (Lord Kelvin / William Thomson):   * Maschenregel: U C plus U L gleich 0, daraus folgt Q durch C plus L mal Q zwei Punkt gleich 0, daraus folgt Q zwei Punkt von t plus 1 durch L C mal Q von t gleich 0.   * Eigenkreisfrequenz: Omega null gleich 1 durch Wurzel aus L C daraus folgt T gleich 2 Pi Wurzel aus L C daraus folgt f null gleich 1 durch 2 Pi Wurzel aus L C, 3. Der Hertzsche Dipol (Heinrich Hertz, 1886):   * Zieht man die Platten des Kondensators auseinander und verkürzt die Spule auf einen geraden Stab, öffnet sich der geschlossene Schwingkreis zu einer linearen Antenne (Dipol) daraus folgt Abstrahlung freier elektromagnetischer Transversalwellen (Radiowellen, Licht).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J01",
+      "de_by_question": "Warum verrichtet die reine magnetische Lorentzkraft Vektor F L gleich q mal, Vektor v kreuz Vektor B an einem geladenen Teilchen physikalisch niemals Arbeit (W gleich 0) und ändert daher nur die Flugrichtung, aber nie den Betrag der Geschwindigkeit?",
+      "category": "A",
+      "academy_slug": "ph12-lorentzkraft-keine-arbeit",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf dazu, dass F_L senkrecht auf v steht und im homogenen B-Feld die Kreisbahn erzwingt, ohne Arbeit zu verrichten; direkt abgedeckt durch ef-lorentzkraft (Kategorie A, freigegeben am 2026-12-09)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J02",
+      "de_by_question": "Analysiere das magnetische Feld, die Lorentzkraft und die Kreisbahn im Magnetfeld: 1. Das magnetische Feld & Flussdichte Vektor B:   * Homogenes Magnetfeld einer langen Zylinderspule: B gleich My null mal My r mal N durch l mal I (mit My null gleich 4 Pi mal 10 hoch minus 7 Voltsekunden pro Amperemeter, Einheit: 1 Tesla gleich 1 Voltsekunde pro Quadratmeter gleich 1 Newton pro Ampere mal Meter), 2. Die Lorentzkraft (Hendrik Antoon Lorentz):   Vektor F L gleich q mal, Vektor v kreuz Vektor B, daraus folgt Betrag von F L gleich Betrag von q mal v mal B mal Sinus von Alpha   * Drei-Finger-Regel (Daumen: Ursache Vektor v, Zeigefinger: Vermittlung Vektor B, Mittelfinger: Wirkung Vektor F L; Rechte Hand für positive Ladungen / Linke Hand für negative Elektronen), 3. Kreisbewegung im homogenen Magnetfeld:   * Bei Vektor v senkrecht zu Vektor B dient die Lorentzkraft als reine Zentripetalkraft:     F L gleich F Z, daraus folgt q mal v mal B gleich m mal v Quadrat durch r, daraus folgt r gleich m mal v, geteilt durch q mal B 4. Ein Elektron (m e gleich 9,109 mal 10 hoch minus 31 Kilogramm, e gleich 1,602 mal 10 hoch minus 19 Coulomb) tritt mit v gleich 2 mal 10 hoch 7 Meter pro Sekunde senkrecht in ein homogenes Magnetfeld der Stärke B gleich 5 Millitesla ein. Berechne den Bahnradius r der Kreisbahn im Fadenstrahlrohr.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J03",
+      "de_by_question": "Welche Bedingung muss die Geschwindigkeit v eines geladenen Teilchens erfüllen, um einen Wien-Geschwindigkeitsfilter mit gekreuztem E- und B-Feld geradlinig und unabgelenkt zu passieren?",
+      "category": "A",
+      "academy_slug": "ph12-wien-filter-bedingung",
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Geschwindigkeitsbedingung v = E / B im gekreuzten Wien-Filter; direkt abgedeckt durch ef-wien-massenspektrometer (Kategorie A, freigegeben am 2026-12-09)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J04",
+      "de_by_question": "Analysiere moderne physikalische Messinstrumente und Teilchenbeschleuniger: 1. Der Wien-Geschwindigkeitsfilter (Wilhelm Wien, 1897):   * Gekreuztes elektrisches und magnetisches Feld (Vektor E senkrecht zu Vektor B senkrecht zu Vektor v).   * Kräftegleichgewicht für geradeaus fliegende Teilchen: F el gleich F L, daraus folgt q mal E gleich q mal v mal B, daraus folgt v null gleich E durch B (völlig unabhängig von Ladung und Masse des Teilchens!), 2. Das Bainbridge-Massenspektrometer (Isotopenanalyse):   * Ionenquelle führt zu Wien-Filter (v null gleich E durch B eins) führt zu Eintritt in zweites Magnetfeld (B zwei).   * Halbkreisbahn auf Fotoplatte/Detektor mit Radius r gleich m mal v null durch q mal B zwei, daraus folgt m gleich q mal B eins mal B zwei mal r durch E daraus folgt Trennung von Isotopen gleicher Ladung nach ihrer Masse m, 3. Das Zyklotron (Ernest Lawrence, 1930):   * Zwei D-förmige Hohl-Elektroden ('Duanten') im Magnetfeld. Wechselhochspannung im Spalt.   * Zyklotronfrequenz (Isochronie): Umlaufzeit T gleich 2 Pi r durch v gleich 2 Pi m durch q mal B ist unabhängig vom Bahnradius r daraus folgt f Z gleich q mal B durch 2 Pi m ist konstant (bis relativistische Massenzunahme einsetzt), 4. Der Hall-Effekt (Edwin Hall, 1879):   * Stromdurchflossener Halbleiter im Magnetfeld daraus folgt Lorentzkraft lenkt Ladungsträger quer ab daraus folgt messbare Hall-Spannung U H gleich R H mal I mal B durch d (Sensor zur berührungslosen Magnetfeldmessung).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Syntheseaufgabe (u. a. quantitative Kombinationsaufgaben oder mehrere Phänomene pro Prompt); keine 1:1-Übernahme ohne Zerlegung, bestehender Abruf bleibt aktiv (Kategorie C)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J01",
+      "de_by_question": "Was beweist der Franck-Hertz-Versuch (1914 mit Quecksilberdampf) durch periodische Stromabfälle im Abstand von jeweils 4,9 V?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J02",
+      "de_by_question": "Analysiere das Bohrsche Atommodell und Spektrallinien des Wasserstoffs: 1. Bohrs Postulate (1913):   * 1. Bahnen-Postulat: Elektronen kreisen strahlungsfrei auf bestimmten stationären Bahnen.   * 2. Quantenbedingung: Der Bahndrehimpuls ist ein ganzzahliges Vielfaches von h quer: L gleich m e mal v mal r gleich n mal h durch 2 Pi gleich n mal h quer (n Element der Menge 1, 2, 3 und so weiter).   * 3. Frequenz-Bedingung: Beim Übergang zwischen zwei Niveaus E m und E n wird ein Photon emittiert/absorbiert: Delta E gleich E m minus E n gleich h mal f, 2. Energieniveaus des Wasserstoffs:   * E n gleich minus 13,6 Elektronenvolt durch n Quadrat (Grundzustand E eins gleich minus 13,6 Elektronenvolt, Ionisationsgrenze E unendlich gleich 0 Elektronenvolt), 3. Spektralserien (Rydberg-Formel):   * 1 durch Lambda gleich R H mal Klammer auf 1 durch n Quadrat minus 1 durch m Quadrat Klammer zu mit R H ungefähr 1,097 mal 10 hoch 7 pro Meter.   * Lyman-Serie (n gleich 1, UV-Bereich), Balmer-Serie (n gleich 2, sichtbares Licht), Paschen-Serie (n gleich 3, Infrarot).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J03",
+      "de_by_question": "Warum ist die Masse eines gebundenen Atomkerns stets geringer als die Summe der Ruhemassen seiner freien Protonen und Neutronen (Massendefekt Delta m)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J04",
+      "de_by_question": "Analysiere den Massendefekt, die Bindungsenergie pro Nukleon und vergleiche Kernspaltung mit Kernfusion: 1. Der Massendefekt Delta m:   * Für einen Kern X mit Massenzahl A und Kernladungszahl Z mit Z Protonen und N gleich A minus Z Neutronen:     Delta m gleich Z mal m p plus Klammer auf A minus Z Klammer zu mal m n minus m Kern größer als 0   * Kernbindungsenergie: E B gleich Delta m mal c Quadrat (1 atomare Masseneinheit ungefähr 931,49 Megaelektronenvolt), 2. Kurve der Bindungsenergie pro Nukleon E B durch A:   * Steigt steil von Wasserstoff 1 bis zum Maximum bei Eisen-56 (Eisen mit Massenzahl 56 und Kernladungszahl 26) mit ca. 8,8 Megaelektronenvolt pro Nukleon an und sinkt bei schweren Kernen wie Uran-238 langsam auf ca. 7,6 Megaelektronenvolt pro Nukleon ab.   * Folge: Energiefreisetzung ist möglich durch:     - Kernfusion: Verschmelzung extrem leichter Kerne (Deuterium plus Tritium reagiert zu Helium 4 plus n plus 17,6 Megaelektronenvolt).     - Kernspaltung: Spaltung schwerer Kerne (Uran 235 plus n reagiert zu Barium 144 plus Krypton 89 plus 3 n plus 200 Megaelektronenvolt), 3. Die Kettenreaktion der Kernspaltung:   * Spaltung durch thermische Neutronen setzt 2 bis 3 schnelle Neutronen frei.   * Multiplikationsfaktor k: Unterkritisch (k kleiner als 1), Kritisch (k gleich 1, kontrollierter Leistungsbetrieb im Reaktor mit Steuerstäben/Bor), Überkritisch (k größer als 1, exponentielles Anwachsen / Atombombe).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J01",
+      "de_by_question": "Wovon hängt beim äußeren photoelektrischen Effekt die maximale kinetische Energie E kin max der aus einer Metalloberfläche herausgelösten Fotoelektronen ausschließlich ab?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J02",
+      "de_by_question": "Analysiere den photoelektrischen Effekt und Einsteins Lichtquantenhypothese: 1. Klassisches Scheitern vs. Experimentelle Befunde:   * Klassisch: Die Energie einer Welle hängt von der Intensität (Amplitude) ab daraus folgt Höhere Intensität müsste schnellere Elektronen erzeugen und bei schwachem Licht müsste eine zeitliche Verzögerung auftreten.   * Experiment: Elektronen treten verzögerungsfrei aus; ihre kinetische Energie wächst linear mit der Frequenz f; unterhalb einer Grenzfrequenz f grenz tritt kein Effekt auf (selbst bei extrem starkem Licht), 2. Einsteinsche Photoeffekt-Gleichung (Albert Einstein, Nobelpreis 1921):   * Licht besteht aus Energiequanten (Photonen) der Energie E gleich h mal f gleich h mal c durch Lambda.   * Energiebilanz beim Stoß eines Photons mit einem Elektron:     E kin max gleich h mal f minus W A gleich e mal U G   * W A gleich h mal f grenz: Materialabhängige Austrittsarbeit.   * U G: Gegenspannung bei Stromlosigkeit in der Gegenfeldmethode, 3. Graphische Auswertung (U G-f-Diagramm):   * Steigung der Geraden: m gleich h durch e, daraus folgt experimentelle Bestimmung des Planckschen Wirkungsquantums h ungefähr 6,626 mal 10 hoch minus 34 Joulesekunden.   * y-Achsenabschnitt: minus W A durch e; Nullstelle: f grenz.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J03",
+      "de_by_question": "Wie lautet die De-Broglie-Gleichung für die Wellenlänge Lambda de Broglie eines sich mit Geschwindigkeit v bewegenden materiellen Teilchens der Masse m?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J04",
+      "de_by_question": "Analysiere Materiewellen, Elektronenbeugung und die Heisenbergsche Unschärferelation: 1. Louis de Broglies Hypothese der Materiewellen (1924):   * Wenn Licht (klassisch Welle) Teilcheneigenschaften besitzt, müssen materielle Teilchen (wie Elektronen, Protonen, C60-Fullerene) auch Welleneigenschaften aufweisen:     Lambda de Broglie gleich h durch p gleich h durch m mal v gleich h durch Wurzel aus 2 mal m mal e mal U Beschleunigung 2. Experimenteller Nachweis (Davisson-Germer / Elektronenbeugungsröhre):   * Elektronenstrahl wird an einer polykristallinen Graphitfolie gebeugt daraus folgt Bragg-Interferenz an Netzebenenabständen d daraus folgt Entstehung kreisförmiger Debye-Scherrer-Interferenzringe auf dem Leuchtschirm, 3. Die Heisenbergsche Unschärferelation (Werner Heisenberg, 1927):   * Es ist prinzipiell unmöglich, Ort x und Impuls p eines Quantenobjekts gleichzeitig beliebig genau zu messen:     Delta x mal Delta p x größer gleich h durch 4 Pi gleich h quer durch 2   * Konsequenz: Keine klassischen Bahnen (Trajektorien) mehr; das Elektron im Atom wird durch eine Wahrscheinlichkeitswelle Psi von Vektor r und t (Orbital) mit Aufenthaltswahrscheinlichkeitsdichte Betrag von Psi zum Quadrat beschrieben (Max Born).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Quantenphysik, Photoeffekt, Bohr'sches Atommodell und Kernphysik gehören im LehrplanPLUS des neunjährigen Gymnasiums erst in Physik 13 (nicht Thema in Physik 12); bestehender Abruf bleibt aktiv."
+    }
+  ]
+}

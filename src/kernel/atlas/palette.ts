@@ -34,6 +34,11 @@ export const SUBJECT_HUES: Readonly<Record<string, number>> = Object.freeze({
 
 /** Raw first domain segments that belong to another subject. */
 const SUBJECT_ALIASES: Readonly<Record<string, string>> = Object.freeze({
+  bwl: "wirtschaft-recht",
+  vwl: "wirtschaft-recht",
+  kit: "informatik",
+  politik: "politik-und-gesellschaft",
+  "politik-gesellschaft": "politik-und-gesellschaft",
   bwr: "wirtschaft-recht",
   pug: "politik-und-gesellschaft",
   wirtschaft: "wirtschaft-recht",

@@ -1,0 +1,234 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-10",
+	"note": "Approved inventory (2026-12-10) of the three legacy de-by Oberstufe cells whose topics the unified LehrplanPLUS Fachlehrplan Deutsch 12/13 teaches. Six A rows keep the same single retrieval, six B rows keep the whole multi-part prompt, answer and sample solution on one dedicated successor (two B sample solutions carry a documented quote correction, see reasons). cell.json declares exactly these twelve replaces and no retired_items.",
+	"source_repository": "zam-os/zam",
+	"source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus-kvt.json",
+			"tile_id": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"version": "2026.08.1",
+			"sha256": "a4dcb3518810dbe7355fa424e6da9d6a1fb3b89dd120e59d32f62010f49820c0"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann-kvt.json",
+			"tile_id": "de-by:gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann",
+			"version": "2026.08.1",
+			"sha256": "73a1cbafbc14f850321ff4303e8a12d465a8f5fdc143ebeaa1feaf7a18c81bc3"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne-kvt.json",
+			"tile_id": "de-by:gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne",
+			"version": "2026.08.1",
+			"sha256": "e5bee0d7403e1a2ee7283433e580e3769adbd7a50c71959ec3bc8e412996cf48"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J01",
+			"de_by_question": "Welches zentrale Dingsymbol der Romantik (geprägt von Novalis in 'Heinrich von Ofterdingen') verkörpert die unstillbare metaphysische Sehnsucht nach Liebe, Natur und Unendlichkeit?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-romantik-sehnsucht-check",
+			"reason": "Same atomic retrieval: das zentrale Dingsymbol der Romantik (Novalis, Heinrich von Ofterdingen) für die metaphysische Sehnsucht. D11 hat die Karte ausdrücklich für ein späteres Oberstufenpaket aktiv gelassen; der Fachlehrplan D12/13 behandelt die Grundideen von Klassik und Romantik (2.2.4). Der Nachfolger fragt wortgleich mit der Antwort „Die Blaue Blume“."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J02",
+			"de_by_question": "Analysiere die Epoche der Romantik (1795–1835) in ihren geistesgeschichtlichen Dimensionen: 1. Historisch-philosophischer Kontext:   * Gegenbewegung zur rationalistischen Aufklärung und zur strengen Formstrenge der Weimarer Klassik sowie Enttäuschung über den Terror der Französischen Revolution und die beginnende Industrialisierung.   * Romantisierung der Welt (Novalis): 'Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehen, dem Bekannten die Würde des Unbekannten gebe, so romantisiere ich es', 2. Poetologisches Konzept der Frühromantik:   * Progressive Universalpoesie (Friedrich Schlegel, Athenäums-Fragment 116): Die Dichtung soll alle Gattungen (Lyrik, Prosa, Philosophie, Kritik, Naturwissenschaft) verschmelzen, ist ewig im Werden und nie vollendet.   * Romantische Ironie: Der Dichter demonstriert seine souveräne Freiheit über das Werk durch bewusste Illusionsbrüche, 3. Die Leitmotive der Hoch- und Spätromantik (Joseph von Eichendorff):   * Sehnsucht & Fernweh: Flucht aus der Enge des bürgerlichen Alltags (Taugenichts vs. spießbürgerlicher Philister).   * Nacht & Naturmystik: Die Nacht als Raum des Übersinnlichen, der Seelenöffnung und religiösen Geborgenheit (z. B. Eichendorff: Mondnacht).   * Wandermotiv & Volksliedton: Schlichte, volksliedhafte Strophenform mit tiefer musikalischer Sprachmelodie.",
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-romantik-sehnsucht-recall",
+			"reason": "Ganze mehrteilige Epochensynthese zur Romantik (Kontext, Novalis' Romantisierung, Schlegels progressive Universalpoesie und romantische Ironie, Eichendorffs Sehnsucht/Nacht/Wandermotiv). Wird vollständig auf dem einen Nachfolger bewahrt; die Romantik gehört zu D12/13 (2.2.4), wie D11s freigegebener Abgleich festhielt."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J03",
+			"de_by_question": "Welches zentrale Leitmotiv und psychologische Phänomen thematisiert E.T.A. Hoffmann in seiner Schauernovelle 'Der Sandmann' (1816) durch Nathanaels fatale Verliebtheit in die Holzpuppe Olimpia?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-schauerromantik-sandmann-check",
+			"reason": "Same atomic retrieval: Leitmotiv und psychologisches Phänomen in Hoffmanns „Der Sandmann“ (Nathanaels Verliebtheit in die Holzpuppe Olimpia). Die Schwarze Romantik gehört im LehrplanPLUS zu D12/13 (2.2.4). Nachfolger mit derselben Frage."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J04",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere die 'Schwarze Romantik' am Beispiel von E.T.A. Hoffmann und den Übergang zum Bürgerlichen/Poetischen Realismus: 1. Die Schwarze Romantik / Schauerromantik (E.T.A. Hoffmann):   * Fokus auf die Nachtseiten der menschlichen Psyche: Wahnsinn, Triebhaftigkeit, Besessenheit, Doppelgängermotiv, Dämonie, Automatenmenschen und das Unheimliche (Sigmund Freud).   * Textanalyse 'Der Sandmann' (1816):     - Konflikt der Welten: Nathanael (traumatisierter Romantiker, gefangen in kindlichen Ängsten vor dem Augenausreißer Coppelius/Coppola) vs. Clara (aufgeklärter, nüchtern-rationaler Gegenpol).     - Augenmotiv: Das Auge als Spiegel der Seele vs. mechanische Sehhilfen (Perspektiv des Coppola), die Nathanaels Wahn befeuern "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " tödlicher Sprung vom Rathausturm, 2. Der Bürgerliche / Poetische Realismus (1848–1890):   * Abgrenzung: Weder romantische Weltflucht noch naturalistische Elendsschilderung, sondern künstlerische Verklärung und poetische Formung der gesellschaftlichen Wirklichkeit (Theodor Fontane, Theodor Storm, Gottfried Keller).   * Theodor Fontane: Effi Briest (1895):     - Gesellschaftsroman: Kritik an den erstarrten preußischen Adelskonventionen und dem Ehrenkodex (Duell zwischen Instetten und Crampas).     - Das Einzelschicksal der jungen Effi, die an der rigiden gesellschaftlichen Moraldoktrin zerbricht ('Das ist ein zu weites Feld')."
+				}
+			],
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-schauerromantik-sandmann-recall",
+			"reason": "Ganze mehrteilige Synthese zu Schwarzer Romantik (Hoffmann, „Der Sandmann“) und dem Übergang zum Poetischen Realismus (Fontane, „Effi Briest“). Wird vollständig auf einem Nachfolger bewahrt; beide Epochen gehören zu D12/13 (2.2.4/2.2.5)."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann",
+			"de_by_id": "01K8GCA0000000000000000J01",
+			"de_by_question": "Was bezeichnet der literaturwissenschaftliche Begriff 'kafkaesk' im engeren Sinne?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-kafka-verwandlung-check",
+			"reason": "Same atomic retrieval: die Bedeutung des Begriffs „kafkaesk“. Die literarische Moderne gehört zu D12/13 (2.2.6); die Zelle ist nach Jahrgangsstufe 12 benannt. Nachfolger mit derselben Frage."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann",
+			"de_by_id": "01K8GCA0000000000000000J02",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere Franz Kafkas Erzählung 'Die Verwandlung' (1915) und ihre Deutungsebenen: 1. Der berühmte Einstiegssatz & Erzählhaltung:   * « Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheuren Ungeziefer verwandelt. »   * Personale Erzählsituation: Die phantastisch-monströse Verwandlung wird nicht hinterfragt oder dramatisiert, sondern in einem nüchternen, bürokratisch-präzisen Protokollton geschildert (Kafkas Sachlichkeit). Gregors erste Sorge gilt nicht seinem Körper, sondern dem verpassten Zug zur Arbeit! 2. Zentrale Deutungsebenen der Verwandlung:   * 1. Soziologisch / Marxistisch (Entfremdung der Arbeit): Gregor ist als Handelsreisender ein ausgebeutetes Rädchen im kapitalistischen System. Die Verwandlung ist der unbewusste körperliche Streik gegen die unmenschliche Tretmühle.   * 2. Psychoanalytisch (Freud / Vater-Sohn-Konflikt): Gregors Minderwertigkeitsgefühle gegenüber dem übermächtigen, strafenden Vater (Brief an den Vater). Der Vater bewirft ihn mit Äpfeln "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " der faulende Apfel im Rücken als Chiffre tödlicher seelischer Verwundung.   * 3. Existenzphilosophisch: Verlust der menschlichen Identität und Sprache; vollkommene Isolation im eigenen Zimmer, 3. Das Ende und die Erlösung der Familie:   * Schwester Grete verstößt ihn (« Wir müssen versuchen, es loszuwerden »). Nach Gregors stillem Hungertod bricht die Familie auf zu einem Ausflug ins Grüne "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " zynische Lebensbejahung der Familie auf Kosten des geopferten Außenseiters."
+				}
+			],
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-kafka-verwandlung-recall",
+			"reason": "Ganze mehrteilige Analyse von „Die Verwandlung“ (Einstiegssatz, personale Erzählsituation, Entfremdung der Arbeit, Vater-Sohn-Konflikt, existenzielle Isolation, Ende). Wird vollständig auf einem Nachfolger bewahrt (2.2.6)."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann",
+			"de_by_id": "01K8GCA0000000000000000J03",
+			"de_by_question": "Welcher fundamentale geistesgeschichtliche Zusammenhang prägt den vier Generationen umfassenden Untergang der Lübecker Patrizierfamilie in Thomas Manns Roman 'Buddenbrooks' (1901)?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-mann-hesse-grossepik-check",
+			"reason": "Same atomic retrieval: der geistesgeschichtliche Zusammenhang des Verfalls in Thomas Manns „Buddenbrooks“ (Dekadenztheorem). Nachfolger mit derselben Frage (2.2.6)."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann",
+			"de_by_id": "01K8GCA0000000000000000J04",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere Thomas Manns 'Buddenbrooks' und Hermann Hesses 'Der Steppenwolf' als Meisterwerke moderner Krisenerfahrung: 1. Thomas Mann – Buddenbrooks: Verfall einer Familie (1901, Nobelpreis 1929):   * Das 4-Generationen-Schema:     - 1. Generation (Johann d. Ä.): Robuste, heitere Vitalität der Aufklärung.     - 2. Generation (Konsul Johann d. J.): Religiös verbrämte Pflichtauffassung.     - 3. Generation (Thomas Buddenbrook): Nervöse Zerrissenheit zwischen kaufmännischer Repräsentationsfassade und melancholischem Lebensüberdruss (Lektüre von Arthur Schopenhauers Die Welt als Wille und Vorstellung).     - 4. Generation (Hanno Buddenbrook): Vollständige Lebensunfähigkeit, kränklich, hochbegabter Musiker (Wagner-Begeisterung); stirbt als Kind an Typhus "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " Erlöschen der Dynastie.   * Leitmotivtechnik: Musikalische Wiederkehr charakteristischer sprachlicher Formeln (Homersche Epitheta) zur Figurencharakterisierung, 2. Hermann Hesse – Der Steppenwolf (1927):   * Der Identitätskonflikt des Harry Haller: Schmerzhafte Spaltung zwischen bürgerlichem Intellektuellem (Geist, Goethe, Mozart) und triebhaft-einsamem Raubtier (Steppenwolf).   * Der 'Traktat vom Steppenwolf': Dekonstruktion der Einheitsseele – der Mensch besteht nicht aus zwei Seelen, sondern aus tausenden Seelenfragmenten.   * Das 'Magische Theater' (Nur für Verrückte / Eintritt kostet den Verstand): Kathartische Selbsterfahrung durch Rausch, Jazz, Erotik (Hermine) und Humor (Mozart lacht über Hallers Pathos) "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " Erlösung durch das Lachen über sich selbst."
+				}
+			],
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-mann-hesse-grossepik-recall",
+			"reason": "Ganze mehrteilige Synthese zu „Buddenbrooks“ (4 Generationen, Dekadenz, Leitmotivtechnik) und Hesses „Der Steppenwolf“ (Harry Haller, Magisches Theater, Humor als Erlösung). Wird vollständig auf einem Nachfolger bewahrt (2.2.6). Abweichung von der Byte-Exaktheit (Review PR #325): Das in Guillemets gesetzte Thomas-Mann-Zitat der Alt-Musterlösung war kein wörtliches Zitat; es wurde durch die belegte Fassung „Ich weiß, daß oft die äußeren, sichtbarlichen Zeichen des Glückes und Erfolges erst dann erscheinen, wenn in Wahrheit alles schon wieder abwärtsgeht.“ ersetzt. Zuordnung und Umfang der Altkarte bleiben unverändert."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne",
+			"de_by_id": "01K8GD90000000000000000J01",
+			"de_by_question": "Welches existenzielle Geheimnis hütet Hanna Schmitz in Bernhard Schlinks Roman 'Der Vorleser', für dessen Geheimhaltung sie im KZ-Prozess sogar lebenslange Haft auf sich nimmt?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-erinnerungskultur-vorleser-check",
+			"reason": "Same atomic retrieval: Hannas existenzielles Geheimnis (Analphabetismus) in Schlinks „Der Vorleser“. Aufarbeitung der Vergangenheit und Erinnerungskultur gehören zu D12/13 (2.2.7); die Zelle ist nach Stufe 13 benannt, der Fachlehrplan 12/13 ist jedoch gemeinsam. Nachfolger mit derselben Frage."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne",
+			"de_by_id": "01K8GD90000000000000000J02",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere Bernhard Schlinks Roman 'Der Vorleser' (1995) im Kontext der deutschen Erinnerungskultur: 1. Dreiteiliger Romanaufbau:   * Teil 1 (Liebesgeschichte Ende 1950er): Intime Beziehung zwischen dem 15-jährigen Schüler Michael Berg und der 36-jährigen Straßenbahnschaffnerin Hanna Schmitz; Ritual des Vorlesens vor dem Liebesakt; Hannas plötzliches Verschwinden.   * Teil 2 (Der KZ-Prozess Ende 1960er): Michael als Jurastudent erlebt Hanna auf der Anklagebank (Aufseherin bei der Bombennacht in der brennenden Kirche). Hanna übernimmt aus Scham über ihren Analphabetismus die Hauptschuld am Bericht "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " lebenslange Haft. Michaels ethische Zerreißprobe: Schweigen oder Eingreifen?   * Teil 3 (Gefängnisjahre & Nachleben): Michael bespricht Tonkassetten mit Weltliteratur; Hanna lernt im Gefängnis lesen und schreiben; Suizid Hannas am Tag vor ihrer Entlassung; Michaels Vermächtnis, 2. Das generationelle Schuld- und Schamproblem der 68er-Generation:   * Die 'zweite Generation' will die Verbrechen der Elterngeneration aufdecken und verurteilen, ist aber emotional und liebend an diese Tätergeneration gebunden (« Wir liebten unsere Eltern, und wir verachteten sie »).   * Hannas Analphabetismus als Metapher für moralischen und geistigen Analphabetismus (mangelnde Urteilskraft, unreflektiertes Pflichterfüllen im NS-System), 3. Erinnerungskultur nach Jan und Aleida Assmann:   * Kommunikatives Gedächtnis (Alltagsüberlieferung über ca. 80–100 Jahre / 3 Generationen, stirbt mit den Zeitzeugen) "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Übergang in das institutionalisierte Kulturelle Gedächtnis (Literatur, Denkmäler, Archive)."
+				}
+			],
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-erinnerungskultur-vorleser-recall",
+			"reason": "Ganze mehrteilige Analyse von „Der Vorleser“ (dreiteiliger Aufbau, Schuld- und Schamproblem der 68er-Generation, Assmanns Gedächtnistheorie). Wird vollständig auf einem Nachfolger bewahrt (2.2.7). Abweichung von der Byte-Exaktheit (Review PR #325): « Wir liebten unsere Eltern, und wir verachteten sie » ließ sich nicht als wörtliches Zitat aus „Der Vorleser“ verifizieren; die Guillemets wurden entfernt und die Stelle als sinngemäße Paraphrase gekennzeichnet. Zuordnung und Umfang der Altkarte bleiben unverändert."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne",
+			"de_by_id": "01K8GD90000000000000000J03",
+			"de_by_question": "Welches stilistische Kennzeichen verwendet Daniel Kehlmann in seinem Erfolgsroman 'Die Vermessung der Welt' (2005) konsequent für fast die gesamte wörtliche Rede der Protagonisten Humboldt und Gauß?",
+			"category": "A",
+			"action": "replace",
+			"academy_slug": "d12-gegenwartsliteratur-kehlmann-check",
+			"reason": "Same atomic retrieval: Kehlmanns stilistisches Kennzeichen (durchgehende indirekte Rede im Konjunktiv I) in „Die Vermessung der Welt“. Die Literatur seit 1989 gehört zu D12/13 (2.2.8). Nachfolger mit derselben Frage."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne",
+			"de_by_id": "01K8GD90000000000000000J04",
+			"de_by_question": "Analysiere Daniel Kehlmanns 'Die Vermessung der Welt' und die Merkmale des Postdramatischen Theaters: 1. Daniel Kehlmann – Die Vermessung der Welt (2005):   * Die antipodische Doppelbiographie:     - Alexander von Humboldt: Der empirische Weltreisende; quält sich durch den südamerikanischen Dschungel, vermisst jeden Berg und vermisst dabei das emotionale Leben.     - Carl Friedrich Gauß: Das mathematische Genie im Lehnstuhl; verlässt Göttingen kaum, berechnet die Welt im Kopf, leidet unter der Begrenztheit der Mitmenschen.   * Postmoderne Poetik:     - Entmystifizierung von Genies: Bruch mit dem klassischen Geniekult der Weimarer Klassik (Gauß im Bordell, Humboldt zählt Läuse).     - Konsequenter Konjunktiv I / Indirekte Rede: Erzeugt eine humorvolle, distanzierte Brechung des Geschehens.     - Spiel mit Fiktion und Realität: Historische Fakten werden frei montiert und parodiert, 2. Das Postdramatische Theater (nach Hans-Thies Lehmann, 1999):   * Abkehr vom klassischen Aristotelischen Drama (keine geschlossene Handlung, keine festen Figuren mit psychologischer Motivation, kein Spannungsbogen mit Katharsis).   * Merkmale:     - Textfläche & Chor: Sprache als rhythmisches Klangmaterial (z. B. Elfriede Jelinek).     - Performativität: Die Aufführung als einmaliges, körperliches Live-Ereignis; Einbeziehung des Publikums.     - Multimedialität: Einsatz von Live-Kameras, Videoinstallationen und Mikrofonen auf der Bühne.",
+			"category": "B",
+			"action": "replace",
+			"academy_slug": "d12-gegenwartsliteratur-kehlmann-recall",
+			"reason": "Ganze mehrteilige Synthese zu „Die Vermessung der Welt“ (Doppelbiographie Humboldt/Gauß, Konjunktiv, Entmystifizierung des Geniekults) und dem postdramatischen Theater (Lehmann). Wird vollständig auf einem Nachfolger bewahrt (2.2.8)."
+		}
+	],
+	"neighbouring_grade_review": [
+		{
+			"cell": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"decision": "not-taken-over-yet",
+			"note": "Die zwei Weimarer-Klassik-Karten (J03 Beginn 1786, J04 Epochensynthese) sind im freigegebenen Abgleich von deutsch-gymnasium-9 als C/keep-active inventarisiert. Klassik gehört zu D12/13 (2.2.4); eine Übernahme durch dieses Paket ist eine Frage an Thomas (Physik-10→11-Präzedenz)."
+		},
+		{
+			"cell": "de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht",
+			"decision": "not-taken-over-yet",
+			"note": "Expressionismus-Epochensynthese (J02) und Brecht (J03/J04) sind im freigegebenen Abgleich von deutsch-gymnasium-10 als C/keep-active inventarisiert; J01 (Reihungsstil) wurde bereits von D10 ersetzt. Moderne/Expressionismus gehört zu D12/13 (2.2.6); eine Übernahme der keep-active-Karten ist eine Frage an Thomas."
+		}
+	],
+	"source": "Thomas, OpenCode-Chat zu zam-os/zam-academy PR #325 am 2026-12-10: „Du darfst als Admin mergen, Mapping-Freigabe erteilt.“ (Freigabe des Vorschlags 6 A / 6 B über die drei Oberstufen-Zellen Romantik/Realismus, Moderne/Kafka/Mann, Gegenwart/Schlink/Kehlmann; die Nachbarzellen D9-Klassik und D10-Expressionismus/Brecht bleiben außen vor.)"
+}

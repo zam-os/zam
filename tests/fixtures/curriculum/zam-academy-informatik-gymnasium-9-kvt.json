@@ -1,0 +1,2199 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-gymnasium-9",
+  "version": "2026.12.1",
+  "title": "Informatik 9 Gymnasium (ZAM Academy)",
+  "description": "LehrplanPLUS Informatik 9 (NTG, Gymnasium Bayern): Funktionen und Tabellenkalkulation, Datenbanken und SQL, objektorientierte Modellierung und Programmierung, Datenschutz. 19 Lektionen in 4 Etappen mit Werkstätten, zweistufigen Aufgaben und 57 verknüpften Abrufkarten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/informatik",
+      "label": "ISB · Fachlehrplan Informatik 9 (NTG), Gymnasium",
+      "checked": "2026-11-29"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8K04W9AREMDCMYC040X0VK3",
+      "atom_uri": "urn:zam:atom:01M8K04W9AREMDCMYC040X0VK3",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-funktion-datenfluss",
+      "title": "Funktionen und Datenflussdiagramme",
+      "domain": "informatik/funktionen",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-funktion-datenfluss",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "funktionen",
+          "topic_title": "Funktionen und Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Funktionen und Datenflüsse, Tabellenkalkulationsprogramm",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04W9XQHTCP9FQMH6ZKH97",
+          "slug": "inf9-funktion-datenfluss-ausgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viele Ausgaben liefert eine Funktion im Sinn der Informatik?",
+          "concept": "Genau eine Ausgabe, egal wie viele Eingaben",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-funktion-datenfluss",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genau eine Ausgabe, egal wie viele Eingaben",
+              "So viele Ausgaben wie Eingaben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "So viele Ausgaben wie Eingaben",
+              "reason": "Mehrere Eingaben werden zu einem einzigen Ergebnis verarbeitet, etwa MAX(4; 9; 2) = 9."
+            },
+            {
+              "text": "Keine, sie zeigt die Eingaben nur an",
+              "reason": "Eine Funktion verarbeitet Daten und liefert ein Ergebnis, sie zeigt nicht bloß an."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04W9YNBNGK43FPA8B9PFY",
+          "slug": "inf9-funktion-datenfluss-pfeile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was stellen die Pfeile in einem Datenflussdiagramm dar?",
+          "concept": "Den Weg der Daten, also die Datenflüsse",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-funktion-datenfluss",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Weg der Daten, also die Datenflüsse",
+              "Die Reihenfolge, in der man die Werte eintippt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Reihenfolge, in der man die Werte eintippt",
+              "reason": "Pfeile zeigen, wohin Daten fließen, nicht wann jemand etwas eingibt."
+            },
+            {
+              "text": "Die Rangfolge der Funktionen nach Wichtigkeit",
+              "reason": "Ein Datenflussdiagramm bewertet keine Funktionen, es zeigt Eingaben, Funktionen und Ausgaben."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04W9Z9E3PZJJN2EN5P60N",
+          "slug": "inf9-funktion-datenfluss-modellieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beschreibe den Notenrechner MITTELWERT(2; 3; 1) als Funktion und beschreibe sein Datenflussdiagramm.",
+          "concept": "Drei Eingaben, eine Ausgabe 2; Werte im Oval, Funktion im Rechteck, Pfeile.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-funktion-datenfluss",
+          "sample_solution": "Der Notenrechner ist ein Daten verarbeitender Prozess. Die drei Noten 2, 3 und 1 sind die Eingaben, also die Werte der Parameter, MITTELWERT ist die Funktion, und sie liefert genau eine Ausgabe: (2 + 3 + 1) : 3 = 2. Im Datenflussdiagramm stehen die drei Werte in Ovalen, drei Pfeile führen in das Rechteck MITTELWERT, und ein Pfeil führt zum Oval mit der Ausgabe 2.",
+          "choice_distractors": [
+            {
+              "text": "Drei Eingaben und drei Ausgaben, für jede Note eine eigene Ausgabe",
+              "reason": "Die Funktion fasst alle Noten zu einem einzigen Durchschnitt zusammen."
+            },
+            {
+              "text": "Eine einzige Eingabe, nämlich die Summe 6, und daraus eine Ausgabe",
+              "reason": "Die Summe bildet die Funktion selbst, ihre Eingaben sind die einzelnen Noten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9B0QPCX57Z17QYT942",
+      "atom_uri": "urn:zam:atom:01M8K04W9B0QPCX57Z17QYT942",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-verkettung",
+      "title": "Funktionen verketten",
+      "domain": "informatik/funktionen",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-verkettung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9AREMDCMYC040X0VK3",
+          "type": "hard",
+          "rationale": "Verkettung setzt Funktionen mit Eingaben und Ausgabe voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "funktionen",
+          "topic_title": "Funktionen und Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Funktionen und Datenflüsse, Tabellenkalkulationsprogramm",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WA07Y5RNAT3E388ZBX1",
+          "slug": "inf9-verkettung-innen-aussen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was wird bei =SUMME(MAX(4; 7); 2) zuerst ausgewertet?",
+          "concept": "Die innere Funktion MAX(4; 7)",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-verkettung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die innere Funktion MAX(4; 7)",
+              "Die äußere Funktion SUMME(4; 2)"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die äußere Funktion SUMME(4; 2)",
+              "reason": "SUMME braucht als erste Eingabe das Ergebnis von MAX, deshalb kommt MAX zuerst."
+            },
+            {
+              "text": "Beide gleichzeitig mit denselben Eingaben",
+              "reason": "Bei einer Verkettung fließt die Ausgabe der inneren Funktion in die äußere."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA1YF3710V9RXNVF24S",
+          "slug": "inf9-verkettung-verteiler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür steht im Datenflussdiagramm ein Verteiler?",
+          "concept": "Derselbe Wert fließt in mehrere Funktionen",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-verkettung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Derselbe Wert fließt in mehrere Funktionen",
+              "Eine Funktion liefert mehrere Ausgaben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Funktion liefert mehrere Ausgaben",
+              "reason": "Jede Funktion liefert genau eine Ausgabe; der Verteiler leitet einen Wert weiter."
+            },
+            {
+              "text": "Ein Betrag wird auf mehrere Personen aufgeteilt",
+              "reason": "Der Verteiler teilt keinen Betrag, er leitet denselben Wert unverändert weiter."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA25B6QE7PHEYZW54MN",
+          "slug": "inf9-verkettung-klassenfahrt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Busmiete 300 €, Eintritt 10 € pro Person, 20 Personen: Modelliere die Kosten pro Person als Verkettung von Funktionen und berechne sie.",
+          "concept": "=SUMME(B1; PRODUKT(B2; B3))/B3 liefert 25 €; die Anzahl fließt über einen Verteiler.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-verkettung",
+          "sample_solution": "PRODUKT(Eintritt; Anzahl) = 10 · 20 = 200, SUMME(Busmiete; 200) = 500, danach die Division durch die Anzahl: 500 / 20 = 25. Jede Person zahlt 25 €. Die Anzahl wird zweimal gebraucht, für PRODUKT und für die Division, deshalb führt ein Verteiler sie zu beiden Funktionen. Als Formel: =SUMME(B1; PRODUKT(B2; B3))/B3.",
+          "choice_distractors": [
+            {
+              "text": "=(B1+B2)/B3 liefert 15,50 €, weil der Eintritt einmal zur Busmiete kommt.",
+              "reason": "Der Eintritt fällt für jede Person an und muss zuerst mit der Anzahl multipliziert werden."
+            },
+            {
+              "text": "=B1/B3+B2*B3 liefert 215 €, weil der Eintritt aller Personen hinzukommt.",
+              "reason": "Hier wird der Eintritt aller Personen jeder einzelnen Person angerechnet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9CVPZV952NYSEGZGAG",
+      "atom_uri": "urn:zam:atom:01M8K04W9CVPZV952NYSEGZGAG",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-zellbezug",
+      "title": "Formeln und Zellbezüge",
+      "domain": "informatik/funktionen",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-zellbezug",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9AREMDCMYC040X0VK3",
+          "type": "soft",
+          "rationale": "Formeln setzen Funktionen im Tabellenblatt um."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "funktionen",
+          "topic_title": "Funktionen und Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Funktionen und Datenflüsse, Tabellenkalkulationsprogramm",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WA3G6Q6M9SDNCYDEMWK",
+          "slug": "inf9-zellbezug-relativ",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Die Formel =B2*C2 in D2 wird nach D3 kopiert. Was steht in D3?",
+          "concept": "=B3*C3",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-zellbezug",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "=B3*C3",
+              "=B2*C3"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "=B2*C3",
+              "reason": "Nur ein Bezug ist mitgewandert; beide relativen Bezüge wandern um eine Zeile nach unten."
+            },
+            {
+              "text": "=C3*D3",
+              "reason": "Die Formel wandert nur eine Zeile nach unten, die Spalten bleiben gleich."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA4956HV2XN72VYX0CH",
+          "slug": "inf9-zellbezug-absolut",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie schreibst du einen Bezug auf E1, der beim Kopieren fest bleiben soll?",
+          "concept": "$E$1, mit Dollarzeichen vor Spalte und Zeile",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-zellbezug",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "$E$1, mit Dollarzeichen vor Spalte und Zeile",
+              "E1, ohne Dollarzeichen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "E1, ohne Dollarzeichen",
+              "reason": "Ohne Dollarzeichen ist der Bezug relativ und wandert beim Kopieren mit, etwa zu E2."
+            },
+            {
+              "text": "=E1, mit Gleichheitszeichen vor dem Bezug",
+              "reason": "Das Gleichheitszeichen beginnt eine Formel, macht einen Bezug aber nicht absolut."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA5YYWR652ZJBVD6DHD",
+          "slug": "inf9-zellbezug-kopierfehler",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In C2 steht =B2*E1, E1 enthält die Klassengröße. Nach dem Kopieren bis C5 zeigen C3 bis C5 nur 0 €. Erkläre den Fehler und korrigiere die Formel.",
+          "concept": "Der Bezug auf E1 wandert zu leeren Zellen; richtig ist =B2*$E$1.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-zellbezug",
+          "sample_solution": "Beide Bezüge in =B2*E1 sind relativ. Beim Kopieren nach C3 wird daraus =B3*E2, nach C4 =B4*E3. E2 bis E4 sind leer und zählen als 0, deshalb erscheint 0 €. Die Klassengröße steht nur in E1, dieser Bezug muss beim Kopieren fest bleiben: In C2 gehört =B2*$E$1. Dann bleibt der Bezug auf E1 beim Kopieren fest, und alle Ergebnisse stimmen.",
+          "choice_distractors": [
+            {
+              "text": "Die Spalte C ist zu schmal und muss verbreitert werden.",
+              "reason": "Eine zu schmale Spalte zeigt Rauten, rechnet aber nicht falsch."
+            },
+            {
+              "text": "Die Formel muss in jede Zelle neu getippt werden.",
+              "reason": "Neu tippen umgeht den Fehler nur; mit absoluter Adressierung lässt sich die Formel richtig kopieren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9D9TCNCRDBFPF26EBZ",
+      "atom_uri": "urn:zam:atom:01M8K04W9D9TCNCRDBFPF26EBZ",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-wenn-funktion",
+      "title": "Die bedingte Funktion WENN",
+      "domain": "informatik/funktionen",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wenn-funktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9CVPZV952NYSEGZGAG",
+          "type": "soft",
+          "rationale": "WENN-Formeln stehen in Zellen und verwenden Zellbezüge."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "funktionen",
+          "topic_title": "Funktionen und Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Funktionen und Datenflüsse, Tabellenkalkulationsprogramm",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WA6PYBR46FG8EP2SRDB",
+          "slug": "inf9-wenn-funktion-parameter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Parameter hat die Funktion WENN?",
+          "concept": "Bedingung, Dann-Wert und Sonst-Wert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wenn-funktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bedingung, Dann-Wert und Sonst-Wert",
+              "Zelle, Spalte und Zeile"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Zelle, Spalte und Zeile",
+              "reason": "Das sind Teile einer Zelladresse, keine Parameter der WENN-Funktion."
+            },
+            {
+              "text": "Eingabe, Verteiler und Ausgabe",
+              "reason": "Das sind Elemente eines Datenflussdiagramms."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA7Z4MZ59DB1G260C4X",
+          "slug": "inf9-wenn-funktion-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Eine Regel lautet „ab 50 € versandkostenfrei“. Gilt sie schon für genau 50 €?",
+          "concept": "Ja, „ab 50 €“ schließt den Grenzwert 50 € ein",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wenn-funktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ja, „ab 50 €“ schließt den Grenzwert 50 € ein",
+              "Nein, erst Werte über 50 € erfüllen sie"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nein, erst Werte über 50 € erfüllen sie",
+              "reason": "„Über“ würde den Grenzwert ausschließen, „ab“ schließt ihn ein."
+            },
+            {
+              "text": "Das entscheidet das Programm jedes Mal neu",
+              "reason": "Eine Formel arbeitet eindeutig und liefert für gleiche Eingaben dasselbe Ergebnis."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WA83RBZNRHWYSB81QAD",
+          "slug": "inf9-wenn-funktion-rabatt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Ein Shop gibt ab 50 € Einkaufswert 10 % Rabatt. Schreibe die Formel für C2, wenn der Einkaufswert in B2 steht, und teste sie mit 49 €, 50 € und 80 €.",
+          "concept": "=WENN(B2>=50; B2*0,9; B2) liefert 49 €, 45 € und 72 €.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wenn-funktion",
+          "sample_solution": "=WENN(B2>=50; B2*0,9; B2). Test: Bei 49 € ist die Bedingung falsch, C2 zeigt 49 €. Bei genau 50 € ist sie wahr, C2 zeigt 50 · 0,9 = 45 €. Bei 80 € zeigt C2 80 · 0,9 = 72 €. Der Test genau an der Grenze zeigt, ob in der Bedingung größer oder gleich gewählt wurde.",
+          "choice_distractors": [
+            {
+              "text": "=WENN(B2>=50; B2*0,1; B2) liefert 49 €, 5 € und 8 €.",
+              "reason": "B2*0,1 wäre nur der Rabatt selbst; zu zahlen ist B2*0,9."
+            },
+            {
+              "text": "=B2*0,9 ohne WENN liefert 44,10 €, 45 € und 72 €.",
+              "reason": "Ohne Bedingung bekommt auch ein Einkauf unter 50 € den Rabatt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9EM5YJ5R1X1FFWYFSD",
+      "atom_uri": "urn:zam:atom:01M8K04W9EM5YJ5R1X1FFWYFSD",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-tabellenmodell",
+      "title": "Praxisaufgaben modellieren und testen",
+      "domain": "informatik/funktionen",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-tabellenmodell",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9D9TCNCRDBFPF26EBZ",
+          "type": "soft",
+          "rationale": "Praxismodelle verwenden bedingte Funktionen."
+        },
+        {
+          "atom_id": "01M8K04W9B0QPCX57Z17QYT942",
+          "type": "soft",
+          "rationale": "Praxismodelle verketten mehrere Funktionen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "funktionen",
+          "topic_title": "Funktionen und Tabellenkalkulation"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Funktionen und Datenflüsse, Tabellenkalkulationsprogramm",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WA9SBKH9MZYCCC9VBQN",
+          "slug": "inf9-tabellenmodell-testeingaben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Testeingaben gehören zur Prüfung eines Tabellenmodells mit einer Grenze?",
+          "concept": "Ein typischer Wert je Bereich, der Grenzwert und Sonderfälle",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-tabellenmodell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein typischer Wert je Bereich, der Grenzwert und Sonderfälle",
+              "Ein einziger typischer Wert aus dem mittleren Bereich"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein einziger typischer Wert aus dem mittleren Bereich",
+              "reason": "Ein Fehler an der Grenze, etwa < statt <=, zeigt sich nur beim Grenzwert."
+            },
+            {
+              "text": "Nur möglichst große Zahlen, damit das Modell gefordert wird",
+              "reason": "Große Zahlen prüfen nur einen Bereich und lassen Grenze und Sonderfälle aus."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAAC933VBZ11K5QJAA5",
+          "slug": "inf9-tabellenmodell-feste-werte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo gehört ein fester Wert wie der Steuersatz in einem guten Tabellenmodell hin?",
+          "concept": "In eine eigene beschriftete Zelle, absolut adressiert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-tabellenmodell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In eine eigene beschriftete Zelle, absolut adressiert",
+              "Als Zahl direkt in jede einzelne Formel"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Als Zahl direkt in jede einzelne Formel",
+              "reason": "Dann muss man bei einer Änderung jede Formel einzeln anpassen."
+            },
+            {
+              "text": "In eine Zelle ohne Beschriftung am Blattende",
+              "reason": "Ohne Beschriftung versteht niemand, was die Zahl bedeutet."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WABDT0DK56MKD1HGDH9",
+          "slug": "inf9-tabellenmodell-qualitaet",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne Kriterien, nach denen du die Qualität eines Tabellenmodells für eine Rechnung bewertest, und begründe sie.",
+          "concept": "Richtig getestet, sinnvoll adressiert und für andere verständlich gestaltet.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-tabellenmodell",
+          "sample_solution": "Das Modell muss richtig rechnen; das prüfst du mit typischen Werten, mit Grenzwerten wie genau der Rabattgrenze und mit Sonderfällen wie 0. Feste Werte wie Steuersatz und Rabattgrenze stehen in eigenen, beschrifteten Zellen und werden absolut adressiert, damit Kopieren und spätere Änderungen sicher funktionieren. Beschriftungen, Einheiten, ein einheitliches Zahlenformat mit zwei Nachkommastellen bei Euro und hervorgehobene Ergebniszellen machen das Blatt für andere lesbar.",
+          "choice_distractors": [
+            {
+              "text": "Nur das Ergebnis zählt, Aufbau und Gestaltung sind egal.",
+              "reason": "Andere müssen das Blatt verstehen und ändern können; dazu gehören Aufbau und Gestaltung."
+            },
+            {
+              "text": "Je mehr Farben und Schriftarten, desto besser.",
+              "reason": "Passende Gestaltung hebt Wichtiges hervor; zu viele Farben lenken ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9F2H8MCAZKQKKVJHKR",
+      "atom_uri": "urn:zam:atom:01M8K04W9F2H8MCAZKQKKVJHKR",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-datenmodell",
+      "title": "Vom Datenbestand zum Tabellenschema",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenmodell",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenbanken",
+          "topic_title": "Datenbanken und SQL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Datenmodellierung und relationaler Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WACVTC2XP6ENK5EYT04",
+          "slug": "inf9-datenmodell-primaerschluessel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Eigenschaft muss der Primärschlüssel einer Tabelle immer erfüllen?",
+          "concept": "Sein Wert ist in jedem Datensatz eindeutig",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenmodell",
+          "replaces": [
+            "01K8G8G0000000000000000J01"
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sein Wert ist in jedem Datensatz eindeutig",
+              "Er darf in mehreren Datensätzen gleich sein"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er darf in mehreren Datensätzen gleich sein",
+              "reason": "Dann ließen sich Datensätze nicht mehr eindeutig ansprechen, und genau das ist seine Aufgabe."
+            },
+            {
+              "text": "Er muss immer das erste Attribut sein",
+              "reason": "Die Position ist egal; entscheidend ist, dass kein Wert doppelt vorkommt."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WADTYTJYW2FG3CSC97C",
+          "slug": "inf9-datenmodell-objekt-datensatz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was wird beim Überführen in ein Tabellenschema aus einem einzelnen Objekt?",
+          "concept": "Ein Datensatz, also eine Zeile der Tabelle",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenmodell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Datensatz, also eine Zeile der Tabelle",
+              "Eine Spalte der Tabelle"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Spalte der Tabelle",
+              "reason": "Spalten entstehen aus den Attributen, nicht aus einzelnen Objekten."
+            },
+            {
+              "text": "Eine eigene Tabelle für dieses Objekt",
+              "reason": "Eine Tabelle entsteht aus der Klasse und nimmt alle Objekte auf."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAE4PB61XPSMCTJ297Z",
+          "slug": "inf9-datenmodell-schema",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Überführe die Klasse BUCH mit isbn, titel, seitenzahl und preis in ein Tabellenschema mit Primärschlüssel und Datentypen und begründe zwei Entscheidungen.",
+          "concept": "Buch(ISBN: VARCHAR, Titel: VARCHAR, Seitenzahl: INTEGER, Preis: DECIMAL) mit ISBN als Primärschlüssel.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenmodell",
+          "sample_solution": "Buch(ISBN: VARCHAR, Titel: VARCHAR, Seitenzahl: INTEGER, Preis: DECIMAL), Primärschlüssel ISBN (unterstrichen). Die ISBN eignet sich als Primärschlüssel, weil jede Ausgabe eine eigene ISBN hat, während Titel mehrfach vorkommen können. Sie wird als Text gespeichert, weil sie Bindestriche enthält und niemand mit ihr rechnet. Die Seitenzahl ist eine ganze Zahl, der Preis hat Nachkommastellen und bekommt deshalb DECIMAL.",
+          "choice_distractors": [
+            {
+              "text": "Buch(Titel: VARCHAR, Seitenzahl: INTEGER, Preis: DECIMAL) mit Titel als Primärschlüssel",
+              "reason": "Zwei Bücher können denselben Titel haben; ein Primärschlüssel muss eindeutig sein."
+            },
+            {
+              "text": "Buch(ISBN: VARCHAR, Titel: VARCHAR, Seitenzahl: VARCHAR, Preis: VARCHAR) ohne Schlüssel",
+              "reason": "Ohne Schlüssel lassen sich Datensätze nicht eindeutig ansprechen, und mit Text kann man nicht rechnen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9GA4Q7Z7BRH5FBMFR0",
+      "atom_uri": "urn:zam:atom:01M8K04W9GA4Q7Z7BRH5FBMFR0",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-sql-abfrage",
+      "title": "Abfragen mit SELECT, FROM und WHERE",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-abfrage",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9F2H8MCAZKQKKVJHKR",
+          "type": "hard",
+          "rationale": "Abfragen arbeiten auf Tabellen mit Attributen und Datensätzen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenbanken",
+          "topic_title": "Datenbanken und SQL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Datenmodellierung und relationaler Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WAF8T2DKMRBJESKKXDF",
+          "slug": "inf9-sql-abfrage-where",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welcher SQL-Klausel wählst du die Zeilen aus, die eine Bedingung erfüllen, z. B. Ort = 'Au'?",
+          "concept": "WHERE",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-abfrage",
+          "replaces": [
+            "01K8G8G0000000000000000J03"
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "WHERE",
+              "SELECT"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "SELECT",
+              "reason": "SELECT wählt die Spalten der Ergebnistabelle aus, nicht die Zeilen."
+            },
+            {
+              "text": "FROM",
+              "reason": "FROM nennt nur die Tabelle, aus der die Daten stammen."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAGFKKEQHK42RK9CRCC",
+          "slug": "inf9-sql-abfrage-dbms",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie heißt das Programm, das eine Datenbank verwaltet und Abfragen beantwortet?",
+          "concept": "Datenbankmanagementsystem, kurz DBMS",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-abfrage",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Datenbankmanagementsystem, kurz DBMS",
+              "Ergebnistabelle einer Abfrage"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ergebnistabelle einer Abfrage",
+              "reason": "Die Ergebnistabelle ist das Ergebnis einer Abfrage, kein Programm."
+            },
+            {
+              "text": "Tabellenschema der Datenbank",
+              "reason": "Das Tabellenschema beschreibt den Aufbau einer Tabelle."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAHB6DSJET2M4QS6WVX",
+          "slug": "inf9-sql-abfrage-abfrage-funktion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, inwiefern eine Abfrage eine Funktion ist, und gib die Abfrage für Name und Vorname aller Mitglieder aus Au an.",
+          "concept": "Tabelle hinein, Ergebnistabelle heraus: SELECT Name, Vorname FROM Mitglied WHERE Ort = 'Au'",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-abfrage",
+          "sample_solution": "Eine Abfrage verarbeitet eine Eingabe, die Tabelle Mitglied mit ihren Datensätzen, zu genau einer Ausgabe, der Ergebnistabelle. Bei gleichen Daten liefert sie immer dieselbe Ergebnistabelle, und die gespeicherten Daten bleiben unverändert. SELECT Name, Vorname FROM Mitglied WHERE Ort = 'Au' wählt mit SELECT die beiden Spalten, mit FROM die Tabelle und mit WHERE die Zeilen der Mitglieder aus Au.",
+          "choice_distractors": [
+            {
+              "text": "SELECT * FROM Mitglied WHERE Name = 'Au', denn * wählt nur die Namen aus",
+              "reason": "* liefert alle Spalten, und die Bedingung muss das Attribut Ort prüfen, nicht Name."
+            },
+            {
+              "text": "Eine Abfrage ändert die Tabelle dauerhaft und ist keine Funktion.",
+              "reason": "Eine SELECT-Abfrage liest nur; sie liefert eine Ergebnistabelle, ohne die Daten zu ändern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9HEFJF52DBTTKSZ924",
+      "atom_uri": "urn:zam:atom:01M8K04W9HEFJF52DBTTKSZ924",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-sql-bedingungen",
+      "title": "Bedingungen verknüpfen",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-bedingungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9GA4Q7Z7BRH5FBMFR0",
+          "type": "hard",
+          "rationale": "Verknüpfte Bedingungen erweitern die WHERE-Klausel."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenbanken",
+          "topic_title": "Datenbanken und SQL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Grundlagen der Datenmodellierung und relationaler Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WAJ645708NWDX53G8XK",
+          "slug": "inf9-sql-bedingungen-und",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann gelangt ein Datensatz bei WHERE A AND B in die Ergebnistabelle?",
+          "concept": "Wenn A und B beide wahr sind",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-bedingungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn A und B beide wahr sind",
+              "Wenn mindestens eine der beiden wahr ist"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Wenn mindestens eine der beiden wahr ist",
+              "reason": "Das gilt für OR; AND verlangt, dass jede Teilbedingung wahr ist."
+            },
+            {
+              "text": "Wenn beide falsch sind",
+              "reason": "Dann ist A AND B falsch, und der Datensatz wird nicht ausgewählt."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAK5MPWRZXGD1EDP8KB",
+          "slug": "inf9-sql-bedingungen-alltagssprache",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "„Alle Schüler aus der 8a und der 8b“: Welche Verknüpfung brauchst du in der SQL-Bedingung?",
+          "concept": "OR, denn niemand ist in beiden Klassen zugleich",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-bedingungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "OR, denn niemand ist in beiden Klassen zugleich",
+              "AND, denn beide Klassen sind gemeint"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "AND, denn beide Klassen sind gemeint",
+              "reason": "Mit AND müsste ein Datensatz zugleich 8a und 8b sein; die Ergebnistabelle wäre leer."
+            },
+            {
+              "text": "NOT, denn andere Klassen sollen fehlen",
+              "reason": "NOT kehrt eine Bedingung um, verbindet aber nicht zwei Klassen."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAM5E00RZ2P82C76798",
+          "slug": "inf9-sql-bedingungen-klammern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Gesucht sind alle Tennisspieler aus Au oder Freising. Schreibe die WHERE-Bedingung und begründe die Klammern.",
+          "concept": "Sparte = 'Tennis' AND (Ort = 'Au' OR Ort = 'Freising')",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-bedingungen",
+          "sample_solution": "WHERE Sparte = 'Tennis' AND (Ort = 'Au' OR Ort = 'Freising'). SQL wertet AND vor OR aus. Ohne Klammern bedeutete die Bedingung (Sparte = 'Tennis' AND Ort = 'Au') OR Ort = 'Freising', und es kämen alle Mitglieder aus Freising dazu, auch ohne Tennis. Die Klammer sorgt dafür, dass zuerst der Ort geprüft wird und die Tennisbedingung für beide Orte gilt.",
+          "choice_distractors": [
+            {
+              "text": "Klammern (wie in Mathe) sind überflüssig, SQL wertet von links aus.",
+              "reason": "SQL wertet AND vor OR aus; ohne Klammer kämen alle aus Freising dazu."
+            },
+            {
+              "text": "Zwei getrennte Abfragen (je Ort eine) sind nötig.",
+              "reason": "Eine einzige Bedingung mit AND, OR und Klammern genügt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9JRDNA28W1BQS980KM",
+      "atom_uri": "urn:zam:atom:01M8K04W9JRDNA28W1BQS980KM",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-klassen-modellieren",
+      "title": "Objekte analysieren, Klassen bilden",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klassen-modellieren",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WANHAY11B9Q94AVJKSE",
+          "slug": "inf9-klassen-modellieren-attributwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist bei „Mias Fahrrad ist rot“ der Wert \"rot\" im objektorientierten Modell?",
+          "concept": "Ein Attributwert des Objekts miasRad",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klassen-modellieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Attributwert des Objekts miasRad",
+              "Ein Attribut der Klasse FAHRRAD"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein Attribut der Klasse FAHRRAD",
+              "reason": "Das Attribut heißt farbe; \"rot\" ist sein Wert bei diesem einen Objekt."
+            },
+            {
+              "text": "Eine Methode des Objekts",
+              "reason": "Methoden sind Fähigkeiten wie bremsen(), keine Eigenschaftswerte."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAPCRD1FJ38F1ZRNTB0",
+          "slug": "inf9-klassen-modellieren-klasse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine Klasse im Vergleich zu ihren Objekten?",
+          "concept": "Der Bauplan gleichartiger Objekte",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klassen-modellieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Bauplan gleichartiger Objekte",
+              "Ein einzelnes Exemplar mit festen Werten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein einzelnes Exemplar mit festen Werten",
+              "reason": "Das beschreibt ein Objekt; die Klasse legt nur Attribute und Methoden fest."
+            },
+            {
+              "text": "Eine Liste aller Attributwerte",
+              "reason": "Attributwerte gehören zu den einzelnen Objekten, nicht zur Klasse."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAQC9W91B6DP4S0314C",
+          "slug": "inf9-klassen-modellieren-karten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Analysiere: „Der Bus der Linie 690 hat 45 Sitzplätze und kann anhalten.“ Beschreibe Klassenkarte und Objektkarte.",
+          "concept": "Klasse BUS mit linie, sitzplaetze und anhalten(); Objekt bus690 : BUS mit seinen Werten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klassen-modellieren",
+          "sample_solution": "Klassenkarte: oben der Name BUS, darunter die Attribute linie und sitzplaetze, unten die Methode anhalten(). Objektkarte: bus690 : BUS mit linie = 690 und sitzplaetze = 45. Die Klasse ist der Bauplan ohne Werte, das Objekt ein konkretes Exemplar mit eigenen Attributwerten. Methoden stehen in der Klassenkarte.",
+          "choice_distractors": [
+            {
+              "text": "Klasse 690 mit dem Attribut BUS und dem Attributwert 45 Sitzplätze",
+              "reason": "690 ist ein Attributwert; die Klasse bezeichnet die Art der Objekte."
+            },
+            {
+              "text": "Klasse BUS mit dem Attribut anhalten() und dem Attributwert 45 als Methode",
+              "reason": "anhalten() ist eine Fähigkeit, also eine Methode; 45 ist der Wert von sitzplaetze."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9KE459Y0WXVMQ1TQGR",
+      "atom_uri": "urn:zam:atom:01M8K04W9KE459Y0WXVMQ1TQGR",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-klasse-deklarieren",
+      "title": "Eine Klasse in Java deklarieren",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klasse-deklarieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9JRDNA28W1BQS980KM",
+          "type": "hard",
+          "rationale": "Die Deklaration setzt die Klassenkarte im Quelltext um."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WAR78FQPFDAFRW61DVM",
+          "slug": "inf9-klasse-deklarieren-datentyp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Java-Datentyp passt zum Wert \"Lena\"?",
+          "concept": "String, eine Folge von Zeichen",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klasse-deklarieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "String, eine Folge von Zeichen",
+              "char, ein einzelnes Zeichen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "char, ein einzelnes Zeichen",
+              "reason": "char speichert nur ein einzelnes Zeichen wie 'L'."
+            },
+            {
+              "text": "int, eine ganze Zahl",
+              "reason": "int speichert ganze Zahlen, keinen Text."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WASEFTBT7NFB3B63N3P",
+          "slug": "inf9-klasse-deklarieren-konstruktor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeichnet den Konstruktor einer Java-Klasse aus?",
+          "concept": "Heißt wie die Klasse, hat keinen Rückgabetyp, läuft bei new",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klasse-deklarieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Heißt wie die Klasse, hat keinen Rückgabetyp, läuft bei new",
+              "Hat den Rückgabetyp void und einen beliebigen Namen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Hat den Rückgabetyp void und einen beliebigen Namen",
+              "reason": "Ein Konstruktor hat gar keinen Rückgabetyp und muss wie die Klasse heißen."
+            },
+            {
+              "text": "Läuft nach jedem Methodenaufruf erneut",
+              "reason": "Er läuft genau einmal beim Erzeugen eines Objekts mit new."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WATHSHC336NKEP6BF8Q",
+          "slug": "inf9-klasse-deklarieren-deklaration",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Deklariere in Java eine Klasse Spieler mit name (Text) und punkte (ganze Zahl) und einem Konstruktor, der den Namen übernimmt und punkte auf 0 setzt.",
+          "concept": "String name, int punkte und Konstruktor Spieler(String n)",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-klasse-deklarieren",
+          "sample_solution": "public class Spieler { private String name; private int punkte; public Spieler(String n) { name = n; punkte = 0; } }. name bekommt den Datentyp String, weil es Text ist, punkte den Datentyp int für ganze Zahlen. Der Konstruktor heißt wie die Klasse, hat keinen Rückgabetyp und setzt beim Erzeugen mit new Spieler(\"Lena\") die Startwerte.",
+          "choice_distractors": [
+            {
+              "text": "public class Spieler { int name; String punkte; }",
+              "reason": "Die Datentypen sind vertauscht: Namen sind Text, Punkte ganze Zahlen."
+            },
+            {
+              "text": "public void Spieler(String n) als Konstruktor",
+              "reason": "Mit void wäre es eine gewöhnliche Methode; ein Konstruktor hat keinen Rückgabetyp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9MX6JT26EE9HV0927Y",
+      "atom_uri": "urn:zam:atom:01M8K04W9MX6JT26EE9HV0927Y",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-wertzuweisung",
+      "title": "Wertzuweisung und Zustand",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wertzuweisung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9KE459Y0WXVMQ1TQGR",
+          "type": "hard",
+          "rationale": "Wertzuweisungen ändern Attribute, die in der Klasse deklariert sind."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WAV3FFMASCGXYDBTJCR",
+          "slug": "inf9-wertzuweisung-zuweisung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geschieht bei der Java-Anweisung x = x + 1;?",
+          "concept": "Der Wert von x wird um 1 erhöht",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wertzuweisung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wert von x wird um 1 erhöht",
+              "Java prüft, ob x gleich x + 1 ist"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Java prüft, ob x gleich x + 1 ist",
+              "reason": "= ist eine Wertzuweisung; ein Vergleich auf Gleichheit hätte ein anderes Zeichen."
+            },
+            {
+              "text": "Die Anweisung ist ungültig, weil die Gleichung nie stimmt",
+              "reason": "Rechts wird mit dem alten Wert gerechnet, das Ergebnis wird links gespeichert."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAWMKP3DCBN3NB9TXVX",
+          "slug": "inf9-wertzuweisung-parameter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Art von Variable ist betrag im Methodenkopf void einzahlen(int betrag)?",
+          "concept": "Ein Parameter",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wertzuweisung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Parameter",
+              "Ein Attribut"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein Attribut",
+              "reason": "Attribute stehen in der Klasse außerhalb der Methoden und gehören zum Objekt."
+            },
+            {
+              "text": "Eine lokale Variable",
+              "reason": "Lokale Variablen werden im Methodenrumpf deklariert, nicht im Kopf."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAXEM4F6AHE40ZDAHTN",
+          "slug": "inf9-wertzuweisung-zustand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "meinKonto hat kontostand = 20. Beschreibe, was beim Aufruf meinKonto.einzahlen(30) mit Parameter, Attribut und Zustand passiert.",
+          "concept": "betrag bekommt 30, kontostand wird 50, der Zustand des Objekts ändert sich.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-wertzuweisung",
+          "sample_solution": "Beim Aufruf bekommt der Parameter betrag den Übergabewert 30. Im Rumpf wird kontostand = kontostand + betrag; ausgeführt: Rechts wird 20 + 30 = 50 berechnet, dann wird 50 dem Attribut kontostand zugewiesen. Da sich ein Attributwert geändert hat, hat sich der Zustand des Objekts meinKonto geändert. Der Parameter betrag verschwindet nach dem Ende der Methode, das Attribut behält den Wert 50.",
+          "choice_distractors": [
+            {
+              "text": "kontostand bleibt 20, weil nur der Parameter den Wert 30 bekommt",
+              "reason": "Die Wertzuweisung im Rumpf ändert das Attribut kontostand."
+            },
+            {
+              "text": "Es entsteht ein neues Objekt mit kontostand = 30",
+              "reason": "Ein Methodenaufruf ändert das vorhandene Objekt; neue Objekte entstehen nur mit new."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9N5R8J1MN2AMZKX3JC",
+      "atom_uri": "urn:zam:atom:01M8K04W9N5R8J1MN2AMZKX3JC",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-methoden",
+      "title": "Methoden definieren und aufrufen",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-methoden",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9MX6JT26EE9HV0927Y",
+          "type": "hard",
+          "rationale": "Methoden verwenden Parameter, lokale Variablen und Wertzuweisungen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WAYS63ANVHAJ5A5FRNQ",
+          "slug": "inf9-methoden-definition-aufruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist der Unterschied zwischen Methodendefinition und Methodenaufruf?",
+          "concept": "Die Definition beschreibt die Methode, der Aufruf führt sie aus",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-methoden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Definition beschreibt die Methode, der Aufruf führt sie aus",
+              "Die Definition führt aus, der Aufruf beschreibt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Definition führt aus, der Aufruf beschreibt",
+              "reason": "Erst der Aufruf mit Objekt, Punkt und Übergabewerten startet den Rumpf."
+            },
+            {
+              "text": "Es gibt keinen, beides ist dasselbe",
+              "reason": "Eine Methode kann einmal definiert und beliebig oft aufgerufen werden."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WAZ7RNE9QPE6XD9D7JH",
+          "slug": "inf9-methoden-void",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was liefert eine Methode mit dem Rückgabetyp void zurück?",
+          "concept": "Keinen Rückgabewert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-methoden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keinen Rückgabewert",
+              "Immer die Zahl 0"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Immer die Zahl 0",
+              "reason": "void bedeutet, dass es keinen Rückgabewert gibt, auch nicht 0."
+            },
+            {
+              "text": "Den Übergabewert",
+              "reason": "Der Übergabewert fließt in die Methode hinein, nicht zurück."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB0D47C30FFDEA51MXG",
+          "slug": "inf9-methoden-get-set",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre an der Klasse ARTIKEL mit dem Attribut preis die Standardmethoden zum Geben und Setzen und schreibe ihre Methodenköpfe.",
+          "concept": "int getPreis() gibt preis zurück, void setPreis(int neuerPreis) setzt ihn.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-methoden",
+          "sample_solution": "Die get-Methode int getPreis() hat keinen Parameter und gibt mit return preis; den Attributwert als Rückgabewert zurück. Die set-Methode void setPreis(int neuerPreis) bekommt den neuen Wert als Übergabewert im Parameter neuerPreis und weist ihn mit preis = neuerPreis; dem Attribut zu; sie hat keinen Rückgabewert. Andere Klassen, etwa ein Warenkorb, rufen getPreis() auf, um mit dem Preis zu rechnen.",
+          "choice_distractors": [
+            {
+              "text": "void getPreis() setzt den Preis, int setPreis() gibt ihn zurück",
+              "reason": "Vertauscht: get gibt zurück und braucht einen Rückgabetyp, set setzt und braucht einen Parameter."
+            },
+            {
+              "text": "Ein Konstruktor reicht, weitere Methoden sind unnötig",
+              "reason": "Der Konstruktor setzt nur Startwerte; später lesen und ändern andere Objekte den Preis über Methoden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9P552M3GTNND8Q0XTD",
+      "atom_uri": "urn:zam:atom:01M8K04W9P552M3GTNND8Q0XTD",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-kontrollstrukturen",
+      "title": "Algorithmen mit Kontrollstrukturen",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-kontrollstrukturen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9MX6JT26EE9HV0927Y",
+          "type": "soft",
+          "rationale": "Schleifen ändern Variablen mit Wertzuweisungen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WB1ZPSJA9BFF9Q21NWH",
+          "slug": "inf9-kontrollstrukturen-strukturelemente",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus welchen drei Strukturelementen werden Algorithmen aufgebaut?",
+          "concept": "Sequenz, bedingte Anweisung und Wiederholung",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-kontrollstrukturen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sequenz, bedingte Anweisung und Wiederholung",
+              "Eingabe, Verteiler, Funktion und Ausgabe"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eingabe, Verteiler, Funktion und Ausgabe",
+              "reason": "Das sind Bestandteile eines Datenflussdiagramms, keine Kontrollstrukturen."
+            },
+            {
+              "text": "Klasse, Objekt, Attribut und Methode",
+              "reason": "Das sind Begriffe der objektorientierten Modellierung."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB2MXDSKM7MDC2WAJ7P",
+          "slug": "inf9-kontrollstrukturen-solange",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann wird bei „wiederhole solange Bedingung“ die Bedingung geprüft?",
+          "concept": "Vor jedem Durchlauf",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-kontrollstrukturen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor jedem Durchlauf",
+              "Nur einmal ganz am Anfang"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nur einmal ganz am Anfang",
+              "reason": "Dann könnte die Wiederholung nicht enden, sobald sie einmal begonnen hat."
+            },
+            {
+              "text": "Nur nach dem letzten Durchlauf",
+              "reason": "Ohne Prüfung vor jedem Durchlauf wüsste das Programm nicht, wann es aufhören soll."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB313Z8ZXBGEVBTBTV2",
+          "slug": "inf9-kontrollstrukturen-sparplan",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Formuliere in Pseudocode einen Algorithmus, der zählt, wie viele Monate Lena mit 10 € Startguthaben und 25 € pro Monat bis zum Sparziel 200 € braucht, und bestimme das Ergebnis.",
+          "concept": "Wiederholung mit der Bedingung guthaben < 200; ausgegeben werden 8 Monate.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-kontrollstrukturen",
+          "sample_solution": "guthaben = 10; monate = 0; wiederhole solange guthaben < 200: guthaben = guthaben + 25; monate = monate + 1; Ende der Wiederholung; gib monate aus. Die Bedingung wird vor jedem Durchlauf geprüft: Nach 7 Durchläufen sind es 185 €, also geht es weiter, nach 8 Durchläufen 210 €, dann ist die Bedingung falsch. Ausgegeben wird 8.",
+          "choice_distractors": [
+            {
+              "text": "Wiederholung mit fester Anzahl 200-mal, Ausgabe 200",
+              "reason": "Die Zahl der Monate ist nicht vorher bekannt, sie hängt vom Guthaben ab."
+            },
+            {
+              "text": "Ausgabe 7, weil nach sieben Monaten 185 € fast reichen",
+              "reason": "Bei 185 € ist das Ziel noch nicht erreicht, die Schleife läuft noch einmal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9QM2HKK5BZAAPDCETF",
+      "atom_uri": "urn:zam:atom:01M8K04W9QM2HKK5BZAAPDCETF",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-algorithmen-analysieren",
+      "title": "Fremde Algorithmen analysieren und ändern",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-algorithmen-analysieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9P552M3GTNND8Q0XTD",
+          "type": "hard",
+          "rationale": "Analysieren setzt das Lesen von Kontrollstrukturen voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WB4BH049S733XHKHBWR",
+          "slug": "inf9-algorithmen-analysieren-ablauftabelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient eine Ablauftabelle beim Analysieren eines Algorithmus?",
+          "concept": "Sie hält die Variablenwerte nach jedem Schritt fest",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-algorithmen-analysieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie hält die Variablenwerte nach jedem Schritt fest",
+              "Sie übersetzt den Code in eine andere Sprache"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie übersetzt den Code in eine andere Sprache",
+              "reason": "Die Ablauftabelle verfolgt Werte; sie übersetzt nichts."
+            },
+            {
+              "text": "Sie zeigt nur das Endergebnis",
+              "reason": "Gerade die Zwischenwerte zeigen, wann sich welcher Wert ändert."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB5J5QA9FFNDYRZVS8N",
+          "slug": "inf9-algorithmen-analysieren-rest",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was liefert der Ausdruck 17 % 5 in Java?",
+          "concept": "2, den Rest der ganzzahligen Division",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-algorithmen-analysieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2, den Rest der ganzzahligen Division",
+              "3, das Ergebnis der ganzzahligen Division"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "3, das Ergebnis der ganzzahligen Division",
+              "reason": "17 / 5 ergibt bei int den Wert 3; % liefert dagegen den Rest."
+            },
+            {
+              "text": "85, das Produkt der beiden Zahlen",
+              "reason": "Multipliziert wird mit *, % ist der Rest-Operator."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB65X0CAWB371N17CYQ",
+          "slug": "inf9-algorithmen-analysieren-modifizieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "zaehle(n) zählt mit i von 1 bis n alle i, für die n % i == 0 gilt. Deute den Zweck und ändere die Methode so, dass Primzahlen 0 liefern.",
+          "concept": "Sie zählt die Teiler; mit Start bei 2 und i < n zählt sie nur Teiler außer 1 und n.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-algorithmen-analysieren",
+          "sample_solution": "Für 2, 3, 5 und 7 liefert zaehle den Wert 2, für 8 den Wert 4, für 12 den Wert 6: Die Methode zählt die Teiler von n, denn n % i == 0 heißt, dass i die Zahl n ohne Rest teilt. Startet i bei 2 und läuft die Wiederholung nur, solange i < n gilt, werden 1 und n nicht mitgezählt. Primzahlen haben dann keinen gezählten Teiler, die Methode liefert 0. Nach der Änderung testest du erneut, etwa mit 13 (Ergebnis 0) und 12 (Ergebnis 4).",
+          "choice_distractors": [
+            {
+              "text": "Sie berechnet die Hälfte von n; ändern muss man nur die Division",
+              "reason": "zaehle(7) und zaehle(13) liefern beide 2; die Hälfte wäre 3,5 und 6,5."
+            },
+            {
+              "text": "Sie zählt die Teiler; man verringert einfach den Rückgabewert um 2",
+              "reason": "Das ändert nicht, was gezählt wird, und liefert für n = 1 sogar einen negativen Wert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9RPBBWBVWNQFHSCNQB",
+      "atom_uri": "urn:zam:atom:01M8K04W9RPBBWBVWNQFHSCNQB",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-generalisierung",
+      "title": "Generalisierung und Spezialisierung",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-generalisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9JRDNA28W1BQS980KM",
+          "type": "hard",
+          "rationale": "Hierarchien bauen auf Klassen mit Attributen und Methoden auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WB7AEV8P1K02NWQ5JGG",
+          "slug": "inf9-generalisierung-oberklasse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört bei einer Generalisierung in die Oberklasse?",
+          "concept": "Was alle Unterklassen gemeinsam haben",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-generalisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was alle Unterklassen gemeinsam haben",
+              "Was nur eine einzige Unterklasse hat"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Was nur eine einzige Unterklasse hat",
+              "reason": "Sonst würden auch Unterklassen erben, was nicht zu ihnen passt."
+            },
+            {
+              "text": "Alle Attributwerte der Objekte",
+              "reason": "Attributwerte gehören zu Objekten; Klassen enthalten Attribute und Methoden."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB84J6ESJ24X8ZN0T2C",
+          "slug": "inf9-generalisierung-ist-ein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Beziehung besteht zwischen einer Unterklasse und ihrer Oberklasse?",
+          "concept": "„ist ein“: Ein Fahrrad ist ein Fahrzeug",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-generalisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„ist ein“: Ein Fahrrad ist ein Fahrzeug",
+              "„hat ein“: Ein Fahrrad hat ein Rad"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "„hat ein“: Ein Fahrrad hat ein Rad",
+              "reason": "Das ist eine Teil-Ganzes-Beziehung, keine Generalisierung."
+            },
+            {
+              "text": "„kennt“: Ein Fahrrad kennt seinen Fahrer",
+              "reason": "Das beschreibt eine Beziehung zwischen Objekten, keine Generalisierung."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WB9KZW3SX48YJB1GKAV",
+          "slug": "inf9-generalisierung-hierarchie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Modelliere FAHRZEUG, FAHRRAD und AUTO mit geschwindigkeit, farbe, bremsen(), anzahlGaenge, klingeln(), tankinhalt und tanken() als Generalisierungshierarchie.",
+          "concept": "FAHRZEUG mit geschwindigkeit, farbe, bremsen(); das Besondere in FAHRRAD und AUTO.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-generalisierung",
+          "sample_solution": "Oberklasse FAHRZEUG mit geschwindigkeit, farbe und bremsen(), weil jedes Fahrzeug sie hat. Unterklasse FAHRRAD mit anzahlGaenge und klingeln(), Unterklasse AUTO mit tankinhalt und tanken(). Von FAHRRAD und von AUTO führt je ein Pfeil mit nicht ausgefüllter Dreiecksspitze zu FAHRZEUG. Geerbtes wird in den Unterklassen nicht wiederholt; ein AUTO-Objekt hat geschwindigkeit, farbe und tankinhalt.",
+          "choice_distractors": [
+            {
+              "text": "tankinhalt und tanken() gehören in FAHRZEUG, weil Autos häufiger sind",
+              "reason": "Dann erbte auch FAHRRAD einen Tank; in die Oberklasse gehört nur Gemeinsames."
+            },
+            {
+              "text": "FAHRRAD wird Oberklasse von AUTO, weil beide Räder und eine Farbe haben",
+              "reason": "Ein Auto ist kein Fahrrad; die „ist ein“-Beziehung gilt nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9SPKNBVNQCE2WQ4R6J",
+      "atom_uri": "urn:zam:atom:01M8K04W9SPKNBVNQCE2WQ4R6J",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-vererbung",
+      "title": "Vererbung implementieren und Methoden überschreiben",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-vererbung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9RPBBWBVWNQFHSCNQB",
+          "type": "hard",
+          "rationale": "Die Implementierung setzt eine modellierte Hierarchie um."
+        },
+        {
+          "atom_id": "01M8K04W9N5R8J1MN2AMZKX3JC",
+          "type": "hard",
+          "rationale": "Überschreiben setzt Methodendefinitionen voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "oop",
+          "topic_title": "Objektorientiert modellieren und programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Grundlagen der objektorientierten Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WBAHR65FSS726H6DARZ",
+          "slug": "inf9-vererbung-extends",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welchem Schlüsselwort gibt eine Java-Klasse im Klassenkopf ihre Oberklasse an?",
+          "concept": "extends, z. B. class Hund extends Tier",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-vererbung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "extends, z. B. class Hund extends Tier",
+              "super, z. B. class Hund super Tier"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "super, z. B. class Hund super Tier",
+              "reason": "super ruft den Konstruktor oder Methoden der Oberklasse auf, gibt sie aber nicht im Klassenkopf an."
+            },
+            {
+              "text": "new, z. B. class Hund new Tier",
+              "reason": "new erzeugt ein Objekt."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBBP80KCHJ06YRBEZN7",
+          "slug": "inf9-vererbung-ueberschreiben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Eine Unterklasse überschreibt eine geerbte Methode. Welche Version läuft beim Aufruf für ihr Objekt?",
+          "concept": "Die Version der Unterklasse",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-vererbung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Version der Unterklasse",
+              "Die Version der Oberklasse"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Version der Oberklasse",
+              "reason": "Die Version der Oberklasse läuft nur, wenn die Unterklasse keine eigene hat."
+            },
+            {
+              "text": "Beide nacheinander",
+              "reason": "Es läuft genau eine Version; die der Oberklasse nur bei einem Aufruf mit super."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBCMJDFJZZ3E4YBDXJQ",
+          "slug": "inf9-vererbung-tierbeispiel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Hund extends Tier überschreibt gibLaut(), Katze extends Tier nicht. Was liefern new Hund(\"Bello\").gibLaut(), getName() beim Hund und new Katze(\"Minka\").gibLaut()? Begründe.",
+          "concept": "\"Wuff\", das geerbte \"Bello\" und die Methode gibLaut() aus Tier.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-vererbung",
+          "sample_solution": "new Hund(\"Bello\").gibLaut() liefert \"Wuff\", weil Hund die Methode überschreibt und für Hund-Objekte die eigene Version läuft. getName() ist nur in Tier definiert; Hund erbt sie, deshalb liefert sie \"Bello\". Katze überschreibt gibLaut() nicht, also läuft für das Katze-Objekt die geerbte Methode aus Tier. Gesucht wird immer zuerst in der Klasse des Objekts, dann in der Oberklasse.",
+          "choice_distractors": [
+            {
+              "text": "Ein Fehler bei getName(), weil Hund die Methode nicht definiert",
+              "reason": "Hund erbt getName() von Tier und kann sie aufrufen."
+            },
+            {
+              "text": "\"Wuff\" auch bei der Katze, weil beide von Tier erben",
+              "reason": "Überschreiben wirkt nur in der eigenen Klasse; Katze bekommt die Version aus Tier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9T8S1A8BKQARJ7GKVZ",
+      "atom_uri": "urn:zam:atom:01M8K04W9T8S1A8BKQARJ7GKVZ",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-datenschutzrecht",
+      "title": "Datenschutz: Zweck, Grundsätze und Rechte",
+      "domain": "informatik/datenschutz",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutzrecht",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenschutz",
+          "topic_title": "Datenschutz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Datenschutz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WBDX7709585RRNRSGEF",
+          "slug": "inf9-datenschutzrecht-verbotsprinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was besagt das Verbotsprinzip mit Erlaubnisvorbehalt?",
+          "concept": "Datenverarbeitung ist verboten, außer etwas erlaubt sie",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutzrecht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Datenverarbeitung ist verboten, außer etwas erlaubt sie",
+              "Alles ist erlaubt, bis es verboten wird"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Alles ist erlaubt, bis es verboten wird",
+              "reason": "Das Prinzip kehrt das um: Personenbezogene Daten brauchen immer eine Erlaubnis."
+            },
+            {
+              "text": "Personenbezogene Daten dürfen nie verarbeitet werden",
+              "reason": "Eine Einwilligung, ein Vertrag oder ein Gesetz kann die Verarbeitung erlauben."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBE32VE9TFCMKWG2TGA",
+          "slug": "inf9-datenschutzrecht-auskunft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Recht nutzt du, um zu erfahren, welche Daten eine Firma über dich speichert?",
+          "concept": "Das Recht auf Auskunft",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutzrecht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Recht auf Auskunft",
+              "Das Recht auf Löschung"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Recht auf Löschung",
+              "reason": "Löschen kannst du gezielt erst verlangen, wenn du weißt, was gespeichert ist."
+            },
+            {
+              "text": "Das Urheberrecht",
+              "reason": "Das Urheberrecht schützt Werke, nicht personenbezogene Daten."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBFE9EMSB5N2XCBG2SY",
+          "slug": "inf9-datenschutzrecht-spannungsfeld",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Bewerte am Beispiel einer Fahndung das Spannungsfeld zwischen Persönlichkeitsrechten und öffentlichen Interessen.",
+          "concept": "Ein Gesetz erlaubt begrenzte Eingriffe; Unbeteiligte bleiben geschützt.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutzrecht",
+          "sample_solution": "Jeder Mensch hat das Recht, selbst über seine personenbezogenen Daten zu bestimmen. Bei der Fahndung nach Straftätern steht dem das öffentliche Interesse an Sicherheit gegenüber. Datenschutzgesetze lösen den Konflikt mit dem Verbot mit Erlaubnisvorbehalt: Ein Gesetz erlaubt der Polizei bestimmte Eingriffe, bei schweren Straftaten und unter strengen Voraussetzungen sogar die Veröffentlichung eines Fotos. Daten unbeteiligter Personen dürfen dabei nicht beliebig gesammelt werden. Ähnlich wird bei wirtschaftlichen Interessen von Firmen abgewogen.",
+          "choice_distractors": [
+            {
+              "text": "Bei einer Fahndung gilt der Datenschutz nicht mehr.",
+              "reason": "Auch die Polizei braucht eine gesetzliche Erlaubnis und muss Grenzen einhalten."
+            },
+            {
+              "text": "Der Datenschutz verbietet jede Fahndung mit Daten.",
+              "reason": "Gesetze erlauben gezielte Eingriffe, wenn das öffentliche Interesse überwiegt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9VPYFNYD9KXPH1T19S",
+      "atom_uri": "urn:zam:atom:01M8K04W9VPYFNYD9KXPH1T19S",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-datenschutz-alltag",
+      "title": "Verantwortungsvoll im Netz",
+      "domain": "informatik/datenschutz",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutz-alltag",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9T8S1A8BKQARJ7GKVZ",
+          "type": "soft",
+          "rationale": "Baut auf den Grundsätzen der Datenschutzgesetze auf."
+        },
+        {
+          "atom_id": "01M8K04W9GA4Q7Z7BRH5FBMFR0",
+          "type": "soft",
+          "rationale": "Mehrbenutzerprobleme betreffen Datenbanksysteme."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenschutz",
+          "topic_title": "Datenschutz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Datenschutz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WBGZ11G4NF25DPT7HT5",
+          "slug": "inf9-datenschutz-alltag-zugriffsrechte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rechte bekommt eine Rolle in einer Datenbank, die viele Benutzer gemeinsam nutzen?",
+          "concept": "Nur die Rechte, die ihre Aufgabe verlangt",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutz-alltag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die Rechte, die ihre Aufgabe verlangt",
+              "Alle Rechte, damit niemand warten muss"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Alle Rechte, damit niemand warten muss",
+              "reason": "Mehr Zugriff als nötig erhöht das Risiko von Missbrauch und widerspricht der Datenminimierung."
+            },
+            {
+              "text": "Gar keine, weil immer nur eine Person arbeiten darf",
+              "reason": "Viele Datenbanken werden von vielen gleichzeitig genutzt; dafür gibt es Zugriffsrechte."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBH3HS3P0SV79MFADH8",
+          "slug": "inf9-datenschutz-alltag-identitaetsdiebstahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie nennt man es, wenn jemand mit fremden Daten im Namen einer anderen Person handelt?",
+          "concept": "Identitätsdiebstahl",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutz-alltag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Identitätsdiebstahl",
+              "Data-Mining"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Data-Mining",
+              "reason": "Data-Mining analysiert große Datenbestände; es nutzt nicht gezielt die Identität einer Person."
+            },
+            {
+              "text": "Datenminimierung",
+              "reason": "Datenminimierung ist ein Schutzgrundsatz: nur so viele Daten wie nötig."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBJ9D8VR2MPNCY7A52A",
+          "slug": "inf9-datenschutz-alltag-dienst-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Eine kostenlose Messenger-App verlangt Zugriff auf Kontakte, Fotos und Standort. Wäge kriteriengeleitet ab, wie du damit umgehst.",
+          "concept": "Zweck, Umfang, Weitergabe und Löschbarkeit prüfen und Unnötiges ablehnen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenschutz-alltag",
+          "sample_solution": "Ich prüfe, welche Daten der Dienst für seine Funktion wirklich braucht: Für Nachrichten genügen die Kontakte, die ich teilen will, Standort und alle Fotos nicht. Ich lese nach, wozu die Daten verwendet und an wen sie weitergegeben werden und ob ich mein Konto samt Daten löschen kann. Ein kostenloser Dienst finanziert sich oft über Daten. Unnötige Berechtigungen lehne ich ab oder wähle einen sparsameren Messenger, und mein Konto schütze ich mit einem eigenen Passwort und Zwei-Faktor-Anmeldung.",
+          "choice_distractors": [
+            {
+              "text": "Alles erlauben, weil die App kostenlos ist.",
+              "reason": "Gerade kostenlose Dienste verdienen oft mit Daten; der Preis sagt nichts über den Datenschutz."
+            },
+            {
+              "text": "Die App ohne Prüfung löschen, weil alle Apps gleich schlecht sind.",
+              "reason": "Kriteriengeleitet abwägen heißt, Dienste nach Zweck und Datenumfang zu unterscheiden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8K04W9WPKXB3N482J7WZ90T",
+      "atom_uri": "urn:zam:atom:01M8K04W9WPKXB3N482J7WZ90T",
+      "namespace": "zam-academy-informatik-gymnasium-9",
+      "slug": "inf9-data-mining",
+      "title": "Data-Mining: Chancen und Risiken",
+      "domain": "informatik/datenschutz",
+      "reduction": "narrative",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-data-mining",
+      "prerequisites": [
+        {
+          "atom_id": "01M8K04W9T8S1A8BKQARJ7GKVZ",
+          "type": "soft",
+          "rationale": "Die Bewertung nutzt die Grundsätze des Datenschutzes."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-9",
+          "topic_code": "datenschutz",
+          "topic_title": "Datenschutz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Datenschutz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8K04WBKZX31NEW5Y4HBKQCG",
+          "slug": "inf9-data-mining-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist Data-Mining?",
+          "concept": "Die automatisierte Analyse großer Datenbestände",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-data-mining",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die automatisierte Analyse großer Datenbestände",
+              "Das gezielte Löschen alter, nicht mehr benötigter Datenbestände"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das gezielte Löschen alter, nicht mehr benötigter Datenbestände",
+              "reason": "Data-Mining wertet Daten aus, statt sie zu löschen."
+            },
+            {
+              "text": "Das Verschlüsseln von Passwörtern und Nachrichten",
+              "reason": "Verschlüsselung schützt Daten; Data-Mining sucht in ihnen nach Mustern."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBMM35S64Q9G6Y68TC8",
+          "slug": "inf9-data-mining-kombination",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verraten Standortverlauf und Nutzungszeiten zusammen über eine Person?",
+          "concept": "Ihren Tagesablauf, etwa wann niemand zu Hause ist",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-data-mining",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihren Tagesablauf, etwa wann niemand zu Hause ist",
+              "Nichts, weil beide einzeln harmlos sind"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nichts, weil beide einzeln harmlos sind",
+              "reason": "Gerade die Kombination erzeugt Informationen, die keine Quelle allein enthält."
+            },
+            {
+              "text": "Nur das Modell ihres Handys",
+              "reason": "Standort und Zeiten beschreiben das Verhalten der Person, nicht das Gerät."
+            }
+          ]
+        },
+        {
+          "id": "01M8K04WBNQE6MJCP0JBDDMN04",
+          "slug": "inf9-data-mining-bewerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Bewerte Chancen und Risiken von Data-Mining an je einem Beispiel und nenne eine gesellschaftliche Auswirkung.",
+          "concept": "Chance: Planung mit anonymen Daten; Risiko: genaue Profile und Benachteiligung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-data-mining",
+          "sample_solution": "Chance: Ein Verkehrsverbund wertet zusammengefasste, anonymisierte Fahrgastzahlen aus und plant Busse dort, wo sie gebraucht werden; davon profitieren alle, ohne dass Einzelne erkennbar sind. Risiko: Werden Standorte, Einkäufe und Likes einer Person kombiniert, entsteht ein genaues Profil über Wohnort, Tagesablauf, Gesundheit oder Meinungen, das für Werbung, unterschiedliche Preise oder Benachteiligung genutzt werden kann. Gesellschaftlich droht, dass Menschen sich überwacht fühlen und sich anders verhalten oder dass Gruppen ungleich behandelt werden.",
+          "choice_distractors": [
+            {
+              "text": "Data-Mining ist immer harmlos, weil Computer neutral sind.",
+              "reason": "Die Auswertung folgt den Zielen von Menschen und kann Einzelnen schaden."
+            },
+            {
+              "text": "Data-Mining hat keinen Nutzen und gehört verboten.",
+              "reason": "Anonymisierte Analysen helfen etwa bei Fahrplänen oder beim Erkennen von Kartenbetrug."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

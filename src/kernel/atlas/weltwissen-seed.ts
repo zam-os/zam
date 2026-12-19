@@ -548,6 +548,11 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
 export const WELTWISSEN_SUBJECT_ALIASES: Readonly<
   Record<string, { subject: string; area?: string }>
 > = {
+  bwl: { subject: "wirtschaft-recht" },
+  vwl: { subject: "wirtschaft-recht" },
+  kit: { subject: "informatik" },
+  politik: { subject: "politik-und-gesellschaft" },
+  "politik-gesellschaft": { subject: "politik-und-gesellschaft" },
   bwr: { subject: "wirtschaft-recht", area: "rechnungswesen" },
   pug: { subject: "politik-und-gesellschaft" },
   wirtschaft: { subject: "wirtschaft-recht" },

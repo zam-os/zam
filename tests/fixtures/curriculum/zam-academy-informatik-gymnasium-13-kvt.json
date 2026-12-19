@@ -1,0 +1,1744 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "publisher": "ZAM Academy",
+  "tile_id": "zam-academy:informatik-gymnasium-13",
+  "version": "2026.12.2",
+  "title": "Informatik 13 Gymnasium (ZAM Academy)",
+  "description": "Formale Sprachen, Rechner, Berechenbarkeit, KI und vernetzte Systeme nach LehrplanPLUS Bayern.",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/informatik/grundlegend",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS Bayern · gA"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/informatik/erhoeht",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS Bayern · eA"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9N46RSYHM2S9S8X9SKZZAZA",
+      "atom_uri": "urn:zam:atom:01M9N46RSYHM2S9S8X9SKZZAZA",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-sprache",
+      "title": "Vom Aufdruck zur Sprache",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sprache",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "sprache",
+          "topic_title": "Vom Aufdruck zur Sprache"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSY42NS20SX2MPZ4DVY",
+          "slug": "inf13-sprache-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine formale Sprache?",
+          "concept": "Eine Menge von Wörtern über einem Alphabet.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sprache",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Menge von Wörtern über einem Alphabet.",
+              "Ein einzelnes Zeichen eines Alphabets."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSY1NE6TME53QEY0PW9",
+          "slug": "inf13-sprache-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann eine gültige Fachnummer ins Leere zeigen?",
+          "concept": "Die Syntax prüft nur die Form.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sprache",
+          "sample_solution": "Auch eine korrekt geschriebene Nummer kann ein nicht vorhandenes Fach bezeichnen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZ16JBSG97B33PKAE0",
+      "atom_uri": "urn:zam:atom:01M9N46RSZ16JBSG97B33PKAE0",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-grammatik",
+      "title": "Grammatik und Syntaxdiagramm",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-grammatik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSYHM2S9S8X9SKZZAZA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "grammatik",
+          "topic_title": "Grammatik und Syntaxdiagramm"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZZYHPN87Y9GMN8SVS",
+          "slug": "inf13-grammatik-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen geschweifte Klammern in EBNF?",
+          "concept": "Für null oder mehr Wiederholungen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-grammatik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für null oder mehr Wiederholungen.",
+              "Für genau eine Pflichtstelle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZ6Z12KJ1STT1QZA7W",
+          "slug": "inf13-grammatik-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie modellierst du mindestens eine Ziffer in einem Syntaxdiagramm?",
+          "concept": "Eine Pflichtziffer mit möglichem Rückweg.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-grammatik",
+          "sample_solution": "Führe jeden Weg durch die erste Ziffer und erlaube danach eine Schleife für weitere Ziffern."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZZ37ZXXCVK4ZAHZ9A",
+      "atom_uri": "urn:zam:atom:01M9N46RSZZ37ZXXCVK4ZAHZ9A",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-dea",
+      "title": "Einen Automaten programmieren",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-dea",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSYHM2S9S8X9SKZZAZA"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "dea",
+          "topic_title": "Einen Automaten programmieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZHD75V4X3MPW9D4BK",
+          "slug": "inf13-dea-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche fünf Bestandteile definieren einen DEA?",
+          "concept": "Zustandsmenge, Eingabealphabet, Übergangsfunktion, Startzustand und Endzustandsmenge.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-dea",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zustandsmenge, Eingabealphabet, Übergangsfunktion, Startzustand und Endzustandsmenge.",
+              "Alphabet, Band, Schreibkopf, Keller und Zielzustand."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GD70000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9N46RSZRNWFEN0QM0N9F7VJ",
+          "slug": "inf13-dea-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum genügt der erste Besuch eines Endzustands beim DEA nicht?",
+          "concept": "Weitere Zeichen können aus ihm herausführen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-dea",
+          "sample_solution": "Maßgeblich ist der Zustand nach dem vollständigen Wort."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZ43PX93J1K79YGN5M",
+      "atom_uri": "urn:zam:atom:01M9N46RSZ43PX93J1K79YGN5M",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-klammern",
+      "title": "Wo endliche Zustände nicht reichen",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-klammern",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZZ37ZXXCVK4ZAHZ9A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "klammern",
+          "topic_title": "Wo endliche Zustände nicht reichen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZFRFC3Y0FWD7W1M7E",
+          "slug": "inf13-klammern-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bedingung muss bei korrekten Klammerpaaren für jedes Präfix gelten?",
+          "concept": "Nie mehr schließende als öffnende Klammern.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-klammern",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nie mehr schließende als öffnende Klammern.",
+              "Immer gleich viele öffnende und schließende Klammern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZNA2Y0W1MHV1SA05D",
+          "slug": "inf13-klammern-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht ein DEA nicht für beliebige Schachtelung?",
+          "concept": "Verschiedene Tiefen fallen im selben Zustand zusammen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-klammern",
+          "sample_solution": "Derselbe Abschluss müsste dann bei unterschiedlichen Tiefen dieselbe Entscheidung liefern, obwohl nur eine Tiefe vollständig geschlossen wird."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZHKNQHB47RKG6NXV4",
+      "atom_uri": "urn:zam:atom:01M9N46RSZHKNQHB47RKG6NXV4",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-von-neumann",
+      "title": "Von-Neumann-Architektur",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-von-neumann",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "von-neumann",
+          "topic_title": "Von-Neumann-Architektur"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZS7N8BEAGTEV7HK7C",
+          "slug": "inf13-von-neumann-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegen Programm und Daten im Von-Neumann-Modell?",
+          "concept": "Im gemeinsamen Speicher.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-von-neumann",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im gemeinsamen Speicher.",
+              "In zwei vollständig getrennten Speichern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZZBHW072WS422M1HK",
+          "slug": "inf13-von-neumann-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie fordert die CPU ein Speicherwort an?",
+          "concept": "Sie sendet Adresse und Lesesignal.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-von-neumann",
+          "sample_solution": "Der Adressbus wählt die Zelle, der Steuerbus verlangt Lesen, der Datenbus liefert das Wort."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZRQJXRMXGM3G6QY2A",
+      "atom_uri": "urn:zam:atom:01M9N46RSZRQJXRMXGM3G6QY2A",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-register",
+      "title": "Registermaschine und Assembly",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-register",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZHKNQHB47RKG6NXV4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "register",
+          "topic_title": "Registermaschine und Assembly"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZWN59KDE537917J8D",
+          "slug": "inf13-register-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was hält das Befehlsregister?",
+          "concept": "Den gerade geholten Befehl.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-register",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den gerade geholten Befehl.",
+              "Nur die Adresse des nächsten Befehls."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZ70S5JTGVY5TSMRNC",
+          "slug": "inf13-register-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie setzt eine Registermaschine eine bedingte Verzweigung um?",
+          "concept": "Ein Sprung wertet ein Statusmerkmal aus.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-register",
+          "sample_solution": "Bei gesetztem Null-Flag setzt ein Sprung auf null den Befehlszähler auf die Zieladresse. Sonst folgt der nächste Befehl."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZ9WC4GXWW2G44VMYZ",
+      "atom_uri": "urn:zam:atom:01M9N46RSZ9WC4GXWW2G44VMYZ",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-laufzeit",
+      "title": "Laufzeit messen und zählen",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-laufzeit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "laufzeit",
+          "topic_title": "Laufzeit messen und zählen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Grenzen der Berechenbarkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZK6PTCR62D9N1E3AW",
+          "slug": "inf13-laufzeit-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bezeichnet der Worst Case?",
+          "concept": "Den größten Aufwand bei gegebener Eingabegröße.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-laufzeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den größten Aufwand bei gegebener Eingabegröße.",
+              "Den Durchschnitt über alle Eingabegrößen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZECTMEWZERQFYDA4X",
+          "slug": "inf13-laufzeit-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum braucht der Average Case eine Verteilung?",
+          "concept": "Eingaben können unterschiedlich wahrscheinlich sein.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-laufzeit",
+          "sample_solution": "Bei linearer Suche verringern häufige frühe Treffer die mittlere Vergleichszahl."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZ6S04S0SNQB9Q1RMV",
+      "atom_uri": "urn:zam:atom:01M9N46RSZ6S04S0SNQB9Q1RMV",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-suchraum",
+      "title": "Wie schnell wächst der Aufwand?",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-suchraum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZ9WC4GXWW2G44VMYZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "suchraum",
+          "topic_title": "Wie schnell wächst der Aufwand?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Grenzen der Berechenbarkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZ7TRXWY0H6DT5TST1",
+          "slug": "inf13-suchraum-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wächst die Anzahl möglicher Belegungen bei einem zusätzlichen unabhängigen Bit?",
+          "concept": "Sie verdoppelt sich.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-suchraum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verdoppelt sich.",
+              "Sie wächst um eins."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZ4S6JRQKV1DXDFG31",
+          "slug": "inf13-suchraum-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kostet wiederholtes Halbieren nur logarithmisch viele Schritte?",
+          "concept": "Jede Verdopplung der Ausgangsgröße ergänzt einen Schritt.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-suchraum",
+          "sample_solution": "Nach der ersten Halbierung der doppelten Größe bleibt der ursprüngliche Suchbereich übrig."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZ7CAQZJXK47CATDBQ",
+      "atom_uri": "urn:zam:atom:01M9N46RSZ7CAQZJXK47CATDBQ",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-halten",
+      "title": "Das Halteproblem",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-halten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "halten",
+          "topic_title": "Das Halteproblem"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Grenzen der Berechenbarkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZ0JDQE3HJXVYKEZ4A",
+          "slug": "inf13-halten-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Kann ein Algorithmus für jedes Programm und jede Eingabe immer korrekt entscheiden, ob der Lauf hält?",
+          "concept": "Nein, das allgemeine Halteproblem ist unentscheidbar.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-halten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, das allgemeine Halteproblem ist unentscheidbar.",
+              "Ja, durch eine ausreichend lange Simulation."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GD80000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9N46RSZF889Y358Z2YZENX7",
+          "slug": "inf13-halten-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie führt Selbstanwendung beim Halteproblem zum Widerspruch?",
+          "concept": "Ein Gegenprogramm kehrt die Vorhersage für seinen eigenen Lauf um.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-halten",
+          "sample_solution": "Bei vorhergesagtem Halt läuft es endlos. Bei vorhergesagter Endlosschleife hält es."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZS0R8JXZMDDNC80KV",
+      "atom_uri": "urn:zam:atom:01M9N46RSZS0R8JXZMDDNC80KV",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-lernen",
+      "title": "Drei Arten des Lernens",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-lernen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "lernen",
+          "topic_title": "Drei Arten des Lernens"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZNNERW05V0YMPYPN0",
+          "slug": "inf13-lernen-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Signal kennzeichnet überwachtes Lernen?",
+          "concept": "Vorgegebene Zielwerte zu Beispielen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-lernen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vorgegebene Zielwerte zu Beispielen.",
+              "Nur Ähnlichkeiten ohne Zielwerte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZSMXZT6F1AJRXTK42",
+          "slug": "inf13-lernen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann bestärkendes Lernen eine sofortige Belohnung ausschlagen?",
+          "concept": "Die Strategie berücksichtigt zukünftige Belohnungen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-lernen",
+          "sample_solution": "Eine kurzfristig schlechtere Aktion kann später einen größeren Gesamtertrag ermöglichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZB6FT4CGCKYJ0T16X",
+      "atom_uri": "urn:zam:atom:01M9N46RSZB6FT4CGCKYJ0T16X",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-netz",
+      "title": "Vom Eingang zum Fehler",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-netz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZS0R8JXZMDDNC80KV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "netz",
+          "topic_title": "Vom Eingang zum Fehler"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZ79JARRMHMRVG08B0",
+          "slug": "inf13-netz-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was berechnet Forward Propagation?",
+          "concept": "Die Ausgabe aus den Eingaben mit den aktuellen Parametern.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-netz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Ausgabe aus den Eingaben mit den aktuellen Parametern.",
+              "Neue Gewichte aus den Testdaten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZVBZWKZESHGE8GTP7",
+          "slug": "inf13-netz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Beitrag leistet Backpropagation zum Lernen?",
+          "concept": "Sie berechnet Gradienten der Kosten nach den Parametern.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-netz",
+          "sample_solution": "Der Lernschritt nutzt diese Ableitungen, um Gewichte in Richtung geringerer Kosten zu verändern."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RSZWG2J3Y48DWXG7Y5S",
+      "atom_uri": "urn:zam:atom:01M9N46RSZWG2J3Y48DWXG7Y5S",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-training",
+      "title": "Ein Netz trainieren und testen",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-training",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZB6FT4CGCKYJ0T16X"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "training",
+          "topic_title": "Ein Netz trainieren und testen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RSZJ5RBDX3ZMCPAJYHB",
+          "slug": "inf13-training-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Ist die Zahl der verdeckten Schichten ein Hyperparameter?",
+          "concept": "Ja, sie legt einen Teil der Architektur fest.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-training",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ja, sie legt einen Teil der Architektur fest.",
+              "Nein, sie ist der gemessene Trainingsfehler."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RSZ5X6TT4ZACE5TF6TM",
+          "slug": "inf13-training-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie vergleichst du den Einfluss der Schichtbreite?",
+          "concept": "Variiere die Breite und halte die übrigen Bedingungen vergleichbar.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-training",
+          "sample_solution": "Nutze dieselben Trainingsdaten, dieselbe Tiefe und vergleiche die Fehler an denselben zurückgehaltenen Beispielen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0MSN55DKCB06QWTPD",
+      "atom_uri": "urn:zam:atom:01M9N46RT0MSN55DKCB06QWTPD",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-cluster",
+      "title": "k-Means in Schritten",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-cluster",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZS0R8JXZMDDNC80KV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "cluster",
+          "topic_title": "k-Means in Schritten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0SCH18QH6SFRSKR61",
+          "slug": "inf13-cluster-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie aktualisiert k-Means das Zentrum einer nichtleeren Gruppe?",
+          "concept": "Durch den Mittelwert ihrer Punkte.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-cluster",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch den Mittelwert ihrer Punkte.",
+              "Durch den größten Wert der Gruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0X9JXBC7C08CZEPMS",
+          "slug": "inf13-cluster-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verändert ein Extremwert die Gruppierung?",
+          "concept": "Er kann ein Zentrum und damit die Zuordnungsgrenze verschieben.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-cluster",
+          "sample_solution": "Nach dem Mitteln kann für einzelne Punkte ein anderes Zentrum näher liegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0601CBF88W64BQTAA",
+      "atom_uri": "urn:zam:atom:01M9N46RT0601CBF88W64BQTAA",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-urteil",
+      "title": "Gesichtserkennung am Eingang",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-urteil",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZS0R8JXZMDDNC80KV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "urteil",
+          "topic_title": "Gesichtserkennung am Eingang"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT06NKRC9V9S73KX55Y",
+          "slug": "inf13-urteil-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet eine Fehlablehnung beim Einlass?",
+          "concept": "Eine berechtigte Person wird abgewiesen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-urteil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine berechtigte Person wird abgewiesen.",
+              "Eine unberechtigte Person wird eingelassen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0PX9RBJNFPCM8YZZC",
+          "slug": "inf13-urteil-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht eine gute Gesamtrate zur Bewertung eines Einlasssystems nicht?",
+          "concept": "Sie kann starke Unterschiede zwischen Gruppen verdecken.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-urteil",
+          "sample_solution": "Vergleiche Fehlablehnungen je Gruppe und ermögliche Betroffenen eine erreichbare Alternative."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT01935BDQ2872HT068",
+      "atom_uri": "urn:zam:atom:01M9N46RT01935BDQ2872HT068",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-sensor",
+      "title": "Sensor, Steuerung und Aktor",
+      "domain": "informatik/iot",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sensor",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "sensor",
+          "topic_title": "Sensor, Steuerung und Aktor"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Internet der Dinge",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0JP2NRWKPWDN7XYGG",
+          "slug": "inf13-sensor-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was macht ein Aktor?",
+          "concept": "Er setzt ein Steuersignal in eine physische Wirkung um.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sensor",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er setzt ein Steuersignal in eine physische Wirkung um.",
+              "Er speichert Messwerte langfristig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0H78WD5ZC3P4YWEBA",
+          "slug": "inf13-sensor-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum testest du einen Schwellwert auch bei exakter Gleichheit?",
+          "concept": "Die Gleichheit entscheidet zwischen zwei möglichen Schaltregeln.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sensor",
+          "sample_solution": "Bei Einschalten ab der Schwelle muss der Ausgang bereits am Grenzwert aktiv sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0N6FBMM2HW4EJ2D19",
+      "atom_uri": "urn:zam:atom:01M9N46RT0N6FBMM2HW4EJ2D19",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-server",
+      "title": "Vom Messwert zum Verlauf",
+      "domain": "informatik/iot",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-server",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RT01935BDQ2872HT068"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "server",
+          "topic_title": "Vom Messwert zum Verlauf"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Internet der Dinge",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0ARTVBHKYMP0C2R5Z",
+          "slug": "inf13-server-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet persistente Speicherung?",
+          "concept": "Daten bleiben nach dem Programmende erhalten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-server",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Daten bleiben nach dem Programmende erhalten.",
+              "Daten liegen nur im laufenden Prozess."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0NB7FEMCAWMHQS8VH",
+          "slug": "inf13-server-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie prüfst du, ob bestätigte Messwerte einen Serverneustart überstehen?",
+          "concept": "Lies dieselben Einträge nach dem Neustart erneut.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-server",
+          "sample_solution": "Vergleiche Gerätekennung, Zeit und Wert mit den vor dem Neustart bestätigten Messungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT03G13AGME80FC35S2",
+      "atom_uri": "urn:zam:atom:01M9N46RT03G13AGME80FC35S2",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-schutz",
+      "title": "Fernzugriff verantworten",
+      "domain": "informatik/iot",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-schutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RT0N6FBMM2HW4EJ2D19"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "schutz",
+          "topic_title": "Fernzugriff verantworten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Internet der Dinge",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0KRS3Y1G94GE9GV96",
+          "slug": "inf13-schutz-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worüber entscheidet die Autorisierung?",
+          "concept": "Ob eine Aktion erlaubt ist.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-schutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob eine Aktion erlaubt ist.",
+              "Welche Einheit eine Messung hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0WA9AJ793F260PRJ6",
+          "slug": "inf13-schutz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum trennt ein Fernzugriff Lese- und Schaltrechte?",
+          "concept": "Eine Anzeige braucht keine Kontrolle über den Aktor.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-schutz",
+          "sample_solution": "Ein reines Anzeigekonto darf Messwerte beziehen, während der Server Schaltwünsche dieses Kontos zurückweist."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0GH63G19BBRX773V7",
+      "atom_uri": "urn:zam:atom:01M9N46RT0GH63G19BBRX773V7",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-wissen",
+      "title": "Eine Wissensbasis befragen",
+      "domain": "informatik/learning",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-wissen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "wissen",
+          "topic_title": "Eine Wissensbasis befragen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0B4KN8WPCQX4GWE6M",
+          "slug": "inf13-wissen-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was speichert ein Fakt in einer Wissensbasis?",
+          "concept": "Eine als gegeben angenommene Aussage.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-wissen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine als gegeben angenommene Aussage.",
+              "Den Ablauf der gesamten Suche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0H9VTDQJREEA5R0WT",
+          "slug": "inf13-wissen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie leitet eine rekursive Regel indirekte Nachfahren ab?",
+          "concept": "Sie folgt einer direkten Beziehung und fragt von dort weiter.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-wissen",
+          "sample_solution": "Ein Kind ist direkter Nachfahre. Auch jeder Nachfahre dieses Kindes ist Nachfahre des Ausgangselternteils."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT09NAP8XPVEJBPVMV9",
+      "atom_uri": "urn:zam:atom:01M9N46RT09NAP8XPVEJBPVMV9",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-nea",
+      "title": "Nichtdeterminismus",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-nea",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZZ37ZXXCVK4ZAHZ9A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "nea",
+          "topic_title": "Nichtdeterminismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0D2RXYJAVJRK10E5G",
+          "slug": "inf13-nea-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann akzeptiert ein NEA ein Wort?",
+          "concept": "Wenn mindestens ein vollständiger Lauf akzeptiert.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-nea",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn mindestens ein vollständiger Lauf akzeptiert.",
+              "Nur wenn alle möglichen Läufe akzeptieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0HK08W5M4WRZ1GZYF",
+          "slug": "inf13-nea-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann ein DEA mehrere mögliche NEA-Läufe zusammenfassen?",
+          "concept": "Er speichert die Menge aktuell erreichbarer Zustände.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-nea",
+          "sample_solution": "Für jedes Eingabezeichen vereinigt er die möglichen Folgezustände. Ein enthaltenes Endziel genügt nach dem letzten Zeichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT01D51DAYZ4WQ7975T",
+      "atom_uri": "urn:zam:atom:01M9N46RT01D51DAYZ4WQ7975T",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-turing",
+      "title": "Eine Sprache auf dem Band erkennen",
+      "domain": "informatik/languages",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-turing",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZZ37ZXXCVK4ZAHZ9A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "turing",
+          "topic_title": "Eine Sprache auf dem Band erkennen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Formale Sprachen und Automaten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0XH2Y4TFERS7NKF67",
+          "slug": "inf13-turing-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was umfasst eine Konfiguration einer Turingmaschine?",
+          "concept": "Zustand, Kopfposition und Bandinhalt.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-turing",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zustand, Kopfposition und Bandinhalt.",
+              "Nur das Eingabealphabet und die Regeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0C8ZKT3X08JCK11Z5",
+          "slug": "inf13-turing-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was unterscheidet einen Entscheider von einem bloßen Erkenner?",
+          "concept": "Der Entscheider hält auch bei jeder negativen Eingabe.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-turing",
+          "sample_solution": "Ein Erkenner darf auf Wörtern außerhalb der Sprache endlos laufen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0QVJWFPB6DE1AF0GP",
+      "atom_uri": "urn:zam:atom:01M9N46RT0QVJWFPB6DE1AF0GP",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-inkrement",
+      "title": "Turing-Berechenbarkeit",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-inkrement",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RT01D51DAYZ4WQ7975T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "inkrement",
+          "topic_title": "Turing-Berechenbarkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0JX4B3WJANC237GP8",
+          "slug": "inf13-inkrement-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was besagt die Church-Turing-These?",
+          "concept": "Jede effektiv berechenbare Funktion ist Turing-berechenbar.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-inkrement",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jede effektiv berechenbare Funktion ist Turing-berechenbar.",
+              "Jede berechenbare Funktion ist schnell berechenbar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT000E8VY77H5TYJSFD",
+          "slug": "inf13-inkrement-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann erweitert das binäre Inkrement eine positive Zahl um eine Stelle?",
+          "concept": "Wenn alle Bits eins sind.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-inkrement",
+          "sample_solution": "Der Übertrag ersetzt alle Einsen durch Nullen und schreibt links eine neue Eins."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0WAA692V9HDMVA90R",
+      "atom_uri": "urn:zam:atom:01M9N46RT0WAA692V9HDMVA90R",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-sortieren",
+      "title": "Bubblesort und Mergesort",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sortieren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZ9WC4GXWW2G44VMYZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "sortieren",
+          "topic_title": "Bubblesort und Mergesort"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0216DAP2RGJHCF0DE",
+          "slug": "inf13-sortieren-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Strategie nutzt Mergesort?",
+          "concept": "Teilen, rekursiv sortieren und zusammenführen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sortieren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Teilen, rekursiv sortieren und zusammenführen.",
+              "Nur benachbarte Fehlstände vertauschen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0J54CF50MZJZ3Z0AJ",
+          "slug": "inf13-sortieren-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie entsteht die logarithmische Zahl der Mischebenen?",
+          "concept": "Jede Teilung halbiert die Listengröße bis zu Einzelelementen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-sortieren",
+          "sample_solution": "Die Zahl der Halbierungen wächst logarithmisch. Pro Ebene fällt höchstens linearer Mischaufwand an."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0KPVT1ZDNM24ZW201",
+      "atom_uri": "urn:zam:atom:01M9N46RT0KPVT1ZDNM24ZW201",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-rucksack",
+      "title": "Gierig oder vollständig suchen?",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-rucksack",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RSZ6S04S0SNQB9Q1RMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "rucksack",
+          "topic_title": "Gierig oder vollständig suchen?"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0V784V8X69260BVJ6",
+          "slug": "inf13-rucksack-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet eine Greedy-Strategie?",
+          "concept": "Sie wählt jeweils eine lokal bevorzugte Fortsetzung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-rucksack",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wählt jeweils eine lokal bevorzugte Fortsetzung.",
+              "Sie prüft immer alle möglichen Teilmengen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT0G24BFA6YTG4E9HNP",
+          "slug": "inf13-rucksack-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann eine hohe Wertdichte beim unteilbaren Rucksack täuschen?",
+          "concept": "Die erste Wahl kann günstigere Kombinationen blockieren.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-rucksack",
+          "sample_solution": "Ein schwerer Gegenstand lässt eventuell zu wenig Platz für zwei zusammen wertvollere kleinere Gegenstände."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0MGDXMAS738TWNXYH",
+      "atom_uri": "urn:zam:atom:01M9N46RT0MGDXMAS738TWNXYH",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-clique",
+      "title": "Von SAT zur Clique",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-clique",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "clique",
+          "topic_title": "Von SAT zur Clique"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT0D2JJXKQ0BSTTH85B",
+          "slug": "inf13-clique-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Knoten bilden eine Clique?",
+          "concept": "Eine Menge paarweise verbundener Knoten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-clique",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Menge paarweise verbundener Knoten.",
+              "Jede zusammenhängende Knotenmenge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9N46RT06QGHWMT2ZTXDQSD9",
+          "slug": "inf13-clique-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum fehlen bei der SAT-Reduktion Kanten zwischen gegensätzlichen Literalen?",
+          "concept": "Beide können nicht zugleich wahr sein.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-clique",
+          "sample_solution": "Eine Clique soll eine widerspruchsfreie Auswahl wahrer Literale darstellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9N46RT0F8AYE1WZJFEYCNS3",
+      "atom_uri": "urn:zam:atom:01M9N46RT0F8AYE1WZJFEYCNS3",
+      "namespace": "zam-academy-informatik-gymnasium-13",
+      "slug": "inf13-np",
+      "title": "P und NP",
+      "domain": "informatik/algorithms",
+      "reduction": "formal",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-np",
+      "prerequisites": [
+        {
+          "atom_id": "01M9N46RT0MGDXMAS738TWNXYH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-13",
+          "topic_code": "np",
+          "topic_title": "P und NP"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Algorithmen, Komplexität und Berechenbarkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9N46RT09TMX0C3RX2RMC9QJ",
+          "slug": "inf13-np-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie unterscheidet sich die Definition von NP von der Definition von P?",
+          "concept": "NP verlangt polynomial prüfbare, polynomial lange Ja-Belege. P verlangt deterministische Entscheidung in Polynomialzeit.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-np",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NP verlangt polynomial prüfbare, polynomial lange Ja-Belege. P verlangt deterministische Entscheidung in Polynomialzeit.",
+              "NP verlangt nachweislich exponentielle Zeit. P verlangt konstante Zeit."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GD80000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9N46RT0Y24DKAXJ7Y72DC34",
+          "slug": "inf13-np-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum gehört jedes Problem aus P auch zu NP?",
+          "concept": "Der Prüfer kann die Instanz selbst in Polynomialzeit entscheiden.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-13/#lesson=inf13-np",
+          "sample_solution": "Er ignoriert den Beleg und übernimmt das Ergebnis des deterministischen Entscheiders."
+        }
+      ]
+    }
+  ]
+}

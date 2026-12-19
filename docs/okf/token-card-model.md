@@ -8,7 +8,7 @@ tags:
   - tokens
   - cards
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/token-card-model.md"
-timestamp: 2026-11-28T21:52:06.040Z
+timestamp: 2026-12-18T13:57:20Z
 ---
 
 ZAM's published central-learning model separates five objects:
@@ -762,6 +762,31 @@ Four individually approved Economics and Law items leave the review queue
 through `retired_items` and retain their review history. All source
 `de-by:` school cells remain bundled.
 
+Release 0.71.0 bundles 176 Academy cells and changes the retirement rule: a
+`de-by:` school cell leaves the bundle once a bundled Academy cell covers its
+school type, grade and subject. 75 school cells moved to
+`tests/fixtures/legacy/`, including those kept beside their Academy cells
+since 0.64.0; 52 remain. A learner keeps every card of a retired cell. Cards
+with an approved successor move through `replaces`; the others stay in review.
+The 45 new cells declare 54 approved replacements and 4 approved
+`retired_items`. The Academy browser's offline taxonomy lists `fos` and
+`bos` as separate school types, and a `<language>-2fs-` package stays on the
+second-language path even when it binds the first language's curriculum
+subject.
+
+Release 0.72.0 bundles 256 Academy courses. All 41 remaining Gymnasium
+school cells for Grades 11–13 have moved to the legacy fixtures. The 80
+new courses declare 61 approved replacements. Physics 11 adds one more
+for time dilation from Grade 13. Installing a course transfers the card and
+its review history when the learner holds only the old card. If the learner
+already has both cards, ZAM refuses to merge their histories automatically.
+
+The approved Economics and Law mappings for Gymnasium Grades 11 and 13
+mark four items as `retire-with-cell`. Migration M052 deprecates only those
+four item and atom pairs when the library upgrades, independently of course
+enrolment. Their cards and review logs remain intact. Removing a school cell
+from the bundle alone leaves its other cards active.
+
 Different cells may reuse the same atom and some of the same practice items.
 Installation status therefore checks every declared atom and item id, while
 enrolment status checks personal card coverage of every in-scope atom. Personal
@@ -770,8 +795,9 @@ exact successor declarations may preserve it, while ambiguous or materially
 changed mappings require real re-retrieval.
 
 # Citations
+- Code and tests for 0.72.0: `src/kernel/db/provision.ts`, `tests/kernel/zam-academy-2026-12-18-cells.test.ts`
 - Code: `desktop/src/cell-import-progress.ts`, `desktop/src/academy-list.ts`, `src/kernel/library/item-replacements.ts`, `src/kernel/library/kvt-attach.ts`
-- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`
+- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`, `tests/kernel/zam-academy-2026-12-06-cells.test.ts`
 - [ADR 2026-11-22 — ZAM Academy Index Browser and Removal of the Curriculum Wizard](../adr/2026-11-22-academy-index-browser-and-wizard-removal.md)
 - [ADR 2026-10-26 — Explicit Withdrawal of Published Curriculum Bindings](../adr/2026-10-26-curriculum-binding-withdrawals.md)
 - [ADR 2026-10-19 — ZAM Academy Cells](../adr/2026-10-19-zam-academy-cells.md)

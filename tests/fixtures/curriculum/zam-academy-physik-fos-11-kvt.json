@@ -1,0 +1,3426 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-fos-11",
+  "version": "2026.12.0",
+  "title": "Physik 11 Fachoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Physik 11 an der Fachoberschule (Bayern, LehrplanPLUS) geübt hast: Bewegung, Dynamik, Energie und Arbeit, Kreisbewegung und experimentelles Arbeiten, je nach Ausbildungsrichtung Technik oder Agrarwirtschaft, Bio- und Umwelttechnologie. Jede Karte verlinkt die Lektion mit Modell, Rechenaufgaben und Schreibaufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-05T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-fos-11/",
+      "checked": "2026-12-05",
+      "label": "ZAM Academy · Physik 11 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/physik/t_gueltig_ab_26_27",
+      "checked": "2026-12-05",
+      "label": "LehrplanPLUS · Physik 11 (T), gültig ab Schuljahr 2026/27"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/physik/abu",
+      "checked": "2026-12-05",
+      "label": "LehrplanPLUS · Physik 11 (ABU)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M93ZVZXBDDGSC9FQJ8APFRBV",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBDDGSC9FQJ8APFRBV",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-stroboskop",
+      "title": "Stroboskopbilder auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-stroboskop",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020KZ9ARF6BHJ4KVS7K34",
+          "slug": "phfos11-stroboskop-mittlere-geschwindigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-stroboskop",
+          "question": "Wie berechnest du aus zwei Stroboskopbildern die mittlere Geschwindigkeit?",
+          "concept": "v̄ = Δx / Δt: die Ortsänderung geteilt durch die Zeitdifferenz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "v̄ = Δx / Δt: die Ortsänderung geteilt durch die Zeitdifferenz.",
+              "v̄ = Δx · Δt: die Ortsänderung mal der Zeitdifferenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020KZST8WTNJ42JHTZDC9",
+          "slug": "phfos11-stroboskop-bezugssystem",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-stroboskop",
+          "question": "Was legst du fest, bevor du ein Stroboskopbild abliest?",
+          "concept": "Ein Bezugssystem: Ursprung, Achsen, Einheit und Richtung der positiven Achse.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Bezugssystem: Ursprung, Achsen, Einheit und Richtung der positiven Achse.",
+              "Nur die Blinkgeschwindigkeit des Stroboskops."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020KZNY32K8E6RF249CW2",
+          "slug": "phfos11-stroboskop-gleichfoermig-erkennen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-stroboskop",
+          "question": "Woran erkennst du im Stroboskopbild eine gleichförmige Bewegung und was gilt auf einer gekrümmten Bahn?",
+          "concept": "Gleiche Abstände zwischen den Punkten bei gleichen Zeitabständen: Δx / Δt ist konstant. Auf einer gekrümmten Bahn bleibt nur der Betrag gleich, die Richtung ändert sich.",
+          "materiality": "material",
+          "sample_solution": "Bei gleich langen Zeitabständen und gleich großen Abständen der Punkte ist Δx / Δt konstant, die Bewegung ist gleichförmig. Auf einer gekrümmten Bahn bleibt der Betrag der Geschwindigkeit gleich, ihre Richtung ändert sich aber. Der Betrag der mittleren Geschwindigkeit über den gekrümmten Weg ist deshalb kleiner als der Betrag der momentanen Geschwindigkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB17S2PQ4XT5CFQ5ZS",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB17S2PQ4XT5CFQ5ZS",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-gleichfoermig",
+      "title": "Gleichförmige Bewegung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-gleichfoermig",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBDDGSC9FQJ8APFRBV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020KZPX1AR7H3TJ6AHTS8",
+          "slug": "phfos11-gleichfoermig-koordinatengleichung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-gleichfoermig",
+          "question": "Wie lautet die Koordinatengleichung der gleichförmigen Bewegung?",
+          "concept": "x(t) = x₀ + v · t",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "x(t) = x₀ + v · t",
+              "x(t) = x₀ + v · t²"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0M1MRDZ3N5BBXAM0H",
+          "slug": "phfos11-gleichfoermig-steigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-gleichfoermig",
+          "question": "Was gibt die Steigung der Geraden im t-x-Diagramm an?",
+          "concept": "Die Geschwindigkeit v: die Steigung ist Δx / Δt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Geschwindigkeit v: die Steigung ist Δx / Δt.",
+              "Den zurückgelegten Weg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0Z23T3A4VYD2JP9FR",
+          "slug": "phfos11-gleichfoermig-mittel-momentan",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-gleichfoermig",
+          "question": "Wie unterscheiden sich mittlere und momentane Geschwindigkeit bei einer gleichförmigen Bewegung?",
+          "concept": "Sie sind gleich: Jede Ortsänderung geteilt durch die zugehörige Zeitdifferenz ergibt dieselbe konstante Geschwindigkeit.",
+          "materiality": "material",
+          "sample_solution": "Sie sind gleich. Weil Δx proportional zu Δt ist, ergibt jede Ortsänderung geteilt durch die zugehörige Zeitdifferenz denselben Wert wie die konstante Geschwindigkeit. Im t-x-Diagramm hat die Gerade deshalb überall dieselbe Steigung, und im t-v-Diagramm liegt eine waagerechte Gerade auf v."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBGV6DAHC3EE2CADM4",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBGV6DAHC3EE2CADM4",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-beschleunigt",
+      "title": "Konstant beschleunigte Bewegung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-beschleunigt",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB17S2PQ4XT5CFQ5ZS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0Q47F2BT26MR1T1MK",
+          "slug": "phfos11-beschleunigt-bewegungsgleichungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-beschleunigt",
+          "question": "Welche Koordinatengleichungen gehören zur konstant beschleunigten Bewegung?",
+          "concept": "x(t) = x₀ + v₀ · t + ½ · a · t² und v(t) = v₀ + a · t",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "x(t) = x₀ + v₀ · t + ½ · a · t² und v(t) = v₀ + a · t",
+              "x(t) = x₀ + v₀ · t + ½ · a · t² und v(t) = v₀ + ½ · a · t"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M09PEMG3YCGENB17X6",
+          "slug": "phfos11-beschleunigt-steigung-im-tv",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-beschleunigt",
+          "question": "Wo liest du die konstante Beschleunigung a ab?",
+          "concept": "Als Steigung der Geraden im t-v-Diagramm.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Steigung der Geraden im t-v-Diagramm.",
+              "Als Steigung der Parabel im t-x-Diagramm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0VHVHJ3PM9ACVGQWZ",
+          "slug": "phfos11-beschleunigt-aus-diagramm",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-beschleunigt",
+          "question": "Wie gewinnst du aus einem t-v-Diagramm die Bewegungsgleichung zurück?",
+          "concept": "Die Steigung ist a, der Wert bei t = 0 ist v₀, x₀ steht im t-x-Diagramm bei t = 0: x(t) = x₀ + v₀ · t + ½ · a · t².",
+          "materiality": "material",
+          "sample_solution": "Aus der Steigung der Geraden liest du a ab, aus dem Wert bei t = 0 den Anfangswert v₀; x₀ steht im t-x-Diagramm bei t = 0. Damit folgt x(t) = x₀ + v₀ · t + ½ · a · t². Aus Weg und Endgeschwindigkeit lässt sich a ebenso bestimmen: a = 2 · (s − v₀ · t) / t²."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBVY9SSQDBZWVW2WQ8",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBVY9SSQDBZWVW2WQ8",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-diagramme",
+      "title": "Zeit-Diagramme lesen und verknüpfen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        },
+        {
+          "atom_id": "01M93ZVZXB17S2PQ4XT5CFQ5ZS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0C2EV4NGVGDDW4CF6",
+          "slug": "phfos11-diagramme-flaeche-ist-weg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-diagramme",
+          "question": "Wie erhältst du aus dem t-v-Diagramm den zurückgelegten Weg?",
+          "concept": "Als Fläche unter dem Graphen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Fläche unter dem Graphen.",
+              "Als Steigung des Graphen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M09FMZZT4GH9F0FGFK",
+          "slug": "phfos11-diagramme-flaeche-im-ta",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-diagramme",
+          "question": "Was ist die Fläche unter dem t-a-Diagramm?",
+          "concept": "Die Geschwindigkeitsänderung Δv.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Geschwindigkeitsänderung Δv.",
+              "Der zurückgelegte Weg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0N9G1N061C723S8HK",
+          "slug": "phfos11-diagramme-zusammenhang",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-diagramme",
+          "question": "Wie hängen die drei Diagramme einer geradlinigen Bewegung zusammen?",
+          "concept": "Die Steigung im t-x-Diagramm ist die Geschwindigkeit, die Steigung im t-v-Diagramm die Beschleunigung; die Fläche unter dem t-v-Diagramm ist der Weg.",
+          "materiality": "material",
+          "sample_solution": "Die Steigung im t-x-Diagramm ist die Geschwindigkeit, die Steigung im t-v-Diagramm die Beschleunigung. Die Fläche unter dem t-v-Diagramm ist der Weg, die Fläche unter dem t-a-Diagramm die Geschwindigkeitsänderung. Aus zwei dieser Angaben lässt sich die Bewegung berechnen, ohne die Bewegungsgleichung zu benutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBZJKGJCJ3RDAEY33V",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBZJKGJCJ3RDAEY33V",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-nicht-konstant",
+      "title": "Bewegung mit nicht konstanter Beschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-nicht-konstant",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        },
+        {
+          "atom_id": "01M93ZVZXBVY9SSQDBZWVW2WQ8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0A60AKTMVF1GZTQQN",
+          "slug": "phfos11-sprint-formel-nicht-anwendbar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-nicht-konstant",
+          "question": "Warum darf man für einen 100-m-Sprint nicht x = v₀ · t + ½ · a · t² rechnen?",
+          "concept": "Weil die Beschleunigung beim Sprinten nicht konstant ist; die Formel gilt nur für konstante Beschleunigung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Beschleunigung beim Sprinten nicht konstant ist; die Formel gilt nur für konstante Beschleunigung.",
+              "Weil der Weg beim Sprinten nicht vom Quadrat der Zeit abhängt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0CSW1QJBNV3DVWAEC",
+          "slug": "phfos11-sprint-ausgleichsgerade",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-nicht-konstant",
+          "question": "Wozu dient die Ausgleichsgerade im t-v-Diagramm?",
+          "concept": "Sie ersetzt die gekrümmte Messkurve durch eine Gerade; ihre Steigung ist ein Maß für die mittlere Geschwindigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ersetzt die gekrümmte Messkurve durch eine Gerade; ihre Steigung ist ein Maß für die mittlere Geschwindigkeit.",
+              "Sie ersetzt den Weg durch die Zeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0A8FWX61AX7NSTNAW",
+          "slug": "phfos11-sprint-abschnitte-im-ta",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-nicht-konstant",
+          "question": "Welche Abschnitte hat ein 100-m-Sprint im t-a-Diagramm?",
+          "concept": "Drei Abschnitte: Anlauf mit positiver Beschleunigung, Lauf mit a = 0, Abbremsen mit negativer Beschleunigung.",
+          "materiality": "material",
+          "sample_solution": "Drei: Im Anlauf ist die Beschleunigung positiv, die Geschwindigkeit wächst; beim Lauf ist die Beschleunigung null, die Geschwindigkeit bleibt konstant; nach dem Zieleinlauf ist die Beschleunigung negativ, der Sprinter bremst ab. Deshalb ist die mittlere Geschwindigkeit über die 100 m ein Mittelwert und keine Momentangröße, und man rechnet mit der Fläche unter dem t-v-Diagramm."
+        }
+      ]
+    },
+    {
+      "id": "01M94020M08N76XZG0NSWJ6VTA",
+      "atom_uri": "urn:zam:atom:01M94020M08N76XZG0NSWJ6VTA",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-verkehr",
+      "title": "Mehrere Bewegungen im Straßenverkehr",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-verkehr",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBVY9SSQDBZWVW2WQ8"
+        },
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0R238ZTKQ5FFCGHY7",
+          "slug": "phfos11-verkehr-relativgeschwindigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-verkehr",
+          "question": "Wie groß ist die Relativgeschwindigkeit zweier Fahrzeuge mit 80 km/h und mit 100 km/h in gleicher Fahrtrichtung?",
+          "concept": "20 km/h, also rund 5,56 m/s.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "20 km/h, also rund 5,56 m/s.",
+              "180 km/h."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M067HAGV0J954A4BJX",
+          "slug": "phfos11-verkehr-zeit-bis-begegnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-verkehr",
+          "question": "Wie berechnest du die Zeit bis zur Begegnung zweier aufeinander zufahrender Fahrzeuge?",
+          "concept": "t = Abstand / (v₁ + v₂)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "t = Abstand / (v₁ + v₂)",
+              "t = Abstand / (v₂ − v₁)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0TBT6NK4GVYGNARWV",
+          "slug": "phfos11-verkehr-ueberholvorgang-gefaehrlich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-verkehr",
+          "question": "Warum kann ein Überholvorgang gefährlich werden, obwohl die Relativgeschwindigkeit groß ist?",
+          "concept": "Weil die Dauer des Vorgangs und der Abstand zum Gegenverkehr zählen, nicht nur die Relativgeschwindigkeit.",
+          "materiality": "material",
+          "sample_solution": "Weil neben der Relativgeschwindigkeit der Abstand zum Gegenverkehr zählt. Der überholende Fahrer muss den Abstand zum langsameren Fahrzeug schließen und dabei den Gegenverkehr beachten. Im t-x-Diagramm sieht man, wie lange der Vorgang dauert und wo die Gegenfahrbahn beginnt, und kann so beurteilen, ob die Lücke reicht."
+        }
+      ]
+    },
+    {
+      "id": "01M94020M096WAFRTP9H2V02RN",
+      "atom_uri": "urn:zam:atom:01M94020M096WAFRTP9H2V02RN",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-freier-fall",
+      "title": "Freier Fall und Fallbeschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-freier-fall",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        },
+        {
+          "atom_id": "01M93ZVZXB17S2PQ4XT5CFQ5ZS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0NXFMH96AW1EQ07SJ",
+          "slug": "phfos11-fall-beschleunigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-freier-fall",
+          "question": "Welche Fallbeschleunigung gilt für den freien Fall an der Erdoberfläche?",
+          "concept": "g = 9,81 m/s²",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "g = 9,81 m/s²",
+              "g = 1,62 m/s²"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0N4YY6AEEMWNKPMQJ",
+          "slug": "phfos11-fall-formel-fallweg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-freier-fall",
+          "question": "Wie berechnest du den Fallweg aus der Ruhe nach der Zeit t?",
+          "concept": "x = ½ · g · t²",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "x = ½ · g · t²",
+              "x = g · t"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0SXT65MA99B8M0M7F",
+          "slug": "phfos11-fall-luftwiderstand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-freier-fall",
+          "question": "Wie wirkt der Luftwiderstand auf Fallzeit und Aufprallgeschwindigkeit?",
+          "concept": "Der Luftwiderstand bremst: Die Fallzeit wird länger, die Aufprallgeschwindigkeit kleiner, und die Geschwindigkeit nähert sich einer Grenzgeschwindigkeit.",
+          "materiality": "material",
+          "sample_solution": "Er bremst den Körper, die Beschleunigung wird kleiner als g. Der Fall dauert länger und die Aufprallgeschwindigkeit ist geringer als ohne Luftwiderstand. Die Geschwindigkeit nähert sich dabei einer Grenzgeschwindigkeit, weil die bremsende Kraft mit der Geschwindigkeit wächst."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBNJ2MVRJHN6N3YKEB",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBNJ2MVRJHN6N3YKEB",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-wurf",
+      "title": "Würfe: Superposition zweier Bewegungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-wurf",
+      "prerequisites": [
+        {
+          "atom_id": "01M94020M096WAFRTP9H2V02RN"
+        },
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0N631WK9HTC0CTQ3H",
+          "slug": "phfos11-wurf-superposition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-wurf",
+          "question": "Welche zwei Bewegungen überlagern sich beim waagrechten Wurf?",
+          "concept": "Eine gleichförmige Bewegung in x-Richtung und ein freier Fall in y-Richtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine gleichförmige Bewegung in x-Richtung und ein freier Fall in y-Richtung.",
+              "Eine gleichförmige Bewegung und eine Kreisbewegung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0R9H25QTTC4HG0DW3",
+          "slug": "phfos11-wurf-bahnkurve",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-wurf",
+          "question": "Welche Form hat die Bahnkurve eines waagrechten Wurfes ohne Luftwiderstand?",
+          "concept": "Eine Parabel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Parabel.",
+              "Eine Gerade."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0VJR98KJPX53TJSCQ",
+          "slug": "phfos11-wurf-geschwindigkeitsvektor",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-wurf",
+          "question": "Wie setzt sich der Geschwindigkeitsvektor beim waagrechten Wurf zusammen?",
+          "concept": "Aus der konstanten waagrechten Komponente v₀ und der senkrechten Komponente g · t nach unten; der Beschleunigungsvektor zeigt immer senkrecht nach unten.",
+          "materiality": "material",
+          "sample_solution": "Aus der waagrechten Komponente v₀, die während des Fluges gleich bleibt, und der senkrechten Komponente g · t nach unten. Der Betrag des Vektors ist deshalb größer als die waagrechte Komponente, und der Winkel unter der Horizontalen wächst mit der Flugzeit. Der Beschleunigungsvektor zeigt dagegen immer senkrecht nach unten."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBPJFKRC91277SVC8N",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBPJFKRC91277SVC8N",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-bw-versuch",
+      "title": "Bewegungen experimentell untersuchen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-versuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        },
+        {
+          "atom_id": "01M93ZVZXBVY9SSQDBZWVW2WQ8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "bw",
+          "topic_title": "Bewegung beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M94020M0Y2KV87TK12HZ3SMY",
+          "slug": "phfos11-versuch-eine-gruesse-variieren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-versuch",
+          "question": "Was gilt für einen guten Versuchsplan zur Untersuchung einer Bewegung?",
+          "concept": "Nur eine Größe wird variiert, alle anderen bleiben konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur eine Größe wird variiert, alle anderen bleiben konstant.",
+              "Alle Größen werden gleichzeitig verändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M0G8QPMMNVBM50ZS84",
+          "slug": "phfos11-versuch-proportionalitaet-erkennen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-versuch",
+          "question": "Wie erkennst du im Diagramm eine direkte Proportionalität?",
+          "concept": "Die Messpunkte liegen auf einer Geraden durch den Ursprung; ihre Steigung ist der Proportionalitätsfaktor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Messpunkte liegen auf einer Geraden durch den Ursprung; ihre Steigung ist der Proportionalitätsfaktor.",
+              "Die Messpunkte liegen auf einer Parabel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M94020M01GD919K5XG3N2XF6",
+          "slug": "phfos11-versuch-transformierte-achsen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=bw-versuch",
+          "question": "Warum trägst du bei einer Messreihe zur Beschleunigung den Weg gegen t² auf?",
+          "concept": "Weil der Weg quadratisch mit der Zeit wächst: Über t² liegen die Messpunkte auf einer Geraden durch den Ursprung mit der Steigung a / 2.",
+          "materiality": "material",
+          "sample_solution": "Weil der Weg quadratisch mit der Zeit wächst. Trägt man s gegen t auf, liegen die Messpunkte auf einer Parabel; trägt man s gegen t² auf, liegen sie auf einer Geraden durch den Ursprung mit der Steigung a / 2. Aus dieser Steigung folgt die Beschleunigung, und die Transformierung bestätigt die angenommene Gesetzmäßigkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXAT7J1Q5X41RZWTETB",
+      "atom_uri": "urn:zam:atom:01M93ZVZXAT7J1Q5X41RZWTETB",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-traegheit",
+      "title": "Trägheit und Beharrungsprinzip",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-traegheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXAHT30M3TH8REPM2WM",
+          "slug": "phfos11-beharrungsprinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-traegheit",
+          "question": "Was gilt für einen Körper, auf den keine resultierende Kraft wirkt?",
+          "concept": "Er behält seinen Bewegungszustand bei: Er ruht oder fährt geradlinig mit konstanter Geschwindigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er behält seinen Bewegungszustand bei: Er ruht oder fährt geradlinig mit konstanter Geschwindigkeit.",
+              "Er bleibt immer in Ruhe, weil die Reibung ihn immer festhält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXAKV7AZTD5034MBQXH",
+          "slug": "phfos11-traegheitsmass",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-traegheit",
+          "question": "Woran erkennst du die Trägheit eines Körpers?",
+          "concept": "An der Masse: Je größer die Masse, desto stärker ist die Trägheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der Masse: Je größer die Masse, desto stärker ist die Trägheit.",
+              "An der Geschwindigkeit: Je schneller ein Körper ist, desto träger ist er."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXAY3598Q9SA2488N8M",
+          "slug": "phfos11-bus-bremsbegruendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-traegheit",
+          "question": "Warum kippt ein stehender Fahrgast beim Bremsen des Busses nach vorn?",
+          "concept": "Ohne resultierende Kraft bleibt der Bewegungszustand gleich, deshalb behält der Fahrgast seine Geschwindigkeit.",
+          "materiality": "material",
+          "sample_solution": "Der Fahrgast behält bis zum Bremsen seine Geschwindigkeit bei, weil ohne resultierende Kraft der Bewegungszustand gleich bleibt. Der Bus wird langsamer, und die Kraft des Busbodens auf seine Füße beschleunigt ihn auf die kleinere Geschwindigkeit, sodass er nach vorn kippt. Die Masse des Fahrgasts ändert daran nichts; sie bestimmt nur, wie fest er sich festhalten muss."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXA6K98T9GTJ8JZ5B06",
+      "atom_uri": "urn:zam:atom:01M93ZVZXA6K98T9GTJ8JZ5B06",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-newton2",
+      "title": "Kraft, Masse und Beschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-newton2",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXAT7J1Q5X41RZWTETB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXAQ7XE6KS8PFQ1FGBS",
+          "slug": "phfos11-newton-zweites-gesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-newton2",
+          "question": "Wie lautet das zweite Newtonsche Gesetz?",
+          "concept": "F_res = m · a: Die resultierende Kraft ist Masse mal Beschleunigung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_res = m · a: Die resultierende Kraft ist Masse mal Beschleunigung.",
+              "F_res = m / a: Die resultierende Kraft ist Masse geteilt durch Beschleunigung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXA17FE365F08XY45CD",
+          "slug": "phfos11-aufzug-waage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-newton2",
+          "question": "Was misst die Waage im Aufzug?",
+          "concept": "Die Bodenkraft F_N auf die Person, nicht die Gewichtskraft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bodenkraft F_N auf die Person, nicht die Gewichtskraft.",
+              "Die Gewichtskraft F_G = m · g, unabhängig von der Bewegung des Aufzugs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXAY8RVWY1D9PSCBKZ0",
+          "slug": "phfos11-aufzug-anzeige-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-newton2",
+          "question": "Warum zeigt die Waage beim Start nach oben mehr an als die ruhende Masse?",
+          "concept": "Beim Beschleunigen nach oben muss die Bodenkraft größer werden als die Gewichtskraft.",
+          "materiality": "material",
+          "sample_solution": "Nach oben zu beschleunigen heißt, dass die resultierende Kraft nach oben wirken muss. Deshalb muss die Bodenkraft größer sein als die Gewichtskraft: F_N = m · (g + a) = 70 kg · (9,81 m/s² + 0,8 m/s²) = 742,7 N. Die Waage misst diese Bodenkraft und rechnet sie in eine Masse um, sie zeigt 742,7 N / 9,81 m/s² = 75,7 kg. Beim Beschleunigen nach unten sinkt die Anzeige entsprechend."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXA3N0CPFGGJW9DB35J",
+      "atom_uri": "urn:zam:atom:01M93ZVZXA3N0CPFGGJW9DB35J",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-kraefteplan",
+      "title": "Kräftepläne zeichnen und rechnen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-kraefteplan",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXA7Y990JSTSW1T89RS",
+          "slug": "phfos11-kraefteplan-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-kraefteplan",
+          "question": "Welche Kräfte gehören in den Kräfteplan eines Körpers?",
+          "concept": "Nur die Kräfte, die auf den betrachteten Körper wirken.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die Kräfte, die auf den betrachteten Körper wirken.",
+              "Alle Kräfte, die im ganzen System vorkommen, auch die auf andere Körper."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXAXHK23736G60GJZWM",
+          "slug": "phfos11-wechselwirkungsprinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-kraefteplan",
+          "question": "Was besagt das Wechselwirkungsprinzip?",
+          "concept": "Kräfte wirken immer paarweise auf verschiedene Körper, gleich groß und entgegengesetzt gerichtet.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kräfte wirken immer paarweise auf verschiedene Körper, gleich groß und entgegengesetzt gerichtet.",
+              "Kräfte wirken immer paarweise auf denselben Körper und heben sich dort auf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXAYYF5DF8CFX5STAER",
+          "slug": "phfos11-normalkraft-schaeger-zug",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-kraefteplan",
+          "question": "Wie berechnet man die Normalkraft, wenn eine Kiste schräg nach oben gezogen wird?",
+          "concept": "F_N = F_G − F_Z · sin(α), weil der senkrechte Zuganteil die Normalkraft verkleinert.",
+          "materiality": "material",
+          "sample_solution": "Die Gewichtskraft der 50 kg schweren Kiste beträgt F_G = 50 kg · 9,81 m/s² = 490,5 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 200 N · 0,5 = 100 N und wirkt nach oben, deshalb wird die Normalkraft kleiner: F_N = 490,5 N − 100 N = 390,5 N. Der waagerechte Anteil F_Z · cos(30°) = 173,2 N ist die resultierende Kraft und erzeugt die Beschleunigung a = 173,2 N / 50 kg = 3,46 m/s²."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBH88GBDNZCBAFYQX4",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBH88GBDNZCBAFYQX4",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-reibung",
+      "title": "Reibungskräfte",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-reibung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        },
+        {
+          "atom_id": "01M93ZVZXA3N0CPFGGJW9DB35J"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBWC5NJD8V9W24RXNF",
+          "slug": "phfos11-reibungsgesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-reibung",
+          "question": "Wie groß ist die Gleitreibungskraft?",
+          "concept": "F_R = μ · F_N: Sie ist proportional zur Normalkraft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_R = μ · F_N: Sie ist proportional zur Normalkraft.",
+              "F_R = μ · F_G · A: Sie wächst mit der Größe der Berührungsfläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB5FHM8PX6KCE3DSQV",
+          "slug": "phfos11-beruehrungsflaeche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-reibung",
+          "question": "Von welcher Größe hängt die Reibungskraft nicht ab?",
+          "concept": "Von der Größe der Berührungsfläche: Sie hängt nur von μ und F_N ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Größe der Berührungsfläche: Sie hängt nur von μ und F_N ab.",
+              "Von der Größe der Berührungsfläche: Je größer die Fläche, desto stärker reibt der Körper."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJ63CY0KT31MN88Y2",
+          "slug": "phfos11-haft-gleit-ruckartig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-reibung",
+          "question": "Warum setzt sich ein Körper ruckartig in Bewegung, wenn die Zugkraft die Haftreibung überwindet?",
+          "concept": "Beim Gleiten fällt die Reibungskraft vom Wert der Haftreibung auf den kleineren Wert der Gleitreibung.",
+          "materiality": "material",
+          "sample_solution": "Solange der Körper ruht, hält die Haftreibung die Zugkraft aus, dabei ist die Reibungskraft so groß wie die Zugkraft. Wird die Zugkraft größer, beginnt der Körper zu gleiten, und die Reibungskraft fällt auf den Wert der Gleitreibung F_R = μ · F_N, der meist kleiner ist als der Wert der Haftreibung. Weil die Reibung plötzlich nachlässt, bleibt eine resultierende Kraft übrig und der Körper setzt sich ruckartig in Bewegung."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB3TQ2HVKGX7G4ZBZA",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB3TQ2HVKGX7G4ZBZA",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-ebene",
+      "title": "Bewegung auf der geneigten Ebene",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-ebene",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBH88GBDNZCBAFYQX4"
+        },
+        {
+          "atom_id": "01M93ZVZXA3N0CPFGGJW9DB35J"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBJ3NKFVRJ06N85TBX",
+          "slug": "phfos11-hangabtriebskraft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-ebene",
+          "question": "Wie groß ist die Hangabtriebskraft auf einer geneigten Ebene?",
+          "concept": "F_par = m · g · sin(α): Der Anteil der Gewichtskraft, der den Hang hinunter zieht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_par = m · g · sin(α): Der Anteil der Gewichtskraft, der den Hang hinunter zieht.",
+              "F_par = m · g · cos(α): Der Anteil der Gewichtskraft, der senkrecht auf den Hang drückt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBV32TSKQT8A926778",
+          "slug": "phfos11-motorkraft-bergauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-ebene",
+          "question": "Welche Motorkraft braucht ein Fahrzeug für die Bergauffahrt mindestens?",
+          "concept": "F_Ant,min = m · g · (sin(α) + μ · cos(α)): Hangabtriebskraft und Reibungskraft zusammen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_Ant,min = m · g · (sin(α) + μ · cos(α)): Hangabtriebskraft und Reibungskraft zusammen.",
+              "F_Ant,min = m · g: Genau die Gewichtskraft des Fahrzeugs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBRXG0QPRXAAHDA7BS",
+          "slug": "phfos11-hang-bergab-vorhersage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-ebene",
+          "question": "Wann rollt ein Wagen ohne eigenen Antrieb von selbst bergab?",
+          "concept": "Wenn die Hangabtriebskraft größer ist als die Reibungskraft, also wenn sin(α) > μ · cos(α) gilt.",
+          "materiality": "material",
+          "sample_solution": "Am Hang wirkt die Hangabtriebskraft F_par = m · g · sin(α) dauerhaft nach unten, die Reibungskraft F_R = μ · F_N wirkt dagegen. Ist F_par größer als F_R, bleibt eine resultierende Kraft hangabwärts übrig, und der Wagen beschleunigt sich mit a = g · (sin(α) − μ · cos(α)). Bei 15° Neigung und μ = 0,1 sind das 1,59 m/s². Ist die Reibung größer, bleibt der Wagen stehen, und genau an dieser Grenze liegt der Reibungswinkel mit tan(α) = μ."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB6X4X0T8KQCS1KTJ5",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB6X4X0T8KQCS1KTJ5",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-impuls",
+      "title": "Impuls und Stoß in einer Dimension",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-impuls",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        },
+        {
+          "atom_id": "01M93ZVZXA3N0CPFGGJW9DB35J"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBE5YCVD58TQXA1NA4",
+          "slug": "phfos11-impuls-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-impuls",
+          "question": "Was ist der Impuls eines Körpers?",
+          "concept": "p = m · v, eine Vektorgröße, die in die Richtung der Bewegung zeigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "p = m · v, eine Vektorgröße, die in die Richtung der Bewegung zeigt.",
+              "p = m · a, eine Vektorgröße, die in die Richtung der Beschleunigung zeigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBPF0FQPHN54E0NJE6",
+          "slug": "phfos11-impulserhaltung-stoss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-impuls",
+          "question": "Was gilt beim Stoß für den Gesamtimpuls beider Stoßpartner?",
+          "concept": "Er bleibt erhalten, sofern keine äußere Kraft auf das System wirkt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er bleibt erhalten, sofern keine äußere Kraft auf das System wirkt.",
+              "Er wird kleiner, weil bei jedem Stoß Energie an die Umgebung verloren geht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBXRREKJWQPTSSCTGT",
+          "slug": "phfos11-stosskraft-stosszeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-impuls",
+          "question": "Warum ist die Kraft während eines Zusammenstoßes so groß?",
+          "concept": "Weil die Impulsänderung in sehr kurzer Zeit erfolgt: F = Δp / Δt.",
+          "materiality": "material",
+          "sample_solution": "Zwischen den Stoßpartnern wirken nach dem Wechselwirkungsprinzip gleich große, entgegengesetzt gerichtete Kräfte, deshalb sind ihre Impulsänderungen gleich groß und entgegengesetzt. Die Kraft folgt aus Δp = F · Δt, also F = Δp / Δt. Bleibt die Impulsänderung gleich, wird die Kraft umso größer, je kürzer die Stoßzeit ist. Deshalb senken Knautschzonen, Airbags und die Polsterung im Helm die Kraft auf den Menschen, indem sie den Zusammenstoß zeitlich strecken."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB3VNPM6AE5WC3FF3M",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB3VNPM6AE5WC3FF3M",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-stoss2d",
+      "title": "Zweidimensionale Stöße",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-stoss2d",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB6X4X0T8KQCS1KTJ5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBQWTEG1JZRS5FRBSM",
+          "slug": "phfos11-stosskraft-richtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-stoss2d",
+          "question": "In welche Richtung wirkt die Stoßkraft beim Zusammenstoß?",
+          "concept": "Entlang der Verbindungslinie der beiden Stoßpartner.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Entlang der Verbindungslinie der beiden Stoßpartner.",
+              "Immer in der Richtung, in der der treffende Körper vorher lief."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB5BV6Q9NQZPBMSSVM",
+          "slug": "phfos11-impulsdreieck-lesen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-stoss2d",
+          "question": "Was zeigt das Impulsdreieck beim zweidimensionalen Stoß?",
+          "concept": "Den neuen Impulsvektor des treffenden Körpers aus altem Impuls und Impulsänderung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den neuen Impulsvektor des treffenden Körpers aus altem Impuls und Impulsänderung.",
+              "Den Weg, den der getroffene Körper in der Zeit des Stoßes zurücklegt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBDFS5GGZ2FC2G471J",
+          "slug": "phfos11-zweidimensional-gleiche-massen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-stoss2d",
+          "question": "Was passiert bei einem schrägen Stoß, wenn beide Körper gleich schwer sind?",
+          "concept": "Der treffende Körper wird senkrecht zur Anflugrichtung abgelenkt, der getroffene bewegt sich auf der Verbindungslinie.",
+          "materiality": "material",
+          "sample_solution": "Die Stoßkraft wirkt auf der Verbindungslinie, deshalb nimmt der getroffene Körper den Impuls in dieser Richtung auf, während der treffende Körper seine Komponente senkrecht dazu behält. Sind beide Massen gleich, wird der treffende Körper vollständig senkrecht zur ursprünglichen Richtung abgelenkt. Trifft ein Ball mit 0,2 kg und 8 m/s unter 30° einen gleich schweren ruhenden Ball, fliegt er mit 8 m/s · sin(30°) = 4 m/s unter 90° weiter, der getroffene bewegt sich mit 8 m/s · cos(30°) = 6,93 m/s auf der Verbindungslinie."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBFDYMAZ3HQB9FMZTE",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBFDYMAZ3HQB9FMZTE",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-dy-knautschzone",
+      "title": "Knautschzone, Aufpralldämpfer und Helm",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-knautschzone",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        },
+        {
+          "atom_id": "01M93ZVZXA3N0CPFGGJW9DB35J"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton’sche Gesetze"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB5E0ZE77AMDHF4DYE",
+          "slug": "phfos11-knautschzone-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-knautschzone",
+          "question": "Wie wirkt eine Knautschzone?",
+          "concept": "Sie verlängert die Einwirkzeit und senkt damit die Kraft F = m · a auf die Insassen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verlängert die Einwirkzeit und senkt damit die Kraft F = m · a auf die Insassen.",
+              "Sie fängt den Aufprall ab, ohne dass sich die Zeit des Zusammenstoßes ändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBBQ2358T0S0K9J3T2",
+          "slug": "phfos11-bremskraft-aus-weg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-knautschzone",
+          "question": "Wie berechnet man die Bremskraft aus Geschwindigkeit und Weg?",
+          "concept": "F = m · v² / (2 · s), mit a = v² / (2 · s) und F = m · a.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F = m · v² / (2 · s), mit a = v² / (2 · s) und F = m · a.",
+              "F = m · v / s, mit a = v / s und F = m · a."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBKHMXJ8MKVWVNSTAS",
+          "slug": "phfos11-aufpralldaempfer-wirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=dy-knautschzone",
+          "question": "Warum senkt ein Aufpralldämpfer die Verletzungsgefahr?",
+          "concept": "Er verringert die Aufprallgeschwindigkeit und damit Energie, Geschwindigkeitsänderung und Kraft.",
+          "materiality": "material",
+          "sample_solution": "Die Verletzungsgefahr hängt an der Kraft während des Zusammenstoßes, und die folgt aus F = m · v² / (2 · s). Der Aufpralldämpfer wirkt schon vor dem Zusammenstoß, indem er die Geschwindigkeit des Fahrzeugs verringert. Eine kleinere Geschwindigkeit bedeutet eine kleinere Geschwindigkeitsänderung, eine kleinere Energie und damit eine kleinere Kraft. Die Knautschzone wirkt danach und senkt die Kraft ein zweites Mal, indem sie den Weg über den die Geschwindigkeit abgebaut wird verlängert."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB6KNQTN7BHFTCAC73",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB6KNQTN7BHFTCAC73",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-energieformen",
+      "title": "Mechanische Energieformen und Umwandlungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-energieformen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBRJRSN6DNF6GP6HR9",
+          "slug": "phfos11-energieformen-kinetisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-energieformen",
+          "question": "Wie berechnest du die kinetische Energie eines Körpers?",
+          "concept": "E_kin = ½ · m · v²: die halbe Masse mal dem Quadrat der Geschwindigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "E_kin = ½ · m · v²: die halbe Masse mal dem Quadrat der Geschwindigkeit.",
+              "E_kin = m · v · t"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB9JD1J7D6BAAZK637",
+          "slug": "phfos11-energieformen-lageenergie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-energieformen",
+          "question": "Welche Energieform hängt allein von der Höhe über dem Boden ab?",
+          "concept": "Die Lageenergie E_pot = m · g · h; ihr Wert hängt am gewählten Bezugsniveau.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Lageenergie E_pot = m · g · h; ihr Wert hängt am gewählten Bezugsniveau.",
+              "Die kinetische Energie E_kin = ½ · m · v²"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB3YP6SBMGK9Y95HY5",
+          "slug": "phfos11-energieformen-umwandlung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-energieformen",
+          "question": "Beschreibe an einem selbst gewählten Alltagsbeispiel, welche Energieformen ineinander übergehen und wo die Energie verloren geht.",
+          "concept": "Energie wird umgewandelt, nicht verbraucht: Lageenergie, kinetische Energie und Spannenergie wechseln sich ab, Reibung führt Energie in Wärme über.",
+          "materiality": "material",
+          "sample_solution": "Beim Herunterrollen einer Kugel wird Lageenergie in kinetische Energie umgewandelt; durch Reibung im Boden geht ein Teil als Wärme verloren. Der Rest bleibt als kinetische Energie erhalten. Die Energie wird also nicht verbraucht, sie wechselt nur ihre Form."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB7B4HYYJYZRK3MYT6",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB7B4HYYJYZRK3MYT6",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-arbeit",
+      "title": "Arbeit als Energieübertrag",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-arbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB6KNQTN7BHFTCAC73"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB9EQT8NYA5KXJER7W",
+          "slug": "phfos11-arbeit-skalarprodukt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-arbeit",
+          "question": "Wie berechnest du die Arbeit einer konstanten Kraft, die nicht senkrecht zum Weg wirkt?",
+          "concept": "W = F · s · cos φ: das Skalarprodukt von Kraft- und Wegvektor.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "W = F · s · cos φ: das Skalarprodukt von Kraft- und Wegvektor.",
+              "W = F · s ohne Winkel"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJMRHBQX26FZJ1Z03",
+          "slug": "phfos11-arbeit-reibungsarbeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-arbeit",
+          "question": "Warum ist die Reibungsarbeit negativ?",
+          "concept": "Die Reibung wirkt gegen die Bewegung und nimmt dem Körper Energie: W_Reib = −μ · F_N · s.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reibung wirkt gegen die Bewegung und nimmt dem Körper Energie: W_Reib = −μ · F_N · s.",
+              "Weil das Vorzeichen der Reibungskraft vom Zufall abhängt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBBT1TD1KM63RV591W",
+          "slug": "phfos11-arbeit-hubarbeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-arbeit",
+          "question": "Wie groß ist die Hubarbeit beim Heben einer Last, und in welcher Energieform steckt sie danach?",
+          "concept": "W_Hub = m · g · h; die Arbeit wird beim Heben als Lageenergie gespeichert.",
+          "materiality": "material",
+          "sample_solution": "Für m = 600 kg und h = 2,5 m ist W = 600 kg · 9,81 m/s² · 2,5 m = 14 715 J. Diese Arbeit steckt danach als Lageenergie in der Last; die Winde muss zusätzlich die Reibung im Seil überwinden."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB8WCZRRHYS04BC1HB",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB8WCZRRHYS04BC1HB",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-flaeche",
+      "title": "Arbeit als Fläche im Weg-Kraft-Diagramm",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-flaeche",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB7B4HYYJYZRK3MYT6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB5C316QHYRPTGSSCA",
+          "slug": "phfos11-flaeche-flaecheninhalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-flaeche",
+          "question": "Wie liest du die Arbeit im Weg-Kraft-Diagramm ab?",
+          "concept": "Die Arbeit ist der Flächeninhalt unter dem Graphen F(x).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Arbeit ist der Flächeninhalt unter dem Graphen F(x).",
+              "Als Höhe des Graphen bei x = s"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBEZ354RTDBPHVG3M4",
+          "slug": "phfos11-flaeche-feder",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-flaeche",
+          "question": "Welche Fläche entsteht beim Spannen einer Feder?",
+          "concept": "F(x) = D · x steigt linear, also ist die Fläche ein Dreieck: W = ½ · D · x².",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F(x) = D · x steigt linear, also ist die Fläche ein Dreieck: W = ½ · D · x².",
+              "Ein Rechteck, weil die Kraft beim Spannen konstant ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB0X9HHM0VHFP27S6D",
+          "slug": "phfos11-flaeche-trapez",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-flaeche",
+          "question": "Warum ist die Fläche beim Beschleunigen eines Fahrzeugs mit Luftwiderstand ein Trapez?",
+          "concept": "Die Antriebskraft beginnt nicht bei null und wächst linear mit dem Weg, weil der Luftwiderstand zunimmt.",
+          "materiality": "material",
+          "sample_solution": "Der Wagen startet aus dem Stand, deshalb gilt v² = 2 · a · s. Mit F_L = k · v² wächst der Luftwiderstand linear mit dem Weg, und die Antriebskraft F_A(x) = m · a + 2 · k · a · x ebenso. Die Fläche unter dieser Geraden ist ein Trapez mit der Höhe m · a am Anfang und m · a + 2 · k · a · s am Ende."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBX7B29WEAH9Z0TP16",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBX7B29WEAH9Z0TP16",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-erhaltung",
+      "title": "Energieerhaltung und Energiebilanz",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-erhaltung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB6KNQTN7BHFTCAC73"
+        },
+        {
+          "atom_id": "01M93ZVZXB7B4HYYJYZRK3MYT6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBXPRZA03KP95QJXHV",
+          "slug": "phfos11-erhaltung-energieerhaltungssatz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-erhaltung",
+          "question": "Wie lautet der Energieerhaltungssatz für ein abgeschlossenes, reibungsfreies System?",
+          "concept": "E_ges = E_kin + E_pot (+ E_spann) bleibt konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "E_ges = E_kin + E_pot (+ E_spann) bleibt konstant.",
+              "Die kinetische Energie bleibt konstant"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB2V51992Y6NAMVNME",
+          "slug": "phfos11-erhaltung-reibung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-erhaltung",
+          "question": "Wohin geht die Energie, wenn ein Körper bremst?",
+          "concept": "Ein Teil wird als Reibungsarbeit in Wärme umgewandelt, der Rest bleibt kinetische Energie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Teil wird als Reibungsarbeit in Wärme umgewandelt, der Rest bleibt kinetische Energie.",
+              "Sie wird vernichtet und ist danach nicht mehr da"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBNY2S92047TE72EY6",
+          "slug": "phfos11-erhaltung-bilanz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-erhaltung",
+          "question": "Stelle für einen Körper auf einer Rampe eine Energiebilanz auf und entscheide, ob er stehen bleibt.",
+          "concept": "E_kin,2 = E_kin,1 + W_grav + W_Antrieb + W_Reib; ist die Reibungsarbeit größer als die vorhandene Energie, bleibt der Körper stehen.",
+          "materiality": "material",
+          "sample_solution": "Der Körper startet aus der Ruhe in der Höhe h und hat dort E_pot = m · g · h. Auf der waagerechten Bahn nimmt die Reibungsarbeit μ · m · g · s Energie weg. Bleibt danach keine Energie übrig, bleibt der Körper stehen; sonst folgt v = √(2 · g · (h − μ · s))."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBNT2T0TGYPR3T466E",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBNT2T0TGYPR3T466E",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-kombi",
+      "title": "Energie, Impuls und Kraft zusammen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-kombi",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBX7B29WEAH9Z0TP16"
+        },
+        {
+          "atom_id": "01M93ZVZXB7B4HYYJYZRK3MYT6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBZAJ6AA2H3F5MVTZS",
+          "slug": "phfos11-kombi-impuls",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-kombi",
+          "question": "Welche Größe bleibt beim zentralen Zusammenstoß zweier Fahrzeuge immer erhalten?",
+          "concept": "Der Impuls p = m · v; p_vorher = p_nachher.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Impuls p = m · v; p_vorher = p_nachher.",
+              "Die kinetische Energie"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBNT31N7MMDDQHXGDB",
+          "slug": "phfos11-kombi-looping",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-kombi",
+          "question": "Welche Bedingung muss am höchsten Punkt eines Loopings erfüllt sein?",
+          "concept": "v_top² ≥ g · r, damit die Normalkraft die Gewichtskraft tragen kann.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "v_top² ≥ g · r, damit die Normalkraft die Gewichtskraft tragen kann.",
+              "v_top² ≥ 4 · g · r"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBGCHX0EKQJN4EB6HC",
+          "slug": "phfos11-kombi-stoss-analyse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-kombi",
+          "question": "Analysiere einen zentralen Zusammenstoß zweier Fahrzeuge mit Impuls- und Energiebetrachtung.",
+          "concept": "Der Impuls bleibt erhalten, die kinetische Energie nicht; die Differenz ist Verformungsarbeit.",
+          "materiality": "material",
+          "sample_solution": "Aus m1 · v1 + m2 · v2 = (m1 + m2) · v′ folgt die gemeinsame Geschwindigkeit nach dem Stoß. Die kinetischen Energien davor und danach sind meist verschieden; ihre Differenz verformt die Karosserien und erwärmt sie. Je größer der Geschwindigkeitsunterschied, desto mehr Energie wird verformt."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBKHSC2X8MVM2SNE43",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBKHSC2X8MVM2SNE43",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-leistung",
+      "title": "Leistung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-leistung",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB7B4HYYJYZRK3MYT6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBHFNAM9H1V7CZ0PC4",
+          "slug": "phfos11-leistung-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-leistung",
+          "question": "Wie berechnest du die Leistung?",
+          "concept": "P = W / t: Arbeit pro Zeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "P = W / t: Arbeit pro Zeit.",
+              "P = t / W"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBHGQTGP72V04SSFSP",
+          "slug": "phfos11-leistung-kilowattstunde",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-leistung",
+          "question": "Wie viel Joule sind 1 kWh?",
+          "concept": "1 kWh = 1000 W · 3600 s = 3 600 000 J = 3,6 MJ.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1 kWh = 1000 W · 3600 s = 3 600 000 J = 3,6 MJ.",
+              "3600 J"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBMVM2VQS25YZM75AV",
+          "slug": "phfos11-leistung-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-leistung",
+          "question": "Vergleiche zwei Geräte, die dieselbe Arbeit in unterschiedlicher Zeit verrichten.",
+          "concept": "Bei gleicher Arbeit ist die Leistung umso größer, je kürzer die Zeit ist; für den Verbrauch zählt zusätzlich die Betriebsdauer.",
+          "materiality": "material",
+          "sample_solution": "Gerät A braucht 40 s, Gerät B 80 s für dieselbe Arbeit W. Also ist P_A = W / 40 s doppelt so groß wie P_B = W / 80 s. Für den Energieverbrauch zählt außerdem, wie lange die Geräte laufen: Mit E = P · t verbraucht das stärkere Gerät in derselben Zeit mehr Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBNXFGM1TVP5XTEVNN",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBNXFGM1TVP5XTEVNN",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-wirkungsgrad",
+      "title": "Wirkungsgrad",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-wirkungsgrad",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBKHSC2X8MVM2SNE43"
+        },
+        {
+          "atom_id": "01M93ZVZXBX7B29WEAH9Z0TP16"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBGZJJESE07XZ0M4YP",
+          "slug": "phfos11-wirkungsgrad-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-wirkungsgrad",
+          "question": "Wie ist der Wirkungsgrad definiert?",
+          "concept": "η = E_nutz / E_auf, angegeben in Prozent.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "η = E_nutz / E_auf, angegeben in Prozent.",
+              "η = E_auf / E_nutz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBW4BTA510RYSY7Q1V",
+          "slug": "phfos11-wirkungsgrad-stufen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-wirkungsgrad",
+          "question": "Wie erhält man den Gesamtwirkungsgrad einer Kette aus mehreren Stufen?",
+          "concept": "Man multipliziert die einzelnen Wirkungsgrade: η_ges = η1 · η2 · …",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Man multipliziert die einzelnen Wirkungsgrade: η_ges = η1 · η2 · …",
+              "Durch Addition der einzelnen Wirkungsgrade"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBKMJ7WNB7YJ27AXK0",
+          "slug": "phfos11-wirkungsgrad-bilanz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-wirkungsgrad",
+          "question": "Berechne aus einer Energiebilanz den Wirkungsgrad einer Anlage und deute den Verlust.",
+          "concept": "Der Verlust ist die Differenz E_auf − E_nutz und wird als Wärme und Reibung abgegeben.",
+          "materiality": "material",
+          "sample_solution": "Bei E_auf = 50 kJ und η_ges = 0,3128 bleiben 15,64 kJ nutzbar, 34,36 kJ gehen als Wärme und Reibung verloren. Der Wirkungsgrad der Kette ist damit 31,28 %, und die Kette ist immer schlechter als ihre beste Stufe."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBRM5RZZS9GYWK7175",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBRM5RZZS9GYWK7175",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-en-effizienz",
+      "title": "Effiziente Energienutzung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-effizienz",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBNXFGM1TVP5XTEVNN"
+        },
+        {
+          "atom_id": "01M93ZVZXBKHSC2X8MVM2SNE43"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBB1SCZTFYZTCEZ9N5",
+          "slug": "phfos11-effizienz-verluste",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-effizienz",
+          "question": "Wo entstehen bei der Energieumwandlung die Verluste?",
+          "concept": "Bei jeder Umwandlung geht ein Teil als Wärme, Reibung oder Verformung verloren.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei jeder Umwandlung geht ein Teil als Wärme, Reibung oder Verformung verloren.",
+              "Erst beim Transport zum Verbraucher"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJJKB666KKDVD15HB",
+          "slug": "phfos11-effizienz-masnahmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-effizienz",
+          "question": "Welche physikalischen Größen können den Energieverbrauch eines Betriebs senken?",
+          "concept": "Der Wirkungsgrad der Anlage, die Wärmedämmung und die Betriebsdauer.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wirkungsgrad der Anlage, die Wärmedämmung und die Betriebsdauer.",
+              "Nur die Anzahl der Bedienpersonen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBQ5MMEVGMJ3E40JHS",
+          "slug": "phfos11-effizienz-recherche",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=en-effizienz",
+          "question": "Begründe an einem selbst gewählten Betrieb, wie eine Maßnahme den Energieverbrauch senkt, und rechne die Ersparnis aus.",
+          "concept": "Jede nicht genutzte Kilowattstunde muss an der Quelle zusätzlich erzeugt werden; effiziente Nutzung senkt Verbrauch, Kosten und Emissionen.",
+          "materiality": "material",
+          "sample_solution": "Eine bessere Dämmung senkt den Wärmeverbrauch: Die Heizung braucht dann eine kleinere Leistung, und mit E = P · t sinkt die Energie je Tag. Multipliziert man die tägliche Ersparnis mit 365 Tagen, erhält man die Jahresersparnis in kWh. Zahlen zu Anteilen hole ich aus der Quelle des Umweltbundesamts, nicht aus dem Gedächtnis."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB424MBS50MGXGYH56",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB424MBS50MGXGYH56",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-kb-groessen",
+      "title": "Kreisbewegungen beschreiben",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-groessen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB17S2PQ4XT5CFQ5ZS"
+        },
+        {
+          "atom_id": "01M93ZVZXBPJFKRC91277SVC8N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBHBMTNY7QR5Q90Z01",
+          "slug": "phfos11-winkelgeschwindigkeit-aus-umlaufdauer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-groessen",
+          "question": "Wie berechnest du die Winkelgeschwindigkeit aus der Umlaufdauer?",
+          "concept": "ω = 2π / T; T ist die Zeit für einen vollständigen Umlauf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ω = 2π / T; T ist die Zeit für einen vollständigen Umlauf.",
+              "ω = 2π · T"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB2Y390JC7QXK8RG2G",
+          "slug": "phfos11-frequenz-der-umlaufdauer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-groessen",
+          "question": "Welche Größe zählt, wie viele Umläufe in einer Sekunde stattfinden?",
+          "concept": "Die Frequenz f = 1 / T zählt die Umläufe pro Sekunde.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Frequenz f = 1 / T zählt die Umläufe pro Sekunde.",
+              "Umlaufdauer T"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBEZE3NQDKRMMGBGTJ",
+          "slug": "phfos11-bahngeschwindigkeit-aussen-und-innen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-groessen",
+          "question": "Warum ist die Bahngeschwindigkeit eines Punktes außen auf einer drehenden Scheibe größer als die eines Punktes innen?",
+          "concept": "Beide Punkte überstreichen denselben Winkel, aber außen ist der Weg pro Umlauf länger: v = ω · r.",
+          "materiality": "material",
+          "sample_solution": "Die Winkelgeschwindigkeit ω ist für alle Punkte einer Scheibe gleich, weil alle in derselben Zeit denselben Winkel überstreichen. Der Weg pro Umlauf wächst aber mit dem Radius, außen ist er 2π · r groß. Deshalb gilt v = ω · r: außen ist die Bahngeschwindigkeit größer, das Verhältnis der beiden Bahngeschwindigkeiten entspricht dem Verhältnis der Radien."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBE2NCXYZMHT480XZJ",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBE2NCXYZMHT480XZJ",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-kb-zentripetal",
+      "title": "Zentripetalbeschleunigung und Zentripetalkraft",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-zentripetal",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXB424MBS50MGXGYH56"
+        },
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBR7PG90YBRNM4E28N",
+          "slug": "phfos11-zentripetalkraft-aus-v-und-r",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-zentripetal",
+          "question": "Wie berechnest du die Zentripetalkraft aus Masse, Bahngeschwindigkeit und Radius?",
+          "concept": "F_Z = m · v² / r.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_Z = m · v² / r.",
+              "F_Z = m · r / v²"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJDHAAEHE7H554AGX",
+          "slug": "phfos11-richtung-der-zentripetalkraft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-zentripetal",
+          "question": "In welche Richtung wirkt die Zentripetalkraft?",
+          "concept": "Zum Mittelpunkt der Kreisbahn, senkrecht zur Bahngeschwindigkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum Mittelpunkt der Kreisbahn, senkrecht zur Bahngeschwindigkeit.",
+              "Von der Kreisbahn nach außen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJ0SHDHKXM6F1RC6Z",
+          "slug": "phfos11-zentrifugalkraft-ist-scheinkraft",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-zentripetal",
+          "question": "Warum ist die Zentrifugalkraft keine reale Kraft?",
+          "concept": "Sie ist eine Scheinkraft im mitbewegten Bezugssystem; von außen genügt die Zentripetalkraft.",
+          "materiality": "material",
+          "sample_solution": "Nur in einem Bezugssystem, das sich mitdreht, erscheint eine Kraft nach außen; sie wird dort Zentrifugalkraft genannt und ist eine Scheinkraft. Von außen betrachtet genügt die Zentripetalkraft F_Z = m · v² / r, die zum Mittelpunkt zeigt und die Richtung der Geschwindigkeit ändert. Wären beide Kräfte im Gleichgewicht, wäre die resultierende Kraft null und der Körper führe geradeaus weiter."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB75Y7TY76DGR3X5AS",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB75Y7TY76DGR3X5AS",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-kb-messreihe",
+      "title": "Messreihen zur Kreisbewegung auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-messreihe",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBE2NCXYZMHT480XZJ"
+        },
+        {
+          "atom_id": "01M93ZVZXBPJFKRC91277SVC8N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBA756ZRRK6BS41MEW",
+          "slug": "phfos11-radialkraft-haengt-von-omega-ab",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-messreihe",
+          "question": "Von welchen Größen hängt die Radialkraft F_Z ab?",
+          "concept": "F_Z = m · ω² · r: von der Masse, vom Quadrat der Winkelgeschwindigkeit und vom Radius.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_Z = m · ω² · r: von der Masse, vom Quadrat der Winkelgeschwindigkeit und vom Radius.",
+              "F_Z = m · ω · r"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBMQCK00Q8P8BH6V5K",
+          "slug": "phfos11-gerade-durch-den-ursprung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-messreihe",
+          "question": "Welche Auftragung liefert bei F_Z = m · ω² · r eine Gerade durch den Ursprung?",
+          "concept": "F gegen ω² auftragen; dann ist F linear in ω².",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F gegen ω² auftragen; dann ist F linear in ω².",
+              "F gegen ω"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBH7S9EZSAFVXQGCGE",
+          "slug": "phfos11-nur-eine-groesse-variieren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-messreihe",
+          "question": "Warum variiert man in einer Messreihe immer nur eine Größe?",
+          "concept": "Ändern sich mehrere Größen zugleich, lässt sich der Anteil der einzelnen Größe an der Kraft nicht trennen.",
+          "materiality": "material",
+          "sample_solution": "Der Term F_Z = m · ω² · r enthält drei Größen. Variiert man nur eine und hält die anderen fest, zeigt die Messreihe den Zusammenhang dieser einen Größe mit der Kraft, etwa F über ω². Änderten sich zwei Größen zugleich, wäre nicht mehr zu entscheiden, welcher Anteil die Änderung der Kraft verursacht hat. Deshalb wird in jedem Messpunkt nur eine Größe verändert."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBC74PFFNFD83X5N80",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBC74PFFNFD83X5N80",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-kb-kurve",
+      "title": "Kurvenfahrt und Haftkraft",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-kurve",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBE2NCXYZMHT480XZJ"
+        },
+        {
+          "atom_id": "01M93ZVZXBH88GBDNZCBAFYQX4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBQ94J4K5CSTPZAW32",
+          "slug": "phfos11-haftkraft-liefert-zentripetalkraft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-kurve",
+          "question": "Welche Kraft liefert in einer ebenen Kurve die Zentripetalkraft?",
+          "concept": "Die Haftkraft der Reifen; sie wirkt in der Fahrbahnbene zur Kurvenmitte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Haftkraft der Reifen; sie wirkt in der Fahrbahnbene zur Kurvenmitte.",
+              "Die Normalkraft der Fahrbahn"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB5FE7WMQCTJJ5Q0TT",
+          "slug": "phfos11-maximalgeschwindigkeit-einer-kurve",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-kurve",
+          "question": "Von welchen Größen hängt die maximal mögliche Geschwindigkeit in einer Kurve ab?",
+          "concept": "v_max = √(μ · g · r); die Masse kürzt sich heraus.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "v_max = √(μ · g · r); die Masse kürzt sich heraus.",
+              "v_max = √(μ · m · g)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBJT6XREF84GETDQBX",
+          "slug": "phfos11-masse-kuerzt-sich-heraus",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-kurve",
+          "question": "Warum ist ein schwerer Lastwagen in derselben Kurve nicht stärker gefährdet als ein Auto?",
+          "concept": "Sowohl F_Z = m · v² / r als auch F_R,max = μ · m · g sind proportional zur Masse; die Masse kürzt sich heraus.",
+          "materiality": "material",
+          "sample_solution": "Die nötige Zentripetalkraft F_Z = m · v² / r und die größtmögliche Haftkraft F_R,max = μ · m · g enthalten die Masse m mit demselben Faktor. Beim Vergleich kürzt sie sich heraus, es bleibt v² / r ≤ μ · g. Ob ein Fahrzeug rutscht, hängt deshalb nur von der Geschwindigkeit, dem Kurvenradius und dem Haftbeiwert der Fahrbahn ab, nicht von der Masse des Fahrzeugs."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBSRY6G2QSM58VMXWC",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBSRY6G2QSM58VMXWC",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-kb-schutz",
+      "title": "Schutzeinrichtungen und Höchstdrehzahlen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-schutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBC74PFFNFD83X5N80"
+        },
+        {
+          "atom_id": "01M93ZVZXBE2NCXYZMHT480XZJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBWJ5Y4PMJJ67T1S89",
+          "slug": "phfos11-winkelgeschwindigkeit-aus-drehzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-schutz",
+          "question": "Wie berechnest du die Winkelgeschwindigkeit aus einer Drehzahl in Umdrehungen pro Minute?",
+          "concept": "ω = 2π · n / 60, wobei n in 1/min angegeben wird.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ω = 2π · n / 60, wobei n in 1/min angegeben wird.",
+              "ω = 2π · 60 / n"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBKJEMK1M7VXA44V69",
+          "slug": "phfos11-belastung-bei-doppelter-drehzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-schutz",
+          "question": "Wie ändert sich die Belastung eines rotierenden Teils bei doppelter Drehzahl?",
+          "concept": "Sie vervierfacht sich, weil F_Z = m · ω² · r gilt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie vervierfacht sich, weil F_Z = m · ω² · r gilt.",
+              "Sie halbiert sich"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBGYEGSYX9ZFE5Y2Q2",
+          "slug": "phfos11-hoechstdrehzahl-und-schutzeinrichtung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=kb-schutz",
+          "question": "Wofür ist die Angabe einer Höchstdrehzahl auf einer Maschine gut?",
+          "concept": "Sie begrenzt die Belastung des Bauteils auf das, was es aushält; Schutzeinrichtungen schützen zusätzlich den Menschen.",
+          "materiality": "material",
+          "sample_solution": "Die Belastung eines rotierenden Teils ist F_Z = m · ω² · r und wächst mit dem Quadrat der Drehzahl. Die Höchstdrehzahl begrenzt sie auf das, was das Bauteil aus Materialfestigkeit und Bauart aushält. Sie schützt aber nicht vor dem Kontakt mit der Bewegung: Dafür sind Schutzeinrichtungen wie Schutzhauben, Gitter und Spaltschutz da. Beide Aufgaben sind getrennt, eine Höchstdrehzahl ersetzt keine Schutzeinrichtung."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBEJMK73V5YRTCV421",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBEJMK73V5YRTCV421",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-messreihen",
+      "title": "Messreihen auswerten und Gesetzmäßigkeiten finden",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-messreihen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGV6DAHC3EE2CADM4"
+        },
+        {
+          "atom_id": "01M93ZVZXBVY9SSQDBZWVW2WQ8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBWG4Z6Q1YR4XDRBY0",
+          "slug": "phfos11-ausgleichsgerade-steigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-messreihen",
+          "question": "Was gibt die Steigung einer Ausgleichsgeraden an?",
+          "concept": "Die Steigung ist das Verhältnis Δy / Δx der beiden aufgetragenen Größen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Steigung ist das Verhältnis Δy / Δx der beiden aufgetragenen Größen.",
+              "Den Zahlenwert des ersten Messwerts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB00CQ1QKNY7DB6XA0",
+          "slug": "phfos11-proportionalitaetskonstante",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-messreihen",
+          "question": "Eine Ausgleichsgerade geht durch den Ursprung. Was ist dann die Proportionalitätskonstante?",
+          "concept": "Bei einer direkten Proportionalität y = k · x ist die Proportionalitätskonstante gleich der Steigung der Geraden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei einer direkten Proportionalität y = k · x ist die Proportionalitätskonstante gleich der Steigung der Geraden.",
+              "Der Abschnitt auf der senkrechten Achse"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBSET19VPH35RJA3F9",
+          "slug": "phfos11-achsen-transformation",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-messreihen",
+          "question": "Warum trägt man bei einer gleichmäßig beschleunigten Bewegung aus dem Stillstand den Weg über t² auf?",
+          "concept": "Weil s = ½ · a · t² quadratisch mit der Zeit wächst; über t² aufgetragen wird die Beziehung linear und die Steigung ist ½a.",
+          "materiality": "material",
+          "sample_solution": "Bei gleichmäßiger Beschleunigung aus der Ruhe gilt s = ½ · a · t². Trägt man s gegen t² auf, ist der Quotient s / t² überall gleich, die Messpunkte liegen auf einer Geraden durch den Ursprung, und deren Steigung k ist ½ · a. Bei der Auftragung s gegen t entsteht dagegen eine Parabel, aus der sich die Beschleunigung nicht direkt ablesen lässt."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBZ8X6AZBVX38R3FFT",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBZ8X6AZBVX38R3FFT",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-versuche",
+      "title": "Experimente durchführen und mit Messgeräten auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-versuche",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBDDGSC9FQJ8APFRBV"
+        },
+        {
+          "atom_id": "01M93ZVZXA6K98T9GTJ8JZ5B06"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBTKXR7VTJQ9XA4KVW",
+          "slug": "phfos11-ablesung-unsicherheit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-versuche",
+          "question": "Wie groß ist die Ableseunsicherheit an einem analogen Messgerät?",
+          "concept": "Die halbe Teilung, also der halbe Abstand zweier benachbarter Teilstriche.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die halbe Teilung, also der halbe Abstand zweier benachbarter Teilstriche.",
+              "Die ganze Teilung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBKSWZAEB5H3JTT18W",
+          "slug": "phfos11-messbereich-ueberbereich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-versuche",
+          "question": "Was bedeutet es, wenn der Messwert größer ist als der Messbereich des Geräts?",
+          "concept": "Der Wert liegt außerhalb des Bereichs, in dem das Gerät messen kann; die Anzeige ist dann nicht mehr verwertbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wert liegt außerhalb des Bereichs, in dem das Gerät messen kann; die Anzeige ist dann nicht mehr verwertbar.",
+              "Das Gerät misst in diesem Fall genauer"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBGR3X4MVS172N7DTP",
+          "slug": "phfos11-digital-genauer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-versuche",
+          "question": "Warum liefert ein digitales Messgerät meist kleinere Unsicherheiten als ein analoges?",
+          "concept": "Beim digitalen Gerät ist die Unsicherheit die Hälfte der letzten Anzeigestelle, beim analogen die halbe Teilung.",
+          "materiality": "material",
+          "sample_solution": "Ein analoges Gerät gibt nur die Teilung seiner Skala wieder, seine Ableseunsicherheit ist deshalb die halbe Teilung. Ein digitales Gerät zeigt den Zahlenwert bis zur letzten Stelle, seine Unsicherheit ist die Hälfte dieser Stelle. Weil die letzte Stelle meist weit feiner ist als die Skalenteilung, fällt die Unsicherheit des digitalen Geräts deutlich kleiner aus, etwa 0,005 A gegenüber 0,5 A Teilung."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBGDZF5VQN2H5SNPPF",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBGDZF5VQN2H5SNPPF",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-aufbau",
+      "title": "Versuchsaufbauten entwickeln und bewerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-aufbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBH88GBDNZCBAFYQX4"
+        },
+        {
+          "atom_id": "01M93ZVZXBZJKGJCJ3RDAEY33V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBESEKRNJ1V1N2D6FX",
+          "slug": "phfos11-maximalfehler-produkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-aufbau",
+          "question": "Wie groß ist die maximale Abweichung eines Produktes aus zwei gemessenen Größen?",
+          "concept": "Δx_max = |b| · Δa + |a| · Δb, im ungünstigsten Fall.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Δx_max = |b| · Δa + |a| · Δb, im ungünstigsten Fall.",
+              "|a| · b"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBFS0S3HQJKQTRGW0A",
+          "slug": "phfos11-systematischer-fehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-aufbau",
+          "question": "Was unterscheidet einen systematischen Fehler von einem zufälligen Fehler?",
+          "concept": "Der systematische Fehler verschiebt das Ergebnis immer in dieselbe Richtung, der zufällige streut um den Messwert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der systematische Fehler verschiebt das Ergebnis immer in dieselbe Richtung, der zufällige streut um den Messwert.",
+              "Er streut die Messwerte in beide Richtungen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBBGBMPTWX69DP888R",
+          "slug": "phfos11-maximalfehler-quotient",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-aufbau",
+          "question": "Wie berechnet man die maximale Abweichung eines Quotienten aus zwei gemessenen Größen?",
+          "concept": "Δx_max = |x| · (Δa / a + Δb / b); die relativen Unsicherheiten addieren sich.",
+          "materiality": "material",
+          "sample_solution": "Für x = a / b gilt Δx_max = |x| · (Δa / a + Δb / b), weil im ungünstigsten Fall beide Unsicherheiten in dieselbe Richtung wirken. Beispiel: a = 4,00 m mit Δa = 0,10 m und b = 3,00 s mit Δb = 0,30 s liefern x = 1,33 m/s und Δx_max = 0,167 m/s, also 12,5 % des Messwerts."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBF5SHNRHTDV02XXQ5",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBF5SHNRHTDV02XXQ5",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-digital",
+      "title": "Messwerte digital erfassen und Kurven anpassen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-digital",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBEJMK73V5YRTCV421"
+        },
+        {
+          "atom_id": "01M93ZVZXBVY9SSQDBZWVW2WQ8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB4GRVT3PKZ1NC3E12",
+          "slug": "phfos11-regression-ergebnis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-digital",
+          "question": "Was liefert die Software, wenn sie eine Regressionskurve an Messwerte anpasst?",
+          "concept": "Die Koeffizienten der angepassten Funktion und ein Maß für die Güte der Anpassung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Koeffizienten der angepassten Funktion und ein Maß für die Güte der Anpassung.",
+              "Nur ein Ja-Nein-Ergebnis"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB4VN02C6P7H5SQGVZ",
+          "slug": "phfos11-koeffizient-beschleunigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-digital",
+          "question": "Eine angepasste Kurve lautet s(t) = 0,50 m/s² · t². Welche Beschleunigung gehört dazu?",
+          "concept": "Der Koeffizient von t² ist die halbe Beschleunigung: a = 2 · 0,50 m/s² = 1,00 m/s².",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Koeffizient von t² ist die halbe Beschleunigung: a = 2 · 0,50 m/s² = 1,00 m/s².",
+              "0,50 m/s²"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBWWAZZ4EW2RR0S7YG",
+          "slug": "phfos11-kurvenart-wahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-digital",
+          "question": "Worauf beruht die Wahl der angepassten Kurvenart?",
+          "concept": "Die physikalische Theorie bestimmt die Kurvenart; das Bestimmtheitsmaß allein genügt nicht.",
+          "materiality": "material",
+          "sample_solution": "Die Kurvenart wählt man nach der physikalischen Theorie, nicht nach dem größten Bestimmtheitsmaß. Für einen Körper, der aus der Ruhe gleichmäßig beschleunigt wird, gilt s = ½ · a · t², der Weg wächst quadratisch mit der Zeit; passend ist darum eine Parabel, deren Koeffizient von t² die halbe Beschleunigung ist. Eine Gerade passt zwar mit kleinem Fehler, trägt aber keine physikalische Aussage."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBX8SJWQB3F2CJKM4E",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBX8SJWQB3F2CJKM4E",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-protokoll",
+      "title": "Versuche als Protokoll dokumentieren",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-protokoll",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBZ8X6AZBVX38R3FFT"
+        },
+        {
+          "atom_id": "01M93ZVZXBEJMK73V5YRTCV421"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB10J9CYAX5M355T6P",
+          "slug": "phfos11-protokoll-bauteile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-protokoll",
+          "question": "Welche Abschnitte braucht ein vollständiges Versuchsprotokoll?",
+          "concept": "Ziel, Aufbau, Durchführung, Messwerte mit Einheiten, Auswertung und Schlussfolgerung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ziel, Aufbau, Durchführung, Messwerte mit Einheiten, Auswertung und Schlussfolgerung.",
+              "Nur Aufbau, Messwerte und Ergebnis"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBD7ME714641HERTDF",
+          "slug": "phfos11-messwert-angabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-protokoll",
+          "question": "Wie muss ein Messwert im Protokoll angegeben werden?",
+          "concept": "Mit Zahlenwert und Einheit, dazu die Unsicherheit, wenn sie abgeschätzt wurde.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Zahlenwert und Einheit, dazu die Unsicherheit, wenn sie abgeschätzt wurde.",
+              "Nur mit der Zahl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB7J16B44BEWES4K8T",
+          "slug": "phfos11-schlussfolgerung-inhalt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-protokoll",
+          "question": "Was gehört in die Schlussfolgerung eines Protokolls?",
+          "concept": "Die Deutung des Ergebnisses im Rahmen der Aufgabenstellung und die Namnung der Fehlerquellen.",
+          "materiality": "material",
+          "sample_solution": "Die Schlussfolgerung deutet das Ergebnis aus: Sie nennt den Messwert mit seiner Unsicherheit, sagt, was daraus im Rahmen der Aufgabenstellung folgt, und benennt die Fehlerquellen mit ihrer Wirkung. Aufbau, Messwerte und Rechnung stehen in ihren eigenen Abschnitten; ein widerlegtes Erwartungsergebnis wird offen benannt statt weggeschrieben."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXBKCDE7GGSSMRP9Z1K",
+      "atom_uri": "urn:zam:atom:01M93ZVZXBKCDE7GGSSMRP9Z1K",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-hypothesen",
+      "title": "Hypothesen entwickeln und im Experiment prüfen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-hypothesen",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBGDZF5VQN2H5SNPPF"
+        },
+        {
+          "atom_id": "01M93ZVZXBX8SJWQB3F2CJKM4E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXB4N8D477NC2Z45186",
+          "slug": "phfos11-hypothese-ueberpruefbar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-hypothesen",
+          "question": "Was macht eine Aussage zu einer überprüfbaren Hypothese?",
+          "concept": "Sie nennt eine messbare Vorhersage über zwei Größen, sodass ein Experiment sie entscheiden kann.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie nennt eine messbare Vorhersage über zwei Größen, sodass ein Experiment sie entscheiden kann.",
+              "Sie beschreibt nur, was man sieht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBS7H5Z6YWG7ZXBAYY",
+          "slug": "phfos11-variierte-groesse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-hypothesen",
+          "question": "Was wird im Experiment variiert, was gemessen?",
+          "concept": "Die unabhängige Größe wird variiert, die abhängige Größe gemessen; alle übrigen Größen bleiben fest.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die unabhängige Größe wird variiert, die abhängige Größe gemessen; alle übrigen Größen bleiben fest.",
+              "Alle Größen werden gleichzeitig variiert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBCG57SDAHCZQSB0GA",
+          "slug": "phfos11-hypothese-widerlegt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-hypothesen",
+          "question": "Was gilt, wenn das Experiment die Hypothese widerlegt?",
+          "concept": "Das Ergebnis wird offen berichtet; eine widerlegte Annahme ist ein Erkenntnisgewinn.",
+          "materiality": "material",
+          "sample_solution": "Eine widerlegte Hypothese wird nicht schöngeschrieben: Man vergleicht den Messwert mit der Vorhersage, nennt die Größenordnung der Abweichung und benennt die in Betracht kommenden Ursachen. Liegt die Abweichung innerhalb der Streuung der Messreihe, ist die Hypothese gestützt; liegt sie weit daneben, ist sie widerlegt. Bleibt die Messung zu ungenau, lautet das Urteil: nicht entscheidbar."
+        }
+      ]
+    },
+    {
+      "id": "01M93ZVZXB5NWD21XGW8R503WZ",
+      "atom_uri": "urn:zam:atom:01M93ZVZXB5NWD21XGW8R503WZ",
+      "namespace": "zam-academy-physik-fos-11",
+      "slug": "phfos11-ex-video",
+      "title": "Videofilme von Bewegungsabläufen auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-video",
+      "prerequisites": [
+        {
+          "atom_id": "01M93ZVZXBNJ2MVRJHN6N3YKEB"
+        },
+        {
+          "atom_id": "01M93ZVZXBF5SHNRHTDV02XXQ5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-11",
+          "topic_code": "ex",
+          "topic_title": "Experimentelles Arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "physik",
+          "exam_relevant": false,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Experimentelles Arbeiten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M93ZVZXBHDEFARY1E0K3FF7F",
+          "slug": "phfos11-bildzeitpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-video",
+          "question": "Wie bestimmst du den Zeitpunkt eines Bildes im Film?",
+          "concept": "t = n / f, also Bildnummer geteilt durch die Bildrate.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "t = n / f, also Bildnummer geteilt durch die Bildrate.",
+              "Bildnummer mal der Bildrate"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXBKT1FKV15Y2SZBYYT",
+          "slug": "phfos11-geschwindigkeit-zwei-bilder",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-video",
+          "question": "Wie bestimmst du aus zwei Bildern die Geschwindigkeit?",
+          "concept": "Aus der Ortsänderung zwischen den Bildern geteilt durch die Zeitdifferenz: v = Δx / Δt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus der Ortsänderung zwischen den Bildern geteilt durch die Zeitdifferenz: v = Δx / Δt.",
+              "Δx · Δt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M93ZVZXB345DM9KF9Q3WSEW7",
+          "slug": "phfos11-kraft-aus-video",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-11/#lesson=ex-video",
+          "question": "Wie kommst du von der Videoanalyse zu den wirkenden Kräften?",
+          "concept": "Aus der gemessenen Beschleunigung folgt mit F = m · a die resultierende Kraft.",
+          "materiality": "material",
+          "sample_solution": "Die Videoanalyse liefert die Beschleunigung des Körpers; mit F = m · a folgt daraus die resultierende Kraft. Zeigt der Film eine konstante horizontale Geschwindigkeit, ist die horizontale Beschleunigung null und dort wirkt keine Kraft. Zeigt er eine Beschleunigung von 9,8 m/s² nach unten, wirkt allein das Gewicht F_G = m · g, beim Ball mit 0,45 kg also 4,41 N."
+        }
+      ]
+    }
+  ]
+}

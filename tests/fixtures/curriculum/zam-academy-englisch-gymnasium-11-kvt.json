@@ -1,0 +1,3538 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-gymnasium-11",
+	"version": "2026.12.1",
+	"title": "Englisch 11 Gymnasium Bayern (1. und 2. Fremdsprache)",
+	"description": "46 Lernlektionen und 93 Karten zu Englisch 11: Kommunikation, Grammatik, postkoloniales Erbe, Weltstädte, Globalisierung, Medien, Literatur und Zukunftsvisionen.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+			"checked": "2026-12-06",
+			"label": "LehrplanPLUS Bayern · Englisch 11 Gymnasium"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M96CJWZH8JHWH9CQZP8M32VR",
+			"atom_uri": "urn:zam:atom:01M96CJWZH8JHWH9CQZP8M32VR",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-world-city-listening",
+			"title": "Listen in two layers",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-city-listening",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZHVEV2KKRGFC5Q69B7",
+					"slug": "e11-world-city-listening-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which information should be added in the second pass?",
+					"concept": "Names, numbers and specific examples.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Names, numbers and specific examples.",
+							"A complete transcript of every sentence."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-city-listening"
+				},
+				{
+					"id": "01M96CJWZHR5JKSRSGCY6TRM4R",
+					"slug": "e11-world-city-listening-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Give a one-minute spoken mediation for a German partner. Select the gist, one contrast and the speaker’s warning; then note your keywords.",
+					"concept": "Erster Durchgang: Thema, Haltung, Wendepunkt. Zweiter Durchgang: Namen, Zahlen, Beispiele. Markierungssignale und Intonation erschließen die Wirkungsabsicht.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The report says a global city is successful only when people can use it fairly. Fast transport may help one group, but high rent can exclude another. The warning is that planning transport without housing or public space increases inequality."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-city-listening"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHGXBBH7ZCMKXYACZR",
+			"atom_uri": "urn:zam:atom:01M96CJWZHGXBBH7ZCMKXYACZR",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-reading-facts",
+			"title": "Read complex facts",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-reading-facts",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZH8JHWH9CQZP8M32VR",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH0V4C3812H0GNWWS4",
+					"slug": "e11-reading-facts-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "When does close reading make sense?",
+					"concept": "When the argument and implicit consequences have to be examined.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"When the argument and implicit consequences have to be examined.",
+							"Only to find one isolated date."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-reading-facts"
+				},
+				{
+					"id": "01M96CJWZH1F78EQRS5JDAWZE0",
+					"slug": "e11-reading-facts-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain why the report headline alone could mislead, and how an implicit information gap is filled with textual evidence.",
+					"concept": "Leseintention zuerst: skimming für das Große, scanning für Angaben, close reading für Argumentation und implizite Folgen. Wörterbuch und Infografik gezielt einsetzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The headline celebrates faster travel, but it says nothing about rent. The final paragraph contrasts speed with displacement, so the likely effect is that some residents may lose access. A careful reader combines both passages instead of treating the headline as the whole argument."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-reading-facts"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHZFG67225R0XVTK90",
+			"atom_uri": "urn:zam:atom:01M96CJWZHZFG67225R0XVTK90",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-multimodal-text",
+			"title": "Read words, images and layout",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-multimodal-text",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHGXBBH7ZCMKXYACZR",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH39ZWD9P1WPN57RFS",
+					"slug": "e11-multimodal-text-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What belongs to the overall interpretation of an infographic?",
+					"concept": "The interaction of headline, data, image selection and layout.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The interaction of headline, data, image selection and layout.",
+							"Only the largest number."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-multimodal-text"
+				},
+				{
+					"id": "01M96CJWZH8GEDTHAFBSET49ZV",
+					"slug": "e11-multimodal-text-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Design a two-line plan for a balanced infographic on urban transport. Name two visual codes and explain how to prevent a misleading impression.",
+					"concept": "Einzelteile lesen, dann Gesamtaussage bilden: Wort, Bild, Layout, Reihenfolge, Quelle und Maßstab gehören zusammen. Widersprüche können die zentrale Botschaft tragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use a bar chart for journey times and a second panel for accessibility costs. Add a source line and comparable units. Give the two measures similar visual weight so speed cannot hide unequal access."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-multimodal-text"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHZS5NFEGSSDDMYJ38",
+			"atom_uri": "urn:zam:atom:01M96CJWZHZS5NFEGSSDDMYJ38",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-debate-perspectives",
+			"title": "Build a reasoned discussion",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-debate-perspectives",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHZFG67225R0XVTK90",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH2WENM0RYMXQW0DCG",
+					"slug": "e11-debate-perspectives-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which turn best deepens an argument?",
+					"concept": "It states a criterion, acknowledges the other view and supports the judgement with evidence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It states a criterion, acknowledges the other view and supports the judgement with evidence.",
+							"It repeats the same opinion louder."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-debate-perspectives"
+				},
+				{
+					"id": "01M96CJWZHBRYA4JQSNYXZPA9M",
+					"slug": "e11-debate-perspectives-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Lead a short panel on volunteering. Prepare an opening question, one challenge to a speaker and a closing synthesis; note exact phrases.",
+					"concept": "Argument = Behauptung + Kriterium + Beleg. Gegensicht fair aufnehmen, Gegenargument vorwegnehmen, historisch-soziokulturell einordnen und erst dann entscheiden.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Opening: who benefits and who carries the work? Challenge: if access depends on unpaid time, is volunteering equally open to all? Synthesis: the panel values social contribution but wants fair access, support and clear limits to unpaid labour."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-debate-perspectives"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHCRQ0S5FWTDABYP4Q",
+			"atom_uri": "urn:zam:atom:01M96CJWZHCRQ0S5FWTDABYP4Q",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-ted-presentation",
+			"title": "Present an argument clearly",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ted-presentation",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHZS5NFEGSSDDMYJ38",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH62CC1RKAKSBYF208",
+					"slug": "e11-ted-presentation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should follow each main point in a strong presentation?",
+					"concept": "A piece of evidence and a medium that makes it visible.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A piece of evidence and a medium that makes it visible.",
+							"A full paragraph read from the slide."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ted-presentation"
+				},
+				{
+					"id": "01M96CJWZHTGTCFSGNETY2T3T2",
+					"slug": "e11-ted-presentation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare two follow-up questions and answer notes. Explain how you would answer without inventing a fact.",
+					"concept": "Leitfrage → drei begrenzte Punkte mit Belegen → Schlussantwort. Medien zeigen genau einen Sachverhalt. Frei sprechen, Signposts nutzen, Nachfragen vorbereiten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Question: should one accent be taught? Answer: teaching can prioritise intelligibility, not erase identity; evidence varies by classroom goal. Question: what if I do not know a statistic? Answer: I would name the source I need and avoid a number until I verify it."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ted-presentation"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHK95XX87RDRX0XBQE",
+			"atom_uri": "urn:zam:atom:01M96CJWZHK95XX87RDRX0XBQE",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-writing-digital",
+			"title": "Revise a digital argument",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-writing-digital",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHCRQ0S5FWTDABYP4Q",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH36MDJG34A0GBDBB5",
+					"slug": "e11-writing-digital-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should be revised first in a digital argument?",
+					"concept": "The logic, structure and evidence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The logic, structure and evidence.",
+							"A comma in the final sentence."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-writing-digital"
+				},
+				{
+					"id": "01M96CJWZHGAH1AAHYZMJMQWBB",
+					"slug": "e11-writing-digital-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a paragraph plan for a blog post on digital surveillance: purpose, claim, evidence needed, counterargument and revision priority.",
+					"concept": "Planen → These und Absatzfunktionen → schreiben → Struktur/Kohäsion prüfen → Stil und Sprache korrigieren. Digitale Kommentare müssen Textstelle, Problem und Änderungsziel nennen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Purpose: explain a public policy choice. Claim: surveillance tools should have a clear purpose and independent oversight. Evidence needed: who processes data and for how long. Counterargument: public safety benefits. First revision: clarify the balance between safety and rights before polishing style."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-writing-digital"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHV1MQHRZZRRQMHS77",
+			"atom_uri": "urn:zam:atom:01M96CJWZHV1MQHRZZRRQMHS77",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-formal-inquiry",
+			"title": "Write a formal enquiry",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-formal-inquiry",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHK95XX87RDRX0XBQE",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZHDX3B52B2PYVDA9MP",
+					"slug": "e11-formal-inquiry-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence fits a formal enquiry?",
+					"concept": "I would be grateful if you could clarify the deadline.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I would be grateful if you could clarify the deadline.",
+							"Hey, what is the deal with the deadline?"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-formal-inquiry"
+				},
+				{
+					"id": "01M96CJWZHR7EHTWWKP6TEJQGE",
+					"slug": "e11-formal-inquiry-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "The provider gave incomplete information. Write a follow-up that refers to the earlier reply, identifies one missing point and requests a deadline without sounding demanding.",
+					"concept": "Formell: Sachbezug → Kontext → präzise Frage → höfliche Bitte → Kontakt/Rückmeldung. Register mit would be grateful if, could you confirm und sincerely sichern.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Thank you for your reply. You confirmed the start date, but the email does not state the final application deadline. I would be grateful if you could confirm that date and any late-application rule. Kind regards, Alex Reed."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-formal-inquiry"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHN8NP35V2NTF2XGHK",
+			"atom_uri": "urn:zam:atom:01M96CJWZHN8NP35V2NTF2XGHK",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-mediation",
+			"title": "Mediate for a situation",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHV1MQHRZZRRQMHS77",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "talk",
+					"topic_title": "Listen, analyse and exchange"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZH5PP1MF1WTHJCVSBN",
+					"slug": "e11-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the correct mediation principle?",
+					"concept": "Select information for the addressee and reproduce the meaning.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Select information for the addressee and reproduce the meaning.",
+							"Translate every German sentence word for word."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-mediation"
+				},
+				{
+					"id": "01M96CJWZHCHHXQN18X8ZTMGCX",
+					"slug": "e11-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Produce a German summary for a council: select land use, financing questions and participation as decision-relevant points. Explain one English term in German.",
+					"concept": "Adressat + Zweck + Auswahl + sinngetreue Struktur. Kulturspezifisches umschreiben und Kompensationsstrategien nutzen. Eine andere Sprache, aber dieselbe sachliche Aussage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Für die kommunale Entscheidung sind Flächennutzung, Finanzierung und Beteiligungsrechte wichtiger als touristische Eindrücke. Der Park schafft öffentlichen Raum, beeinflusst aber angrenzende Mietpreise. Gentrification bedeutet hier, dass Investitionen steigende Mieten und den Verdrängungsdruck erhöhen können. Als nächstes wären belastbare Kosten, Zugang und Mitbestimmung zu prüfen."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZHA4KTM7ZZD9PRZT5K",
+			"atom_uri": "urn:zam:atom:01M96CJWZHA4KTM7ZZD9PRZT5K",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-gerund-participle",
+			"title": "Gerunds and participles in clauses",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-gerund-participle",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHN8NP35V2NTF2XGHK",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "structures",
+					"topic_title": "Shape advanced sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJRQHH611C5RD5FXAV",
+					"slug": "e11-gerund-participle-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence clearly names an earlier action?",
+					"concept": "Having checked the source, Maya wrote the summary.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Having checked the source, Maya wrote the summary.",
+							"Checked the source, the summary was difficult."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-gerund-participle"
+				},
+				{
+					"id": "01M96CJWZJPARBSQSACWPKJZKB",
+					"slug": "e11-gerund-participle-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Correct and explain: While walking through the archive, the document disappeared from Alex’s folder.",
+					"concept": "-ing: gleichzeitig/aktiv; -ed/past participle: passiv oder abgeschlossen; having + past participle: vorher. Das Sinnsubjekt muss zum Hauptsatz passen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Walking through the archive, Alex noticed that the document had disappeared. The original seems to make the document walk, because participle and main-clause subjects differ."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-gerund-participle"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJR4WQPNND5JNCN73F",
+			"atom_uri": "urn:zam:atom:01M96CJWZJR4WQPNND5JNCN73F",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-own-subject",
+			"title": "Give a participle its own subject",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-own-subject",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZHA4KTM7ZZD9PRZT5K",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "structures",
+					"topic_title": "Shape advanced sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ96X2VH5GCB2VW7P6",
+					"slug": "e11-own-subject-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses an independent participle subject clearly?",
+					"concept": "The report having arrived, we began the review.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The report having arrived, we began the review.",
+							"Having arrived, the report began the review."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-own-subject"
+				},
+				{
+					"id": "01M96CJWZJRPT6081GEXS7T9T7",
+					"slug": "e11-own-subject-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite formal language in everyday English: The vote having failed, the chair called another meeting.",
+					"concept": "Eigenes Sinnsubjekt vor dem Partizip nennen, wenn die handelnden Personen wechseln. Bei Unsicherheit vollständigen Nebensatz wählen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "After the vote failed, the chair called another meeting. The clause version states the time relation explicitly and is easier in ordinary speech."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-own-subject"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJT0F7VQT9V32BXJJ7",
+			"atom_uri": "urn:zam:atom:01M96CJWZJT0F7VQT9V32BXJJ7",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-aspect",
+			"title": "See the aspect behind the tense",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-aspect",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJR4WQPNND5JNCN73F",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "structures",
+					"topic_title": "Shape advanced sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJPXMA7F9CCVNSZ3EQ",
+					"slug": "e11-aspect-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which choice foregrounds an ongoing process?",
+					"concept": "Planners are testing a different model.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Planners are testing a different model.",
+							"Planners tested a different model yesterday."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-aspect"
+				},
+				{
+					"id": "01M96CJWZJ1WZ9SM4BH1R1N29W",
+					"slug": "e11-aspect-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Describe a city change using simple, perfect and progressive.",
+					"concept": "Simple = Fakt oder Abschluss; progressive = Verlauf/Vorläufigkeit; perfect = Bezug zu einem späteren Stand.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The council built the bridge in 2015. Since then traffic has grown. Engineers are testing repairs. By next year they will have published the results."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-aspect"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJB7EQW9NBNCFWTQ28",
+			"atom_uri": "urn:zam:atom:01M96CJWZJB7EQW9NBNCFWTQ28",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-relative-clauses",
+			"title": "Make relative clauses precise",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-relative-clauses",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJT0F7VQT9V32BXJJ7",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "structures",
+					"topic_title": "Shape advanced sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJXMG0BAY64AT3E434",
+					"slug": "e11-relative-clauses-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses a non-defining relative clause?",
+					"concept": "The bridge, which opened in 2012, needs repair.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The bridge, which opened in 2012, needs repair.",
+							"The bridge that opened in 2012 needs repair."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-relative-clauses"
+				},
+				{
+					"id": "01M96CJWZJZWDH3Y4HP176XSVD",
+					"slug": "e11-relative-clauses-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Combine facts once as defining and once as non-defining.",
+					"concept": "Ohne Komma = definierend; mit Kommas = Zusatzkommentar. Vor dem Verkürzen Bezug und Interpunktion prüfen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Defining: the project that involves housing received a grant. Non-defining: this project, which involves housing, received a grant. The first selects, the second comments."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-relative-clauses"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJGC9NVZ8ZK4TQB0Z5",
+			"atom_uri": "urn:zam:atom:01M96CJWZJGC9NVZ8ZK4TQB0Z5",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-emphasis-intonation",
+			"title": "Put the focus where it belongs",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-emphasis-intonation",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJB7EQW9NBNCFWTQ28",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "structures",
+					"topic_title": "Shape advanced sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJCQJ2J3NW01Q7WY1T",
+					"slug": "e11-emphasis-intonation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence makes the public meeting the focus?",
+					"concept": "It was the public meeting that changed the decision.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It was the public meeting that changed the decision.",
+							"There was public meeting and decision."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-emphasis-intonation"
+				},
+				{
+					"id": "01M96CJWZJFM9FSZ9FBARGWG56",
+					"slug": "e11-emphasis-intonation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Mark a 30-second argument with stress and pauses.",
+					"concept": "It was X that … / What … was Y. Emphatic pronouns: the mayor herself. Beim Sprechen Inhaltswörter betonen, Pausen gliedern, Aussagen fallend abschließen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "What the project NEEDS is / clear ACCESS and FAIR review. It was not the design itself / but the rent increase that caused the dispute."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-emphasis-intonation"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJSGKKY5R6VHW8KZ00",
+			"atom_uri": "urn:zam:atom:01M96CJWZJSGKKY5R6VHW8KZ00",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-first-empire",
+			"title": "How the First Empire grew",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-first-empire",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJGC9NVZ8ZK4TQB0Z5",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ1MH099EPXYDTAJY0",
+					"slug": "e11-first-empire-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What best describes the early British empire?",
+					"concept": "A linked system of trade, settlement, power and exploitation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A linked system of trade, settlement, power and exploitation.",
+							"A harmless series of private journeys."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-first-empire"
+				},
+				{
+					"id": "01M96CJWZJESXPVHCDA553291P",
+					"slug": "e11-first-empire-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write one caption each from a merchant, official and indigenous leader.",
+					"concept": "Empire = Netzwerk aus Handel, Siedlung und Herrschaft. Motive, Akteure und Folgen unterscheiden; indigene Perspektiven nicht als Fußnote behandeln.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Merchant: the port protects profit. Official: it secures royal power. Indigenous leader: it turns our land into another power’s possession. The same place carries incompatible experiences."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-first-empire"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJZWPHA8NAHRE0648V",
+			"atom_uri": "urn:zam:atom:01M96CJWZJZWPHA8NAHRE0648V",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-second-empire",
+			"title": "The Second Empire after 1783",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-second-empire",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJSGKKY5R6VHW8KZ00",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJJ6YYZX2JXP6J8MR8",
+					"slug": "e11-second-empire-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which factor tightened the Second Empire?",
+					"concept": "Industrial technology, steam transport and telegraph communication.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Industrial technology, steam transport and telegraph communication.",
+							"Only isolated private travel."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-second-empire"
+				},
+				{
+					"id": "01M96CJWZJT1YP6C6ZEBVTEX22",
+					"slug": "e11-second-empire-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare an imperial announcement and a local response to a new port.",
+					"concept": "Second Empire = Technik und Industrie, civilising mission, Rohstoffausbeutung und Widerstand. Infrastruktur nach Nutzen, Macht und Perspektive lesen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The announcement may emphasize trade and order while omitting taxes and lost land; the local response foregrounds displacement but may also note transport benefits."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-second-empire"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJWZB57WNJGEQQTGG9",
+			"atom_uri": "urn:zam:atom:01M96CJWZJWZB57WNJGEQQTGG9",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-indigenous-populations",
+			"title": "Colonised people are not a backdrop",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-indigenous-populations",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJZWPHA8NAHRE0648V",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJXRPKTK1DXFVQPBEW",
+					"slug": "e11-indigenous-populations-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is the phrase empty land misleading?",
+					"concept": "It hides existing indigenous use, knowledge and governance.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It hides existing indigenous use, knowledge and governance.",
+							"It proves there were no maps."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-indigenous-populations"
+				},
+				{
+					"id": "01M96CJWZJJTQ4PTJYFPBA9BTR",
+					"slug": "e11-indigenous-populations-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite a museum label saying an explorer discovered a place.",
+					"concept": "Sprecher, Auftrag, Rechtsbegriff und fehlende Stimme prüfen. Indigene Gesellschaften handelten; discovery verdeckt bestehende Territorien und Systeme.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The expedition recorded the coast in its maps, but indigenous communities already knew, used and governed these lands. Discovery reflects the expedition’s perspective, not an empty territory."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-indigenous-populations"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJPC99B3KM0FD4SF6Q",
+			"atom_uri": "urn:zam:atom:01M96CJWZJPC99B3KM0FD4SF6Q",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-commonwealth",
+			"title": "From empire to Commonwealth",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-commonwealth",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJWZB57WNJGEQQTGG9",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ61HM5E2MYVC8Q3VJ",
+					"slug": "e11-commonwealth-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a defensible description of the modern Commonwealth?",
+					"concept": "A voluntary association of sovereign states shaped by imperial history.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A voluntary association of sovereign states shaped by imperial history.",
+							"The official name of direct British rule today."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-commonwealth"
+				},
+				{
+					"id": "01M96CJWZJ1W1C3DQJ67RJA8QT",
+					"slug": "e11-commonwealth-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a debate criterion for cooperation today.",
+					"concept": "Organisation, Souveränität und koloniales Erbe trennen. Freiwilligkeit ist real; sie löscht historische Machtansprüche und Erinnerungskonflikte nicht.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask whether policies include consent, equal representation and historical harm as well as economic cooperation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-commonwealth"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ35ESXRFG5SSRRSTJ",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ35ESXRFG5SSRRSTJ",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-canada-postcolonial",
+			"title": "Canada: reconciliation and voice",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-canada-postcolonial",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJPC99B3KM0FD4SF6Q",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJYM30REN86ZY0AEAA",
+					"slug": "e11-canada-postcolonial-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which policy supports reconciliation concretely?",
+					"concept": "Connect historical truth with rights, participation and policy change.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Connect historical truth with rights, participation and policy change.",
+							"Use only one official summary."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-canada-postcolonial"
+				},
+				{
+					"id": "01M96CJWZJ2K1DNNVSBNX96DH4",
+					"slug": "e11-canada-postcolonial-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Define a criterion for meaningful reconciliation policy.",
+					"concept": "Kanada postkolonial: First Nations, Inuit und Métis; Verträge und Residential Schools; truth + rights + participation; keine homogene Erfahrung behaupten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "It should include affected groups in decisions, name harms and treaty rights, publish responsibility and next steps, and allow independent criticism."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-canada-postcolonial"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ6JBQ7BC6XD51792H",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ6JBQ7BC6XD51792H",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-india-postcolonial",
+			"title": "India: independence and partition",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-india-postcolonial",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ35ESXRFG5SSRRSTJ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ77Z421NFS89BCPDA",
+					"slug": "e11-india-postcolonial-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is 1947 more than independence?",
+					"concept": "Because partition, displacement and violence shaped freedom for millions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because partition, displacement and violence shaped freedom for millions.",
+							"Because no political change happened."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-india-postcolonial"
+				},
+				{
+					"id": "01M96CJWZJCQN8S9N3NYQBPWSQ",
+					"slug": "e11-india-postcolonial-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare speech, map and oral history.",
+					"concept": "1947 = Unabhängigkeit und Partition; Souveränität, Grenze, Flucht und Gewalt gemeinsam untersuchen. Staatsrede, Karte und Erinnerung ergänzen sich.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The speech states official aims, the map visualises borders and the oral history conveys fear and movement. None alone represents the whole event."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-india-postcolonial"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ5TN1A92JKYQ3WYE1",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ5TN1A92JKYQ3WYE1",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-south-africa",
+			"title": "South Africa: settler rule and resistance",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-south-africa",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ6JBQ7BC6XD51792H",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJXN05JKSX2D1CGRFY",
+					"slug": "e11-south-africa-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a balanced reading after 1994?",
+					"concept": "Political transformation was decisive while spatial and economic inequality still require analysis.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Political transformation was decisive while spatial and economic inequality still require analysis.",
+							"All inequality ended on election day."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-south-africa"
+				},
+				{
+					"id": "01M96CJWZJBPNGTF55XJ3FVV3C",
+					"slug": "e11-south-africa-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Interpret a housing map without turning it into a statistic.",
+					"concept": "Siedlung und Rassengesetze → Widerstand → Demokratie 1994 → wirtschaftliche und räumliche Nachwirkung. Wandel nicht als plötzliches Ende darstellen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask who controls land and services and how older planning shapes access. The map reveals patterns, but it cannot prove every household experience."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-south-africa"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJBSTKNWBGN4X8YZDK",
+			"atom_uri": "urn:zam:atom:01M96CJWZJBSTKNWBGN4X8YZDK",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-black-lives-matter",
+			"title": "Black Lives Matter in 2020",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-black-lives-matter",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ5TN1A92JKYQ3WYE1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJTR389TA28T8BHCMR",
+					"slug": "e11-black-lives-matter-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is required for a responsible analysis of the protests?",
+					"concept": "Connect local context, evidence, demands and media distribution.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Connect local context, evidence, demands and media distribution.",
+							"Treat one viral clip as the whole movement."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-black-lives-matter"
+				},
+				{
+					"id": "01M96CJWZJ1P8KVZBFKV6820EY",
+					"slug": "e11-black-lives-matter-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain how a global hashtag can show solidarity and erase difference.",
+					"concept": "BLM 2020: Ereignis → lokale Geschichte → Forderungen → Vernetzung → mediale Darstellung. Clip oder Hashtag nicht mit Bewegung oder Gesamtargument gleichsetzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A hashtag lowers access barriers and makes transnational support visible. It can also compress different laws, histories and demands into one slogan."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-black-lives-matter"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJE1PYETD9MXWJG0SA",
+			"atom_uri": "urn:zam:atom:01M96CJWZJE1PYETD9MXWJG0SA",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-postcolonial-hybridity",
+			"title": "Postcolonial perspectives and hybridity",
+			"domain": "englisch/postcolonial",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-postcolonial-hybridity",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJBSTKNWBGN4X8YZDK",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "postcolonial",
+					"topic_title": "Empire and postcolonial worlds"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJKZZ6H3837PZ80CKM",
+					"slug": "e11-postcolonial-hybridity-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the central postcolonial literary concept introduced by Homi K. Bhabha describing the dynamic blending and cross-fertilisation of different cultural identities in migration societies?",
+					"concept": "Cultural Hybridity / The Third Space (the emergence of new, mixed cultural identities that challenge rigid binary concepts of 'us' vs. 'them')",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Cultural Hybridity (The Third Space)",
+							"Strict Assimilation"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-postcolonial-hybridity",
+					"replaces": [
+						"01K8GBD0000000000000000J03"
+					]
+				},
+				{
+					"id": "01M96CJWZJTM7KDRPWKJN1CRQQ",
+					"slug": "e11-postcolonial-hybridity-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Apply hybridity to a migration character without fixing identity.",
+					"concept": "Single story = stereotype Reduktion; writing back = Gegenperspektive und Agency; hybridity/Third Space = dynamische Vermischung jenseits starrer Binaritäten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The character speaks a family language at home and English publicly, while mixing food and music in a café. The Third Space is this changing interaction, not a permanent label."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-postcolonial-hybridity"
+				},
+				{
+					"id": "01M96CJWZJDYNVQQZ07SBB0548",
+					"slug": "e11-postcolonial-hybridity-composite",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Analyse the history of the British Empire and central concepts of modern postcolonial literature: 1. The British Empire & Decolonisation:   * 'The Empire on which the sun never set': Imperial expansion, colonial exploitation, Eurocentric civilising mission ('The White Man's Burden' – Rudyard Kipling).   * Decolonisation post-WWII: Indian Independence (1947: Gandhi's non-violence, Partition into India and Pakistan), Wind of Change in Africa (1950s/60s).   * The Commonwealth of Nations: Voluntary association of 56 independent member states promoting democracy and economic ties, 2. Postcolonial Literary Perspectives:   * Writing Back to the Centre: Challenging colonial stereotypes in European literature (e.g. Chinua Achebe's Things Fall Apart [1958] reclaiming Nigerian Igbo history vs. Joseph Conrad's Heart of Darkness).   * Chimamanda Ngozi Adichie ('The Danger of a Single Story'): Critique of reducing complex cultures to one-dimensional Western clichés of poverty or conflict, 3. Migration and Modern Multicultural Identity in the UK:   * The Windrush Generation (1948): Caribbean immigrants invited to rebuild post-war Britain; experiences of racism, institutional discrimination, and cultural contributions.   * Diaspora & Identity: The feeling of displacement ('unhomeliness'), negotiating between ancestral heritage and British citizenship in contemporary multicultural cities (e.g. Zadie Smith: White Teeth).",
+					"concept": "Postcolonial Studies 11: British Empire & Decolonisation (India 1947, Commonwealth); 'Writing Back' (Chinua Achebe Things Fall Apart); Adichie (Danger of a Single Story); Migration to the UK (Windrush Generation 1948, Hybridity, Diaspora, Zadie Smith).",
+					"sample_solution": "1. The British Empire and Its Historical Aftermath: - Colonial Era: At its peak in the 1920s, the British Empire spanned nearly a quarter of the globe's land surface and population (« The Empire on which the sun never set »). - Ideological Justification:   * Cloaked in the racist notion of the « White Man's Burden » (civilising the 'primitive' natives) while systematically extracting raw materials and establishing global trade dominance. - Decolonisation:   * Accelerated rapidly following the devastation of World War II:     - 1947: Independence of India and traumatic Partition into India and Pakistan.     - 1950s–1960s: The « Wind of Change » swept through Africa (Ghana, Nigeria, Kenya gaining independence). - The Commonwealth of Nations:   * A voluntary intergovernmental association of 56 sovereign member nations (mostly former British territories), committed to democracy, human rights, and sustainable development. 2. Postcolonial Literature and Theory: - 1. 'Writing Back to the Centre' (Salman Rushdie / Bill Ashcroft):   * Postcolonial authors reclaim their indigenous histories, languages, and cultural dignity, dismantling Eurocentric representations in traditional English canons.   * Chinua Achebe – Things Fall Apart (1958):     - Depicts the complex social fabric, oral traditions, and religious customs of the Igbo people in pre-colonial Nigeria before the destructive arrival of British missionaries and colonial administrators. - 2. Chimamanda Ngozi Adichie – The Danger of a Single Story (2009):   * Warns that viewing a continent (such as Africa) through a single narrative of catastrophe, poverty, or helplessness creates stereotypes that rob people of their full humanity and agency. 3. Migration, Hybridity and the Multicultural UK: - The Windrush Generation (1948):   * The arrival of the HMT Empire Windrush carrying hundreds of Caribbean citizens invited by the British government to help reconstruct post-war infrastructure and the newly founded NHS. Despite facing overt hostility, they irrevocably transformed British culture, music, and food. - Key Concepts of Diaspora:   * Cultural Hybridity (Homi Bhabha): Rejection of static, essentialist ideas of cultural purity. Identity in globalised societies is forged in a fluid 'Third Space' where different traditions merge to create new forms of belonging.   * Multicultural Britain Today: Exemplified by contemporary authors like Zadie Smith (White Teeth) or Hanif Kureishi, exploring the humorous and painful negotiations of identity, generational clashes, and racism experienced by second- and third-generation immigrants in cosmopolitan London.",
+					"materiality": "cosmetic",
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-postcolonial-hybridity",
+					"replaces": [
+						"01K8GBD0000000000000000J04"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJQNNY0EHXZRKFK9NB",
+			"atom_uri": "urn:zam:atom:01M96CJWZJQNNY0EHXZRKFK9NB",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-city-profile",
+			"title": "Read a world city in layers",
+			"domain": "englisch/world-cities",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-profile",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJE1PYETD9MXWJG0SA",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "world-cities",
+					"topic_title": "Life in a world city"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJJCQR9B521G14MTRB",
+					"slug": "e11-city-profile-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why can one map not explain a world city?",
+					"concept": "A map selects one spatial variable and hides others.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A map selects one spatial variable and hides others.",
+							"Cities have no geographical structure."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-profile"
+				},
+				{
+					"id": "01M96CJWZJJKXW1AABXD6YGVV3",
+					"slug": "e11-city-profile-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a comparison without current statistics.",
+					"concept": "Weltstadt = Netzwerk aus Raum, Wirtschaft, Kultur, Migration, Infrastruktur und Politik. Karten kombinieren, nicht eine Kennzahl verabsolutieren.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Compare official planning aims, a transport-access map and a resident account. Avoid invented percentages or rankings."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-profile"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJF09J864T0887WH4D",
+			"atom_uri": "urn:zam:atom:01M96CJWZJF09J864T0887WH4D",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-urban-development",
+			"title": "How cities change",
+			"domain": "englisch/world-cities",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-urban-development",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJQNNY0EHXZRKFK9NB",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "world-cities",
+					"topic_title": "Life in a world city"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJQFTK69NB0KY4KP80",
+					"slug": "e11-urban-development-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does gentrification describe?",
+					"concept": "Investment and rising costs can create displacement pressure.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Investment and rising costs can create displacement pressure.",
+							"Any renovation without social effects."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-urban-development"
+				},
+				{
+					"id": "01M96CJWZJQ79PSSZAE82QJVAB",
+					"slug": "e11-urban-development-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Choose a planning compromise for affected groups.",
+					"concept": "Erneuerung nach Nutzung, Kosten, Zugang und Beteiligung beurteilen. Gentrification = Aufwertung + mögliche Verdrängungswirkung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Preserve affordable units, restore the school and reserve public space. Add resident participation and a funding plan."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-urban-development"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJMAMTHEY8QZ5JCWQW",
+			"atom_uri": "urn:zam:atom:01M96CJWZJMAMTHEY8QZ5JCWQW",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-city-economy-culture",
+			"title": "Money and culture in a world city",
+			"domain": "englisch/world-cities",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-economy-culture",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJF09J864T0887WH4D",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "world-cities",
+					"topic_title": "Life in a world city"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJQ8GB26FKXC3CFXB9",
+					"slug": "e11-city-economy-culture-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a broad cultural analysis?",
+					"concept": "It includes institutions, neighbourhood practice, labour and audience access.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It includes institutions, neighbourhood practice, labour and audience access.",
+							"It counts only famous premieres."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-economy-culture"
+				},
+				{
+					"id": "01M96CJWZJGFT785WY0DJ6GJZ2",
+					"slug": "e11-city-economy-culture-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare a major venue with a neighbourhood workshop.",
+					"concept": "Sichtbare Institutionen, unsichtbare Arbeit, lokale communities und Zugang zusammendenken. Wert ist mehr als Umsatz oder Aufmerksamkeit.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The venue attracts investment and visitors; the workshop builds local skill and trust. Use scale and inclusion as criteria, not money alone."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-economy-culture"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ6E60NX6FAAPVT271",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ6E60NX6FAAPVT271",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-transport-security",
+			"title": "Mobility, safety and public space",
+			"domain": "englisch/world-cities",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-transport-security",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJMAMTHEY8QZ5JCWQW",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "world-cities",
+					"topic_title": "Life in a world city"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJSZ99W9B2FYZWE6PA",
+					"slug": "e11-transport-security-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which transport review question is most useful?",
+					"concept": "Who gains access and who faces a new barrier?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Who gains access and who faces a new barrier?",
+							"Is the camera visible?"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-transport-security"
+				},
+				{
+					"id": "01M96CJWZJ822E63RWXG2YWC2A",
+					"slug": "e11-transport-security-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Design a safer late station without losing access.",
+					"concept": "Mobilität = Erreichbarkeit, Kosten, Barrierefreiheit und Sicherheit. Maßnahme, Ziel und unbeabsichtigte Wirkung trennen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Keep a barrier-free route open, use staff visibility and clear signs, limit camera retention and test whether incidents fall without more exclusion."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-transport-security"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJVR2ZW32NZGKZJG6N",
+			"atom_uri": "urn:zam:atom:01M96CJWZJVR2ZW32NZGKZJG6N",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-city-inequality",
+			"title": "Who can live in the city?",
+			"domain": "englisch/world-cities",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-inequality",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ6E60NX6FAAPVT271",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "world-cities",
+					"topic_title": "Life in a world city"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJX58Z0NVCEE0TE2DT",
+					"slug": "e11-city-inequality-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What strengthens inequality analysis?",
+					"concept": "Compare access, costs and beneficiaries across sources.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Compare access, costs and beneficiaries across sources.",
+							"Use one luxury flat as proof for every household."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-inequality"
+				},
+				{
+					"id": "01M96CJWZJRG6MG3YFN5DE4V7P",
+					"slug": "e11-city-inequality-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Comment on a district described as improved but expensive.",
+					"concept": "Soziale Gegensätze räumlich und mehrdimensional lesen. Wohnen, Einkommen, Mobilität, Dienste und Umwelt mit Perspektivwechsel koppeln.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Investment may add buildings and space, but it is incomplete if residents cannot remain. Judge with affordable homes, transport and participation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-city-inequality"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ5FC0BT613TNFDWVQ",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ5FC0BT613TNFDWVQ",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-midlands-industrialisation",
+			"title": "Industry reshapes the Midlands",
+			"domain": "englisch/global",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-midlands-industrialisation",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJVR2ZW32NZGKZJG6N",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "global",
+					"topic_title": "Industry, globe and digital age"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ9YRX893TFBHD9MXZ",
+					"slug": "e11-midlands-industrialisation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What captures industrialisation best?",
+					"concept": "Technical change connected with work, urban growth and environmental cost.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Technical change connected with work, urban growth and environmental cost.",
+							"A list of machines."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-midlands-industrialisation"
+				},
+				{
+					"id": "01M96CJWZJ8MMGC188PQEXN84G",
+					"slug": "e11-midlands-industrialisation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan an industrial exhibition.",
+					"concept": "Industrialisierung = Technik + Energie + Verkehr + Arbeit + Stadt + Umwelt. Nutzen und Kosten mit Akteuren erklären.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Show a tool, a shift record and a canal map. Ask who received the wealth and who carried bodily and environmental costs."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-midlands-industrialisation"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJXNQJDE2BT0JW1Z97",
+			"atom_uri": "urn:zam:atom:01M96CJWZJXNQJDE2BT0JW1Z97",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-globalisation",
+			"title": "Globalisation has several routes",
+			"domain": "englisch/global",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-globalisation",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ5FC0BT613TNFDWVQ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "global",
+					"topic_title": "Industry, globe and digital age"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ3ZPSSHPMXZ6ZSSR8",
+					"slug": "e11-globalisation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which model shows globalisation well?",
+					"concept": "A connected production chain with rules, labour, transport and consumption.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A connected production chain with rules, labour, transport and consumption.",
+							"One isolated country."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-globalisation"
+				},
+				{
+					"id": "01M96CJWZJ80HH7R9W7DCS2YC9",
+					"slug": "e11-globalisation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Judge the claim that online shopping makes the world equal.",
+					"concept": "Globalisierung = Verflechtung von Gütern, Kapital, Arbeit, Daten und Kultur. Kette, Regeln, Macht, Umwelt und Verteilung analysieren.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask who gains access, whose labour is visible, which rules protect work and who carries transport costs. Availability alone does not prove equality."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-globalisation"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJRTDD8CZA8RD3QZRK",
+			"atom_uri": "urn:zam:atom:01M96CJWZJRTDD8CZA8RD3QZRK",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-california-digital",
+			"title": "California and the digital economy",
+			"domain": "englisch/global",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-california-digital",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJXNQJDE2BT0JW1Z97",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "global",
+					"topic_title": "Industry, globe and digital age"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJMTWJ82SCQHJQKAW8",
+					"slug": "e11-california-digital-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is an app interface incomplete?",
+					"concept": "It hides labour, data, infrastructure and risk behind convenience.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It hides labour, data, infrastructure and risk behind convenience.",
+							"Digital tools cannot connect people."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-california-digital"
+				},
+				{
+					"id": "01M96CJWZJ5E0R22J29NER66H8",
+					"slug": "e11-california-digital-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare a promo with a worker interview.",
+					"concept": "Digitalökonomie = Interface + Arbeit + Daten + Infrastruktur + Kapital + Regeln. Nutzerkomfort und Standortmythos von Verteilung trennen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The promo shows speed; the interview shows unstable time and risk. A missing question is independent evidence on long-term pay and data practice."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-california-digital"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ5APFSRD8CQ7CBG3Y",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ5APFSRD8CQ7CBG3Y",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-ai-digital-world",
+			"title": "AI: potential, error and responsibility",
+			"domain": "englisch/global",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ai-digital-world",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJRTDD8CZA8RD3QZRK",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "global",
+					"topic_title": "Industry, globe and digital age"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJGFVHKPX8QRK60JDQ",
+					"slug": "e11-ai-digital-world-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes AI use responsible?",
+					"concept": "Clear purpose, error checks, human review and an appeal route.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Clear purpose, error checks, human review and an appeal route.",
+							"Automated output is always objective."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ai-digital-world"
+				},
+				{
+					"id": "01M96CJWZJAQCBQJ33HZCYHSHE",
+					"slug": "e11-ai-digital-world-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a policy for a school research project.",
+					"concept": "KI = Werkzeug mit Zweck und Grenzen. Daten + Ziel + Kontext können Bias erzeugen. Prüfen, dokumentieren, entscheiden und Einspruch ermöglichen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Name the task, enter no private learner text, verify claims, record corrections and keep the student responsible for the final analysis."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-ai-digital-world"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ4Y7TJRRCPK3X6C50",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ4Y7TJRRCPK3X6C50",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-world-englishes",
+			"title": "World Englishes, Globish and belonging",
+			"domain": "englisch/global",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-englishes",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ5APFSRD8CQ7CBG3Y",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "global",
+					"topic_title": "Industry, globe and digital age"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJR19CNCYZD6DF50HZ",
+					"slug": "e11-world-englishes-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do the two concepts differ?",
+					"concept": "World Englishes focuses on varieties and identity; Globish on contact function.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"World Englishes focuses on varieties and identity; Globish on contact function.",
+							"World Englishes has no grammar."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-englishes"
+				},
+				{
+					"id": "01M96CJWZJD1HSFWNVSH3M03A2",
+					"slug": "e11-world-englishes-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Create three repair strategies for an international meeting.",
+					"concept": "World Englishes = regionale Varietät und Identität. Globish = funktionale Verständigung. Intelligibility durch Anpassung, nicht Akzentverbot.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Paraphrase the term, ask the speaker to confirm it and write one shared definition in the minutes. This clarifies without erasing identity."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-world-englishes"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ36TB6CPVM06YG2ME",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ36TB6CPVM06YG2ME",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-news-fact-check",
+			"title": "Verify an interactive news story",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-news-fact-check",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ4Y7TJRRCPK3X6C50",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ4T99VYVRAW8Y4NW3",
+					"slug": "e11-news-fact-check-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the strongest first check?",
+					"concept": "Verify original source, date, baseline and an independent report.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verify original source, date, baseline and an independent report.",
+							"Share it because the design is professional."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-news-fact-check"
+				},
+				{
+					"id": "01M96CJWZJVV38NP04S9G64J64",
+					"slug": "e11-news-fact-check-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite the sensational headline without invented data.",
+					"concept": "Quelle, Datum, Baseline, Evidenz und Korrektur prüfen. Bericht, Kommentar und Werbung trennen; Design und emotional bias untersuchen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A one-week measure changed; the trend is uncertain until the full dataset and baseline are available. The advocacy source needs independent comparison."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-news-fact-check"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJSTWCA2A65Q4FQGE1",
+			"atom_uri": "urn:zam:atom:01M96CJWZJSTWCA2A65Q4FQGE1",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-implicit-analysis",
+			"title": "Read between the lines precisely",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-implicit-analysis",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ36TB6CPVM06YG2ME",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ0XJYJ5SKYD7RTMCT",
+					"slug": "e11-implicit-analysis-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which wording marks a cautious inference?",
+					"concept": "The phrase may imply that access remains incomplete.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The phrase may imply that access remains incomplete.",
+							"The phrase proves every travel problem."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-implicit-analysis"
+				},
+				{
+					"id": "01M96CJWZJJY00W2QY770DNNVP",
+					"slug": "e11-implicit-analysis-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Give two readings of an open ending and choose one.",
+					"concept": "Beobachtung → Deutung → Grenze. May imply oder suggests statt beweisen; offene Stellen mit Alternativen prüfen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The line may mean acceptance or postponed choice. Earlier closed exits support hesitation, but the text does not confirm a final decision."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-implicit-analysis"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJXTWM0CNFBZMNM7Y1",
+			"atom_uri": "urn:zam:atom:01M96CJWZJXTWM0CNFBZMNM7Y1",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-lit-film-music",
+			"title": "Compare story, film and song",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-lit-film-music",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJSTWCA2A65Q4FQGE1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ7066F9RR9JYP0FHM",
+					"slug": "e11-lit-film-music-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a cross-media comparison precise?",
+					"concept": "Compare theme, medium-specific device and audience effect.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Compare theme, medium-specific device and audience effect.",
+							"Only list the common topic."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-lit-film-music"
+				},
+				{
+					"id": "01M96CJWZJ0Q3GDBYDKDT9CVJZ",
+					"slug": "e11-lit-film-music-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Reflect on which representation moved you and why context matters.",
+					"concept": "Vergleich = Thema + spezifisches Mittel + Wirkung. Emotion erklären und eigene kulturelle Position reflektieren.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The film moved me through travel imagery. My stable-housing experience shapes that reaction; another experience could make the repeated empty room more powerful."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-lit-film-music"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJSGJKA4NTS3TRPT84",
+			"atom_uri": "urn:zam:atom:01M96CJWZJSGJKA4NTS3TRPT84",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-comment-register",
+			"title": "Comment with logic and cohesion",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-comment-register",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJXTWM0CNFBZMNM7Y1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJES5PJN1218W9WFD3",
+					"slug": "e11-comment-register-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses a bounded conclusion?",
+					"concept": "The park adds value, provided that residents retain access.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The park adds value, provided that residents retain access.",
+							"The park solves every city problem."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-comment-register"
+				},
+				{
+					"id": "01M96CJWZJA88EH5V080BVAYS5",
+					"slug": "e11-comment-register-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a formal comment on AI in schools.",
+					"concept": "These + Kriterium + Beleg + Einwand + begrenztes Fazit. Linking words zeigen Logik; Hedges verhindern Overclaim.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Thesis: use should be transparent and limited. Criteria: privacy and verifiability. Counterargument: speed helps feedback. Response: speed counts only if output and data remain controlled."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-comment-register"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJC1W8PEC7R4P8HFTW",
+			"atom_uri": "urn:zam:atom:01M96CJWZJC1W8PEC7R4P8HFTW",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-creative-vlog",
+			"title": "Create a responsible vlog or explainer",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-creative-vlog",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJSGJKA4NTS3TRPT84",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ6S1QN9XRTZMNM893",
+					"slug": "e11-creative-vlog-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What belongs in a creative explainer?",
+					"concept": "Purpose, verified claim, perspective and source transparency.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Purpose, verified claim, perspective and source transparency.",
+							"Only emotional music."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-creative-vlog"
+				},
+				{
+					"id": "01M96CJWZJT7KWRTBPSCME8FKZ",
+					"slug": "e11-creative-vlog-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an ethical check for a protest vlog.",
+					"concept": "Medium nach Aussage wählen. Zweck + Beleg + Perspektive + Ablauf + Quelle. Simulation markieren, Statistik nicht erfinden.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Verify location and date, distinguish reporter and participant, ask permission, avoid decontextualised shock footage and never imply one clip is the whole movement."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-creative-vlog"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJFS13GCHMK2S9QKJH",
+			"atom_uri": "urn:zam:atom:01M96CJWZJFS13GCHMK2S9QKJH",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-film-analysis",
+			"title": "Analyse a film sequence",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-film-analysis",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJC1W8PEC7R4P8HFTW",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and fact-check"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJMD9WKQHBWWBQ05PE",
+					"slug": "e11-film-analysis-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a careful film analysis?",
+					"concept": "Name the observable device, scene context and a bounded effect.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Name the observable device, scene context and a bounded effect.",
+							"Every low angle proves power."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-film-analysis"
+				},
+				{
+					"id": "01M96CJWZJRP61EFR00DKHQNQM",
+					"slug": "e11-film-analysis-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan an alternative that gives the worker agency.",
+					"concept": "Kamera + Übergang + Schnitt + Ton → Wirkung. Mittel beobachten, Deutung begründen und nicht aus einem Bild absolut ableiten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Cut to a union meeting chosen on a phone, end with a decision note rather than success, and keep some city sound to preserve uncertainty."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-film-analysis"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJV57ZXD1E6QHF49R3",
+			"atom_uri": "urn:zam:atom:01M96CJWZJV57ZXD1E6QHF49R3",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-dystopian-future",
+			"title": "Read a dystopian warning",
+			"domain": "englisch/future",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-dystopian-future",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJFS13GCHMK2S9QKJH",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "future",
+					"topic_title": "Visions of the future"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ6BMCYB1WY6ZN1HHB",
+					"slug": "e11-dystopian-future-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes dystopia analytically useful?",
+					"concept": "It extends a present tendency into a coherent warning system.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It extends a present tendency into a coherent warning system.",
+							"It predicts one exact date."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-dystopian-future"
+				},
+				{
+					"id": "01M96CJWZJSGYRY86EF3KF3JDJ",
+					"slug": "e11-dystopian-future-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an ending with an ethical question.",
+					"concept": "Dystopie = Trend + Systemregel + begrenzte Perspektive + Warnfrage. Als Gegenwartsanalyse, nicht Prognose lesen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A panel sees hundreds of missing-record cases and calls for a public vote on whether data absence may remove rights. Technology does not settle the issue."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-dystopian-future"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJZNGYGFJJ5ZEHJ0MB",
+			"atom_uri": "urn:zam:atom:01M96CJWZJZNGYGFJJ5ZEHJ0MB",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-technology-futures",
+			"title": "Imagine technology with trade-offs",
+			"domain": "englisch/future",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-technology-futures",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJV57ZXD1E6QHF49R3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "future",
+					"topic_title": "Visions of the future"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ6MF9D04618QD8RC6",
+					"slug": "e11-technology-futures-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What belongs in a credible future scenario?",
+					"concept": "Assumption, effect, failure case and fallback.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Assumption, effect, failure case and fallback.",
+							"A promise that nothing fails."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-technology-futures"
+				},
+				{
+					"id": "01M96CJWZJB6RKS13ZZYV8J2A1",
+					"slug": "e11-technology-futures-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare past, present and proposed transport.",
+					"concept": "Zukunft = Ziel + Annahme + Wirkung + Risikosignal + Fallback. Zugang, Vergangenheit und Verantwortung mitdenken.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Past fixed timetables reduced uncertainty. Present live data improves updates. Future responsive routes help only if equality and offline service remain."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-technology-futures"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJYQVH6M3DXFYTGYR2",
+			"atom_uri": "urn:zam:atom:01M96CJWZJYQVH6M3DXFYTGYR2",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-social-cultural-change",
+			"title": "Future culture: continuity and change",
+			"domain": "englisch/future",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-social-cultural-change",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJZNGYGFJJ5ZEHJ0MB",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "future",
+					"topic_title": "Visions of the future"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ70ZM52RMCF6WB5G4",
+					"slug": "e11-social-cultural-change-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What creates convincing cultural future?",
+					"concept": "Change and continuity are negotiated through people, practices and access.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Change and continuity are negotiated through people, practices and access.",
+							"Everyone adopts one behaviour."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-social-cultural-change"
+				},
+				{
+					"id": "01M96CJWZJ06B5KMX3EQF0Q0GX",
+					"slug": "e11-social-cultural-change-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Add a 20-year change with one continuity.",
+					"concept": "Kulturelle Zukunft = Wandel + Kontinuität + Zugang + Zugehörigkeit. Generation differenzieren, Technik nicht mit sozialer Praxis gleichsetzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In 2046 booking uses several languages and remains available offline. Continuity: a shared weekly table. Conflict: anonymity versus long-term community bonds."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-social-cultural-change"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJEGQ9G2HPYHB5QJG3",
+			"atom_uri": "urn:zam:atom:01M96CJWZJEGQ9G2HPYHB5QJG3",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-political-futures",
+			"title": "Compare political futures",
+			"domain": "englisch/future",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-political-futures",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJYQVH6M3DXFYTGYR2",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "future",
+					"topic_title": "Visions of the future"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ9EGZTBZ2882KHPHX",
+					"slug": "e11-political-futures-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a political future comparison useful?",
+					"concept": "Use shared criteria and explain how history shapes values.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Use shared criteria and explain how history shapes values.",
+							"Rank one model as natural."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-political-futures"
+				},
+				{
+					"id": "01M96CJWZJFMS2KG0XPAQPD6GK",
+					"slug": "e11-political-futures-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a role discussion and neutral synthesis.",
+					"concept": "Politische Zukunft = Werte + Institution + Verfahren + Akteure. Gleiche Kriterien und historische Erfahrungen sichtbar machen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Refugee: emergency action can protect now. Activist: review prevents permanence. Shared rule: action should be immediate, time-limited and appealable."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-political-futures"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJ9C0146EPSYGWVVC3",
+			"atom_uri": "urn:zam:atom:01M96CJWZJ9C0146EPSYGWVVC3",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-learning-plan",
+			"title": "Evaluate and improve your English",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-learning-plan",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJEGQ9G2HPYHB5QJG3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "methods",
+					"topic_title": "Make learning work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJRESDZCH005HHZ53B",
+					"slug": "e11-learning-plan-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What belongs in an error log?",
+					"concept": "Error, correction, reason, rule and new test.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Error, correction, reason, rule and new test.",
+							"Only the grade."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-learning-plan"
+				},
+				{
+					"id": "01M96CJWZJZKHVA701VA2279X7",
+					"slug": "e11-learning-plan-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a four-week presentation cycle with evidence.",
+					"concept": "Selbstevaluation = Kriterium + Probe + Beleg. Fehlerlog = Fehler + Korrektur + Ursache + Regel + Wiederholung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Week 1 keyword talk, week 2 signposts and focus, week 3 partner questions, week 4 repeat and compare structure, evidence and repair."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-learning-plan"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJAR05KCD83YJXJXRQ",
+			"atom_uri": "urn:zam:atom:01M96CJWZJAR05KCD83YJXJXRQ",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-note-making",
+			"title": "Make notes that fit the task",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-note-making",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJ9C0146EPSYGWVVC3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "methods",
+					"topic_title": "Make learning work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJYFK4V0J26XBP1PM5",
+					"slug": "e11-note-making-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should later-use notes preserve?",
+					"concept": "Structure, evidence, source position and open questions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Structure, evidence, source position and open questions.",
+							"Every sentence in order."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-note-making"
+				},
+				{
+					"id": "01M96CJWZJCATYWKG6DJ8Q46E8",
+					"slug": "e11-note-making-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Design a note layout for two city sources.",
+					"concept": "Behauptung + Beleg + Quelle/Position + eigene Frage. Note taking im Ereignis, note making danach; Symbole eindeutig halten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Columns: source and position, claim, evidence, limitation and comparison. Omit material that cannot answer the criteria."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-note-making"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJGJS7KDBKN4S3CZJ3",
+			"atom_uri": "urn:zam:atom:01M96CJWZJGJS7KDBKN4S3CZJ3",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-authentic-sources",
+			"title": "Use authentic encounters and sources",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-authentic-sources",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJAR05KCD83YJXJXRQ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "methods",
+					"topic_title": "Make learning work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJ2ERQB7JTWY0FC40X",
+					"slug": "e11-authentic-sources-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How should project sources be selected?",
+					"concept": "Match each question to a source type and record purpose and limitation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Match each question to a source type and record purpose and limitation.",
+							"Use the first result for every part."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-authentic-sources"
+				},
+				{
+					"id": "01M96CJWZJ2VP0A8M89REDDYS0",
+					"slug": "e11-authentic-sources-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a 90-minute authentic encounter.",
+					"concept": "Begegnung: Zweck + Material + Nachbereitung + Reflexion. Quelle: Frage + Quellenart + Zweck + Grenze + Beleg.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Before: purpose and key terms. During: gist, detail and variety. After: verify one claim and reflect on adaptation to register or accent."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-authentic-sources"
+				}
+			]
+		},
+		{
+			"id": "01M96CJWZJY1M6QCNXHJE9SG8Z",
+			"atom_uri": "urn:zam:atom:01M96CJWZJY1M6QCNXHJE9SG8Z",
+			"namespace": "zam-academy-englisch-gymnasium-11",
+			"slug": "e11-topic-vocabulary",
+			"title": "Build networks of topic words",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-topic-vocabulary",
+			"prerequisites": [
+				{
+					"atom_id": "01M96CJWZJGJS7KDBKN4S3CZJ3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieses Lernpfads auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-11",
+					"topic_code": "methods",
+					"topic_title": "Make learning work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M96CJWZJZSNQ8H0TA88WREB6",
+					"slug": "e11-topic-vocabulary-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which phrase marks cautious interpretation?",
+					"concept": "The contrast suggests a gap between policy and access.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The contrast suggests a gap between policy and access.",
+							"The contrast absolutely proves everything."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-topic-vocabulary"
+				},
+				{
+					"id": "01M96CJWZJRER0RDSEQ17QK3GW",
+					"slug": "e11-topic-vocabulary-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Design a digital vocabulary card.",
+					"concept": "Wortfamilie + Kollokation + Gegensatz + Beispielsatz. Funktionswortschatz markiert Aussagekraft; digitale Sammlung durch Quellen und Anwendung prüfen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Term: gentrification. Context: rising value and rent can create displacement pressure. Add pronunciation, checked source and a warning not to label every renovation as gentrification."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-11/#lesson=e11-topic-vocabulary"
+				}
+			]
+		}
+	]
+}

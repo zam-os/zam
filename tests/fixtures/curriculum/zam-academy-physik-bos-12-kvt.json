@@ -1,0 +1,4753 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-bos-12",
+  "version": "2026.12.0",
+  "title": "Physik 12 Berufsoberschule (ZAM Academy)",
+  "description": "Physik der bayerischen Berufsoberschule für Technik und ABU. Jede Karte verlinkt auf die passende Lektion.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-13T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-bos-12/",
+      "checked": "2026-12-13",
+      "label": "ZAM Academy · Physik 12 Berufsoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/t",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS · Physik 12 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/abu",
+      "checked": "2026-12-13",
+      "label": "LehrplanPLUS · Physik 12 (ABU)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9QP3Y5XFWBBPJ74DNBGHRSE",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5XFWBBPJ74DNBGHRSE",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-stroboskop",
+      "title": "Stroboskopbilder auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-stroboskop",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viele Zeitintervalle liegen zwischen sechs aufeinanderfolgenden Blitzen?",
+          "concept": "Fünf.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fünf.",
+              "Sechs."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5ZWDQ3VQTBK0JT2THP",
+          "slug": "phbos12-bw-stroboskop-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-stroboskop",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum muss man vor dem Ablesen eines Stroboskopbildes ein Bezugssystem festlegen?",
+          "concept": "Weil erst dadurch feststeht, welcher Wert zu welchem Ort gehört und in welche Richtung die Ortsänderung positiv zählt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil erst dadurch feststeht, welcher Wert zu welchem Ort gehört und in welche Richtung die Ortsänderung positiv zählt.",
+              "Weil das Bild ohne Bezugssystem unscharf würde."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5ZW14R9JYRXAEA4FWD",
+          "slug": "phbos12-bw-stroboskop-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-stroboskop",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Wagen fährt geradeaus. Drei aufeinanderfolgende Blitze im Abstand von je 0,04 s zeigen ihn bei 0 m, 0,60 m und 1,20 m. Berechne das mittlere Tempo in beiden Intervallen. Beweist das Bild eine gleichförmige Bewegung?",
+          "concept": "In jedem Intervall legt der Wagen 0,60 m in 0,04 s zurück. Das mittlere Tempo beträgt jeweils 0,60 m / 0,04 s = 15 m/s. Das passt zu einer gleichförmigen Bewegung. Zwischen den Blitzen könnte der Wagen aber schneller und wieder langsamer geworden sein.",
+          "sample_solution": "In jedem Intervall legt der Wagen 0,60 m in 0,04 s zurück. Das mittlere Tempo beträgt jeweils 0,60 m / 0,04 s = 15 m/s. Das passt zu einer gleichförmigen Bewegung. Zwischen den Blitzen könnte der Wagen aber schneller und wieder langsamer geworden sein.",
+          "id": "01M9QP3Y5ZN1Y0DGXBM2Z2C6Q9",
+          "slug": "phbos12-bw-stroboskop-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-stroboskop",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YGG7BJHF8TJWXGMRY",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YGG7BJHF8TJWXGMRY",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-gleichfoermig",
+      "title": "Gleichförmige Bewegung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-gleichfoermig",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5XFWBBPJ74DNBGHRSE"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verläuft die Geschwindigkeitskurve bei gleichförmiger geradliniger Fahrt?",
+          "concept": "Waagrecht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Waagrecht.",
+              "Als ansteigende Gerade."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5ZTK6ZXK5541T811V2",
+          "slug": "phbos12-bw-gleichfoermig-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-gleichfoermig",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Körper bewegt sich gleichförmig, seine Bahn im t-x-Diagramm ist eine Gerade. Was gibt ihre Steigung an?",
+          "concept": "Die Geschwindigkeit: die Steigung der Geraden ist v.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Geschwindigkeit: die Steigung der Geraden ist v.",
+              "Den zurückgelegten Weg."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5Z2K5ZMKKXHHSCD28J",
+          "slug": "phbos12-bw-gleichfoermig-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-gleichfoermig",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Bus startet an der Haltestelle bei x₀ = 40 m und fährt gleichförmig mit 15 m/s. Stelle die Koordinatengleichung auf, berechne den Ort nach 30 s und die mittlere Geschwindigkeit über die ersten 10 s.",
+          "concept": "x(t) = 40 m + 15 m/s · t. Nach 30 s ist der Bus bei x = 40 m + 15 m/s · 30 s = 490 m. Nach 10 s steht er bei x = 40 m + 150 m = 190 m. Die mittlere Geschwindigkeit über die ersten 10 s ist (190 m − 40 m) / 10 s = 150 m / 10 s = 15 m/s.",
+          "sample_solution": "x(t) = 40 m + 15 m/s · t. Nach 30 s ist der Bus bei x = 40 m + 15 m/s · 30 s = 490 m. Nach 10 s steht er bei x = 40 m + 150 m = 190 m. Die mittlere Geschwindigkeit über die ersten 10 s ist (190 m − 40 m) / 10 s = 150 m / 10 s = 15 m/s.",
+          "id": "01M9QP3Y5ZPTE9Q1DE5286RQQ6",
+          "slug": "phbos12-bw-gleichfoermig-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-gleichfoermig",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y4DKKGENK9PXXCR0W",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y4DKKGENK9PXXCR0W",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-beschleunigt",
+      "title": "Konstant beschleunigte Bewegung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-beschleunigt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YGG7BJHF8TJWXGMRY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ändert sich der Weg beim Verdoppeln der Zeit bei konstanter Beschleunigung aus der Ruhe?",
+          "concept": "Er vervierfacht sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er vervierfacht sich.",
+              "Er verdoppelt sich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5Z1705D6KJYJ8HED03",
+          "slug": "phbos12-bw-beschleunigt-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-beschleunigt",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Angaben brauchst du für die Endgeschwindigkeit einer konstant beschleunigten Bewegung?",
+          "concept": "Die Anfangsgeschwindigkeit v₀, die Beschleunigung a und die Zeit t; dann gilt v = v₀ + a · t.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anfangsgeschwindigkeit v₀, die Beschleunigung a und die Zeit t; dann gilt v = v₀ + a · t.",
+              "Nur die Zeit t."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y5Z161K1YS2PG62PA2F",
+          "slug": "phbos12-bw-beschleunigt-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-beschleunigt",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Aufzug fährt aus der Ruhe an und beschleunigt gleichmäßig mit 1,2 m/s². Berechne seine Geschwindigkeit nach 5 s und den zurückgelegten Weg.",
+          "concept": "v = 0 + 1,2 m/s² · 5 s = 6,0 m/s. x = ½ · 1,2 m/s² · 25 s² = 15,0 m. Die mittlere Geschwindigkeit beträgt 15,0 m / 5 s = 3,0 m/s, also die Hälfte der Endgeschwindigkeit.",
+          "sample_solution": "v = 0 + 1,2 m/s² · 5 s = 6,0 m/s. x = ½ · 1,2 m/s² · 25 s² = 15,0 m. Die mittlere Geschwindigkeit beträgt 15,0 m / 5 s = 3,0 m/s, also die Hälfte der Endgeschwindigkeit.",
+          "id": "01M9QP3Y5ZZZ709QAMA8A7PQ1N",
+          "slug": "phbos12-bw-beschleunigt-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-beschleunigt",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YK7NKTW2G8GZM7T6E",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YK7NKTW2G8GZM7T6E",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-diagramme",
+      "title": "Zeit-Diagramme lesen und verknüpfen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-diagramme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        },
+        {
+          "atom_id": "01M9QP3Y5YGG7BJHF8TJWXGMRY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was liefert die Steigung der Geschwindigkeitskurve?",
+          "concept": "Die Beschleunigung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Beschleunigung.",
+              "Die Ortsänderung."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60F42PTRE7BMB46Z8T",
+          "slug": "phbos12-bw-diagramme-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-diagramme",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Größe gibt die vorzeichenbehaftete Fläche im t-v-Diagramm an?",
+          "concept": "Die Ortsänderung im betrachteten Zeitintervall.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Ortsänderung im betrachteten Zeitintervall.",
+              "Immer die gesamte zurückgelegte Strecke."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60CYGGTPB942XPB3BV",
+          "slug": "phbos12-bw-diagramme-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-diagramme",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein t-v-Diagramm zeigt eine Gerade, die von 10 m/s auf 30 m/s in 10 s ansteigt. Bestimme über die Fläche den zurückgelegten Weg und über die Steigung die Beschleunigung.",
+          "concept": "Die mittlere Geschwindigkeit beträgt (10 m/s + 30 m/s) / 2 = 20 m/s. Der Weg ist die Fläche: s = 20 m/s · 10 s = 200 m. Die Beschleunigung ist die Steigung: a = (30 m/s − 10 m/s) / 10 s = 2,0 m/s².",
+          "sample_solution": "Die mittlere Geschwindigkeit beträgt (10 m/s + 30 m/s) / 2 = 20 m/s. Der Weg ist die Fläche: s = 20 m/s · 10 s = 200 m. Die Beschleunigung ist die Steigung: a = (30 m/s − 10 m/s) / 10 s = 2,0 m/s².",
+          "id": "01M9QP3Y60YX3245AKV5YFFSM2",
+          "slug": "phbos12-bw-diagramme-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-diagramme",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y76KKSD9VV1MDG976",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y76KKSD9VV1MDG976",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-nicht-konstant",
+      "title": "Bewegung mit nicht konstanter Beschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-nicht-konstant",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        },
+        {
+          "atom_id": "01M9QP3Y5YK7NKTW2G8GZM7T6E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gibt die Tangentensteigung an der Ortskurve an?",
+          "concept": "Die Momentangeschwindigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Momentangeschwindigkeit.",
+              "Die mittlere Beschleunigung."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y602ZNAXDA983J8S5B0",
+          "slug": "phbos12-bw-nicht-konstant-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-nicht-konstant",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum rechnet man beim 100-m-Sprint mit der Fläche unter dem t-v-Diagramm statt mit der Formel x = v₀ · t + ½ · a · t²?",
+          "concept": "Weil die Beschleunigung beim Sprinten nicht konstant ist und die Formel nur für konstante Beschleunigung gilt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Beschleunigung beim Sprinten nicht konstant ist und die Formel nur für konstante Beschleunigung gilt.",
+              "Weil die Formel für beschleunigte Bewegungen grundsätzlich zu ungenau ist."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60ZZ7A8WS6HN71W7KF",
+          "slug": "phbos12-bw-nicht-konstant-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-nicht-konstant",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Sprinter läuft die 100 m in 10,4 s. Berechne seine mittlere Geschwindigkeit in m/s und in km/h und bewerte das Ergebnis: Welche Strecke legt er im Mittel pro Sekunde zurück?",
+          "concept": "v̄ = 100 m / 10,4 s = 9,62 m/s = 34,6 km/h. Pro Sekunde legt er im Mittel 9,62 m zurück, in den letzten Sekunden des Laufs mehr, am Anfang weniger. Der Wert 9,62 m/s ist eine mittlere Größe für die ganze Strecke.",
+          "sample_solution": "v̄ = 100 m / 10,4 s = 9,62 m/s = 34,6 km/h. Pro Sekunde legt er im Mittel 9,62 m zurück, in den letzten Sekunden des Laufs mehr, am Anfang weniger. Der Wert 9,62 m/s ist eine mittlere Größe für die ganze Strecke.",
+          "id": "01M9QP3Y60JMMC67GWEF0E3GZE",
+          "slug": "phbos12-bw-nicht-konstant-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-nicht-konstant",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y86FFQ59STW9JEVRK",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y86FFQ59STW9JEVRK",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-verkehr",
+      "title": "Mehrere Bewegungen im Straßenverkehr",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-verkehr",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YK7NKTW2G8GZM7T6E"
+        },
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kombinierst du die Tempobeträge bei einer geradlinigen Annäherung im Gegenverkehr?",
+          "concept": "Ich addiere sie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ich addiere sie.",
+              "Ich bilde den Betrag ihrer Differenz."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60A2SP72DC65GFPX10",
+          "slug": "phbos12-bw-verkehr-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-verkehr",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Fahrzeuge fahren mit 80 km/h und mit 100 km/h in dieselbe Richtung. Wie groß ist die Relativgeschwindigkeit?",
+          "concept": "20 km/h, also rund 5,56 m/s.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "20 km/h, also rund 5,56 m/s.",
+              "180 km/h."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60VK8X75YJDCJF17XR",
+          "slug": "phbos12-bw-verkehr-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-verkehr",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Pkw fährt mit 90 km/h, ein Lkw mit 72 km/h in dieselbe Richtung. Der Abstand beträgt 60 m. Wie lange braucht der Pkw, um 40 m Vorsprung zu haben?",
+          "concept": "v₁ = 72 km/h = 20 m/s und v₂ = 90 km/h = 25 m/s. Die Relativgeschwindigkeit ist 25 m/s − 20 m/s = 5 m/s. Der Abstand muss um 60 m + 40 m = 100 m wachsen, dafür braucht der Pkw t = 100 m / 5 m/s = 20 s.",
+          "sample_solution": "v₁ = 72 km/h = 20 m/s und v₂ = 90 km/h = 25 m/s. Die Relativgeschwindigkeit ist 25 m/s − 20 m/s = 5 m/s. Der Abstand muss um 60 m + 40 m = 100 m wachsen, dafür braucht der Pkw t = 100 m / 5 m/s = 20 s.",
+          "id": "01M9QP3Y602AWSF8Y4TMNYF54K",
+          "slug": "phbos12-bw-verkehr-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-verkehr",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y2HJQEVD4H7AEFHJ8",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y2HJQEVD4H7AEFHJ8",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-freier-fall",
+      "title": "Freier Fall und Fallbeschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-freier-fall",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        },
+        {
+          "atom_id": "01M9QP3Y5YGG7BJHF8TJWXGMRY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Masse fällt im Vakuum aus gleicher Höhe und Ruhe schneller?",
+          "concept": "Beide fallen gleich schnell.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide fallen gleich schnell.",
+              "Die größere Masse fällt schneller."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60D4W5RES7B6VA0G4T",
+          "slug": "phbos12-bw-freier-fall-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-freier-fall",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie weit fällt ein Körper aus der Ruhe in den ersten zwei Sekunden?",
+          "concept": "19,62 m, denn der Weg ist s = ½ · g · t² = ½ · 9,81 m/s² · 4 s².",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "19,62 m, denn der Weg ist s = ½ · g · t² = ½ · 9,81 m/s² · 4 s².",
+              "9,81 m."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60QR1JNKXNS4KA2JX3",
+          "slug": "phbos12-bw-freier-fall-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-freier-fall",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Körper fällt aus 45 m Höhe aus der Ruhe. Berechne die Fallzeit und die Geschwindigkeit beim Aufprall. Gib die Geschwindigkeit auch in km/h an.",
+          "concept": "t = √(2 · 45 m / 9,81 m/s²) = 3,03 s. v = √(2 · 9,81 m/s² · 45 m) = 29,71 m/s = 107,0 km/h. Der Körper ist also nach gut drei Sekunden am Boden, mit über 100 km/h ist das ein sehr harter Aufprall.",
+          "sample_solution": "t = √(2 · 45 m / 9,81 m/s²) = 3,03 s. v = √(2 · 9,81 m/s² · 45 m) = 29,71 m/s = 107,0 km/h. Der Körper ist also nach gut drei Sekunden am Boden, mit über 100 km/h ist das ein sehr harter Aufprall.",
+          "id": "01M9QP3Y6025HG6AZ28F4T7T1H",
+          "slug": "phbos12-bw-freier-fall-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-freier-fall",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YS76HJHPMAQ667XV2",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YS76HJHPMAQ667XV2",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-wurf",
+      "title": "Würfe: Superposition zweier Bewegungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-wurf",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y2HJQEVD4H7AEFHJ8"
+        },
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Komponente der Geschwindigkeit bleibt beim waagrechten Wurf ohne Luftwiderstand konstant?",
+          "concept": "Die horizontale.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die horizontale.",
+              "Die vertikale."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60SGZEVFDVTG820J9N",
+          "slug": "phbos12-bw-wurf-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-wurf",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist die Bahnkurve eines waagrechten Wurfes eine Parabel?",
+          "concept": "Weil die waagrechte Bewegung gleichförmig und die senkrechte Bewegung eine Bewegung mit konstanter Beschleunigung ist und beide sich nach dem Superpositionsprinzip überlagern.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die waagrechte Bewegung gleichförmig und die senkrechte Bewegung eine Bewegung mit konstanter Beschleunigung ist und beide sich nach dem Superpositionsprinzip überlagern.",
+              "Weil die Geschwindigkeit während des Fluges gleichmäßig zunimmt."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60932A0DF4X2PCRRDM",
+          "slug": "phbos12-bw-wurf-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-wurf",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Ball wird waagrecht mit 10 m/s aus 4,905 m Höhe abgeworfen. Berechne die Fallzeit, die Reichweite und den Betrag des Geschwindigkeitsvektors beim Aufprall.",
+          "concept": "t = √(2 · 4,905 m / 9,81 m/s²) = 1,00 s. Die Reichweite beträgt x = 10 m/s · 1,00 s = 10,00 m. Beim Aufprall ist vx = 10 m/s und |vᵧ| = 9,81 m/s² · 1,00 s = 9,81 m/s, also v = √(10² + 9,81²) m/s = √(196,24) m/s = 14,01 m/s.",
+          "sample_solution": "t = √(2 · 4,905 m / 9,81 m/s²) = 1,00 s. Die Reichweite beträgt x = 10 m/s · 1,00 s = 10,00 m. Beim Aufprall ist vx = 10 m/s und |vᵧ| = 9,81 m/s² · 1,00 s = 9,81 m/s, also v = √(10² + 9,81²) m/s = √(196,24) m/s = 14,01 m/s.",
+          "id": "01M9QP3Y60M28RBPD7E5X28XRW",
+          "slug": "phbos12-bw-wurf-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-wurf",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y36AV97BVW2X4ZZST",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y36AV97BVW2X4ZZST",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-schraeg",
+      "title": "Schiefer Wurf im Sport",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-schraeg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YS76HJHPMAQ667XV2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Abwurfwinkel liefert ohne Luftwiderstand bei gleicher Start- und Landhöhe die größte Weite?",
+          "concept": "45° zur Waagrechten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "45° zur Waagrechten.",
+              "60° zur Waagrechten."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y600BD6967BK1PWYQFE",
+          "slug": "phbos12-bw-schraeg-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-schraeg",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gilt am höchsten Punkt eines schiefen Wurfs ohne Luftwiderstand?",
+          "concept": "Nur die senkrechte Geschwindigkeitskomponente ist null.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die senkrechte Geschwindigkeitskomponente ist null.",
+              "Die Beschleunigung verschwindet für einen Moment."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y601Y9WJMSKZKWP53DT",
+          "slug": "phbos12-bw-schraeg-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-schraeg",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche bei gleichem Abwurftempo die Würfe unter 30° und 60° ohne Luftwiderstand auf gleicher Start- und Landhöhe.",
+          "concept": "Beide fliegen gleich weit. Unter 60° ist die Flugzeit länger und die horizontale Geschwindigkeit kleiner.",
+          "sample_solution": "Beide fliegen gleich weit. Unter 60° ist die Flugzeit länger und die horizontale Geschwindigkeit kleiner.",
+          "id": "01M9QP3Y60S2EAKRDX7GH3A9NE",
+          "slug": "phbos12-bw-schraeg-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-schraeg",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YPX13880WPQ0F0GS0",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YPX13880WPQ0F0GS0",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-bw-versuch",
+      "title": "Bewegungen experimentell untersuchen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-versuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y4DKKGENK9PXXCR0W"
+        },
+        {
+          "atom_id": "01M9QP3Y5YK7NKTW2G8GZM7T6E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "bw",
+          "topic_title": "Bewegungen beschreiben"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Beschreibung von Bewegungen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Geradlinige Bewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie erkennst du direkte Proportionalität im Diagramm?",
+          "concept": "Die Gerade geht durch den Ursprung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gerade geht durch den Ursprung.",
+              "Jede Gerade mit positiver Steigung genügt."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y6003BH2N4F66B63NT4",
+          "slug": "phbos12-bw-versuch-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-versuch",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wiederholst du einen Messdurchgang?",
+          "concept": "Um die Streuung der Werte abzuschätzen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um die Streuung der Werte abzuschätzen.",
+              "Um jeden systematischen Fehler zu beseitigen."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y604H8F5Q7NW9HZSFXQ",
+          "slug": "phbos12-bw-versuch-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-versuch",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Körper wird gleichmäßig beschleunigt. Die Messreihe ergibt, dass die Geschwindigkeit proportional zur Zeit ist: Bei t = 1,5 s misst man v = 3,0 m/s. Berechne die Geschwindigkeit bei t = 4,5 s, den Weg bis dahin und die Beschleunigung.",
+          "concept": "v₂ = 3,0 m/s · 4,5 s / 1,5 s = 9,0 m/s. Der Proportionalitätsfaktor ist die Beschleunigung a = 3,0 m/s / 1,5 s = 2,0 m/s². Der Weg ist ½ · 2,0 m/s² · 4,5² s² = 20,25 m.",
+          "sample_solution": "v₂ = 3,0 m/s · 4,5 s / 1,5 s = 9,0 m/s. Der Proportionalitätsfaktor ist die Beschleunigung a = 3,0 m/s / 1,5 s = 2,0 m/s². Der Weg ist ½ · 2,0 m/s² · 4,5² s² = 20,25 m.",
+          "id": "01M9QP3Y606AX8F2ZT956APK52",
+          "slug": "phbos12-bw-versuch-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=bw-versuch",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y49TN9F09Y406EBA3",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y49TN9F09Y406EBA3",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-traegheit",
+      "title": "Trägheit und Beharrungsprinzip",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-traegheit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was folgt aus einer verschwindenden resultierenden Kraft im Inertialsystem?",
+          "concept": "Der Geschwindigkeitsvektor bleibt gleich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Geschwindigkeitsvektor bleibt gleich.",
+              "Der Körper kommt zur Ruhe."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y601W9V42JJWM9D8RS5",
+          "slug": "phbos12-dy-traegheit-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-traegheit",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Bus bremst stark, ein stehender Fahrgast kippt nach vorn. Was ist die physikalische Begründung?",
+          "concept": "Der Boden bremst zunächst die Füße ab. Durch seine Trägheit bewegt sich der Oberkörper vorerst mit dem bisherigen Tempo weiter.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Boden bremst zunächst die Füße ab. Durch seine Trägheit bewegt sich der Oberkörper vorerst mit dem bisherigen Tempo weiter.",
+              "Der Fahrgast wird vom Bremsweg nach vorn gezogen, weil die Trägheit mit der Geschwindigkeit wächst."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y607HY71A4H6X2BPVVQ",
+          "slug": "phbos12-dy-traegheit-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-traegheit",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Bus fährt mit 50 km/h auf einer geraden Straße. Der Fahrer bremst plötzlich kräftig. Ein Fahrgast steht im Gang und hält sich nicht fest. Beschreibe, was mit dem Fahrgast geschieht, und begründe deine Aussage mit dem Beharrungsprinzip.",
+          "concept": "Der Fahrgast behält während des Bremsens zunächst seine Geschwindigkeit bei, weil ohne resultierende Kraft der Bewegungszustand gleich bleibt. Der Bus wird langsamer. Die Kraft des Busbodens auf die Füße des Fahrgasts beschleunigt ihn deshalb auf die kleinere Geschwindigkeit, sodass er nach vorn kippt. Je größer seine Masse, desto mehr Kraft muss sein Körper aufnehmen, um die gleiche Geschwindigkeitsänderung zu erfahren.",
+          "sample_solution": "Der Fahrgast behält während des Bremsens zunächst seine Geschwindigkeit bei, weil ohne resultierende Kraft der Bewegungszustand gleich bleibt. Der Bus wird langsamer. Die Kraft des Busbodens auf die Füße des Fahrgasts beschleunigt ihn deshalb auf die kleinere Geschwindigkeit, sodass er nach vorn kippt. Je größer seine Masse, desto mehr Kraft muss sein Körper aufnehmen, um die gleiche Geschwindigkeitsänderung zu erfahren.",
+          "id": "01M9QP3Y60BJ0WDPN6EJC8YQKR",
+          "slug": "phbos12-dy-traegheit-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-traegheit",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YRN7KA05SK8SHPZ9D",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YRN7KA05SK8SHPZ9D",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-newton2",
+      "title": "Kraft, Masse und Beschleunigung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-newton2",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y49TN9F09Y406EBA3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Bei gleicher Kraft verdoppelst du die Masse. Wie ändert sich die Beschleunigung?",
+          "concept": "Sie halbiert sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie halbiert sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y603Z7ZZVP6GH9EN6HT",
+          "slug": "phbos12-dy-newton2-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-newton2",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Eine Person mit 80 kg steht in einem Aufzug, der mit 1,2 m/s² nach oben beschleunigt. Welche Aussage zur Bodenkraft stimmt?",
+          "concept": "Die Bodenkraft ist größer als die Gewichtskraft, denn F_N = m · (g + a) = 80 kg · 11,01 m/s² = 880,8 N; die Waage zeigt mehr als 80 kg.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bodenkraft ist größer als die Gewichtskraft, denn F_N = m · (g + a) = 80 kg · 11,01 m/s² = 880,8 N; die Waage zeigt mehr als 80 kg.",
+              "Die Bodenkraft ist kleiner als die Gewichtskraft, weil die aufwärts gerichtete Beschleunigung die Gewichtskraft verringert."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y600ERWHWM5GMM1NHW5",
+          "slug": "phbos12-dy-newton2-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-newton2",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Aufzug mit einer Kabinenmasse von 600 kg und vier Personen zu je 70 kg beschleunigt mit 0,6 m/s² nach oben. Berechne die Kraft, die das Seil auf die Kabine ausüben muss (g = 9,81 m/s²). Beschreibe vorher, welche Kräfte an der Kabine wirken.",
+          "concept": "Auf die Kabine wirken die Seilkraft nach oben, ihr eigenes Gewicht und die Kontaktkräfte der Personen nach unten. Für das System aus Kabine und Personen sind die Kontaktkräfte innere Kräfte. Von außen wirken nur die Seilkraft und das Gesamtgewicht. Die Gesamtmasse beträgt 600 kg + 4 · 70 kg = 880 kg. Für die gesamte Kabine gilt F_S − F_G, gesamt = m · a, also F_S = m · (g + a) = 880 kg · (9,81 m/s² + 0,6 m/s²) = 9160,8 N.",
+          "sample_solution": "Auf die Kabine wirken die Seilkraft nach oben, ihr eigenes Gewicht und die Kontaktkräfte der Personen nach unten. Für das System aus Kabine und Personen sind die Kontaktkräfte innere Kräfte. Von außen wirken nur die Seilkraft und das Gesamtgewicht. Die Gesamtmasse beträgt 600 kg + 4 · 70 kg = 880 kg. Für die gesamte Kabine gilt F_S − F_G, gesamt = m · a, also F_S = m · (g + a) = 880 kg · (9,81 m/s² + 0,6 m/s²) = 9160,8 N.",
+          "id": "01M9QP3Y60J9GK57HAFHF9C0BK",
+          "slug": "phbos12-dy-newton2-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-newton2",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YMC7NH11PQGD1WRMV",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YMC7NH11PQGD1WRMV",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-kraefteplan",
+      "title": "Kräftepläne zeichnen und deuten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-kraefteplan",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kräfte gehören in den Kräfteplan für eine Kiste?",
+          "concept": "Alle äußeren Kräfte auf die Kiste.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle äußeren Kräfte auf die Kiste.",
+              "Auch die Kräfte der Kiste auf andere Körper."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60BG724KY6DFM37W26",
+          "slug": "phbos12-dy-kraefteplan-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-kraefteplan",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Auf welche Körper wirken Kraft und Gegenkraft nach dem Wechselwirkungsprinzip?",
+          "concept": "Auf zwei verschiedene Körper.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf zwei verschiedene Körper.",
+              "Auf denselben Körper."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y6082V8T3Y4EKRKKHFZ",
+          "slug": "phbos12-dy-kraefteplan-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-kraefteplan",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Seil zieht eine Kiste auf reibungsfreiem, waagrechtem Boden nach rechts. Das Seil verläuft waagrecht. Zeichne auf Papier den Kräfteplan der Kiste. Beschreibe die Pfeile und begründe die Richtung der Beschleunigung.",
+          "concept": "Vom selben Punkt aus zeichne ich die Gewichtskraft nach unten, die Normalkraft gleich lang nach oben und die Zugkraft nach rechts. Die senkrechten Kräfte heben sich auf. Die resultierende Kraft zeigt nach rechts, also beschleunigt die Kiste nach rechts.",
+          "sample_solution": "Vom selben Punkt aus zeichne ich die Gewichtskraft nach unten, die Normalkraft gleich lang nach oben und die Zugkraft nach rechts. Die senkrechten Kräfte heben sich auf. Die resultierende Kraft zeigt nach rechts, also beschleunigt die Kiste nach rechts.",
+          "id": "01M9QP3Y60HD1H4S7HB9VRY8CV",
+          "slug": "phbos12-dy-kraefteplan-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-kraefteplan",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YXABEVVQZ184GXVYT",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YXABEVVQZ184GXVYT",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-reibung",
+      "title": "Reibungskräfte",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-reibung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        },
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie groß ist die Haftreibung vor dem Rutschen auf waagrechtem Boden bei nur einer horizontalen Zugkraft?",
+          "concept": "So groß wie die Zugkraft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "So groß wie die Zugkraft.",
+              "Stets so groß wie ihr Grenzwert."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60QCXVWA5RWVFBS41P",
+          "slug": "phbos12-dy-reibung-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-reibung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei gleiche Kisten liegen auf einer Unterlage. Eine liegt auf der Fläche, die andere auf der Kante. Welche Kiste lässt sich schwerer ziehen?",
+          "concept": "Beide Kisten gleich schwer: Die Reibungskraft hängt von der Normalkraft und vom Reibungsbeiwert ab, nicht von der Größe der Berührungsfläche.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide Kisten gleich schwer: Die Reibungskraft hängt von der Normalkraft und vom Reibungsbeiwert ab, nicht von der Größe der Berührungsfläche.",
+              "Die flach liegende Kiste, weil sie eine größere Berührungsfläche hat und deshalb stärker reibt."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60H1VD05Y5WVD8214E",
+          "slug": "phbos12-dy-reibung-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-reibung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Kiste wird bei gleichbleibender horizontaler Zugkraft nach dem Losgleiten schneller. Wieso?",
+          "concept": "Die Gleitreibung ist hier kleiner als die zuvor überwundene maximale Haftreibung. Die resultierende Kraft beschleunigt die Kiste.",
+          "sample_solution": "Die Gleitreibung ist hier kleiner als die zuvor überwundene maximale Haftreibung. Die resultierende Kraft beschleunigt die Kiste.",
+          "id": "01M9QP3Y60GNT40J6HHJGMJWTX",
+          "slug": "phbos12-dy-reibung-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-reibung",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y3RF5NQBCA8QJVQ96",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y3RF5NQBCA8QJVQ96",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-ebene",
+      "title": "Bewegung auf der geneigten Ebene",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-ebene",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YXABEVVQZ184GXVYT"
+        },
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin zeigt die Hangabtriebskraft bei Bergauffahrt?",
+          "concept": "Hangabwärts.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hangabwärts.",
+              "Hangaufwärts."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60EKDQEXFQ75D6K71V",
+          "slug": "phbos12-dy-ebene-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-ebene",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Wagen steht auf einer 20°-Steigung, die Hangabtriebskraft ist größer als die Reibungskraft. Was geschieht ohne eigenen Antrieb?",
+          "concept": "Der Wagen rollt von selbst bergab und beschleunigt sich, weil die resultierende Kraft hangabwärts größer als null ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Wagen rollt von selbst bergab und beschleunigt sich, weil die resultierende Kraft hangabwärts größer als null ist.",
+              "Der Wagen bleibt stehen, weil die Reibungskraft immer genau so groß ist wie die Hangabtriebskraft."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60PFBAX31VQEN64Q42",
+          "slug": "phbos12-dy-ebene-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-ebene",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Wagen mit 800 kg und blockierten Rädern steht auf einer Straße, die 10° ansteigt. Der Haftreibungsbeiwert beträgt 0,05. Berechne die Hangabtriebskraft und die maximal mögliche Haftreibungskraft und entscheide, ob der Wagen ohne eigenen Antrieb stehen bleibt (g = 9,81 m/s²).",
+          "concept": "Die Gewichtskraft beträgt F_G = 800 kg · 9,81 m/s² = 7848 N. Die Hangabtriebskraft ist F_par = 7848 N · sin(10°) = 1362,8 N. Die Normalkraft beträgt F_N = 7848 N · cos(10°) = 7728,8 N, damit ist die Reibungskraft F_R = 0,05 · 7728,8 N = 386,4 N. Da die Hangabtriebskraft mit 1362,8 N größer ist als die Reibungskraft mit 386,4 N, rutscht der Wagen ohne zusätzlichen Halt bergab.",
+          "sample_solution": "Die Gewichtskraft beträgt F_G = 800 kg · 9,81 m/s² = 7848 N. Die Hangabtriebskraft ist F_par = 7848 N · sin(10°) = 1362,8 N. Die Normalkraft beträgt F_N = 7848 N · cos(10°) = 7728,8 N, damit ist die Reibungskraft F_R = 0,05 · 7728,8 N = 386,4 N. Da die Hangabtriebskraft mit 1362,8 N größer ist als die Reibungskraft mit 386,4 N, rutscht der Wagen ohne zusätzlichen Halt bergab.",
+          "id": "01M9QP3Y600GZ77RTYGS9FPHGE",
+          "slug": "phbos12-dy-ebene-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-ebene",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y33XMZV8TWPN3FGTE",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y33XMZV8TWPN3FGTE",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-atwood",
+      "title": "Die Atwood’sche Fallmaschine",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-atwood",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        },
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was treibt die ideale Atwood-Maschine an?",
+          "concept": "Der Unterschied der Gewichtskräfte.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Unterschied der Gewichtskräfte.",
+              "Die Summe der Gewichtskräfte."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60P2AJMC1XAK49JNV5",
+          "slug": "phbos12-dy-atwood-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-atwood",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was geschieht, wenn du beide Massen der idealen Fallmaschine verdoppelst?",
+          "concept": "Die Beschleunigung bleibt gleich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Beschleunigung bleibt gleich.",
+              "Die Beschleunigung verdoppelt sich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y6020Z93Q7T5Q246BQP",
+          "slug": "phbos12-dy-atwood-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-atwood",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beide Seiten einer ungleich belasteten idealen Fallmaschine erhalten dieselbe Zusatzmasse. Was passiert mit der Beschleunigung?",
+          "concept": "Die Gewichtsdifferenz bleibt gleich. Weil die bewegte Gesamtmasse wächst, sinkt der Beschleunigungsbetrag.",
+          "sample_solution": "Die Gewichtsdifferenz bleibt gleich. Weil die bewegte Gesamtmasse wächst, sinkt der Beschleunigungsbetrag.",
+          "id": "01M9QP3Y60P2Z2TKFCX01B4CQC",
+          "slug": "phbos12-dy-atwood-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-atwood",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YQMYQX866XFC4526D",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YQMYQX866XFC4526D",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-impuls",
+      "title": "Impuls und Stoß in einer Dimension",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-impuls",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        },
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Bei welchem Stoß bleibt die kinetische Gesamtenergie erhalten?",
+          "concept": "Beim elastischen Stoß.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim elastischen Stoß.",
+              "Beim vollständig unelastischen Stoß."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60VMMJ3WDMRP5JNCDP",
+          "slug": "phbos12-dy-impuls-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-impuls",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Kugeln stoßen zusammen. Welche Aussage zum Impuls ist richtig?",
+          "concept": "Die Impulsänderungen der beiden Stoßpartner sind gleich groß und entgegengesetzt, weil zwischen ihnen stets gleich große, entgegengesetzt gerichtete Kräfte wirken.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Impulsänderungen der beiden Stoßpartner sind gleich groß und entgegengesetzt, weil zwischen ihnen stets gleich große, entgegengesetzt gerichtete Kräfte wirken.",
+              "Der Gesamtimpuls bleibt nur erhalten, wenn kein Impuls an die Umgebung abgegeben wird; bei jeder Reibung geht Impuls verloren."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60H1ZBXQYQ6HNNRA2T",
+          "slug": "phbos12-dy-impuls-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-impuls",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Ball mit 0,3 kg prallt mit 4 m/s gegen eine Wand und prallt mit 1 m/s in die Gegenrichtung zurück. Berechne die Impulsänderung des Balls und die mittlere Kraft, wenn der Zusammenstoß 0,02 s dauert.",
+          "concept": "Die Geschwindigkeit wechselt die Richtung, die Geschwindigkeitsänderung ist daher Δv = −1 m/s − 4 m/s = −5 m/s. Die Impulsänderung beträgt Δp = m · Δv = 0,3 kg · (−5 m/s) = −1,5 N·s; das negative Vorzeichen zeigt die Richtung der Impulsänderung, sie ist der ursprünglichen Bewegung entgegengesetzt. Die mittlere Kraft folgt aus Δp = F · Δt: F = Δp / Δt = 1,5 N·s / 0,02 s = 75 N.",
+          "sample_solution": "Die Geschwindigkeit wechselt die Richtung, die Geschwindigkeitsänderung ist daher Δv = −1 m/s − 4 m/s = −5 m/s. Die Impulsänderung beträgt Δp = m · Δv = 0,3 kg · (−5 m/s) = −1,5 N·s; das negative Vorzeichen zeigt die Richtung der Impulsänderung, sie ist der ursprünglichen Bewegung entgegengesetzt. Die mittlere Kraft folgt aus Δp = F · Δt: F = Δp / Δt = 1,5 N·s / 0,02 s = 75 N.",
+          "id": "01M9QP3Y603R7A4PKWSCA8ZWHE",
+          "slug": "phbos12-dy-impuls-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-impuls",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5YBJPPXFTM2BM9J5B0",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5YBJPPXFTM2BM9J5B0",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-stoss2d",
+      "title": "Zweidimensionale Stöße",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-stoss2d",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YQMYQX866XFC4526D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie zeichnest du die Impulsänderung bei gemeinsamem Anfangspunkt der Impulspfeile?",
+          "concept": "Von der alten zur neuen Pfeilspitze.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der alten zur neuen Pfeilspitze.",
+              "Vom Ursprung zur neuen Pfeilspitze."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y60QRHQJ62E0QADDJHQ",
+          "slug": "phbos12-dy-stoss2d-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-stoss2d",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein glatter Ball trifft schräg auf einen ruhenden glatten Ball. Was gilt unmittelbar nach dem Stoß ohne tangentiale Reibung?",
+          "concept": "Der getroffene Körper bewegt sich auf der Verbindungslinie der beiden Stoßpartner, weil die Stoßkraft auf dieser Linie wirkt; der treffende Körper behält seine Komponente senkrecht dazu.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der getroffene Körper bewegt sich auf der Verbindungslinie der beiden Stoßpartner, weil die Stoßkraft auf dieser Linie wirkt; der treffende Körper behält seine Komponente senkrecht dazu.",
+              "Beide Körper bewegen sich danach in der Richtung, in der der treffende Ball vorher lief."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y619N6C3V2WYBJ72A5X",
+          "slug": "phbos12-dy-stoss2d-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-stoss2d",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei gleich schwere glatte Kugeln stoßen schräg und elastisch zusammen. Eine ruhte. Wie verlaufen ihre Bahnen danach?",
+          "concept": "Die anfangs ruhende Kugel übernimmt die Geschwindigkeitskomponente entlang der Verbindungslinie. Die andere behält die dazu senkrechte Komponente. Die Bahnen stehen senkrecht aufeinander.",
+          "sample_solution": "Die anfangs ruhende Kugel übernimmt die Geschwindigkeitskomponente entlang der Verbindungslinie. Die andere behält die dazu senkrechte Komponente. Die Bahnen stehen senkrecht aufeinander.",
+          "id": "01M9QP3Y61BBF0BMP8VS65VQ93",
+          "slug": "phbos12-dy-stoss2d-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-stoss2d",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y41RZE5AHA46E8RE1",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y41RZE5AHA46E8RE1",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-dy-knautschzone",
+      "title": "Knautschzone, Aufpralldämpfer und Helm",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-knautschzone",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        },
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "dy",
+          "topic_title": "Dynamik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Dynamik, Newton'sche Gesetze",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was geschieht mit der mittleren Kraft bei gleicher Impulsänderung und doppelter Stoßzeit?",
+          "concept": "Ihr Betrag halbiert sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihr Betrag halbiert sich.",
+              "Ihr Betrag bleibt gleich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61ESEYSF528BDXKJ2P",
+          "slug": "phbos12-dy-knautschzone-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-knautschzone",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Fahrzeug prallt mit gleicher Geschwindigkeit gegen eine starre Wand. Welche Maßnahme senkt die Kraft auf die Insassen am stärksten?",
+          "concept": "Eine Knautschzone, weil sie den Weg vergrößert, über den die Geschwindigkeit abgebaut wird: Der Weg wird länger, die Einwirkzeit größer und die Kraft kleiner.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Knautschzone, weil sie den Weg vergrößert, über den die Geschwindigkeit abgebaut wird: Der Weg wird länger, die Einwirkzeit größer und die Kraft kleiner.",
+              "Eine stärkere Bremse, weil sie die Reibungskraft erhöht und damit den Zusammenstoß verkürzt."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y617G7SM8NK6RJ4QFTA",
+          "slug": "phbos12-dy-knautschzone-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-knautschzone",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Radfahrer mit 75 kg prallt mit 18 km/h gegen einen festen Poller. Beim Zusammenstoß werden Körper und Rad auf einem Weg von 0,25 m gleichmäßig abgebremst. Berechne die Beträge der Beschleunigung und der Bremskraft (g = 9,81 m/s²).",
+          "concept": "Die Geschwindigkeit beträgt 18 km/h = 5 m/s. Die mittlere Beschleunigung folgt aus a = v² / (2 · s) = (5 m/s)² / (2 · 0,25 m) = 25 / 0,5 = 50 m/s². Daraus folgt die Bremskraft F = m · a = 75 kg · 50 m/s² = 3750 N. Würde der Zusammenstoß über einen längeren Weg ablaufen, wäre die Kraft bei gleicher Geschwindigkeit kleiner.",
+          "sample_solution": "Die Geschwindigkeit beträgt 18 km/h = 5 m/s. Die mittlere Beschleunigung folgt aus a = v² / (2 · s) = (5 m/s)² / (2 · 0,25 m) = 25 / 0,5 = 50 m/s². Daraus folgt die Bremskraft F = m · a = 75 kg · 50 m/s² = 3750 N. Würde der Zusammenstoß über einen längeren Weg ablaufen, wäre die Kraft bei gleicher Geschwindigkeit kleiner.",
+          "id": "01M9QP3Y619TM3Z06GN77CJ3TX",
+          "slug": "phbos12-dy-knautschzone-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=dy-knautschzone",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Y6BQEQA1V4KAH6GXG",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Y6BQEQA1V4KAH6GXG",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-energieformen",
+      "title": "Mechanische Energieformen und Umwandlungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-energieformen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ändert sich die Bewegungsenergie bei doppeltem Tempo und gleicher Masse?",
+          "concept": "Sie vervierfacht sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie vervierfacht sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61Y9NHZXNPFNW7QSWP",
+          "slug": "phbos12-en-energieformen-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-energieformen",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Ball rollt einen Hang hinunter und rollt danach auf ebener Strecke weiter. Wohin geht die Energie, die er oben hatte?",
+          "concept": "Sie wird beim Hinunterrollen in kinetische Energie umgewandelt und geht anschließend durch Reibung als Wärmeenergie in die Umgebung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wird beim Hinunterrollen in kinetische Energie umgewandelt und geht anschließend durch Reibung als Wärmeenergie in die Umgebung.",
+              "Sie wird beim Rollen verbraucht und ist danach nicht mehr da."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61V3FYYDZ36WPMBNDG",
+          "slug": "phbos12-en-energieformen-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-energieformen",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Kugel mit m = 0,6 kg liegt 4 m über dem Boden und wird losgelassen. Berechne die Lageenergie und die Geschwindigkeit, mit der sie auftrifft (ohne Luftwiderstand).",
+          "concept": "E_pot = 0,6 kg · 9,81 m/s² · 4 m = 23,5 J. Beim freien Fall wird die Lageenergie vollständig in kinetische Energie umgewandelt: 23,5 J = ½ · 0,6 kg · v², also v = √(2 · 23,5 J / 0,6 kg) = √(78,48 m²/s²) ≈ 8,86 m/s.",
+          "sample_solution": "E_pot = 0,6 kg · 9,81 m/s² · 4 m = 23,5 J. Beim freien Fall wird die Lageenergie vollständig in kinetische Energie umgewandelt: 23,5 J = ½ · 0,6 kg · v², also v = √(2 · 23,5 J / 0,6 kg) = √(78,48 m²/s²) ≈ 8,86 m/s.",
+          "id": "01M9QP3Y61CZG8VHW4QNRYJ4S6",
+          "slug": "phbos12-en-energieformen-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-energieformen",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZD8RBS6VQA1Z3KZVP",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZD8RBS6VQA1Z3KZVP",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-arbeit",
+      "title": "Arbeit als Energieübertrag",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-arbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y6BQEQA1V4KAH6GXG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Arbeit verrichtet eine Kraft senkrecht zur Bewegungsrichtung?",
+          "concept": "Keine.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine.",
+              "Die größtmögliche positive Arbeit."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61EA7XEKWGTHN2R9WE",
+          "slug": "phbos12-en-arbeit-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-arbeit",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Sportler schiebt eine Kiste mit 300 N über 5 m, dabei wirkt die Reibung mit 100 N. Welche Arbeit leistet er für die Kiste?",
+          "concept": "1000 J: Nur die resultierende Kraft von 200 N verändert den Bewegungszustand, also W = 200 N · 5 m = 1000 J.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1000 J: Nur die resultierende Kraft von 200 N verändert den Bewegungszustand, also W = 200 N · 5 m = 1000 J.",
+              "1500 J: Die Kraft des Sportlers wird mit dem Weg multipliziert."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61NBCKCX0V4TTCNX8Q",
+          "slug": "phbos12-en-arbeit-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-arbeit",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Kran hebt 600 kg auf 2,5 m Höhe. Berechne die Hubarbeit und sage, welche Energieform dabei zunimmt.",
+          "concept": "W_Hub = 600 kg · 9,81 m/s² · 2,5 m = 14 715 J, also 14,7 kJ. Die Lageenergie der Last steigt um diesen Betrag; die Winde muss zusätzlich die Reibung im Seil überwinden.",
+          "sample_solution": "W_Hub = 600 kg · 9,81 m/s² · 2,5 m = 14 715 J, also 14,7 kJ. Die Lageenergie der Last steigt um diesen Betrag; die Winde muss zusätzlich die Reibung im Seil überwinden.",
+          "id": "01M9QP3Y61AV6CE43YH6GEJ3J4",
+          "slug": "phbos12-en-arbeit-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-arbeit",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZFW1A4PQJ6SHQY1SA",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZFW1A4PQJ6SHQY1SA",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-flaeche",
+      "title": "Arbeit als Fläche im Weg-Kraft-Diagramm",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-flaeche",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZD8RBS6VQA1Z3KZVP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet eine negative Fläche im Weg-Kraft-Diagramm?",
+          "concept": "Die Kraft entzieht dem Körper mechanische Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kraft entzieht dem Körper mechanische Energie.",
+              "Der Weg muss negativ sein."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61FAYTWQ0XP2FEDC1T",
+          "slug": "phbos12-en-flaeche-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-flaeche",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist die Arbeit beim Spannen einer Feder nur halb so groß wie bei einer konstanten Kraft mit demselben Endwert?",
+          "concept": "Weil die Federkraft erst am Ende den Höchstwert erreicht und vorher kleiner ist: Die Fläche unter dem Graphen ist ein Dreieck und damit halb so groß wie das Rechteck.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Federkraft erst am Ende den Höchstwert erreicht und vorher kleiner ist: Die Fläche unter dem Graphen ist ein Dreieck und damit halb so groß wie das Rechteck.",
+              "Weil die Feder nur auf der halben Strecke wirkt."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61FZY5Y4135N6F8AYX",
+          "slug": "phbos12-en-flaeche-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-flaeche",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Feder mit D = 150 N/m wird um 0,3 m zusammengedrückt. Berechne die verrichtete Arbeit am Weg-Kraft-Diagramm und die dabei gespeicherte Spannenergie.",
+          "concept": "Die Federkraft steigt linear von 0 N auf F = D · x = 45 N. Die Fläche unter dem Graphen ist das Dreieck W = ½ · 150 N/m · (0,3 m)² = 6,75 J. Dieselbe Arbeit steckt anschließend als Spannenergie in der Feder.",
+          "sample_solution": "Die Federkraft steigt linear von 0 N auf F = D · x = 45 N. Die Fläche unter dem Graphen ist das Dreieck W = ½ · 150 N/m · (0,3 m)² = 6,75 J. Dieselbe Arbeit steckt anschließend als Spannenergie in der Feder.",
+          "id": "01M9QP3Y611184V9YX99AAHD96",
+          "slug": "phbos12-en-flaeche-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-flaeche",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z7X61GYJWQDHY9EA2",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z7X61GYJWQDHY9EA2",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-erhaltung",
+      "title": "Energieerhaltung und Energiebilanz",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-erhaltung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Y6BQEQA1V4KAH6GXG"
+        },
+        {
+          "atom_id": "01M9QP3Y5ZD8RBS6VQA1Z3KZVP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin geht mechanische Energie beim Abbremsen durch Reibung?",
+          "concept": "Sie erhöht vor allem die innere Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erhöht vor allem die innere Energie.",
+              "Sie verschwindet aus der Gesamtbilanz."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y612E9T0TFPPKFCJNE5",
+          "slug": "phbos12-en-erhaltung-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-erhaltung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Körper gleitet reibungsfrei von einer Rampe. Was passiert mit der Summe aus kinetischer und Lageenergie?",
+          "concept": "Sie bleibt gleich: Die Lageenergie wird beim Fallen vollständig in kinetische Energie umgewandelt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bleibt gleich: Die Lageenergie wird beim Fallen vollständig in kinetische Energie umgewandelt.",
+              "Sie nimmt ab, weil auf dem Weg Energie verloren geht."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y614B4F1H8V2HCZMDPB",
+          "slug": "phbos12-en-erhaltung-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-erhaltung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Wagen mit m = 500 kg rollt aus 3 m Höhe los und erreicht am Fuß des Hügels v = 5 m/s. Berechne die Lageenergie oben, die kinetische Energie unten und die Reibungsarbeit.",
+          "concept": "Oben: E_pot = 500 kg · 9,81 m/s² · 3 m = 14 715 J. Unten: E_kin = ½ · 500 kg · (5 m/s)² = 6250 J. Die Differenz W_Reib = 6250 J − 14 715 J = −8465 J ging als Reibungsarbeit in die Umgebung.",
+          "sample_solution": "Oben: E_pot = 500 kg · 9,81 m/s² · 3 m = 14 715 J. Unten: E_kin = ½ · 500 kg · (5 m/s)² = 6250 J. Die Differenz W_Reib = 6250 J − 14 715 J = −8465 J ging als Reibungsarbeit in die Umgebung.",
+          "id": "01M9QP3Y611KFDEKS8NVK28MQ8",
+          "slug": "phbos12-en-erhaltung-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-erhaltung",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZNQC4ZSRMPRWRW3BX",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZNQC4ZSRMPRWRW3BX",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-kombi",
+      "title": "Energie, Impuls und Kraft zusammen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-kombi",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Z7X61GYJWQDHY9EA2"
+        },
+        {
+          "atom_id": "01M9QP3Y5YQMYQX866XFC4526D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Energie und Arbeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kraft liefert oben im Innenlooping im Grenzfall des Kontakts die gesamte Radialkraft?",
+          "concept": "Die Gewichtskraft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gewichtskraft.",
+              "Die Normalkraft."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61HX179BYEHHN862S1",
+          "slug": "phbos12-en-kombi-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-kombi",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Wagen verhaken sich beim Aufprall. Was bleibt ohne äußeren Kraftstoß erhalten?",
+          "concept": "Der Gesamtimpuls bleibt gleich, die kinetische Energie nimmt ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Gesamtimpuls bleibt gleich, die kinetische Energie nimmt ab.",
+              "Kinetische Energie und Gesamtimpuls bleiben beide gleich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61NY31EJ9441DTD4X0",
+          "slug": "phbos12-en-kombi-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-kombi",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Looping hat den Radius r = 3 m. Berechne die kleinste Geschwindigkeit, mit der ein Wagen unten einfahren muss, damit er den höchsten Punkt ohne Kontaktverlust erreicht.",
+          "concept": "Am höchsten Punkt zeigen Normalkraft und Gewichtskraft nach innen. Für Kontakt muss die erforderliche Radialkraft mindestens so groß sein wie die Gewichtskraft. Daher gilt m · v_top² / r ≥ m · g, also v_top ≥ √(9,81 m/s² · 3 m) = 5,42 m/s, und v_top² = 9,81 m/s² · 3 m = 29,43 m²/s². Der Höhenunterschied beträgt 2 · r = 6 m, also v_unten² = 29,43 m²/s² + 2 · 9,81 m/s² · 6 m = 147,15 m²/s². Daraus folgt v_unten,min = √(147,15 m²/s²) = 12,13 m/s, das sind rund 43,7 km/h.",
+          "sample_solution": "Am höchsten Punkt zeigen Normalkraft und Gewichtskraft nach innen. Für Kontakt muss die erforderliche Radialkraft mindestens so groß sein wie die Gewichtskraft. Daher gilt m · v_top² / r ≥ m · g, also v_top ≥ √(9,81 m/s² · 3 m) = 5,42 m/s, und v_top² = 9,81 m/s² · 3 m = 29,43 m²/s². Der Höhenunterschied beträgt 2 · r = 6 m, also v_unten² = 29,43 m²/s² + 2 · 9,81 m/s² · 6 m = 147,15 m²/s². Daraus folgt v_unten,min = √(147,15 m²/s²) = 12,13 m/s, das sind rund 43,7 km/h.",
+          "id": "01M9QP3Y61FMP3XW54CC81GV8C",
+          "slug": "phbos12-en-kombi-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-kombi",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z66M0JT4YR03A3QW3",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z66M0JT4YR03A3QW3",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-leistung",
+      "title": "Leistung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-leistung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZD8RBS6VQA1Z3KZVP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Größe misst du in Kilowattstunden?",
+          "concept": "Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Energie.",
+              "Leistung."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61216FFBG5WTCEMXFQ",
+          "slug": "phbos12-en-leistung-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-leistung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Melkanlagen erledigen dieselbe Arbeit. Die eine braucht 40 s, die andere 80 s. Welche hat die größere Leistung?",
+          "concept": "Die schnellere: Bei gleicher Arbeit ist die Leistung umso größer, je kürzer die Zeit ist; die 40-s-Anlage hat die doppelte Leistung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die schnellere: Bei gleicher Arbeit ist die Leistung umso größer, je kürzer die Zeit ist; die 40-s-Anlage hat die doppelte Leistung.",
+              "Beide gleich, weil die verrichtete Arbeit gleich ist."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y619WG2W6TGYMR3CT0B",
+          "slug": "phbos12-en-leistung-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-leistung",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Güllepumpe verrichtet in 30 s 45 000 J Arbeit. Berechne die Leistung der Pumpe in Watt und in Kilowatt.",
+          "concept": "P = W / t = 45 000 J / 30 s = 1500 W = 1,5 kW. Die Pumpe verrichtet also in jeder Sekunde 1500 Joule Arbeit; für eine Stunde wären das 5 400 000 J.",
+          "sample_solution": "P = W / t = 45 000 J / 30 s = 1500 W = 1,5 kW. Die Pumpe verrichtet also in jeder Sekunde 1500 Joule Arbeit; für eine Stunde wären das 5 400 000 J.",
+          "id": "01M9QP3Y615G4KRR5E05CP1EN6",
+          "slug": "phbos12-en-leistung-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-leistung",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZA0CRSK8E5AQ3B82T",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZA0CRSK8E5AQ3B82T",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-wirkungsgrad",
+      "title": "Wirkungsgrad",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-wirkungsgrad",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Z66M0JT4YR03A3QW3"
+        },
+        {
+          "atom_id": "01M9QP3Y5Z7X61GYJWQDHY9EA2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie bestimmst du den Gesamtwirkungsgrad zweier aufeinanderfolgender Stufen?",
+          "concept": "Ich multipliziere die Wirkungsgrade.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ich multipliziere die Wirkungsgrade.",
+              "Ich addiere die Wirkungsgrade."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y619C6QHPH4G849TT5Q",
+          "slug": "phbos12-en-wirkungsgrad-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-wirkungsgrad",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Wirkungsgrad von 80 % bedeutet: Was?",
+          "concept": "Von der zugeführten Energie werden 80 % nutzbar übertragen, 20 % gehen als Wärme und Reibung verloren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der zugeführten Energie werden 80 % nutzbar übertragen, 20 % gehen als Wärme und Reibung verloren.",
+              "80 % der Energie bleiben erhalten, 20 % werden vernichtet."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y611XXNZB0RXAWR3VY9",
+          "slug": "phbos12-en-wirkungsgrad-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-wirkungsgrad",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein elektrischer Motor nimmt 500 W auf und gibt 400 W mechanisch ab. Berechne den Wirkungsgrad in Prozent und die Verlustleistung in Watt.",
+          "concept": "η = 400 W / 500 W = 0,8 = 80 %. Die Verlustleistung beträgt 500 W − 400 W = 100 W; sie wird als Wärme an die Umgebung abgegeben.",
+          "sample_solution": "η = 400 W / 500 W = 0,8 = 80 %. Die Verlustleistung beträgt 500 W − 400 W = 100 W; sie wird als Wärme an die Umgebung abgegeben.",
+          "id": "01M9QP3Y61Q64F5AERRS141RQZ",
+          "slug": "phbos12-en-wirkungsgrad-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-wirkungsgrad",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZHKX51WBVS4TGSSAZ",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZHKX51WBVS4TGSSAZ",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-en-effizienz",
+      "title": "Effiziente Energienutzung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-effizienz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZA0CRSK8E5AQ3B82T"
+        },
+        {
+          "atom_id": "01M9QP3Y5Z66M0JT4YR03A3QW3"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "en",
+          "topic_title": "Energie und Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Energie, Arbeit und Leistung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verändert sich der Strombedarf bei gleicher elektrischer Leistung und halber Betriebsdauer?",
+          "concept": "Er halbiert sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er halbiert sich.",
+              "Er bleibt gleich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61EM77SGB2WBHMKW6X",
+          "slug": "phbos12-en-effizienz-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-effizienz",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verändert ein besserer Pumpenwirkungsgrad den Strombedarf bei gleicher Nutzenergie?",
+          "concept": "Der Bedarf sinkt, weil weniger Energie ungenutzt an die Umgebung geht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Bedarf sinkt, weil weniger Energie ungenutzt an die Umgebung geht.",
+              "Der Bedarf bleibt bei gleicher Nutzenergie immer gleich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61VF33EZQK5ADZD17B",
+          "slug": "phbos12-en-effizienz-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-effizienz",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In einem Stall laufen drei Ventilatoren mit je 400 W und eine Frostschutzheizung mit 6 kW. Beide Geräte laufen 8 Stunden am Tag. Berechne den Energieverbrauch an einem Tag in Kilowattstunden und den Anteil der Heizung am Verbrauch in Prozent.",
+          "concept": "Die Ventilatoren verbrauchen 3 · 0,4 kW · 8 h = 9,6 kWh, die Heizung 6 kW · 8 h = 48 kWh. Am Tag sind das 57,6 kWh. Der Anteil der Heizung ist 48 kWh / 57,6 kWh = 0,833, also rund 83 %. Am stärksten wirkt eine Senkung des Heizenergiebedarfs.",
+          "sample_solution": "Die Ventilatoren verbrauchen 3 · 0,4 kW · 8 h = 9,6 kWh, die Heizung 6 kW · 8 h = 48 kWh. Am Tag sind das 57,6 kWh. Der Anteil der Heizung ist 48 kWh / 57,6 kWh = 0,833, also rund 83 %. Am stärksten wirkt eine Senkung des Heizenergiebedarfs.",
+          "id": "01M9QP3Y6167BZP5ZTVH6M320H",
+          "slug": "phbos12-en-effizienz-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=en-effizienz",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZKM50W87XXGC4GQ5A",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZKM50W87XXGC4GQ5A",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-groessen",
+      "title": "Kreisbewegungen beschreiben",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-groessen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YGG7BJHF8TJWXGMRY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was beschreibt die Frequenz eines Rotors?",
+          "concept": "Umdrehungen pro Sekunde.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Umdrehungen pro Sekunde.",
+              "Sekunden pro Umdrehung."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61SJ3EC27P73Y0D2K6",
+          "slug": "phbos12-kb-groessen-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-groessen",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Kinder sitzen auf demselben Karussell, eines bei r = 2 m, das andere bei r = 4 m. Was ist für beide gleich?",
+          "concept": "Die Winkelgeschwindigkeit ω; das Kind außen hat die größere Bahngeschwindigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Winkelgeschwindigkeit ω; das Kind außen hat die größere Bahngeschwindigkeit.",
+              "Die Bahngeschwindigkeit; das Kind außen hat die größere Winkelgeschwindigkeit."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y6121MS5Y3RR1KWDXB6",
+          "slug": "phbos12-kb-groessen-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-groessen",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Rührwerk in einem Gärtank hat einen Rotor mit r = 0,30 m. Der Rotor braucht für einen Umlauf 1,5 s. Berechne Umlaufdauer, Frequenz, Winkelgeschwindigkeit und die Bahngeschwindigkeit der Rührschaufel am Rand.",
+          "concept": "T = 1,5 s. Daraus folgen f = 1 / 1,5 s ≈ 0,667 Hz und ω = 2π / 1,5 s ≈ 4,19 1/s. Die Bahngeschwindigkeit der Schaufel am Rand ist v = 4,19 1/s · 0,30 m ≈ 1,26 m/s.",
+          "sample_solution": "T = 1,5 s. Daraus folgen f = 1 / 1,5 s ≈ 0,667 Hz und ω = 2π / 1,5 s ≈ 4,19 1/s. Die Bahngeschwindigkeit der Schaufel am Rand ist v = 4,19 1/s · 0,30 m ≈ 1,26 m/s.",
+          "id": "01M9QP3Y61NG208X20MTB3ETBS",
+          "slug": "phbos12-kb-groessen-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-groessen",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZREXDV1CYTBYFQ06Q",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-zentripetal",
+      "title": "Zentripetalbeschleunigung und Zentripetalkraft",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-zentripetal",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZKM50W87XXGC4GQ5A"
+        },
+        {
+          "atom_id": "01M9QP3Y5YRN7KA05SK8SHPZ9D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin zeigt die Beschleunigung bei einer gleichförmigen Kreisbewegung?",
+          "concept": "Zum Kreismittelpunkt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum Kreismittelpunkt.",
+              "In Richtung der Geschwindigkeit."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61G25F4EV0RDJBD9TV",
+          "slug": "phbos12-kb-zentripetal-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-zentripetal",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Ball kreist an einer Schnur. Die Schnur reißt. In welche Richtung fliegt der Ball weiter?",
+          "concept": "Tangential zur Kreisbahn, geradlinig weiter.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tangential zur Kreisbahn, geradlinig weiter.",
+              "Radial vom Mittelpunkt weg, also nach außen."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61RFFB5XVVHZ3RTVGV",
+          "slug": "phbos12-kb-zentripetal-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-zentripetal",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "An einer Schnur mit Länge r = 0,80 m kreist eine Kugel mit m = 0,30 kg. Ihre Bahngeschwindigkeit beträgt v = 4,0 m/s. Berechne Zentripetalbeschleunigung und Zentripetalkraft und benenne die Kraft, die hier wirkt.",
+          "concept": "a_Z = (4,0 m/s)² / 0,80 m = 20 m/s². Die Zentripetalkraft ist F_Z = 0,30 kg · 20 m/s² = 6,0 N. Wirksam ist hier die Zugkraft der Schnur, die nach innen zum Mittelpunkt zeigt.",
+          "sample_solution": "a_Z = (4,0 m/s)² / 0,80 m = 20 m/s². Die Zentripetalkraft ist F_Z = 0,30 kg · 20 m/s² = 6,0 N. Wirksam ist hier die Zugkraft der Schnur, die nach innen zum Mittelpunkt zeigt.",
+          "id": "01M9QP3Y61S62CR1VZMNDZ1CGQ",
+          "slug": "phbos12-kb-zentripetal-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-zentripetal",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZRYFYSKJGY9HXPKBC",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZRYFYSKJGY9HXPKBC",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-messreihe",
+      "title": "Messreihen zur Kreisbewegung auswerten",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-messreihe",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q"
+        },
+        {
+          "atom_id": "01M9QP3Y5YPX13880WPQ0F0GS0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ändert sich die Radialkraft bei doppeltem Radius, gleicher Masse und gleicher Winkelgeschwindigkeit?",
+          "concept": "Sie verdoppelt sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verdoppelt sich.",
+              "Sie halbiert sich."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61VAZX6Y8237YDFYBK",
+          "slug": "phbos12-kb-messreihe-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-messreihe",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du willst prüfen, ob F_Z proportional zu ω² ist. Welche Auftragung liefert eine Gerade durch den Ursprung?",
+          "concept": "F_Z gegen ω² auftragen, bei festem m und festem r.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "F_Z gegen ω² auftragen, bei festem m und festem r.",
+              "F_Z gegen ω auftragen, bei festem m und festem r."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y611Q9KHG77DJNN7P7X",
+          "slug": "phbos12-kb-messreihe-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-messreihe",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Versuchskörper mit m = 0,30 kg hängt an einem Kraftsensor und kreist auf einer Bahn mit r = 0,50 m. Der Sensor zeigt 2,75 N, die Umlaufdauer beträgt 1,5 s. Berechne die Winkelgeschwindigkeit, die erwartete Zentripetalkraft und die prozentuale Abweichung des Messwerts.",
+          "concept": "ω = 2π / 1,5 s ≈ 4,19 1/s. Erwartet wird F_Z = 0,30 kg · (4,19 1/s)² · 0,50 m ≈ 2,63 N. Der Messwert 2,75 N liegt um 0,12 N darüber, das sind rund 4,5 %. Solche Abweichungen kommen vom ungenauen Stoppen der Umlaufdauer und vom Messen des Radius.",
+          "sample_solution": "ω = 2π / 1,5 s ≈ 4,19 1/s. Erwartet wird F_Z = 0,30 kg · (4,19 1/s)² · 0,50 m ≈ 2,63 N. Der Messwert 2,75 N liegt um 0,12 N darüber, das sind rund 4,5 %. Solche Abweichungen kommen vom ungenauen Stoppen der Umlaufdauer und vom Messen des Radius.",
+          "id": "01M9QP3Y61D92YJ715C5YYXRQV",
+          "slug": "phbos12-kb-messreihe-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-messreihe",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZWJZVG17QEE89HFHV",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZWJZVG17QEE89HFHV",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-kurve",
+      "title": "Kurvenfahrt und Haftkraft",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-kurve",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q"
+        },
+        {
+          "atom_id": "01M9QP3Y5YXABEVVQZ184GXVYT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kraft ermöglicht in der ebenen Kurve die Richtungsänderung eines Autos ohne Rutschen?",
+          "concept": "Die seitliche Haftkraft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die seitliche Haftkraft.",
+              "Die Gewichtskraft."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61462CVDYXNCXX0VK5",
+          "slug": "phbos12-kb-kurve-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-kurve",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Auto und ein Lastwagen fahren mit gleichem Tempo durch dieselbe ebene Kurve. Wie unterscheidet sich die Rutschgrenze im Modell bei gleichem Haftbeiwert?",
+          "concept": "Keiner ist stärker gefährdet: Aus F_R,max = μ · m · g und F_Z = m · v² / r kürzt sich die Masse heraus.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keiner ist stärker gefährdet: Aus F_R,max = μ · m · g und F_Z = m · v² / r kürzt sich die Masse heraus.",
+              "Der Lastwagen, weil er die größere Masse hat."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61VP3N1NAF662H6RD8",
+          "slug": "phbos12-kb-kurve-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-kurve",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Sprinter mit m = 80 kg läuft in einer Kurve mit r = 100 m und v = 10 m/s. Berechne die nötige Zentripetalkraft und vergleiche sie mit der größtmöglichen Haftkraft bei einem Haftbeiwert von 0,5.",
+          "concept": "F_Z = 80 kg · (10 m/s)² / 100 m = 80 N. Die größtmögliche Haftkraft beträgt F_R,max = 0,5 · 80 kg · 9,81 m/s² ≈ 392 N. Die nötige Kraft ist damit viel kleiner; v_max = √(0,5 · 9,81 m/s² · 100 m) ≈ 22,1 m/s ≈ 80 km/h.",
+          "sample_solution": "F_Z = 80 kg · (10 m/s)² / 100 m = 80 N. Die größtmögliche Haftkraft beträgt F_R,max = 0,5 · 80 kg · 9,81 m/s² ≈ 392 N. Die nötige Kraft ist damit viel kleiner; v_max = √(0,5 · 9,81 m/s² · 100 m) ≈ 22,1 m/s ≈ 80 km/h.",
+          "id": "01M9QP3Y61KS7CB387KDTN00SM",
+          "slug": "phbos12-kb-kurve-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-kurve",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZK39AVVC86QV8V8Z4",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZK39AVVC86QV8V8Z4",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-schutz",
+      "title": "Schutzeinrichtungen und Höchstdrehzahlen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-schutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZWJZVG17QEE89HFHV"
+        },
+        {
+          "atom_id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum reicht eine Schutzhaube allein bei einem Rotor nicht aus?",
+          "concept": "Sie begrenzt die Radialbelastung nicht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie begrenzt die Radialbelastung nicht.",
+              "Sie macht die Höchstdrehzahl überflüssig."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y6113SPEK11HDX9R5YC",
+          "slug": "phbos12-kb-schutz-begriff",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-schutz",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Eine Maschine läuft mit halber Drehzahl. Was passiert mit der Belastung des rotierenden Teils?",
+          "concept": "Sie sinkt auf ein Viertel, weil F_Z = m · ω² · r gilt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sinkt auf ein Viertel, weil F_Z = m · ω² · r gilt.",
+              "Sie halbiert sich, weil die Belastung linear mit der Drehzahl wächst."
+            ],
+            "correct_index": 0
+          },
+          "id": "01M9QP3Y61GGZY2B8WHRBGF6BE",
+          "slug": "phbos12-kb-schutz-zusammenhang",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-schutz",
+          "language": "de",
+          "materiality": "material"
+        },
+        {
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Probe rotiert bei gleichem Radius mit 20 % höherer Drehzahl. Um wie viel steigt die Radialkraft?",
+          "concept": "Die Kraft wächst quadratisch mit der Drehzahl. Der Faktor 1,2 zum Quadrat ergibt 1,44, also 44 % mehr Kraft.",
+          "sample_solution": "Die Kraft wächst quadratisch mit der Drehzahl. Der Faktor 1,2 zum Quadrat ergibt 1,44, also 44 % mehr Kraft.",
+          "id": "01M9QP3Y61VAVVHW0CKET1YD7J",
+          "slug": "phbos12-kb-schutz-anwendung",
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-schutz",
+          "language": "de",
+          "materiality": "material"
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z6A1E50PN3J605QE3",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z6A1E50PN3J605QE3",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-ueberhoehung",
+      "title": "Kurvenfahrt, Schräglage und Überhöhung",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-ueberhoehung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y614AVV0DC4SK27RECV",
+          "slug": "phbos12-kb-ueberhoehung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-ueberhoehung",
+          "question": "Warum hilft eine Überhöhung bei passendem Tempo?",
+          "concept": "Die Normalkraft hat eine Komponente zur Kurvenmitte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Normalkraft hat eine Komponente zur Kurvenmitte.",
+              "Das Gewicht wirkt dann waagerecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y61RC9V42ZS8A3890J9",
+          "slug": "phbos12-kb-ueberhoehung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-ueberhoehung",
+          "question": "Welche Kraft liefert auf ebener Fahrbahn die Seitenkraft?",
+          "concept": "Die seitlich gerichtete Haftreibung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die seitlich gerichtete Haftreibung.",
+              "Die vertikale Normalkraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y61YA3MPW9HX46KAYYD",
+          "slug": "phbos12-kb-ueberhoehung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-ueberhoehung",
+          "question": "Ein Auto verdoppelt in einer ebenen Kurve sein Tempo, während die Fahrbahn nass wird. Begründe, warum die bisherige Geschwindigkeitsgrenze im Modell keine unveränderte Reserve bietet.",
+          "concept": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve.",
+          "materiality": "material",
+          "sample_solution": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z9V60CZPTR2SXM1QH",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z9V60CZPTR2SXM1QH",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-kb-orbit",
+      "title": "Gravitation und Satellitenbahnen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-orbit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZREXDV1CYTBYFQ06Q"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "kb",
+          "topic_title": "Kreisbewegung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kreisbewegung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y61XJEB21A0MXY3DRYV",
+          "slug": "phbos12-kb-orbit-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-orbit",
+          "question": "Welche Bedingung gehört zu einer geostationären Bahn?",
+          "concept": "Kreisbahn über dem Äquator in Erdrotationsrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kreisbahn über dem Äquator in Erdrotationsrichtung.",
+              "Kreisbahn über den Polen mit gleicher Umlaufdauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y61170MTFY0K3SRYJBB",
+          "slug": "phbos12-kb-orbit-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-orbit",
+          "question": "Welcher Abstand steht im Gravitationsgesetz für eine Kreisbahn?",
+          "concept": "Der Abstand der beiden Schwerpunkte, bei der Erde ab ihrem Mittelpunkt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Abstand der beiden Schwerpunkte, bei der Erde ab ihrem Mittelpunkt.",
+              "Die Höhe über der Erdoberfläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y613KNJFQYASPEX6KN1",
+          "slug": "phbos12-kb-orbit-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=kb-orbit",
+          "question": "Für eine Veranstaltung soll eine fest ausgerichtete Antenne dauerhaft Daten empfangen. Begründe die geeignete Bahn und nenne einen Nachteil gegenüber einer tiefen Bahn.",
+          "concept": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen.",
+          "materiality": "material",
+          "sample_solution": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZFH3YZYZW7B9F312V",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZFH3YZYZW7B9F312V",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-messen",
+      "title": "Schwingungen messen",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-messen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YK7NKTW2G8GZM7T6E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y61QJ0T7G5GTC1AZ0GB",
+          "slug": "phbos12-sw-messen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-messen",
+          "question": "Wann kannst du eine volle Periode im Diagramm ablesen?",
+          "concept": "Zwischen aufeinanderfolgenden Maxima.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwischen aufeinanderfolgenden Maxima.",
+              "Zwischen einem Maximum und dem nächsten Minimum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y615PMZJ52CAFWS47CG",
+          "slug": "phbos12-sw-messen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-messen",
+          "question": "Was ist Elongation?",
+          "concept": "Der momentane vorzeichenbehaftete Abstand von der Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der momentane vorzeichenbehaftete Abstand von der Ruhelage.",
+              "Der Abstand der beiden Umkehrpunkte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y61YHB94D1QTMWMM3SB",
+          "slug": "phbos12-sw-messen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-messen",
+          "question": "Zwei Maxima liegen bei 0,20 s und 0,80 s. Skizziere, wie du T mit dem Video genauer bestimmst.",
+          "concept": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate.",
+          "materiality": "material",
+          "sample_solution": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZAH7E2TE24CH1HZTP",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZAH7E2TE24CH1HZTP",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-phase",
+      "title": "Harmonische Schwingung und Zeiger",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-phase",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZFH3YZYZW7B9F312V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y611E3HDEJS3KQ61HBS",
+          "slug": "phbos12-sw-phase-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-phase",
+          "question": "Wo ist der Betrag der Geschwindigkeit maximal?",
+          "concept": "Beim Durchgang durch die Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Durchgang durch die Ruhelage.",
+              "An beiden Umkehrpunkten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y61PQFSK3EMW79VBE1S",
+          "slug": "phbos12-sw-phase-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-phase",
+          "question": "Wie hängen a und y bei harmonischer Schwingung zusammen?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "a=-\\omega^2 y",
+                  "speech": "a gleich minus Omega zum Quadrat mal y"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "a=\\omega^2 y",
+                  "speech": "a gleich Omega zum Quadrat mal y"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "a=-\\omega^2 y",
+              "speech": "a gleich minus Omega zum Quadrat mal y"
+            }
+          ]
+        },
+        {
+          "id": "01M9QP3Y62X62NPV29V84CHVTN",
+          "slug": "phbos12-sw-phase-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-phase",
+          "question": "Bei t = 0 durchläuft der Körper die Ruhelage in positiver Richtung. Gib die Kosinusphase und das Vorzeichen von v direkt nach dem Start an.",
+          "concept": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv.",
+          "materiality": "material",
+          "sample_solution": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZRDN20Z2FFNYZ46N8",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZRDN20Z2FFNYZ46N8",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-pendel",
+      "title": "Rückstellkraft und Periodendauer",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-pendel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZAH7E2TE24CH1HZTP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y620G6NNAW361H0N7NK",
+          "slug": "phbos12-sw-pendel-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-pendel",
+          "question": "Wie ändert sich T₀ eines idealen Federpendels bei vierfacher Masse?",
+          "concept": "Es verdoppelt sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es verdoppelt sich.",
+              "Es vervierfacht sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62EJ42FNYHT6NNR42D",
+          "slug": "phbos12-sw-pendel-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-pendel",
+          "question": "Woran erkennst du ein lineares Rückstellgesetz?",
+          "concept": "Die Kraft ist proportional zur Auslenkung und zeigt zur Ruhelage.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kraft ist proportional zur Auslenkung und zeigt zur Ruhelage.",
+              "Die Kraft bleibt bei jeder Auslenkung gleich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62NR6C9A84KN706VVQ",
+          "slug": "phbos12-sw-pendel-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-pendel",
+          "question": "Eine Messreihe am Federpendel liefert 1 s bei 0,2 kg und 2 s bei 0,8 kg. Begründe geeignete Achsen und ermittle D.",
+          "concept": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m.",
+          "materiality": "material",
+          "sample_solution": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZN5ZEFE2E23ZNVX9X",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZN5ZEFE2E23ZNVX9X",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-energie",
+      "title": "Schwingungsenergie und Dämpfung",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZRDN20Z2FFNYZ46N8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62HHD1RTR9M22N704Y",
+          "slug": "phbos12-sw-energie-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-energie",
+          "question": "Was geschieht mit der Schwingungsenergie eines gedämpften Pendels?",
+          "concept": "Ein Teil geht als andere Energieform an die Umgebung über.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Teil geht als andere Energieform an die Umgebung über.",
+              "Sie wächst bei jedem Durchgang durch die Ruhelage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62XHH35GR8CN2B2RH7",
+          "slug": "phbos12-sw-energie-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-energie",
+          "question": "Wie verhält sich die Schwingungsenergie bei doppelter Amplitude und gleichem D?",
+          "concept": "Sie vervierfacht sich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie vervierfacht sich.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y6272BJT0CY1M95FNHW",
+          "slug": "phbos12-sw-energie-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-energie",
+          "question": "Ein Stoßdämpfer senkt die Amplitude einer Feder von 6 cm auf 3 cm. Vergleiche die mechanischen Energien an den Umkehrpunkten.",
+          "concept": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie.",
+          "materiality": "material",
+          "sample_solution": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZCR0W4ZG47KKW3F3F",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZCR0W4ZG47KKW3F3F",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-welle",
+      "title": "Längswellen und Querwellen",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-welle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZAH7E2TE24CH1HZTP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62A2AWAFE0WAHDAXVX",
+          "slug": "phbos12-sw-welle-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-welle",
+          "question": "Was liest du aus dem Abstand zweier benachbarter Maxima eines Momentanbilds ab?",
+          "concept": "Die Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Wellenlänge.",
+              "Die Periodendauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62SKSM6994979915MJ",
+          "slug": "phbos12-sw-welle-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-welle",
+          "question": "In welche Richtung schwingen Teilchen in einer longitudinalen Welle?",
+          "concept": "Parallel zur Ausbreitungsrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Parallel zur Ausbreitungsrichtung.",
+              "Senkrecht zur Ausbreitungsrichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y622VSKMSJR4HFKR9SM",
+          "slug": "phbos12-sw-welle-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-welle",
+          "question": "Ein Wellenberg erreicht zwei 1,5 m voneinander entfernte Sensoren im Abstand von 0,30 s. Bestimme c und bei f = 4 Hz die Wellenlänge.",
+          "concept": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m.",
+          "materiality": "material",
+          "sample_solution": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZP4BHQXX3BYDR96WH",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZP4BHQXX3BYDR96WH",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-beugung",
+      "title": "Beugung am Einfachspalt",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-beugung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZCR0W4ZG47KKW3F3F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62JRK136FPRT3K1TYD",
+          "slug": "phbos12-sw-beugung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-beugung",
+          "question": "Wann dringt die Welle im Vergleich am stärksten seitlich in den geometrischen Schatten?",
+          "concept": "Wenn der Spalt im Verhältnis zur Wellenlänge eng ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Spalt im Verhältnis zur Wellenlänge eng ist.",
+              "Wenn der Spalt viele Wellenlängen breit ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y625AC6SV4BMRAJMMKH",
+          "slug": "phbos12-sw-beugung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-beugung",
+          "question": "Was besagt das Huygenssche Prinzip?",
+          "concept": "Jeder Punkt einer Wellenfront kann als Ausgangspunkt einer Elementarwelle betrachtet werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Punkt einer Wellenfront kann als Ausgangspunkt einer Elementarwelle betrachtet werden.",
+              "Nur die Endpunkte einer Wellenfront senden Wellen aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62J190996GVTZG8VZK",
+          "slug": "phbos12-sw-beugung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-beugung",
+          "question": "Du verbreiterst einen Spalt und erhöhst zugleich bei gleicher Ausbreitungsgeschwindigkeit die Frequenz. Sage den qualitativen Effekt auf die Beugung voraus.",
+          "concept": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab.",
+          "materiality": "material",
+          "sample_solution": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZKMMP5C79RD0QSZ6Z",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZKMMP5C79RD0QSZ6Z",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-interferenz",
+      "title": "Interferenz mit zwei Erregern",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-interferenz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZCR0W4ZG47KKW3F3F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62ZQ7R6HZCFH8W9ZYY",
+          "slug": "phbos12-sw-interferenz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-interferenz",
+          "question": "Was bedeuten entgegengesetzte gleich lange Zeiger am Messort?",
+          "concept": "Vollständige Auslöschung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vollständige Auslöschung.",
+              "Maximale Verstärkung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y629WGPH4PHSCX17G3H",
+          "slug": "phbos12-sw-interferenz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-interferenz",
+          "question": "Welche Bedingung erfüllt ein Maximum bei gleichphasigen Erregern?",
+          "concept": "Der Gangunterschied ist ein ganzzahliges Vielfaches der Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Gangunterschied ist ein ganzzahliges Vielfaches der Wellenlänge.",
+              "Der Gangunterschied ist ein halbzahliges Vielfaches der Wellenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62TQH9R5Z3WQDEM5EN",
+          "slug": "phbos12-sw-interferenz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-interferenz",
+          "question": "Bei einem Doppelspalt treffen gleich starke Wellen mit 0,9 m und 1,5 m Weglänge ein. λ = 0,4 m. Bestimme den Interferenzfall und erkläre die Zeigerlage.",
+          "concept": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null.",
+          "materiality": "material",
+          "sample_solution": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZN0MZMB0MYEB8W8QA",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZN0MZMB0MYEB8W8QA",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-sw-resonator",
+      "title": "Stehende Wellen, Reflexion und Resonanz",
+      "domain": "physik/wellenlehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-resonator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZCR0W4ZG47KKW3F3F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "sw",
+          "topic_title": "Mechanische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Mechanische Schwingungen und Wellen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62WSRE43X2GJ0WSA9W",
+          "slug": "phbos12-sw-resonator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-resonator",
+          "question": "Was entsteht am festen Ende eines schwingenden Seils?",
+          "concept": "Ein Auslenkungsknoten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Auslenkungsknoten.",
+              "Ein Auslenkungsbauch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y625Q6QG4HF5FQAD34N",
+          "slug": "phbos12-sw-resonator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-resonator",
+          "question": "Welcher Abstand liegt zwischen zwei benachbarten Knoten?",
+          "concept": "Eine halbe Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine halbe Wellenlänge.",
+              "Eine ganze Wellenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62T5N0ZZXT7MSG6WKA",
+          "slug": "phbos12-sw-resonator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=sw-resonator",
+          "question": "Zwei gleich lange Orgelpfeifen sind beidseitig offen beziehungsweise einseitig geschlossen. Vergleiche ihre tiefsten möglichen Töne.",
+          "concept": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch.",
+          "materiality": "material",
+          "sample_solution": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZWEH2D0YWWKHVPV6K",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZWEH2D0YWWKHVPV6K",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-feldlinien",
+      "title": "Feldlinien lesen und zeichnen",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-feldlinien",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5YMC7NH11PQGD1WRMV"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y620WVCKBPXEXTQR793",
+          "slug": "phbos12-fe-feldlinien-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-feldlinien",
+          "question": "Warum schneiden sich Feldlinien an regulären Punkten nicht?",
+          "concept": "Die Feldrichtung ist dort eindeutig.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Feldrichtung ist dort eindeutig.",
+              "Die Linien stoßen einander ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y620F7Z4VCHEYG9YT5W",
+          "slug": "phbos12-fe-feldlinien-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-feldlinien",
+          "question": "Wie überlagerst du zwei elektrische Felder?",
+          "concept": "Du addierst ihre Vektoren am selben Ort.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du addierst ihre Vektoren am selben Ort.",
+              "Du addierst nur ihre Beträge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62VFEG99VXG7EGVEGN",
+          "slug": "phbos12-fe-feldlinien-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-feldlinien",
+          "question": "Zwei gleich große positive Ladungen liegen symmetrisch. Begründe die Feldstärke in der Mitte und skizziere die Symmetrie des Bildes.",
+          "concept": "Die beiden Felder sind gleich groß und entgegengesetzt, also ist E = 0. Die Anordnung besitzt Spiegelung an der Mittelsenkrechten und der Verbindungsgeraden.",
+          "materiality": "material",
+          "sample_solution": "Die beiden Felder sind gleich groß und entgegengesetzt, also ist E = 0. Die Anordnung besitzt Spiegelung an der Mittelsenkrechten und der Verbindungsgeraden."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZXV69NBZWG4K8MTQB",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZXV69NBZWG4K8MTQB",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-coulomb",
+      "title": "Coulombkraft und elektrische Feldstärke",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-coulomb",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZWEH2D0YWWKHVPV6K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y628XQZWGYZWJNPKCZD",
+          "slug": "phbos12-fe-coulomb-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-coulomb",
+          "question": "Was ändert sich bei doppeltem Abstand zu einer isolierten Punktladung?",
+          "concept": "Der Feldstärkebetrag sinkt auf ein Viertel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Feldstärkebetrag sinkt auf ein Viertel.",
+              "Er sinkt auf die Hälfte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62NBBAYBFFHBSFZ00F",
+          "slug": "phbos12-fe-coulomb-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-coulomb",
+          "question": "Wie ist die Einheit N/C gleichwertig darstellbar?",
+          "concept": "Als Volt pro Meter.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Volt pro Meter.",
+              "Als Volt mal Meter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62NT1X8YVP84Q68DH7",
+          "slug": "phbos12-fe-coulomb-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-coulomb",
+          "question": "Eine Probeladung von −2 µC befindet sich in einem waagerecht nach rechts gerichteten Feld von 500 N/C. Gib Betrag und Richtung der Kraft an.",
+          "concept": "Der Betrag ist 1 mN. Die Kraft zeigt nach links, denn bei negativem q zeigt qE entgegen E.",
+          "materiality": "material",
+          "sample_solution": "Der Betrag ist 1 mN. Die Kraft zeigt nach links, denn bei negativem q zeigt qE entgegen E."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZXY7D7JXP65AJAJKP",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZXY7D7JXP65AJAJKP",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-potenzial",
+      "title": "Homogenes Feld, Arbeit und Potenzial",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-potenzial",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZXV69NBZWG4K8MTQB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y626SNFHV4KFNAGDBFS",
+          "slug": "phbos12-fe-potenzial-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-potenzial",
+          "question": "Auf welchem Weg verrichtet das homogene Feld keine Arbeit?",
+          "concept": "Bei einer Verschiebung senkrecht zur Feldrichtung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei einer Verschiebung senkrecht zur Feldrichtung.",
+              "Bei einer Verschiebung entlang der Feldrichtung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y625B4BW904QJN3V4FX",
+          "slug": "phbos12-fe-potenzial-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-potenzial",
+          "question": "Was ist elektrisches Potenzial?",
+          "concept": "Elektrische potenzielle Energie pro Ladung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektrische potenzielle Energie pro Ladung.",
+              "Elektrische Kraft pro Ladung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y6269F9VQPQDP32TPZ4",
+          "slug": "phbos12-fe-potenzial-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-potenzial",
+          "question": "Im homogenen Feld von 200 V/m bewegt sich eine positive Ladung um 3 cm in Feldrichtung und danach um 4 cm senkrecht dazu. Wie ändert sich φ?",
+          "concept": "φ sinkt um 6 V. Nur die 0,03 m entlang des Feldes tragen zur Differenz bei.",
+          "materiality": "material",
+          "sample_solution": "φ sinkt um 6 V. Nur die 0,03 m entlang des Feldes tragen zur Differenz bei."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z544FWFMWN9CESCZ9",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z544FWFMWN9CESCZ9",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-magnet",
+      "title": "Magnetfeld und Kraft auf einen Leiter",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-magnet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZWEH2D0YWWKHVPV6K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62JKFGE93ZWVC3S6VZ",
+          "slug": "phbos12-fe-magnet-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-magnet",
+          "question": "Wann verschwindet die Kraft auf den Leiter trotz Strom und Magnetfeld?",
+          "concept": "Wenn der Leiter parallel zum Feld steht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Leiter parallel zum Feld steht.",
+              "Wenn Leiter und Feld senkrecht stehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y6266BF9XV8X135H8ZC",
+          "slug": "phbos12-fe-magnet-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-magnet",
+          "question": "Wie lautet die SI-Einheit der magnetischen Flussdichte?",
+          "concept": "Tesla.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tesla.",
+              "Weber."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62CJEGVVHEXKX88PCR",
+          "slug": "phbos12-fe-magnet-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-magnet",
+          "question": "Ein Leiter führt Strom nach rechts, B zeigt nach oben. Bestimme die Kraftrichtung aus Sicht der Zeichnung und sage voraus, was beim Umpolen des Stroms passiert.",
+          "concept": "Die Kraft zeigt aus der Zeichenebene heraus. Kehrt nur die Stromrichtung um, zeigt die Kraft in die Ebene hinein.",
+          "materiality": "material",
+          "sample_solution": "Die Kraft zeigt aus der Zeichenebene heraus. Kehrt nur die Stromrichtung um, zeigt die Kraft in die Ebene hinein."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZHX1M7M6P9R2ARTV3",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZHX1M7M6P9R2ARTV3",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-bewegung",
+      "title": "Geladene Körper im Querfeld",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-bewegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZXY7D7JXP65AJAJKP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y623XNKWB1F8CPKT1GW",
+          "slug": "phbos12-fe-bewegung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-bewegung",
+          "question": "Was geschieht mit der Geschwindigkeitskomponente quer zum Feld ohne weitere Kraft?",
+          "concept": "Sie bleibt konstant.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bleibt konstant.",
+              "Sie wächst linear."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y626VK7Q19Z90R1QRX5",
+          "slug": "phbos12-fe-bewegung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-bewegung",
+          "question": "Welche Kraft muss im freien Fall zusätzlich zur Feldkraft in die Bilanz?",
+          "concept": "Die Gewichtskraft.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gewichtskraft.",
+              "Eine Zentripetalkraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62EM0VDEYMTJ88XDXE",
+          "slug": "phbos12-fe-bewegung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-bewegung",
+          "question": "Eine Probe fliegt bei gleichem E und gleicher Ladung doppelt so schnell durch denselben Querfeldabschnitt. Wie verändert sich der seitliche Ausschlag?",
+          "concept": "Die Zeit im Feld halbiert sich. Bei gleicher Querbeschleunigung sinkt der Ausschlag auf ein Viertel, da y proportional zu t² ist.",
+          "materiality": "material",
+          "sample_solution": "Die Zeit im Feld halbiert sich. Bei gleicher Querbeschleunigung sinkt der Ausschlag auf ein Viertel, da y proportional zu t² ist."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZMA2585Q187ZGRXMS",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZMA2585Q187ZGRXMS",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-kondensator",
+      "title": "Kondensatoren, Dielektrikum und Energie",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-kondensator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZXY7D7JXP65AJAJKP"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y623NQAP1GNKS15YG27",
+          "slug": "phbos12-fe-kondensator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-kondensator",
+          "question": "Was geschieht bei festgehaltener Spannung, wenn ein Dielektrikum die Kapazität erhöht?",
+          "concept": "Ladungsbetrag und Feldenergie steigen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ladungsbetrag und Feldenergie steigen.",
+              "Ladungsbetrag und Feldenergie sinken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62P8HXR6XDFWBHC4ZY",
+          "slug": "phbos12-fe-kondensator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-kondensator",
+          "question": "Wie hängt die gespeicherte Energie bei konstanter Kapazität von der Spannung ab?",
+          "concept": "Sie wächst proportional zum Quadrat der Spannung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wächst proportional zum Quadrat der Spannung.",
+              "Sie wächst proportional zur Spannung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62WKWNT2973GA1BE7E",
+          "slug": "phbos12-fe-kondensator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-kondensator",
+          "question": "Wähle für eine verstellbare Abstimmung mit kleiner Kapazität und für einen gepolten Ladungspuffer je eine Bauform. Nenne beim Puffer eine Grenze.",
+          "concept": "Ein Drehkondensator eignet sich zur Abstimmung. Ein Elektrolytkondensator eignet sich als kompakter Puffer. Polarität und zulässige Spannung müssen passen.",
+          "materiality": "material",
+          "sample_solution": "Ein Drehkondensator eignet sich zur Abstimmung. Ein Elektrolytkondensator eignet sich als kompakter Puffer. Polarität und zulässige Spannung müssen passen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZJMX3KANMNHPG4TD0",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZJMX3KANMNHPG4TD0",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-fe-entladung",
+      "title": "Entladekurve messen und auswerten",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-entladung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZMA2585Q187ZGRXMS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "fe",
+          "topic_title": "Klassische Felder"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Klassische Felder",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62N79845NNJK1ZSK9K",
+          "slug": "phbos12-fe-entladung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-entladung",
+          "question": "Welche Spannung erwartest du nach einer Zeitkonstante?",
+          "concept": "Etwa 37 % von U₀.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa 37 % von U₀.",
+              "Genau 50 % von U₀."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62RA2V71PQPNGY2YRG",
+          "slug": "phbos12-fe-entladung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-entladung",
+          "question": "Wovon hängt die Zeitkonstante bei der Entladung eines idealen RC-Kreises ab?",
+          "concept": "Vom Produkt aus Widerstand und Kapazität.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Produkt aus Widerstand und Kapazität.",
+              "Vom Quotienten aus Widerstand und Kapazität."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62BE0SVX32NF72V98S",
+          "slug": "phbos12-fe-entladung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=fe-entladung",
+          "question": "Das Spannungsmessgerät hat einen endlichen Innenwiderstand. Begründe den Fehler beim aus der Entladung berechneten C, falls du nur den vorgesehenen Widerstand R einsetzt.",
+          "concept": "Der Eingangswiderstand liegt parallel, der effektive Entladewiderstand ist kleiner als R. Die gemessene Zeitkonstante fällt kleiner aus und τ/R unterschätzt C.",
+          "materiality": "material",
+          "sample_solution": "Der Eingangswiderstand liegt parallel, der effektive Entladewiderstand ist kleiner als R. Die gemessene Zeitkonstante fällt kleiner aus und τ/R unterschätzt C."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZYFQ1W7BEDX6DWPXG",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZYFQ1W7BEDX6DWPXG",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-in-fluss",
+      "title": "Magnetischer Fluss, Steigung und Lenz",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-fluss",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5Z544FWFMWN9CESCZ9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Elektromagnetische Induktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y62EJ1X2G8AV499BTS1",
+          "slug": "phbos12-in-fluss-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-fluss",
+          "question": "Was zeigt ein konstantes, von null verschiedenes Φ an?",
+          "concept": "Keine Induktionsspannung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine Induktionsspannung.",
+              "Eine konstante Induktionsspannung ungleich null."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y627M65EQJ6Y6K2455F",
+          "slug": "phbos12-in-fluss-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-fluss",
+          "question": "Wogegen richtet sich das Feld des Induktionsstroms nach Lenz?",
+          "concept": "Gegen die Änderung des magnetischen Flusses.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen die Änderung des magnetischen Flusses.",
+              "Immer gegen das vorhandene Magnetfeld."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62RSMEACKD4TCQ192J",
+          "slug": "phbos12-in-fluss-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-fluss",
+          "question": "In einem Flussdiagramm folgt auf eine steile steigende Gerade eine waagerechte und dann eine flach fallende Gerade. Skizziere die drei Spannungsabschnitte.",
+          "concept": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N.",
+          "materiality": "material",
+          "sample_solution": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5Z5GF7RHFBGVX3TV5B",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5Z5GF7RHFBGVX3TV5B",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-in-generator",
+      "title": "Generator und Gleichrichtung",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-generator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZYFQ1W7BEDX6DWPXG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Elektromagnetische Induktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y6260EGHER6ZEERZQES",
+          "slug": "phbos12-in-generator-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-generator",
+          "question": "Wann ist die Generatorspannung bei sinusförmigem Fluss betragsmäßig maximal?",
+          "concept": "Beim Nulldurchgang des Flusses.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Nulldurchgang des Flusses.",
+              "Beim positiven Maximum des Flusses."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y62CNMW7J8NQ9S7WPBQ",
+          "slug": "phbos12-in-generator-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-generator",
+          "question": "Was ändert ein idealer Vollweggleichrichter am Vorzeichen der negativen Halbwelle?",
+          "concept": "Er kehrt es um.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er kehrt es um.",
+              "Er lässt es unverändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y63RV0R5JTF5Z6QMQ75",
+          "slug": "phbos12-in-generator-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-generator",
+          "question": "Ein Generator dreht bei gleicher Spule doppelt so schnell. Was ändert sich an Frequenz und Scheitelwert?",
+          "concept": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen.",
+          "materiality": "material",
+          "sample_solution": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen."
+        }
+      ]
+    },
+    {
+      "id": "01M9QP3Y5ZKG8Y8QV2Q9ZW21FS",
+      "atom_uri": "urn:zam:atom:01M9QP3Y5ZKG8Y8QV2Q9ZW21FS",
+      "namespace": "zam-academy-physik-bos-12",
+      "slug": "phbos12-in-spule",
+      "title": "Selbstinduktion beim Schalten",
+      "domain": "physik/elektrizitaetslehre",
+      "reduction": "classical",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-spule",
+      "prerequisites": [
+        {
+          "atom_id": "01M9QP3Y5ZYFQ1W7BEDX6DWPXG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-bos-12",
+          "topic_code": "in",
+          "topic_title": "Elektromagnetische Induktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "bos",
+          "grade": 12,
+          "subject": "physik",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Elektromagnetische Induktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9QP3Y63C70PJY1B6W5TBCCG",
+          "slug": "phbos12-in-spule-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-spule",
+          "question": "Wann kann beim Abschalten die größte Spannung auftreten?",
+          "concept": "Wenn der Strom sehr schnell fällt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Strom sehr schnell fällt.",
+              "Wenn der Strom konstant bleibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y633SX48EMV56EN1V0R",
+          "slug": "phbos12-in-spule-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-spule",
+          "question": "Wie hängt die magnetische Energie bei festem L von der Stromstärke ab?",
+          "concept": "Sie wächst mit dem Quadrat der Stromstärke.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wächst mit dem Quadrat der Stromstärke.",
+              "Sie wächst linear."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9QP3Y63FG73J4GBM1RVF4HM",
+          "slug": "phbos12-in-spule-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-bos-12/#lesson=in-spule",
+          "question": "Zwei reale Spulen erreichen bei 12 V denselben Endstrom. Bei A steigt der Strom anfänglich langsamer. Vergleiche R und L.",
+          "concept": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität.",
+          "materiality": "material",
+          "sample_solution": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität."
+        }
+      ]
+    }
+  ]
+}

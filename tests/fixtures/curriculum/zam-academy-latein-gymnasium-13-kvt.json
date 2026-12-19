@@ -1,0 +1,1693 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:latein-gymnasium-13",
+  "title": "Latein 13 Gymnasium",
+  "description": "Lies Vergils Aeneis und prüfe Ciceros Vorstellungen vom Staat. 19 gemeinsame Lektionen und fünf Vertiefungen im Leistungsfach zu Livius, Augustus, Cicero und Augustinus. Mit Übersetzungsvergleichen, interaktiven Schaubildern und 48 ZAM-Karten.",
+  "version": "2026.12.1",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/grundlegend",
+      "label": "LehrplanPLUS · Latein 13 gA",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/erhoeht",
+      "label": "LehrplanPLUS · Latein 13 eA",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/vergil/aen1.shtml",
+      "label": "Vergil: Aeneid I",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/vergil/aen2.shtml",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SECVNDVS",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/vergil/aen4.shtml",
+      "label": "Aeneid IV",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/vergil/aen6.shtml",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SEXTVS",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/vergil/aen8.shtml",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER OCTAVVS",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/horace/carm4.shtml",
+      "label": "Horace: Odes IV",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/resgestae.html",
+      "label": "Augustus: Res Gestae I",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/livy/liv.pr.shtml",
+      "label": "Livy: Preface",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/livy/liv.1.shtml",
+      "label": "Livy I",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/livy/liv.2.shtml",
+      "label": "Livy II",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/repub1.shtml",
+      "label": "Cicero: de Re Publica I",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/repub2.shtml",
+      "label": "Cicero: de Re Publica II",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/repub3.shtml",
+      "label": "Cicero: de Re Publica III",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/repub6.shtml",
+      "label": "Cicero: de Re Publica VI",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/off1.shtml",
+      "label": "Cicero: de Officiis I",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/augustine/civ14.shtml",
+      "label": "Augustine: De Civitate Dei Liber XIV",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/augustine/civ4.shtml",
+      "label": "Augustine: De Civitate Dei Liber IV",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/isidore/18.shtml",
+      "label": "Isidore: Etymologiae XVIII",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "checked": "2026-12-12"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9NDBRVE7WAQXHH40TWWCVW2",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE7WAQXHH40TWWCVW2",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-prooemium",
+      "title": "Waffen und ein Mann",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-prooemium",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEJH74CBR6DWM3HHR9",
+          "slug": "l13-prooemium-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was leistet arma im Proömium der Aeneis?",
+          "concept": "Es kündigt den Krieg in Italien an.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-prooemium",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kündigt den Krieg in Italien an.",
+              "Es benennt die Flotte des Odysseus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEY80KMBJEPJV8YCHH",
+          "slug": "l13-prooemium-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze arma virumque cano und deute das angehängte -que.",
+          "concept": "„Ich singe von Waffen und dem Mann.“ Das -que verbindet beide Objekte und damit Kriegsstoff und Heldengeschichte.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-prooemium",
+          "sample_solution": "„Ich singe von Waffen und dem Mann.“ Das -que verbindet beide Objekte und damit Kriegsstoff und Heldengeschichte."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEF59CWB71ADWE428Q",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEF59CWB71ADWE428Q",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-vers",
+      "title": "Wo der Vers innehält",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vers",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE7WAQXHH40TWWCVW2",
+          "type": "soft",
+          "rationale": "Baut auf „Waffen und ein Mann“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE4WDJV0623PW33BE6",
+          "slug": "l13-vers-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt die Penthemimeres im Hexameter?",
+          "concept": "Nach der ersten Länge des dritten Fußes.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vers",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach der ersten Länge des dritten Fußes.",
+              "Nach dem vollständigen dritten Fuß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE9T5Y4QXMR9T5972N",
+          "slug": "l13-vers-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum Arma vi- in Arma virumque einen Daktylus bildet.",
+          "concept": "Auf das a folgen zwei Konsonanten, r und m. Deshalb ist Ar positionslang. Die Silben ma und vi sind kurz: lang, kurz, kurz.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vers",
+          "sample_solution": "Auf das a folgen zwei Konsonanten, r und m. Deshalb ist Ar positionslang. Die Silben ma und vi sind kurz: lang, kurz, kurz."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE6FKW6VMYNJ78YXKP",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE6FKW6VMYNJ78YXKP",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-pietas",
+      "title": "Eine Last für Aeneas?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-pietas",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE7WAQXHH40TWWCVW2",
+          "type": "soft",
+          "rationale": "Baut auf „Waffen und ein Mann“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE7C5BDX7H4R58D11B",
+          "slug": "l13-pietas-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bindung zeigt Aeneas beim Tragen des Anchises unmittelbar?",
+          "concept": "Die Pflicht gegenüber dem Vater.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-pietas",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Pflicht gegenüber dem Vater.",
+              "Die Treue zu Dido."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE69JY8ERH73HPX6WY",
+          "slug": "l13-pietas-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze nec me labor iste gravabit und erkläre die Haltung des Aeneas.",
+          "concept": "„Und diese Mühe wird mich nicht belasten.“ Aeneas nimmt dem Vater die Sorge, er könne dem Sohn zur Last fallen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-pietas",
+          "sample_solution": "„Und diese Mühe wird mich nicht belasten.“ Aeneas nimmt dem Vater die Sorge, er könne dem Sohn zur Last fallen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE6S5G0JBWQ63Q6A49",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE6S5G0JBWQ63Q6A49",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-dido",
+      "title": "Dido hört einen Abschied",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-dido",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE6FKW6VMYNJ78YXKP",
+          "type": "soft",
+          "rationale": "Baut auf „Eine Last für Aeneas?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE62RSSZNRBYQ0DG3C",
+          "slug": "l13-dido-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verschiebt „Ich muss nach Italien“ gegenüber Italiam non sponte sequor?",
+          "concept": "Die Pflicht tritt an die Stelle der verneinten Freiwilligkeit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-dido",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Pflicht tritt an die Stelle der verneinten Freiwilligkeit.",
+              "Das Reiseziel bleibt ungenannt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEQ0N4JN1RXSXMNS5M",
+          "slug": "l13-dido-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Italiam non sponte sequor und bestimme sequor.",
+          "concept": "„Nicht aus freien Stücken strebe ich nach Italien.“ Sequor ist die erste Person Singular Präsens eines Deponens mit aktiver Bedeutung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-dido",
+          "sample_solution": "„Nicht aus freien Stücken strebe ich nach Italien.“ Sequor ist die erste Person Singular Präsens eines Deponens mit aktiver Bedeutung."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEC8Y1AYKD7PY56ZXN",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEC8Y1AYKD7PY56ZXN",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-jupiter",
+      "title": "Herrschaft ohne Ende",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-jupiter",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE7WAQXHH40TWWCVW2",
+          "type": "soft",
+          "rationale": "Baut auf „Waffen und ein Mann“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE0C6N2V43WDWWEGGT",
+          "slug": "l13-jupiter-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum bleibt „ewige Herrschaft“ für imperium sine fine unvollständig?",
+          "concept": "Die räumliche Entgrenzung fehlt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-jupiter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die räumliche Entgrenzung fehlt.",
+              "Die Zeitgrenze wird zu stark betont."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEXPBXRWQC3AW8JQ5W",
+          "slug": "l13-jupiter-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze imperium sine fine dedi und erkläre das Tempus der Zusage Jupiters.",
+          "concept": "„Ich habe Herrschaft ohne Grenze verliehen.“ Das Perfekt lässt die Entscheidung aus Jupiters Sicht bereits feststehen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-jupiter",
+          "sample_solution": "„Ich habe Herrschaft ohne Grenze verliehen.“ Das Perfekt lässt die Entscheidung aus Jupiters Sicht bereits feststehen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEZZC41GTK8DTX582V",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEZZC41GTK8DTX582V",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-schau",
+      "title": "Augustus in der Unterwelt",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-schau",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEC8Y1AYKD7PY56ZXN",
+          "type": "soft",
+          "rationale": "Baut auf „Herrschaft ohne Ende“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE6DBCGETT3M5WWQWP",
+          "slug": "l13-schau-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet Ekphrasis in der Schildszene der Aeneis?",
+          "concept": "Ein Bildwerk wird sprachlich entfaltet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-schau",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Bildwerk wird sprachlich entfaltet.",
+              "Ein Gott wird direkt angerufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEHY4R3XNB8JHZDQNJ",
+          "slug": "l13-schau-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze aurea condet saecula und benenne den Zeitbezug in der Heldenschau.",
+          "concept": "„Er wird goldene Zeiten begründen.“ Aus Sicht des Anchises ist Augustus Zukunft, für Vergils Publikum Gegenwart.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-schau",
+          "sample_solution": "„Er wird goldene Zeiten begründen.“ Aus Sicht des Anchises ist Augustus Zukunft, für Vergils Publikum Gegenwart."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE0B265NKVQTD6ZE1W",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE0B265NKVQTD6ZE1W",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-frieden",
+      "title": "Wer bringt den Frieden?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-frieden",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEZZC41GTK8DTX582V",
+          "type": "soft",
+          "rationale": "Baut auf „Augustus in der Unterwelt“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE9DEPHB5SA3NETA7X",
+          "slug": "l13-frieden-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Bild verwendet Horaz in Ode IV, 15 für erneuerten Wohlstand?",
+          "concept": "Wieder reiche Ernten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-frieden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wieder reiche Ernten.",
+              "Eine Flotte im Hafen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEFKDD0MWTWAXMZNRP",
+          "slug": "l13-frieden-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Tua, Caesar, aetas fruges et agris rettulit uberes und deute rettulit.",
+          "concept": "„Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück.“ Das Verb stellt Wohlstand als Rückkehr eines früheren Zustands dar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-frieden",
+          "sample_solution": "„Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück.“ Das Verb stellt Wohlstand als Rückkehr eines früheren Zustands dar."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEG5V3HXY6G4X26AF7",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEG5V3HXY6G4X26AF7",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-vorrede",
+      "title": "Was verbürgt Livius?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vorrede",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE25V2JTCSEKQ5YGVB",
+          "slug": "l13-vorrede-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum kann Livius eine Sage trotz offener Wahrheitsfrage erzählen?",
+          "concept": "Sie kann Verhalten zur Diskussion stellen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vorrede",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann Verhalten zur Diskussion stellen.",
+              "Ihre Nützlichkeit beweist die Fakten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEF6MY047R32FFKQPV",
+          "slug": "l13-vorrede-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze ea nec adfirmare nec refellere in animo est und benenne die Haltung des Livius.",
+          "concept": "„Ich beabsichtige, dies weder zu bestätigen noch zu widerlegen.“ Livius enthält sich bei der Frühgeschichte eines sicheren Urteils.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-vorrede",
+          "sample_solution": "„Ich beabsichtige, dies weder zu bestätigen noch zu widerlegen.“ Livius enthält sich bei der Frühgeschichte eines sicheren Urteils."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE7H7A6ZS7V5XN9Y04",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE7H7A6ZS7V5XN9Y04",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-cocles",
+      "title": "Ruhm oder Glaubwürdigkeit?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-cocles",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEG5V3HXY6G4X26AF7",
+          "type": "soft",
+          "rationale": "Baut auf „Was verbürgt Livius?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE8BC0M0P4AEN38R4N",
+          "slug": "l13-cocles-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was relativiert quam fidei bei Livius über Cocles?",
+          "concept": "Die Glaubwürdigkeit der Tat.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-cocles",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Glaubwürdigkeit der Tat.",
+              "Den Mut als römischen Wert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEPFVPYJ7P9B27P7CJ",
+          "slug": "l13-cocles-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze plus famae … quam fidei und erkläre die Pointe im Bericht über Cocles.",
+          "concept": "„Mehr Ruhm als Glaubwürdigkeit“: Die Tat des Cocles taugt gerade wegen ihrer Größe zum Vorbild, weckt aber auch Zweifel.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-cocles",
+          "sample_solution": "„Mehr Ruhm als Glaubwürdigkeit“: Die Tat des Cocles taugt gerade wegen ihrer Größe zum Vorbild, weckt aber auch Zweifel."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE3H39VEB0NHT5Q86Y",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE3H39VEB0NHT5Q86Y",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-macht",
+      "title": "Wie viel Macht gibt Augustus zu?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-macht",
+      "domain": "latein/epos",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "epos",
+          "topic_title": "Literatur und Herrschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Literatur und Herrschaft",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE0B265NKVQTD6ZE1W",
+          "type": "soft",
+          "rationale": "Baut auf „Wer bringt den Frieden?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEQYCX4GQGNSKEQTG2",
+          "slug": "l13-macht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie begrenzt Augustus in Res gestae 34 den Vergleich seiner potestas?",
+          "concept": "Er vergleicht sich mit den Kollegen im jeweiligen Amt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-macht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er vergleicht sich mit den Kollegen im jeweiligen Amt.",
+              "Er vergleicht sich mit allen Untertanen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEC59BVAZAQ2XN6JMV",
+          "slug": "l13-macht-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze auctoritate omnibus praestiti und grenze auctoritas von potestas ab.",
+          "concept": "„An Ansehen übertraf ich alle.“ Persönliches Gewicht unterscheidet sich von der rechtlichen Gewalt eines Amtes.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-macht",
+          "sample_solution": "„An Ansehen übertraf ich alle.“ Persönliches Gewicht unterscheidet sich von der rechtlichen Gewalt eines Amtes."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEX0GFSMMGKXWR68F0",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-volk",
+      "title": "Wann wird eine Menge zum Volk?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-volk",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVED7NJ2NZFR7S50BY1",
+          "slug": "l13-volk-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist eine beliebige Menge bei Cicero noch kein populus?",
+          "concept": "Rechtskonsens und gemeinsamer Nutzen müssen sie verbinden.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-volk",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechtskonsens und gemeinsamer Nutzen müssen sie verbinden.",
+              "Alle müssen dasselbe Amt ausüben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEKB5TV3S0B3HYGSRK",
+          "slug": "l13-volk-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze res publica res populi und nenne Scipios zwei Kriterien für populus.",
+          "concept": "„Das Gemeinwesen ist Sache des Volkes.“ Ein Volk verbindet die Übereinstimmung im Recht mit der Gemeinschaft im Nutzen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-volk",
+          "sample_solution": "„Das Gemeinwesen ist Sache des Volkes.“ Ein Volk verbindet die Übereinstimmung im Recht mit der Gemeinschaft im Nutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEJ7WNMREAWB5KX8E0",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEJ7WNMREAWB5KX8E0",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-ursprung",
+      "title": "Warum leben Menschen zusammen?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-ursprung",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEKSW91R7VGB64Z6PB",
+          "slug": "l13-ursprung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Ursache des Zusammenlebens betont Scipio in De re publica I, 39?",
+          "concept": "Die natürliche Neigung zur Gemeinschaft.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-ursprung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die natürliche Neigung zur Gemeinschaft.",
+              "Ausschließlich die eigene Schwäche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE88ZTRTJWGB29SC2H",
+          "slug": "l13-ursprung-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze non tam inbecillitas quam naturalis … congregatio und erkläre die Abstufung.",
+          "concept": "„Nicht so sehr Schwäche als vielmehr ein natürlicher Zusammenschluss.“ Die Schwäche wird zurückgestuft, nicht ausgeschlossen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-ursprung",
+          "sample_solution": "„Nicht so sehr Schwäche als vielmehr ein natürlicher Zusammenschluss.“ Die Schwäche wird zurückgestuft, nicht ausgeschlossen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVES7F7GB3SDSPYFKJ1",
+      "atom_uri": "urn:zam:atom:01M9NDBRVES7F7GB3SDSPYFKJ1",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-formen",
+      "title": "Wer entscheidet zuletzt?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formen",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEWCVFKRQ9GME3A623",
+          "slug": "l13-formen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann kippt bei Cicero ein Königtum in Tyrannis?",
+          "concept": "Wenn der Einzelne zum eigenen Vorteil willkürlich herrscht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn der Einzelne zum eigenen Vorteil willkürlich herrscht.",
+              "Sobald nur einer die oberste Gewalt hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEJEVTAPWVRNFMBG3S",
+          "slug": "l13-formen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze cum penes unum est omnium summa rerum und benenne die Staatsform bei einem gerechten Herrscher.",
+          "concept": "„Wenn die oberste Gewalt über alles bei einem liegt“: Dient er der gemeinsamen Sache, liegt ein Königtum vor.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formen",
+          "sample_solution": "„Wenn die oberste Gewalt über alles bei einem liegt“: Dient er der gemeinsamen Sache, liegt ein Königtum vor."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEZXYQQ9XM1W2C4V1X",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEZXYQQ9XM1W2C4V1X",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-mischung",
+      "title": "Roms gemischte Verfassung",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-mischung",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVES7F7GB3SDSPYFKJ1",
+          "type": "soft",
+          "rationale": "Baut auf „Wer entscheidet zuletzt?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEVJR1BAMTJPJW2KYY",
+          "slug": "l13-mischung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was meint Scipios vierte Verfassungsform?",
+          "concept": "Eine Verbindung der drei Grundformen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-mischung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Verbindung der drei Grundformen.",
+              "Ein viertes erbliches Amt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVENZFY4BRH3RACH36X",
+          "slug": "l13-mischung-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze quartum quoddam genus rei publicae maxime probandum esse sentio und erkläre quartum.",
+          "concept": "„Ich meine, dass eine gewisse vierte Staatsform am meisten zu billigen ist.“ Sie verbindet monarchische, aristokratische und demokratische Elemente.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-mischung",
+          "sample_solution": "„Ich meine, dass eine gewisse vierte Staatsform am meisten zu billigen ist.“ Sie verbindet monarchische, aristokratische und demokratische Elemente."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE5FMNMC4KJH5D21B3",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE5FMNMC4KJH5D21B3",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-recht",
+      "title": "Was heißt bellum iustum?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-recht",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEBS5VKB9T7XNP8SF5",
+          "slug": "l13-recht-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Ziel nennt Cicero in De officiis I, 35 für ein bellum iustum?",
+          "concept": "Ein Leben in Frieden ohne Unrecht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-recht",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Leben in Frieden ohne Unrecht.",
+              "Eine dauerhafte Vorherrschaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVETXAKQWRV70PKER35",
+          "slug": "l13-recht-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Illa iniusta bella sunt quae sunt sine causa suscepta und nenne die Grenze der Aussage.",
+          "concept": "„Ungerecht sind jene Kriege, die ohne Grund begonnen wurden.“ Daraus folgt nicht, dass jeder behauptete Grund bereits genügt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-recht",
+          "sample_solution": "„Ungerecht sind jene Kriege, die ohne Grund begonnen wurden.“ Daraus folgt nicht, dass jeder behauptete Grund bereits genügt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE3TCT208VVQ8TVCD8",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE3TCT208VVQ8TVCD8",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-einsatz",
+      "title": "Genügt es, gut zu sein?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-einsatz",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEEKAYNFC22BM73P1R",
+          "slug": "l13-einsatz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Funktion hat der himmlische Ort im Somnium Scipionis?",
+          "concept": "Er gibt dem Dienst am Gemeinwesen eine überirdische Anerkennung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-einsatz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er gibt dem Dienst am Gemeinwesen eine überirdische Anerkennung.",
+              "Er belohnt jede beliebige Amtsübernahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEZ4B0C0SPR83T4C4P",
+          "slug": "l13-einsatz-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze virtus in usu sui tota posita est und erläutere sui.",
+          "concept": "„Tugend besteht ganz in ihrer Ausübung.“ Sui bezieht sich auf virtus: Es geht darum, die Tugend selbst zu praktizieren.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-einsatz",
+          "sample_solution": "„Tugend besteht ganz in ihrer Ausübung.“ Sui bezieht sich auf virtus: Es geht darum, die Tugend selbst zu praktizieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVERT6N60N2XBW3GKC1",
+      "atom_uri": "urn:zam:atom:01M9NDBRVERT6N60N2XBW3GKC1",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-amt",
+      "title": "Wem dient ein Amt?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-amt",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE3TCT208VVQ8TVCD8",
+          "type": "soft",
+          "rationale": "Baut auf „Genügt es, gut zu sein?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEP0E7D9QZ0T6FSD4V",
+          "slug": "l13-amt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum ist Philus’ Rede gegen die Gerechtigkeit keine direkte Lehrmeinung Ciceros?",
+          "concept": "Philus übernimmt eine argumentative Gegenrolle.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-amt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Philus übernimmt eine argumentative Gegenrolle.",
+              "Philus spricht im Traum des Scipio."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVESR2PTRS8NYS7H4QT",
+          "slug": "l13-amt-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze iniuste imperare … quam servire iuste im Zusammenhang mit malit und bestimme die Wortfigur.",
+          "concept": "„Lieber ungerecht herrschen als gerecht dienen.“ Adverb, Infinitiv, Infinitiv, Adverb bilden einen Chiasmus.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-amt",
+          "sample_solution": "„Lieber ungerecht herrschen als gerecht dienen.“ Adverb, Infinitiv, Infinitiv, Adverb bilden einen Chiasmus."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE4ZG2PEGFTK7414JE",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE4ZG2PEGFTK7414JE",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-liebe",
+      "title": "Was hält zwei civitates zusammen?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-liebe",
+      "domain": "latein/staat",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "staat",
+          "topic_title": "Staatsphilosophie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Staatsphilosophie",
+          "exam_relevant": true,
+          "track": "eA"
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        },
+        {
+          "atom_id": "01M9NDBRVERT6N60N2XBW3GKC1",
+          "type": "soft",
+          "rationale": "Baut auf „Wem dient ein Amt?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEXPK0T49293J0HHTR",
+          "slug": "l13-liebe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheiden sich die beiden civitates in De civitate Dei XIV, 28?",
+          "concept": "Durch die Ausrichtung der Liebe.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-liebe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch die Ausrichtung der Liebe.",
+              "Durch römisches oder fremdes Bürgerrecht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE2KPWYAHNYC3Q2RT8",
+          "slug": "l13-liebe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze Remota itaque iustitia quid sunt regna nisi magna latrocinia und erkläre die Frageform.",
+          "concept": "„Was sind also Reiche ohne Gerechtigkeit anderes als große Räuberbanden?“ Die rhetorische Frage legt die Gleichsetzung nahe und bestreitet, dass Größe allein legitimiert.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-liebe",
+          "sample_solution": "„Was sind also Reiche ohne Gerechtigkeit anderes als große Räuberbanden?“ Die rhetorische Frage legt die Gleichsetzung nahe und bestreitet, dass Größe allein legitimiert."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE8S54XDTS623E4E66",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE8S54XDTS623E4E66",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-begriffe",
+      "title": "Bürger, Bürgerschaft, Staat",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-begriffe",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEK66ZQ3D0NRZTGXGF",
+          "slug": "l13-begriffe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was heißt civitas in der Verbindung civitatem dare an eine Person?",
+          "concept": "Bürgerrecht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-begriffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bürgerrecht.",
+              "Stadtmauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE1B5RY4P3PG244963",
+          "slug": "l13-begriffe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den Bedeutungsunterschied zwischen civis und civitas anhand der Wortbildung.",
+          "concept": "Civis bezeichnet den Bürger. Das Suffix -tas bildet aus dem Stamm ein Substantiv, das hier die Gemeinschaft oder die Rechtsstellung bezeichnet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-begriffe",
+          "sample_solution": "Civis bezeichnet den Bürger. Das Suffix -tas bildet aus dem Stamm ein Substantiv, das hier die Gemeinschaft oder die Rechtsstellung bezeichnet."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE9W11SH7XGRCGCDB9",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE9W11SH7XGRCGCDB9",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-werte",
+      "title": "Herrschen, schonen, dienen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-werte",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEZZC41GTK8DTX582V",
+          "type": "soft",
+          "rationale": "Baut auf „Augustus in der Unterwelt“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEM3FNAHM2DHCQRJZM",
+          "slug": "l13-werte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bezeichnet artes in Anchises’ Auftrag an Rom?",
+          "concept": "Besondere Fähigkeiten und Aufgaben.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-werte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Besondere Fähigkeiten und Aufgaben.",
+              "Ausschließlich bildende Künste."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVEEPJYQ4621342GP6S",
+          "slug": "l13-werte-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze parcere subiectis und begründe den Kasuswechsel im Deutschen.",
+          "concept": "„Die Unterworfenen schonen.“ Lateinisches parcere verlangt den Dativ, das deutsche Verb „schonen“ den Akkusativ.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-werte",
+          "sample_solution": "„Die Unterworfenen schonen.“ Lateinisches parcere verlangt den Dativ, das deutsche Verb „schonen“ den Akkusativ."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVET90656G3Q2BF8Q22",
+      "atom_uri": "urn:zam:atom:01M9NDBRVET90656G3Q2BF8Q22",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-formenlehre",
+      "title": "Wenn -re kein Infinitiv ist",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formenlehre",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE6FKW6VMYNJ78YXKP",
+          "type": "soft",
+          "rationale": "Baut auf „Eine Last für Aeneas?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVE4X7X6C432QCWRSW0",
+          "slug": "l13-formenlehre-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist utare in Ciceros nisi utare?",
+          "concept": "Konjunktiv Präsens eines Deponens.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formenlehre",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Konjunktiv Präsens eines Deponens.",
+              "Infinitiv Präsens Aktiv."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVE4625Q0FTT6JPQ4F1",
+          "slug": "l13-formenlehre-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze nisi utare im Kontext von virtus und erkläre die Endung.",
+          "concept": "„Wenn du sie nicht ausübst.“ Utare steht für utaris. Das Deponens hat passive Endungen, aber aktive Bedeutung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-formenlehre",
+          "sample_solution": "„Wenn du sie nicht ausübst.“ Utare steht für utaris. Das Deponens hat passive Endungen, aber aktive Bedeutung."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVEZC7GHX4B1KZB6BBH",
+      "atom_uri": "urn:zam:atom:01M9NDBRVEZC7GHX4B1KZB6BBH",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-periode",
+      "title": "Das Gerüst einer Definition",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-periode",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEX0GFSMMGKXWR68F0",
+          "type": "soft",
+          "rationale": "Baut auf „Wann wird eine Menge zum Volk?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEGJD5MAHCWS5HVBZ0",
+          "slug": "l13-periode-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Struktur schafft non … sed in Ciceros Volksdefinition?",
+          "concept": "Eine Korrektur zweier paralleler Bestimmungen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-periode",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Korrektur zweier paralleler Bestimmungen.",
+              "Eine zeitliche Abfolge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVERDGKHQC5RTKBVWM9",
+          "slug": "l13-periode-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Löse coetus multitudinis iuris consensu … sociatus in einen deutschen Relativsatz auf.",
+          "concept": "„Ein Zusammenschluss vieler Menschen, der durch Übereinstimmung im Recht verbunden ist.“ Der Relativsatz entfaltet sociatus und behält coetus als Bezug.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-periode",
+          "sample_solution": "„Ein Zusammenschluss vieler Menschen, der durch Übereinstimmung im Recht verbunden ist.“ Der Relativsatz entfaltet sociatus und behält coetus als Bezug."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVE7S9MT9DAGYH0K8NV",
+      "atom_uri": "urn:zam:atom:01M9NDBRVE7S9MT9DAGYH0K8NV",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-stimmen",
+      "title": "Was weiß der Schildträger?",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-stimmen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVEZZC41GTK8DTX582V",
+          "type": "soft",
+          "rationale": "Baut auf „Augustus in der Unterwelt“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVEQ3Y7EAN42YBNH3A3",
+          "slug": "l13-stimmen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verliert „die Zukunft“ für famamque et fata in der Schildszene?",
+          "concept": "Ruhm und Schicksal sind nicht mehr getrennt erkennbar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-stimmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ruhm und Schicksal sind nicht mehr getrennt erkennbar.",
+              "Das Partizip wird vorzeitig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVES37XJX7PP5ZJPE9R",
+          "slug": "l13-stimmen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze rerum ignarus imagine gaudet und bestimme den Gegensatz.",
+          "concept": "„Ohne die Ereignisse zu kennen, freut er sich am Bild.“ Historisches Nichtwissen steht ästhetischer Freude gegenüber.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-stimmen",
+          "sample_solution": "„Ohne die Ereignisse zu kennen, freut er sich am Bild.“ Historisches Nichtwissen steht ästhetischer Freude gegenüber."
+        }
+      ]
+    },
+    {
+      "id": "01M9NDBRVECJ72PJTZ08PBGKQD",
+      "atom_uri": "urn:zam:atom:01M9NDBRVECJ72PJTZ08PBGKQD",
+      "namespace": "zam-academy-latein-gymnasium-13",
+      "slug": "l13-quellen",
+      "title": "Ein Altar, zwei Erzählungen",
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-quellen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-13",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "prerequisites": [
+        {
+          "atom_id": "01M9NDBRVE0B265NKVQTD6ZE1W",
+          "type": "soft",
+          "rationale": "Baut auf „Wer bringt den Frieden?“ auf."
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NDBRVETSE1V8P925B93YTD",
+          "slug": "l13-quellen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sind zwei Webseiten mit Res gestae 12 keine zwei unabhängigen antiken Stimmen?",
+          "concept": "Beide geben denselben Tatenbericht wieder.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-quellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beide geben denselben Tatenbericht wieder.",
+              "Jede Webseite ist ein neues Augenzeugnis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NDBRVF8V8XJQB1PBJAKAFF",
+          "slug": "l13-quellen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Übersetze aram Pacis Augustae senatus … consacrandam censuit und identifiziere die Rollen.",
+          "concept": "„Der Senat beschloss, dass ein Altar des augusteischen Friedens geweiht werden solle.“ Der Senat entscheidet, Augustus berichtet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-13/#lesson=l13-quellen",
+          "sample_solution": "„Der Senat beschloss, dass ein Altar des augusteischen Friedens geweiht werden solle.“ Der Senat entscheidet, Augustus berichtet."
+        }
+      ]
+    }
+  ]
+}

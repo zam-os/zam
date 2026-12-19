@@ -1,0 +1,2287 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geographie-gymnasium-11",
+  "version": "2026.12.1",
+  "title": "Geographie 11 Gymnasium (ZAM Academy)",
+  "description": "Geographie 11 am bayerischen Gymnasium (LehrplanPLUS): Geographische Arbeitstechniken, Globalisierung, USA, Russland, China sowie Australien und Ozeanien.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-07T20:00:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/geographie",
+      "checked": "2026-12-07",
+      "label": "LehrplanPLUS Bayern, Gymnasium Geographie 11"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M993J8AR84R9JWC248E02M9M",
+      "atom_uri": "urn:zam:atom:01M993J8AR84R9JWC248E02M9M",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-karten-kartogramme-satelliten",
+      "title": "Karten, Kartogramme und Satellitenbilder auswerten",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=karten-kartogramme-satelliten",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR9QX6RGZSZ1BE2HMG",
+          "slug": "geo11-karten-kartogramme-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was unterscheidet ein proportionales Kartogramm von einer flächentreuen Weltkarte?",
+          "concept": "Es skaliert Flächen oder Kreise nach statistischen Sachwerten statt nach realer Landesfläche",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=karten-kartogramme-satelliten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es skaliert Flächen oder Kreise nach statistischen Sachwerten statt nach realer Landesfläche",
+              "Es stellt ausschließlich Höhenlinien unbesiedelter Hochgebirge ohne Legende dar"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es zeigt ausschließlich physische Gebirgsreliefs ohne jede statistische Themenebene",
+              "reason": "Verwechslung statistischer Themenkartographie mit physischer Geländedarstellung."
+            },
+            {
+              "text": "Es verzichtet auf jegliche Maßstabsangabe und legt Landesgrenzen rein alphabetisch fest",
+              "reason": "Missverständnis, dass Kartogramme beliebige Ordnungen ohne Bezugsgröße abbilden."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR49SF4N0200BQ4103",
+          "slug": "geo11-karten-kartogramme-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kombinierst du physische Karte, Kartogramm und Satellitenzeitreihe für eine Raumuntersuchung?",
+          "concept": "Physische Karte klärt Lage und Relief, Kartogramm zeigt Größenverhältnisse und Satellitenbilder reale Prozesse",
+          "sample_solution": "Zuerst verortest du den Raum auf der physischen Karte nach Gradnetz, Relief und Verkehrswegen. Anschließend deckt das Kartogramm anhand geprüfter Bezugsgrößen wirtschaftliche oder demographische Schwerpunkte auf, während mehrjährige Satellitenaufnahmen konkrete Oberflächenveränderungen wie Brände, Stauseen oder Riffbleichen nachweisen.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=karten-kartogramme-satelliten",
+          "choice_distractors": [
+            {
+              "text": "Nur das Kartogramm wird gelesen, weil physische Reliefs und Satellitendaten keine Sachwerte enthalten",
+              "reason": "Vernachlässigt naturräumliche Lagegrundlagen und beobachtbare Oberflächenprozesse."
+            },
+            {
+              "text": "Alle drei Medien werden ohne Legendenprüfung gemischt, da absolute und relative Zahlen identisch sind",
+              "reason": "Ignoriert den entscheidenden Unterschied zwischen Gesamtsummen und Pro-Kopf-Werten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR4DSWJQECE31476J5",
+      "atom_uri": "urn:zam:atom:01M993J8AR4DSWJQECE31476J5",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-pyramiden-und-dreiecksdiagramme",
+      "title": "Bevölkerungspyramiden und Dreiecksdiagramme lesen",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR84R9JWC248E02M9M",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=pyramiden-und-dreiecksdiagramme",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARNHTVM3TGNQXWHYG9",
+          "slug": "geo11-dreiecksdiagramm-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Summe müssen drei Messgrößen in einem Dreiecksdiagramm stets ergeben?",
+          "concept": "Sie müssen sich zusammen in jedem Punkt genau auf 100 % ergänzen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=pyramiden-und-dreiecksdiagramme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie müssen sich zusammen in jedem Punkt genau auf 100 % ergänzen",
+              "Jede einzelne Größe muss mindestens 80 % betragen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie dürfen beliebige unzusammenhängende Beträge ohne feste Gesamtsumme besitzen",
+              "reason": "Verkennt das Grundprinzip der baryzentrischen Prozentaufteilung."
+            },
+            {
+              "text": "Sie messen drei zeitlich getrennte Jahre derselben einzelnen Erwerbsgruppe",
+              "reason": "Verwechslung eines Struktur-Dreiecks mit einem zeitlichen Liniendiagramm."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARBGAE40PMCKE4S2J0",
+          "slug": "geo11-pyramiden-dreiecke-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie liest du einen Punkt im Dreiecksdiagramm sauber ab und was zeigt eine eingeschnürte Pyramidenbasis?",
+          "concept": "Man folgt je Sektor den Parallelen zur Null-Prozent-Gegenkante; schmale Basis belegt sinkende Geburtenzahlen",
+          "sample_solution": "Für jeden Sektor folgt man vom Punkt aus der Hilfslinie parallel zur gegenüberliegenden 0-%-Kante auf die Achse und prüft zum Schluss die Summe von 100 %. Eine eingeschnürte Pyramidenbasis unter 20 Jahren belegt sinkende Geburtenraten und kündet bei starkem Mittelbau eine rasche Alterung sowie wachsende Renten- und Pflegelast an.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=pyramiden-und-dreiecksdiagramme",
+          "choice_distractors": [
+            {
+              "text": "Man liest stets senkrecht nach unten ab, sodass sich Summen beliebig zwischen 50 % und 200 % ergeben",
+              "reason": "Falsche Ableserichtung führt zu Widersprüchen bei der Sektorsumme."
+            },
+            {
+              "text": "Eine schmale Basis beweist stets extrem hohes Bevölkerungswachstum durch sehr viele Kleinkinder",
+              "reason": "Kehrt die Bedeutung einer schmalen Jugendbasis in das Gegenteil um."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARSF5GSHVBW5W0SXEB",
+      "atom_uri": "urn:zam:atom:01M993J8ARSF5GSHVBW5W0SXEB",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-mehrschichtiges-kausal-klimaprofil",
+      "title": "Mehrschichtige Kausal- und Klimaprofile anlegen",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR84R9JWC248E02M9M",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=mehrschichtiges-kausal-klimaprofil",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARV2RZ766TYGN10983",
+          "slug": "geo11-kausalprofil-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Warum müssen Relief, Klima, Boden und Nutzung im mehrschichtigen Profil deckungsgleich übereinanderliegen?",
+          "concept": "Damit sich Ursache-Wirkungs-Ketten wie Luv-Lee-Trockenheit oder Vegetationswechsel exakt verorten lassen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=mehrschichtiges-kausal-klimaprofil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Damit sich Ursache-Wirkungs-Ketten wie Luv-Lee-Trockenheit oder Vegetationswechsel exakt verorten lassen",
+              "Damit alle Messstationen unabhängig von der Schnittlinie alphabetisch geordnet werden"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Damit das Profil auf jede Angabe von Höhenlagen und Klimawerten vollständig verzichten kann",
+              "reason": "Widerspricht dem Aufbau eines räumlich synchronisierten Profils."
+            },
+            {
+              "text": "Damit wirtschaftliche Nutzungen stets vor dem natürlichen Relief ganz oben stehen ohne Kausalpfeile",
+              "reason": "Löst die räumliche Kopplung zwischen Naturgrundlage und Nutzung auf."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARQ03WPQNS5CK31C55",
+          "slug": "geo11-kausalprofil-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Aus welchen vier Schichten besteht ein mehrschichtiges Kausal- und Klimaprofil entlang einer Schnittlinie?",
+          "concept": "Aus deckungsgleichen Bändern für Relief, Klimagrößen, Boden/Vegetation sowie menschliche Raumnutzung",
+          "sample_solution": "Auf einer klar definierten Schnittlinie liegen vertikal synchronisiert: (1) das überhöhte Höhen- und Reliefprofil, (2) das Klimaband mit Niederschlag und Temperaturamplitude, (3) Böden und natürliche Vegetationszonen sowie (4) Landnutzung, Siedlungen oder Infrastruktur, verbunden durch Kausalpfeile.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=mehrschichtiges-kausal-klimaprofil",
+          "choice_distractors": [
+            {
+              "text": "Aus vier getrennten Ländersteckbriefen ohne gemeinsame räumliche Schnittlinie und ohne Klimadaten",
+              "reason": "Verwechslung eines Profilschnitts mit isolierten Texttabellen."
+            },
+            {
+              "text": "Allein aus Satellitenfotos der Wolken ohne Relief-, Boden- oder Nutzungszuordnung",
+              "reason": "Lässt entscheidende Einflussgrößen wie Gestein, Boden und Anbau weg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARMF277KMVBV1X5YXQ",
+      "atom_uri": "urn:zam:atom:01M993J8ARMF277KMVBV1X5YXQ",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-quellen-modelle-medienbilder",
+      "title": "Mehrquellenanalyse, Fachpublikationen und mediale Raumbilder",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR84R9JWC248E02M9M",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=quellen-modelle-medienbilder",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARP1C02FVNH6BX8SJD",
+          "slug": "geo11-quellenkritik-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Woran prüfst du bei der Auswertung digitaler Quellen und Modelle vorrangig deren Verlässlichkeit?",
+          "concept": "An Urheber, Erhebungsjahr, nachvollziehbarer Methode und dem Gegenabgleich mit realen Raumdaten",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=quellen-modelle-medienbilder",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An Urheber, Erhebungsjahr, nachvollziehbarer Methode und dem Gegenabgleich mit realen Raumdaten",
+              "Daran, wie emotional und einseitig die Überschrift formuliert ist"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "An der Zahl bunter Werbegrafiken ohne jede Nennung von Erhebungszeitraum oder Datenquelle",
+              "reason": "Verwechselt visuelle Aufmachung mit methodischer Nachprüfbarkeit."
+            },
+            {
+              "text": "Daran, dass ein älteres Lehrbuchmodell ohne Prüfung auf alle heutigen Städte unverändert passt",
+              "reason": "Ignoriert die Notwendigkeit, Modelle an aktuellen Daten zu überprüfen."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARFJAVWZ220P3G7JDC",
+          "slug": "geo11-quellenkritik-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie überprüfst du geographische Modelle und mediale Raumdarstellungen in einer Fachrecherche?",
+          "concept": "Modelle an aktuellen Messdaten auf Abweichungen prüfen und Medienbilder mit Fachpublikationen abgleichen",
+          "sample_solution": "Ein Modell wie das der nordamerikanischen Stadt wird anhand aktueller Luftbilder und Zensusdaten getestet: Übereinstimmungen (z. B. Edge Cities) und Abweichungen (Reurbanisierung) werden herausgearbeitet. Einseitige Medienbilder entlarvt man durch den Vergleich mit begutachteten Fachpublikationen und amtlichen Statistiken, die Methode, Zeitraum und gegensätzliche Perspektiven offenlegen.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=quellen-modelle-medienbilder",
+          "choice_distractors": [
+            {
+              "text": "Man übernimmt ausschließlich das vertrauteste Medienbild und ändert Daten passend zum Modell ab",
+              "reason": "Kehrt wissenschaftliches Prüfen in unzulässige Datenanpassung um."
+            },
+            {
+              "text": "Modelle und Studien werden komplett verworfen, sobald ein einziges Detail regional abweicht",
+              "reason": "Verkennt, dass Modelle bewusste Vereinfachungen für Vergleiche darstellen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARDGCH4EX5YHYNTDYT",
+      "atom_uri": "urn:zam:atom:01M993J8ARDGCH4EX5YHYNTDYT",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-globalisierung-im-alltag",
+      "title": "Dimensionen der Globalisierung im Alltag",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARMF277KMVBV1X5YXQ",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-im-alltag",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb2",
+          "topic_title": "Einblick in die Globalisierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR28328A1R9Y5R0HV4",
+          "slug": "geo11-alltag-dimensionen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was bezeichnet in der Geographie der Begriff ‚Glokalisierung‘?",
+          "concept": "Die Anpassung globaler Marken und Angebote an regionale kulturelle Gewohnheiten vor Ort",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-im-alltag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anpassung globaler Marken und Angebote an regionale kulturelle Gewohnheiten vor Ort",
+              "Das vollständige Verbot jedes grenzüberschreitenden Handels und Kulturkontakts"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die weltweite Verdrängung aller regionalen Sprachen durch genau eine Einheitssprache",
+              "reason": "Verwechselt kulturelle Homogenisierung mit regionaler Anpassung."
+            },
+            {
+              "text": "Den reinen Rohstofftransport ohne jede kulturelle oder gesellschaftliche Veränderung",
+              "reason": "Reduziert ein soziokulturelles Konzept auf reine Frachtlogistik."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARMC7W5BT2B4YEE5Q9",
+          "slug": "geo11-alltag-dimensionen-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie greifen ökonomische, ökologische und soziokulturelle Dimensionen der Globalisierung am Alltagsprodukt zusammen?",
+          "concept": "Weltweite Arbeitsteilung senkt Preise, verschiebt Emissionen und verbindet globale Konsummuster vor Ort",
+          "sample_solution": "Am Beispiel Sneaker oder Smartphone wirkt die ökonomische Dimension durch globale Wertschöpfungsketten und Lohngefälle. Ökologisch fallen Wasserbedarf, Energieverbrauch und Abfallströme in oft weit entfernten Förder- und Fertigungsräumen an. Soziokulturell prägen globale Medien, Trends und Jugendkulturen den Konsum, werden vor Ort jedoch teils eigenständig angepasst.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-im-alltag",
+          "choice_distractors": [
+            {
+              "text": "Globalisierung berührt nur Fabrikbesitzer im Ausland, lässt Alltag und Umwelt jedoch unberührt",
+              "reason": "Übergeht Alltagsprodukte, Emissionsverlagerung und kulturelle Verflechtung."
+            },
+            {
+              "text": "Alle drei Dimensionen verlaufen völlig isoliert, sodass Kultur und Wirtschaft nie aufeinander wirken",
+              "reason": "Verkennt die enge Verknüpfung von Konsumwünschen, Produktion und Umweltfolgen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARKQAZG4WPDGH88H05",
+      "atom_uri": "urn:zam:atom:01M993J8ARKQAZG4WPDGH88H05",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-akteure-und-triebkraefte-globalisierung",
+      "title": "Grundlagen, Akteure und steuernde Faktoren der Globalisierung",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARDGCH4EX5YHYNTDYT",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8AR84R9JWC248E02M9M",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=akteure-und-triebkraefte-globalisierung",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb2",
+          "topic_title": "Einblick in die Globalisierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARFR3GN7C156P1382D",
+          "slug": "geo11-containerisierung-check",
+          "replaces": [
+            "01K8GBJ0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche logistische Schlüsseltechnologie der 1960er-Jahre senkte die Seefrachtkosten drastisch und begründete weltweite Just-in-Time-Lieferketten?",
+          "concept": "Die Containerisierung mit standardisierten ISO-Überseecontainern für den weltweiten Umschlag",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=akteure-und-triebkraefte-globalisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Containerisierung mit standardisierten ISO-Überseecontainern für den weltweiten Umschlag",
+              "Der Neubau kleiner hölzerner Segelfrachter ohne mechanisierte Hafentechnik"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Einführung nationaler Binnenzölle an allen großen Kontinentalhäfen",
+              "reason": "Zölle verlangsamen und verteuern den Umschlag, statt ihn zu verbilligen."
+            },
+            {
+              "text": "Der Verzicht auf Seehäfen zugunsten kurzer Lkw-Transporte über Landgrenzen",
+              "reason": "Überseehandel bleibt maßgeblich vom standardisierten Containerschiff abhängig."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR7N3YDKF23HBDXC0R",
+          "slug": "geo11-triebkraefte-akteure-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Haupttriebkräfte und Akteure steuern globale Wertschöpfungsketten zwischen Offshoring und Nearshoring?",
+          "concept": "Containerlogistik, Echtzeit-IKT, Zollabbau und Konzerne steuern Ketten, die aus Krisenangst teils näher rücken",
+          "sample_solution": "Vier Haupttriebkräfte – Containerisierung und Luftfracht, digitale IKT in Echtzeit, politischer Zollabbau (WTO/Freihandelszonen) sowie Kapitalmobilität – senkten Transport- und Koordinationskosten. Transnationale Konzerne nutzen dies für Offshoring und Outsourcing, während Staaten Regeln setzen und NGOs Standards einfordern; nach Krisen gewinnt Nearshoring zugunsten robuster Lieferketten an Gewicht.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=akteure-und-triebkraefte-globalisierung",
+          "choice_distractors": [
+            {
+              "text": "Allein nationale Einzelhandelsläden bestimmen weltweit alle Transportkosten ohne digitale Netze",
+              "reason": "Ignoriert die Schlüsselrolle von TNK, IKT und multilateralem Zollabbau."
+            },
+            {
+              "text": "Offshoring bedeutet stets eine Verlagerung in die eigene Nachbarstadt ohne Grenzübertritt",
+              "reason": "Verwechselt interne Auslagerung im Inland (Outsourcing) mit Auslandsverlagerung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARR43Z1NFZ7ET7VW7Q",
+      "atom_uri": "urn:zam:atom:01M993J8ARR43Z1NFZ7ET7VW7Q",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-lieferketten-und-nachhaltigkeit",
+      "title": "Lieferketten und Nachhaltigkeit: Beispiel Smartphone",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARKQAZG4WPDGH88H05",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=lieferketten-und-nachhaltigkeit",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb2",
+          "topic_title": "Einblick in die Globalisierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR7M1BKEM21SPZZK75",
+          "slug": "geo11-lieferkette-fussabdruck-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Warum halbiert eine doppelt so lange Smartphone-Nutzung den jährlichen CO₂-Fußabdruck des Geräts fast?",
+          "concept": "Weil über 70 % der Gesamtemissionen bereits vor dem Verkauf bei Rohstoffgewinnung und Fertigung anfallen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=lieferketten-und-nachhaltigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil über 70 % der Gesamtemissionen bereits vor dem Verkauf bei Rohstoffgewinnung und Fertigung anfallen",
+              "Weil der Akku ab dem dritten Nutzungsjahr ohne jeden Strom arbeitet"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Transportemissionen beim Rückversand älterer Smartphones rechnerisch negativ werden",
+              "reason": "Verkennt, dass die Vorkette (Bergbau, Chips, Montage) die Bilanz dominiert."
+            },
+            {
+              "text": "Weil die Herstellung eines Smartphones weniger Energie kostet als ein einziger Ladevorgang",
+              "reason": "Unterschätzt den gewaltigen Energie- und Rohstoffaufwand der Halbleiterfertigung."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARF5ENFHYJH981GGHS",
+          "slug": "geo11-lieferkette-nachhaltigkeit-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lassen sich entlang globaler Elektronik- oder Textilketten alle drei Nachhaltigkeitsdimensionen verbessern?",
+          "concept": "Durch langlebiges modulares Design, verbindliche Sozial- und Umweltstandards sowie Metallrecycling",
+          "sample_solution": "Ökonomisch und ökologisch senken modulare Reparierbarkeit und längere Nutzungsdauer den Rohstoffdurchsatz pro Jahr. Sozial und ökologisch wirken verbindliche Lieferkettensorgfaltspflichten gegen Kinderarbeit, Unsicherheit im Bergbau und Wasserverschmutzung. Am Nutzungsende schließt konsequente Sammlung und Metallrückgewinnung (Kreislaufwirtschaft) den Bedarf an neuem Primärerz.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=lieferketten-und-nachhaltigkeit",
+          "choice_distractors": [
+            {
+              "text": "Durch immer kürzere Neukaufzyklen und verklebte Wegwerfgehäuse für maximale Stückzahlen",
+              "reason": "Erhöht Ressourcenverbrauch und Elektroschrott statt die Bilanz zu entlasten."
+            },
+            {
+              "text": "Durch Verlagerung sämtlicher Abfälle auf ungesicherte Deponien im Ausland ohne Kontrollen",
+              "reason": "Verschärft Gesundheits- und Umweltrisiken am Ende der Kette."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR1R7BPSKSNT6A6MEE",
+      "atom_uri": "urn:zam:atom:01M993J8AR1R7BPSKSNT6A6MEE",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-globalisierung-differenziert-bewerten",
+      "title": "Globalisierung differenziert bewerten & regionaler Rückblick",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARR43Z1NFZ7ET7VW7Q",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-differenziert-bewerten",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb2",
+          "topic_title": "Einblick in die Globalisierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR8BNETBJMYQR1X854",
+          "slug": "geo11-mittelstand-globalisierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Doppelwirkung zeigt Globalisierung typischerweise für einen bayerischen Maschinenbauer?",
+          "concept": "Sie eröffnet weltweite Exportmärkte für Spezialtechnik, erhöht aber Ausfallrisiken bei Vorprodukten",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-differenziert-bewerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie eröffnet weltweite Exportmärkte für Spezialtechnik, erhöht aber Ausfallrisiken bei Vorprodukten",
+              "Sie verhindert jeden Export außerhalb Bayerns und schützt vor ausländischer Konkurrenz"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie garantiert dauerhafte Monopole ohne Preisdruck und ohne Lieferabhängigkeiten",
+              "reason": "Übergeht internationale Konkurrenz und die Verwundbarkeit von Vorproduktketten."
+            },
+            {
+              "text": "Sie betrifft ausschließlich digitale Dienstleistungsfirmen und lässt Industrie unberührt",
+              "reason": "Industriebetriebe sind über Absatz- und Beschaffungsmärkte besonders stark verflochten."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR61N4ZJATNG5EGQDJ",
+          "slug": "geo11-globalisierung-urteil-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum greifen pauschale Urteile über ‚Gewinnerstaaten‘ und ‚Verliererstaaten‘ der Globalisierung zu kurz?",
+          "concept": "Gewinner und Verlierer verlaufen quer durch Länder hindurch zwischen Boomclustern und abgekoppelten Räumen",
+          "sample_solution": "Globalisierung senkte in aufstrebenden asiatischen Exportregionen extreme Armut und stärkte hochspezialisierte Exportcluster in Europa. Gleichzeitig entstanden in Industrieländern deindustrialisierte Verliererregionen (wie im US-Rust-Belt) und in vielen Rohstoff- oder Binnenregionen abgekoppelte Peripherien. Eine differenzierte Bewertung prüft stets Raumebene, Branche und Diversifizierung der Lieferwege.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=globalisierung-differenziert-bewerten",
+          "choice_distractors": [
+            {
+              "text": "Weil jedes Land automatisch exakt im selben Ausmaß wächst und Wohlstand gleich verteilt wird",
+              "reason": "Ignoriert wachsende innerstaatliche Ungleichheit und räumliche Fragmentierung."
+            },
+            {
+              "text": "Weil nur Schwellenländer profitieren, während in Deutschland überhaupt kein Exportarbeitsplatz besteht",
+              "reason": "Unterschätzt die enorme Exportabhängigkeit deutscher Beschäftigung und Einkommen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARWEQW9FQ7AFF77582",
+      "atom_uri": "urn:zam:atom:01M993J8ARWEQW9FQ7AFF77582",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-naturraum-und-klima",
+      "title": "USA: Großlandschaften, Lage und Klima unter Reliefeinfluss",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARSF5GSHVBW5W0SXEB",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-naturraum-und-klima",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR620AT89993QDJPJD",
+          "slug": "geo11-usa-klima-relief-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Warum stoßen arktische Kaltluftwellen in den USA ungehindert bis weit nach Süden vor?",
+          "concept": "Weil Gebirge wie Rockies und Appalachen Nord-Süd verlaufen und ein West-Ost-Querriegel fehlt",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-naturraum-und-klima",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Gebirge wie Rockies und Appalachen Nord-Süd verlaufen und ein West-Ost-Querriegel fehlt",
+              "Weil der Nord-Süd-Verlauf der Rocky Mountains alle Luftmassen im Westen nach Süden absperrt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil das zentrale Tiefland der USA durchgehend über 4000 m hoch im Dauerfrost liegt",
+              "reason": "Die Great Plains und Central Lowlands sind flache Ebenen und Tiefländer."
+            },
+            {
+              "text": "Weil die Appalachen eine geschlossene Ost-West-Mauer direkt an der kanadischen Grenze bilden",
+              "reason": "Die Appalachen verlaufen im Osten der USA parallel zur Atlantikküste (Nordost–Südwest)."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARAVBJF14FYRBTS8SP",
+          "slug": "geo11-usa-klima-relief-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie erklärt das Relief der USA den krassen Trockenheitskontrast zwischen Pazifikküste, Großem Becken und Osthälfte?",
+          "concept": "Steigungsregen im Westen erzeugt trockenen Lee; östlich von 100° W speist feuchte Golfluft den Regen",
+          "sample_solution": "Feuchte pazifische Westwinde steigen an Kaskaden, Sierra Nevada und Rocky Mountains auf und regnen im Luv stark ab; dahinter liegen im Regenschatten (Lee) aride Becken sowie westliche Plains bis etwa 100° W. Östlich davon strömt feuchtwarme Luft vom Golf von Mexiko ungehindert ins Tiefland, während polare Kaltluft aus Kanada für schroffe Wetterwechsel sorgt.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-naturraum-und-klima",
+          "choice_distractors": [
+            {
+              "text": "Die Rocky Mountains verstärken den Pazifikregen bis weit in das Große Becken auf über 2000 mm",
+              "reason": "Kehrt den Steigungsregen- und Regenschatteneffekt ins Gegenteil um."
+            },
+            {
+              "text": "Der Golf von Mexiko schirmt jede Luftfeuchtigkeit ab, sodass der US-Osten vollkommene Wüste ist",
+              "reason": "Tatsächlich sorgt der Golf von Mexiko im Osten wieder für hohe Niederschläge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARR42AP0W1METSPH7W",
+      "atom_uri": "urn:zam:atom:01M993J8ARR42AP0W1METSPH7W",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-gunst-ungunst-vulnerabilitaet",
+      "title": "Naturräumliche Gunst- und Ungunstfaktoren in den USA",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARWEQW9FQ7AFF77582",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-gunst-ungunst-vulnerabilitaet",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARXXNSS5GVPC8P9SFX",
+          "slug": "geo11-usa-san-andreas-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Plattengrenze verursacht die hohe Erdbebengefahr entlang der kalifornischen Pazifikküste?",
+          "concept": "Seitenverschiebung zwischen Pazifischer und Nordamerikanischer Platte an der San-Andreas-Störung",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-gunst-ungunst-vulnerabilitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seitenverschiebung zwischen Pazifischer und Nordamerikanischer Platte an der San-Andreas-Störung",
+              "Das ruhige Auseinanderdriften der eurasischen Platte mitten im Atlantik"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ruhiges Absinken alter Mittelgebirge im östlichen Hinterland von Boston",
+              "reason": "Die Appalachen im Osten sind geologisch alt und weitgehend erdbebenarm."
+            },
+            {
+              "text": "Winterliche Blizzard-Stürme zwischen den Großen Seen und der Golfküste",
+              "reason": "Atmosphärische Stürme lösen keine tiefen tektonischen Erdbeben aus."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR2AK6CBEXSV59QVGD",
+          "slug": "geo11-usa-vulnerabilitaet-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wodurch wird ein extremes Naturereignis in den USA – etwa Hurrikan oder Dürre – erst zur hohen räumlichen Vulnerabilität?",
+          "concept": "Durch dichte Besiedlung in Risikolagen, knappe Wasserreserven, Bauweisen und soziale Schutzlücken",
+          "sample_solution": "Tornados in der Tornado Alley, Golf-Hurrikane, Erdbeben in Kalifornien und Trockenheit im Südwesten sind zunächst Naturgefahren. Hohe Vulnerabilität entsteht durch menschliche Raumordnung: ungebremstes Städtewachstum in Überschwemmungs- oder Brandzonen, Konkurrenz um das Wasser des Colorado River, versiegelte Küstenstädte sowie ungleichen Schutz für einkommensschwache Haushalte.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-gunst-ungunst-vulnerabilitaet",
+          "choice_distractors": [
+            {
+              "text": "Allein die Windgeschwindigkeit entscheidet völlig unabhängig von Bebauung und Schutzdeichen über Schäden",
+              "reason": "Blendet menschliche Planung, Siedlungsdichte und Vorsorge komplett aus."
+            },
+            {
+              "text": "Günstige Klimaregionen ziehen grundsätzlich keine Bevölkerung an, sodass Gefahrengebiete menschenleer bleiben",
+              "reason": "Tatsächlich boomen besonders gefährdete Küsten- und Sonnenstaaten stark."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARBR0MGS9QNDXAXYN9",
+      "atom_uri": "urn:zam:atom:01M993J8ARBR0MGS9QNDXAXYN9",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-agrobusiness-und-oekologie",
+      "title": "US-Agrobusiness: Integration und ökologische Folgen",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARR42AP0W1METSPH7W",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-agrobusiness-und-oekologie",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARYSEV5Y6KM660RMT0",
+          "slug": "geo11-agrobusiness-integration-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Wie unterscheidet sich vertikale von horizontaler Integration im US-Agrobusiness?",
+          "concept": "Vertikal verknüpft aufeinanderfolgende Produktionsstufen; horizontal bündelt Betriebe derselben Stufe",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-agrobusiness-und-oekologie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vertikal verknüpft aufeinanderfolgende Produktionsstufen; horizontal bündelt Betriebe derselben Stufe",
+              "Vertikal bezeichnet nur Hochgebirgsweiden, horizontal nur flachen Anbau im Tiefland"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Vertikal beschreibt ausschließlich den Kleinanbau für lokale Wochenmärkte ohne Konzerne",
+              "reason": "Das industrielle Agrobusiness nutzt Konzern- und Vertragsketten für Massenmärkte."
+            },
+            {
+              "text": "Horizontal verknüpft Saatgutlabor, Feedlot und Supermarkt unter einem Dach ohne Nachbarfarmen",
+              "reason": "Das beschreibt vertikale Integration statt horizontaler Zusammenschlüsse."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARHHTGF05RKK089KNF",
+          "slug": "geo11-agrobusiness-oekologie-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Langzeitfolgen drohen im Mittleren Westen durch intensive Bewässerung und Monokulturen?",
+          "concept": "Erschöpfung des fossilen Ogallala-Aquifers, Bodenerosion und Nitrat-Todeszonen im Golf von Mexiko",
+          "sample_solution": "Weil Karussellberegnung unter Mais- und Futtermonokulturen dem Ogallala-Aquifer weit mehr Wasser entnimmt als die geringe natürliche Neubildung ausgleicht, sinkt der Grundwasserspiegel dramatisch ab. Gleichzeitig erhöhen fehlende Fruchtfolgen Bodenerosion und spülen Düngerüberschüsse über den Mississippi bis zu sauerstoffarmen Algenblüten in den Golf – Gegenstrategien sind Tropfbewässerung, Direktsaat und Trockenkulturen.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-agrobusiness-und-oekologie",
+          "choice_distractors": [
+            {
+              "text": "Der Ogallala-Aquifer füllt sich durch Sprinklerberegnung jedes Jahr doppelt so schnell wieder auf",
+              "reason": "Missachtet, dass der Aquifer weitgehend fossiles Wasser mit minimaler Neubildung führt."
+            },
+            {
+              "text": "Kunstdünger aus den Plains stärkt die Korallenriffe und erhöht den Sauerstoffgehalt vor New Orleans",
+              "reason": "Übermäßiger Nährstoffeintrag löst Eutrophierung und Sauerstoffmangel im Küstenmeer aus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR31P8ZK2V3PBWDD9R",
+      "atom_uri": "urn:zam:atom:01M993J8AR31P8ZK2V3PBWDD9R",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-industrie-it-und-big-data",
+      "title": "Industriewandel, IT-Cluster und Big Data in der Gesellschaft",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARWEQW9FQ7AFF77582",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8ARKQAZG4WPDGH88H05",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-industrie-it-und-big-data",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARAAW0F3D12DZCBHDR",
+          "slug": "geo11-silicon-valley-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Standortfaktoren begünstigten das kalifornische Silicon Valley als führenden IT-Cluster?",
+          "concept": "Forschungsuniversitäten, Risikokapital, enge Wissensnetzwerke und weltweite Talente",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-industrie-it-und-big-data",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Forschungsuniversitäten, Risikokapital, enge Wissensnetzwerke und weltweite Talente",
+              "Reiche Steinkohleflöze und schwere Hochöfen der traditionellen Montanindustrie"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Billigste Schwerindustrie-Löhne und vollständige Abwesenheit von Hochschulen vor Ort",
+              "reason": "Wissensintensive Hochtechnologie benötigt Spitzenforschung statt Niedriglohnmontage."
+            },
+            {
+              "text": "Allein günstige Binnenschifffahrt auf dem Mississippi direkt bis nach San Francisco",
+              "reason": "Der Mississippi mündet in den Golf und berührt die kalifornische Küste nicht."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR6KWXBN85EVVX39HV",
+          "slug": "geo11-it-bigdata-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie wirkt die US-IT-Branche auf unterschiedlichen Maßstabsebenen und über Big Data auf die Gesellschaft?",
+          "concept": "Lokal treibt sie Mieten hoch, global bündelt sie Plattformmacht, und Scoring steuert Alltagschancen",
+          "sample_solution": "Vom Niedergang im alten Manufacturing/Rust Belt verschob sich Dynamik in wissensstarke Zentren des Sun Belt. Auf lokaler Ebene verschärfen Tech-Gehälter Wohnungsnot und Verdrängung; regional verbrauchen Rechenzentren viel Strom und Kühlwasser; global setzen wenige Plattformen Standards. Im Alltag greifen Big-Data-Algorithmen und Scoring in Kredite oder Bewerbungen ein und werfen Fragen zu Transparenz, Verzerrung und Datenschutz auf.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-industrie-it-und-big-data",
+          "choice_distractors": [
+            {
+              "text": "Tech-Konzerne wirken rein virtuell ohne jeden Bedarf an Wohnraum, Wasser, Energie oder Chips",
+              "reason": "Blendet reale Infrastruktur- und Immobilienfolgen sowie Hardware-Lieferketten aus."
+            },
+            {
+              "text": "Automatisierte Scoring-Algorithmen sind stets fehlerfrei und frei von Verzerrungen der Trainingsdaten",
+              "reason": "Verzerrte historische Daten können Diskriminierung automatisieren statt beseitigen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARRXZYKCXNAHEGSWMW",
+      "atom_uri": "urn:zam:atom:01M993J8ARRXZYKCXNAHEGSWMW",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-stadtmodell-und-global-city",
+      "title": "Nordamerikanisches Stadtmodell, Segregation und Global City",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARMF277KMVBV1X5YXQ",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8AR31P8ZK2V3PBWDD9R",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-stadtmodell-und-global-city",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARA34MCGRT5ZHT50TN",
+          "slug": "geo11-global-city-check",
+          "replaces": [
+            "01K8GBJ0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was zeichnet eine ‚Global City‘ (nach der Soziologin Saskia Sassen) im Kern aus?",
+          "concept": "Strategisches Steuerungs- und Finanzzentrum mit hoher Dichte wissensintensiver Unternehmensdienste",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-stadtmodell-und-global-city",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Strategisches Steuerungs- und Finanzzentrum mit hoher Dichte wissensintensiver Unternehmensdienste",
+              "Allein die reine Einwohnerzahl über 10 Mio Menschen macht jede beliebige Stadt zur Global City"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine historische Altstadt mit Stadtmauer ohne überregionale Banken, Konzerne oder Börsen",
+              "reason": "Verwechselt bauliches Alter mit globaler wirtschaftlicher Steuerungsfunktion."
+            },
+            {
+              "text": "Eine reine Bergbaustadt abseits internationaler Kapital-, Dienstleistungs- und Kommunikationsnetze",
+              "reason": "Periphere Rohstoffstädte steuern keine transnationalen Wertschöpfungsketten."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARMEMXRMNBEQTST1GA",
+          "slug": "geo11-us-stadtmodell-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verbindet das moderne US-Stadtmodell Zersiedelung, Segregation und soziale Polarisierung?",
+          "concept": "Polyzentrische Edge Cities und Suburbs trennen Wohnviertel stark; Global Cities spalten Einkommen extrem",
+          "sample_solution": "Über den geschäftigen CBD hinaus wuchsen Pkw-geprägte Suburbs, umzäunte Gated Communities und selbstständige Edge Cities an Autobahnknoten, während im Zentrum Verfall und Gentrifizierung aufeinandertreffen. Ethnische und soziale Segregation prägen die Viertel ebenso wie Stadt-Land-Gegensätze; in Global Cities wie New York verdrängt eine internationale Spitzenelite Geringverdiener der Dienstleistungsberufe an den Rand.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-stadtmodell-und-global-city",
+          "choice_distractors": [
+            {
+              "text": "Alle modernen US-Städte bestehen aus einem einzigen dichten Stadtkern ohne Vororte oder Autobahnen",
+              "reason": "Übersieht Suburbanisierung, Zersiedelung und die Entstehung polyzentrischer Edge Cities."
+            },
+            {
+              "text": "Global Cities beseitigen Mietanstiege und Einkommensunterschiede zwischen allen Stadtteilen vollständig",
+              "reason": "Tatsächlich verschärfen Spitzengehälter dort häufig Wohnungsnot und Polarisierung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARC1JT284T5CKRCW4H",
+      "atom_uri": "urn:zam:atom:01M993J8ARC1JT284T5CKRCW4H",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-usa-disparitaeten-migration-heimatraum",
+      "title": "Regionale Disparitäten, Migration und kulturelle Einflüsse",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARRXZYKCXNAHEGSWMW",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-disparitaeten-migration-heimatraum",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb3",
+          "topic_title": "Die USA im Spannungsfeld globaler Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARK7M35QFS5YXDKGF3",
+          "slug": "geo11-usa-sunbelt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "In welche Großrichtung verläuft die langfristige Binnenmigration innerhalb der USA?",
+          "concept": "Aus dem älteren Industrie-Nordosten in die dynamischeren Staaten des Sun Belt im Süden und Westen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-disparitaeten-migration-heimatraum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus dem älteren Industrie-Nordosten in die dynamischeren Staaten des Sun Belt im Süden und Westen",
+              "Aus allen Städten des Südens geschlossen in entlegene Polargebiete Nordalaskas"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Überwiegend von der kalifornischen Pazifikküste in verlassene Kohletäler der Appalachen",
+              "reason": "Alte Montan- und Industriestandorte verlieren eher junge Erwerbspersonen."
+            },
+            {
+              "text": "Zwischen den Bundesstaaten findet aufgrund strenger Ausreiseverbote keinerlei Umzug statt",
+              "reason": "Die USA besitzen im Gegenteil eine sehr hohe innerstaatliche Wohn- und Arbeitsmobilität."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARTDXTJTT9C9YA39E6",
+          "slug": "geo11-usa-disparitaeten-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie prägen Binnenmigration, Einwanderung und globale Ausstrahlung die USA und unseren Heimatraum?",
+          "concept": "Sun-Belt-Zuzug und Zuwanderung verjüngen Wachstumsräume neben Problemzonen; US-Kultur wirkt weltweit",
+          "sample_solution": "Während Sun-Belt-Staaten wie Texas und Florida durch milde Winter, niedrigere Steuern und neue Branchen stark wachsen und Einwanderung vor allem aus Lateinamerika und Asien den Arbeitsmarkt verjüngt, bleiben ländliche Abwanderungsgebiete und benachteiligte Stadtviertel bei Einkommen und Gesundheit zurück. Über digitale Plattformen, Sprache, Film und Konsum prägen US-Einflüsse zugleich unseren bayerischen Alltag neben heimischen Traditionen.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=usa-disparitaeten-migration-heimatraum",
+          "choice_distractors": [
+            {
+              "text": "Durch Einwanderung verliert das gesamte Land überall exakt gleich viele Menschen im Erwerbsalter",
+              "reason": "Zuwanderung verjüngt im Gegenteil Altersstruktur und Erwerbspotenzial erheblich."
+            },
+            {
+              "text": "Kulturelle Einflüsse der USA beschränken sich ausschließlich auf Nordamerika ohne jede Wirkung in Europa",
+              "reason": "Alltagsmedien, Sprache und Plattformen belegen starke globale Präsenz bis in den Heimatraum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR932XTS9H0B9ATMWA",
+      "atom_uri": "urn:zam:atom:01M993J8AR932XTS9H0B9ATMWA",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-russland-usa-naturraumvergleich",
+      "title": "Russland und USA im Lage- und Naturraumvergleich",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARWEQW9FQ7AFF77582",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-usa-naturraumvergleich",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb4",
+          "topic_title": "Russland – Raum als Potenzial und Herausforderung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARH0K4G10RXW5JMTFD",
+          "slug": "geo11-russland-usa-lage-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welcher zentrale Lageunterschied erschwert Russland im Vergleich zu den USA Agrarnutzung und Seehandel?",
+          "concept": "Die überwiegend nördliche Lage über 50° N und fehlende breite, ganzjährig eisfreie Weltmeerhäfen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-usa-naturraumvergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die überwiegend nördliche Lage über 50° N und fehlende breite, ganzjährig eisfreie Weltmeerhäfen",
+              "Das vollständige Fehlen von Ebenen, Wäldern und fossilen Lagerstätten auf der Fläche"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die unmittelbare Lage Russlands rund um den Äquator mit feuchtheißem Regenwaldklima",
+              "reason": "Russland erstreckt sich im Gegenteil bis weit jenseits des nördlichen Polarkreises."
+            },
+            {
+              "text": "Die schiffbare Mündung aller großen sibirischen Flüsse direkt in einen warmen Tropengolf",
+              "reason": "Ob, Jenissei und Lena fließen nach Norden ins lange vereiste Nordpolarmeer."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARAS2SPA67CAD84RAJ",
+          "slug": "geo11-russland-usa-vergleich-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Chancen und Hürden ergeben sich aus Russlands Naturausstattung im direkten Vergleich zu den USA?",
+          "concept": "Riesige Rohstoff- und Waldreserven treffen auf Frost, lange Eismeerküsten und enorme Transportdistanzen",
+          "sample_solution": "Zwar vereint Russland mit rund 17,1 Mio km² gewaltige Öl-, Gas-, Erz- und Holzvorräte, doch verkürzt die nördliche Breitenlage die Vegetationszeit scharf und macht große Teile des Nordens zu Permafrost- und Sumpfgebieten. Während die USA eisfreie Tiefwasserhäfen an zwei Ozeanen und den nach Süden fließenden Mississippi nutzen, verteuern Distanzen über elf Zeitzonen und vereiste Nordküsten jede Inwertsetzung.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-usa-naturraumvergleich",
+          "choice_distractors": [
+            {
+              "text": "Russlands kürzere Distanzen und tropische Häfen machen jeden Transport viel billiger als in den USA",
+              "reason": "Kehrt geographische Distanz und Hafenverhältnisse beider Länder um."
+            },
+            {
+              "text": "In beiden Staaten verhindern hohe Ost-West-Gebirge am Nordrand jeden arktischen Kälteeinbruch",
+              "reason": "Beide Räume bleiben nach Norden weitgehend offen für polare Luftmassen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARHRCJ8DA3E91P5AHZ",
+      "atom_uri": "urn:zam:atom:01M993J8ARHRCJ8DA3E91P5AHZ",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-russland-kontinentalklima-agrardreieck",
+      "title": "Kontinentales Klima, Vegetation und das russische Agrardreieck",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR932XTS9H0B9ATMWA",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-kontinentalklima-agrardreieck",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb4",
+          "topic_title": "Russland – Raum als Potenzial und Herausforderung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR8KCZN0WFY9V8Z4EX",
+          "slug": "geo11-kontinentalklima-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Faktoren begrenzen das russische Agrardreieck im Norden bzw. im Südosten?",
+          "concept": "Im Norden zu kurze frostfreie Zeit und Podsolböden, im Südosten zu geringe Sommerniederschläge",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-kontinentalklima-agrardreieck",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Norden zu kurze frostfreie Zeit und Podsolböden, im Südosten zu geringe Sommerniederschläge",
+              "Im Norden ganzjährige tropische Hitze und im Südosten tausende Meter hohe Gletscher"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Im gesamten Agrardreieck herrscht ganzjährig Dauerfrost ohne jeden Weizen- oder Sonnenblumenanbau",
+              "reason": "Gerade auf der fruchtbaren Schwarzerde (Tschernosem) des Dreiecks wächst das Hauptgetreide."
+            },
+            {
+              "text": "Die übermäßigen atlantischen Steigungsregen verhindern in Ostsibirien jedes Winterhoch",
+              "reason": "Nach Osten nimmt der maritime Einfluss im Gegenteil ab und lässt das Klima kontinentaler werden."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARVWPXN309Y0FK7C3S",
+          "slug": "geo11-kontinentalklima-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verändern sich Temperaturamplitude, Vegetation und Böden von Westeuropa bis ins Innere Sibiriens?",
+          "concept": "Die Jahresspanne steigt auf über 55 K; Tundra und Podsol-Taiga weichen nur im Südwesten der Schwarzerde",
+          "sample_solution": "Mit zunehmender Meeresferne schwindet die speichernde Westwind-Milderung des Atlantiks: Landmassen kühlen im Winter unter stabilem Kältehoch extrem aus (bis rund −40 °C in Jakutsk) und erhitzen im Sommer rasch (ca. +19 °C), sodass die Amplitude über 55 K erreicht. Nördlich von 60° N dominieren Tundra und Taiga auf Permafrost/Podsol; erst im Dreieck auf fruchtbarem Tschernosem verbinden sich Wärme und Wasser.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-kontinentalklima-agrardreieck",
+          "choice_distractors": [
+            {
+              "text": "Die Temperaturspanne zwischen Januar und Juli schrumpft in Ostsibirien auf unter 5 K zusammen",
+              "reason": "Eine so kleine Amplitude kennzeichnet maritimes oder äquatoriales Klima, kein kontinentales."
+            },
+            {
+              "text": "Nährstoffreiche Schwarzerdeböden liegen vor allem unter der Dauerfrost-Tundra direkt am Polarmeer",
+              "reason": "Dort entstehen flache Frost- und Podsolböden; Tschernoseme gehören zur Waldsteppe und Steppe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARBP2GY95WB07G944S",
+      "atom_uri": "urn:zam:atom:01M993J8ARBP2GY95WB07G944S",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-russland-periphere-raeume-rohstoffe",
+      "title": "Rohstofferschließung in peripheren Räumen Sibiriens",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARHRCJ8DA3E91P5AHZ",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-periphere-raeume-rohstoffe",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb4",
+          "topic_title": "Russland – Raum als Potenzial und Herausforderung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR7B9Y8J6P1T0DV5Q5",
+          "slug": "geo11-permafrost-bau-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Warum baut man Pipelines und Wohnblöcke auf sibirischem Permafrost auf tiefen Pfählen aufgeständert?",
+          "concept": "Damit Eigenwärme den eisreichen Untergrund nicht auftaut und das Bauwerk im Schlamm einsackt",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-periphere-raeume-rohstoffe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Damit Eigenwärme den eisreichen Untergrund nicht auftaut und das Bauwerk im Schlamm einsackt",
+              "Damit Sommerregen aus den tropischen Monsunwäldern schneller ins Meer abfließt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil aufgeständerte Pfähle die Temperatur unter Gebäuden künstlich auf über +30 °C aufheizen sollen",
+              "reason": "Wärmeeintrag in den Untergrund ist genau die Gefahr, die durch Kaltluftspalt vermieden wird."
+            },
+            {
+              "text": "Weil in Westsibirien sämtliche Steine fehlen und Gebäude im Winter schwimmen müssen",
+              "reason": "Die Gründung verankert Gebäude tief in der stabil gefrorenen Bodenschicht."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARC7HRD8W2KYJK4P34",
+          "slug": "geo11-periphere-rohstoffe-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche technischen, finanziellen und ökologischen Konflikte prägen die Rohstoffförderung in Nordrussland?",
+          "concept": "Extreme Kosten für Spezialtechnik und Winterlogistik stehen langlebigen Öl-, Abgas- und Weideschäden gegenüber",
+          "sample_solution": "Obwohl Westsibirien und die Arktis den Großteil russischen Gases, Öls und wertvoller Erze liefern, vervielfachen Permafrost, Sommer-Sümpfe (Rasputiza), Kälte und fehlende Straßen die Kosten auf mobile Schichtcamps und Eisstraßen. Korrodierte Pipelines, Schwermetallabgase rund um Industriestädte wie Norilsk und zerschnittene Wanderwege schädigen kälteempfindliche Flechten und indigene Rentierzucht über Jahrzehnte.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-periphere-raeume-rohstoffe",
+          "choice_distractors": [
+            {
+              "text": "Fehlende Vegetation und eisiges Klima heilen Öllecks und Säureabgase binnen weniger Wochen von selbst",
+              "reason": "Tatsächlich laufen biologische Abbau- und Wachstumsprozesse in der Kälte extrem langsam ab."
+            },
+            {
+              "text": "Periphere Räume benötigen kaum Infrastruktur, weil alle Kunden direkt vor Ort in der Tundra wohnen",
+              "reason": "Die Abnehmer liegen tausende Kilometer entfernt in den Kernräumen oder im Ausland."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR08XMPK3P214N66Z6",
+      "atom_uri": "urn:zam:atom:01M993J8AR08XMPK3P214N66Z6",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-russland-geopolitik-und-erdgas",
+      "title": "Geopolitische Bedeutung, Rohstoffe und Erdgas für Deutschland",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARBP2GY95WB07G944S",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-geopolitik-und-erdgas",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb4",
+          "topic_title": "Russland – Raum als Potenzial und Herausforderung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARA02WJPH7WWWXSNXQ",
+          "slug": "geo11-erdgas-diversifizierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Wie verringerte Deutschland nach dem Ausfall russischer Pipeline-Lieferungen ab 2022 seine Versorgungsrisiken?",
+          "concept": "Durch Diversifizierung auf Norwegen, Westeuropa und LNG-Terminals sowie Einsparung und Erneuerbare",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-geopolitik-und-erdgas",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Diversifizierung auf Norwegen, Westeuropa und LNG-Terminals sowie Einsparung und Erneuerbare",
+              "Durch sofortigen Ausbau neuer russischer Ostsee-Pipelines auf 95 % Importanteil"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch ausschließlichen Verzicht auf jegliche Industrie und Heizung im gesamten Winter",
+              "reason": "Statt Stilllegung erfolgten Lieferantenwechsel, LNG-Ausbau und Effizienzsteigerung."
+            },
+            {
+              "text": "Durch Umstellung aller deutschen Erdgasnetze binnen eines Monats auf alleinigen Kohletransport",
+              "reason": "Gasnetze transportieren Gas bzw. LNG-Regasifizierung, nicht feste Steinkohle."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR5QXVAQJYXRA8M000",
+          "slug": "geo11-russland-geopolitik-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum bedeuten Rohstoffe für Russland sowohl ein geopolitisches Machtinstrument als auch strukturelle Verwundbarkeit?",
+          "concept": "Exporthebel und Devisen sichern Einfluss, doch Sanktionen und Pipeline-Bindung treffen das einseitige Modell",
+          "sample_solution": "Jahrzehntelange Pipelinenetze schufen für Russland Deviseneinnahmen und gegenüber Europa kurzfristige politische Hebelwirkung über Preise und Liefermengen. Nach dem Krieg ab 2022 brach der europäische Hauptabsatzmarkt jedoch weg: Während Öl per Schiff umgelenkt werden kann, ist leitungsgebundenes Pipelinegas nicht schnell nach Asien verlegbar – und einseitige Rohstofffixierung bremst Innovationen in modernen zivilen Branchen.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-geopolitik-und-erdgas",
+          "choice_distractors": [
+            {
+              "text": "Pipelinegas lässt sich ohne Bauzeit innerhalb weniger Tage per Flugzeug komplett nach Ostasien umlenken",
+              "reason": "Gas bleibt an teure, über Jahre gebaute Pipelinetrassen oder LNG-Anlagen gebunden."
+            },
+            {
+              "text": "Russlands Wirtschaft erzielt fast alle Exporteinnahmen unabhängig von fossilen Energien und Erzen",
+              "reason": "Öl, Gas und Rohstoffe bilden das zentrale Standbein von Staatshaushalt und Außenhandel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR3PX0JX4VSEMQ6ADN",
+      "atom_uri": "urn:zam:atom:01M993J8AR3PX0JX4VSEMQ6ADN",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-russland-satellitenblick-oekologie",
+      "title": "Ökologische Veränderungen in Russland im Satellitenbild auswerten",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARBP2GY95WB07G944S",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8AR84R9JWC248E02M9M",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-satellitenblick-oekologie",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb4",
+          "topic_title": "Russland – Raum als Potenzial und Herausforderung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARFE15M8M2VA8X2M03",
+          "slug": "geo11-satelliten-thermokarst-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welcher Prozess erzeugt auf sibirischen Satellitenbildern immer neue kleine Wasserflächen in ebenen Tundragebieten?",
+          "concept": "Thermokarst durch Auftauen unterirdischen Bodeneises und Einsacken der Oberfläche",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-satellitenblick-oekologie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Thermokarst durch Auftauen unterirdischen Bodeneises und Einsacken der Oberfläche",
+              "Gezielter Bau tausender tropischer Reisterrassen entlang der Küste am Polarmeer"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das schnelle Zufrieren des gesamten Pazifiks im Hochsommer bis vor Japan",
+              "reason": "Thermokarst beschreibt das landseitige Schmelzen von Bodeneis im Permafrost."
+            },
+            {
+              "text": "Die großflächige Bewässerung trockener Wüsten durch den drei-Schluchten-Damm",
+              "reason": "Der Drei-Schluchten-Damm liegt in China am Jangtsekiang."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARCWN1BPQCVT03KWZ5",
+          "slug": "geo11-satelliten-taiga-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verstärken sich Taiga-Waldbrände und Permafrost-Tau auf Satellitenzeitreihen gegenseitig?",
+          "concept": "Brände zerstören isolierendes Moos, dunkler Boden erwärmt stärker und lässt Permafrost tiefer tauen",
+          "sample_solution": "Satellitenaufnahmen zeigen neben Rauchfahnen und Brandnarben in der Taiga sowie Vegetationshöfen um Hüttenwerke auch deren Kettenwirkung: Nach dem Brand fehlt die schattenspendende Baum- und isolierende Moosdecke, während dunkle Asche mehr Sonnenwärme schluckt. Dadurch taut der Permafrost tiefer auf, bildet Thermokarstseen und entlässt zusätzlich Methan und CO₂.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=russland-satellitenblick-oekologie",
+          "choice_distractors": [
+            {
+              "text": "Verbrannte dunkle Waldflächen erhöhen die Rückstrahlung (Albedo) und frieren Permafrost dauerhaft ein",
+              "reason": "Dunkle Flächen absorbieren im Gegenteil deutlich mehr Sonnenstrahlung als grüne Vegetation oder Schnee."
+            },
+            {
+              "text": "Satelliten messen nur Lufttemperaturen im Weltraum, erfassen aber niemals Brandnarben oder Hüttenschäden",
+              "reason": "Optische und Infrarot-Sensoren machen Brandflächen, Rauch und abgestorbenen Wald direkt sichtbar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR9DPNC2CZ1BSESG3B",
+      "atom_uri": "urn:zam:atom:01M993J8AR9DPNC2CZ1BSESG3B",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-china-naturraum-und-disparitaeten",
+      "title": "China: Naturräumliches Potenzial und Raumwirksamkeit von Disparitäten",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARSF5GSHVBW5W0SXEB",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-naturraum-und-disparitaeten",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb5",
+          "topic_title": "China – Global Player mit nationaler und globaler Agenda",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARFWSSMFWK9PDAQXN5",
+          "slug": "geo11-hu-huanyong-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was dokumentiert die berühmte Hu-Huanyong-Linie diagonal durch China bis heute?",
+          "concept": "Über 90 % der Chinesen leben östlich der Linie auf rund 43 % der Fläche im feuchten Tief- und Hügelland",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-naturraum-und-disparitaeten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Über 90 % der Chinesen leben östlich der Linie auf rund 43 % der Fläche im feuchten Tief- und Hügelland",
+              "Westlich der Linie liegen über 90 % aller großen Küstenhäfen und Metropolen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Grenze zwischen zwei gleich dicht besiedelten und klimatisch identischen Landeshälften",
+              "reason": "Die beiden Hälften stehen im schroffen Kontrast von Gebirge/Wüste vs. Monsunebene."
+            },
+            {
+              "text": "Eine historische Schutzmauer direkt durch das Stadtzentrum von Shanghai",
+              "reason": "Die Diagonale verläuft über tausende Kilometer von Heihe nach Tengchong."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARNT633CNZQ0W14C3A",
+          "slug": "geo11-china-disparitaeten-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verstärken Naturraum, Küstenorientierung und Hukou-System räumliche Disparitäten in China?",
+          "concept": "Tibet und Trockenbecken hemmen den Westen; Monsun, Küstenzonen und Hukou vertiefen das Ost-West-Gefälle",
+          "sample_solution": "Chinas Relief sinkt in drei Stufen vom Hochland von Tibet über Trockenbecken und Lössplateau bis zu den Schwemmebenen im Osten ab, die vom Sommermonsun begünstigt sind. Da Reform- und Sonderwirtschaftszonen anfangs auf die Küste zielten, bündelten sich Jobs und Infrastruktur im Osten. Das Hukou-System erschwert Millionen Binnenwanderarbeitern bis heute volle städtische Sozial- und Bildungsrechte.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-naturraum-und-disparitaeten",
+          "choice_distractors": [
+            {
+              "text": "Durch das Hukou-System erhalten ländliche Wanderarbeiter sofort kostenlose Villen und Vorrechte an der Küste",
+              "reason": "Das Hukou bindet Sozialleistungen meist an den Herkunftsort und schafft Benachteiligung."
+            },
+            {
+              "text": "Im Hochland von Tibet sorgt der Sommermonsun für die dichteste Besiedlung und höchste Reiserträge Chinas",
+              "reason": "Höhenkälte und Gebirgsriegel machen Tibet zum extrem dünn besiedelten Hochgebirgsraum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARA9JY6CMY2FGMBQ38",
+      "atom_uri": "urn:zam:atom:01M993J8ARA9JY6CMY2FGMBQ38",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-china-bevoelkerungspolitik-und-wandel",
+      "title": "Bevölkerungsentwicklung und Bevölkerungspolitik in China",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR4DSWJQECE31476J5",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8AR9DPNC2CZ1BSESG3B",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-bevoelkerungspolitik-und-wandel",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb5",
+          "topic_title": "China – Global Player mit nationaler und globaler Agenda",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARX7DJ5AKZ2RNG8V6W",
+          "slug": "geo11-china-421-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welches demographische Spannungsfeld beschreibt in China der Begriff ‚4-2-1-Problem‘?",
+          "concept": "Ein einziges Einzelkind muss perspektivisch zwei Eltern und bis zu vier Großeltern mitversorgen",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-bevoelkerungspolitik-und-wandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein einziges Einzelkind muss perspektivisch zwei Eltern und bis zu vier Großeltern mitversorgen",
+              "Vier Großbetriebe teilen sich zwei Hafenbecken und eine einzige Eisenbahnlinie"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jede junge Familie hat gesetzlich vier Kinder, zwei Großeltern und einen gemeinsamen Beruf",
+              "reason": "Nach jahrzehntelanger Ein-Kind-Politik schrumpfte gerade die jüngste Generation extrem."
+            },
+            {
+              "text": "Vier Küstenprovinzen zahlen doppelt so hohe Geburtenprämien wie ländliche Dörfer",
+              "reason": "Das Zahlenverhältnis 4-2-1 beschreibt direkt das Generationenverhältnis einer Familie."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARAQ3CKDYNNKJN6EZB",
+          "slug": "geo11-china-demographie-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bewertest du die Folgen von Chinas Ein-Kind-Politik und der späteren Lockerung bis heute?",
+          "concept": "Sie beschleunigte früher das Pro-Kopf-Wachstum, hinterlässt heute aber Überalterung und Geburtenmangel",
+          "sample_solution": "Die 1979 eingeführte Ein-Kind-Politik drückte die Geburtenrate weit unter 2,1 Kinder und bescherte China vorübergehend eine starke demographische Dividende mit vielen Erwerbstätigen. Heute zeigen sich jedoch schwere Kehrseiten: rasant alternde Bevölkerung (Urnenform), Männerüberschuss durch geschlechtsselektive Präferenz und niedrige Geburtenzahlen trotz Drei-Kind-Erlaubnis wegen hoher Wohn- und Bildungskosten.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-bevoelkerungspolitik-und-wandel",
+          "choice_distractors": [
+            {
+              "text": "Nach der Lockerung auf zwei und drei Kinder ab 2015 verdreifachte sich Chinas Geburtenrate dauerhaft",
+              "reason": "Tatsächlich sanken die Geburtenzahlen weiter und die Bevölkerung begann leicht zu schrumpfen."
+            },
+            {
+              "text": "China erlebt heute durch extrem hohe Geburtenraten eine breitere Pyramidenbasis als im Jahr 1970",
+              "reason": "Die Jugendbasis unter 20 Jahren ist heute deutlich schmaler als 1970."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARBF1RHRHHJ78ZXCD2",
+      "atom_uri": "urn:zam:atom:01M993J8ARBF1RHRHHJ78ZXCD2",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-china-weltwirtschaft-global-player",
+      "title": "Wirtschaftsmacht China: Integration in die Weltwirtschaft & Global Player",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR9DPNC2CZ1BSESG3B",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8ARKQAZG4WPDGH88H05",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-weltwirtschaft-global-player",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb5",
+          "topic_title": "China – Global Player mit nationaler und globaler Agenda",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARWFCDCBDJE51W0DWR",
+          "slug": "geo11-china-swz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welche Funktion hatten küstennahe Sonderwirtschaftszonen wie Shenzhen seit den 1980er-Jahren für China?",
+          "concept": "Sie zogen durch Steuervorteile ausländisches Kapital sowie Know-how an und öffneten China für Exporte",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-weltwirtschaft-global-player",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zogen durch Steuervorteile ausländisches Kapital sowie Know-how an und öffneten China für Exporte",
+              "Sie untersagten jede Exportproduktion und jede Zusammenarbeit mit fremden Firmen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verlegten sämtliche chinesischen Hochschulen dauerhaft in das unerschlossene Tarimbecken",
+              "reason": "Die ersten Sonderwirtschaftszonen entstanden gezielt an der gut angebundenen Südostküste."
+            },
+            {
+              "text": "Sie begrenzten Chinas Wirtschaft allein auf traditionelle Subsistenzlandwirtschaft ohne Häfen",
+              "reason": "Gerade der Aufbau moderner Exportfabriken und Containerhäfen prägte die Zonen."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARTP8NJ6TBG29KF62Z",
+          "slug": "geo11-china-globalplayer-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie agiert China heute als Global Player zwischen Hochtechnologie, Rohstoffen und Neuer Seidenstraße?",
+          "concept": "Mit Führung bei Solar/E-Autos und Seltenen Erden sowie BRI-Infrastruktur zwischen Impuls und Schuldenrisiko",
+          "sample_solution": "Über die frühe Rolle als verlängerte Werkbank hinaus stieg China durch Industriepolitik und Forschung in Schlüsseltechnologien (Photovoltaik, Batterien, E-Autos, Bahn, 5G) an die Weltspitze auf und kontrolliert große Teile der Verarbeitung Seltener Erden. Über die Neue Seidenstraße (BRI) baut es global Häfen und Korridore – schafft in Partnerländern aber neben neuer Infrastruktur oft hohe Kreditabhängigkeit.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-weltwirtschaft-global-player",
+          "choice_distractors": [
+            {
+              "text": "China produziert auch heute ausschließlich einfache Textilien und benötigt keine eigenen Rohstoffimporte",
+              "reason": "China ist der weltgrößte Importeur zahlreicher Erze und Agrargüter sowie High-Tech-Konkurrent."
+            },
+            {
+              "text": "Die Neue Seidenstraße beschränkt sich allein auf Binnenwanderung zwischen Peking und Shanghai",
+              "reason": "Die Belt and Road Initiative vernetzt Asien, Afrika, Europa und Lateinamerika über Häfen und Bahnen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARJWV7VZVEXQCHK2K4",
+      "atom_uri": "urn:zam:atom:01M993J8ARJWV7VZVEXQCHK2K4",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-china-oekologie-und-umweltschutz",
+      "title": "Ökologische Herausforderungen und Umweltschutz in China",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARBF1RHRHHJ78ZXCD2",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-oekologie-und-umweltschutz",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb5",
+          "topic_title": "China – Global Player mit nationaler und globaler Agenda",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8AR93QYP3SGTGTNTZ14",
+          "slug": "geo11-china-gruene-mauer-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Gegen welches ökologische Problem richtet sich Chinas Aufforstungsprogramm ‚Grüne Mauer‘ im Norden?",
+          "concept": "Gegen Bodenerosion, Staubstürme und das Vordringen von Wüsten am Rand der Gobi",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-oekologie-und-umweltschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen Bodenerosion, Staubstürme und das Vordringen von Wüsten am Rand der Gobi",
+              "Gegen tropische Hurrikane an der Küste des Nordpolarmeers"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gegen zu starke Monsunüberschwemmungen auf dem über 4000 m hohen Plateau Tibets",
+              "reason": "Im Norden steht Trockenheit und Winderosion statt Monsunhochwasser im Vordergrund."
+            },
+            {
+              "text": "Zur völligen Trockenlegung aller großen Binnenseen zugunsten neuer Kohletagebaue",
+              "reason": "Schutzpflanzungen sollen Böden festigen und Wasser halten, nicht austrocknen."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARYPKXEKGKHKJSSTC2",
+          "slug": "geo11-china-umweltschutz-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Fortschritte und Umsetzungshürden kennzeichnen Chinas aktuellen Umweltschutz?",
+          "concept": "Bessere Stadtluft und Solarrekorde stehen Kohlekraft-Ausbau und lokalen Wachstumskonflikten gegenüber",
+          "sample_solution": "Strengere Grenzwerte, E-Busse, Industriekontrollen, Terrassierung am Lössplateau und der weltgrößte Zubau bei Wind- und Solarenergie senkten in Ballungsräumen wie Peking Feinstaub deutlich. Gleichzeitig bremsen der riesige Stromhunger, die Absicherung trockener Wasserkraftsommer durch neue Kohlekraftwerke, lokale Vollzugslücken um Arbeitsplätze sowie teils schlecht angepasste Monokulturen raschere Erfolge.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-oekologie-und-umweltschutz",
+          "choice_distractors": [
+            {
+              "text": "Seit China Solarparks ausbaut, sind bereits sämtliche Kohlekraftwerke im Land vollständig stillgelegt",
+              "reason": "Kohle deckt aus Sorge vor Stromengpässen weiterhin einen sehr großen Teil der Grundlast."
+            },
+            {
+              "text": "Umweltschutz stößt in China auf keinerlei wirtschaftliche Interessenkonflikte in den Provinzen",
+              "reason": "Vor Ort kollidieren Umweltauflagen oft mit Steuerzielen und Industriearbeitsplätzen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARST8JH7J1YWDRKT8J",
+      "atom_uri": "urn:zam:atom:01M993J8ARST8JH7J1YWDRKT8J",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-china-wasserbau-und-passau",
+      "title": "Wasserbaumaßnahmen: Drei-Schluchten-Damm, Transfer & Passau",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8ARJWV7VZVEXQCHK2K4",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-wasserbau-und-passau",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb5",
+          "topic_title": "China – Global Player mit nationaler und globaler Agenda",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARBHJA8G5QY46AQFE3",
+          "slug": "geo11-passau-hochwasser-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welches Prinzip betont der Hochwasserschutz in Bayern (Region Passau) stärker als riesige Einzelstauseen?",
+          "concept": "Schutzmauern, Objektschutz und naturnahe Rückhaltepolder entlang der Flüsse",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-wasserbau-und-passau",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schutzmauern, Objektschutz und naturnahe Rückhaltepolder entlang der Flüsse",
+              "Die Umsiedlung von über einer Million Menschen für einen 600 km langen Stausee mitten im Donautal"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Komplette Begradigung und Einbetonierung aller Auen für schnellen Abfluss",
+              "reason": "Beschleunigter Abfluss verschärft Scheitelpegel am Zusammenfluss von Donau, Inn und Ilz."
+            },
+            {
+              "text": "Umleitung des gesamten Inns über Pipelines bis in die norddeutsche Tiefebene",
+              "reason": "In Bayern geht es um Hochwasserrückhalt vor Ort statt kontinentalen Wassertransfer."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR6AH8HAJ61G6ZGNKR",
+          "slug": "geo11-wasserbau-konflikte-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie wägst du Chancen und Konflikte am Drei-Schluchten-Damm und beim Süd-Nord-Transfer ab?",
+          "concept": "Flutschutz, Strom und Versorgung im Norden kosten Umsiedlungen von über 1,3 Mio Menschen und Ökoschäden",
+          "sample_solution": "Ökonomisch und sicherheitspolitisch liefert der Drei-Schluchten-Damm enorme Wasserkraft, schützt den unteren Jangtsekiang vor Hochwasser und vertieft die Fahrrinne bis Chongqing; der Wassertransfer mildert Wassernot um Peking. Dem stehen jedoch über 1,3 Mio Zwangsumsiedlungen, Kulturverlust, aufgestaute Sedimente mit Küstenerosion, Uferrutschungen und unterbrochene Fischwanderungen gegenüber.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=china-wasserbau-und-passau",
+          "choice_distractors": [
+            {
+              "text": "Große Staudämme verursachen keinerlei Umsiedlungen oder Veränderungen im Sedimenthaushalt des Flusses",
+              "reason": "Jeder Großstausee überflutet Täler und stoppt einen Großteil des mitgeführten Flussschlamms."
+            },
+            {
+              "text": "Der Süd-Nord-Wassertransfer leitet Wasser aus der trockenen Wüste Gobi in den feuchten Jangtsekiang",
+              "reason": "Er führt Wasser vom wasserreichen Süden (Jangtse-Einzugsgebiet) in die trockene Nordebene."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR7J10850WS64PAMMV",
+      "atom_uri": "urn:zam:atom:01M993J8AR7J10850WS64PAMMV",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-australien-ozeanien-vulnerabilitaet",
+      "title": "Vulnerabilität Australiens und Ozeaniens gegenüber Extremereignissen",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR3PX0JX4VSEMQ6ADN",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=australien-ozeanien-vulnerabilitaet",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb6",
+          "topic_title": "Australien und Ozeanien zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARA6KEDYF4BRRPCENN",
+          "slug": "geo11-atoll-linse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Warum bedroht der Meeresspiegelanstieg Atolle wie Tuvalu lange vor dem vollständigen Versinken der Insel?",
+          "concept": "Weil eindringendes Salzwasser bei Fluten die flache unterirdische Süßwasserlinse und Böden versalzt",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=australien-ozeanien-vulnerabilitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil eindringendes Salzwasser bei Fluten die flache unterirdische Süßwasserlinse und Böden versalzt",
+              "Weil Atolle aus tausend Meter hohen vergletscherten Granitgipfeln ohne Küste bestehen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil steigendes Meerwasser die Süßwasserversorgung der Insel automatisch verdoppelt",
+              "reason": "Salzwasser verdrängt im Gegenteil die empfindliche Süßwasserlinse und zerstört Ernten."
+            },
+            {
+              "text": "Weil pazifische Atolle durch ihre riesige Landfläche problemlos Millionen Menschen ins Landesinnere umsiedeln",
+              "reason": "Schmale Atolle besitzen keinerlei sicheres Hinterland für Rückzugsraum."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR0TB31PSR1BV7Z9H5",
+          "slug": "geo11-ozeanien-vulnerabilitaet-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich die Naturgefahren in Australien und Insel-Ozeanien vom Rückblick auf Südeuropa?",
+          "concept": "Australien leidet unter Dürre/Brand wie Südeuropa, Atolle unter Meeresspiegelanstieg und Tsunamis",
+          "sample_solution": "Während trockene Binnen- und Südosträume Australiens unter El-Niño-Dürren und verheerenden Buschfeuern leiden – vergleichbar mit zunehmenden Hitzesommern und Waldbränden auf verbuschten Hängen Südeuropas –, trifft die Inselstaaten Ozeaniens die doppelte Gefahr aus flacher Atoll-Lage (Meeresspiegelanstieg, Zyklone) und Tsunamis am Pazifischen Feuerring bei zugleich weit geringerer Finanzkraft als im reichen Australien.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=australien-ozeanien-vulnerabilitaet",
+          "choice_distractors": [
+            {
+              "text": "Australien besitzt ebenso wenig finanzielle Mittel und Hinterland wie kleinste pazifische Atollstaaten",
+              "reason": "Der reiche Flächenstaat Australien hat ungleich größere Anpassungs- und Ausweichräume."
+            },
+            {
+              "text": "Im Mittelmeerraum Südeuropas nehmen durch den Klimawandel nur polare Permafrost-Seen zu",
+              "reason": "Südeuropa erlebt ähnlich wie Südostaustralien steigende Hitze-, Dürre- und Waldbrandgefahren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8AR4YF7MQEXAGC4VGGB",
+      "atom_uri": "urn:zam:atom:01M993J8AR4YF7MQEXAGC4VGGB",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-great-barrier-reef-und-oekosystemschutz",
+      "title": "Sensible Ökosysteme im Satellitenbild: Great Barrier Reef",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR7J10850WS64PAMMV",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=great-barrier-reef-und-oekosystemschutz",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb6",
+          "topic_title": "Australien und Ozeanien zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARHN669MMZHVNZ7H79",
+          "slug": "geo11-korallenbleiche-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was macht eine im Satelliten- und Luftbild erkennbare Korallenbleiche für das Riff so gefährlich?",
+          "concept": "Überwärmtes Meer lässt Korallen ihre nährenden Algen abstoßen, sodass sie weiß werden und absterben",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=great-barrier-reef-und-oekosystemschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Überwärmtes Meer lässt Korallen ihre nährenden Algen abstoßen, sodass sie weiß werden und absterben",
+              "Korallen erhalten durch extrem kaltes Eiswasser neue leuchtende Schutzfarben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Korallenbleiche entsteht ausschließlich durch weiße Sandablagerung ganz ohne Temperaturanstieg",
+              "reason": "Hauptauslöser großflächiger Massenbleichen sind anhaltende Meereshitzewellen."
+            },
+            {
+              "text": "Abgestoßene Algen machen das Kalkskelett doppelt so stabil gegen Versauerung und Stürme",
+              "reason": "Ohne Zooxanthellen verlieren Korallen ihre Hauptnahrung und sterben bei Dauerstress ab."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8AR8ETEMPD50APZK7KQ",
+          "slug": "geo11-gbr-schutz-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum muss wirksamer Schutz für das Great Barrier Reef lokale Maßnahmen mit globalem Klimaschutz verbinden?",
+          "concept": "Zonierung und weniger Flussdünger stärken die Erholung, stoppen aber ohne CO₂-Senkung keine Hitzewellen",
+          "sample_solution": "Auf Satellitenbildern werden neben Hitzestress-Bleichen auch trübe Sediment- und Nährstofffahnen von Küstenfarmen sichtbar. Strenge Marine-Park-Zonierungen und geringerer Düngereintrag an Land bremsen Dornenkronenseesterne und stärken die Widerstandsfähigkeit. Da globale Meereserwärmung und Ozeanversauerung jedoch vom weltweiten CO₂-Ausstoß stammen, braucht das Ökosystem zwingend internationalen Klimaschutz.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=great-barrier-reef-und-oekosystemschutz",
+          "choice_distractors": [
+            {
+              "text": "Eine regionale Angelverbotszone senkt allein die weltweite Meerestemperatur um mehrere Grad",
+              "reason": "Lokale Zonierung entlastet zwar vor Ort, steuert aber keine globale Ozeanerwärmung."
+            },
+            {
+              "text": "Flusseinträge vom Festland besitzen keinerlei Kontakt oder Wirkung auf küstennahe Riffe",
+              "reason": "Satellitenaufnahmen belegen deutlich die Belastung durch abgespülte Sedimente und Dünger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARQ50XAFCWNKD6T3Y8",
+      "atom_uri": "urn:zam:atom:01M993J8ARQ50XAFCWNKD6T3Y8",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-indigene-voelker-tradition-akkulturation",
+      "title": "Indigene Bevölkerung zwischen Tradition und Akkulturation",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR7J10850WS64PAMMV",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=indigene-voelker-tradition-akkulturation",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb6",
+          "topic_title": "Australien und Ozeanien zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARVZNDQ57J2KC81J0Z",
+          "slug": "geo11-indigene-country-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Welchen ökologischen Nutzen verfolgt das traditionelle ‚Cultural Burning‘ vieler Aboriginal-Gemeinschaften?",
+          "concept": "Kühle, frühzeitige Kleinfeuer dichten Unterholz aus und beugen unkontrollierbaren Großbränden vor",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=indigene-voelker-tradition-akkulturation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kühle, frühzeitige Kleinfeuer dichten Unterholz aus und beugen unkontrollierbaren Großbränden vor",
+              "Vollständige Rodung und Betonierung sämtlicher Nationalparks im australischen Norden"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die gezielte Entzündung heißer Kronenfeuer im Hochsommer mitten in Trockenwäldern",
+              "reason": "Traditionelles Feuermanagement arbeitet früh im Jahr mit kleinflächigen, kühleren Feuern."
+            },
+            {
+              "text": "Das vollständige Verbot jedes Feuers, sodass sich brennbares Gestrüpp jahrzehntelang stapelt",
+              "reason": "Unterdrückung kontrollierter Pflegefeuer erhöht oft das Risiko von Megabränden."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARBBDCJ0G2TN14W57Y",
+          "slug": "geo11-indigene-akkulturation-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gestaltet sich das Spannungsfeld aus Tradition, kolonialen Brüchen und Akkulturation heute?",
+          "concept": "Landtitel, Co-Management und digitale Sprachpflege verbinden altes Wissen selbstbestimmt mit der Moderne",
+          "sample_solution": "Nach über 50 000 Jahren enger Bindung an ‚Country‘ verdrängte die britische Besiedlung unter ‚Terra Nullius‘ viele Gruppen und trennte Kinder gewaltsam von Familien (Stolen Generations), was soziale und gesundheitliche Ungleichheiten bis heute prägt. Im Zuge der Akkulturation verbinden indigene Gemeinschaften heute Hochschulbildung, digitale Medien, Native-Title-Landrechte, Park-Co-Management und eigenen Ökotourismus selbstbestimmt mit kulturellen Wurzeln.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=indigene-voelker-tradition-akkulturation",
+          "choice_distractors": [
+            {
+              "text": "Akkulturation bedeutet zwingend den vollständigen Verlust jeder traditionellen Sprache und Landbindung",
+              "reason": "Akkulturation bezeichnet wechselseitige Anpassung bei gleichzeitiger Wahrung eigener Identität."
+            },
+            {
+              "text": "Die Rechtsbehauptung Terra Nullius sicherte indigenen Gruppen ab 1788 sofort volle Eigentumsrechte",
+              "reason": "Terra Nullius erklärte das besiedelte Land im Gegenteil unrechtmäßig zu herrenlosem Boden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M993J8ARGNBYZ2T2FGTZE8BV",
+      "atom_uri": "urn:zam:atom:01M993J8ARGNBYZ2T2FGTZE8BV",
+      "namespace": "gymnasium-geographie-11",
+      "slug": "geo11-ferntourismus-und-reiseformen-jugendlicher",
+      "title": "Ferntourismus in Ozeanien und Reiseformen junger Erwachsener",
+      "domain": "geographie/gymnasium-11",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "prerequisites": [
+        {
+          "atom_id": "01M993J8AR4YF7MQEXAGC4VGGB",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M993J8ARR43Z1NFZ7ET7VW7Q",
+          "type": "hard"
+        }
+      ],
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=ferntourismus-und-reiseformen-jugendlicher",
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "geographie",
+          "topic_code": "lb6",
+          "topic_title": "Australien und Ozeanien zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M993J8ARRZNHE8W64CWQKP2V",
+          "slug": "geo11-sickerrate-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "edge_representative": true,
+          "question": "Was bezeichnet die hohe ‚Sickerrate‘ (Leakage) im Ferntourismus auf pazifischen Inselstaaten wie Fidschi?",
+          "concept": "Dass ein Großteil des Reisepreises an fremde Airlines, Hotelkonzerne und Importe ins Ausland abfließt",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=ferntourismus-und-reiseformen-jugendlicher",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass ein Großteil des Reisepreises an fremde Airlines, Hotelkonzerne und Importe ins Ausland abfließt",
+              "Dass sämtliches Salzwasser aus den Hotels ungehindert in die Lagune abgeleitet wird"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass alle Einnahmen zu 100 % unmittelbar bei kleinen Familiendörfern im Inselinneren verbleiben",
+              "reason": "Genau dieser hohe lokale Verbleib wäre eine niedrige Sickerrate (geringe Leakage)."
+            },
+            {
+              "text": "Dass Reisende in Resorts ausschließlich einheimische Saisonfrüchte ohne jeden Import verzehren",
+              "reason": "Gerade der Einkauf importierter Luxuslebensmittel treibt den Mittelabfluss hoch."
+            }
+          ]
+        },
+        {
+          "id": "01M993J8ARK98J6BX9VM8BW40E",
+          "slug": "geo11-reiseformen-nachhaltigkeit-synthese",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bewertest du ‚Work and Travel‘ in Ozeanien und ein ‚Freiwilliges Internationales Jahr‘ nachhaltig?",
+          "concept": "Beide fördern interkulturelle Bildung; lange Dauer, Bodentransport und seriöse Träger begrenzen Schäden",
+          "sample_solution": "Bei einem Inselurlaub oder Work-and-Travel-Jahr dominiert der Langstreckenflug (rund 16 500 km einfach) die CO₂-Bilanz. Wer ihn auf einen langen Jahresaufenthalt statt kurzer Trips streckt, vor Ort Bus/Bahn nutzt und bei lokalen Betrieben arbeitet/übernachtet, verbessert Klima- und Sozialbilanz deutlich. Bei Freiwilligendiensten (z. B. IJFD, besonders in Europa per Bahn) sichern seriöse Träger Vorbereitung und verhindern unqualifizierten Voluntourismus.",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-11/#lesson=ferntourismus-und-reiseformen-jugendlicher",
+          "choice_distractors": [
+            {
+              "text": "Ein zweiwöchiger Hin- und Rückflug nach Australien verursacht pro Woche weniger CO₂ als ein Jahresaufenthalt",
+              "reason": "Dieselbe hohe Flugemission verteilt sich bei zwei Wochen auf einen Bruchteil der Zeit."
+            },
+            {
+              "text": "Freiwilligenprojekte von wenigen Tagen ohne Fachkenntnisse ersetzen zuverlässig lokale Arbeitsplätze",
+              "reason": "Kurze Hilfsreisen ohne echte Partnerstruktur bergen erhebliche soziale Fehlanreize."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

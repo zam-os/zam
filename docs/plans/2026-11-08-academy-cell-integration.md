@@ -9,9 +9,10 @@ Academy authors follow is `AGENTS.md` in `zam-os/zam-academy`.
 
 ## Where it stands
 
-ZAM 0.70.0 bundles 131 Academy cells and 127 active `de-by:` school cells.
-There are 96 legacy school-cell snapshots. The Academy catalog dropped the
-preview flag, so the bundle no longer marks the nine former previews.
+ZAM 0.72.0 bundles 256 Academy cells and 11 active `de-by:` school cells
+(6 Gymnasium, 4 Realschule, 1 BOS). There are 212 legacy school-cell
+snapshots. From 0.71.0 a school cell retires as soon as a bundled Academy
+course covers its school type, grade and subject.
 
 ## One integration round
 
@@ -53,14 +54,12 @@ preview flag, so the bundle no longer marks the nine former previews.
 
 ## Replacing a school cell
 
-A school cell is replaced once an Academy cell covers its place and Thomas
-has approved the mapping. Its A/B cards then move to the successors. Its C
-cards keep their history and stay active for learners who hold them. Then
-the school cell leaves the bundle, as with Englisch 8 in #470 or Chemie 8 in #465. Move its
-fixture to `tests/fixtures/legacy/`, drop its import from `bundled-cells.ts`,
-and test that discovery no longer offers it. Retiring a cell is a separate
-decision by Thomas for each cell. An approved mapping does not retire the
-cell by itself.
+When an Academy course covers the same school type, grade and subject, move
+the school fixture to `tests/fixtures/legacy/`, drop its import from
+`bundled-cells.ts` and test that discovery no longer offers it. Approved A/B
+transfers take effect on course installation. Existing C cards stay active
+unless explicitly retired. A `retire-with-cell` approval applies on library
+upgrade even if the learner never takes the course (M052).
 
 ## Open
 
@@ -85,12 +84,24 @@ cell by itself.
   French 6 keeps the same practice-item IDs across its two language paths.
   The new cells declare 33 approved replacements and four individually
   approved retirements. All source school cells remain bundled.
-- [ ] Physik 10/11 Gymnasium (`physik-gymnasium-11`, `keine Stilllegung` decided) and Biologie 11 Gymnasium (`biologie-gymnasium-11` is `einfuehrungsklasse` under `isb-bayern-einfuehrungsklasse`): their 5 + 2 `de-by:` cells deliberately stay bundled and active.
+- [x] Physik 10/11 Gymnasium and Biologie 11 Gymnasium: their 5 + 2 `de-by:`
+  cells stayed bundled until Thomas decided on 2026-12-06 that every covered
+  school cell retires; they moved to legacy in 0.71.0.
 - [x] Sync the withdrawn preview flags. The Academy now records teacher
   acceptance through its package versions.
-- [ ] Continue replacing the 127 active `de-by:` school cells (111 Gymnasium,
-  15 Realschule, 1 BOS). In Gymnasium grades 5 and 6, the active school cells
-  cover English 5 and Geography and Informatics 6. Realschule's remaining
-  school cells cover subjects in Grade 7, plus business accounting and optics
-  in Grade 8 and economics and law in Grades 8 and 10. The BOS 10 optics cell
-  also remains active.
+- [x] Bundle 45 new Academy cells in 0.71.0 and retire the 75 school cells
+  whose school type, grade and subject an Academy course covers (Thomas,
+  2026-12-06: "Alle 73", plus the two Informatik 11 cells of the package
+  published the same day). This includes the school cells left active in
+  0.64.0–0.70.0. Thomas approved the French 9 and Latin 10 mappings the same
+  day (zam-os/zam-academy#292); Informatik 9 Gymnasium's sample solution was
+  fixed upstream (zam-os/zam-academy#293).
+- [x] Bundle 80 new courses in 0.72.0 and update three existing ones.
+  Archive the last 41 Gymnasium school cells for Grades 11–13. The new
+  courses add 61 transfers and Physics 11 adds the Grade 13 time dilation
+  transfer. M052 applies the four approved `retire-with-cell` decisions
+  in Economics and Law for Grades 11 and 13.
+- [ ] Continue replacing the 11 remaining school cells where applicable.
+  Gymnasium keeps Geography 6, 8 and 9, Biology 7, Informatics 8 and Optics 8.
+  Realschule keeps business accounting 8, economics and law 10 and the two
+  optics pilots. BOS keeps optics 10.

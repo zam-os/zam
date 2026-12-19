@@ -1,0 +1,3040 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-mittelschule-9",
+  "version": "2026.12.1",
+  "title": "Wirtschaft und Beruf 9 Mittelschule (ZAM Academy)",
+  "description": "Alle sechs Lernbereiche von Wirtschaft und Beruf in Jahrgangsstufe 9 an der bayerischen Mittelschule (Regelklasse R9: 31 Lektionen; M-Zug M9: 39 Lektionen): Projekt Wohnen und Warentest mit Leittextmethode, Arbeitswelt im Wandel, Berufswahl und Bewerbung, Verwaltung und Personal, Geldinstitute, Geldanlage und Kredit, soziale Marktwirtschaft, Ausbildungsrecht und Jugendarbeitsschutz, Rechtssicherheit online sowie Technikeinsatz und Qualitätskontrolle.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-03T08:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-mittelschule-9/",
+      "checked": "2026-12-03",
+      "label": "ZAM Academy · Wirtschaft und Beruf 9 Mittelschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/regelklasse",
+      "checked": "2026-12-03",
+      "label": "LehrplanPLUS · Wirtschaft und Beruf R9"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/mittlere-reife-klasse",
+      "checked": "2026-12-03",
+      "label": "LehrplanPLUS · Wirtschaft und Beruf M9"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bbig_2005/__11.html",
+      "checked": "2026-12-03",
+      "label": "BBiG § 11 · Vertragsabfassung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/jarbschg/__8.html",
+      "checked": "2026-12-03",
+      "label": "JArbSchG § 8 · Dauer der Arbeitszeit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__106.html",
+      "checked": "2026-12-03",
+      "label": "BGB § 106 · Beschränkte Geschäftsfähigkeit Minderjähriger"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2S6",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2S6",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-pr-projekt-wohnen",
+      "title": "Projekt Wohnen: ein Zimmer für den Ausbildungsstart",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-projekt-wohnen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TD",
+          "slug": "wib9-pr-projekt-wohnen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche fünf Phasen hat ein Projekt nach dem Prinzip der vollständigen Handlung?",
+          "concept": "Projektinitiative, Projektplanung, Projektdurchführung, Projektpräsentation und Projektreflexion.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-projekt-wohnen",
+          "materiality": "material",
+          "sample_solution": "Erst Idee und Ziel klären, dann planen, durchführen, das Ergebnis vorstellen und am Ende Soll und Ist vergleichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Projektinitiative, Projektplanung, Projektdurchführung, Projektpräsentation und Projektreflexion.",
+              "Einkaufen, Streichen, Aufräumen, Feiern und Benoten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TE",
+          "slug": "wib9-pr-projekt-wohnen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viele Farbeimer braucht ihr, wenn die Farbmenge 8,38 Liter beträgt und ein Eimer 5 Liter enthält?",
+          "concept": "Liter durch Eimerinhalt teilen und immer aufrunden: 8,38 : 5 = 1,68, also 2 Eimer.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-projekt-wohnen",
+          "materiality": "material",
+          "sample_solution": "Fläche 33,5 m² · 2 Anstriche = 67 m²; 67 : 8 m² je Liter ≈ 8,38 Liter; 2 Eimer zu 34,90 € kosten 69,80 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2S7",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2S7",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-pr-leittext-selbstaendig",
+      "title": "Die Leittextmethode selbständig anwenden",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-leittext-selbstaendig",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2S6",
+          "type": "soft",
+          "rationale": "Die Leittextmethode steuert die Arbeit im Projekt Wohnen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TF",
+          "slug": "wib9-pr-leittext-selbstaendig-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was übernimmst du selbst, wenn du die Leittextmethode selbständig anwendest?",
+          "concept": "Du formulierst die Leitfragen selbst, planst Zeit und Material und kontrollierst dein Ergebnis an vorher festgelegten Kriterien.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-leittext-selbstaendig",
+          "materiality": "material",
+          "sample_solution": "Lea schreibt eigene Leitfragen zum Lampentest, plant 30 Stunden mit Puffer und prüft ihre drei Kriterien selbst.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du formulierst die Leitfragen selbst, planst Zeit und Material und kontrollierst dein Ergebnis an vorher festgelegten Kriterien.",
+              "Die Lehrkraft gibt jede Leitfrage und jeden Arbeitsschritt fest vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TG",
+          "slug": "wib9-pr-leittext-selbstaendig-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie planst du einen Zeitpuffer von 25 % ein?",
+          "concept": "Geplante Stunden · 1,25 ergibt die Zeit mit Puffer; geteilt durch die Stunden pro Woche ergibt die Wochenzahl.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-leittext-selbstaendig",
+          "materiality": "material",
+          "sample_solution": "24 Std. · 1,25 = 30 Std.; bei 4 Projektstunden pro Woche 30 : 4 = 7,5, also 8 Wochen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2S8",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2S8",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-pr-waren-testen",
+      "title": "Waren und Dienstleistungen testen",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-waren-testen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2S7",
+          "type": "soft",
+          "rationale": "Ein Warentest wird mit der Leittextmethode geplant."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TH",
+          "slug": "wib9-pr-waren-testen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie entsteht bei einem Warentest das Gesamturteil?",
+          "concept": "Jedes Kriterium wird mit Punkten bewertet, mit seinem Gewicht multipliziert, und die Ergebnisse werden addiert.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-waren-testen",
+          "materiality": "material",
+          "sample_solution": "Kopfhörer C: 4 · 0,4 + 4 · 0,2 + 5 · 0,2 + 3 · 0,2 = 4,0 Punkte und damit Testsieger vor A (3,8) und B (3,6).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jedes Kriterium wird mit Punkten bewertet, mit seinem Gewicht multipliziert, und die Ergebnisse werden addiert.",
+              "Das Produkt mit dem niedrigsten Preis ist automatisch Testsieger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TJ",
+          "slug": "wib9-pr-waren-testen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was muss ein Testbericht enthalten, damit andere ihn nachvollziehen können?",
+          "concept": "Testbedingungen, Kriterien mit Gewichten, Ergebnisse, das Gesamturteil und die Grenzen des Tests.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-waren-testen",
+          "materiality": "material",
+          "sample_solution": "Gleiche Bedingungen für alle Produkte, Gewichte vorher festgelegt, Punkte je Kriterium und Hinweis: nur ein Gerät je Modell getestet."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2S9",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2S9",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-pr-themenvorschlag",
+      "title": "Eigene Themenvorschläge für ein Projekt einbringen",
+      "domain": "wib/projekt",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-themenvorschlag",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2S6",
+          "type": "soft",
+          "rationale": "Ein Themenvorschlag beginnt die Projektinitiative."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Projekt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb1",
+          "topic_title": "Projekt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TK",
+          "slug": "wib9-pr-themenvorschlag-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du ein geeignetes Projektthema?",
+          "concept": "Es hat Bezug zu den Wahlpflichtfächern, nützt einer Zielgruppe, ist in Zeit, Geld und Können machbar und hat ein messbares Ergebnis.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-themenvorschlag",
+          "materiality": "material",
+          "sample_solution": "Pausenbrot-Angebot: drei Fächer arbeiten zusammen, 10 Wochen, 80 € Budget, Umsatz wird ausgewertet.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hat Bezug zu den Wahlpflichtfächern, nützt einer Zielgruppe, ist in Zeit, Geld und Können machbar und hat ein messbares Ergebnis.",
+              "Es ist das Thema, das der Klasse am meisten Spaß macht, egal wie aufwendig es ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TM",
+          "slug": "wib9-pr-themenvorschlag-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was nennt ein Themenvorschlag für ein Projekt?",
+          "concept": "Ziel, Zielgruppe, Beitrag der Wahlpflichtfächer, Zeitplan, Kosten und wie das Ergebnis gemessen wird.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=pr-themenvorschlag",
+          "materiality": "material",
+          "sample_solution": "Jonas schlägt einen Pausenverkauf vor: Ziel gesundes Frühstück, 10 Wochen, 80 €, Auswertung über drei Verkaufstage."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SA",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SA",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-ar-tertiarisierung",
+      "title": "Tertiarisierung: der Weg zur Dienstleistungsgesellschaft",
+      "domain": "wib/arbeit",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-tertiarisierung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TN",
+          "slug": "wib9-ar-tertiarisierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet Tertiarisierung?",
+          "concept": "Der Anteil der Beschäftigten im Dienstleistungssektor wächst, während Landwirtschaft und Industrie Anteile verlieren.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-tertiarisierung",
+          "materiality": "material",
+          "sample_solution": "In der Modellgemeinde arbeiten 70 % im tertiären, 25 % im sekundären und 5 % im primären Sektor.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Anteil der Beschäftigten im Dienstleistungssektor wächst, während Landwirtschaft und Industrie Anteile verlieren.",
+              "Immer mehr Menschen arbeiten in der Landwirtschaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TP",
+          "slug": "wib9-ar-tertiarisierung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du den Anteil eines Wirtschaftssektors?",
+          "concept": "Anteil = Beschäftigte im Sektor : alle Beschäftigten · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-tertiarisierung",
+          "materiality": "material",
+          "sample_solution": "4.200 : 6.000 · 100 % = 70 % der Beschäftigten arbeiten im Dienstleistungssektor (Modellzahlen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SB",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SB",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-ar-globalisierung-technik",
+      "title": "Globalisierung und neue Techniken verändern die Arbeit",
+      "domain": "wib/arbeit",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-globalisierung-technik",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SA",
+          "type": "soft",
+          "rationale": "Globalisierung und Technik treiben den Strukturwandel weiter."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TQ",
+          "slug": "wib9-ar-globalisierung-technik-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Arbeit übernehmen neue Techniken wie Roboter und Software vor allem?",
+          "concept": "Gleichförmige Routinearbeit; dafür entstehen Stellen für Fachkräfte, die Anlagen planen, bedienen und warten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-globalisierung-technik",
+          "materiality": "material",
+          "sample_solution": "Im Lernmodell fallen 20 einfache Stellen weg, 12 Fachkraftstellen entstehen und werden mit Weiterbildung intern besetzt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleichförmige Routinearbeit; dafür entstehen Stellen für Fachkräfte, die Anlagen planen, bedienen und warten.",
+              "Vor allem Beratung, Pflege und Erziehung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TR",
+          "slug": "wib9-ar-globalisierung-technik-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeutet Globalisierung für Betriebe und Beschäftigte?",
+          "concept": "Betriebe kaufen weltweit ein, verkaufen in viele Länder und verlagern manche Fertigung; Beschäftigte stehen im weltweiten Wettbewerb.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-globalisierung-technik",
+          "materiality": "material",
+          "sample_solution": "Ein Zulieferer bezieht Teile aus Asien, liefert nach Frankreich und braucht Beschäftigte mit Englisch und IT-Kenntnissen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SC",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SC",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-ar-mobilitaet-lebenslanges-lernen",
+      "title": "Mobilität, Flexibilität und lebenslanges Lernen",
+      "domain": "wib/arbeit",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-mobilitaet-lebenslanges-lernen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SB",
+          "type": "soft",
+          "rationale": "Der Wandel der Arbeitswelt verlangt Mobilität und Weiterlernen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TS",
+          "slug": "wib9-ar-mobilitaet-lebenslanges-lernen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Forderungen stellt die sich wandelnde Arbeitswelt an dich?",
+          "concept": "Mobilität, Flexibilität und lebenslanges Lernen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-mobilitaet-lebenslanges-lernen",
+          "materiality": "material",
+          "sample_solution": "Pendeln zum Ausbildungsbetrieb, Schichtarbeit oder neue Aufgaben annehmen und nach der Ausbildung Fortbildungen machen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mobilität, Flexibilität und lebenslanges Lernen.",
+              "Ein Beruf fürs Leben, ein fester Arbeitsort und keine Weiterbildung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TT",
+          "slug": "wib9-ar-mobilitaet-lebenslanges-lernen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viel Fahrzeit kostet dich ein Arbeitsweg von 45 Minuten pro Strecke an fünf Tagen?",
+          "concept": "Wochenfahrzeit = 2 · Minuten pro Strecke · Arbeitstage.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-mobilitaet-lebenslanges-lernen",
+          "materiality": "material",
+          "sample_solution": "2 · 45 Min. · 5 = 450 Min. = 7,5 Std. pro Woche."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SD",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SD",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-ar-beschaeftigungsverhaeltnisse",
+      "title": "Beschäftigungsverhältnisse im Wandel",
+      "domain": "wib/arbeit",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-beschaeftigungsverhaeltnisse",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SA",
+          "type": "soft",
+          "rationale": "Neue Beschäftigungsformen entstehen im Wandel der Arbeitswelt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TV",
+          "slug": "wib9-ar-beschaeftigungsverhaeltnisse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer ist bei der Zeitarbeit dein Arbeitgeber?",
+          "concept": "Die Verleihfirma; der Einsatzbetrieb leitet die Arbeit an, höchstens 18 Monate am Stück (§ 1 AÜG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-beschaeftigungsverhaeltnisse",
+          "materiality": "material",
+          "sample_solution": "Eine Zeitarbeitsfirma stellt Ali an und überlässt ihn einer Druckerei; grundsätzlich gelten dort gleiche Arbeitsbedingungen (§ 8 AÜG).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Verleihfirma; der Einsatzbetrieb leitet die Arbeit an, höchstens 18 Monate am Stück (§ 1 AÜG).",
+              "Der Einsatzbetrieb, in dem du arbeitest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TW",
+          "slug": "wib9-ar-beschaeftigungsverhaeltnisse-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viele Stunden darfst du im Minijob höchstens arbeiten, wenn die Grenze 603 € beträgt und du 13,90 € pro Stunde verdienst?",
+          "concept": "Höchststunden = Minijob-Grenze : Stundenlohn, abgerundet.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-beschaeftigungsverhaeltnisse",
+          "materiality": "material",
+          "sample_solution": "603 : 13,90 ≈ 43,38, also höchstens 43 Stunden im Monat (43 · 13,90 € = 597,70 €)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SE",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SE",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-ar-arbeitslosigkeit-qualifikation",
+      "title": "Arbeitslosigkeit vorbeugen durch Qualifikation",
+      "domain": "wib/arbeit",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-arbeitslosigkeit-qualifikation",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SB",
+          "type": "soft",
+          "rationale": "Strukturwandel ist eine Ursache von Arbeitslosigkeit."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb2",
+          "topic_title": "Arbeit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TX",
+          "slug": "wib9-ar-arbeitslosigkeit-qualifikation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Art der Arbeitslosigkeit entsteht, wenn ein Beruf durch den Wandel der Wirtschaft verschwindet?",
+          "concept": "Strukturelle Arbeitslosigkeit; vor ihr schützen vor allem ein Berufsabschluss und Weiterbildung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-arbeitslosigkeit-qualifikation",
+          "materiality": "material",
+          "sample_solution": "Ein Werk für Verbrennungsmotoren schließt; wer sich zur Fachkraft für Elektromobilität weiterbildet, findet leichter eine neue Stelle.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Strukturelle Arbeitslosigkeit; vor ihr schützen vor allem ein Berufsabschluss und Weiterbildung.",
+              "Saisonale Arbeitslosigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TY",
+          "slug": "wib9-ar-arbeitslosigkeit-qualifikation-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Arbeitslosenquote?",
+          "concept": "Arbeitslosenquote = Arbeitslose : Erwerbspersonen · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=ar-arbeitslosigkeit-qualifikation",
+          "materiality": "material",
+          "sample_solution": "1.200 : 30.000 · 100 % = 4 %; nach einer Werksschließung 1.800 : 30.000 · 100 % = 6 % (Modellzahlen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SF",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-berufswahlportfolio",
+      "title": "Den Berufswahlprozess dokumentieren und überprüfen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufswahlportfolio",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2TZ",
+          "slug": "wib9-bo-berufswahlportfolio-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient das Berufswahlportfolio?",
+          "concept": "Es hält Interessen, Tests, Praktika, Beratung und Fristen mit Datum fest, damit du deinen Berufswunsch regelmäßig mit Belegen überprüfen kannst.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufswahlportfolio",
+          "materiality": "material",
+          "sample_solution": "Nils sieht im Portfolio Testergebnis, Praktikumsbericht und Rückmeldung und plant deshalb Beratung und ein zweites Praktikum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hält Interessen, Tests, Praktika, Beratung und Fristen mit Datum fest, damit du deinen Berufswunsch regelmäßig mit Belegen überprüfen kannst.",
+              "Es ersetzt die Bewerbung beim Ausbildungsbetrieb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V0",
+          "slug": "wib9-bo-berufswahlportfolio-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was heißt es, den Berufswahlprozess zu überprüfen?",
+          "concept": "In Abständen zurückblicken: Passt der Berufswunsch noch zu den Erfahrungen, und welche Schritte fehlen noch?",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufswahlportfolio",
+          "materiality": "material",
+          "sample_solution": "Im Oktober der 9. Klasse vergleicht Nils Wunsch, Test und Praktikum und ergänzt einen Termin bei der Berufsberatung."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SG",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SG",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-berufsspezifische-taetigkeiten",
+      "title": "Anforderungsprofile mit dem eigenen Profil vergleichen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsspezifische-taetigkeiten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+          "type": "soft",
+          "rationale": "Das eigene Profil stammt aus den Belegen im Portfolio."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V1",
+          "slug": "wib9-bo-berufsspezifische-taetigkeiten-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Arten von Anforderungen nennt ein Anforderungsprofil?",
+          "concept": "Fachliche Fähigkeiten, persönliche Eigenschaften und soziale Fähigkeiten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsspezifische-taetigkeiten",
+          "materiality": "material",
+          "sample_solution": "Schaltpläne lesen ist fachlich, Sorgfalt persönlich, Kundinnen beraten sozial.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fachliche Fähigkeiten, persönliche Eigenschaften und soziale Fähigkeiten.",
+              "Lieblingsfach, Hobby und Wohnort."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V2",
+          "slug": "wib9-bo-berufsspezifische-taetigkeiten-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie vergleichst du ein Anforderungsprofil mit deinem eigenen Profil?",
+          "concept": "Dieselben Merkmale auf derselben Skala bewerten und die Abstände addieren; kleine Abstände zeigen gute Passung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsspezifische-taetigkeiten",
+          "materiality": "material",
+          "sample_solution": "Beruf 6, 3, 5, 5 und Ayşe 5, 2, 5, 5: Abstand 2 Punkte von 20, also 90 % Passung im Lernmodell."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SH",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SH",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-aus-weiter-fortbildung",
+      "title": "Ausbildung, Weiterbildung und Fortbildung",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-aus-weiter-fortbildung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V3",
+          "slug": "wib9-bo-aus-weiter-fortbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet eine Aufstiegsfortbildung von einer Weiterbildung?",
+          "concept": "Eine Aufstiegsfortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-aus-weiter-fortbildung",
+          "materiality": "material",
+          "sample_solution": "Laura besucht Schulungen zu Wärmepumpen (Weiterbildung) und macht später die Meisterschule mit Aufstiegs-BAföG (Aufstiegsfortbildung).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Aufstiegsfortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
+              "Eine Aufstiegsfortbildung ist der erste Berufsabschluss nach der Schule."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V4",
+          "slug": "wib9-bo-aus-weiter-fortbildung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was ist eine Umschulung?",
+          "concept": "Eine berufliche Bildung, die zu einem anderen Beruf befähigt (§ 1 Abs. 5 BBiG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-aus-weiter-fortbildung",
+          "materiality": "material",
+          "sample_solution": "Nach einer Verletzung wechselt ein Dachdecker zum Kaufmann für Büromanagement."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SJ",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SJ",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-berufsentscheidung",
+      "title": "Eine begründete Berufsentscheidung treffen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsentscheidung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+          "type": "hard",
+          "rationale": "Die Bewertung stützt sich auf Belege aus dem Portfolio."
+        },
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SG",
+          "type": "soft",
+          "rationale": "Die Passung ist ein Kriterium der Entscheidung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V5",
+          "slug": "wib9-bo-berufsentscheidung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört zu einer begründeten Berufsentscheidung außer dem Wunschberuf?",
+          "concept": "Ein Plan B, falls du im Wunschberuf keinen Ausbildungsplatz findest.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsentscheidung",
+          "materiality": "material",
+          "sample_solution": "Can bewirbt sich als Industriemechaniker und hält die Lagerlogistik mit mehr freien Plätzen als Plan B bereit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Plan B, falls du im Wunschberuf keinen Ausbildungsplatz findest.",
+              "Ein Versprechen, nie wieder den Beruf zu wechseln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V6",
+          "slug": "wib9-bo-berufsentscheidung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du den Nutzwert eines Berufs?",
+          "concept": "Nutzwert = Summe aus Punkte · Gewicht über alle Kriterien.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsentscheidung",
+          "materiality": "material",
+          "sample_solution": "Industriemechaniker: 5 · 0,4 + 4 · 0,3 + 3 · 0,2 + 4 · 0,1 = 4,2; Lagerlogistik 3,7."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SK",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SK",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-lebensplan-startposition",
+      "title": "Lebensplanentwurf und persönliche Startposition",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-lebensplan-startposition",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+          "type": "soft",
+          "rationale": "Der Lebensplanentwurf ergänzt die Dokumentation der Berufswahl."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVPNMTCMJPECD5GY2V7",
+          "slug": "wib9-bo-lebensplan-startposition-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt deine persönliche Startposition in den Beruf?",
+          "concept": "Womit du startest: Abschluss und Noten, Stärken, Gesundheit, Mobilität, Unterstützung und Sprachkenntnisse.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-lebensplan-startposition",
+          "materiality": "material",
+          "sample_solution": "Mira: mittlerer Abschluss in Sicht, gute Noten in Deutsch und Kunst, aber kein Führerschein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Womit du startest: Abschluss und Noten, Stärken, Gesundheit, Mobilität, Unterstützung und Sprachkenntnisse.",
+              "Den Beruf, den deine Eltern ausüben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJG",
+          "slug": "wib9-bo-lebensplan-startposition-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hängen Berufswunsch und Lebensplanentwurf zusammen?",
+          "concept": "Der Berufswunsch sollte zu Wohnort, Familie, Freizeit und Arbeitszeiten passen, die du dir für später wünschst.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-lebensplan-startposition",
+          "materiality": "material",
+          "sample_solution": "Mira will in der Heimatregion leben und später Teilzeit arbeiten; sie prüft deshalb auch einen Beruf, der dort angeboten wird."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SM",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SM",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-betriebspraktikum-reflexion",
+      "title": "Betriebspraktikum: erproben, festhalten, reflektieren",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-betriebspraktikum-reflexion",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+          "type": "soft",
+          "rationale": "Praktikumsberichte gehören ins Portfolio."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJH",
+          "slug": "wib9-bo-betriebspraktikum-reflexion-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was tust du nach dem Betriebspraktikum, um es zu reflektieren?",
+          "concept": "Du vergleichst eigene Eindrücke und die Rückmeldung des Betriebs mit deinem Berufswunsch und berichtest in selbst gewählter Form.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-betriebspraktikum-reflexion",
+          "materiality": "material",
+          "sample_solution": "Elif liest die Rückmeldung, bleibt bei ihrem Wunschberuf und will im Kundengespräch selbstbewusster werden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du vergleichst eigene Eindrücke und die Rückmeldung des Betriebs mit deinem Berufswunsch und berichtest in selbst gewählter Form.",
+              "Du legst den Praktikumsbericht ungelesen ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJJ",
+          "slug": "wib9-bo-betriebspraktikum-reflexion-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hältst du während des Praktikums deine Erfahrungen fest?",
+          "concept": "Täglich mit Tagesprotokoll, Fotos nur mit Erlaubnis des Betriebs oder kurzen Sprachnotizen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-betriebspraktikum-reflexion",
+          "materiality": "material",
+          "sample_solution": "Dienstag: Rezepte sortiert, Ware eingeräumt, beim Mischen einer Salbe zugesehen, eine Kundin zur Kasse begleitet."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SN",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SN",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-berufsberatung-informationen",
+      "title": "Berufsberatung und weitere Informationsquellen nutzen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsberatung-informationen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SF",
+          "type": "soft",
+          "rationale": "Zur Beratung bringst du dein Portfolio mit."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJK",
+          "slug": "wib9-bo-berufsberatung-informationen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was nimmst du zur Berufsberatung der Agentur für Arbeit mit?",
+          "concept": "Dein Berufswahlportfolio, damit die Beratung gezielt auf deine Erfahrungen eingehen kann.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsberatung-informationen",
+          "materiality": "material",
+          "sample_solution": "Luca bringt Noten, Check-U-Ergebnis und Praktikumsbericht mit; die Beraterin empfiehlt ein Praktikum im Systemhaus.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dein Berufswahlportfolio, damit die Beratung gezielt auf deine Erfahrungen eingehen kann.",
+              "Nichts, denn die Beratung kennt deine Interessen schon."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJM",
+          "slug": "wib9-bo-berufsberatung-informationen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Quelle zeigt dir den Alltag in einem Ausbildungsberuf am besten?",
+          "concept": "Das Gespräch mit Azubis, etwa auf einer Ausbildungsmesse oder am Tag der offenen Tür.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-berufsberatung-informationen",
+          "materiality": "material",
+          "sample_solution": "Luca fragt auf der Messe einen Azubi, wie viel Programmieren in der Ausbildung vorkommt."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SP",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SP",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-bewerbungsmappe-ausbildung",
+      "title": "Eine vollständige Bewerbungsmappe erstellen",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-bewerbungsmappe-ausbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SJ",
+          "type": "soft",
+          "rationale": "Die Bewerbung folgt auf die Berufsentscheidung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJN",
+          "slug": "wib9-bo-bewerbungsmappe-ausbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gehört in eine vollständige Bewerbung um einen Ausbildungsplatz?",
+          "concept": "Anschreiben, tabellarischer Lebenslauf, Kopien der letzten beiden Zeugnisse sowie Praktikums- und weitere Nachweise.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-bewerbungsmappe-ausbildung",
+          "materiality": "material",
+          "sample_solution": "Online fasst Jana alles in einer PDF-Datei Bewerbung_Name_Beruf.pdf zusammen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anschreiben, tabellarischer Lebenslauf, Kopien der letzten beiden Zeugnisse sowie Praktikums- und weitere Nachweise.",
+              "Originalzeugnisse und ein Urlaubsfoto."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJP",
+          "slug": "wib9-bo-bewerbungsmappe-ausbildung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie planst du deine Bewerbungen rückwärts von der Frist?",
+          "concept": "Aufwand je Bewerbung · Anzahl : Stunden pro Woche ergibt die Wochen, die du vor der Frist beginnen musst.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-bewerbungsmappe-ausbildung",
+          "materiality": "material",
+          "sample_solution": "8 · 2 Std. = 16 Std.; 16 : 4 = 4 Wochen, also Beginn Ende September für die Frist am 31. Oktober."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SQ",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SQ",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-vorstellungsgespraech",
+      "title": "Vorstellungsgespräche erproben",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-vorstellungsgespraech",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SP",
+          "type": "soft",
+          "rationale": "Auf die Bewerbung folgt das Vorstellungsgespräch."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJQ",
+          "slug": "wib9-bo-vorstellungsgespraech-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch entsteht deine persönliche Wirkung im Vorstellungsgespräch?",
+          "concept": "Durch Kleidung, Gestik, Mimik und Sprache.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-vorstellungsgespraech",
+          "materiality": "material",
+          "sample_solution": "Aufrecht sitzen, Blickkontakt halten, freundlich lächeln und ruhig und deutlich sprechen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Kleidung, Gestik, Mimik und Sprache.",
+              "Allein durch die Noten im Zeugnis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJR",
+          "slug": "wib9-bo-vorstellungsgespraech-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie bereitest du ein Vorstellungsgespräch inhaltlich vor?",
+          "concept": "Informationen über Betrieb und Beruf sammeln, Antworten auf typische Fragen überlegen und eigene Fragen vorbereiten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-vorstellungsgespraech",
+          "materiality": "material",
+          "sample_solution": "Kim nennt die Solaranlagen des Betriebs und ihr Praktikum auf dem Dach und fragt nach den Aufgaben im ersten Jahr."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SR",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SR",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-bo-regionaler-arbeitsmarkt",
+      "title": "Der regionale Ausbildungsmarkt und der mittlere Schulabschluss",
+      "domain": "wib/berufsorientierung",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-regionaler-arbeitsmarkt",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SN",
+          "type": "soft",
+          "rationale": "Daten zum Ausbildungsmarkt gehören zu den Informationsquellen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb3",
+          "topic_title": "Berufsorientierung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJS",
+          "slug": "wib9-bo-regionaler-arbeitsmarkt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was zeigt eine Angebots-Nachfrage-Relation unter 100?",
+          "concept": "Es gibt mehr Bewerbende als Ausbildungsplätze.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-regionaler-arbeitsmarkt",
+          "materiality": "material",
+          "sample_solution": "Bankkaufleute: 40 Plätze für 80 Interessierte, ANR 50 (Modellzahlen).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es gibt mehr Bewerbende als Ausbildungsplätze.",
+              "Es bleiben viele Ausbildungsplätze frei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJT",
+          "slug": "wib9-bo-regionaler-arbeitsmarkt-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Angebots-Nachfrage-Relation?",
+          "concept": "ANR = Ausbildungsplätze : Nachfragende · 100.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-regionaler-arbeitsmarkt",
+          "materiality": "material",
+          "sample_solution": "1.900 : 2.000 · 100 = 95, also 95 Plätze auf 100 Suchende (Modellzahlen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SS",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SS",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-verwaltung-erkundung",
+      "title": "Betriebserkundung: der Geschäftsprozess Verwaltung",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-verwaltung-erkundung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJV",
+          "slug": "wib9-wi-verwaltung-erkundung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Aufgaben hat die Verwaltung eines Betriebs?",
+          "concept": "Planung, Organisation und Kontrolle.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-verwaltung-erkundung",
+          "materiality": "material",
+          "sample_solution": "Die Inhaberin plant Materialkosten, regelt Zuständigkeiten im Organigramm und vergleicht am Quartalsende Soll und Ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Planung, Organisation und Kontrolle.",
+              "Einkaufen, Herstellen und Verkaufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJW",
+          "slug": "wib9-wi-verwaltung-erkundung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Abweichung vom Plan in Prozent?",
+          "concept": "Abweichung in % = (Ist − Soll) : Soll · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-verwaltung-erkundung",
+          "materiality": "material",
+          "sample_solution": "(13.080 € − 12.000 €) : 12.000 € · 100 % = 9 % über Plan."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2ST",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2ST",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-personalwirtschaft",
+      "title": "Personalpolitische Fragen eines Betriebs",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-personalwirtschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SS",
+          "type": "soft",
+          "rationale": "Personalplanung ist Teil der betrieblichen Planung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJX",
+          "slug": "wib9-wi-personalwirtschaft-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie berechnest du den Personalbedarf eines Betriebs?",
+          "concept": "Benötigte Arbeitsstunden : tatsächlich verfügbare Stunden je Person, aufgerundet.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-personalwirtschaft",
+          "materiality": "material",
+          "sample_solution": "160 Std. · 0,9 = 144 Std.; 2.880 : 144 = 20 Personen, bei 17 Beschäftigten fehlen 3.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Benötigte Arbeitsstunden : tatsächlich verfügbare Stunden je Person, aufgerundet.",
+              "Benötigte Arbeitsstunden : 24 Stunden pro Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJY",
+          "slug": "wib9-wi-personalwirtschaft-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was kostet eine Fachkraft den Betrieb mit 2.800 € brutto und 21 % Arbeitgeberanteil?",
+          "concept": "Personalkosten = Bruttolohn · (1 + Arbeitgeberanteil).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-personalwirtschaft",
+          "materiality": "material",
+          "sample_solution": "2.800 € · 1,21 = 3.388 € im Monat; für 20 Personen 67.760 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SV",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SV",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-soziale-oekologische-verantwortung",
+      "title": "Soziale und ökologische Verantwortung eines Betriebs",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-oekologische-verantwortung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SS",
+          "type": "soft",
+          "rationale": "Verantwortung zeigt sich bei der Betriebserkundung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TJZ",
+          "slug": "wib9-wi-soziale-oekologische-verantwortung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist ökologische Verantwortung eines Betriebs?",
+          "concept": "Energie und Rohstoffe sparsam einsetzen, Abfall vermeiden, Emissionen senken und auf Umweltstandards der Lieferanten achten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-oekologische-verantwortung",
+          "materiality": "material",
+          "sample_solution": "Eine Bäckerei rüstet auf LED um, spart 3.400 kWh und 1.020 € im Jahr und gibt Brot vom Vortag an die Tafel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Energie und Rohstoffe sparsam einsetzen, Abfall vermeiden, Emissionen senken und auf Umweltstandards der Lieferanten achten.",
+              "Möglichst viele Werbeplakate aufhängen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK0",
+          "slug": "wib9-wi-soziale-oekologische-verantwortung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne Beispiele für soziale Verantwortung eines Betriebs.",
+          "concept": "Ausbilden, Arbeitsschutz, faire Bezahlung, Familie und Beruf vereinbar machen und Vereine in der Region unterstützen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-oekologische-verantwortung",
+          "materiality": "material",
+          "sample_solution": "Die Bäckerei bildet aus und zahlt Azubis einen Zuschuss zum Deutschlandticket."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SW",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SW",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-geldinstitute",
+      "title": "Dienstleistungen und Bedeutung der Geldinstitute",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldinstitute",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK1",
+          "slug": "wib9-wi-geldinstitute-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Gruppen von Dienstleistungen bieten Geldinstitute?",
+          "concept": "Zahlungsverkehr, Geldanlage, Kredite sowie Beratung und Vermittlung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldinstitute",
+          "materiality": "material",
+          "sample_solution": "Girokonto und Karte, Tagesgeld, Ratenkredit und die Vermittlung einer Versicherung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zahlungsverkehr, Geldanlage, Kredite sowie Beratung und Vermittlung.",
+              "Produktion, Einzelhandel, Transport und Bau."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK2",
+          "slug": "wib9-wi-geldinstitute-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wovon leben Banken vor allem?",
+          "concept": "Vom Unterschied zwischen Kredit- und Sparzinsen (Zinsüberschuss) und von Gebühren.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldinstitute",
+          "materiality": "material",
+          "sample_solution": "480.000 € Kreditzinsen − 150.000 € Sparzinsen = 330.000 € Zinsüberschuss (Modellzahlen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SX",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SX",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-bargeldloser-zahlungsverkehr",
+      "title": "Bargeldloser Zahlungsverkehr mit aktuellen Verfahren",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-bargeldloser-zahlungsverkehr",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SW",
+          "type": "hard",
+          "rationale": "Bargeldloses Zahlen setzt ein Konto bei einem Geldinstitut voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK3",
+          "slug": "wib9-wi-bargeldloser-zahlungsverkehr-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange kannst du eine autorisierte SEPA-Lastschrift zurückgeben?",
+          "concept": "Innerhalb von acht Wochen (§ 675x BGB).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-bargeldloser-zahlungsverkehr",
+          "materiality": "material",
+          "sample_solution": "Bucht der Handyanbieter zu viel ab, holst du den Betrag innerhalb von acht Wochen über die Bank zurück.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Innerhalb von acht Wochen (§ 675x BGB).",
+              "Nur am selben Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK4",
+          "slug": "wib9-wi-bargeldloser-zahlungsverkehr-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du den neuen Kontostand?",
+          "concept": "Neuer Stand = alter Stand + Gutschriften − Belastungen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-bargeldloser-zahlungsverkehr",
+          "materiality": "material",
+          "sample_solution": "120 € + 980 € − 300 € − 25 € − 50 € − 690 € = 35 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SY",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SY",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-geldanlagen",
+      "title": "Chancen und Risiken verschiedener Geldanlagen",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldanlagen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SW",
+          "type": "soft",
+          "rationale": "Geldanlagen sind eine Dienstleistung der Geldinstitute."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK5",
+          "slug": "wib9-wi-geldanlagen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Ziele der Geldanlage stehen sich gegenüber?",
+          "concept": "Sicherheit, Rentabilität und Liquidität.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldanlagen",
+          "materiality": "material",
+          "sample_solution": "Tagesgeld ist sicher und verfügbar, bringt aber wenig; Aktien bringen mehr, schwanken aber stark.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sicherheit, Rentabilität und Liquidität.",
+              "Größe, Farbe und Preis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK6",
+          "slug": "wib9-wi-geldanlagen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viel hast du nach drei Jahren, wenn du 2.000 € zu 2,5 % mit Zinseszins anlegst?",
+          "concept": "Jedes Jahr wird der Kontostand mit (1 + Zinssatz) multipliziert: Endbetrag = Anfangsbetrag · 1,025³.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-geldanlagen",
+          "materiality": "material",
+          "sample_solution": "2.000 € → 2.050 € → 2.101,25 € → 2.153,78 €."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2SZ",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2SZ",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-kredite",
+      "title": "Kredite: Chancen, Risiken und Kosten",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-kredite",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SW",
+          "type": "soft",
+          "rationale": "Kredite sind eine Dienstleistung der Geldinstitute."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK7",
+          "slug": "wib9-wi-kredite-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welcher Angabe vergleichst du Kreditangebote?",
+          "concept": "Mit dem effektiven Jahreszins, der alle Kosten enthält (§ 16 PAngV), und den Gesamtkosten.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-kredite",
+          "materiality": "material",
+          "sample_solution": "Angebot A mit 4,9 % effektiv kostet 226,68 €, Angebot B mit 12,9 % 597,12 € bei gleicher Laufzeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit dem effektiven Jahreszins, der alle Kosten enthält (§ 16 PAngV), und den Gesamtkosten.",
+              "Nur mit der Höhe der Monatsrate."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK8",
+          "slug": "wib9-wi-kredite-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Zinsen für einen Dispokredit?",
+          "concept": "Zinsen = Betrag · Zinssatz · Tage : 36.000.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-kredite",
+          "materiality": "material",
+          "sample_solution": "500 · 12 · 30 : 36.000 = 5 € für 30 Tage im Minus."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T0",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T0",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-soziale-marktwirtschaft",
+      "title": "Grundelemente der sozialen Marktwirtschaft",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-marktwirtschaft",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TK9",
+          "slug": "wib9-wi-soziale-marktwirtschaft-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verbindet die soziale Marktwirtschaft?",
+          "concept": "Freien Wettbewerb auf Märkten mit einem staatlichen Rahmen und sozialem Ausgleich.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-marktwirtschaft",
+          "materiality": "material",
+          "sample_solution": "Ein Paketdienst setzt frei Preise fest, muss aber Mindestlohn zahlen und darf keine Preise absprechen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freien Wettbewerb auf Märkten mit einem staatlichen Rahmen und sozialem Ausgleich.",
+              "Staatliche Festpreise für alle Waren ohne Wettbewerb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKA",
+          "slug": "wib9-wi-soziale-marktwirtschaft-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Ziele bilden das magische Viereck nach § 1 StabG?",
+          "concept": "Hoher Beschäftigungsstand, stabiles Preisniveau, außenwirtschaftliches Gleichgewicht und stetiges, angemessenes Wachstum.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-marktwirtschaft",
+          "materiality": "material",
+          "sample_solution": "Viele Menschen haben Arbeit, die Preise steigen wenig, Export und Import sind ausgeglichen und die Wirtschaft wächst stetig."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T1",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T1",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-arbeitsmarkt",
+      "title": "Arbeitsmarkt und Absicherung bei Arbeitslosigkeit",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-arbeitsmarkt",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T0",
+          "type": "soft",
+          "rationale": "Hohe Beschäftigung ist ein Ziel der sozialen Marktwirtschaft."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKB",
+          "slug": "wib9-wi-arbeitsmarkt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie hoch ist das Arbeitslosengeld?",
+          "concept": "60 % des Leistungsentgelts, mit Kind 67 % (§ 149 SGB III).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-arbeitsmarkt",
+          "materiality": "material",
+          "sample_solution": "1.500 € · 0,67 = 1.005 € mit Kind; ohne Kind 1.500 € · 0,6 = 900 €.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "60 % des Leistungsentgelts, mit Kind 67 % (§ 149 SGB III).",
+              "100 % des letzten Bruttolohns."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKC",
+          "slug": "wib9-wi-arbeitsmarkt-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann musst du dich arbeitsuchend melden?",
+          "concept": "In der Regel spätestens drei Monate vor dem Ende des Arbeitsverhältnisses, bei kürzerer Frist innerhalb von drei Tagen nach Kenntnis.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-arbeitsmarkt",
+          "materiality": "material",
+          "sample_solution": "Endet der Vertrag am 30. Juni, meldest du dich spätestens Ende März bei der Agentur für Arbeit."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T2",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T2",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-soziale-sicherung",
+      "title": "Soziale Sicherung und der Generationenvertrag",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-sicherung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T0",
+          "type": "soft",
+          "rationale": "Soziale Sicherung ist ein Element der sozialen Marktwirtschaft."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKD",
+          "slug": "wib9-wi-soziale-sicherung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche fünf Säulen hat die Sozialversicherung?",
+          "concept": "Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-sicherung",
+          "materiality": "material",
+          "sample_solution": "Die Unfallversicherung zahlt der Arbeitgeber allein, die anderen vier Beiträge teilen sich Beschäftigte und Arbeitgeber grundsätzlich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.",
+              "Haftpflicht-, Hausrat-, Kfz-, Reise- und Handyversicherung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKE",
+          "slug": "wib9-wi-soziale-sicherung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was bedeutet Umlageverfahren in der Rentenversicherung?",
+          "concept": "Die Beiträge der heutigen Beschäftigten zahlen die heutigen Renten, ergänzt durch einen Bundeszuschuss (Generationenvertrag).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-soziale-sicherung",
+          "materiality": "material",
+          "sample_solution": "Im Lernmodell sinkt der nötige Beitragssatz von 21,18 % auf 19,85 %, wenn 32 statt 30 Millionen Menschen arbeiten."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T3",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T3",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-wachstum-konjunktur",
+      "title": "Wirtschaftliches Wachstum und Konjunktur",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-wachstum-konjunktur",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T0",
+          "type": "soft",
+          "rationale": "Wachstum ist ein Ziel des magischen Vierecks."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKF",
+          "slug": "wib9-wi-wachstum-konjunktur-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Phasen hat der Konjunkturzyklus?",
+          "concept": "Aufschwung, Hochkonjunktur, Abschwung und Tiefstand.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-wachstum-konjunktur",
+          "materiality": "material",
+          "sample_solution": "Im Aufschwung stellen Betriebe ein und bieten mehr Ausbildungsplätze an, im Tiefstand gibt es Kurzarbeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufschwung, Hochkonjunktur, Abschwung und Tiefstand.",
+              "Frühling, Sommer, Herbst und Winter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKG",
+          "slug": "wib9-wi-wachstum-konjunktur-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Wachstumsrate des BIP?",
+          "concept": "Wachstumsrate = (BIP neu − BIP alt) : BIP alt · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-wachstum-konjunktur",
+          "materiality": "material",
+          "sample_solution": "(4.080 − 4.000) : 4.000 · 100 % = 2 % Wachstum (Modellzahlen)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T4",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T4",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-wi-preisstabilitaet",
+      "title": "Preisstabilität und Inflation",
+      "domain": "wib/wirtschaft",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-preisstabilitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T0",
+          "type": "soft",
+          "rationale": "Preisstabilität ist ein Ziel des magischen Vierecks."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb4",
+          "topic_title": "Wirtschaft",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKH",
+          "slug": "wib9-wi-preisstabilitaet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann verliert Erspartes an Kaufkraft?",
+          "concept": "Wenn die Zinsen niedriger sind als die Inflationsrate.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-preisstabilitaet",
+          "materiality": "material",
+          "sample_solution": "Bei 0,5 % Zinsen und 3 % Inflation sind 1.025,25 € nach 5 Jahren in heutigen Preisen nur etwa 884,39 € wert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Zinsen niedriger sind als die Inflationsrate.",
+              "Wenn die Preise sinken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKJ",
+          "slug": "wib9-wi-preisstabilitaet-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Inflationsrate?",
+          "concept": "Inflationsrate = (VPI neu − VPI alt) : VPI alt · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-preisstabilitaet",
+          "materiality": "material",
+          "sample_solution": "(123,6 − 120,0) : 120,0 · 100 % = 3 %; die EZB strebt mittelfristig 2 % an."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T5",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T5",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-re-ausbildungsvertrag",
+      "title": "Der Berufsausbildungsvertrag",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-ausbildungsvertrag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb5",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKK",
+          "slug": "wib9-re-ausbildungsvertrag-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange dauert die Probezeit in der Berufsausbildung?",
+          "concept": "Mindestens einen und höchstens vier Monate (§ 20 BBiG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-ausbildungsvertrag",
+          "materiality": "material",
+          "sample_solution": "Jana hat drei Monate Probezeit; in dieser Zeit können beide Seiten jederzeit ohne Frist schriftlich kündigen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens einen und höchstens vier Monate (§ 20 BBiG).",
+              "Genau ein Jahr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKM",
+          "slug": "wib9-re-ausbildungsvertrag-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann nach der Probezeit gekündigt werden?",
+          "concept": "Der Betrieb nur aus wichtigem Grund; der Azubi auch mit vier Wochen Frist, wenn er die Ausbildung aufgibt oder einen anderen Beruf lernen will, immer schriftlich (§ 22 BBiG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-ausbildungsvertrag",
+          "materiality": "material",
+          "sample_solution": "Im Februar müsste Jana mit vier Wochen Frist schriftlich kündigen und den Grund angeben."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T6",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T6",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-re-rechte-pflichten-ausbildung",
+      "title": "Rechte und Pflichten in der Ausbildung",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-rechte-pflichten-ausbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T5",
+          "type": "hard",
+          "rationale": "Rechte und Pflichten ergeben sich aus dem Ausbildungsvertrag."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb5",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKN",
+          "slug": "wib9-re-rechte-pflichten-ausbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgaben darf der Betrieb einem Azubi geben?",
+          "concept": "Nur Aufgaben, die dem Ausbildungszweck dienen (§ 14 BBiG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-rechte-pflichten-ausbildung",
+          "materiality": "material",
+          "sample_solution": "Das Auto des Chefs zu waschen dient nicht dem Ausbildungszweck; Max spricht deshalb mit dem Ausbilder.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur Aufgaben, die dem Ausbildungszweck dienen (§ 14 BBiG).",
+              "Jede Aufgabe, die gerade anfällt, auch private Erledigungen des Chefs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKP",
+          "slug": "wib9-re-rechte-pflichten-ausbildung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne Pflichten des Azubis nach § 13 BBiG.",
+          "concept": "Sorgfältig lernen und arbeiten, Weisungen folgen, Berufsschule besuchen, Betriebsgeheimnisse wahren und den Ausbildungsnachweis führen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-rechte-pflichten-ausbildung",
+          "materiality": "material",
+          "sample_solution": "Max führt seinen Ausbildungsnachweis regelmäßig und geht pünktlich zur Berufsschule."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T7",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T7",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-re-jugendarbeitsschutz-ausbildung",
+      "title": "Das Jugendarbeitsschutzgesetz in der Ausbildung",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-jugendarbeitsschutz-ausbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2T5",
+          "type": "soft",
+          "rationale": "Das JArbSchG begrenzt die Ausbildungszeit Jugendlicher."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb5",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKQ",
+          "slug": "wib9-re-jugendarbeitsschutz-ausbildung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange dürfen Jugendliche in der Ausbildung höchstens arbeiten?",
+          "concept": "8 Stunden täglich und 40 Stunden wöchentlich, die Berufsschule eingerechnet (§§ 8, 9 JArbSchG).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-jugendarbeitsschutz-ausbildung",
+          "materiality": "material",
+          "sample_solution": "Lena: Berufsschultag zählt 8 Std., dazu vier Tage zu je 8 Std. = 40 Std. an fünf Tagen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "8 Stunden täglich und 40 Stunden wöchentlich, die Berufsschule eingerechnet (§§ 8, 9 JArbSchG).",
+              "10 Stunden täglich und 50 Stunden wöchentlich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKR",
+          "slug": "wib9-re-jugendarbeitsschutz-ausbildung-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie viel Urlaub steht Jugendlichen zu?",
+          "concept": "30 Werktage unter 16, 27 Werktage unter 17 und 25 Werktage unter 18 Jahren, jeweils nach dem Alter zu Beginn des Kalenderjahres (§ 19).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-jugendarbeitsschutz-ausbildung",
+          "materiality": "material",
+          "sample_solution": "Lena war am 1. Januar 16 Jahre alt, deshalb hat sie in diesem Jahr 27 Werktage Urlaub."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T8",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T8",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-re-geldgeschaefte-rechtlich",
+      "title": "Geldgeschäfte von Jugendlichen und Erwachsenen rechtlich planen",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-geldgeschaefte-rechtlich",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SW",
+          "type": "soft",
+          "rationale": "Rechtliche Regeln gelten für die Angebote der Geldinstitute."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb5",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKS",
+          "slug": "wib9-re-geldgeschaefte-rechtlich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gilt für Verträge von Jugendlichen zwischen 7 und 17 Jahren?",
+          "concept": "Sie sind beschränkt geschäftsfähig; Verträge brauchen die Zustimmung der Eltern, außer beim Taschengeldparagrafen (§§ 106 bis 110 BGB).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-geldgeschaefte-rechtlich",
+          "materiality": "material",
+          "sample_solution": "Kai, 16, kann ein Prepaid-Guthaben vom Taschengeld kaufen, den Handyvertrag über 24 Monate aber nicht allein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sind beschränkt geschäftsfähig; Verträge brauchen die Zustimmung der Eltern, außer beim Taschengeldparagrafen (§§ 106 bis 110 BGB).",
+              "Sie dürfen jeden Vertrag allein abschließen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKT",
+          "slug": "wib9-re-geldgeschaefte-rechtlich-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Jahreskosten eines Girokontos?",
+          "concept": "12 · Grundpreis + Buchungen pro Jahr · Preis je Buchung + Kartengebühr.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-geldgeschaefte-rechtlich",
+          "materiality": "material",
+          "sample_solution": "12 · 4,90 € + 12 · 30 · 0,20 € + 12 € = 142,80 € im Jahr."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2T9",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2T9",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-re-onlinegeschaefte-sicherheit",
+      "title": "Sicherheit und Rechtssicherheit bei Onlinegeschäften und Onlinebanking",
+      "domain": "wib/recht",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-onlinegeschaefte-sicherheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2SX",
+          "type": "soft",
+          "rationale": "Onlinebanking ist ein Verfahren des bargeldlosen Zahlungsverkehrs."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb5",
+          "topic_title": "Recht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb5",
+          "topic_title": "Recht",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKV",
+          "slug": "wib9-re-onlinegeschaefte-sicherheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange kannst du einen Onlinekauf bei einem Unternehmen in der Regel widerrufen?",
+          "concept": "14 Tage ohne Grund, bei Waren ab Erhalt (§§ 312g, 355, 356 BGB).",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-onlinegeschaefte-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Ben erhält die Sneaker am 3. März und widerruft am 10. März, also rechtzeitig.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "14 Tage ohne Grund, bei Waren ab Erhalt (§§ 312g, 355, 356 BGB).",
+              "Gar nicht, Onlinekäufe sind immer endgültig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKW",
+          "slug": "wib9-re-onlinegeschaefte-sicherheit-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was tust du, wenn deine Bankkarte verloren geht?",
+          "concept": "Sofort sperren lassen, etwa über den Sperr-Notruf 116 116; PIN und TAN gibst du nie weiter.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=re-onlinegeschaefte-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Vor der Sperrmeldung haftest du bei Verlust bis 50 €, bei grober Fahrlässigkeit wie der PIN auf der Karte voll (§ 675v BGB)."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2TA",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2TA",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-te-technikeinsatz-vergleichen",
+      "title": "Technische Verfahren und Ausstattung im Projekt vergleichen",
+      "domain": "wib/technik",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-technikeinsatz-vergleichen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2S6",
+          "type": "soft",
+          "rationale": "Der Technikeinsatz wird im Projekt Wohnen verglichen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb6",
+          "topic_title": "Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb6",
+          "topic_title": "Technik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb6",
+          "topic_title": "Technik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKX",
+          "slug": "wib9-te-technikeinsatz-vergleichen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Nach welchen Kriterien vergleichst du technische Verfahren?",
+          "concept": "Zeitbedarf mit Vorbereitung und Reinigung, Kosten, Qualität, Sicherheit und Können sowie Umweltfolgen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-technikeinsatz-vergleichen",
+          "materiality": "material",
+          "sample_solution": "Rolle und Farbsprühgerät: Zeit, Miete, Farbverlust durch Sprühnebel und Abkleben werden verglichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zeitbedarf mit Vorbereitung und Reinigung, Kosten, Qualität, Sicherheit und Können sowie Umweltfolgen.",
+              "Nur nach der Farbe des Geräts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKY",
+          "slug": "wib9-te-technikeinsatz-vergleichen-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Ab wie vielen Tagen lohnt sich der Kauf statt der Miete eines Geräts?",
+          "concept": "Kaufpreis : Miete pro Tag, aufgerundet.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-technikeinsatz-vergleichen",
+          "materiality": "material",
+          "sample_solution": "299 € : 45 € ≈ 6,64, also lohnt sich der Kauf ab 7 Miettagen."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2TB",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2TB",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-te-grenzen-machbarkeit",
+      "title": "Technikeinsatz bewerten: Grenzen der Machbarkeit",
+      "domain": "wib/technik",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-grenzen-machbarkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2TA",
+          "type": "soft",
+          "rationale": "Grenzen der Machbarkeit ergänzen den Vergleich der Verfahren."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb6",
+          "topic_title": "Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "R",
+          "subject": "wib",
+          "topic_code": "lb6",
+          "topic_title": "Technik",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb6",
+          "topic_title": "Technik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TKZ",
+          "slug": "wib9-te-grenzen-machbarkeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Grenzen der Machbarkeit prüfst du beim Technikeinsatz im Projekt?",
+          "concept": "Zeit, Kosten, Können, Sicherheit und Vorschriften, Ausstattung und Umwelt.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-grenzen-machbarkeit",
+          "materiality": "material",
+          "sample_solution": "CNC-Fräse: Zeit knapp, 80 € über dem Budget von 50 €, kein eigenes Können; der Kompromiss kostet 15 €.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zeit, Kosten, Können, Sicherheit und Vorschriften, Ausstattung und Umwelt.",
+              "Nur die Frage, ob die Maschine modern aussieht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TM0",
+          "slug": "wib9-te-grenzen-machbarkeit-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was heißt es, Technikeinsatz zu bewerten?",
+          "concept": "Vor- und Nachteile gewichten und eine begründete Entscheidung treffen, notfalls einen Kompromiss.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-grenzen-machbarkeit",
+          "materiality": "material",
+          "sample_solution": "Die Klasse sägt mit der Stichsäge unter Aufsicht und lässt nur die Rückwand im Betrieb zuschneiden."
+        }
+      ]
+    },
+    {
+      "id": "01M8YQ4YVPNMTCMJPECD5GY2TC",
+      "atom_uri": "urn:zam:atom:01M8YQ4YVPNMTCMJPECD5GY2TC",
+      "namespace": "zam-academy-wirtschaft-mittelschule-9",
+      "slug": "wib9-te-qualitaetskontrolle-testverfahren",
+      "title": "Qualitätskontrolle und professionelle Testverfahren",
+      "domain": "wib/technik",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-qualitaetskontrolle-testverfahren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8YQ4YVPNMTCMJPECD5GY2S8",
+          "type": "soft",
+          "rationale": "Professionelle Tests werden mit dem Schultest verglichen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-mittelschule-9",
+          "topic_code": "lb6",
+          "topic_title": "Technik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "track": "M",
+          "subject": "wib",
+          "topic_code": "lb6",
+          "topic_title": "Technik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TM1",
+          "slug": "wib9-te-qualitaetskontrolle-testverfahren-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie berechnest du die Ausschussquote einer Stichprobe?",
+          "concept": "Ausschussquote = fehlerhafte Teile : geprüfte Teile · 100 %.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-qualitaetskontrolle-testverfahren",
+          "materiality": "material",
+          "sample_solution": "8 : 20 · 100 % = 40 %; nach dem Nachstellen 1 : 20 · 100 % = 5 % (Lernmodell).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausschussquote = fehlerhafte Teile : geprüfte Teile · 100 %.",
+              "Ausschussquote = geprüfte Teile : fehlerhafte Teile · 100 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8YQ4YVQM7VR69RC0VKM1TM2",
+          "slug": "wib9-te-qualitaetskontrolle-testverfahren-kern",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was unterscheidet professionelle Testverfahren von einem Schultest?",
+          "concept": "Feste Prüfprogramme nach Normen, Prüfstände und Labore, anonyme Einkäufe und viele Wiederholungen.",
+          "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=te-qualitaetskontrolle-testverfahren",
+          "materiality": "material",
+          "sample_solution": "Der Schultest prüft drei Kopfhörer mit je einer Messung, ein Institut misst jedes Modell mehrfach unter Laborbedingungen."
+        }
+      ]
+    }
+  ]
+}

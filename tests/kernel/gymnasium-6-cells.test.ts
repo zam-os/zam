@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -15,17 +15,21 @@ import {
   openDatabase,
 } from "../../src/kernel/index.js";
 
-// Mathematik 6 moved to zam-academy:mathematik-gymnasium-6; its two school
-// cells are archived in tests/fixtures/legacy/.
+// Mathematik 6 moved to zam-academy:mathematik-gymnasium-6, and (from 0.71.0)
+// Natur und Technik 6 Informatik to zam-academy:informatik-gymnasium-6; the
+// superseded school cells are archived in tests/fixtures/legacy/.
 const GYM6_CELL_IDS = [
-  "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte",
   "de-by:gymnasium-6-geographie-europa-raeume-wirtschaft-eu",
+];
+const RETIRED_GYM6_IDS = [
+  "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte",
 ];
 const ACADEMY_GYM6_IDS = [
   "zam-academy:biologie-gymnasium-6",
   "zam-academy:deutsch-gymnasium-6",
   "zam-academy:englisch-gymnasium-6",
   "zam-academy:geschichte-gymnasium-6",
+  "zam-academy:informatik-gymnasium-6",
   "zam-academy:mathematik-gymnasium-6",
 ];
 
@@ -84,6 +88,30 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
     }
   });
 
+  it("no longer bundles or offers the retired school cells", () => {
+    const cells = listBundledCells();
+    const offered = findBundledCellsForScope({
+      provider: "lehrplanplus-bayern",
+      schoolType: "gymnasium",
+      grade: 6,
+    });
+    for (const cellId of RETIRED_GYM6_IDS) {
+      expect(
+        cells.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      expect(
+        offered.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      const file = `de-by-${cellId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+  });
+
   it("installs and enrols cleanly into Englisch 6 Past Tenses and Present Perfect", async () => {
     const userId = "01K4TESTUSERGYM60000000001";
     const cellId = "zam-academy:englisch-gymnasium-6";
@@ -117,23 +145,6 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
       )
       .all()) as Array<{ id: string; title: string; slug: string }>;
     expect(histAtoms).toHaveLength(1);
-  });
-
-  it("installs and enrols cleanly into NuT 6 Vektorgrafik und Dokumentenstrukturen", async () => {
-    const userId = "01K4TESTUSERGYM60000000003";
-    const cellId =
-      "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte";
-
-    const res = await enrolBundledCell(db, userId, cellId);
-    expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(8);
-
-    const itAtoms = (await db
-      .prepare(
-        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.namespace LIKE 'informatik-%'",
-      )
-      .all()) as Array<{ id: string; title: string; slug: string }>;
-    expect(itAtoms.length).toBeGreaterThanOrEqual(4);
   });
 
   it("supports simultaneous enrolment in all remaining Grade 6 Gymnasium school cells without conflict", async () => {

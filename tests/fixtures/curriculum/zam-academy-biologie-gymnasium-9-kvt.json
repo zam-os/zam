@@ -1,0 +1,3396 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-gymnasium-9",
+  "version": "2026.12.2",
+  "title": "Biologie 9 Gymnasium (ZAM Academy)",
+  "description": "Biologie 9 Gymnasium nach LehrplanPLUS Bayern: Erkenntnisgewinnung, Mikroorganismen in der Biotechnologie, Genetik und Gentechnik, Evolution, Biodiversität bei Wirbellosen und Ökosystem Boden.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 9",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/nt_gym",
+      "label": "ISB · Natur und Technik 6",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 8",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 10",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/de/fragen_und_antworten_zum_schutz_vor_lebensmittelinfektionen_im_privathaushalt-193687.html",
+      "label": "BfR · Lebensmittelinfektionen im Privathaushalt",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie",
+      "label": "Umweltbundesamt · Bioenergie",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.familienplanung.de/schwangerschaft/praenataldiagnostik/",
+      "label": "BIÖG · Pränataldiagnostik",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.ethikrat.org/publikationen/stellungnahmen/praeimplantationsdiagnostik/",
+      "label": "Deutscher Ethikrat · Präimplantationsdiagnostik",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.ethikrat.org/publikationen/stellungnahmen/eingriffe-in-die-menschliche-keimbahn/",
+      "label": "Deutscher Ethikrat · Eingriffe in die menschliche Keimbahn",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html",
+      "label": "Natural History Museum · Archaeopteryx (Englisch)",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.bfn.de/insekten",
+      "label": "BfN · Insekten",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lfu.bayern.de/natur/bayaz/artenschutz_tiere/insekten/index.htm",
+      "label": "LfU Bayern · Insekten",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.lfu.bayern.de/boden/index.htm",
+      "label": "LfU Bayern · Boden",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/boden-flaeche/boden-schuetzen",
+      "label": "Umweltbundesamt · Boden schützen",
+      "checked": "2026-12-01"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen",
+      "label": "Umweltbundesamt · Bodenbelastungen",
+      "checked": "2026-12-01"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8SN5SFQ9REC2TM8R005K9GY",
+      "atom_uri": "urn:zam:atom:01M8SN5SFQ9REC2TM8R005K9GY",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-frage-experiment",
+      "title": "Fragestellung, Hypothese und quantitative Versuche",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-frage-experiment",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SSQQ98DQJB1MYMTSTHX",
+          "slug": "b9-frage-experiment-variablen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich die unabhängige Variable von den Konstanten im quantitativen Versuch?",
+          "concept": "Die unabhängige Variable wird gezielt stufenweise verändert.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-frage-experiment",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die unabhängige Variable wird gezielt stufenweise verändert.",
+              "Die unabhängige Variable wird bei allen Ansätzen streng gleich gehalten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die unabhängige Variable bleibt in sämtlichen Ansätzen exakt unverändert.",
+              "reason": "Verwechselt die gezielt variierte Einflussgröße mit den Konstanten."
+            },
+            {
+              "text": "Die unabhängige Variable wird erst am Versuchsende zufällig abgelesen.",
+              "reason": "Verwechselt die vorab geplante Einflussgröße mit der gemessenen Zielgröße."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5ST1BWVSDQ9TDCC1SA0W",
+          "slug": "b9-frage-experiment-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe erfüllt der Kontrollansatz bei einer Versuchsreihe mit Zuckerlösung?",
+          "concept": "Er zeigt die Messwerte ohne Einfluss des geprüften Faktors.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-frage-experiment",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er zeigt die Messwerte ohne Einfluss des geprüften Faktors.",
+              "Er ersetzt alle Wiederholungen durch eine einzige grobe Schätzung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er dient dazu, mehrere Variablen gleichzeitig stark zu erhöhen.",
+              "reason": "Verkennt das Prinzip des fairen Vergleichs gegen einen Ausgangszustand."
+            },
+            {
+              "text": "Er ersetzt die Dokumentation der Einheiten und Messzeiten im Heft.",
+              "reason": "Verwechselt den fachlichen Vergleichsansatz mit dem Versuchsprotokoll."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5STBCJA75EHDD3YGGFF1",
+          "slug": "b9-frage-experiment-auswertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Hefeansätze werden verglichen: Ansatz A steht mit 5 % Zucker bei 35 °C, Ansatz B ohne Zucker bei 20 °C. Warum ist der Vergleich nicht aussagekräftig, und wie korrigierst du ihn?",
+          "concept": "Zuckergehalt und Temperatur wurden gleichzeitig verändert; erst bei gleicher Temperatur ist der Zuckereinfluss prüfbar.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-frage-experiment",
+          "sample_solution": "In diesem Aufbau ändern sich zwei Faktoren (Zuckergehalt und Temperatur) gleichzeitig, sodass unklar bleibt, welcher den Unterschied auslöst. Für einen fairen Vergleich stehen beide Ansätze bei exakt derselben Temperatur von zum Beispiel 30 °C und mit gleicher Hefemenge in dreifacher Wiederholung."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SG12FP53KSBJA84YRCB",
+      "atom_uri": "urn:zam:atom:01M8SN5SG12FP53KSBJA84YRCB",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-mikroskop-beobachten",
+      "title": "Beobachten, Mikroskopieren und Zeichnen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mikroskop-beobachten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SFQ9REC2TM8R005K9GY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5STND1A5KBHQQMDYZMNW",
+          "slug": "b9-mikroskop-trieb",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welchen Trieb nutzt du ab dem 40-fach-Objektiv ausschließlich zum Nachstellen der Schärfe?",
+          "concept": "Den Feintrieb zum Schutz von Deckglas und Linse.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mikroskop-beobachten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Feintrieb zum Schutz von Deckglas und Linse.",
+              "Den Grobtrieb zum schnellen Heranfahren des Tisches."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Den Grobtrieb wegen des großen Hubs bei starker Vergrößerung.",
+              "reason": "Der große Hub des Grobtriebs kann das Deckglas und die Frontlinse zerdrücken."
+            },
+            {
+              "text": "Die Kondensorblende zum Absenken des gesamten Objekttischs.",
+              "reason": "Die Blende steuert Licht und Kontrast, bewegt aber den Tisch nicht."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5STZRH1NPST89Q6W0VGJ",
+          "slug": "b9-mikroskop-gesamtvergroesserung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie berechnest du die Gesamtvergrößerung eines Lichtmikroskops aus Okular und Objektiv?",
+          "concept": "Durch Multiplikation von Okular- und Objektivvergrößerung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mikroskop-beobachten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Multiplikation von Okular- und Objektivvergrößerung.",
+              "Durch Addition der beiden aufgedruckten Vergrößerungszahlen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch Addition beider Werte auf Okular und Objektivrevolver.",
+              "reason": "Vergrößerungsstufen von zwei Linsensystemen wirken multiplikativ, nicht additiv."
+            },
+            {
+              "text": "Durch Teilen der Objektivzahl durch den Durchmesser der Blende.",
+              "reason": "Die Blende beeinflusst Kontrast und Schärfentiefe, nicht die Vergrößerungszahl."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SV936GD7S6KA49HVEDD",
+          "slug": "b9-mikroskop-zeichnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum eignet sich für einen ganzen, undurchsichtigen Käfer eher ein Binokular als ein Durchlicht-Lichtmikroskop, und welche vier Regeln gelten für deine biologische Zeichnung?",
+          "concept": "Das Binokular zeigt ganze Objekte räumlich im Auflicht; gezeichnet wird groß mit hartem Bleistift, ohne Schattierung und sauber beschriftet.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mikroskop-beobachten",
+          "sample_solution": "Durch einen ganzen Käfer dringt von unten kein Licht; das Binokular beleuchtet ihn von oben und liefert bei 10- bis 40-facher Vergrößerung ein räumliches Bild. Die Zeichnung erfolgt mit hartem Bleistift in klaren, durchgezogenen Linien ohne Schattierung, ausreichend groß und mit waagerechten Beschriftungslinien samt Objekt und Vergrößerung."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SGBDF0WNPA1V416BPVP",
+      "atom_uri": "urn:zam:atom:01M8SN5SGBDF0WNPA1V416BPVP",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-vergleichen-bestimmen",
+      "title": "Merkmale vergleichen und Insekten bestimmen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-vergleichen-bestimmen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SG12FP53KSBJA84YRCB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SVKN56P0Y3MJ4CMMDKF",
+          "slug": "b9-vergleichen-zweifluegler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran unterscheidest du eine Schwebfliege im Bauplan eindeutig von einer Honigbiene?",
+          "concept": "An nur einem Flügelpaar und zwei kleinen Schwingkölbchen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-vergleichen-bestimmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An nur einem Flügelpaar und zwei kleinen Schwingkölbchen.",
+              "An einer auffälligen gelb-schwarzen Färbung am Hinterleib."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "An acht gegliederten Beinen und zwei fehlenden Fühlerpaaren.",
+              "reason": "Acht Beine ohne Fühler kennzeichnen Spinnentiere, keine Zweiflügler."
+            },
+            {
+              "text": "An der gelb-schwarzen Streifung auf dem hinteren Körperteil.",
+              "reason": "Die Wespenfärbung ist Mimikry und kommt bei beiden Arten vor."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SVXNS26SCQ8WS968576",
+          "slug": "b9-vergleichen-kaefer-wanze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Flügelmerkmal trennt Käfer sicher von Wanzen beim kriteriengeleiteten Bestimmen?",
+          "concept": "Käfer haben ganz verhärtete Vorderflügel, Wanzen halbverhärtete Decken.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-vergleichen-bestimmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Käfer haben ganz verhärtete Vorderflügel, Wanzen halbverhärtete Decken.",
+              "Käfer besitzen immer sechs Beine, Wanzen dagegen acht Beine."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Käfer tragen acht Laufbeine, Wanzen genau sechs Beine am Thorax.",
+              "reason": "Sowohl Käfer als auch Wanzen sind Insekten und haben sechs Beine."
+            },
+            {
+              "text": "Käfer fliegen überhaupt nie, Wanzen ausschließlich über ein Flügelpaar.",
+              "reason": "Viele Käfer fliegen mit ihren häutigen Hinterflügeln, und Wanzen haben zwei Paare."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SW7NHGVYVEFFAZS8DE0",
+          "slug": "b9-vergleichen-schluessel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Bestimmungs-App schlägt bei einer gelb-schwarzen Schwebfliege fälschlich »Wespe« vor. Welche drei beobachtbaren Körpermerkmale prüfst du am Tier zur Kontrolle nach?",
+          "concept": "Anzahl der Flügelpaare bzw. Schwingkölbchen, Länge der Fühler sowie Lage und Größe der Facettenaugen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-vergleichen-bestimmen",
+          "sample_solution": "Zur Überprüfung zähle ich erstens die Flügelpaare (zwei Paare bei der Wespe gegenüber einem Paar plus Schwingkölbchen bei der Schwebfliege), betrachte zweitens die Fühler (lang bei der Wespe, sehr kurz bei der Schwebfliege) und drittens die Augenform sowie eine fehlende enge Wespentaille."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SGNYA41ZG3GGR9TNXG9",
+      "atom_uri": "urn:zam:atom:01M8SN5SGNYA41ZG3GGR9TNXG9",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-daten-modelle",
+      "title": "Daten, Fehlerquellen und alternative Modelle",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-daten-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SFQ9REC2TM8R005K9GY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SWHP7GXGFTKG8GK8MM7",
+          "slug": "b9-daten-fehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet einen systematischen Messfehler von einer zufälligen Streuung?",
+          "concept": "Ein systematischer Fehler verschiebt alle Werte in dieselbe Richtung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-daten-modelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein systematischer Fehler verschiebt alle Werte in dieselbe Richtung.",
+              "Ein systematischer Fehler verschwindet sofort ohne Geräteeichung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein systematischer Fehler schwankt gleichmäßig um den wahren Wert.",
+              "reason": "Gleichmäßiges Streuen um den Mittelwert kennzeichnet zufällige Messfehler."
+            },
+            {
+              "text": "Ein systematischer Fehler entsteht allein durch häufige Wiederholungen.",
+              "reason": "Wiederholungen verkleinern zufällige Streuung, beseitigen aber keinen Eichfehler."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SWVHT78JESB8K7STRNR",
+          "slug": "b9-daten-theorie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet der Begriff Theorie in der Biologie im Vergleich zur Alltagssprache?",
+          "concept": "Ein vielfach durch empirische Befunde bestätigtes Erklärungsgebäude.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-daten-modelle",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein vielfach durch empirische Befunde bestätigtes Erklärungsgebäude.",
+              "Eine völlig unbewiesene Spekulation ohne überprüfbare Beobachtungen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine unbewiesene erste Vermutung ohne belastbare Messdaten.",
+              "reason": "Das beschreibt die Alltagsnutzung von Theorie, nicht die naturwissenschaftliche."
+            },
+            {
+              "text": "Ein starres Dogma, das durch neue Funde nie erweitert wird.",
+              "reason": "Naturwissenschaftliche Theorien bleiben offen für Präzisierung durch neue Daten."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SX5GC2P8MB7K7VB5T29",
+          "slug": "b9-daten-modellkritik",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum verwendet man in der Biologie oft mehrere alternative Modelle für denselben Gegenstand, etwa ein flaches DNA-Leitermodell neben einem 3D-Raummodell?",
+          "concept": "Jedes Modell hebt bestimmte Aspekte klar hervor und lässt andere weg; alternative Modelle gleichen gegenseitige Grenzen aus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-daten-modelle",
+          "sample_solution": "Modelle vereinfachen die Wirklichkeit gezielt für eine Fragestellung. Das flache Leitermodell zeigt die komplementäre Basenpaarung A–T und G–C übersichtlich, verschweigt aber die schraubenförmige Verdrillung. Das 3D-Modell macht die räumliche Doppelhelix sichtbar, erschwert dafür das schnelle Ablesen einzelner Basen. Deshalb müssen Modelle kritisch gewählt und bei neuen Befunden weiterentwickelt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SGZQNBV3BSES6JC7RXH",
+      "atom_uri": "urn:zam:atom:01M8SN5SGZQNBV3BSES6JC7RXH",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-quellen-bewerten",
+      "title": "Quellen auswerten und begründet bewerten",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-quellen-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SGNYA41ZG3GGR9TNXG9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SXFWPE60PHW5JY5Y2RR",
+          "slug": "b9-quellen-pruefen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Merkmal spricht bei einer biologischen Online-Quelle am stärksten für fachliche Verlässlichkeit?",
+          "concept": "Genannte Urheber, offengelegte Belege, Datum und sachliche Abwägung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-quellen-bewerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genannte Urheber, offengelegte Belege, Datum und sachliche Abwägung.",
+              "Anonyme Zitate und fehlende Quellenangaben bei absoluten Urteilen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Reißerische Überschriften ohne Autorennamen und ohne Literaturbeleg.",
+              "reason": "Fehlende Transparenz und Zuspitzung deuten auf mangelnde Verlässlichkeit hin."
+            },
+            {
+              "text": "Einzelne anekdotische Berichte ohne Angabe von Untersuchungsmethoden.",
+              "reason": "Einzelfälle ohne Methode ersetzen keine überprüfbare Datenbasis."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SXSDHXJSJH3TR7EJ94M",
+          "slug": "b9-quellen-urteil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum reicht eine biologische Sachaussage allein nicht aus, um über Gentechnik oder Bodennutzung zu entscheiden?",
+          "concept": "Weil gesellschaftliche Entscheidungen auch ethische und soziale Wertmaßstäbe abwägen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-quellen-bewerten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil gesellschaftliche Entscheidungen auch ethische und soziale Wertmaßstäbe abwägen.",
+              "Weil biologische Messdaten grundsätzlich keine Ursache beschreiben können."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Werturteile bereits direkt in jedem Mikroskopbild ablesbar sind.",
+              "reason": "Messungen liefern Fakten, aber keine ethischen Vorrangsregeln."
+            },
+            {
+              "text": "Weil in der Biologie grundsätzlich nur Gefühle statt Daten zählen.",
+              "reason": "Daten bilden die Sachgrundlage, auf der verschiedene Werte verhandelt werden."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SY34PX47ZNBJD1PM37Y",
+          "slug": "b9-quellen-abwaegen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie gehst du strukturiert vor, um eine gesellschaftlich umstrittene biologische Anwendung wie den Einsatz neuer Züchtungs- oder Diagnostikverfahren fundiert zu bewerten?",
+          "concept": "Quellen prüfen, Sachaussagen von Werturteilen trennen, mehrere Kriterien mit Pro und Kontra abwägen und Handlungsoptionen formulieren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-quellen-bewerten",
+          "sample_solution": "Zunächst prüfe ich verlässliche Fachquellen auf ihre Urheber und Belegbasis. Anschließend trenne ich überprüfbare Sachaussagen zur Funktionsweise von Wertaussagen über Schutzgüter. Im dritten Schritt wäge ich medizinische, ökologische, soziale und rechtliche Pro- und Kontra-Argumente gegeneinander ab und leite eine begründete Handlungsoption mit klaren Bedingungen ab."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SH9GYZAP50ER30A2V7S",
+      "atom_uri": "urn:zam:atom:01M8SN5SH9GYZAP50ER30A2V7S",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-prokaryoten-pilze",
+      "title": "Bakterien und Pilze: Bau, Teilung und Wachstum",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-prokaryoten-pilze",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SG12FP53KSBJA84YRCB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen & Biotechnologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen in der Biotechnologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SYDC09RT8RGK905NCJ9",
+          "slug": "b9-prokaryoten-bau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Bauunterschied trennt prokaryotische Bakterien eindeutig von eukaryotischen Pilzen wie Hefen?",
+          "concept": "Bakterien fehlt ein von einer Kernhülle umgebener Zellkern.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-prokaryoten-pilze",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bakterien fehlt ein von einer Kernhülle umgebener Zellkern.",
+              "Bakterien fehlt außen jede schützende Zellmembran oder Zellwand."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bakterien besitzen viele Mitochondrien, Hefen jedoch gar keine.",
+              "reason": "Hefen als Eukaryoten enthalten Mitochondrien; Prokaryoten haben keine echten Organellen."
+            },
+            {
+              "text": "Bakterien speichern ihre Gene gar nicht auf DNA-Molekülen.",
+              "reason": "Auch Bakterien speichern Erbinformation in DNA, nur frei als Ring im Zellplasma."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SYQJA4QN6WE2VJTPT19",
+          "slug": "b9-prokaryoten-teilung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie vermehren sich Bakterien unter günstigen Lebensbedingungen im Normalfall?",
+          "concept": "Ungeschlechtlich durch Zweiteilung mit exponentiellem Wachstum.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-prokaryoten-pilze",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ungeschlechtlich durch Zweiteilung mit exponentiellem Wachstum.",
+              "Durch geschlechtliche Meiose mit jeweils vier Keimzellen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch geschlechtliche Paarung mit Meiose und anschließender Puppe.",
+              "reason": "Meiose gehört zu Eukaryoten; Bakterien schnüren sich ungeschlechtlich durch."
+            },
+            {
+              "text": "Nur über mehrjährige Überdauerungsstadien ohne Zellverdopplung.",
+              "reason": "Überdauerungsstadien entstehen bei Stress; bei guten Bedingungen folgt rasche Zweiteilung."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SZ1GHW4ZEY6FSGA99EB",
+          "slug": "b9-prokaryoten-sporen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Bakterienkultur verdoppelt sich alle 20 min und startet mit 200 Zellen. Berechne die Zellzahl nach 2 Stunden und erkläre, warum manche Bakterien selbst kurzes Abkochen überleben.",
+          "concept": "Nach 2 Stunden (6 Teilungen) entstehen 12800 Zellen; Endosporen überdauern Hitze und keimen später wieder aus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-prokaryoten-pilze",
+          "sample_solution": "In 2 Stunden erfolgen 6 Zweiteilungen (20, 40, 60, 80, 100, 120 min): 200 · 64 = 12800 Zellen. Bei Nahrungsmangel oder Stress bilden bestimmte Bakterienarten extrem widerstandsfähige Überdauerungsstadien (Endosporen), die Hitze bis 100 °C überstehen und beim Abkühlen mit Nährstoffen wieder auskeimen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SHK1Z3GCBAN7JBDZ9QS",
+      "atom_uri": "urn:zam:atom:01M8SN5SHK1Z3GCBAN7JBDZ9QS",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-gaerung-atmung",
+      "title": "Stoffwechsel: Gärung, Zellatmung und Biotechnologie",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gaerung-atmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SH9GYZAP50ER30A2V7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen & Biotechnologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen in der Biotechnologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5SZB2GFPYSQ9J841YVVH",
+          "slug": "b9-gaerung-milchsaeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Stoffwechselprodukt bilden Milchsäurebakterien unter anaeroben Bedingungen aus Zucker?",
+          "concept": "Milchsäure ohne Freisetzung von Ethanol oder Sauerstoff.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gaerung-atmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Milchsäure ohne Freisetzung von Ethanol oder Sauerstoff.",
+              "Reines Methangas zusammen mit großen Mengen Ethanol."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich Traubenzucker und Sauerstoff aus der Luft.",
+              "reason": "Zucker wird verbraucht, und Sauerstoff wird für die Gärung gar nicht benötigt."
+            },
+            {
+              "text": "Große Mengen Alkohol und Sauerstoff durch Photosynthese.",
+              "reason": "Ethanol stammt aus alkoholischer Hefegärung; Milchsäurebakterien betreiben keine Photosynthese."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SZNA95V1F7ZM4HGJR6Y",
+          "slug": "b9-gaerung-biogas",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Mikroorganismen nutzen in luftdichten Fermentern organische Reststoffe zur Biogaserzeugung?",
+          "concept": "Streng anaerobe Methanbildner unter Bildung von Methan und CO₂.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gaerung-atmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Streng anaerobe Methanbildner unter Bildung von Methan und CO₂.",
+              "Aerobe Schimmelpilze unter reichlicher Zufuhr von Luftsauerstoff."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Grüne Pflanzenzellen unter ständiger Belichtung durch Lampen.",
+              "reason": "Pflanzen betreiben Photosynthese und bauen CO₂ auf, erzeugen aber kein Methan."
+            },
+            {
+              "text": "Aerobe Essigbakterien bei hoher Zufuhr von frischem Sauerstoff.",
+              "reason": "Methanbildner werden durch freien Sauerstoff gehemmt und brauchen Luftabschluss."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5SZZRB6KRJBY0ACJ6EMD",
+          "slug": "b9-gaerung-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Zellatmung und alkoholische Gärung bei Backhefe anhand von Sauerstoffbedarf, Reaktionsschema und Energiefreisetzung.",
+          "concept": "Zellatmung braucht O₂ (Zucker + O₂ → CO₂ + Wasser, viel Energie); Gärung läuft ohne O₂ (Zucker → Ethanol + CO₂, wenig Energie).",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gaerung-atmung",
+          "sample_solution": "Unter Sauerstoffzufuhr nutzt Backhefe die Zellatmung: Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser; dabei wird viel Energie für rasche Vermehrung frei. Unter Luftabschluss betreibt sie alkoholische Gärung: Traubenzucker → Ethanol + Kohlenstoffdioxid. Da im Ethanol viel chemische Energie verbleibt, gewinnt die Zelle deutlich weniger Energie pro Zuckermolekül."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SHXY2NDW74XATYXR63B",
+      "atom_uri": "urn:zam:atom:01M8SN5SHXY2NDW74XATYXR63B",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-lebensmittelhygiene",
+      "title": "Lebensmittelverderb und Küchenhygiene",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-lebensmittelhygiene",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SH9GYZAP50ER30A2V7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen & Biotechnologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen in der Biotechnologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T0984GSXP524JRNEEW7",
+          "slug": "b9-hygiene-datum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet das Mindesthaltbarkeitsdatum (MHD) im Unterschied zum Verbrauchsdatum?",
+          "concept": "Bis zum MHD bleiben Qualität und Geschmack bei richtiger Lagerung erhalten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-lebensmittelhygiene",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bis zum MHD bleiben Qualität und Geschmack bei richtiger Lagerung erhalten.",
+              "Nach Ablauf des MHD ist jedes Lebensmittel sofort hochgiftig verdorben."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nach dem MHD entstehen sofort Sporen, selbst in Trockennudeln.",
+              "reason": "Das MHD ist eine Qualitätsgarantie; nach Ablauf prüft man mit den Sinnen."
+            },
+            {
+              "text": "Es gilt ausschließlich für leicht verderbliches rohes Hackfleisch.",
+              "reason": "Leicht verderbliche Waren wie rohes Hackfleisch tragen ein Verbrauchsdatum."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T0KWA8M6MQBE2YAGBC6",
+          "slug": "b9-hygiene-kreuzkontamination",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie vermeidest du bei der Essenszubereitung wirksam eine Kreuzkontamination durch Bakterien?",
+          "concept": "Getrennte Schneidebretter für rohes Fleisch und Rohkost verwenden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-lebensmittelhygiene",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Getrennte Schneidebretter für rohes Fleisch und Rohkost verwenden.",
+              "Rohes Geflügel direkt neben frischem Salat kalt abspülen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Salat auf demselben ungespülten Holzbrett direkt nach Fleisch schneiden.",
+              "reason": "Dabei gelangen Keime vom rohen Fleisch direkt auf roh verzehrte Speisen."
+            },
+            {
+              "text": "Speisen vor dem Kühlen erst viele Stunden warm stehen lassen.",
+              "reason": "Zwischen 20 °C und 40 °C verdoppeln sich Bakterien besonders schnell."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T0XRWAPYTFQN2B5WN3D",
+          "slug": "b9-hygiene-massnahmen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den Zusammenhang zwischen Mikroorganismen-Wachstum und Lebensmittelverderb und leite drei konkrete Küchenregeln für rohes Geflügel ab.",
+          "concept": "Keime vermehren sich bei Wärme und Feuchte schnell; Kühlen unter 7 °C, getrennte Arbeitsflächen und Durchgaren über 70 °C schützen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-lebensmittelhygiene",
+          "sample_solution": "Mikroorganismen zersetzen Nährstoffe durch ihren Stoffwechsel und vermehren sich bei Raumtemperatur exponentiell. Deshalb gilt für rohes Geflügel: erstens lückenlos unter 4 bis 7 °C kühlen und Verbrauchsdatum einhalten, zweitens getrennte Messer, Bretter und gewaschene Hände gegen Kreuzkontamination auf Rohkost nutzen und drittens auf über 70 °C im Kern durchgaren."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SJ7D11GFNTKMYDWR0KH",
+      "atom_uri": "urn:zam:atom:01M8SN5SJ7D11GFNTKMYDWR0KH",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-konservierung",
+      "title": "Konservierungsmethoden und Lebensmittelqualität",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-konservierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SHXY2NDW74XATYXR63B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen & Biotechnologie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Mikroorganismen in der Biotechnologie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T17E5VF2Z7XSJ1YAG1R",
+          "slug": "b9-konservierung-tiefkuehlen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum verdirbt tiefgefrorenes Gemüse nach dem Auftauen ähnlich rasch wie frisches Gemüse?",
+          "concept": "Kälte stoppt den Stoffwechsel, tötet aber Keime und Sporen nicht ab.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-konservierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kälte stoppt den Stoffwechsel, tötet aber Keime und Sporen nicht ab.",
+              "Beim Auftauen entstehen Bakterienzellen neu aus reinem Wasser."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Kälte verwandelt alle Zellwände in leicht verdaulichen Zucker.",
+              "reason": "Einfrieren zersetzt Zellwände mechanisch etwas, bildet aber keine Bakterien."
+            },
+            {
+              "text": "Gefrierkeime vermehren sich besonders schnell unter minus 18 °C.",
+              "reason": "Bei minus 18 °C ruht der Stoffwechsel; aktiv werden Keime erst nach dem Auftauen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T1HDN48XTZR41RKCV6E",
+          "slug": "b9-konservierung-sterilisieren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vorteil und welcher Nachteil entstehen beim Sterilisieren über 120 °C gegenüber dem Pasteurisieren?",
+          "concept": "Sporen werden inaktiviert, aber Vitamine und Aroma verändern sich stärker.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-konservierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sporen werden inaktiviert, aber Vitamine und Aroma verändern sich stärker.",
+              "Alle Vitamine steigen an, jedoch bleiben Sporen dauerhaft aktiv."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Produkt bleibt roh und muss dauerhaft im Tiefkühlfach liegen.",
+              "reason": "Sterilisierte Konserven sind gerade ohne Kühlung monatelang lagerfähig."
+            },
+            {
+              "text": "Alle Sporen bleiben aktiv, obwohl der Geschmack unverändert roh wirkt.",
+              "reason": "Hohe Hitze inaktiviert auch hitzeresistente Sporen, verändert aber Eiweiße und Aromen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T1V81M29WX262YMQFHJ",
+          "slug": "b9-konservierung-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Trocknen, Säuern (z. B. Milchsäuregärung) und Pasteurisieren hinsichtlich ihres Wirkprinzips gegen Mikroorganismen und ihres Einflusses auf die Lebensmittelqualität.",
+          "concept": "Trocknen entzieht Wasser, Säuern senkt den pH-Wert, Pasteurisieren nutzt milde Hitze unter weitgehendem Vitaminerhalt bei nötiger Kühlung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-konservierung",
+          "sample_solution": "Trocknen entzieht Mikroorganismen das nötige freie Wasser, erlaubt lange Lagerung ohne Strom, verändert aber Textur und Festigkeit. Säuern durch Essig oder Milchsäuregärung senkt den pH-Wert, verdrängt Fäulniskeime und prägt einen säuerlichen Geschmack. Pasteurisieren (ca. 72–85 °C) inaktiviert aktive Erreger unter Schonung von Geschmack und Vitaminen, erfordert jedoch anschließende Kühlung, weil Sporen überleben."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SJHZPP56NA2X4DBHYZX",
+      "atom_uri": "urn:zam:atom:01M8SN5SJHZPP56NA2X4DBHYZX",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-proteine",
+      "title": "Proteine: Vielfalt aus Aminosäuren und Funktionen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteine",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SHK1Z3GCBAN7JBDZ9QS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T25VKF0GQSD1PTNZ2HY",
+          "slug": "b9-proteine-vielfalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worauf beruht die enorme Funktionsvielfalt der Proteine im menschlichen Körper?",
+          "concept": "Auf der Aminosäureabfolge und der daraus entstehenden Raumstruktur.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteine",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Aminosäureabfolge und der daraus entstehenden Raumstruktur.",
+              "Auf wechselnden Verhältnissen von Zucker und Phosphat im Protein."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Auf verschiedenen Kombinationen aus den vier DNA-Basen im Protein.",
+              "reason": "Basen bilden Nukleinsäuren; Proteine bestehen aus zwanzig Aminosäuren."
+            },
+            {
+              "text": "Auf stets identischen Kugelformen, die sich nur durch Farbe unterscheiden.",
+              "reason": "Erst die individuelle dreidimensionale Faltung verleiht spezifische Funktionen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T2F4T4W2WXQCJ1G12BB",
+          "slug": "b9-proteine-enzyme",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum verliert ein Verdauungsenzym bei starker Überhitzung seine katalytische Wirkung?",
+          "concept": "Die dreidimensionale Faltung wird zerstört und das aktive Zentrum verformt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteine",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die dreidimensionale Faltung wird zerstört und das aktive Zentrum verformt.",
+              "Die Aminosäurekette zerfällt sofort in reine DNA-Nukleotide."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Enzym wandelt sich bei Hitze direkt in reine Zuckerbausteine um.",
+              "reason": "Aminosäureketten werden nicht zu Zuckern; die schwachen Faltungsbindungen lösen sich."
+            },
+            {
+              "text": "Das Enzym reagiert schneller als je zuvor, verbraucht aber die Zellmembran.",
+              "reason": "Denaturierte Enzyme verlieren ihr aktives Zentrum und arbeiten gar nicht mehr."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T2SKMFWSZE2V7ZD08HV",
+          "slug": "b9-proteine-funktionen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre den Zusammenhang zwischen Aminosäuresequenz, Raumstruktur und Proteinfunktion und nenne drei verschiedene Proteingruppen mit je einem konkreten Beispiel.",
+          "concept": "Die Reihenfolge der 20 Aminosäuren steuert die 3D-Faltung; diese Form ermöglicht z. B. Enzyme (Amylase), Strukturproteine (Kollagen) und Abwehrproteine (Antikörper).",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteine",
+          "sample_solution": "Je nach Reihenfolge der 20 Aminosäuren wirken unterschiedliche Anziehungs- und Abstoßungskräfte zwischen den Seitenresten und falten jedes Protein in eine spezifische Raumstruktur. Diese Form ermöglicht maßgeschneiderte Aufgaben: Enzyme wie Amylase beschleunigen chemische Reaktionen am aktiven Zentrum, Bauproteine wie Keratin und Kollagen stützen Haare und Gewebe, und Transport- oder Abwehrproteine wie Hämoglobin oder Antikörper binden gezielt Sauerstoff bzw. Erreger."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SJVT6VGAWYN0CRW26V5",
+      "atom_uri": "urn:zam:atom:01M8SN5SJVT6VGAWYN0CRW26V5",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-dna-modell",
+      "title": "DNA-Modell: Struktur und Informationsspeicher",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-dna-modell",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SJHZPP56NA2X4DBHYZX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T33GNQHXBT7A9GXNQ9D",
+          "slug": "b9-dna-basenpaarung",
+          "replaces": [
+            "01K8G9N0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche komplementäre Base paart in der doppelsträngigen DNA spezifisch mit Adenin (A)?",
+          "concept": "Thymin (T)",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-dna-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Thymin (T)",
+              "Guanin (G)"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Guanin (G)",
+              "reason": "Guanin paart in der DNA stets mit Cytosin (C), nicht mit Adenin."
+            },
+            {
+              "text": "Cytosin (C)",
+              "reason": "Cytosin ist der komplementäre Partner von Guanin (G)."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T3DYVJZCF1P9VDXKVQP",
+          "slug": "b9-dna-speicher",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Teil der DNA verschlüsselt die eigentliche genetische Information eines Lebewesens?",
+          "concept": "Die Reihenfolge der vier Basen entlang der beiden Stränge.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-dna-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reihenfolge der vier Basen entlang der beiden Stränge.",
+              "Die Abfolge aus Desoxyribose und Phosphat in den Außenholmen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der regelmäßige Wechsel aus Zucker und Phosphat an beiden Außenseiten.",
+              "reason": "Die Zucker-Phosphat-Holme sind überall identisch aufgebaut und tragen keinen Code."
+            },
+            {
+              "text": "Die Gesamtlänge der Wasserstoffbrücken zwischen allen Zellorganellen.",
+              "reason": "Wasserstoffbrücken verbinden die Basenpaare, der Code liegt in der Basensequenz."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T3Q2M5B2W1D0E3H95XK",
+          "slug": "b9-dna-struktur-funktion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre anhand des einfachen DNA-Modells den Zusammenhang zwischen dem Aufbau der Doppelhelix und ihrer doppelten Aufgabe als stabiler Informationsspeicher und Kopiervorlage.",
+          "concept": "Gleichförmige Zucker-Phosphat-Holme geben Stabilität, die variable Basensequenz speichert Information und A–T / G–C sichert exakte Ergänzung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-dna-modell",
+          "sample_solution": "Außen bilden abwechselnde Zucker (Desoxyribose) und Phosphatgruppen zwei stabile Rückgratholme, die das Molekül mechanisch schützen. Im Inneren liegen die Basenpaare Adenin–Thymin und Guanin–Cytosin: Ihre genaue Reihenfolge (Basensequenz) verschlüsselt Baupläne, während die strenge komplementäre Paarung erlaubt, aus einem Einzelstrang jederzeit exakt den Partnerstrang wiederherzustellen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SK50N7J55KEBEPWQEGA",
+      "atom_uri": "urn:zam:atom:01M8SN5SK50N7J55KEBEPWQEGA",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-proteinbiosynthese",
+      "title": "Vom Gen zum Merkmal: Proteinbiosynthese und Genwirkkette",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteinbiosynthese",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SJVT6VGAWYN0CRW26V5",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T41S73ASNPM06NDAXTZ",
+          "slug": "b9-proteinbiosynthese-mrna",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Funktion übernimmt die Boten-RNA (mRNA) bei der Proteinbiosynthese im Zellkern?",
+          "concept": "Sie transportiert eine bewegliche Genkopie zu den Ribosomen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie transportiert eine bewegliche Genkopie zu den Ribosomen.",
+              "Sie ersetzt alle Aminosäuren innerhalb der Muskelzellen direkt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie zerlegt das Originalgen dauerhaft nach dem ersten Ablesen.",
+              "reason": "Das Originalgen bleibt unverändert auf der DNA im Zellkern erhalten."
+            },
+            {
+              "text": "Sie verbindet zwei Chromatiden während der Mitose miteinander.",
+              "reason": "Für die Chromosomentrennung ist das Zentromer zuständig, nicht die mRNA."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T4B1CC1AKWVT0YJYJ6X",
+          "slug": "b9-proteinbiosynthese-genwirkkette",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie steuert eine Genwirkkette die Ausprägung eines Merkmals wie der Blütenfarbe?",
+          "concept": "Mehrere Gene liefern nacheinander Enzyme für einzelne Reaktionsschritte.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteinbiosynthese",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere Gene liefern nacheinander Enzyme für einzelne Reaktionsschritte.",
+              "Ein einzelnes Gen färbt die Blütenzellen direkt ohne Beteiligung von Enzymen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die DNA wandert aus dem Kern direkt als fertiger roter Farbstoff hinaus.",
+              "reason": "DNA verlässt den Zellkern bei Eukaryoten nicht und ist selbst kein Farbstoff."
+            },
+            {
+              "text": "Alle Proteine arbeiten erst nach der Befruchtung vollständig ohne Gen.",
+              "reason": "Proteine entstehen laufend anhand der Geninformation."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T4NC21CF1YAB7SQ4VZ0",
+          "slug": "b9-proteinbiosynthese-prinzip",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre das Grundprinzip der Proteinbiosynthese vom DNA-Gen bis zum Merkmal und zeige, warum der Ausfall eines einzelnen Enzyms in einer Genwirkkette das Endmerkmal verändert.",
+          "concept": "DNA wird in mRNA umgeschrieben, am Ribosom in ein Protein übersetzt und steuert als Enzym Stoffwechselketten; ein Enzymdefekt stoppt den Endstoff.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-proteinbiosynthese",
+          "sample_solution": "Im Zellkern entsteht vom DNA-Gen eine einsträngige mRNA-Arbeitskopie, die zu den Ribosomen im Zellplasma wandert. Dort wird die Basenfolge in eine bestimmte Aminosäurekette übersetzt, die sich zum aktiven Enzym faltet. Da in einer Genwirkkette mehrere Enzyme nacheinander einen Vorläuferstoff bis zum Endprodukt (z. B. Melanin oder Blütenfarbstoff) umsetzen, unterbricht der Ausfall eines Enzyms die gesamte nachfolgende Kette."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SKFV8V47B4WKMB2DK1Q",
+      "atom_uri": "urn:zam:atom:01M8SN5SKFV8V47B4WKMB2DK1Q",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-chromosomen",
+      "title": "Organisation der Erbinformation bei Pro- und Eukaryoten",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-chromosomen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SK50N7J55KEBEPWQEGA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T4ZJ2371RJRZE8PRAXC",
+          "slug": "b9-chromosomen-prokaryot",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie liegt das genetische Material in einer Bakterienzelle organisiert vor?",
+          "concept": "Als ringförmiges Bakterienchromosom frei im Zellplasma plus Plasmide.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-chromosomen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als ringförmiges Bakterienchromosom frei im Zellplasma plus Plasmide.",
+              "Als 46 lineare Chromosomen verpackt in einem echten Zellkern."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Als 23 homologe Chromosomenpaare innerhalb einer Kernhülle.",
+              "reason": "23 Paare linearer Chromosomen gehören zu eukaryotischen Körperzellen des Menschen."
+            },
+            {
+              "text": "Als lose Aminosäureketten entlang der inneren Mitochondrienwand.",
+              "reason": "Gene liegen als DNA vor, und Prokaryoten besitzen keine Mitochondrien."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T59AF09XS5NP3G4Q32Z",
+          "slug": "b9-chromosomen-homolog",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet Autosomen von Gonosomen beim Menschen?",
+          "concept": "Autosomen sind die 22 gleichen Paare; Gonosomen bestimmen das Geschlecht.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-chromosomen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Autosomen sind die 22 gleichen Paare; Gonosomen bestimmen das Geschlecht.",
+              "Autosomen kommen nur in Keimzellen vor, Gonosomen nur in Bakterien."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Autosomen liegen ringförmig vor, Gonosomen immer einfach als RNA.",
+              "reason": "Alle menschlichen Chromosomen sind linear aufgebaut und tragen DNA."
+            },
+            {
+              "text": "Autosomen kommen nur bei Frauen vor, Gonosomen nur bei Männern.",
+              "reason": "Beide Geschlechter besitzen 22 Autosomenpaare und ein Gonosomenpaar (XX oder XY)."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T5KV28HW3WFZSYSV8MS",
+          "slug": "b9-chromosomen-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche die Organisation des genetischen Materials bei einem Bakterium und einer menschlichen Körperzelle und erkläre den Begriff »homologe Chromosomen«.",
+          "concept": "Bakterien haben ein ringförmiges Chromosom und Plasmide im Zellplasma; Menschen 46 lineare Chromosomen (22 Autosomenpaare + XX/XY) im Zellkern.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-chromosomen",
+          "sample_solution": "Bei Prokaryoten liegt ein ringförmiges Hauptchromosom neben kleinen ringförmigen Plasmiden frei im Zellplasma. Menschliche Körperzellen speichern ihr Erbgut im Zellkern auf 46 linearen Chromosomen: 22 Paare sind Autosomen und Paar 23 die Gonosomen (XX oder XY). Zwei zusammengehörige Partner bilden ein homologes Chromosomenpaar mit gleichen Genorten von Mutter und Vater."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SKSXT0BW8HJMY4D4QJ9",
+      "atom_uri": "urn:zam:atom:01M8SN5SKSXT0BW8HJMY4D4QJ9",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-replikation",
+      "title": "DNA-Replikation: Verdopplung der Erbinformation",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-replikation",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SKFV8V47B4WKMB2DK1Q",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T5X4ZK2BWQHEJ124VQT",
+          "slug": "b9-replikation-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum muss sich die DNA einer Zelle vor jeder Zellteilung verdoppeln?",
+          "concept": "Damit jede Tochterzelle den vollständigen genetischen Bauplan erhält.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-replikation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Damit jede Tochterzelle den vollständigen genetischen Bauplan erhält.",
+              "Damit bei jeder Teilung die Chromosomenzahl auf die Hälfte schrumpft."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Damit die neue Zelle später nur noch die Hälfte der Proteine bildet.",
+              "reason": "Körperzellen brauchen den vollständigen doppelten Informationssatz."
+            },
+            {
+              "text": "Damit jedes Zwei-Chromatid-Chromosom in vier Bruchstücke zerbricht.",
+              "reason": "Durch die Replikation entstehen geordnete, identische Schwesterchromatiden."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T67CTA0TYYES24P1XW9",
+          "slug": "b9-replikation-chromatiden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verändert sich die Gestalt eines Chromosoms durch die abgeschlossene Replikation?",
+          "concept": "Aus einem Ein-Chromatid-Chromosom wird ein Zwei-Chromatid-Chromosom.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-replikation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einem Ein-Chromatid-Chromosom wird ein Zwei-Chromatid-Chromosom.",
+              "Aus einem linearen Chromosom wird ein kurzes Bakterienplasmid."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Aus einem Zwei-Chromatid-Chromosom wird ein einzelner RNA-Strang.",
+              "reason": "Vor der Replikation liegt ein Ein-Chromatid-Chromosom aus einem DNA-Doppelstrang vor."
+            },
+            {
+              "text": "Alle Chromosomen lösen sich endgültig in einzelne freie Basen auf.",
+              "reason": "Die beiden neu gebildeten DNA-Doppelstränge bleiben am Zentromer verbunden."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T6HS6BBDP30WR9FQH8A",
+          "slug": "b9-replikation-ablauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Stelle den Ablauf der DNA-Replikation anhand eines einfachen Modells dar und begründe, warum beide entstandenen Doppelhelices genetisch identisch sind.",
+          "concept": "Die Doppelhelix öffnet sich reißverschlussartig, und an beiden Einzelsträngen lagern sich freie Nukleotide streng nach A–T und G–C an.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-replikation",
+          "sample_solution": "Vor der Zellteilung werden die Verbindungen zwischen den Basenpaaren wie bei einem Reißverschluss gelöst. An beiden freiliegenden Einzelsträngen als Vorlage lagern sich freie Nukleotide aus dem Zellkern nach der festen Regel A–T und G–C an. So besitzt jede der zwei neuen Doppelhelices einen alten und einen exakt passenden neuen Strang; es liegt ein Zwei-Chromatid-Chromosom aus zwei gleichen Chromatiden vor."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SM3WE3AQZ4RW7H6P0BF",
+      "atom_uri": "urn:zam:atom:01M8SN5SM3WE3AQZ4RW7H6P0BF",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-zellzyklus-mitose",
+      "title": "Zellzyklus und Mitose",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-zellzyklus-mitose",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SKSXT0BW8HJMY4D4QJ9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T6VJ0RQ62HVCQA6JC2X",
+          "slug": "b9-mitose-interphase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was geschieht während der Interphase zwischen zwei Mitosen?",
+          "concept": "Die Zelle wächst, arbeitet im Stoffwechsel und verdoppelt ihre DNA.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-zellzyklus-mitose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zelle wächst, arbeitet im Stoffwechsel und verdoppelt ihre DNA.",
+              "Die Schwesterchromatiden werden durch Spindelfasern auseinandergezogen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Kernhülle löst sich auf und die Chromosomen liegen in der Mitte.",
+              "reason": "Kernhüllenauflösung und Äquatorialanordnung gehören bereits zur Mitose."
+            },
+            {
+              "text": "Homologe Chromosomen halbieren den Chromosomensatz zu Keimzellen.",
+              "reason": "Die Reduktion auf haploide Keimzellen erfolgt in der Meiose, nicht in der Interphase."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T75XX5Z0HHWDEZ9WDYZ",
+          "slug": "b9-mitose-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche biologischen Vorgänge im Organismus beruhen auf Zellzyklus und Mitose?",
+          "concept": "Wachstum, Gewebereparatur und ungeschlechtliche Fortpflanzung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-zellzyklus-mitose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wachstum, Gewebereparatur und ungeschlechtliche Fortpflanzung.",
+              "Halbierung der Chromosomenzahl bei der Bildung von Eizellen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Neukombination väterlicher und mütterlicher Chromosomen in Spermien.",
+              "reason": "Keimzellen entstehen durch Meiose zur genetischen Neukombination."
+            },
+            {
+              "text": "Umwandlung menschlicher Körperzellen in kernlose Bakterienzellen.",
+              "reason": "Mitose erzeugt wieder identische eukaryotische Zellen mit Zellkern."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T7F3R3WCWHCQP6FM2XJ",
+          "slug": "b9-mitose-ablauf",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe den vereinfachten Ablauf der Mitose nach der Replikation und erkläre, warum beide Tochterzellen einer menschlichen Hautzelle wieder 46 Ein-Chromatid-Chromosomen tragen.",
+          "concept": "Verdichtung, Anordnung in der Zellmitte, Trennung der Schwesterchromatiden an die Pole und Teilung liefern je 46 gleiche Ein-Chromatid-Chromosomen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-zellzyklus-mitose",
+          "sample_solution": "Nach der Replikation in der Interphase liegen 46 Zwei-Chromatid-Chromosomen vor. Sie verdichten sich, die Kernhülle löst sich auf und alle 46 Chromosomen ordnen sich in der Zellmitte an. Anschließend zieht der Spindelapparat von jedem Chromosom je eine der beiden gleichen Schwesterchromatiden zu den beiden Zellpolen. Nach Neubildung zweier Kernhüllen und Durchschnürung der Zelle enthält jede Tochterzelle genau 46 Ein-Chromatid-Chromosomen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SMDRS3B3XQ9RB5YHFKN",
+      "atom_uri": "urn:zam:atom:01M8SN5SMDRS3B3XQ9RB5YHFKN",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-meiose",
+      "title": "Meiose und geschlechtliche Fortpflanzung",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-meiose",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SM3WE3AQZ4RW7H6P0BF",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T7SS4BMPG3H47JW1TTC",
+          "slug": "b9-meiose-chromosomenzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welchen Chromosomensatz enthalten reife menschliche Keimzellen nach abgeschlossener Meiose?",
+          "concept": "Einen haploiden Satz mit 23 einfachen Ein-Chromatid-Chromosomen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-meiose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen haploiden Satz mit 23 einfachen Ein-Chromatid-Chromosomen.",
+              "Einen verdoppelten Satz mit 92 Chromosomen für zwei Generationen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einen diploiden Satz mit 46 gepaarten Zwei-Chromatid-Chromosomen.",
+              "reason": "46 Chromosomen liegen in Körperzellen vor; Keimzellen werden auf 23 halbiert."
+            },
+            {
+              "text": "Nur ein einziges Gonosom ganz ohne die 22 menschlichen Autosomen.",
+              "reason": "Jede gesunde Keimzelle trägt einen vollständigen einfachen Satz aus 22 Autosomen plus 1 Gonosom."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T83MESKKDVMEDR7XRCS",
+          "slug": "b9-meiose-vielfalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie erzeugt die Meiose genetische Vielfalt unter Geschwistern?",
+          "concept": "Homologe mütterliche und väterliche Chromosomen verteilen sich zufällig.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-meiose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Homologe mütterliche und väterliche Chromosomen verteilen sich zufällig.",
+              "Alle Körperzellen kopieren immer exakt dieselben mütterlichen Gene."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Während der Mitose werden zufällig alle Autosomen weggelassen.",
+              "reason": "Das Weglassen ganzer Autosomen wäre eine schwere Fehlverteilung und nicht Teil der Mitose."
+            },
+            {
+              "text": "Jede Eizelle erhält bei der Teilung genau zwei identische Vatersätze.",
+              "reason": "Jede Keimzelle erhält zufällig gemischt jeweils ein Chromosom pro Paar."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T8DWX827TC9HA4KSAJ2",
+          "slug": "b9-meiose-prinzip",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Stelle Mitose und Meiose einander gegenüber und erkläre die doppelte biologische Bedeutung der Meiose für die geschlechtliche Fortpflanzung.",
+          "concept": "Mitose liefert 2 identische diploide Zellen; Meiose halbiert zu 4 haploiden Keimzellen (Konstanz nach Befruchtung) und mischt homologe Chromosomen neu.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-meiose",
+          "sample_solution": "Die Mitose trennt Schwesterchromatiden und erzeugt zwei genetisch identische diploide Körperzellen. Die Meiose trennt in der ersten Teilung ganze homologe Chromosomenpaare und in der zweiten Teilung die Chromatiden, sodass vier haploide Keimzellen entstehen. Sie verhindert ein Verdoppeln der Chromosomenzahl bei der Befruchtung und schafft durch zufällige Verteilung homologer Chromosomen sowie deren Vereinigung genetische Variabilität."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SMQA75AZD2G8KNN1MB6",
+      "atom_uri": "urn:zam:atom:01M8SN5SMQA75AZD2G8KNN1MB6",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-genommutationen",
+      "title": "Meiosefehler, Karyogramm und Phänotyp",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-genommutationen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SMDRS3B3XQ9RB5YHFKN",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T8Q8KWJMJCE6C3NZGZ9",
+          "slug": "b9-genommutation-ursache",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worauf geht eine Genommutation wie eine freie Trisomie 21 beim Menschen zurück?",
+          "concept": "Auf eine Fehlverteilung ganzer Chromosomen während der Meiose.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-genommutationen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf eine Fehlverteilung ganzer Chromosomen während der Meiose.",
+              "Auf fehlende Nahrungsaufnahme in den ersten Lebensjahren."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Auf eine bewusste Abschaltung des Zellzyklus nach der Geburt.",
+              "reason": "Trisomie 21 entsteht bereits vor der Befruchtung durch eine meiotische Fehlverteilung."
+            },
+            {
+              "text": "Auf eine Ansteckung über verunreinigte Lebensmittel in der Küche.",
+              "reason": "Chromosomenzahlen ändern sich nicht durch Bakterien oder Infektionen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T91BKANWMDMWAYWZYYB",
+          "slug": "b9-genommutation-phaenotyp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie grenzt man eine Genommutation wie Trisomie 21 fachlich von einer Krankheit ab?",
+          "concept": "Sie verändert Merkmale des Phänotyps, die selbst keine Krankheit sind.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-genommutationen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verändert Merkmale des Phänotyps, die selbst keine Krankheit sind.",
+              "Jeder abweichende Phänotyp gilt medizinisch immer als ansteckend."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Menschen mit Trisomie 21 tragen genau 44 statt 46 Chromosomen.",
+              "reason": "Bei Trisomie 21 liegen durch ein überzähliges Chromosom 21 insgesamt 47 Chromosomen vor."
+            },
+            {
+              "text": "Jede Veränderung des äußeren Erscheinungsbilds ist sofort tödlich.",
+              "reason": "Veränderungen des Phänotyps betreffen Merkmale; nur konkrete Begleitsymptome bedürfen Behandlung."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T9B7YZWDM9GRWCG8V7R",
+          "slug": "b9-genommutation-karyogramm",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre die Entstehung von Trisomie 21 anhand von Meiose und Karyogramm und begründe den Unterschied zwischen Phänotypänderung und Krankheit.",
+          "concept": "Nondisjunction in der Meiose führt zu 47 Chromosomen (3× Chromosom 21 im Karyogramm); körperliche Merkmale sind Teil des Phänotyps, nur Begleiterkrankungen werden behandelt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-genommutationen",
+          "sample_solution": "Trennen sich die zwei homologen Chromosomen 21 (oder Chromatiden) in der Meiose nicht, entsteht eine Keimzelle mit 24 Chromosomen. Nach der Befruchtung zeigt das Karyogramm 47 Chromosomen mit drei Kopien an Position 21. Daraus folgen bestimmte charakteristische Entwicklungs- und Körpermerkmale (Phänotyp), die an sich keine Krankheit darstellen; hiervon getrennt werden konkret behandelbare medizinische Begleitbefunde wie Herzfehler."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SN1YAYGVHWA1V6VJ454",
+      "atom_uri": "urn:zam:atom:01M8SN5SN1YAYGVHWA1V6VJ454",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-reproduktionsdiagnostik",
+      "title": "Pränatale Diagnostik und Präimplantationsdiagnostik bewerten",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-reproduktionsdiagnostik",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SMQA75AZD2G8KNN1MB6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5T9NDD1959TZRXMS07B5",
+          "slug": "b9-diagnostik-pnd-pid",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch unterscheidet sich Pränataldiagnostik (PND) grundsätzlich von der Präimplantationsdiagnostik (PID)?",
+          "concept": "PND untersucht in der bestehenden Schwangerschaft, PID vor dem Einsetzen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-reproduktionsdiagnostik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "PND untersucht in der bestehenden Schwangerschaft, PID vor dem Einsetzen.",
+              "PND verändert das Erbgut gezielt, PID misst nur die Augenfarbe."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "PND findet nur außerhalb des Körpers statt, PID immer im Schulalter.",
+              "reason": "Genau umgekehrt: PID setzt künstliche Befruchtung voraus und erfolgt vor Einpflanzung."
+            },
+            {
+              "text": "PND ist in Deutschland generell verboten, PID jederzeit frei verkäuflich.",
+              "reason": "PND wird in der Schwangerschaft angewandt, während PID streng gesetzlich begrenzt ist."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5T9ZQW8D5GDJ1CNXEA4E",
+          "slug": "b9-diagnostik-ethik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche ethische und soziale Sorge wird bei weitreichender pränataler Diagnostik besonders diskutiert?",
+          "concept": "Dass sozialer Druck auf Eltern steigt und Vielfalt abgewertet wird.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-reproduktionsdiagnostik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass sozialer Druck auf Eltern steigt und Vielfalt abgewertet wird.",
+              "Dass jedes Ultraschallbild automatisch die Blutgruppe verändert."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass durch Ultraschall die Zahl aller Autosomen schrumpft.",
+              "reason": "Ultraschall ändert keine Chromosomen; diskutiert werden ethische, soziale und psychische Folgen."
+            },
+            {
+              "text": "Dass alle Krankenhäuser dadurch keine Geburtshilfe mehr leisten.",
+              "reason": "Frühe Befunde helfen oft gezielt bei Geburtsvorbereitung, schaffen aber Gewissenskonflikte."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TA9H8X52D800Q8YV224",
+          "slug": "b9-diagnostik-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche medizinische Chancen sowie soziale und ethische Grenzen der Präimplantationsdiagnostik (PID) in Deutschland.",
+          "concept": "PID schützt stark belastete Paare vor schwersten Erbkrankheiten, berührt aber Embryonenschutz, Eingriffsbelastung und das Risiko genetischer Selektion.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-reproduktionsdiagnostik",
+          "sample_solution": "Medizinisch kann eine PID Paaren mit hohem genetischem Risiko für schwerwiegende Erbkrankheiten oder Totgeburten helfen, einen späten Schwangerschaftsabbruch zu vermeiden. Dagegen stehen die körperliche Belastung einer künstlichen Befruchtung, der moralische Schutzstatus des Embryos sowie die Sorge vor gesellschaftlicher Abwertung von Behinderung und Auswahl nach Wunschmerkmalen. Deshalb erlaubt Deutschland die PID nur als Ausnahme nach Ethikkommission."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SNBA3RTH5WS4P50315W",
+      "atom_uri": "urn:zam:atom:01M8SN5SNBA3RTH5WS4P50315W",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-gentechnik",
+      "title": "Gentechnik: Fremd-DNA einbauen und bewerten",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gentechnik",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SKFV8V47B4WKMB2DK1Q",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8SN5SJVT6VGAWYN0CRW26V5",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Genetik und Gentechnik",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TAKSAJ46KP310R89GF8",
+          "slug": "b9-gentechnik-prinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Funktion hat ein bakterielles Plasmid bei der gentechnischen Insulinherstellung?",
+          "concept": "Es transportiert die eingebaute Fremd-DNA als Genfähre ins Bakterium.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gentechnik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es transportiert die eingebaute Fremd-DNA als Genfähre ins Bakterium.",
+              "Es ersetzt alle Ribosomen und Aminosäuren innerhalb der Hefe."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es schneidet menschliche Hautzellen außerhalb des Labors klein.",
+              "reason": "Das Schneiden übernimmt ein Restriktionsenzym; das Plasmid dient als ringförmiger Träger."
+            },
+            {
+              "text": "Es verwandelt tierisches Schweineinsulin im Kühlschrank in Wasser.",
+              "reason": "Das Bakterium stellt mit dem eingebauten Gen selbst neues Humaninsulin her."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TAXX2MBFRGVVW964F31",
+          "slug": "b9-gentechnik-bewertung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum bewertet man Humaninsulin aus Bakterien meist anders als gentechnisch veränderte Nutzpflanzen auf offenen Feldern?",
+          "concept": "Im geschlossenen Bioreaktor bleibt die Ausbreitung in die Natur unterbunden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gentechnik",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im geschlossenen Bioreaktor bleibt die Ausbreitung in die Natur unterbunden.",
+              "Pflanzen enthalten überhaupt keine DNA und keine Proteine."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Humaninsulin weiterhin lebende menschliche Embryonen im Medikament enthält.",
+              "reason": "Das aufgereinigte Insulin besteht nur aus reinem Protein ohne Bakterien oder Zellen."
+            },
+            {
+              "text": "Weil auf dem freien Feld überhaupt keine Insekten oder Wildpflanzen vorkommen.",
+              "reason": "Gerade Pollenflug und Wirkungen auf Ökosysteme erschweren die Freilandbewertung."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TB7V4WHMA5D054TGQTK",
+          "slug": "b9-gentechnik-verfahren",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erläutere das prinzipielle Verfahren zum Einbau eines Fremdgens in Bakterien und nenne je zwei medizinische Chancen und mögliche Kritikpunkte der Gentechnik.",
+          "concept": "Gen und Plasmid werden mit Enzymen geschnitten, verknüpft, in Bakterien eingeschleust und über Marker selektiert; Chancen vs. Risiken je Einsatzbereich.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-gentechnik",
+          "sample_solution": "Aus einer menschlichen Zelle wird das Zielgen isoliert und wie ein bakterielles Plasmid mit demselben Schneideenzym geöffnet. Ein Verknüpfungsenzym fügt beide Teile zum neuen Plasmid zusammen, das in Bakterien eingebracht und über ein Markergen ausgewählt wird. Medizinisch entstehen reine Medikamente wie Insulin oder Impfstoffe ohne Allergierisiko; kritisch diskutiert werden unter anderem ökologische Folgen im Freiland, Patentabhängigkeiten und strikte Grenzen gegen Eingriffe in die menschliche Keimbahn."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SNNTCR69QTRGH4MBTRV",
+      "atom_uri": "urn:zam:atom:01M8SN5SNNTCR69QTRGH4MBTRV",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-evolutionsbelege",
+      "title": "Fossile Abstammungsreihen und Brückentiere",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsbelege",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SGNYA41ZG3GGR9TNXG9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TBHEZ83VQEP1V44NJF6",
+          "slug": "b9-evolution-brueckentier",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Eigenschaft macht den urzeitlichen Archaeopteryx zu einem berühmten Brückentier?",
+          "concept": "Er vereint Dinosauriermerkmale und Vogelmerkmale in einem Skelett.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsbelege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er vereint Dinosauriermerkmale und Vogelmerkmale in einem Skelett.",
+              "Er lebte nach allen modernen Singvögeln in der Neuzeit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er trägt weder Zähne noch Federn, sondern reine Fischkiemen.",
+              "reason": "Archaeopteryx trägt echte Zähne, Krallen und Knochenschwanz sowie echte Federn."
+            },
+            {
+              "text": "Er stammt aus der tiefsten Schicht ohne alle Knochenstrukturen.",
+              "reason": "Die Solnhofener Plattenkalke stammen aus dem Jura vor ca. 150 Mio. Jahren."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TBV14TGE704K2KHX3B0",
+          "slug": "b9-evolution-fossilreihe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was belegt eine zeitlich geordnete fossile Abstammungsreihe wie die Pferdeentwicklung?",
+          "concept": "Einen schrittweisen, langzeitlichen Wandel der Arten in der Erdgeschichte.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsbelege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen schrittweisen, langzeitlichen Wandel der Arten in der Erdgeschichte.",
+              "Dass alle heute lebenden Arten seit Beginn exakt unverändert blieben."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass jedes einzelne Tier zu Lebzeiten zusätzliche Zehen abwarf.",
+              "reason": "Veränderungen über Millionen Jahre sind stammesgeschichtliche Populationsprozesse."
+            },
+            {
+              "text": "Dass tiefe Gesteinsschichten immer jünger sind als obere Schichten.",
+              "reason": "In ungestörter Lagerung liegen die ältesten Ablagerungen ganz unten."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TC5TREN800H4SEK274V",
+          "slug": "b9-evolution-belege-zusammenfassung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre am Beispiel des Archaeopteryx und der Pferdereihe, wie Fossilien die Evolutionstheorie als empirisch gestütztes naturwissenschaftliches Wissen absichern.",
+          "concept": "Zeitlich passende Brückentiere mit Merkmalsmosaik und schrittweise angepasste Fossilreihen belegen kontinuierliche Entwicklung statt starrer Arten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsbelege",
+          "sample_solution": "In der geologischen Schichtenabfolge treten ältere Ausgangsformen unten, Übergangsformen dazwischen und moderne Formen oben auf. Archaeopteryx kombiniert im Jura Zähne, Handkrallen und Knochenschwanz kleiner Raubdinosaurier mit Federn und Gabelbein der Vögel. Die Pferdereihe zeigt parallel zum Klimawandel vom Wald zur Steppe die Umbildung vom mehrzehigen Laubfresser zum einzehigen Steppenläufer und stützt damit die Evolutionstheorie empirisch."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SNZTHV8GR868SCBS1D3",
+      "atom_uri": "urn:zam:atom:01M8SN5SNZTHV8GR868SCBS1D3",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-evolutionsfaktoren",
+      "title": "Erweiterte Evolutionstheorie: Variabilität und Selektion",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsfaktoren",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SMDRS3B3XQ9RB5YHFKN",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8SN5SNNTCR69QTRGH4MBTRV",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TCFKA4A3NC0MVPEKCHE",
+          "slug": "b9-selektion-prinzip",
+          "replaces": [
+            "01K8GAE0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was beschreibt die natürliche Selektion nach der erweiterten Evolutionstheorie?",
+          "concept": "Besser angepasste Individuen überleben häufiger und zeugen mehr Nachkommen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Besser angepasste Individuen überleben häufiger und zeugen mehr Nachkommen.",
+              "Einzelne Lebewesen verändern ihre Gene bewusst bei plötzlichem Umweltwandel."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Individuen passen ihre DNA willentlich direkt an neue Umweltreize an.",
+              "reason": "Mutationen entstehen ungerichtet; einzelne Tiere ändern ihr Erbgut nicht gezielt."
+            },
+            {
+              "text": "Alle Varianten einer Population bekommen immer genau gleich viele Kinder.",
+              "reason": "Gerade Unterschiede im Überlebens- und Fortpflanzungserfolg bilden die Selektion."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TCSG3PY58H1CW2Q4QTV",
+          "slug": "b9-evolution-variabilitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Prozesse erzeugen die erbliche Ausgangsvielfalt (Variabilität) in einer Population?",
+          "concept": "Zufällige Mutationen sowie Neukombination bei Meiose und Befruchtung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsfaktoren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zufällige Mutationen sowie Neukombination bei Meiose und Befruchtung.",
+              "Gezielte Muskeltrainingserfolge während des gesamten Lebens der Eltern."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Reine Körperübungen ohne Veränderung der DNA in den Keimzellen.",
+              "reason": "Zu Lebzeiten erworbene Merkmale verändern das Erbgut der Keimzellen nicht."
+            },
+            {
+              "text": "Ausschließlich ungeschlechtliche Zellteilungen durch Mitose.",
+              "reason": "Reine Mitose erzeugt identische Klone ohne genetische Neukombination."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TD3T2FRACZNRABTKCKW",
+          "slug": "b9-evolution-entstehung-art",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre über mehrere Generationen hinweg, wie sich auf dunkler Vulkanasche in einer gemischten Käferpopulation eine dunkle Tarnfarbe durchsetzt, und weise dabei eine Fehlvorstellung nach Lamarck zurück.",
+          "concept": "Aus bereits vorhandener zufälliger Variabilität selektieren Fressfeinde über höheren Fortpflanzungserfolg dunkle Varianten; Tiere färben sich nicht selbst.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-evolutionsfaktoren",
+          "sample_solution": "Durch zufällige Mutationen und geschlechtliche Rekombination existieren bereits zu Beginn neben vielen hellen auch wenige dunkle Käfer in der Population. Auf dunkler Asche werden auffällige helle Tiere leichter von Vögeln erbeutet, während dunklere Käfer öfter überleben und mehr Nachkommen mit der dunklen Erbanlage zeugen. Über Generationen nimmt so der Anteil dunkler Tiere zu – nicht weil einzelne Käfer sich aus eigenem Antrieb dunkel gefärbt hätten."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SP9NYRG1W0M9ZCD2YAT",
+      "atom_uri": "urn:zam:atom:01M8SN5SP9NYRG1W0M9ZCD2YAT",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-selektionsvorteil",
+      "title": "Angepasstheit an biotische und abiotische Faktoren",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-selektionsvorteil",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SNZTHV8GR868SCBS1D3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TDDD2CJMBQQA317105K",
+          "slug": "b9-selektionsvorteil-relativ",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum bleibt ein körperliches Merkmal wie weißes Winterfell nicht unter allen Bedingungen ein Selektionsvorteil?",
+          "concept": "Weil der Vorteil immer von den aktuellen Umweltfaktoren abhängt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-selektionsvorteil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil der Vorteil immer von den aktuellen Umweltfaktoren abhängt.",
+              "Weil sich jede Tarnfarbe bei allen Tieren nach zwei Jahren auflöst."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil alle abiotischen Faktoren auf der Erde ständig völlig identisch bleiben.",
+              "reason": "Klima, Schneedecke oder Untergrund verändern sich und kehren Vor- in Nachteile um."
+            },
+            {
+              "text": "Weil weiße Tiere in schneearmen Wäldern noch unsichtbarer wirken.",
+              "reason": "Auf braunem Waldboden ohne Schnee fällt weißes Fell Fressfeinden besonders auf."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TDQ85150SVQ3ASF0JRG",
+          "slug": "b9-selektionsvorteil-faktoren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Faktor gehört zu den abiotischen Selektionsfaktoren eines Lebensraums?",
+          "concept": "Lang anhaltender starker Wind oder extreme Trockenheit.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-selektionsvorteil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Lang anhaltender starker Wind oder extreme Trockenheit.",
+              "Die Jagd durch insektenfressende Singvögel oder Parasiten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beutesuchende Vögel und blutsaugende Parasiten im Lebensraum.",
+              "reason": "Lebende Einflüsse wie Räuber oder Parasiten sind biotische Umweltfaktoren."
+            },
+            {
+              "text": "Die Konkurrenz zwischen zwei Käferarten um dieselben Blüten.",
+              "reason": "Wechselwirkungen zwischen Organismen zählen zu den biotischen Faktoren."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TE1S42DCCSA4M6M26HM",
+          "slug": "b9-selektionsvorteil-umwelt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre am Beispiel der Wachsschicht von Wüstenkäfern (abiotisch) und der Nachahmung wespenartiger Warntracht (biotisch), was »Angepasstheit als Selektionsvorteil« bedeutet.",
+          "concept": "Beide erblichen Merkmale erhöhen in genau diesem Umfeld Überleben und Fortpflanzung, können bei Umweltwechsel aber bedeutungslos werden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-selektionsvorteil",
+          "sample_solution": "Eine dicke Wachsschicht mindert Wasserverlust gegen den abiotischen Faktor Trockenheit und sichert Überleben in der Wüste. Eine Wespen-Warntracht schützt gegen den biotischen Faktor erfahrener Fressfeinde. In beiden Fällen handelt es sich um erbliche Varianten, die in genau dieser Umwelt einen Selektionsvorteil bringen, also im Durchschnitt zu mehr Nachkommen führen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SPK6R91YX9XGBVJJTDD",
+      "atom_uri": "urn:zam:atom:01M8SN5SPK6R91YX9XGBVJJTDD",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-isolation-artbildung",
+      "title": "Geographische Isolation und Entstehung der Artenvielfalt",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-isolation-artbildung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SP9NYRG1W0M9ZCD2YAT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb4",
+          "topic_title": "Evolution"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Evolution",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TEBS97K2Z7X8H5NK431",
+          "slug": "b9-isolation-genfluss",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche unmittelbare Wirkung hat eine geographische Barriere wie ein Meer oder Hochgebirge auf zwei Teilpopulationen?",
+          "concept": "Sie unterbricht den Genfluss zwischen beiden Teilgruppen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-isolation-artbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie unterbricht den Genfluss zwischen beiden Teilgruppen.",
+              "Sie erzwingt bei beiden Teilpopulationen sofort exakt identische Mutationen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verbindet beide Teilpopulationen noch enger zur schnellen Paarung.",
+              "reason": "Räumliche Trennung verhindert gerade die gegenseitige Fortpflanzung."
+            },
+            {
+              "text": "Sie löscht innerhalb eines einzigen Sommers die gesamte genetische Vielfalt.",
+              "reason": "Die Gruppen trennen sich im Genfluss und evolvieren danach unabhängig weiter."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TEN9RVSGMDX5DYT3J25",
+          "slug": "b9-isolation-art",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennt man nach langer geographischer Trennung, dass zwei getrennte Arten entstanden sind?",
+          "concept": "Sie bringen auch bei erneutem Kontakt keine fruchtbaren Nachkommen hervor.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-isolation-artbildung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie bringen auch bei erneutem Kontakt keine fruchtbaren Nachkommen hervor.",
+              "Sie unterscheiden sich lediglich in der Größe eines einzelnen Blattflecks."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie leben einfach nur ein Wochenende lang in zwei getrennten Käfigen.",
+              "reason": "Eine bloß räumliche Trennung schafft noch keine dauerhafte Fortpflanzungsschranke."
+            },
+            {
+              "text": "Sie fressen exakt dasselbe Gras und paaren sich ohne Einschränkung.",
+              "reason": "Freie, fruchtbare Paarung bei Kontakt zeigt, dass sie noch derselben Art angehören."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TEZFEN4QD3XKD8N2AYS",
+          "slug": "b9-isolation-vielfalt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Leite Schritt für Schritt her, wie aus einer Festlandart über geographische Isolation auf mehreren Inseln biologische Artenvielfalt entstehen kann.",
+          "concept": "Räumliche Barrieren stoppen Genfluss; unabhängige Mutationen und verschiedene Inselselektion führen zu dauerhaften Fortpflanzungsschranken.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-isolation-artbildung",
+          "sample_solution": "Gelangen Gründerindividuen auf isolierte Inseln, unterbricht das Meer den Genfluss zum Festland und zwischen den Inseln. In jeder Teilpopulation entstehen eigene zufällige Mutationen, und abweichende Nahrung oder Räuber wirken als unterschiedliche Selektionsdrücke. Nach vielen tausend Generationen weichen Körperbau, Verhalten oder Paarungssignale so stark ab, dass keine fruchtbare Kreuzung mehr stattfindet – aus einer Stammart entstehen mehrere eigenständige Arten."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SPXZ0NTV15QPAAN0B6V",
+      "atom_uri": "urn:zam:atom:01M8SN5SPXZ0NTV15QPAAN0B6V",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-skelett-bewegung",
+      "title": "Außenskelett, Innenskelett und Hydroskelett",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-skelett-bewegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SNZTHV8GR868SCBS1D3",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TF9WVHKHEPA9N3AP3F2",
+          "slug": "b9-skelett-insekt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo setzen bei einem Insekt die Muskeln an und woraus besteht sein Stützpanzer?",
+          "concept": "Die Muskeln sitzen innen an einem gegliederten Außenskelett aus Chitin.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-skelett-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Muskeln sitzen innen an einem gegliederten Außenskelett aus Chitin.",
+              "Die Muskeln sitzen außen um ein mitwachsendes Innenskelett aus Knochen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Muskeln sitzen außen rund um weiche, lebende Wirbelknochen.",
+              "reason": "Äußere Muskelansätze am Knochen kennzeichnen Wirbeltiere, nicht Insekten."
+            },
+            {
+              "text": "Die Muskeln drücken lediglich auf flüssigkeitsgefüllte Kammern ohne Chitin.",
+              "reason": "Ein flüssigkeitsgefülltes Hydroskelett findet sich bei Ringelwürmern wie dem Regenwurm."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TFK1PHPF1ST7X748WEW",
+          "slug": "b9-skelett-regenwurm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie arbeitet das Hydroskelett des Regenwurms beim Vorwärtskriechen im Boden?",
+          "concept": "Ring- und Längsmuskeln drücken abwechselnd gegen Kammerflüssigkeit plus Borsten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-skelett-bewegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ring- und Längsmuskeln drücken abwechselnd gegen Kammerflüssigkeit plus Borsten.",
+              "Ein inneres knöchernes Rückgrat schiebt den Wurm mit vier Laufbeinen an."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sechs Chitinglieder an der Brust hebeln den Wurmkörper schrittweise voran.",
+              "reason": "Sechs Chitinbeine besitzen Insekten; Regenwürmer sind beinlos und weich."
+            },
+            {
+              "text": "Starre Kalkknochen wachsen in den Segmenten täglich um zwei Zentimeter mit.",
+              "reason": "Regenwürmer besitzen keine Knochen, sondern flüssigkeitsgefüllte Polster."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TFXBVZ2QV8H70FVQ54Z",
+          "slug": "b9-skelett-vergleich-evolution",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Chitin-Außenskelett (Insekt), Innenskelett (Wirbeltier) und Hydroskelett (Regenwurm) hinsichtlich Muskelansatz, Wachstum und Angepasstheit an den Lebensraum.",
+          "concept": "Insekten tragen Muskeln im häutungsnötigen Chitinpanzer (Verdunstungsschutz); Wirbeltiere außen am mitwachsenden Knochen; Würmer nutzen Flüssigkeitsdruck im Boden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-skelett-bewegung",
+          "sample_solution": "Beim Insekt bietet das gegliederte Chitin-Außenskelett samt Wachsschicht mechanischen Schutz und Verdunstungsschutz bei kleiner Masse; die innen liegenden Muskeln wirken über günstige Hebel, erfordern aber regelmäßige Häutungen. Das lebende Innenskelett der Wirbeltiere wächst kontinuierlich mit und trägt große Körper. Der Regenwurm verzichtet auf feste Teile und schiebt sich per Ring- und Längsmuskeln gegen sein flüssiges Hydroskelett samt Bodenborsten durch enge Erdröhren."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SQ7N3YTWJGPK9PP5D38",
+      "atom_uri": "urn:zam:atom:01M8SN5SQ7N3YTWJGPK9PP5D38",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-fortbewegung-lebensraeume",
+      "title": "Fortbewegung von Insekten an Land, in der Luft und im Wasser",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortbewegung-lebensraeume",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SPXZ0NTV15QPAAN0B6V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TG7K43X0AW9E6B10H1V",
+          "slug": "b9-fortbewegung-koerperbau",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "An welchem Körperabschnitt sitzen bei jedem Insekt alle sechs Beine und die Flügel?",
+          "concept": "An den drei Brustsegmenten zwischen Kopf und Hinterleib.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortbewegung-lebensraeume",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An den drei Brustsegmenten zwischen Kopf und Hinterleib.",
+              "Gleichmäßig verteilt an allen Ringen des langen Hinterleibs."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Direkt rund um den Kopf hinter den Facettenaugen und Mundteilen.",
+              "reason": "Am Kopf sitzen Augen, Fühler und Mundwerkzeuge; die Bewegungsorgane trägt der Thorax."
+            },
+            {
+              "text": "Ausschließlich an den beiden letzten Segmenten des Hinterleibs.",
+              "reason": "Der Hinterleib enthält Verdauung, Atmung und Fortpflanzungsorgane ohne Laufbeine."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TGHYG97RW44HFJ79B7F",
+          "slug": "b9-fortbewegung-beintypen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch wird das Hinterbein des Gelbrandkäfers zum wirksamen Schwimmbein?",
+          "concept": "Durch eine abgeflachte Form mit beim Rückstoß spreizenden Borstensäumen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortbewegung-lebensraeume",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch eine abgeflachte Form mit beim Rückstoß spreizenden Borstensäumen.",
+              "Durch schaufelartige Grabzähne ohne jedes Gelenk im Bein."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch stark verlängerte Oberschenkel für mehrere Meter weite Sprünge.",
+              "reason": "Verdickte Sprungschenkel kennzeichnen Heuschrecken an Land, nicht Gelbrandkäfer."
+            },
+            {
+              "text": "Durch Pollenkörbchen zum Einsammeln von trockenem Blütenstaub.",
+              "reason": "Sammelbeine mit Pollenkörbchen nutzt die Honigbiene beim Blütenbesuch."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TGVVVG63YRJYCZ0X5MT",
+          "slug": "b9-fortbewegung-dreibeingang",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe anhand von vier einheimischen Insektenbeispielen die Anpassung von Beinen und Flügeln an Land, Boden, Wasser und Luft und erkläre den Vorteil des Dreibeingangs.",
+          "concept": "Lauf-, Grab-, Sprung-, Sammel- und Schwimmbeine sowie Thoraxflügel erschließen alle Lebensräume; drei aufgesetzte Beine bilden stets ein stabiles Stützdreieck.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortbewegung-lebensraeume",
+          "sample_solution": "Aus demselben gegliederten Insektenbein entstanden spezialisierte Werkzeuge: schlanke Laufbeine beim Goldlaufkäfer (im stabilen Dreibeingang ruht der Schwerpunkt immer über einem Dreieck aus drei Beinen), kräftige Sprungschenkel bei der Heuschrecke, breite Grabeschaufeln bei der Maulwurfsgrille und borstenbesetzte Ruderbeine beim Gelbrandkäfer. Zusätzlich erschließen zwei Thoraxflügelpaare – etwa bei Libellen oder Bienen – als einzige Wirbellosengruppe den aktiven Flug."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SQHCVCNKSH8TAKXC9TM",
+      "atom_uri": "urn:zam:atom:01M8SN5SQHCVCNKSH8TAKXC9TM",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-stofftransport-atmung",
+      "title": "Tracheensystem, offener Kreislauf und Hautatmung",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-stofftransport-atmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SQ7N3YTWJGPK9PP5D38",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TH54P9J2EW045HR8G0P",
+          "slug": "b9-stofftransport-tracheen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gelangt bei einer Hummel oder einem Käfer der Sauerstoff direkt bis in die Muskelzellen?",
+          "concept": "Als Luft über seitliche Atemöffnungen und verzweigte Tracheen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-stofftransport-atmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Luft über seitliche Atemöffnungen und verzweigte Tracheen.",
+              "Gebunden an rotes Hämoglobin in geschlossenen Kapillaren einer Lunge."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Über eine stets schleimig-feuchte Hautoberfläche ins geschlossene Blut.",
+              "reason": "Feuchte Hautatmung mit geschlossenem Kreislauf findet sich beim Regenwurm."
+            },
+            {
+              "text": "Über den offenen Blutkreislauf direkt aus dem Verdauungsdarm.",
+              "reason": "Die Hämolymphe des offenen Insektenkreislaufs verteilt Nährstoffe, keinen Sauerstoff."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5THFT2SBPCEQ7E4TCSW8",
+          "slug": "b9-stofftransport-kreislauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheidet sich das Kreislaufsystem des Regenwurms von dem eines Insekts?",
+          "concept": "Der Regenwurm hat geschlossene Blutgefäße, das Insekt einen offenen Kreislauf.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-stofftransport-atmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Regenwurm hat geschlossene Blutgefäße, das Insekt einen offenen Kreislauf.",
+              "Der Regenwurm besitzt Tracheenröhren, das Insekt ein geschlossenes Herz."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beide Tiergruppen transportieren Sauerstoff durch farblose Luft im Blut.",
+              "reason": "Regenwurmblut enthält rotes Hämoglobin; Insekten nutzen gasgefüllte Tracheen."
+            },
+            {
+              "text": "Nur Insekten atmen über feuchte Haut und tragen kein Rückengefäß.",
+              "reason": "Insekten besitzen gerade eine feste Chitinhaut mit Tracheen und ein Rückengefäß."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5THS72BY27QKRKFWRJCE",
+          "slug": "b9-stofftransport-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Atmung und Stofftransport von Insekt, Regenwurm und Wirbeltier und erkläre, warum Tracheen die Körpergröße von Landinsekten begrenzen.",
+          "concept": "Insekten trennen Tracheen-Gasweg und offenen Nährstoffkreislauf; Regenwurm (Haut) und Wirbeltier (Lunge/Kieme) nutzen geschlossene Blutkreisläufe; lange Diffusionswege bremsen Rieseninsekten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-stofftransport-atmung",
+          "sample_solution": "Bei Wirbeltieren (Lunge/Kieme) und Regenwurm (feuchte Hautatmung) nimmt rotes Blut in einem geschlossenen Gefäßnetz den Sauerstoff auf und transportiert ihn zusammen mit Nährstoffen. Bei Insekten verteilt die Hämolymphe im offenen Kreislauf Nährstoffe und Hormone, während feinste Luftröhrchen (Tracheen) gasförmigen Sauerstoff direkt an jede Zelle liefern. Da Diffusion nur über kurze Strecken effizient arbeitet, würden sehr große Insekten nicht mehr ausreichend mit Sauerstoff versorgt."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SQV3722YGCKBJDNC969",
+      "atom_uri": "urn:zam:atom:01M8SN5SQV3722YGCKBJDNC969",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-mundwerkzeuge",
+      "title": "Mundwerkzeuge der Insekten und Bedeutung für den Menschen",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mundwerkzeuge",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SQ7N3YTWJGPK9PP5D38",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TJ3AE1FHZW3K4RTZCWN",
+          "slug": "b9-mundwerkzeuge-typen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche angepassten Mundwerkzeuge nutzt ein Schmetterling zur Nahrungsaufnahme an Blüten?",
+          "concept": "Einen langen, aus den Unterkiefern gebildeten einrollbaren Saugrüssel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mundwerkzeuge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen langen, aus den Unterkiefern gebildeten einrollbaren Saugrüssel.",
+              "Kräftige beißend-kauende Zangenkiefer für hartes Kiefernholz."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Stechend-saugende Stechborsten zum Anstechen von Blutgefäßen.",
+              "reason": "Stechend-saugende Mundwerkzeuge besitzen etwa Stechmücken, Blattläuse und Wanzen."
+            },
+            {
+              "text": "Beißende Mandibeln zum Zerkleinern fester Käfer und Grashalme.",
+              "reason": "Beißend-kauende Kiefer finden sich bei Laufkäfern, Heuschrecken und Raupen."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TJDXT70GD4PDQW16FJT",
+          "slug": "b9-mundwerkzeuge-folgen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche positive ökologische Leistung erbringen Insekten beim Nutzen verschiedener Nahrungsquellen besonders für Menschen?",
+          "concept": "Die Bestäubung von Nutzpflanzen und die Zersetzung organischer Abfälle.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mundwerkzeuge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bestäubung von Nutzpflanzen und die Zersetzung organischer Abfälle.",
+              "Die gezielte Übertragung von Malariaerregern auf landwirtschaftliche Felder."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die rasche Vermehrung von Ernteschädlingen auf großen Maisäckern.",
+              "reason": "Erntefraß in Monokulturen zählt zu den negativen Nahrungskonkurrenzen."
+            },
+            {
+              "text": "Das vollständige Abdichten und Verdichten von feuchten Waldböden.",
+              "reason": "Insekten und Destruenten lockern vielmehr Streu und fördern fruchtbaren Boden."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TJQP08DC09Z086VCSN5",
+          "slug": "b9-mundwerkzeuge-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ordne vier verschiedene Mundwerkzeugtypen je einer Nahrungsquelle und Tiergruppe zu und beurteile die positiven wie negativen Folgen für den Menschen.",
+          "concept": "Beißend-kauend, leckend-saugend, stechend-saugend und Rollrüssel erschließen verschiedene Nahrung; Folgen reichen von Bestäubung und Zersetzung bis Ernteschaden und Krankheitsübertragung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-mundwerkzeuge",
+          "sample_solution": "Aus denselben Grundteilen (Ober- und Unterkiefer, Lippen) entstanden beißend-kauende Mundwerkzeuge (Heuschrecke/Käfer für feste Pflanzen oder Beute), leckend-saugende (Honigbiene für Nektar und Wachs), stechend-saugende (Mücke/Blattlaus für Blut oder Pflanzensaft) und saugende Rollrüssel (Schmetterling für tiefe Blüten). Für den Menschen sind Bestäuber und Destruenten unverzichtbar; Blutsauger können jedoch Krankheiten übertragen, und Pflanzenfresser in Monokulturen zu Ernteausfällen führen."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SR580E9F0HF3EEYAX3W",
+      "atom_uri": "urn:zam:atom:01M8SN5SR580E9F0HF3EEYAX3W",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-fortpflanzung-metamorphose",
+      "title": "Fortpflanzung, Häutung und Metamorphose",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortpflanzung-metamorphose",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SPXZ0NTV15QPAAN0B6V",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TK1AT9DYRRXTC7X0QNM",
+          "slug": "b9-metamorphose-unterschied",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet die vollkommene von der allmählichen Verwandlung bei Insekten?",
+          "concept": "Nur bei der vollkommenen Verwandlung liegt zwischen Larve und Vollinsekt eine Puppe.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortpflanzung-metamorphose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur bei der vollkommenen Verwandlung liegt zwischen Larve und Vollinsekt eine Puppe.",
+              "Nur bei der allmählichen Verwandlung müssen sich die Larven häuten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bei der allmählichen Verwandlung schlüpft aus dem Ei eine unbewegliche Puppe.",
+              "reason": "Die Puppenruhe kennzeichnet gerade die vollkommene Verwandlung (z. B. Falter, Käfer)."
+            },
+            {
+              "text": "Bei der vollkommenen Verwandlung frisst die Larve genau dasselbe wie der Falter.",
+              "reason": "Raupe und Schmetterling nutzen meist ganz verschiedene Nahrung und vermeiden Konkurrenz."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TKBWJRY99PQZ8H9PG76",
+          "slug": "b9-fortpflanzung-hormone",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie steuern Häutungs- und Juvenilhormon den Übergang zur Schmetterlingspuppe?",
+          "concept": "Häutungshormon wirkt bei stark gesunkenem Juvenilhormon-Spiegel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortpflanzung-metamorphose",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Häutungshormon wirkt bei stark gesunkenem Juvenilhormon-Spiegel.",
+              "Eine große Menge Juvenilhormon löst sofort die Geschlechtsreife aus."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Juvenilhormon muss dafür auf den höchsten Wert seines Lebens steigen.",
+              "reason": "Hohes Juvenilhormon hält die Larve im Raupenstadium; erst sein Absinken erlaubt die Puppe."
+            },
+            {
+              "text": "Das Häutungshormon wird dabei vollständig ausgeschaltet und blockiert.",
+              "reason": "Ohne einen Schub an Häutungshormon erfolgt gar keine Häutung zur Puppe."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TKNTCEKE2AEKAHBFP17",
+          "slug": "b9-fortpflanzung-vielfalt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche zweigeschlechtliche Fortpflanzung, Parthenogenese (Blattlaus), Zwittrigkeit (Regenwurm) und Knospung (Süßwasserpolyp) hinsichtlich ihres evolutionären Nutzens.",
+          "concept": "Zweigeschlechtlichkeit und Zwittertausch sichern Neukombination; Parthenogenese und Knospung erlauben blitzschnelle Ausbreitung ohne Partnersuche.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-fortpflanzung-metamorphose",
+          "sample_solution": "Zweigeschlechtliche Fortpflanzung bei Insekten und Wirbeltieren kombiniert mütterliche und väterliche Erbanlagen neu und stärkt die Anpassungsfähigkeit. Auch zwittrige Regenwürmer tauschen bei der Paarung Spermien aus und mischen Gene. Dagegen erlauben eingeschlechtliche Parthenogenese (bei Sommer-Blattläusen) sowie ungeschlechtliche Knospung (bei Hydra) einem einzelnen Tier eine rasante Besiedlung günstiger Lebensräume ohne Partnersuche."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SRF4NVZGBMNVRGGEM5T",
+      "atom_uri": "urn:zam:atom:01M8SN5SRF4NVZGBMNVRGGEM5T",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-nerven-sinne-kommunikation",
+      "title": "Strickleiternervensystem, Facettenauge und Kommunikation",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-nerven-sinne-kommunikation",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SR580E9F0HF3EEYAX3W",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb5",
+          "topic_title": "Vielfalt der Wirbellosen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TKZV1NJNKZJRYCNVR2M",
+          "slug": "b9-nerven-strickleiter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo verläuft das Strickleiternervensystem bei Insekten und Ringelwürmern im Unterschied zum Wirbeltier?",
+          "concept": "Auf der Bauchseite mit segmentweisen Nervenknoten und Kopfzentralisation.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-nerven-sinne-kommunikation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Bauchseite mit segmentweisen Nervenknoten und Kopfzentralisation.",
+              "Als geschlossenes Rückenmark ausschließlich entlang der Rückenflügel."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch die Rückenwirbelsäule vom großen Schädel bis zur Schwanzspitze.",
+              "reason": "Ein rückenseitiges Zentralnervensystem in Schädel und Wirbelsäule haben nur Wirbeltiere."
+            },
+            {
+              "text": "Als einzelne dicke Nervenröhre innerhalb der äußeren Wachsschicht.",
+              "reason": "Ganglien und Längsstränge liegen gut geschützt bauchseitig im Körperinneren."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TM9ME3143N685PYC2E3",
+          "slug": "b9-sinne-bienenauge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheidet sich das Farbensehen einer Honigbiene mit Facettenauge vom Menschenauge?",
+          "concept": "Bienen sehen UV-Licht sehr gut, nehmen aber reines Rot kaum wahr.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-nerven-sinne-kommunikation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bienen sehen UV-Licht sehr gut, nehmen aber reines Rot kaum wahr.",
+              "Bienen sehen mit beweglicher Augenlinse nur tiefes Rot auf weite Ferne."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bienen besitzen zwei große Linsenaugen ohne einzelne Ommatidien.",
+              "reason": "Insekten besitzen Facettenaugen aus hunderten bis tausenden Einzelaugen."
+            },
+            {
+              "text": "Bienen nehmen höchstens fünf Bilder pro Sekunde stark unscharf wahr.",
+              "reason": "Facettenaugen erreichen über 200 Bilder pro Sekunde und erkennen Bewegungen extrem schnell."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TMK1PWCJMJR7ES8P294",
+          "slug": "b9-kommunikation-signale",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Unterscheide Mimese, Mimikry, Warnen, Pheromone und den Schwänzeltanz anhand ihrer Signalart und biologischen Funktion bei Insekten.",
+          "concept": "Mimese tarnt durch Umgebungsgleichheit, Mimikry ahmt Wehrhafte nach, Pheromone locken chemisch, und der taktile Schwänzeltanz steuert den Bienenstaat.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-nerven-sinne-kommunikation",
+          "sample_solution": "Bei der Mimese ahmen Insekten wie Stabheuschrecken Zweige oder Blätter optisch zur Tarnung nach; bei der Mimikry übernimmt eine harmlose Schwebfliege das gelb-schwarze Warnsignal einer wehrhaften Wespe. Chemische Pheromone locken Partner über große Distanzen oder lösen Alarm im Stock aus. Im dunklen Bienenstock übermittelt der taktile und akustische Schwänzeltanz Nahrungsrichtung und Entfernung und bildet so die Grundlage der Staatenbildung."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SRSDGADY6SNTJP4HXM2",
+      "atom_uri": "urn:zam:atom:01M8SN5SRSDGADY6SNTJP4HXM2",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-boden-biotop",
+      "title": "Boden untersuchen: Horizonte, Korngröße und Wasserkapazität",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-boden-biotop",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SFQ9REC2TM8R005K9GY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TMXCSAFF862H02VQY5X",
+          "slug": "b9-boden-korngroesse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum hält ein ausgewogener Lehmboden pflanzenverfügbares Wasser besser als reiner Sandboden?",
+          "concept": "Seine feineren Mittelporen speichern Wasser bei gleichzeitig guter Belüftung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-boden-biotop",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seine feineren Mittelporen speichern Wasser bei gleichzeitig guter Belüftung.",
+              "Seine besonders groben Körner lassen jedes Wasser sofort nach unten ablaufen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Seine steinharte Versiegelung lässt überhaupt keine Feuchtigkeit einsickern.",
+              "reason": "Versiegelung verhindert Versickerung komplett; Lehm bleibt offenporig und krümelig."
+            },
+            {
+              "text": "Er besteht zu hundert Prozent aus reinem grobem Quarzsand.",
+              "reason": "Lehm ist gerade eine günstige Mischung aus Sand, Schluff und feinem Ton."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TN774E5ZT7X1HNXCQSE",
+          "slug": "b9-boden-horizont",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Bodenhorizont enthält im ungestörten Waldprofil den meisten Humus und die meisten Bodentiere?",
+          "concept": "Die oberste Zone aus Streuschicht und dunklem Oberboden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-boden-biotop",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die oberste Zone aus Streuschicht und dunklem Oberboden.",
+              "Das unverwitterte Ausgangsgestein ganz tief unten (C-Horizont)."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die unterste felsige Gesteinsschicht weit unter den Baumwurzeln.",
+              "reason": "Im C-Horizont fehlen organisches Falllaub und ausreichend Sauerstoff weitgehend."
+            },
+            {
+              "text": "Eine von Grundwasser überschwemmte reine Kiesschicht ohne Pflanzen.",
+              "reason": "Die lebendige Biozönose konzentriert sich in der humus- und sauerstoffreichen Oberzone."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TNHGHSST5BC4EQ6JQ8T",
+          "slug": "b9-boden-untersuchung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erläutere, wie man im Unterricht Korngröße und Wasserkapazität zweier Bodenproben vergleichend untersucht und welche Bedeutung das Porenverhältnis für Wurzeln hat.",
+          "concept": "Gleiche Trockenproben mit definierter Wassermenge durchspülen und Differenz messen; Mittelporen liefern Wasser, Grobporen Luft.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-boden-biotop",
+          "sample_solution": "Zur Prüfung der Wasserkapazität wiegt man gleich schwere getrocknete Proben aus Sand, Lehm oder Ton in identische Filtertrichter ein, gießt oben exakt 100 ml Wasser auf und misst das abgetropfte Volumen; die Differenz ist das gespeicherte Wasser. Grobporen des Sandes leiten Wasser rasch ab und belüften gut, während die Mischung im Lehm reichlich wurzelverfügbares Wasser und Luft zugleich bereithält."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SS3SN3VVDEH7CZT22HK",
+      "atom_uri": "urn:zam:atom:01M8SN5SS3SN3VVDEH7CZT22HK",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-humus-kohlenstoff",
+      "title": "Nahrungsnetz, Humusbildung und Kohlenstoffatomkreislauf",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-humus-kohlenstoff",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SRSDGADY6SNTJP4HXM2",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8SN5SHK1Z3GCBAN7JBDZ9QS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TNVMZT6J0PY60465DES",
+          "slug": "b9-humus-mineralisierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich Humusbildung und Mineralisierung bei der Zersetzung von Laub?",
+          "concept": "Humusbildung bildet komplexe organische Bodenstoffe; Mineralisierung setzt Mineralsalze und CO₂ frei.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-humus-kohlenstoff",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Humusbildung bildet komplexe organische Bodenstoffe; Mineralisierung setzt Mineralsalze und CO₂ frei.",
+              "Bei der Mineralisierung entstehen völlig neue lebende Regenwürmer aus Steinen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Humusbildung wandelt Steine in Metall um; Mineralisierung friert Wasser ein.",
+              "reason": "Humusbildung erzeugt dunkle organische Speicherstoffe; Mineralisierung zerlegt sie zu Nährsalzen."
+            },
+            {
+              "text": "Beide Vorgänge laufen ausschließlich durch Sonnenlicht ohne Bakterien ab.",
+              "reason": "Ohne Destruenten wie Regenwürmer, Pilze und Bakterien bleiben Blätter unzersetzt."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TP5E277GQN9VCPB050F",
+          "slug": "b9-kohlenstoff-kreislauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kehrt gebundener Kohlenstoff aus abgestorbenen Blättern und Tieren in die Atmosphäre zurück?",
+          "concept": "Über Zellatmung und Gärung von Zersetzern als Kohlenstoffdioxid.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-humus-kohlenstoff",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Über Zellatmung und Gärung von Zersetzern als Kohlenstoffdioxid.",
+              "Als fester Felsbrocken durch Verdunstung direkt in die Stratosphäre."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Als reines flüssiges Wasser während der Photosynthese der Baumwurzeln.",
+              "reason": "Wurzeln betreiben keine Photosynthese, und Wasser enthält keine Kohlenstoffatome."
+            },
+            {
+              "text": "Er verschwindet beim Fressen durch Regenwürmer dauerhaft aus der Natur.",
+              "reason": "Atome gehen nicht verloren, sondern kehren über Destruenten als CO₂ in den Kreislauf zurück."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TPFVK5T8GZX55XTP7GG",
+          "slug": "b9-kohlenstoff-stoff-energie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Stelle den einfachen Kohlenstoffatomkreislauf im Ökosystem Boden dar und erkläre, warum Kohlenstoffatome zirkulieren, während Energie im Nahrungsnetz als Einbahnstraße abfließt.",
+          "concept": "Pflanzen (CO₂-Aufnahme), Konsumenten und Destruenten schließen den Atomkreislauf; bei jeder Stoffwechselstufe entweicht jedoch Wärme nach außen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-humus-kohlenstoff",
+          "sample_solution": "Produzenten binden atmosphärisches Kohlenstoffdioxid durch Photosynthese in Biomasse. Über Konsumenten gelangt organisches Material zusammen mit Falllaub an Destruenten: Regenwürmer lockern und durchmischen für die Humusbildung, stoffwechselvielfältige Bakterien und Pilze mineralisieren den Rest zu Mineralsalzen und atmen Kohlenstoffdioxid zurück in die Luft. Während diese Kohlenstoffatome endlos zirkulieren, verlässt genutzte Energie das System laufend als Wärme."
+        }
+      ]
+    },
+    {
+      "id": "01M8SN5SSD700XGRVWQR3739Z7",
+      "atom_uri": "urn:zam:atom:01M8SN5SSD700XGRVWQR3739Z7",
+      "namespace": "zam-academy-biologie-gymnasium-9",
+      "slug": "b9-bodenschutz",
+      "title": "Boden nutzen, Gefährdungen erkennen und nachhaltig schützen",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-bodenschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M8SN5SS3SN3VVDEH7CZT22HK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-9",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosystem Boden",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8SN5TPS82PFHEBXFK8T5Z1C",
+          "slug": "b9-bodenschutz-gefahren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie hängen Bodenverdichtung durch schwere Maschinen und Wassererosion am Hang zusammen?",
+          "concept": "Verdichtung zerstört Poren, sodass Regenwasser oberflächlich mit Boden abfließt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-bodenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verdichtung zerstört Poren, sodass Regenwasser oberflächlich mit Boden abfließt.",
+              "Verdichtung vergrößert Poren so stark, dass sofort alles Wasser im Fels versinkt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Verdichteter Boden saugt Regen zehnmal schneller nach unten in die Tiefe.",
+              "reason": "Durch das Zusammendrücken gehen weite Poren verloren und das Wasser staut oder läuft ab."
+            },
+            {
+              "text": "Schwere Maschinen erzeugen sofort eine dicke neue Humusschicht auf dem Feld.",
+              "reason": "Schwerer Druck schädigt Bodenleben und Krümelstruktur ohne jeden Humusaufbau."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TQ3HQEGPZW9VY45ZBXG",
+          "slug": "b9-bodenschutz-massnahmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche landwirtschaftliche Maßnahme schützt Hangäcker im Winter wirksam vor Erosion?",
+          "concept": "Der Anbau durchwurzelnder Zwischenfrüchte statt eines kahlen Winterackers.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-bodenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Anbau durchwurzelnder Zwischenfrüchte statt eines kahlen Winterackers.",
+              "Das regelmäßige Asphaltieren des Ackerrands und Entfernen aller Wurzeln."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das tiefe Pflügen bei starkem Regen und sofortiges Abfahren aller Reste.",
+              "reason": "Offener, nasser Ackerboden verliert durch Regen und schwere Räder besonders viel Krume."
+            },
+            {
+              "text": "Eine einzige Monokultur ohne Fruchtwechsel über dreißig Jahre hinweg.",
+              "reason": "Abwechslungsreiche Fruchtfolgen und Zwischenfrüchte schützen Struktur und Bodenleben."
+            }
+          ]
+        },
+        {
+          "id": "01M8SN5TQD5H1CYR05KAN7AATD",
+          "slug": "b9-bodenschutz-bewertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Bewerte den Nutzen des Ökosystems Boden für den Menschen gegenüber verketteten Gefährdungen durch Versiegelung, Überdüngung und Schadstoffe und nenne drei Schritte nachhaltiger Bodenbewirtschaftung.",
+          "concept": "Böden sichern Nahrung und Trinkwasser; verkettete Eingriffe zerstören sie langsam; Zwischenfrüchte, weite Fruchtfolgen und Entsiegelung schützen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-9/#lesson=b9-bodenschutz",
+          "sample_solution": "Gesunde Böden stellen Anbau- und Weideflächen für Lebensmittel bereit und filtern Niederschläge zu sauberem Trinkwasser. Flächenversiegelung, Verdichtung, Erosion, Überdüngung und Schadstoffe greifen ineinander und zerstören eine Schicht, die in Jahrhunderten wächst. Nachhaltig wirken winterliche Zwischenfrüchte als Wurzelschutz, vielfältige Fruchtfolgen mit Humuspflege sowie bodenschonende Reifen und Sparsamkeit bei neuer Versiegelung."
+        }
+      ]
+    }
+  ]
+}

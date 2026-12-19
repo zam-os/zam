@@ -177,11 +177,19 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
       to: 13,
     },
     {
-      id: "fosbos",
-      name: "FOS / BOS",
-      wo: "an der FOS / BOS",
-      short: "FOS/BOS",
+      id: "fos",
+      name: "Fachoberschule",
+      wo: "an der Fachoberschule",
+      short: "FOS",
       from: 11,
+      to: 13,
+    },
+    {
+      id: "bos",
+      name: "Berufsoberschule",
+      wo: "an der Berufsoberschule",
+      short: "BOS",
+      from: 12,
       to: 13,
     },
   ],
@@ -294,6 +302,15 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
       from: 6,
     },
     {
+      id: "kit",
+      name: "Künstliche Intelligenz, Informatik und Technologie",
+      bereich: "informatik",
+      glyph: "KI",
+      hue: 210,
+      from: 11,
+      to: 11,
+    },
+    {
       id: "geschichte",
       name: "Geschichte",
       bereich: "gesellschaft",
@@ -337,6 +354,22 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
   ],
   fachverbunde: [
     {
+      id: "gpug-fos",
+      name: "Geschichte/Politik und Gesellschaft",
+      glyph: "GPuG",
+      school: "fos",
+      grades: [13],
+      paths: ["geschichte", "pug"],
+    },
+    {
+      id: "gpug-bos",
+      name: "Geschichte/Politik und Gesellschaft",
+      glyph: "GPuG",
+      school: "bos",
+      grades: [12, 13],
+      paths: ["geschichte", "pug"],
+    },
+    {
       id: "gpg",
       name: "Geschichte/Politik/Geographie",
       glyph: "GPG",
@@ -358,6 +391,8 @@ export const DEFAULT_ACADEMY_TAXONOMY: AcademyTaxonomy = {
 const SUBJECT_ALIASES: Record<string, string> = {
   it: "informatik",
   bwr: "wirtschaft",
+  bwl: "wirtschaft",
+  vwl: "wirtschaft",
   wib: "wirtschaft",
   "bwl-rechnungswesen": "wirtschaft",
   "wirtschaft-und-recht": "wirtschaft",
@@ -368,7 +403,7 @@ const SUBJECT_ALIASES: Record<string, string> = {
 };
 
 const SLUG_SCHOOL_GRADE =
-  /-(grundschule|mittelschule|realschule|gymnasium|fosbos)-(\d{1,2})$/;
+  /-(grundschule|mittelschule|realschule|gymnasium|fos|bos)-(\d{1,2})$/;
 
 export function taxonomyFromIndex(
   index: AcademyIndex | null | undefined,
@@ -450,6 +485,16 @@ function inferFromTile(
     if (firstPart && knownSubjects.has(firstPart)) {
       fach = firstPart;
     }
+  }
+
+  // The joint course starts in Grade 12 and covers Grade 13 as well.
+  if (app === "deutsch-gymnasium-12") gradeSet.add(13);
+
+  // A second-language package may bind the first language's curriculum
+  // subject; its name keeps it on the second-language path.
+  const secondLanguage = /^([a-z]+)-2fs-/.exec(app);
+  if (secondLanguage && knownSubjects.has(`${secondLanguage[1]}-2fs`)) {
+    fach = `${secondLanguage[1]}-2fs`;
   }
 
   // Latin packages share the curriculum subject across both language paths.

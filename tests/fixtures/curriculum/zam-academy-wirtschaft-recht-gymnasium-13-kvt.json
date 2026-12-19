@@ -1,0 +1,2391 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-recht-gymnasium-13",
+  "version": "2026.12.0",
+  "title": "Wirtschaft und Recht 13 Gymnasium (ZAM Academy)",
+  "description": "Kaufrecht, Strafrecht, Geld und Preisniveau sowie Außenhandel und Währung für die 13. Klasse des bayerischen Gymnasiums (gA und eA).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-12T00:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/",
+      "checked": "2026-12-12",
+      "label": "ZAM Academy · Wirtschaft und Recht 13 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/grundlegend",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS · Wirtschaft und Recht 13 (gA)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/erhoeht",
+      "checked": "2026-12-12",
+      "label": "LehrplanPLUS · Wirtschaft und Recht 13 (eA)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9NJJS2CWKKHXS30JBN7R1ZP",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CWKKHXS30JBN7R1ZP",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-vertragstypen",
+      "title": "Werkvertrag, Dienstvertrag und Kauf unterscheiden",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragstypen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich bei vertraglichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C120NVJDQH7YRQN1K",
+          "slug": "wrg13-vertragstypen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragstypen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was schuldet der Unternehmer beim Werkvertrag nach § 631 BGB?",
+          "concept": "Die Herstellung des versprochenen Werks, also einen Erfolg.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Herstellung des versprochenen Werks, also einen Erfolg.",
+              "Nur ein sorgfältiges Tätigwerden ohne Erfolg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C0SGRVJ5YZRZK518J",
+          "slug": "wrg13-vertragstypen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragstypen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Schreinerei fertigt für eine Kundin ein Regal nach Maß und liefert es. Ordne den Vertrag ein und nenne das anwendbare Recht.",
+          "concept": "Werklieferungsvertrag über eine herzustellende bewegliche Sache; nach § 650 BGB gilt im Grundsatz Kaufrecht.",
+          "sample_solution": "Geliefert wird eine bewegliche Sache, die erst hergestellt wird. Das ist ein Werklieferungsvertrag nach § 650 Abs. 1 BGB, auf den im Grundsatz die Vorschriften über den Kauf anzuwenden sind. Ein reiner Werkvertrag liegt nicht vor, weil am Ende die Lieferung einer Sache steht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CKMNW13PKZRETCP29",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CKMNW13PKZRETCP29",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-leistungsstoerungen",
+      "title": "Das System der Leistungsstörungen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsstoerungen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich bei vertraglichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CG4WRF29VNZ37Y6N1",
+          "slug": "wrg13-leistungsstoerungen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsstoerungen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Voraussetzung verlangt der Schadensersatz statt der Leistung, der Rücktritt aber nicht?",
+          "concept": "Dass der Schuldner die Pflichtverletzung zu vertreten hat.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass der Schuldner die Pflichtverletzung zu vertreten hat.",
+              "Dass eine angemessene Frist erfolglos abgelaufen ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CQDCD6J40T43WKCG1",
+          "slug": "wrg13-leistungsstoerungen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsstoerungen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Händler liefert trotz angemessener Frist nicht; ihn trifft keine Schuld. Welche Rechte hat die Käuferin, welche nicht?",
+          "concept": "Rücktritt ja, weil er kein Vertretenmüssen verlangt; Schadensersatz statt der Leistung nein, weil das Vertretenmüssen fehlt.",
+          "sample_solution": "Der Kaufvertrag ist ein Schuldverhältnis, die fällige Leistung bleibt aus, und eine angemessene Frist ist erfolglos abgelaufen. Damit kann die Käuferin nach § 323 BGB zurücktreten. Schadensersatz statt der Leistung nach §§ 280, 281 BGB setzt zusätzlich Vertretenmüssen voraus; der Händler kann sich entlasten, also besteht dieser Anspruch nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CEF9Z7SSVYNKC5HS3",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CEF9Z7SSVYNKC5HS3",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-nebenpflicht",
+      "title": "Nebenpflicht verletzt: Schadensersatz neben der Leistung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=nebenpflicht",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CKMNW13PKZRETCP29"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CH4QKNAAAM3X26DPJ",
+          "slug": "wrg13-nebenpflicht-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=nebenpflicht",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Auf welche Vorschriften stützt sich der Ersatz eines beim Liefern beschädigten Fußbodens?",
+          "concept": "§ 280 Abs. 1 in Verbindung mit § 241 Abs. 2 BGB.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 280 Abs. 1 in Verbindung mit § 241 Abs. 2 BGB.",
+              "§ 433 Abs. 1 in Verbindung mit § 929 Satz 1 BGB."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C75B6PDYS0QBJGJGD",
+          "slug": "wrg13-nebenpflicht-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=nebenpflicht",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Der Monteur eines Händlers zerkratzt beim Aufbau eines Schranks das Parkett der Käuferin. Begründe ihren Anspruch in Kurzform.",
+          "concept": "Schadensersatz neben der Leistung aus § 280 Abs. 1 mit § 241 Abs. 2 BGB; das Verschulden des Monteurs wird über § 278 BGB zugerechnet; keine Frist nötig.",
+          "sample_solution": "Der Kaufvertrag ist ein Schuldverhältnis. Der Monteur hat die Pflicht zur Rücksicht auf das Eigentum der Käuferin verletzt, das Parkett ist beschädigt. Sein Verschulden wird dem Händler nach § 278 BGB zugerechnet; § 280 Abs. 1 Satz 2 BGB vermutet das Vertretenmüssen. Eine Frist ist entbehrlich, weil der Schaden neben der Leistung entsteht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CCYQ48ZAPMERWCXSC",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CCYQ48ZAPMERWCXSC",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-verzug",
+      "title": "Verspätete Leistung: Verzug und seine Folgen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verzug",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CKMNW13PKZRETCP29"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C3Q9GB32DXBW9K2MK",
+          "slug": "wrg13-verzug-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verzug",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann braucht der Gläubiger für den Verzug keine Mahnung?",
+          "concept": "Wenn die Leistungszeit nach dem Kalender bestimmt ist.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Leistungszeit nach dem Kalender bestimmt ist.",
+              "Wenn die Leistung irgendwann fällig geworden ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C79YQG1V5VCF4JA1E",
+          "slug": "wrg13-verzug-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verzug",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Händler sollte „am 2. Mai“ liefern, vergisst die Bestellung und liefert nicht. Die Käuferin mietet ein Ersatzgerät. Was kann sie verlangen?",
+          "concept": "Ersatz der Mietkosten als Verzögerungsschaden nach §§ 280 Abs. 1 und 2, 286 BGB; eine Mahnung ist wegen des Kalendertermins entbehrlich.",
+          "sample_solution": "Die Leistung war am 2. Mai fällig. Weil die Zeit nach dem Kalender bestimmt ist, tritt Verzug ohne Mahnung ein (§ 286 Abs. 2 Nr. 1 BGB). Das Vergessen ist fahrlässig, der Händler hat die Verspätung zu vertreten. Die Mietkosten sind der Verzögerungsschaden nach §§ 280 Abs. 1 und 2, 286 BGB."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CXDGQ8Z66S48JRAB0",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CXDGQ8Z66S48JRAB0",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-unmoeglichkeit",
+      "title": "Unmöglichkeit: wenn niemand mehr leisten kann",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=unmoeglichkeit",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CKMNW13PKZRETCP29"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CMETMW5M73T8QFEKT",
+          "slug": "wrg13-unmoeglichkeit-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=unmoeglichkeit",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geschieht nach § 326 Abs. 1 BGB mit dem Kaufpreis, wenn die Lieferung unmöglich ist?",
+          "concept": "Der Anspruch auf den Kaufpreis entfällt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Anspruch auf den Kaufpreis entfällt.",
+              "Der Kaufpreis bleibt in voller Höhe geschuldet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CQAH88JZY498KHE1F",
+          "slug": "wrg13-unmoeglichkeit-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=unmoeglichkeit",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein verkauftes Einzelstück wird vor der Übergabe ohne Verschulden des Verkäufers zerstört. Was gilt für Leistung, Kaufpreis und Schadensersatz?",
+          "concept": "Die Leistung entfällt (§ 275 BGB), der Kaufpreis entfällt (§ 326 BGB); Schadensersatz scheidet aus, weil der Verkäufer die Unmöglichkeit nicht zu vertreten hat.",
+          "sample_solution": "Das Einzelstück kann niemand mehr liefern; nach § 275 Abs. 1 BGB ist der Anspruch auf Leistung ausgeschlossen. Im gegenseitigen Vertrag entfällt nach § 326 Abs. 1 BGB auch der Kaufpreis. Schadensersatz statt der Leistung nach §§ 280, 283 BGB setzt Vertretenmüssen voraus, das hier fehlt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CJCDHCXK2CEK68A3H",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CJCDHCXK2CEK68A3H",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-mangelbegriff",
+      "title": "Wann ist eine Kaufsache mangelhaft?",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=mangelbegriff",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C79V4YPRARP2MZSX8",
+          "slug": "wrg13-mangelbegriff-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=mangelbegriff",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Anforderungen muss eine Kaufsache nach § 434 Abs. 1 BGB bei Gefahrübergang erfüllen?",
+          "concept": "Die subjektiven, die objektiven und die Montageanforderungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die subjektiven, die objektiven und die Montageanforderungen.",
+              "Die technischen, die rechtlichen und die ästhetischen Anforderungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CSQ52P9VXJGZYGQXY",
+          "slug": "wrg13-mangelbegriff-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=mangelbegriff",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein als „wasserdicht“ beworbener Rucksack lässt Regen durch. Prüfe, ob ein Sachmangel vorliegt.",
+          "concept": "Ja: Die nach der Werbung zu erwartende Beschaffenheit fehlt; objektiver Mangel nach § 434 Abs. 3 BGB, wenn der Fehler bei Gefahrübergang angelegt war.",
+          "sample_solution": "Zu den objektiven Anforderungen gehört die Beschaffenheit, die der Käufer auch nach öffentlichen Äußerungen wie Werbung erwarten kann (§ 434 Abs. 3 Satz 1 Nr. 2 BGB). Ein als wasserdicht beworbener Rucksack muss Regen abhalten. Lag der Fehler schon bei Übergabe vor, ist die Sache mangelhaft."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CVHRBBEAYCQ1ECVZ0",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CVHRBBEAYCQ1ECVZ0",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-gewaehrleistung",
+      "title": "Rechte des Käufers bei Mängeln",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=gewaehrleistung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CJCDHCXK2CEK68A3H"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CKMNW13PKZRETCP29"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CNKFDF8GN3MEKAM0N",
+          "slug": "wrg13-gewaehrleistung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=gewaehrleistung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Mängelrecht ist bei einem unerheblichen Mangel nach gescheiterter Nacherfüllung möglich, der Rücktritt aber nicht?",
+          "concept": "Die Minderung des Kaufpreises.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Minderung des Kaufpreises.",
+              "Der Rücktritt vom ganzen Vertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C1QGYVJD7QXWHVSJW",
+          "slug": "wrg13-gewaehrleistung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=gewaehrleistung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Fahrrad für 1 200 € ist ohne Mangel 1 200 € wert, mit Mangel 900 €. Zwei Reparaturen sind gescheitert. Wie hoch ist der geminderte Preis?",
+          "concept": "900 €, denn 1 200 € · 900 € : 1 200 € = 900 €; der Käufer kann 300 € zurückverlangen.",
+          "sample_solution": "Nach zwei gescheiterten Nachbesserungen gilt die Nacherfüllung als fehlgeschlagen (§ 440 BGB). Nach § 441 Abs. 3 BGB ist der Preis im Verhältnis von wirklichem Wert zu mangelfreiem Wert herabzusetzen: 1 200 € · 900 € : 1 200 € = 900 €. Gezahlte 300 € sind zu erstatten."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CHFZ64S09JCFEGNJT",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CHFZ64S09JCFEGNJT",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-verbrauchsgueterkauf",
+      "title": "Verbrauchsgüterkauf: Beweislast und Versandrisiko",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verbrauchsgueterkauf",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CJCDHCXK2CEK68A3H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C4E8SYT4CQW8WF5JA",
+          "slug": "wrg13-verbrauchsgueterkauf-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verbrauchsgueterkauf",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange gilt beim Verbrauchsgüterkauf die Vermutung, dass ein Mangel schon bei Gefahrübergang vorlag?",
+          "concept": "Ein Jahr, bei lebenden Tieren sechs Monate (§ 477 BGB).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Jahr, bei lebenden Tieren sechs Monate (§ 477 BGB).",
+              "Zwei Jahre, bei lebenden Tieren ein Jahr (§ 438 BGB)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CVVK7ED8KNGF58WMT",
+          "slug": "wrg13-verbrauchsgueterkauf-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=verbrauchsgueterkauf",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Onlineshop verschickt eine Kamera mit seinem Paketdienst; das Paket geht verloren. Wer trägt das Risiko, wenn die Käuferin Verbraucherin ist?",
+          "concept": "Der Shop: Beim Verbrauchsgüterkauf geht die Gefahr erst mit Übergabe an die Verbraucherin über (§ 475 Abs. 2 BGB).",
+          "sample_solution": "§ 447 BGB würde das Versandrisiko mit Übergabe an den Transporteur auf den Käufer verlagern. Beim Verbrauchsgüterkauf gilt das nach § 475 Abs. 2 BGB nur, wenn die Verbraucherin den Transporteur selbst beauftragt hat. Hier hat der Shop ihn ausgewählt, also trägt er das Risiko und muss erneut liefern."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CY0A2XCD9XM1E4CPB",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CY0A2XCD9XM1E4CPB",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-widerruf",
+      "title": "Widerrufsrecht bei Fernabsatzverträgen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=widerruf",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CHFZ64S09JCFEGNJT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C8S023G7BWHHM9Z8D",
+          "slug": "wrg13-widerruf-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=widerruf",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange beträgt die Widerrufsfrist bei einem online gekauften Pullover nach ordnungsgemäßer Belehrung?",
+          "concept": "14 Tage ab Erhalt der Ware.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "14 Tage ab Erhalt der Ware.",
+              "30 Tage ab der Bestellung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CQX2PPD8RMAAR1T3R",
+          "slug": "wrg13-widerruf-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=widerruf",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Verbraucher erhält eine online bestellte Jacke am 6. März ohne Widerrufsbelehrung. Kann er am 20. April noch widerrufen?",
+          "concept": "Ja: Ohne Belehrung beginnt die 14-Tage-Frist nicht; das Recht erlischt erst zwölf Monate und 14 Tage nach Erhalt (§ 356 Abs. 3 und 4 BGB).",
+          "sample_solution": "Es liegt ein Fernabsatzvertrag vor, dem Verbraucher steht nach § 312g Abs. 1 BGB ein Widerrufsrecht zu. Die Frist beginnt nach § 356 Abs. 3 BGB nicht vor einer ordnungsgemäßen Belehrung. Das Recht erlischt nach § 356 Abs. 4 BGB spätestens zwölf Monate und 14 Tage nach Erhalt. Der Widerruf am 20. April ist rechtzeitig."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CRSQVKB0M0RMR7DEC",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CRSQVKB0M0RMR7DEC",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-agb",
+      "title": "Allgemeine Geschäftsbedingungen kontrollieren",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=agb",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CHFZ64S09JCFEGNJT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CXDT0P97DWSPRK7E1",
+          "slug": "wrg13-agb-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=agb",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gilt, wenn eine mündliche Absprache und die AGB sich widersprechen?",
+          "concept": "Die individuelle Absprache hat Vorrang (§ 305b BGB).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die individuelle Absprache hat Vorrang (§ 305b BGB).",
+              "Die AGB haben Vorrang, weil sie schriftlich sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CM6BD1CSVDWEXMHDD",
+          "slug": "wrg13-agb-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=agb",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In den AGB eines Shops ist eine überraschende Klausel versteckt. Was folgt für Klausel und Vertrag?",
+          "concept": "Die Klausel wird nicht Vertragsbestandteil (§ 305c BGB); der Vertrag bleibt im Übrigen wirksam, an ihre Stelle tritt das Gesetz (§ 306 BGB).",
+          "sample_solution": "Überraschende Klauseln, mit denen der Vertragspartner nicht rechnen muss, werden nach § 305c Abs. 1 BGB nicht Vertragsbestandteil. Nach § 306 Abs. 1 und 2 BGB bleibt der Vertrag im Übrigen wirksam; der Inhalt richtet sich insoweit nach den gesetzlichen Vorschriften."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C80JTBF9E4W2AJRVV",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C80JTBF9E4W2AJRVV",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-auslegung",
+      "title": "Subsumtion mit Abwägung: unbestimmte Tatbestandsmerkmale",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=auslegung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CVHRBBEAYCQ1ECVZ0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CWNM5T5TBY57S26MW",
+          "slug": "wrg13-auslegung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=auslegung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Ab welchem Anteil der Beseitigungskosten am Kaufpreis ist ein behebbarer Mangel nach der BGH-Rechtsprechung in der Regel erheblich?",
+          "concept": "Wenn die Kosten mehr als 5 % des Kaufpreises betragen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Kosten mehr als 5 % des Kaufpreises betragen.",
+              "Wenn die Kosten mehr als 50 % des Kaufpreises betragen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C2NX3HGWV9ZXM21AW",
+          "slug": "wrg13-auslegung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=auslegung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erörtere kurz, ob eine Frist von zwei Tagen für die Reparatur eines dringend benötigten Laptops angemessen ist.",
+          "concept": "Abwägung zwischen Dringlichkeit und realistischer Reparaturzeit; eher zu kurz, setzt aber eine angemessene Frist in Gang.",
+          "sample_solution": "Für eine kurze Frist spricht die Dringlichkeit, etwa vor Prüfungen. Dagegen spricht, dass Diagnose und Ersatzteile Zeit brauchen. Zwei Tage sind eher zu kurz. Eine zu kurze Frist ist aber nicht wirkungslos, sondern setzt eine angemessene Frist in Gang. Entscheidend ist die begründete Gewichtung der Umstände."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CGFARHP2AANTB6ZPD",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CGFARHP2AANTB6ZPD",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-vertragsfreiheit",
+      "title": "Vertragsfreiheit und Schutzrecht in der Sozialen Marktwirtschaft",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragsfreiheit",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CRSQVKB0M0RMR7DEC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "zivilrecht",
+          "topic_title": "Zivilrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Zivilrecht – Interessenausgleich beim Kauf",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C36PXE67HNSQG9SRN",
+          "slug": "wrg13-vertragsfreiheit-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragsfreiheit",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was umfasst die Vertragsfreiheit?",
+          "concept": "Abschlussfreiheit, Inhaltsfreiheit und weitgehend Formfreiheit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Abschlussfreiheit, Inhaltsfreiheit und weitgehend Formfreiheit.",
+              "Abschlusspflicht, Preisbindung und eine Schriftformpflicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CWSKPCJT96PY2R5GG",
+          "slug": "wrg13-vertragsfreiheit-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vertragsfreiheit",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erläutere am Widerrufsrecht im Onlinehandel das Spannungsverhältnis zwischen Vertragsfreiheit und Schutzfunktion.",
+          "concept": "Es schränkt die Freiheit des Händlers ein und verursacht Kosten, gleicht aber den Nachteil aus, dass Kunden die Ware vorher nicht prüfen können.",
+          "sample_solution": "Der Händler darf das Widerrufsrecht nicht ausschließen; seine Inhaltsfreiheit ist begrenzt, und Rücksendungen verursachen Kosten, die in die Preise eingehen. Dafür kann der Verbraucher die Ware vor der Entscheidung prüfen, was die Informationsasymmetrie ausgleicht und Vertrauen in den Onlinehandel schafft. Die Soziale Marktwirtschaft nimmt diese Kosten für eine tatsächlich freie Entscheidung in Kauf."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C42KA9ESA60TAS67T",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C42KA9ESA60TAS67T",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-owi-straftat",
+      "title": "Ordnungswidrigkeit oder Straftat?",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=owi-straftat",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C081XCAE7HA53C0SG",
+          "slug": "wrg13-owi-straftat-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=owi-straftat",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rechtsfolge droht bei einer Ordnungswidrigkeit?",
+          "concept": "Eine Geldbuße.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Geldbuße.",
+              "Eine Geldstrafe in Tagessätzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C663BJY4N8WMK872Y",
+          "slug": "wrg13-owi-straftat-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=owi-straftat",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ordne zu: Fahren ohne Licht mit dem Fahrrad und das absichtliche Zerkratzen eines fremden Autos.",
+          "concept": "Fahren ohne Licht ist eine Ordnungswidrigkeit mit Geldbuße; das Zerkratzen ist eine Sachbeschädigung, also eine Straftat (Vergehen).",
+          "sample_solution": "Der Lichtverstoß ist ein Verkehrsverstoß, den eine Behörde mit Geldbuße ahndet (§ 1 OWiG). Das vorsätzliche Zerkratzen erfüllt § 303 StGB; als Straftat mit geringer Mindeststrafe ist es ein Vergehen (§ 12 Abs. 2 StGB), über das ein Gericht entscheidet."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C9ETGVKD6FFDF7SXS",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C9ETGVKD6FFDF7SXS",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-straftataufbau",
+      "title": "Der Aufbau einer Straftat",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=straftataufbau",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CZSDBVDK3JXDV5ZBR",
+          "slug": "wrg13-straftataufbau-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=straftataufbau",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Reihenfolge prüft man die Strafbarkeit?",
+          "concept": "Tatbestand, Rechtswidrigkeit, Schuld.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tatbestand, Rechtswidrigkeit, Schuld.",
+              "Schuld, Tatbestand, Rechtswidrigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C9DMFWX7CSZ2CN105",
+          "slug": "wrg13-straftataufbau-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=straftataufbau",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Zwölfjährige wirft absichtlich einen Stein in eine Scheibe. Auf welcher Stufe scheitert die Strafbarkeit und warum?",
+          "concept": "An der Schuld: Tatbestand und Rechtswidrigkeit liegen vor, aber unter 14 Jahren ist sie schuldunfähig (§ 19 StGB).",
+          "sample_solution": "Objektiv hat sie eine fremde Sache beschädigt, subjektiv handelte sie vorsätzlich; der Tatbestand des § 303 StGB ist erfüllt. Ein Rechtfertigungsgrund fehlt, die Tat ist rechtswidrig. Nach § 19 StGB ist schuldunfähig, wer bei der Tat noch nicht 14 Jahre alt ist; deshalb ist sie nicht strafbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CTNN5NCXG0DY01ZXP",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CTNN5NCXG0DY01ZXP",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-diebstahl",
+      "title": "Tatbestand prüfen am Beispiel Diebstahl",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=diebstahl",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C9ETGVKD6FFDF7SXS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CK8CXNZHE6Z1E9NXE",
+          "slug": "wrg13-diebstahl-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=diebstahl",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woraus besteht die Zueignungsabsicht beim Diebstahl?",
+          "concept": "Aus dem Willen zur dauerhaften Enteignung und zur zumindest vorübergehenden Aneignung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus dem Willen zur dauerhaften Enteignung und zur zumindest vorübergehenden Aneignung.",
+              "Aus dem Willen, die Sache kurz zu benutzen und zurückzugeben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CPQF1MX56HAJ7KSEY",
+          "slug": "wrg13-diebstahl-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=diebstahl",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Jemand nimmt ungefragt den Taschenrechner einer Mitschülerin für die Klausur und legt ihn danach zurück. Diebstahl?",
+          "concept": "Nein: Es fehlt der Wille zur dauerhaften Enteignung, also die Zueignungsabsicht.",
+          "sample_solution": "Objektiv liegt die Wegnahme einer fremden beweglichen Sache vor. Subjektiv will der Täter den Rechner nur vorübergehend nutzen und zurückgeben. Ohne Enteignungswillen fehlt die Absicht rechtswidriger Zueignung, § 242 StGB ist nicht erfüllt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CRRQG89WTMM8G7P3K",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CRRQG89WTMM8G7P3K",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-rechtfertigung",
+      "title": "Rechtfertigung: Notwehr und Notstand",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=rechtfertigung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C9ETGVKD6FFDF7SXS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C93TY2HSNQDXBC61X",
+          "slug": "wrg13-rechtfertigung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=rechtfertigung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was setzt eine Notwehrlage nach § 32 StGB voraus?",
+          "concept": "Einen gegenwärtigen, rechtswidrigen Angriff.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen gegenwärtigen, rechtswidrigen Angriff.",
+              "Eine Gefahr für Sachen durch ein Naturereignis."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CHK6J0WE1KKZ11SQJ",
+          "slug": "wrg13-rechtfertigung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=rechtfertigung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Jemand schlägt die Scheibe eines Autos ein, um ein überhitztes Kleinkind zu retten. Ist die Sachbeschädigung gerechtfertigt?",
+          "concept": "Ja, durch rechtfertigenden Notstand (§ 34 StGB): gegenwärtige Lebensgefahr, nicht anders abwendbar, Leben überwiegt die Scheibe wesentlich.",
+          "sample_solution": "Die Sachbeschädigung erfüllt § 303 StGB. Es besteht eine gegenwärtige Gefahr für das Leben des Kindes, die nicht anders abwendbar ist. Bei der Abwägung überwiegt das Leben die Scheibe wesentlich, und das Einschlagen ist ein angemessenes Mittel. Nach § 34 StGB handelt die Person nicht rechtswidrig."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CBT96KEW21SM3S3KQ",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CBT96KEW21SM3S3KQ",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-entschuldigung",
+      "title": "Entschuldigung: Notstand und Notwehrüberschreitung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=entschuldigung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CRRQG89WTMM8G7P3K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C4B5T8TKSQGFCND6S",
+          "slug": "wrg13-entschuldigung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=entschuldigung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet einen Entschuldigungsgrund von einem Rechtfertigungsgrund?",
+          "concept": "Die Tat bleibt rechtswidrig, nur die Schuld entfällt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Tat bleibt rechtswidrig, nur die Schuld entfällt.",
+              "Die Tat wird rechtmäßig, die Schuld bleibt bestehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CSYJ36A932N8GHE7T",
+          "slug": "wrg13-entschuldigung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=entschuldigung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum darf man sich gegen eine nur entschuldigte Tat mit Notwehr wehren, gegen eine gerechtfertigte aber nicht?",
+          "concept": "Notwehr setzt einen rechtswidrigen Angriff voraus; die entschuldigte Tat bleibt rechtswidrig, die gerechtfertigte nicht.",
+          "sample_solution": "§ 32 StGB verlangt einen rechtswidrigen Angriff. Entschuldigungsgründe wie § 35 StGB beseitigen nur die Schuld, die Tat bleibt Unrecht; gegen sie ist Notwehr zulässig. Eine gerechtfertigte Tat ist erlaubt und damit kein rechtswidriger Angriff."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C99661X9RVCZ0J13V",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C99661X9RVCZ0J13V",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-radbruch",
+      "title": "Gesetz und Gerechtigkeit: die Radbruchsche Formel",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=radbruch",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CRRQG89WTMM8G7P3K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CCT5P3GNGNF6R20GY",
+          "slug": "wrg13-radbruch-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=radbruch",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann muss ein Gesetz nach der Radbruchschen Formel der Gerechtigkeit weichen?",
+          "concept": "Wenn sein Widerspruch zur Gerechtigkeit ein unerträgliches Maß erreicht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn sein Widerspruch zur Gerechtigkeit ein unerträgliches Maß erreicht.",
+              "Wenn eine Mehrheit der Bevölkerung es für ungerecht hält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CNBSV3SVM5ZGFXN9D",
+          "slug": "wrg13-radbruch-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=radbruch",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum ließen die Gerichte in den Mauerschützen-Prozessen den Rechtfertigungsgrund des DDR-Grenzgesetzes nicht gelten?",
+          "concept": "Weil die Tötung unbewaffneter Flüchtender elementare Menschenrechte unerträglich verletzte; das Rückwirkungsverbot schützt kein Vertrauen in solches Unrecht.",
+          "sample_solution": "Das DDR-Recht erlaubte den Schusswaffengebrauch an der Grenze. Nach der Radbruchschen Formel ist ein Rechtfertigungsgrund unbeachtlich, der schwerste Menschenrechtsverletzungen deckt. Das Rückwirkungsverbot (Art. 103 Abs. 2 GG) wurde abgewogen; das Bundesverfassungsgericht sah keinen schutzwürdigen Vertrauensschutz für staatlich gedecktes extremes Unrecht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CF78Z2A58JGNM08WH",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CF78Z2A58JGNM08WH",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-strafzwecke",
+      "title": "Wozu strafen? Strafzwecktheorien",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzwecke",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CAW2ZPX73Q34447CC",
+          "slug": "wrg13-strafzwecke-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzwecke",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Strafzweck zielt darauf, den Täter wieder in die Gesellschaft einzugliedern?",
+          "concept": "Die positive Spezialprävention (Resozialisierung).",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die positive Spezialprävention (Resozialisierung).",
+              "Die negative Generalprävention (Abschreckung)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C0Z9PBWYMJ5EKE6GW",
+          "slug": "wrg13-strafzwecke-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzwecke",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, welche Rolle die Schuld nach der Vereinigungstheorie und § 46 StGB für die Höhe der Strafe spielt.",
+          "concept": "Die Schuld ist Grundlage und Obergrenze der Strafe; Präventionszwecke wirken nur innerhalb dieses Rahmens.",
+          "sample_solution": "§ 46 Abs. 1 StGB nennt die Schuld als Grundlage der Strafzumessung und verlangt, die Wirkungen der Strafe auf das künftige Leben des Täters zu berücksichtigen. Prävention darf die Strafe daher nicht über das schuldangemessene Maß erhöhen; sie bestimmt die Strafe innerhalb dieses Rahmens."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CJGWYMC45CHWHF0H7",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CJGWYMC45CHWHF0H7",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-strafzumessung",
+      "title": "Strafzumessung: Tagessätze, Freiheitsstrafe, Bewährung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzumessung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CF78Z2A58JGNM08WH"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "strafrecht",
+          "topic_title": "Strafrecht"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Strafrecht",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CSJACDM65ZEN3CWYN",
+          "slug": "wrg13-strafzumessung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzumessung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wonach richtet sich die Höhe eines Tagessatzes nach § 40 StGB in der Regel?",
+          "concept": "Nach dem Nettoeinkommen, das der Täter durchschnittlich an einem Tag hat.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach dem Nettoeinkommen, das der Täter durchschnittlich an einem Tag hat.",
+              "Nach dem Schaden, den das Opfer durch die Tat erlitten hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CW5P835ATCQT04PB9",
+          "slug": "wrg13-strafzumessung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=strafzumessung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Berechne: 80 Tagessätze, monatliches Nettoeinkommen 2 400 €. Wie hoch ist die Geldstrafe, und wie viele Tage Ersatzfreiheitsstrafe drohen?",
+          "concept": "Tagessatz 80 €, Geldstrafe 6 400 €, Ersatzfreiheitsstrafe 40 Tage.",
+          "sample_solution": "Tagessatz: 2 400 € : 30 = 80 €. Geldstrafe: 80 · 80 € = 6 400 €. Nach § 43 StGB entsprechen zwei Tagessätze einem Tag Ersatzfreiheitsstrafe: 80 : 2 = 40 Tage."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CATWND6S6BB7G9G8C",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CATWND6S6BB7G9G8C",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-preisniveau",
+      "title": "Preisniveau messen: Warenkorb und Inflationsrate",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=preisniveau",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C2E88ZHS4VXPZC220",
+          "slug": "wrg13-preisniveau-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=preisniveau",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Inflationsrate strebt die EZB mittelfristig an?",
+          "concept": "2 %, gemessen am HVPI und symmetrisch.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2 %, gemessen am HVPI und symmetrisch.",
+              "0 %, gemessen am Leitzins der EZB."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CFQW5WAC52J30B3YF",
+          "slug": "wrg13-preisniveau-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=preisniveau",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Der Preisindex steigt von 120,0 auf 123,0. Berechne die Inflationsrate und deute sie mit Blick auf das Ziel der EZB.",
+          "concept": "2,5 %; die Teuerung liegt leicht über dem Ziel von 2 %.",
+          "sample_solution": "(123,0 − 120,0) : 120,0 · 100 = 2,5 %. Der gewichtete Warenkorb ist im Durchschnitt um 2,5 % teurer geworden. Das liegt etwas über dem mittelfristigen Ziel der EZB von 2 %; entscheidend ist, ob die Abweichung anhält."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CCJ3DNEC03G12AZ73",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CCJ3DNEC03G12AZ73",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-inflation-folgen",
+      "title": "Wer gewinnt, wer verliert? Preis- und Zinsniveau",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=inflation-folgen",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CATWND6S6BB7G9G8C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CBF06K6SJM34XPYHE",
+          "slug": "wrg13-inflation-folgen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=inflation-folgen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie berechnet man den Realzins näherungsweise?",
+          "concept": "Nominalzins minus Inflationsrate.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nominalzins minus Inflationsrate.",
+              "Nominalzins plus Inflationsrate."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CJWDPF53B2CCVYVBK",
+          "slug": "wrg13-inflation-folgen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=inflation-folgen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Inflation steigt unerwartet stark. Wer gewinnt, wer verliert typischerweise?",
+          "concept": "Schuldner mit festem Zins gewinnen, Sparer und Bezieher fester Einkommen verlieren.",
+          "sample_solution": "Bei unerwartet hoher Inflation verlieren Geldvermögen und feste Einkommen an Kaufkraft; Sparer mit niedrigem Nominalzins erzielen einen negativen Realzins. Schuldner, auch der Staat, gewinnen, weil ihre Schulden real an Wert verlieren. Höhere Zinsen bei neuen Krediten belasten später allerdings Kreditnehmer."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C79GR49SH0RK8AJ5W",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C79GR49SH0RK8AJ5W",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-ezb-mandat",
+      "title": "Die EZB: Mandat und Unabhängigkeit",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-mandat",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CXFD2F0MKVSA6CS3K",
+          "slug": "wrg13-ezb-mandat-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-mandat",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist nach Art. 127 AEUV das vorrangige Ziel der EZB?",
+          "concept": "Die Preisstabilität.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Preisstabilität.",
+              "Die Vollbeschäftigung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CDE6PNKHMF0TW16Y2",
+          "slug": "wrg13-ezb-mandat-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-mandat",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe, warum die EZB unabhängig von Regierungen ist.",
+          "concept": "Regierungen haben Anreize zu kurzfristig billigem Geld; Unabhängigkeit macht das Ziel stabiler Preise glaubwürdig.",
+          "sample_solution": "Regierungen könnten vor Wahlen niedrige Zinsen oder die Finanzierung von Defiziten verlangen, was langfristig Inflation erzeugt. Art. 130 AEUV verbietet deshalb Weisungen an die EZB, und Art. 123 AEUV untersagt die monetäre Staatsfinanzierung. Das stärkt die Glaubwürdigkeit der Geldpolitik."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C22W0HWHTWTAGAZ0B",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C22W0HWHTWTAGAZ0B",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-geldpolitik-instrumente",
+      "title": "Geldpolitik: Instrumente und Transmission",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-instrumente",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C79GR49SH0RK8AJ5W"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C5EFGVW4M11QS1796",
+          "slug": "wrg13-geldpolitik-instrumente-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-instrumente",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wirkt eine Leitzinserhöhung im Transmissionsmechanismus zuerst?",
+          "concept": "Die Bank- und Kreditzinsen steigen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bank- und Kreditzinsen steigen.",
+              "Die Staatsausgaben steigen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CEFCZPRG2TXSKZ9KC",
+          "slug": "wrg13-geldpolitik-instrumente-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-instrumente",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe die beabsichtigte Wirkung einer Leitzinssenkung über den Zins- und den Wechselkurskanal.",
+          "concept": "Billigere Kredite beleben Investitionen und Konsum; der Euro wertet tendenziell ab, Exporte werden billiger; die Nachfrage steigt.",
+          "sample_solution": "Über den Zinskanal senken Banken ihre Kreditzinsen; Unternehmen investieren und Haushalte konsumieren mehr. Über den Wechselkurskanal macht der geringere Zinsvorsprung Anlagen im Euroraum weniger attraktiv, der Euro wertet tendenziell ab und Exporte werden günstiger. Beides erhöht mit Verzögerung die Nachfrage und den Preisdruck."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C6NW3MNYQ98D9S2FA",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C6NW3MNYQ98D9S2FA",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-geldpolitik-grenzen",
+      "title": "Grenzen der Geldpolitik",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-grenzen",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C22W0HWHTWTAGAZ0B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CK067ZMXEK0NRP76E",
+          "slug": "wrg13-geldpolitik-grenzen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-grenzen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum kann die EZB einen Energiepreisschock nicht direkt beseitigen?",
+          "concept": "Sie wirkt über die Nachfrage und kann Energie nicht verbilligen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wirkt über die Nachfrage und kann Energie nicht verbilligen.",
+              "Sie darf in Krisen ihre Leitzinsen nicht ändern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CGBD0NRYGNEY6JJGR",
+          "slug": "wrg13-geldpolitik-grenzen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldpolitik-grenzen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne zwei Grenzen der Geldpolitik im Euroraum und erläutere je ein Beispiel.",
+          "concept": "Zeitverzögerungen der Wirkung und ein einheitlicher Zins für Länder in unterschiedlicher Lage (auch: Angebotsschocks, pessimistische Erwartungen).",
+          "sample_solution": "Zinsänderungen wirken erst nach Monaten; bis dahin kann sich die Lage gewandelt haben. Ein einheitlicher Zins passt nicht für ein Land im Boom und eines in der Krise. Zudem bewirken billige Kredite wenig, wenn Unternehmen pessimistisch sind, und gegen Angebotsschocks hilft Geldpolitik nur, indem sie die Nachfrage dämpft."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CS8YPPD052E55M5N3",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CS8YPPD052E55M5N3",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-ezb-entscheidung",
+      "title": "Geldpolitische Entscheidungen nachvollziehen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-entscheidung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C22W0HWHTWTAGAZ0B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C8XANV60D5J4YG4T4",
+          "slug": "wrg13-ezb-entscheidung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-entscheidung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Analysen stützen die Entscheidungen des EZB-Rats?",
+          "concept": "Die wirtschaftliche Analyse und die monetäre und finanzielle Analyse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die wirtschaftliche Analyse und die monetäre und finanzielle Analyse.",
+              "Die Haushaltsanalyse und die Steueranalyse der Mitgliedstaaten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CVYNQMTX6QCA6NHM9",
+          "slug": "wrg13-ezb-entscheidung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=ezb-entscheidung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Inflation 5 %, Kerninflation 4,5 %, kräftige Löhne und Kredite, Wachstum 1,5 %. Welche Entscheidung ist nachvollziehbar?",
+          "concept": "Eine Leitzinserhöhung, weil die Teuerung breit angelegt ist und die Konjunktur sie verkraftet.",
+          "sample_solution": "Hohe Kerninflation zeigt einen breiten, anhaltenden Preisdruck; starke Löhne und Kredite sprechen für Zweitrundeneffekte. Die Wirtschaft wächst noch. Mit Blick auf das vorrangige Ziel der Preisstabilität ist eine Zinserhöhung nachvollziehbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CDJSRFGWP77SW2G8S",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CDJSRFGWP77SW2G8S",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-geldfragen-aktuell",
+      "title": "Aktuelle Fragen: Krypto, Bargeld, digitaler Euro, Währungsunion",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldfragen-aktuell",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CATWND6S6BB7G9G8C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "geld-preisniveau",
+          "topic_title": "Geld und Preisniveau"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Geld und Preisniveau",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CJN0GMWT2JN0VGFF8",
+          "slug": "wrg13-geldfragen-aktuell-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldfragen-aktuell",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Funktionen erfüllt Geld?",
+          "concept": "Tauschmittel, Wertaufbewahrungsmittel und Recheneinheit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tauschmittel, Wertaufbewahrungsmittel und Recheneinheit.",
+              "Kreditmittel, Steuermittel und Spekulationsmittel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CSCBVZ047QM94RX4P",
+          "slug": "wrg13-geldfragen-aktuell-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=geldfragen-aktuell",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Prüfe Bitcoin an den drei Geldfunktionen.",
+          "concept": "Als Tauschmittel kaum verbreitet, als Wertaufbewahrungsmittel wegen starker Kursschwankungen unsicher, als Recheneinheit kaum genutzt.",
+          "sample_solution": "Bitcoin wird im Alltag selten angenommen und ist im Euroraum kein gesetzliches Zahlungsmittel. Sein Kurs schwankt stark, sodass die Kaufkraft unsicher ist. Preise werden kaum in Bitcoin angegeben. Es erfüllt die Geldfunktionen daher nur eingeschränkt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C7T8JHEXRVJBTRZ21",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C7T8JHEXRVJBTRZ21",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-leistungsbilanz",
+      "title": "Die Leistungsbilanz lesen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsbilanz",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CRZCH7CA0Y1W80GR1",
+          "slug": "wrg13-leistungsbilanz-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsbilanz",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Aus welchen vier Teilbilanzen besteht die Leistungsbilanz?",
+          "concept": "Warenhandel, Dienstleistungen, Primäreinkommen und Sekundäreinkommen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Warenhandel, Dienstleistungen, Primäreinkommen und Sekundäreinkommen.",
+              "Warenhandel, Kapitalbilanz, Währungsreserven und Staatshaushalt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C50Q9ZNP03Y50R0Y2",
+          "slug": "wrg13-leistungsbilanz-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=leistungsbilanz",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warenhandel +30, Dienstleistungen −20, Primäreinkommen +5, Sekundäreinkommen −10 (Mrd. €). Berechne und deute den Leistungsbilanzsaldo.",
+          "concept": "+5 Mrd. €: ein kleiner Überschuss, obwohl der Warenüberschuss größtenteils aufgezehrt wird.",
+          "sample_solution": "30 − 20 + 5 − 10 = 5 Mrd. €. Das Land nimmt aus dem Ausland etwas mehr ein, als es dorthin zahlt. Der Warenhandelsüberschuss wird durch die Defizite bei Dienstleistungen und Sekundäreinkommen größtenteils ausgeglichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C1C858MB6Y5APFCCJ",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C1C858MB6Y5APFCCJ",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-aussenwirtschaftliches-gleichgewicht",
+      "title": "Außenwirtschaftliches Gleichgewicht und seine Störungen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=aussenwirtschaftliches-gleichgewicht",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C7T8JHEXRVJBTRZ21"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CYCZ3DR4CVDF49R00",
+          "slug": "wrg13-aussenwirtschaftliches-gleichgewicht-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=aussenwirtschaftliches-gleichgewicht",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Problem ist typisch für ein dauerhaftes Leistungsbilanzdefizit?",
+          "concept": "Eine wachsende Verschuldung gegenüber dem Ausland.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine wachsende Verschuldung gegenüber dem Ausland.",
+              "Eine wachsende Ersparnis, die im Ausland angelegt wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CD65DB911BGY0782H",
+          "slug": "wrg13-aussenwirtschaftliches-gleichgewicht-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=aussenwirtschaftliches-gleichgewicht",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, wie über die Importpreise importierte Inflation entsteht.",
+          "concept": "Steigen Importpreise, etwa durch Abwertung oder teure Energie, erhöhen sie Kosten und Verbraucherpreise im Inland.",
+          "sample_solution": "Wertet die eigene Währung ab oder steigen Weltmarktpreise für Energie, müssen Importeure mehr in eigener Währung zahlen. Die höheren Kosten geben Unternehmen an die Verbraucher weiter, und Energie fließt in viele andere Preise ein. So steigt das inländische Preisniveau, ohne dass die Ursache im Inland liegt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C7EHC1W8WT4SAK52P",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C7EHC1W8WT4SAK52P",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-devisenmarkt",
+      "title": "Wechselkursbildung im Marktmodell",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=devisenmarkt",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C7T8JHEXRVJBTRZ21"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CDPS0FSRHCQDXRMVN",
+          "slug": "wrg13-devisenmarkt-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=devisenmarkt",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet eine Aufwertung des Euro in der Mengennotierung?",
+          "concept": "Für 1 € erhält man mehr Einheiten der Fremdwährung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für 1 € erhält man mehr Einheiten der Fremdwährung.",
+              "Für 1 € erhält man weniger Einheiten der Fremdwährung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C9N2VD2ZEKGN3TWDR",
+          "slug": "wrg13-devisenmarkt-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=devisenmarkt",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Europäer kaufen deutlich mehr US-Aktien. Wie verändert sich der Kurs des Euro im Marktmodell?",
+          "concept": "Das Angebot an Euro steigt, der Euro wertet ab.",
+          "sample_solution": "Für den Kauf von US-Aktien tauschen Europäer Euro in Dollar; das Angebot an Euro am Devisenmarkt steigt, die Angebotskurve verschiebt sich nach rechts. Beim alten Kurs entsteht ein Überangebot, der Kurs sinkt: Der Euro wertet ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CS07P35CV18N11K94",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CS07P35CV18N11K94",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-wechselkurs-wirkungen",
+      "title": "Wechselkurse und Außenhandel: Ursachen und Folgen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=wechselkurs-wirkungen",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C7EHC1W8WT4SAK52P"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CXHVV7N1M8VCPWYQG",
+          "slug": "wrg13-wechselkurs-wirkungen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=wechselkurs-wirkungen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wirkt eine Aufwertung des Euro auf Exporte aus dem Euroraum?",
+          "concept": "Sie werden im Ausland teurer, die Exporte sinken tendenziell.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie werden im Ausland teurer, die Exporte sinken tendenziell.",
+              "Sie werden im Ausland billiger, die Exporte steigen tendenziell."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C6QFK7GG3ZWFTCTZT",
+          "slug": "wrg13-wechselkurs-wirkungen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=wechselkurs-wirkungen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Maschine kostet 100 000 €. Der Kurs steigt von 1,10 US-Dollar auf 1,25 US-Dollar je Euro. Was zahlt ein US-Kunde vorher und nachher?",
+          "concept": "110 000 US-Dollar vorher, 125 000 US-Dollar nachher; die Aufwertung verteuert den Export.",
+          "sample_solution": "Preis in US-Dollar = Preis in € · Kurs. Vorher 100 000 · 1,10 = 110 000 US-Dollar, nachher 100 000 · 1,25 = 125 000 US-Dollar. Für den US-Kunden wird die Maschine rund 13,6 % teurer, obwohl sich der Europreis nicht geändert hat."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2C9NKSSXNTRENGVD5E",
+      "atom_uri": "urn:zam:atom:01M9NJJS2C9NKSSXNTRENGVD5E",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-handelspolitik",
+      "title": "Außenhandels- und währungspolitische Maßnahmen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=handelspolitik",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2CS07P35CV18N11K94"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2C8D6D82Z13GMZ7EQY",
+          "slug": "wrg13-handelspolitik-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=handelspolitik",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer trägt bei einem Importzoll in der Regel höhere Preise?",
+          "concept": "Die Verbraucher im Inland.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Verbraucher im Inland.",
+              "Die ausländischen Regierungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2C2DH5XYAQ2YME39GA",
+          "slug": "wrg13-handelspolitik-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=handelspolitik",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Diskutiere einen Zoll auf importierte Elektroautos aus Sicht von Verbrauchern, heimischen Herstellern und Exporteuren.",
+          "concept": "Verbraucher zahlen mehr, heimische Hersteller werden geschützt, Exporteure fürchten Gegenzölle; ein Urteil gewichtet diese Folgen.",
+          "sample_solution": "Der Zoll verteuert Importe; Verbraucher zahlen mehr und haben weniger Auswahl. Heimische Hersteller und ihre Beschäftigten gewinnen Schutz vor Konkurrenz. Exportbranchen riskieren Vergeltungszölle des Handelspartners. Ob der Zoll gerechtfertigt ist, hängt etwa davon ab, ob er verzerrende Subventionen ausgleicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CW2HH5V0PYSPQFQT9",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CW2HH5V0PYSPQFQT9",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-spieltheorie",
+      "title": "Handelskonflikte spieltheoretisch beurteilen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=spieltheorie",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C9NKSSXNTRENGVD5E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "aussenhandel-waehrung",
+          "topic_title": "Außenhandel und Währung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Außenhandel und Währung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CY850GE0V0T5N1JKR",
+          "slug": "wrg13-spieltheorie-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=spieltheorie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist ein Nash-Gleichgewicht?",
+          "concept": "Eine Kombination, bei der keiner durch einseitiges Abweichen gewinnt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Kombination, bei der keiner durch einseitiges Abweichen gewinnt.",
+              "Eine Kombination, bei der beide gemeinsam am meisten erhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CYJJ724T5RBFXZ1MQ",
+          "slug": "wrg13-spieltheorie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=spieltheorie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum ein Zollkrieg ein Gefangenendilemma sein kann.",
+          "concept": "Zoll ist für jedes Land dominant, das Nash-Gleichgewicht ist beiderseitiger Zoll, obwohl beiderseitiger Freihandel für beide besser und Pareto-optimal wäre.",
+          "sample_solution": "Erhebt der Partner keinen Zoll, gewinnt ein Land durch einen eigenen Zoll; erhebt er einen, schützt es sich damit. Zoll ist also dominant, und beide erheben Zölle. In diesem Nash-Gleichgewicht stehen beide schlechter da als bei gemeinsamem Freihandel. Verbindliche Regeln wie die der WTO und wiederholte Spiele können das Dilemma entschärfen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NJJS2CE9W9EB0E319HF8R7",
+      "atom_uri": "urn:zam:atom:01M9NJJS2CE9W9EB0E319HF8R7",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-13",
+      "slug": "wrg13-vernetzte-probleme",
+      "title": "Gesamtwirtschaftliche Probleme vernetzt lösen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vernetzte-probleme",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C6NW3MNYQ98D9S2FA"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9NJJS2C9NKSSXNTRENGVD5E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-13",
+          "topic_code": "vernetzt",
+          "topic_title": "Vertiefte und vernetzende Betrachtung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Vertiefte und vernetzende Betrachtung aktueller gesamtwirtschaftlicher Problemstellungen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NJJS2CJ47APJJ4BM42AW1V",
+          "slug": "wrg13-vernetzte-probleme-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vernetzte-probleme",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum kann eine stark expansive Fiskalpolitik die Inflationsbekämpfung der EZB erschweren?",
+          "concept": "Sie erhöht die Nachfrage, die die EZB mit höheren Zinsen dämpfen will.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erhöht die Nachfrage, die die EZB mit höheren Zinsen dämpfen will.",
+              "Sie senkt automatisch die Leitzinsen der EZB."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NJJS2CAM5N6TNQG5BQBT96",
+          "slug": "wrg13-vernetzte-probleme-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-13/#lesson=vernetzte-probleme",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche einen Energiepreisdeckel für alle mit gezielten Zahlungen an einkommensschwache Haushalte unter Effizienz und Gerechtigkeit.",
+          "concept": "Der Deckel entlastet schnell, aber breit, teuer und ohne Sparanreiz; gezielte Zahlungen sind treffsicherer und erhalten Preissignale, sind aber aufwendiger.",
+          "sample_solution": "Ein Preisdeckel wirkt sofort, entlastet aber auch Wohlhabende, schwächt den Anreiz, Energie zu sparen, und hält die Nachfrage hoch, was die Geldpolitik erschwert. Gezielte Zahlungen helfen den Bedürftigen, kosten weniger und lassen Preissignale wirken, verlangen aber eine aufwendige Auszahlung. Unter Effizienz und Gerechtigkeit sind gezielte Hilfen meist vorzuziehen."
+        }
+      ]
+    }
+  ]
+}

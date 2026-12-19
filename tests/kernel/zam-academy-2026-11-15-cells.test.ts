@@ -43,11 +43,10 @@ interface Mapping {
   }>;
 }
 
-// Old cells an approved mapping draws from that stay bundled and active.
-const ACTIVE_KEEP_CELLS = new Set([
-  "de-by:gymnasium-5-englisch-starter-grammar-tenses",
-  "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte",
-]);
+// Old cells an approved mapping draws from that stay bundled and active. The
+// Englisch 5 and Natur und Technik 6 school cells stayed here and retired in
+// 0.71.0.
+const ACTIVE_KEEP_CELLS = new Set<string>();
 
 const MAPPED_CELLS = [
   {

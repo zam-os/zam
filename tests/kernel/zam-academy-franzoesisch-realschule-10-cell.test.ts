@@ -89,9 +89,7 @@ describe("ZAM Academy Französisch 10 Realschule cell", () => {
       schoolType: "gymnasium",
     }).map((cell) => cell.id);
     expect(gymnasium).not.toContain(CELL_ID);
-    expect(gymnasium).toContain(
-      "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
-    );
+    expect(gymnasium).toContain("zam-academy:franzoesisch-gymnasium-10");
   });
 
   it("keeps every German card linked to its exact published lesson", () => {
@@ -183,7 +181,7 @@ describe("ZAM Academy Französisch 10 Realschule cell", () => {
       }
     });
 
-    it("preserves the Französisch 9, retired Realschule 8 and Gymnasium 10 cards and all their reviews", async () => {
+    it("preserves the Französisch 9 and the retired Realschule 8 and Gymnasium 10 cards and all their reviews", async () => {
       const oldIds: string[] = [];
       const neighbours = [
         getBundledCellTile("zam-academy:franzoesisch-realschule-9")!,
@@ -196,9 +194,15 @@ describe("ZAM Academy Französisch 10 Realschule cell", () => {
             "utf8",
           ),
         ) as KvtTile,
-        getBundledCellTile(
-          "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
-        )!,
+        JSON.parse(
+          readFileSync(
+            join(
+              __dirname,
+              "../fixtures/legacy/de-by-gymnasium-10-franzoesisch-francophonie-passif-gerondif-kvt.json",
+            ),
+            "utf8",
+          ),
+        ) as KvtTile,
       ];
       for (const [index, old] of neighbours.entries()) {
         await installKvtTile(db, old);

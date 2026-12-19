@@ -1,0 +1,79 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-06",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"source": "Thomas approved this mapping in the Claude Code chat for the ZAM 0.71.0 release on 2026-12-06. Asked whether to approve French 9 Gymnasium „Welches Adverbialpronomen ersetzt Orte/Ergänzungen mit à? (y)“ → f9-1-pronom-y-check and Latin 10 Gymnasium „Aus wie vielen Versfüßen besteht ein daktylischer Hexameter?“ → l10-distichon-check, he chose „Beide freigeben“. The Category C rows stay active unchanged.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
+			"tile_id": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"sha256": "05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen-kvt.json",
+			"tile_id": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
+			"sha256": "3869a6487c2714f7839d46536eea39115c58779ff8607e063fd4f5eb3972c84c"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J01",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Subjonctif présent is Grade 10 content in the current LehrplanPLUS (F10 1.2 Grammatik). No Grade 9 successor exists; the legacy card stays active."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J02",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Multi-part systematics of subjonctif présent (Grade 10 in LehrplanPLUS). No Grade 9 successor exists; the legacy card stays active."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J03",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The approved mapping of franzoesisch-2fs-gymnasium-9 (2026-12-02) already transfers this history to f9-si-types-check. One history never moves twice."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J04",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Multi-part collective card covering conditionnel présent/passé and si-clauses types I–III across several lessons (and already kept active in the approved 2FS mapping of 2026-12-02). No single card preserves the whole prompt; keeping active is proposed unless Thomas wants a dedicated B card."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
+			"de_by_id": "01K8G8M0000000000000000J01",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The approved mapping of franzoesisch-gymnasium-7 (2026-11-23) already transfers this history to f7-1-imparfait-check. One history never moves twice."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
+			"de_by_id": "01K8G8M0000000000000000J02",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Imparfait vs. passé composé is Grade 7/8 content (already kept active in Grade 8). Not repeated as a Grade 9 curriculum target."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
+			"de_by_id": "01K8G8M0000000000000000J03",
+			"category": "A",
+			"academy_slug": "f9-1-pronom-y-check",
+			"action": "replace",
+			"reason": "Same atomic retrieval asking which adverbial pronoun replaces places or complements with 'à' (answer: y). Adverbial y is Grade 9 content in LehrplanPLUS (1. FS), and neither Grade 8 package mapped J03. Thomas approved transferring this neighbouring Grade 8 item into franzoesisch-gymnasium-9 on 2026-12-06."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
+			"de_by_id": "01K8G8M0000000000000000J04",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Multi-part composite spanning Grade 7/8 object pronouns (le/la/les, lui/leur) alongside Grade 9 y/en and futur simple. No single Grade 9 card keeps the whole composite prompt."
+		}
+	]
+}

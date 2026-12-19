@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas, 2026-12-05, in the Codex chat for zam-os/zam-academy#276: “Genehmigung für die Kartenübernahme erteilt.”",
+  "note": "The approval covers the two Grade 10 A replacements. Both compound prompts remain active.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit-kvt.json",
+      "sha256": "1c67fd17924a14fd83ca80c6bc320057e1d54149f099802c3e0353066a079133",
+      "tile_id": "de-by:gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit",
+      "de_by_id": "01K8GAG0000000000000000J01",
+      "de_by_question": "An welchem historischen Datum begann das SED-Regime der DDR unter Walter Ulbricht mit der Errichtung der Berliner Mauer zur Abriegelung der Sektorengrenze nach West-Berlin?",
+      "category": "A",
+      "academy_slug": "g10-berliner-mauer-datum",
+      "action": "replace",
+      "reason": "Both cards retrieve the exact start date of the construction and sealing of the Berlin Wall."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit",
+      "de_by_id": "01K8GAG0000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere die Nachkriegsordnung, den Kalten Krieg und die deutsche Teilung bis 1961: 1. Die Nachkriegsordnung (Potsdamer Abkommen, August 1945):   * Vier Mächte (USA, UdSSR, Großbritannien, Frankreich) teilen Deutschland und Berlin in vier Besatzungszonen.   * Die vier Ds: Denazifizierung (Nürnberger Prozesse gegen Hauptkriegsverbrecher), Demilitarisierung, Dezentralisierung und Demokratisierung.   * Westverschiebung Polens (Oder-Neiße-Linie) "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Flucht und Vertreibung von über 12 Millionen Deutschen aus den Ostgebieten, 2. Der Beginn des Kalten Krieges (Bipolarität):   * Truman-Doktrin (1947): Containment-Politik (Eindämmung des sowjetischen Kommunismus).   * Marshallplan (ERP): Wirtschaftshilfe zum Wiederaufbau Westeuropas.   * Währungsreform (Juni 1948): Einführung der D-Mark in den Westzonen "
+        },
+        {
+          "type": "math",
+          "tex": "\\rightarrow",
+          "speech": "führt zu"
+        },
+        {
+          "type": "text",
+          "text": " Sowjetische Berlin-Blockade (Juni 1948 – Mai 1949) "
+        },
+        {
+          "type": "math",
+          "tex": "\\rightarrow",
+          "speech": "führt zu"
+        },
+        {
+          "type": "text",
+          "text": " Westalliierte Luftbrücke ('Rosinenbomber'), 3. Die doppelte Staatsgründung (1949):   * Bundesrepublik Deutschland (BRD, 23. Mai 1949): Verkündung des Grundgesetzes durch den Parlamentarischen Rat (Konrad Adenauer als 1. Bundeskanzler). Westintegration (Montanunion, NATO-Beitritt 1955), Soziale Marktwirtschaft (Wirtschaftswunder).   * Deutsche Demokratische Republik (DDR, 7. Oktober 1949): Scheinparlamentarische SED-Diktatur unter sowjetischer Kontrolle, Ministerium für Staatssicherheit (Stasi), Kollektivierung der Landwirtschaft (LPG) und Verstaatlichung der Industrie.   * Volksaufstand am 17. Juni 1953: Arbeiterproteste gegen Normerhöhungen werden durch sowjetische Panzer blutig niedergeschlagen, 4. Der Mauerbau am 13. August 1961:   * Massenflucht von über 2,5 Millionen Menschen (vor allem junge, qualifizierte Fachkräfte) über das offene Berlin drohte die DDR wirtschaftlich kollabieren zu lassen "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Vollständige Abriegelung durch die Berliner Mauer ('Antifaschistischer Schutzwall' der SED-Propaganda)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The compound postwar survey spans occupation and early Cold War material taught in Grade 9 and a more detailed study of divided Germany in Grade 10. No single Grade 10 card retains the complete retrieval."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit",
+      "de_by_id": "01K8GAG0000000000000000J03",
+      "de_by_question": "Welcher völkerrechtliche Staatsvertrag zwischen den beiden deutschen Staaten und den vier Siegermächten des Zweiten Weltkriegs (USA, UdSSR, GB, Frankreich) stellte 1990 die volle Souveränität des vereinten Deutschlands wieder her?",
+      "category": "A",
+      "academy_slug": "g10-deutsche-einheit-zweiplusvier",
+      "action": "replace",
+      "reason": "Both cards retrieve the name of the treaty between the two German states and four powers that secured full sovereignty."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-geschichte-nachkriegsdeutschland-kalter-krieg-deutsche-einheit",
+      "de_by_id": "01K8GAG0000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den Weg von der Neuen Ostpolitik über die Friedliche Revolution zur Deutschen Wiedervereinigung: 1. Die Neue Ostpolitik der sozial-liberalen Koalition (Willy Brandt / Egon Bahr):   * Leitformel: 'Wandel durch Annäherung' (Abkehr von der starren Hallstein-Doktrin).   * Vertragswerk (1970–1972):     - Moskauer Vertrag und Warschauer Vertrag (1970): Gewaltverzicht und Anerkennung der bestehenden europäischen Grenzen (Oder-Neiße-Grenze); historischer Kniefall von Warschau durch Willy Brandt am Denkmal der Ghetto-Helden als Bitte um Vergebung für die NS-Verbrechen.     - Grundlagenvertrag (1972): Normalisierung der gutnachbarlichen Beziehungen zwischen BRD und DDR ('Zwei Staaten in Deutschland, die einander nicht Ausland sein können'); Erleichterungen im Reise- und Postverkehr.   * KSZE-Schlussakte von Helsinki (1975): Verknüpfung von Unverletzlichkeit der Grenzen mit der weltweiten Garantie der Menschenrechte, 2. Der Zusammenbruch des Ostblocks:   * Michail Gorbatschow (ab 1985): Reformkurs mit Glasnost (Offenheit/Transparenz) und Perestroika (Umgestaltung); Abkehr von der Breschnew-Doktrin (Recht auf Selbstbestimmung der Ostblockstaaten).   * Öffnung des Eisernen Vorhangs durch Ungarn (Mai/August 1989), Massenfluchten über bundesdeutsche Botschaften in Prag und Warschau, 3. Die Friedliche Revolution in der DDR (1989):   * Montagsdemonstrationen in Leipzig ('Wir sind das Volk!'); Entmachtung Erich Honeckers (Oktober 1989).   * Fall der Berliner Mauer (9. November 1989): Nach der legendären Pressekonferenz von Günter Schabowski stürmten Bürger die Grenzübergänge, 4. Der Weg zur Wiedervereinigung (1990):   * Erste freie Volkskammerwahl (März 1990); Währungs-, Wirtschafts- und Sozialunion (1. Juli 1990: Einführung der D-Mark in der DDR).   * Zwei-plus-Vier-Vertrag (12. September 1990): Regelung der äußeren Aspekte; Verzicht auf ABC-Waffen, Anerkennung der polnischen Grenze, Abzug der sowjetischen Truppen, uneingeschränkte Souveränität Deutschlands.   * 3. Oktober 1990: Beitritt der 5 neuen Bundesländer zum Geltungsbereich des Grundgesetzes nach Art. 23 GG "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Tag der Deutschen Einheit."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old prompt combines Ostpolitik, the Eastern Bloc, the peaceful revolution and reunification. The package practises these in several lessons without an equivalent complete retrieval."
+    }
+  ]
+}

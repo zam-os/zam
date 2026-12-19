@@ -35,7 +35,7 @@ import type { Database } from "./types.js";
  * never runs on any existing library. `tests/kernel/provision.test.ts` guards
  * the constant against the M-series markers below.
  */
-export const CURRENT_SCHEMA_VERSION = 51;
+export const CURRENT_SCHEMA_VERSION = 52;
 
 const SCHEMA_VERSION_TABLE = "zam_schema_version";
 
@@ -1120,6 +1120,21 @@ export async function runMigrations(db: Database): Promise<void> {
       "ALTER TABLE installed_tiles ADD COLUMN provider_origin TEXT",
     );
   }
+
+  // M052: retire-with-cell in the approved Wirtschaft und Recht 11 and 13
+  // mappings. These four items leave review even without course enrolment.
+  // Never touch the cards, review logs or the separately mapped successors.
+  const retiredAt = new Date().toISOString();
+  await db
+    .prepare(`UPDATE tokens
+    SET deprecated_at = ?, editorial_state = 'deprecated', updated_at = ?
+    WHERE deprecated_at IS NULL AND editorial_state = 'published' AND (
+      (id = '01K8GBM0000000000000000J02' AND atom_id = '01K8GBM0000000000000000A01') OR
+      (id = '01K8GBM0000000000000000J04' AND atom_id = '01K8GBM0000000000000000A02') OR
+      (id = '01K8GDH0000000000000000J02' AND atom_id = '01K8GDH0000000000000000A01') OR
+      (id = '01K8GDH0000000000000000J04' AND atom_id = '01K8GDH0000000000000000A02')
+    )`)
+    .run(retiredAt, retiredAt);
 }
 
 /**

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-01",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "source": "Thomas approved both transfers in the Antigravity chat for Academy PR #249 on 2026-12-01 with the words “Kartenübernahmen genehmigt. Bitte als Admin mergen.”",
+  "neighbouring_grade_review": "Inventoried both the Grade 9 molecular/Mendelian tile and the neighbouring Grade 10 evolution/human-evolution tile. In LehrplanPLUS G9, evolution moved from Grade 10 to Biologie 9 LB 4, whereas human evolution belongs to Biologie 10 LB 4 and Mendelian/pedigree genetics is not part of Biologie 9 Gymnasium. Thomas approved both Category A transfers (Grade 9 DNA base pairing and Grade 10 natural selection); the six composite, Mendelian, homology-criteria and human-evolution items stay Category C (keep-active).",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese-kvt.json",
+      "tile_id": "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
+      "version": "2026.08.1",
+      "sha256": "4e35ae7cb68dbcc7d6c1f1ab5471f2ec6496006583d38594d70f96aea6c1c145",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-biologie-evolutionstheorie-belege-humanevolution-kvt.json",
+      "tile_id": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "version": "2026.08.1",
+      "sha256": "bd3cf1bf00aede858911d1a4d19b9eff1731d64b621419713ee87a0d9d48ad6f",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-10-biologie-evolutionstheorie-belege-humanevolution-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
+      "de_by_id": "01K8G9N0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b9-dna-basenpaarung",
+      "reason": "Same atomic retrieval: which complementary base pairs with adenine (A) in double-stranded DNA (thymine, T)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
+      "de_by_id": "01K8G9N0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite covering antiparallel 5'-3' polarity, Watson-Crick hydrogen bond counts, Okazaki fragments, triplet codon tables and tRNA cloverleaf biochemistry beyond the simplified Grade 9 model."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
+      "de_by_id": "01K8G9N0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Asks for Mendel's second rule (3:1 / 1:2:1 ratios). Classical Mendelian rules are not taught in LehrplanPLUS Biologie 9 Gymnasium."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese",
+      "de_by_id": "01K8G9N0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite on Mendel's three laws, dihybrid 9:3:3:1 crosses and pedigree inheritance analysis (autosomal/X-linked), all outside LehrplanPLUS Biologie 9 Gymnasium."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b9-selektion-prinzip",
+      "reason": "Same atomic retrieval: what natural selection means under Darwin / the extended evolutionary theory (higher survival and reproductive success of better-adapted individuals)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite bundling Lamarckism, Darwinian postulates, mutation pressure, genetic drift, founder/bottleneck effects and isolation; B9 LB 4 does not introduce Lamarckian history or quantitative genetic drift."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Asks specifically for Remane's homology criteria (criterion of position), which are not named in LehrplanPLUS B9 LB 4."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution",
+      "de_by_id": "01K8GAE0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Composite covering Remane's homology criteria, molecular clock and human evolution (Australopithecus through Homo sapiens Out-of-Africa), where human evolution belongs to Biologie 10 LB 4."
+    }
+  ]
+}

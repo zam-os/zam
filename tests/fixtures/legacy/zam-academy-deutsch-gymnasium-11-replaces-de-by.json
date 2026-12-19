@@ -1,0 +1,65 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-06",
+	"source": "Thomas, Antigravity-Chat zu zam-os/zam-academy PR #300 am 2026-12-06: „Freigabe erteilt. Du darfst als Admin mergen“ (Antwort auf die Rückfrage zu den vier C/keep-active-Zeilen von de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus und der Nichtübernahme der Nachbarzellen D10/D12).",
+	"note": "Approved inventory (2026-12-06) of the legacy de-by Grade 11 cell (Romanticism, Dark Romanticism, Poetic Realism). Under the current Bavarian G9 LehrplanPLUS, Grade 11 covers the 17th and 18th centuries (Baroque, Enlightenment, Sturm und Drang), whereas Romanticism and 19th-century Realism belong to Grade 12/13. Therefore all four legacy items stay active (category C, keep-active), and this cell declares no replaces or retired_items.",
+	"source_repository": "zam-os/zam",
+	"source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus-kvt.json",
+			"tile_id": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"version": "2026.08.1",
+			"sha256": "a4dcb3518810dbe7355fa424e6da9d6a1fb3b89dd120e59d32f62010f49820c0"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J01",
+			"de_by_question": "Welches zentrale Dingsymbol der Romantik (geprägt von Novalis in 'Heinrich von Ofterdingen') verkörpert die unstillbare metaphysische Sehnsucht nach Liebe, Natur und Unendlichkeit?",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Das LehrplanPLUS-Kapitel Deutsch 11 am Gymnasium behandelt Barock, Aufklärung und Sturm und Drang (17. und 18. Jahrhundert). Die literarische Romantik (Novalis, Blaue Blume) gehört erst zum Fachlehrplan D12/13 (Grundideen von Klassik und Romantik). Kein Nachfolger in D11; die Karte bleibt für ein späteres Oberstufenpaket aktiv."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J02",
+			"de_by_question": "Analysiere die Epoche der Romantik (1795–1835) in ihren geistesgeschichtlichen Dimensionen: 1. Historisch-philosophischer Kontext:   * Gegenbewegung zur rationalistischen Aufklärung und zur strengen Formstrenge der Weimarer Klassik sowie Enttäuschung über den Terror der Französischen Revolution und die beginnende Industrialisierung.   * Romantisierung der Welt (Novalis): 'Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehen, dem Bekannten die Würde des Unbekannten gebe, so romantisiere ich es', 2. Poetologisches Konzept der Frühromantik:   * Progressive Universalpoesie (Friedrich Schlegel, Athenäums-Fragment 116): Die Dichtung soll alle Gattungen (Lyrik, Prosa, Philosophie, Kritik, Naturwissenschaft) verschmelzen, ist ewig im Werden und nie vollendet.   * Romantische Ironie: Der Dichter demonstriert seine souveräne Freiheit über das Werk durch bewusste Illusionsbrüche, 3. Die Leitmotive der Hoch- und Spätromantik (Joseph von Eichendorff):   * Sehnsucht & Fernweh: Flucht aus der Enge des bürgerlichen Alltags (Taugenichts vs. spießbürgerlicher Philister).   * Nacht & Naturmystik: Die Nacht als Raum des Übersinnlichen, der Seelenöffnung und religiösen Geborgenheit (z. B. Eichendorff: Mondnacht).   * Wandermotiv & Volksliedton: Schlichte, volksliedhafte Strophenform mit tiefer musikalischer Sprachmelodie.",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Mehrteilige Epochensynthese zur Romantik (Früh-, Hoch- und Spätromantik, Schlegel, Novalis, Eichendorff). Unter dem G9-LehrplanPLUS liegt die Romantik in der Qualifikationsphase D12/13, nicht in Jahrgangsstufe 11. Kein einzelner D11-Nachfolger übernimmt diesen Abruf; die Karte bleibt aktiv."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J03",
+			"de_by_question": "Welches zentrale Leitmotiv und psychologische Phänomen thematisiert E.T.A. Hoffmann in seiner Schauernovelle 'Der Sandmann' (1816) durch Nathanaels fatale Verliebtheit in die Holzpuppe Olimpia?",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Die Schwarze Romantik und E.T.A. Hoffmanns „Der Sandmann“ (1816) sind im bayerischen G9-LehrplanPLUS nicht Gegenstand der Jahrgangsstufe 11, sondern werden erst im Kontext der Romantik und des 19. Jahrhunderts in D12/13 behandelt. Kein D11-Nachfolger; die Karte bleibt aktiv."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus",
+			"de_by_id": "01K8GBC0000000000000000J04",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere die 'Schwarze Romantik' am Beispiel von E.T.A. Hoffmann und den Übergang zum Bürgerlichen/Poetischen Realismus: 1. Die Schwarze Romantik / Schauerromantik (E.T.A. Hoffmann):   * Fokus auf die Nachtseiten der menschlichen Psyche: Wahnsinn, Triebhaftigkeit, Besessenheit, Doppelgängermotiv, Dämonie, Automatenmenschen und das Unheimliche (Sigmund Freud).   * Textanalyse 'Der Sandmann' (1816):     - Konflikt der Welten: Nathanael (traumatisierter Romantiker, gefangen in kindlichen Ängsten vor dem Augenausreißer Coppelius/Coppola) vs. Clara (aufgeklärter, nüchtern-rationaler Gegenpol).     - Augenmotiv: Das Auge als Spiegel der Seele vs. mechanische Sehhilfen (Perspektiv des Coppola), die Nathanaels Wahn befeuern "
+				},
+				{
+					"type": "math",
+					"tex": "\\implies",
+					"speech": "daraus folgt"
+				},
+				{
+					"type": "text",
+					"text": " tödlicher Sprung vom Rathausturm, 2. Der Bürgerliche / Poetische Realismus (1848–1890):   * Abgrenzung: Weder romantische Weltflucht noch naturalistische Elendsschilderung, sondern künstlerische Verklärung und poetische Formung der gesellschaftlichen Wirklichkeit (Theodor Fontane, Theodor Storm, Gottfried Keller).   * Theodor Fontane: Effi Briest (1895):     - Gesellschaftsroman: Kritik an den erstarrten preußischen Adelskonventionen und dem Ehrenkodex (Duell zwischen Instetten und Crampas).     - Das Einzelschicksal der jungen Effi, die an der rigiden gesellschaftlichen Moraldoktrin zerbricht ('Das ist ein zu weites Feld')."
+				}
+			],
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Mehrteiliger Epochenvergleich von Schauerromantik (E.T.A. Hoffmann: „Der Sandmann“) und Poetischem Realismus (Theodor Fontane: „Effi Briest“). Beide Epochen gehören im LehrplanPLUS zu D12/13 (19. Jahrhundert), nicht zu D11 (17. und 18. Jahrhundert). Keine D11-Entsprechung; die Karte bleibt aktiv."
+		}
+	]
+}

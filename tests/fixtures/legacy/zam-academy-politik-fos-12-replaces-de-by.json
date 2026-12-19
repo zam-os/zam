@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein Altbestand für Politik und Gesellschaft (bzw. Sozialkunde) der Fachoberschule in zam-os/zam (geprüft am 2026-12-13 auf Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4: keine de-by-Zelle zu Politik, Sozialkunde oder PuG und keine FOS- oder BOS-Zelle außer de-by:bos-10-optik in tests/fixtures/curriculum/ oder src/kernel/library/bundled-cells.ts). Fachfremde Nachbarzellen: Das Item J01 der Zelle de-by:gymnasium-12-geschichte-weimarer-republik-nationalsozialismus-shoah-totalitarismus (Art. 48, 25 und 53 WRV) berührt die Lektion pf12-weimar, ist aber seit 2026-12-11 mit Freigabe an geschichte-gymnasium-12 (g12-weimarer-verfassung-wissen) übertragen und darf nicht ein zweites Mal zugeordnet werden. de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit (J01/J03 an geschichte-fos-11 übertragen) und de-by:realschule-10-wirtschaft-recht-strafrecht-arbeitsrecht-sozialstaat fragen kein Wissen ab, das eine Lektion dieses Pakets lehrt, und bleiben ihren Fächern und Schularten vorbehalten. Daher keine Ersetzungen oder Stilllegungen.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

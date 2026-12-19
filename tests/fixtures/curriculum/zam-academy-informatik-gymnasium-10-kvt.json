@@ -1,0 +1,1358 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-gymnasium-10",
+  "version": "2026.12.1",
+  "title": "Informatik 10 Gymnasium (ZAM Academy)",
+  "description": "LehrplanPLUS Informatik 10 am bayerischen NTG: relationale Datenbanken, SQL, objektorientierte Modellierung und Programmierung in Java sowie ein Raumbuchungsprojekt. 16 Lektionen mit Werkstätten, zwei Aufgabenstufen und 48 Abrufkarten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/informatik",
+      "label": "ISB · Fachlehrplan Informatik 10 (NTG), Gymnasium",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M92T5WVE0TESMP2VA77HWGYY",
+      "atom_uri": "urn:zam:atom:01M92T5WVE0TESMP2VA77HWGYY",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-klassendiagramm",
+      "title": "Klassen und Kardinalitäten",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-klassendiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVETQG0KCT8C9XECCN5",
+          "slug": "inf10-klassendiagramm-wo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo steht 0..*, wenn ein Mitglied mehrere Ausleihen haben darf?",
+          "concept": "An der Seite von Ausleihe",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-klassendiagramm",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der Seite von Ausleihe",
+              "An der Seite von Mitglied"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVENKDJJVG09DJP1F93",
+          "slug": "inf10-klassendiagramm-typ",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt das Attribut Name in der Klasse Mitglied?",
+          "concept": "Eine Eigenschaft jedes Mitgliedsobjekts",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-klassendiagramm",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Eigenschaft jedes Mitgliedsobjekts",
+              "Die Beziehung zwischen zwei Mitgliedern"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVESVDHR57Z8A8MJH87",
+          "slug": "inf10-klassendiagramm-modell",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Modelliere: Ein Club hat null oder mehr Teams, ein Team gehört genau einem Club.",
+          "concept": "Club 1 — 0..* Team",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-klassendiagramm",
+          "sample_solution": "Ein Club kann null oder mehrere Teams haben, also steht 0..* am Ende Team. Vom Team aus gezählt gibt es genau einen Club, daher steht 1 an der Clubseite."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE288ZJE4MEBBB23AN",
+      "atom_uri": "urn:zam:atom:01M92T5WVE288ZJE4MEBBB23AN",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-fremdschluessel",
+      "title": "Vom Modell zum Datenbankschema",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-fremdschluessel",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE0TESMP2VA77HWGYY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEP2WXGQ3GV06QNBCS",
+          "slug": "inf10-fremdschluessel-seite",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo liegt der Fremdschlüssel einer relationalen 1:n-Beziehung?",
+          "concept": "In der Tabelle auf der n-Seite",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-fremdschluessel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Tabelle auf der n-Seite",
+              "In der Tabelle auf der 1-Seite"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVETJ6Y0ZT27JSN03P8",
+          "slug": "inf10-fremdschluessel-integritaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was prüft ein aktivierter Fremdschlüssel beim Einfügen eines Verweises?",
+          "concept": "Ob die referenzierte Zeile existiert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-fremdschluessel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob die referenzierte Zeile existiert",
+              "Ob der Name in der verweisenden Zeile einzigartig ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEQPYR9D24Z873VXFY",
+          "slug": "inf10-fremdschluessel-zwischen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie speicherst du Kursteilnahmen, wenn jede Person viele Kurse und jeder Kurs viele Personen haben kann?",
+          "concept": "In einer Teilnahme-Tabelle mit zwei Fremdschlüsseln.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-fremdschluessel",
+          "sample_solution": "Teilnahme enthält je einen Fremdschlüssel auf Person und Kurs. Jede Zeile stellt ein Paar dar. Ist dieses Paar Primärschlüssel, ist dieselbe Teilnahme nur einmal möglich."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE8PZ40FBSAMJRDE0G",
+      "atom_uri": "urn:zam:atom:01M92T5WVE8PZ40FBSAMJRDE0G",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-sql-join",
+      "title": "SQL-Abfragen mit JOIN",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-join",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE288ZJE4MEBBB23AN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVE500TB3K3V56RDZTP",
+          "slug": "inf10-sql-join-on",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was legt ON bei einem INNER JOIN fest?",
+          "concept": "Welche Zeilenpaare zusammenpassen",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-join",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welche Zeilenpaare zusammenpassen",
+              "Welche Spalten ausgegeben werden"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEETT3EGWKFT3BJSPP",
+          "slug": "inf10-sql-join-fehlt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Erscheint ein Mitglied ohne Ausleihe im INNER JOIN Mitglied–Ausleihe?",
+          "concept": "Nein, es gibt keinen passenden Partner.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-join",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, es gibt keinen passenden Partner.",
+              "Ja, mit einer leeren Ausleihspalte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEYKGR2DFBR7Y26WXM",
+          "slug": "inf10-sql-join-auswerten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mitglied 1 hat zwei passende Ausleihen; Mitglied 2 hat keine. Welche Paare erscheinen im INNER JOIN über die Mitgliedsnummer?",
+          "concept": "Je ein Paar für beide Ausleihen von Mitglied 1.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-join",
+          "sample_solution": "Für jede Ausleihe, deren Fremdschlüssel auf Mitglied 1 zeigt, wird ein Paar gebildet. Für Mitglied 2 wird keine Zeile gebildet, weil keine Ausleihe darauf verweist."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE49T85C6Y6WDR4WT0",
+      "atom_uri": "urn:zam:atom:01M92T5WVE49T85C6Y6WDR4WT0",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-sql-filter",
+      "title": "Bedingungen kombinieren",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-filter",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE8PZ40FBSAMJRDE0G"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEX2S9C3T231WFVTK3",
+          "slug": "inf10-sql-filter-or",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann ist A OR B in einer SQL-Bedingung mit vollständig belegten Werten wahr?",
+          "concept": "Wenn mindestens eine der beiden Bedingungen wahr ist",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-filter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn mindestens eine der beiden Bedingungen wahr ist",
+              "Wenn beide Bedingungen falsch sind"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEEGRF0XS5JPGB28FJ",
+          "slug": "inf10-sql-filter-not",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was macht NOT mit einer wahren Bedingung ohne fehlende Werte?",
+          "concept": "Es kehrt sie zu falsch um.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-filter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kehrt sie zu falsch um.",
+              "Es lässt das Ergebnis unverändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEBM3KHFGYK8VJCXXW",
+          "slug": "inf10-sql-filter-klammer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Formuliere die Filterlogik für offene Ausleihen mit dem Titel Atlas oder Roman.",
+          "concept": "Offen AND (Atlas OR Roman)",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-filter",
+          "sample_solution": "Die Ausleihe muss offen sein. Zusätzlich muss eine der beiden Titelbedingungen stimmen. Die Klammer bindet den Offen-Filter an beide Titel."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVESR4MK6N2XKFXZC2T",
+      "atom_uri": "urn:zam:atom:01M92T5WVESR4MK6N2XKFXZC2T",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-anomalien",
+      "title": "Redundanz und Anomalien",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-anomalien",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE288ZJE4MEBBB23AN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVE1BRKFRK6MCQ1VK4V",
+          "slug": "inf10-anomalien-aenderung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie heißt der Widerspruch, wenn nur eine von mehreren Kopien derselben Adresse aktualisiert wird?",
+          "concept": "Änderungsanomalie",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-anomalien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Änderungsanomalie",
+              "Löschanomalie"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEKSGED1P8AN2WW9VH",
+          "slug": "inf10-anomalien-loeschen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was geht bei einer Löschanomalie zusätzlich verloren?",
+          "concept": "Eine unabhängige Information",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-anomalien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine unabhängige Information",
+              "Nur die ausgewählte Information"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVECWN4EYB0BPD0D175",
+          "slug": "inf10-anomalien-abbau",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verhinderst du, dass ein Umzug in verschiedenen Ausleihzeilen zu verschiedenen Mitgliedsadressen führt?",
+          "concept": "Speichere die aktuelle Adresse in der Mitgliedstabelle.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-anomalien",
+          "sample_solution": "Mitglied speichert die Adresse einmal in einer eigenen Zeile. Ausleihen verweisen auf die Mitgliedsnummer. Beim Umzug wird nur die Mitgliedszeile aktualisiert."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE9QCZPSNTB1ME1BAC",
+      "atom_uri": "urn:zam:atom:01M92T5WVE9QCZPSNTB1ME1BAC",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-verknuepfte-daten",
+      "title": "Verknüpfte Daten bewerten",
+      "domain": "informatik/datenbanken",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-verknuepfte-daten",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE8PZ40FBSAMJRDE0G"
+        },
+        {
+          "atom_id": "01M92T5WVESR4MK6N2XKFXZC2T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "datenbanken",
+          "topic_title": "Relationale Datenbanken"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Datenmodellierung und relationale Datenbanksysteme",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEMEEX327PAG8N50DM",
+          "slug": "inf10-verknuepfte-daten-zweck",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was genügt zur Kapazitätsplanung für Räume?",
+          "concept": "Belegung pro Raum und Zeitfenster",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-verknuepfte-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Belegung pro Raum und Zeitfenster",
+              "Namentliche Bewegungsprofile mit Noten"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVE6M5JF6K9XDH1KBNZ",
+          "slug": "inf10-verknuepfte-daten-muster",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Beweist ein statistischer Zusammenhang eine Ursache?",
+          "concept": "Nein, er zeigt zunächst ein Muster.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-verknuepfte-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, er zeigt zunächst ein Muster.",
+              "Ja, bei hinreichend vielen Datensätzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEQKA1V552206V1WX6",
+          "slug": "inf10-verknuepfte-daten-schutz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann eine Liste ohne Namen dennoch eine Person erkennbar machen, und was könnte die Veröffentlichung verbessern?",
+          "concept": "Seltene Kombinationen können auffallen; kleine Gruppen bündeln.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-verknuepfte-daten",
+          "sample_solution": "Mit Zusatzwissen kann eine seltene Raum-Zeit-Kombination auf eine Person deuten. Die Schule kann ausreichend große Gruppen bilden und für die Planung nur aggregierte Zahlen veröffentlichen."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE15GDKBWVHAA2GANG",
+      "atom_uri": "urn:zam:atom:01M92T5WVE15GDKBWVHAA2GANG",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-array",
+      "title": "Arrays und Indizes",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-array",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEWECJ1ND2BF922HZ1",
+          "slug": "inf10-array-index",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Index steht bei einem Java-Array der Länge n für den letzten Platz, wenn n größer als null ist?",
+          "concept": "n minus 1",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-array",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "n minus 1",
+              "n"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVE06W2XWR80T6NV4CH",
+          "slug": "inf10-array-laenge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bleibt gleich, wenn du ein Element eines Java-Arrays ersetzt?",
+          "concept": "Die Länge des Arrays",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-array",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Länge des Arrays",
+              "Der gespeicherte Wert an diesem Platz"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVESJMRK7REGAPHXC3J",
+          "slug": "inf10-array-schleife",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre die Schleifengrenze für die Indizes eines Java-Arrays mit fünf Plätzen.",
+          "concept": "Starte bei 0 und prüfe i kleiner als 5.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-array",
+          "sample_solution": "Die gültigen Indizes sind 0, 1, 2, 3 und 4. Sobald i den Wert 5 hat, ist die Bedingung falsch. Dadurch greift der Schleifenrumpf nicht außerhalb des Arrays zu."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEMDTTGY3JZQEF35KK",
+      "atom_uri": "urn:zam:atom:01M92T5WVEMDTTGY3JZQEF35KK",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-referenzen",
+      "title": "Objektbeziehungen als Referenzen",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-referenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE0TESMP2VA77HWGYY"
+        },
+        {
+          "atom_id": "01M92T5WVE15GDKBWVHAA2GANG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVE5HPWEXFHMF3FNBPJ",
+          "slug": "inf10-referenzen-verweis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was speichert ein Referenzattribut vom Typ Fahrrad?",
+          "concept": "Einen Verweis auf ein Fahrradobjekt oder null",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-referenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Verweis auf ein Fahrradobjekt oder null",
+              "Eine vollständige Kopie des Fahrradobjekts"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEFT9NCCG1PZMV75DV",
+          "slug": "inf10-referenzen-mehrere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Java-Typ kann mehrere Fahrradreferenzen aufnehmen?",
+          "concept": "Ein Array vom Typ Fahrrad[]",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-referenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Array vom Typ Fahrrad[]",
+              "Ein einzelner Wahrheitswert"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVE5Q2X62YHGF5FC2PC",
+          "slug": "inf10-referenzen-alias",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Verleih und Ausleihe referenzieren beide Fahrrad R3. Was beobachtet die Ausleihe, wenn R3 über den Verleih gesperrt wird?",
+          "concept": "Sie beobachtet denselben neuen Zustand von R3.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-referenzen",
+          "sample_solution": "Die beiden Referenzen verweisen auf dasselbe Objekt. Der Verleih ändert dessen Zustand. Die Ausleihe erreicht über ihre bestehende Referenz genau dieses Objekt mit dem neuen Zustand."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVED7HK7FX72A8HEZ01",
+      "atom_uri": "urn:zam:atom:01M92T5WVED7HK7FX72A8HEZ01",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-methodenaufruf",
+      "title": "Methodenaufrufe und Datenkapselung",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-methodenaufruf",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVEMDTTGY3JZQEF35KK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVE3NWPN2F26EP795JR",
+          "slug": "inf10-methodenaufruf-empfaenger",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer ist bei rad.verleihen() der Empfänger?",
+          "concept": "Das Objekt, auf das rad verweist",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-methodenaufruf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Objekt, auf das rad verweist",
+              "Das Objekt, das den Aufruf auslöst"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVERAKJGN534C0381EK",
+          "slug": "inf10-methodenaufruf-schutz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient ein privates Attribut bei der Datenkapselung?",
+          "concept": "Es schützt vor direktem Zugriff von anderen Klassen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-methodenaufruf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es schützt vor direktem Zugriff von anderen Klassen.",
+              "Es macht Schreibzugriffe für alle Klassen frei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVE4NJ5BSQ25XKVDNW9",
+          "slug": "inf10-methodenaufruf-kontrolle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann ein Fahrrad verhindern, dass es gleichzeitig zweimal ausgeliehen wird?",
+          "concept": "Die öffentliche Methode prüft den privaten Zustand vor der Änderung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-methodenaufruf",
+          "sample_solution": "Die Methode verleihen prüft, ob das Fahrrad frei ist. Wenn ja, ändert sie den privaten Zustand und meldet Erfolg. Beim zweiten Aufruf meldet sie false, ohne den Zustand zu verändern."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVE053K7001FKNKZ8RS",
+      "atom_uri": "urn:zam:atom:01M92T5WVE053K7001FKNKZ8RS",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-objekte-verwalten",
+      "title": "Objekte einfügen und entfernen",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-verwalten",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE15GDKBWVHAA2GANG"
+        },
+        {
+          "atom_id": "01M92T5WVEMDTTGY3JZQEF35KK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEG9XR6E7M0V44S3MX",
+          "slug": "inf10-objekte-verwalten-eintrag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet null in einem Platz eines Arrays aus Mitgliedsreferenzen?",
+          "concept": "Der Platz enthält keine Referenz.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-verwalten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Platz enthält keine Referenz.",
+              "Der Platz ist der letzte im Array."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVERDFWXTBKAK1SCYYF",
+          "slug": "inf10-objekte-verwalten-entfernen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Ändert das Ersetzen eines Elements durch null die Länge des Arrays?",
+          "concept": "Nein, nur der Feldinhalt ändert sich.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-verwalten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, nur der Feldinhalt ändert sich.",
+              "Ja, das Array ist danach kürzer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEW99Z2CZKSM6V1FC9",
+          "slug": "inf10-objekte-verwalten-duplikat",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum darf die Einfügemethode nicht beim ersten freien Platz sofort schreiben?",
+          "concept": "Eine gleiche Mitgliedsnummer kann später im Feld stehen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-verwalten",
+          "sample_solution": "Die Methode merkt sich den ersten freien Platz, sucht aber im gesamten Feld nach der Nummer. Nur wenn kein Duplikat vorkommt und ein Platz frei ist, fügt sie die Referenz ein."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEVES8CXNXBAHSFQXZ",
+      "atom_uri": "urn:zam:atom:01M92T5WVEVES8CXNXBAHSFQXZ",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-objekte-bearbeiten",
+      "title": "Objekte finden und bearbeiten",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-bearbeiten",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVED7HK7FX72A8HEZ01"
+        },
+        {
+          "atom_id": "01M92T5WVE053K7001FKNKZ8RS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVE6Y0680H6JWWN20PQ",
+          "slug": "inf10-objekte-bearbeiten-kennung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du ein Mitglied beim Bearbeiten eines Namens?",
+          "concept": "An der eindeutigen Mitgliedsnummer",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-bearbeiten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der eindeutigen Mitgliedsnummer",
+              "An der aktuellen Arrayposition"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVE19KWWAVPTWN000RG",
+          "slug": "inf10-objekte-bearbeiten-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer soll prüfen, ob der neue Name zulässig ist?",
+          "concept": "Die Änderungsmethode des Mitgliedsobjekts",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-bearbeiten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Änderungsmethode des Mitgliedsobjekts",
+              "Die Stelle, an der der alte Name angezeigt wird"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEH0XSCJK334VZFZ80",
+          "slug": "inf10-objekte-bearbeiten-fehler",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei Dinge prüfst du bei einem Test zur Ablehnung eines leeren Namens?",
+          "concept": "Rückmeldung und unveränderten Namen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-objekte-bearbeiten",
+          "sample_solution": "Die Methode soll einen Misserfolg melden und das alte Attribut behalten. Ein Test, der nur die Rückmeldung prüft, würde eine fehlerhafte vorzeitige Änderung übersehen."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEQ6BT7S2SYSZ0Z2SR",
+      "atom_uri": "urn:zam:atom:01M92T5WVEQ6BT7S2SYSZ0Z2SR",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-polymorphismus",
+      "title": "Polymorphismus und Überschreiben",
+      "domain": "informatik/oop",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-polymorphismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVEMDTTGY3JZQEF35KK"
+        },
+        {
+          "atom_id": "01M92T5WVED7HK7FX72A8HEZ01"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "oop",
+          "topic_title": "Objektorientierte Programmierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVEK6PH8TT5SXY80ZAE",
+          "slug": "inf10-polymorphismus-typ",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bestimmt in Java die Fassung einer überschriebenen Instanzmethode?",
+          "concept": "Der tatsächliche Typ des Objekts zur Laufzeit",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-polymorphismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der tatsächliche Typ des Objekts zur Laufzeit",
+              "Ausschließlich der Typ der Variablendeklaration"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEC0JQ97K49Y8YWY0X",
+          "slug": "inf10-polymorphismus-signatur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Überschreibt beitrag(int monate) eine geerbte Methode beitrag() ohne Parameter?",
+          "concept": "Nein, die Parameterlisten unterscheiden sich.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-polymorphismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, die Parameterlisten unterscheiden sich.",
+              "Ja, der gleiche Methodenname reicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVEDYGBNSFB74YEV9FC",
+          "slug": "inf10-polymorphismus-schleife",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie nutzt eine Schleife über Mitglied[] die verschiedenen Beitragsregeln?",
+          "concept": "Sie ruft an jedem Mitglied dieselbe Methode beitrag() auf.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-polymorphismus",
+          "sample_solution": "Die Schleife ruft für jedes Element beitrag auf. Ein Jugendmitglied oder Fördermitglied liefert mit seiner eigenen überschriebenen Methode den für seinen tatsächlichen Typ vorgesehenen Beitrag."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEPNXJJKVG2MBW0NC2",
+      "atom_uri": "urn:zam:atom:01M92T5WVEPNXJJKVG2MBW0NC2",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-projekt-planen",
+      "title": "Projekt im Team planen",
+      "domain": "informatik/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-planen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE9QCZPSNTB1ME1BAC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "projekt",
+          "topic_title": "Projekt Raumbuchung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVF9G8ZWEYPHM28EK5N",
+          "slug": "inf10-projekt-planen-kriterium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Information braucht ein überprüfbares Abnahmekriterium?",
+          "concept": "Eine konkrete Aktion und das erwartete Ergebnis",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-planen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine konkrete Aktion und das erwartete Ergebnis",
+              "Eine allgemeine Aussage über die Qualität"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFGSCFJXHBG1GAEB7C",
+          "slug": "inf10-projekt-planen-plan",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was legst du für eine Teamaufgabe fest?",
+          "concept": "Zuständigkeit, Ergebnis und Termin",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-planen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuständigkeit, Ergebnis und Termin",
+              "Nur einen Namen für das Projekt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFMMS1CF7CCEY5EAXM",
+          "slug": "inf10-projekt-planen-abhaengig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum stimmen Modellierung und SQL-Umsetzung zuerst Klassen und Beziehungen ab?",
+          "concept": "Damit Schema, Abfrage und Tests dieselben Namen und Regeln verwenden.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-planen",
+          "sample_solution": "Das Modell liefert Klassen, Beziehungen und Regeln. Schema und Abfrage verwenden diese gemeinsam abgestimmten Entscheidungen; die Testfälle können parallel nach denselben Kriterien ausgearbeitet werden."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEF7FHFRY4YAQG0M34",
+      "atom_uri": "urn:zam:atom:01M92T5WVEF7FHFRY4YAQG0M34",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-projekt-modell",
+      "title": "Das Buchungsmodell entwerfen",
+      "domain": "informatik/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-modell",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE0TESMP2VA77HWGYY"
+        },
+        {
+          "atom_id": "01M92T5WVEPNXJJKVG2MBW0NC2"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "projekt",
+          "topic_title": "Projekt Raumbuchung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVFHRCD0T43GGER180D",
+          "slug": "inf10-projekt-modell-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was muss im Modell für feste Buchungszeitfenster eindeutig sein?",
+          "concept": "Die Kombination aus Raum und Zeitfenster",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Kombination aus Raum und Zeitfenster",
+              "Das Zeitfenster für alle Räume zusammen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFCF4YVT927M5W4M27",
+          "slug": "inf10-projekt-modell-pflicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Kann ein Raum im Projektmodell ohne Buchung existieren?",
+          "concept": "Ja, er hat null oder mehr Buchungen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ja, er hat null oder mehr Buchungen.",
+              "Nein, jeder Raum hat genau eine Buchung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFWGQC6HQ0SQS8X4MZ",
+          "slug": "inf10-projekt-modell-tage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie änderst du die Eindeutigkeitsregel, wenn das Buchungssystem mehrere Tage umfasst?",
+          "concept": "Raum, Datum und Zeitfenster werden gemeinsam eindeutig.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-modell",
+          "sample_solution": "Das gleiche Zimmer darf am Montag und am Dienstag jeweils um 10 Uhr gebucht werden. Zur eindeutigen Kombination aus Raum und Zeitfenster kommt deshalb das Datum hinzu."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVEJ78CJPBZ0AV7VASG",
+      "atom_uri": "urn:zam:atom:01M92T5WVEJ78CJPBZ0AV7VASG",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-projekt-umsetzen",
+      "title": "Tabellen und Abfrage umsetzen",
+      "domain": "informatik/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-umsetzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVE8PZ40FBSAMJRDE0G"
+        },
+        {
+          "atom_id": "01M92T5WVEF7FHFRY4YAQG0M34"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "projekt",
+          "topic_title": "Projekt Raumbuchung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVFSRHYWCG6D5R8FQ82",
+          "slug": "inf10-projekt-umsetzen-unique",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche SQL-Regel schützt im Projekt das Paar aus Raum und Slot?",
+          "concept": "UNIQUE (raumId, slot)",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-umsetzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "UNIQUE (raumId, slot)",
+              "UNIQUE (slot)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFF5Z7MJWM8SGMPRX4",
+          "slug": "inf10-projekt-umsetzen-pflichtfeld",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche SQL-Bedingung verlangt einen Wert in einem Pflichtfeld?",
+          "concept": "NOT NULL",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-umsetzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NOT NULL",
+              "JOIN"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFATDHCH1CJE01XCGG",
+          "slug": "inf10-projekt-umsetzen-abfrage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie zeigt eine Abfrage die Namen der Räume an, die um 10 Uhr gebucht sind?",
+          "concept": "JOIN über raumId, WHERE für den Slot, SELECT für den Namen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-umsetzen",
+          "sample_solution": "Die Buchung wird mit Raum über Buchung.raumId gleich Raum.id verknüpft. WHERE lässt nur Buchungen für 10 Uhr durch, und SELECT gibt den zugehörigen Raumnamen aus."
+        }
+      ]
+    },
+    {
+      "id": "01M92T5WVECZ06D3798YZGKWAS",
+      "atom_uri": "urn:zam:atom:01M92T5WVECZ06D3798YZGKWAS",
+      "namespace": "zam-academy-informatik-gymnasium-10",
+      "slug": "inf10-projekt-test",
+      "title": "Testen und dokumentieren",
+      "domain": "informatik/projekt",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-test",
+      "prerequisites": [
+        {
+          "atom_id": "01M92T5WVEJ78CJPBZ0AV7VASG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-10",
+          "topic_code": "projekt",
+          "topic_title": "Projekt Raumbuchung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M92T5WVFS5KP3PXMVKH1A4KC",
+          "slug": "inf10-projekt-test-bestand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was prüfst du neben der Ablehnung einer Doppelbuchung?",
+          "concept": "Dass keine zweite Zeile entsteht und die alte bleibt",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-test",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass keine zweite Zeile entsteht und die alte bleibt",
+              "Dass alle alten Zeilen gelöscht werden"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFMFGN4ZCREHK7ZX49",
+          "slug": "inf10-projekt-test-soll",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was vergleicht ein Testprotokoll unmittelbar?",
+          "concept": "Erwartetes und tatsächliches Ergebnis",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-test",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erwartetes und tatsächliches Ergebnis",
+              "Nur die Dauer und den Namen des Tests"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M92T5WVFPTRJ2W1AAW4T0MNG",
+          "slug": "inf10-projekt-test-uebergabe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was braucht ein anderes Team, um deinen Fremdschlüsseltest zu reproduzieren?",
+          "concept": "Schema, Aktivierung der Prüfung, Ausgangsdaten, Versuch und Soll.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-projekt-test",
+          "sample_solution": "Dokumentiere die Einrichtung der Tabellen und aktivierte Fremdschlüsselprüfung für die Verbindung. Nenne die Ausgangsdaten, die einzufügende unbekannte Raumnummer und die erwartete Ablehnung."
+        }
+      ]
+    }
+  ]
+}

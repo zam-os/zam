@@ -1,0 +1,4996 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:chemie-fos-11",
+  "version": "2026.12.0",
+  "title": "Chemie 11 Fachoberschule (ZAM Academy)",
+  "description": "Hält fest, was du in der ZAM Academy zu Chemie 11 an der Fachoberschule (Bayern, LehrplanPLUS) geübt hast: Arbeitsweisen, Atombau, Salze und Redoxreaktionen, Moleküle und zwischenmolekulare Wechselwirkungen, Säure-Base-Reaktionen, je nach Ausbildungsrichtung Stöchiometrie und Chemisches Praktikum (Technik, ABU) oder Biomoleküle (Sozialwesen). Jede Karte verlinkt die Lektion mit Modell und Aufgaben.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-06T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/chemie-fos-11/",
+      "checked": "2026-12-06",
+      "label": "ZAM Academy · Chemie 11 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/t",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS · Chemie 11 (T)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/abu",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS · Chemie 11 (ABU)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/s",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS · Chemie 11 (S)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M969723V86JV2HPQFSP2FWAX",
+      "atom_uri": "urn:zam:atom:01M969723V86JV2HPQFSP2FWAX",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-gefahrstoffe-laborregeln",
+      "title": "Gefahrstoffe kennzeichnen und entsorgen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=gefahrstoffe-laborregeln",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969723W77BKJSGKTY9VRCYS",
+          "slug": "c11f-ghs05-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=gefahrstoffe-laborregeln",
+          "question": "Wovor warnt das GHS-Piktogramm GHS05?",
+          "concept": "Vor Stoffen, die Haut und Augen verätzen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor Stoffen, die Haut und Augen verätzen.",
+              "Vor entzündbaren Stoffen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969723X088A40M2GNQRZDXY",
+          "slug": "c11f-signalwort-gefahr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=gefahrstoffe-laborregeln",
+          "question": "Was zeigt das Signalwort „Gefahr“ im Vergleich zu „Achtung“?",
+          "concept": "Eine schwerere Gefahrenkategorie.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine schwerere Gefahrenkategorie.",
+              "Eine leichtere Gefahrenkategorie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969723YSK6CTGMNHWF4DMA9",
+          "slug": "c11f-entsorgung-schwermetall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=gefahrstoffe-laborregeln",
+          "question": "Wohin gehören Reste einer Kupfersulfat-Lösung, und warum?",
+          "concept": "In den Sammelbehälter für schwermetallhaltige Abfälle, nicht in den Ausguss.",
+          "materiality": "material",
+          "sample_solution": "Kupfer-Ionen sind umweltgefährlich (GHS09) und schädigen Wasserorganismen. Deshalb werden sie getrennt gesammelt; der Entsorgungsweg steht im Sicherheitsdatenblatt und wird von der Lehrkraft vorgegeben."
+        }
+      ]
+    },
+    {
+      "id": "01M969723ZRMHP3JHE9N8HVGSP",
+      "atom_uri": "urn:zam:atom:01M969723ZRMHP3JHE9N8HVGSP",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-erkenntnisweg-fehler",
+      "title": "Erkenntnisweg und Messfehler",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=erkenntnisweg-fehler",
+      "prerequisites": [
+        {
+          "atom_id": "01M969723V86JV2HPQFSP2FWAX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697240S96K55N8ZTJ6RQZ6",
+          "slug": "c11f-hypothese-form",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=erkenntnisweg-fehler",
+          "question": "Welche Form hat eine prüfbare Hypothese?",
+          "concept": "Wenn …, dann …, weil …",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn …, dann …, weil …",
+              "Ich finde, dass …"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697241576935VJAJ4XCKMQ",
+          "slug": "c11f-fehler-mitteln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=erkenntnisweg-fehler",
+          "question": "Gegen welche Fehlerart hilft das Mitteln mehrerer Messwerte?",
+          "concept": "Gegen zufällige Fehler.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegen zufällige Fehler.",
+              "Gegen systematische Fehler."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697242E78XEMK1SWQ5S2VT",
+          "slug": "c11f-variable-kontrolle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=erkenntnisweg-fehler",
+          "question": "Warum verändert ein sauberes Experiment nur eine Größe?",
+          "concept": "Nur so lässt sich die beobachtete Wirkung eindeutig dieser Ursache zuordnen.",
+          "materiality": "material",
+          "sample_solution": "Werden zwei Größen gleichzeitig verändert, vermischen sich ihre Wirkungen. Alle anderen Bedingungen bleiben konstant, die unabhängige Variable wird gezielt verändert und die abhängige gemessen."
+        }
+      ]
+    },
+    {
+      "id": "01M96972437JB6Z9AZC8K2G45A",
+      "atom_uri": "urn:zam:atom:01M96972437JB6Z9AZC8K2G45A",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-stoff-teilchen-modelle",
+      "title": "Stoffebene, Teilchenebene und Modelle",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoff-teilchen-modelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M969723ZRMHP3JHE9N8HVGSP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697244MMWS2GJH373HRH36",
+          "slug": "c11f-ebene-farbe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoff-teilchen-modelle",
+          "question": "Ist „Kupfer ist rotbraun“ eine Aussage auf der Stoff- oder der Teilchenebene?",
+          "concept": "Auf der Stoffebene.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf der Stoffebene.",
+              "Auf der Teilchenebene."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724577F0E7BK9VTTJ8S4",
+          "slug": "c11f-salz-teilchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoff-teilchen-modelle",
+          "question": "Aus welchen Teilchen ist Kochsalz aufgebaut?",
+          "concept": "Aus Natrium-Ionen und Chlorid-Ionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Natrium-Ionen und Chlorid-Ionen.",
+              "Aus Natriumchlorid-Molekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724609D5FAVXTFHBEZ46",
+          "slug": "c11f-modellgrenze",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoff-teilchen-modelle",
+          "question": "Was zeigt das Kugelmodell eines Moleküls, und was zeigt es nicht?",
+          "concept": "Es zeigt Art, Zahl und Anordnung der Atome, aber nicht die Verteilung der Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Ein Modell erklärt einen Ausschnitt der Wirklichkeit. Für Bindungspolarität braucht man ein erweitertes Modell mit Elektronendichteverteilung; die Eignung eines Modells hängt von der Frage ab."
+        }
+      ]
+    },
+    {
+      "id": "01M96972477KQP68BA3PREC2AQ",
+      "atom_uri": "urn:zam:atom:01M96972477KQP68BA3PREC2AQ",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-formelsprache-darstellung",
+      "title": "Formelsprache und Darstellungsformen",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=formelsprache-darstellung",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972437JB6Z9AZC8K2G45A",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697248TQQ41ECZVAADMNK7",
+          "slug": "c11f-skelettformel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=formelsprache-darstellung",
+          "question": "Wofür steht in einer Skelettformel jede unbeschriftete Ecke?",
+          "concept": "Für ein C-Atom.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für ein C-Atom.",
+              "Für ein H-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697249RGVAEPA8F420D39Q",
+          "slug": "c11f-keilstrich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=formelsprache-darstellung",
+          "question": "Was zeigt ein Keil in der Keilstrichformel?",
+          "concept": "Eine Bindung, die zum Betrachter zeigt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Bindung, die zum Betrachter zeigt.",
+              "Eine Doppelbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724AE32WKHWRQHQE7WCZ",
+          "slug": "c11f-ladungsarten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=formelsprache-darstellung",
+          "question": "Unterscheide Ionenladung, Partialladung und Formalladung.",
+          "concept": "Ionenladung: ganze Ladung eines Ions; Partialladung δ+/δ−: Teilladung an polarer Bindung; Formalladung: Ladungsbuchhaltung an einem Atom der Valenzstrichformel.",
+          "materiality": "material",
+          "sample_solution": "Na⁺ trägt eine Ionenladung; in H–Cl trägt Cl die Partialladung δ−; im NH₄⁺ trägt das N-Atom die Formalladung +1."
+        }
+      ]
+    },
+    {
+      "id": "01M969724BWVKH0KC1RWAEC6MA",
+      "atom_uri": "urn:zam:atom:01M969724BWVKH0KC1RWAEC6MA",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-quellen-bewerten",
+      "title": "Quellen prüfen und bewerten",
+      "domain": "chemie/arbeiten",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=quellen-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972477KQP68BA3PREC2AQ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "arbeiten",
+          "topic_title": "Wie Chemiker denken und arbeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb1",
+          "topic_title": "Wie Chemiker denken und arbeiten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969724CRJM6DB9HNG9XE62D",
+          "slug": "c11f-chemiefrei",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=quellen-bewerten",
+          "question": "Warum ist „chemiefrei“ fachlich falsch?",
+          "concept": "Jeder Stoff besteht aus chemischen Teilchen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeder Stoff besteht aus chemischen Teilchen.",
+              "Weil chemiefreie Produkte verboten sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724DQ36P89YF0E9031SQ",
+          "slug": "c11f-quelle-pruefen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=quellen-bewerten",
+          "question": "Welche Quelle ist zu einer Umweltfrage verlässlicher?",
+          "concept": "Ein Bericht einer Behörde mit Messdaten.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Bericht einer Behörde mit Messdaten.",
+              "Die Werbeseite eines Herstellers."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724EEQB48KZV62AHKKN0",
+          "slug": "c11f-matrix-gewichtung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=quellen-bewerten",
+          "question": "Warum kann eine Bewertungsmatrix bei gleichen Fakten zu verschiedenen Urteilen führen?",
+          "concept": "Weil die Gewichtung der Kriterien eine begründete Wertentscheidung ist.",
+          "materiality": "material",
+          "sample_solution": "Die Punkte je Kriterium folgen aus Fakten, die Gewichte aus Werten. Wer Sicherheit höher gewichtet als Umwelt, kommt bei Streusalz zu einem anderen Urteil; deshalb legt man die Gewichtung offen."
+        }
+      ]
+    },
+    {
+      "id": "01M969724FXASZZBP57ATXGFYS",
+      "atom_uri": "urn:zam:atom:01M969724FXASZZBP57ATXGFYS",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-atombau-isotope",
+      "title": "Atombau und Isotope",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=atombau-isotope",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969724G2JV71FCZEYEJMF37",
+          "slug": "c11f-neutronenzahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=atombau-isotope",
+          "question": "Wie berechnest du die Neutronenzahl aus Nukleonenzahl A und Kernladungszahl Z?",
+          "concept": "N = A − Z",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "N = A − Z",
+              "N = A + Z"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724H97TVXSHF1F477JZT",
+          "slug": "c11f-isotop-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=atombau-isotope",
+          "question": "Worin unterscheiden sich Isotope eines Elements?",
+          "concept": "In der Zahl der Neutronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Zahl der Neutronen.",
+              "In der Zahl der Protonen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724JHPE0WYR4J7GRHAN9",
+          "slug": "c11f-cl37",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=atombau-isotope",
+          "question": "Wie viele Protonen, Neutronen und Elektronen hat ein neutrales Atom Chlor-37 (Z = 17)?",
+          "concept": "17 Protonen, 20 Neutronen, 17 Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Z = 17 legt Protonen und im neutralen Atom Elektronen fest; N = A − Z = 37 − 17 = 20."
+        }
+      ]
+    },
+    {
+      "id": "01M969724KHAG7M3K5KBMV4FBA",
+      "atom_uri": "urn:zam:atom:01M969724KHAG7M3K5KBMV4FBA",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-energiestufen-pse",
+      "title": "Energiestufenmodell und Periodensystem",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=energiestufen-pse",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724FXASZZBP57ATXGFYS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969724MRHQAC8EZJ4NDCQE0",
+          "slug": "c11f-hauptgruppe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=energiestufen-pse",
+          "question": "Was gibt die Hauptgruppennummer an?",
+          "concept": "Die Zahl der Valenzelektronen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der Valenzelektronen.",
+              "Die Zahl der Energiestufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724N9BWG4BVPEN3K0Q4V",
+          "slug": "c11f-periode",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=energiestufen-pse",
+          "question": "Was gibt die Periodennummer an?",
+          "concept": "Die Zahl der besetzten Energiestufen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der besetzten Energiestufen.",
+              "Die Zahl der Valenzelektronen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724PD88HXASB39KK5BB9",
+          "slug": "c11f-schwefel-besetzung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=energiestufen-pse",
+          "question": "Verteile die Elektronen des Schwefels (Z = 16) auf die Energiestufen und ordne ihn ins Periodensystem ein.",
+          "concept": "2 · 8 · 6: 3. Periode, VI. Hauptgruppe, 6 Valenzelektronen.",
+          "materiality": "material",
+          "sample_solution": "Die erste Stufe fasst 2, die zweite 8 Elektronen; die restlichen 6 stehen auf der dritten Stufe. Drei Stufen ergeben die 3. Periode, sechs Valenzelektronen die VI. Hauptgruppe."
+        }
+      ]
+    },
+    {
+      "id": "01M969724Q3KE2FA98WFN10AKH",
+      "atom_uri": "urn:zam:atom:01M969724Q3KE2FA98WFN10AKH",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-orbitale-kaestchen",
+      "title": "Orbitalmodell und Kästchenschreibweise",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=orbitale-kaestchen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724KHAG7M3K5KBMV4FBA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969724R12P12CP6GH5H4C5Q",
+          "slug": "c11f-pauli",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=orbitale-kaestchen",
+          "question": "Wie viele Elektronen fasst ein Orbital höchstens?",
+          "concept": "Zwei, mit entgegengesetztem Spin.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei, mit entgegengesetztem Spin.",
+              "Acht, mit gleichem Spin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724SC8YC4C6RZ3XXY6K3",
+          "slug": "c11f-hund",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=orbitale-kaestchen",
+          "question": "Wie werden gleichwertige p-Orbitale nach der Hund'schen Regel besetzt?",
+          "concept": "Erst einzeln mit parallelem Spin, dann gepaart.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst einzeln mit parallelem Spin, dann gepaart.",
+              "Erst paarweise, dann einzeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724TBP61DR8EDX55PFBQ",
+          "slug": "c11f-stickstoff-config",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=orbitale-kaestchen",
+          "question": "Gib die Elektronenkonfiguration von Stickstoff an und nenne die Zahl der ungepaarten Elektronen.",
+          "concept": "1s² 2s² 2p³ mit drei ungepaarten Elektronen.",
+          "materiality": "material",
+          "sample_solution": "Nach dem Energieprinzip werden 1s, 2s und dann 2p besetzt. Die drei 2p-Elektronen verteilen sich nach Hund einzeln auf die drei p-Orbitale; deshalb bildet Stickstoff drei Bindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M969724VTZZAQY86WCZ8M7C6",
+      "atom_uri": "urn:zam:atom:01M969724VTZZAQY86WCZ8M7C6",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-edelgas-ionenladung",
+      "title": "Edelgaskonfiguration und Ionenladung",
+      "domain": "chemie/atombau",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=edelgas-ionenladung",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724KHAG7M3K5KBMV4FBA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "atombau",
+          "topic_title": "Aufbau des Periodensystems"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb2",
+          "topic_title": "Aufbau des Periodensystems",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969724WD4AXGMVTHSG0NFJ5",
+          "slug": "c11f-ion-gruppe2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=edelgas-ionenladung",
+          "question": "Welche Ladung hat das Ion eines Elements der II. Hauptgruppe?",
+          "concept": "2+",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2+",
+              "2−"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724XG2GVDPPND1X0QMJ5",
+          "slug": "c11f-ion-gruppe6",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=edelgas-ionenladung",
+          "question": "Welche Ladung hat das Ion eines Elements der VI. Hauptgruppe?",
+          "concept": "2−",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2−",
+              "6+"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969724YW2B62TPX2ZT28QQ7",
+          "slug": "c11f-aluminium-ion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=edelgas-ionenladung",
+          "question": "Erkläre, warum Aluminium das Ion Al³⁺ bildet.",
+          "concept": "Aluminium gibt seine drei Valenzelektronen ab und erreicht die Edelgaskonfiguration des Neons.",
+          "materiality": "material",
+          "sample_solution": "Besetzung 2 · 8 · 3: Nach Abgabe der drei äußeren Elektronen bleibt 2 · 8. 13 Protonen und 10 Elektronen ergeben die Ladung 3+."
+        }
+      ]
+    },
+    {
+      "id": "01M969724ZADVPFZQ25STDSMDY",
+      "atom_uri": "urn:zam:atom:01M969724ZADVPFZQ25STDSMDY",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-reaktionsgleichungen",
+      "title": "Reaktionsgleichungen ausgleichen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=reaktionsgleichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724VTZZAQY86WCZ8M7C6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96972504SZ4X4PNWSBVPGP7",
+          "slug": "c11f-formel-aendern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=reaktionsgleichungen",
+          "question": "Was änderst du beim Ausgleichen einer Reaktionsgleichung?",
+          "concept": "Nur die Koeffizienten vor den Formeln.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur die Koeffizienten vor den Formeln.",
+              "Die Indizes in den Formeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697251K37Q1XRHH2GERK39",
+          "slug": "c11f-sauerstoff-o2",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=reaktionsgleichungen",
+          "question": "Wie schreibst du elementaren Sauerstoff in einer Reaktionsgleichung?",
+          "concept": "O₂",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "O₂",
+              "O"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697252NTTFBB4S1QJCA45W",
+          "slug": "c11f-aluminiumoxid",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=reaktionsgleichungen",
+          "question": "Gleiche aus: Aluminium + Sauerstoff → Aluminiumoxid.",
+          "concept": "4 Al + 3 O₂ → 2 Al₂O₃",
+          "materiality": "material",
+          "sample_solution": "Sauerstoff: links 2, rechts 3, kgV 6, also 3 O₂ und 2 Al₂O₃. Rechts stehen dann 4 Al, also 4 Al links."
+        }
+      ]
+    },
+    {
+      "id": "01M9697253F2ABRHQED7X535TC",
+      "atom_uri": "urn:zam:atom:01M9697253F2ABRHQED7X535TC",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-kennzeichen-energie",
+      "title": "Kennzeichen chemischer Reaktionen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kennzeichen-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724ZADVPFZQ25STDSMDY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697254RPYX2VTX4ZFXGH2E",
+          "slug": "c11f-kennzeichen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kennzeichen-energie",
+          "question": "Welche zwei Kennzeichen hat eine chemische Reaktion?",
+          "concept": "Stoffumwandlung und Energieumsatz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stoffumwandlung und Energieumsatz.",
+              "Farbänderung und Gasbildung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725575D2BZ89YH6671Z6",
+          "slug": "c11f-exotherm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kennzeichen-energie",
+          "question": "Wie heißt eine Reaktion, die Energie an die Umgebung abgibt?",
+          "concept": "Exotherm.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Exotherm.",
+              "Endotherm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697256V4ZSSG7E9N340CTB",
+          "slug": "c11f-aktivierungsenergie",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kennzeichen-energie",
+          "question": "Warum muss man ein Gemisch aus Eisen und Schwefel erst erhitzen, obwohl die Reaktion danach von selbst weiterglüht?",
+          "concept": "Die Reaktion braucht die Aktivierungsenergie als Anstoß; danach liefert die exotherme Reaktion selbst genug Energie.",
+          "materiality": "material",
+          "sample_solution": "Im Energiediagramm liegt zwischen Ausgangsstoffen und Produkten ein Energieberg. Ist er überwunden, gibt die Reaktion mehr Energie ab, als sie zum Weiterlaufen braucht."
+        }
+      ]
+    },
+    {
+      "id": "01M96972577322SCTGSG5ZTV7J",
+      "atom_uri": "urn:zam:atom:01M96972577322SCTGSG5ZTV7J",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-salzbildung-redox",
+      "title": "Salzbildung als Redoxreaktion",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=salzbildung-redox",
+      "prerequisites": [
+        {
+          "atom_id": "01M9697253F2ABRHQED7X535TC",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96972582KNQ68NS061B6PPJ",
+          "slug": "c11f-oxidation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=salzbildung-redox",
+          "question": "Was ist eine Oxidation im Sinne der Elektronenübertragung?",
+          "concept": "Eine Elektronenabgabe.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Elektronenabgabe.",
+              "Eine Elektronenaufnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96972591A29CR3HCV9BM5F7",
+          "slug": "c11f-oxidationsmittel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=salzbildung-redox",
+          "question": "Welche Rolle hat das Oxidationsmittel?",
+          "concept": "Es nimmt Elektronen auf (Elektronenakzeptor).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es nimmt Elektronen auf (Elektronenakzeptor).",
+              "Es gibt Elektronen ab (Elektronendonator)."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725AX466TX7BJSV9VNCZ",
+          "slug": "c11f-mgo-teilgleichungen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=salzbildung-redox",
+          "question": "Formuliere die Teilgleichungen der Bildung von Magnesiumoxid aus den Elementen.",
+          "concept": "Oxidation: 2 Mg → 2 Mg²⁺ + 4 e⁻; Reduktion: O₂ + 4 e⁻ → 2 O²⁻.",
+          "materiality": "material",
+          "sample_solution": "Magnesium ist das Reduktionsmittel, Sauerstoff das Oxidationsmittel. Addiert ergeben die Teilgleichungen 2 Mg + O₂ → 2 MgO; vier Elektronen werden übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M969725BM2RCWTT2QQBXQCGP",
+      "atom_uri": "urn:zam:atom:01M969725BM2RCWTT2QQBXQCGP",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-verhaeltnisformeln",
+      "title": "Verhältnisformeln von Salzen",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=verhaeltnisformeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972577322SCTGSG5ZTV7J",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969725CY0CB9GP00YY4QWH5",
+          "slug": "c11f-sulfat-ion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=verhaeltnisformeln",
+          "question": "Welche Formel und Ladung hat das Sulfat-Ion?",
+          "concept": "SO₄²⁻",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "SO₄²⁻",
+              "SO₃²⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725D5C2YS1Y2PWTVV4G9",
+          "slug": "c11f-ammonium",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=verhaeltnisformeln",
+          "question": "Welche Formel hat das Ammonium-Ion?",
+          "concept": "NH₄⁺",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NH₄⁺",
+              "NH₃⁺"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725E3BHJNY552N2RZN6Q",
+          "slug": "c11f-calciumphosphat",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=verhaeltnisformeln",
+          "question": "Stelle die Verhältnisformel von Calciumphosphat auf und begründe sie.",
+          "concept": "Ca₃(PO₄)₂",
+          "materiality": "material",
+          "sample_solution": "Ca²⁺ und PO₄³⁻: Das kleinste gemeinsame Vielfache von 2 und 3 ist 6, also drei Ca²⁺ (+6) und zwei PO₄³⁻ (−6). Das Molekül-Ion steht in Klammern."
+        }
+      ]
+    },
+    {
+      "id": "01M969725FSAJ6YTVCYG12GHC2",
+      "atom_uri": "urn:zam:atom:01M969725FSAJ6YTVCYG12GHC2",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-ionengitter-eigenschaften",
+      "title": "Ionengitter und Eigenschaften der Salze",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionengitter-eigenschaften",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725BM2RCWTT2QQBXQCGP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969725GST8VRS89RE6QG8PF",
+          "slug": "c11f-salz-leitet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionengitter-eigenschaften",
+          "question": "Wann leitet ein Salz den elektrischen Strom?",
+          "concept": "Als Schmelze oder Lösung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Schmelze oder Lösung.",
+              "Als fester Kristall."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725HEYKX603SJA0RJWRY",
+          "slug": "c11f-ionenbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionengitter-eigenschaften",
+          "question": "Was hält ein Ionengitter zusammen?",
+          "concept": "Die Anziehung zwischen entgegengesetzt geladenen Ionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Anziehung zwischen entgegengesetzt geladenen Ionen.",
+              "Gemeinsame Elektronenpaare."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725J8ZY2DW2JSJTR6GTD",
+          "slug": "c11f-sproedigkeit",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionengitter-eigenschaften",
+          "question": "Erkläre, warum ein Salzkristall spröde ist.",
+          "concept": "Verschiebt eine Kraft eine Ionenschicht, liegen gleich geladene Ionen nebeneinander und stoßen sich ab; der Kristall bricht.",
+          "materiality": "material",
+          "sample_solution": "Im Gitter ist jedes Ion von Gegenionen umgeben. Schon eine Verschiebung um eine Ionenlage kehrt Anziehung in Abstoßung um."
+        }
+      ]
+    },
+    {
+      "id": "01M969725K70CDN5TN50ASQP91",
+      "atom_uri": "urn:zam:atom:01M969725K70CDN5TN50ASQP91",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-elektrolyse-akku",
+      "title": "Elektrolyse und Akku",
+      "domain": "chemie/salze",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektrolyse-akku",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725FSAJ6YTVCYG12GHC2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "salze",
+          "topic_title": "Salze und Ionenbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb3",
+          "topic_title": "Salze und Ionenbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969725MAHZ967XEECAMHAJ9",
+          "slug": "c11f-elektrolyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektrolyse-akku",
+          "question": "Was ist eine Elektrolyse?",
+          "concept": "Eine durch elektrische Energie erzwungene Redoxreaktion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine durch elektrische Energie erzwungene Redoxreaktion.",
+              "Eine freiwillig ablaufende Neutralisation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725NWCJTTZ8RVEC5WG79",
+          "slug": "c11f-kathode-zn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektrolyse-akku",
+          "question": "Was geschieht bei der Elektrolyse von Zinkiodid-Lösung am Minuspol?",
+          "concept": "Zn²⁺ + 2 e⁻ → Zn",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zn²⁺ + 2 e⁻ → Zn",
+              "2 I⁻ → I₂ + 2 e⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725PTT600XFH1J2TF0YT",
+          "slug": "c11f-akku-laden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektrolyse-akku",
+          "question": "Beschreibe Laden und Entladen eines Akkus mit den Begriffen freiwillig und erzwungen.",
+          "concept": "Laden ist eine erzwungene Redoxreaktion (Elektrolyse), Entladen die freiwillige Rückreaktion.",
+          "materiality": "material",
+          "sample_solution": "Beim Laden wird elektrische in chemische Energie umgewandelt; beim Entladen läuft die Reaktion freiwillig und liefert elektrische Energie. Redoxreaktionen sind umkehrbar."
+        }
+      ]
+    },
+    {
+      "id": "01M969725Q6XGQQZTX6PCDY31M",
+      "atom_uri": "urn:zam:atom:01M969725Q6XGQQZTX6PCDY31M",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-elektronenpaarbindung",
+      "title": "Elektronenpaarbindung",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektronenpaarbindung",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724VTZZAQY86WCZ8M7C6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969725RM440MV36B2HXBFWB",
+          "slug": "c11f-stickstoff-bindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektronenpaarbindung",
+          "question": "Welche Bindung verbindet die Atome im N₂-Molekül?",
+          "concept": "Eine Dreifachbindung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Dreifachbindung.",
+              "Eine Doppelbindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725SJEDC2WY396Y6X6W4",
+          "slug": "c11f-bindigkeit-o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektronenpaarbindung",
+          "question": "Wie viele Bindungen geht ein Sauerstoff-Atom meist ein?",
+          "concept": "Zwei.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei.",
+              "Sechs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725TJVZ6A35RNNF48YYF",
+          "slug": "c11f-edelgasregel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=elektronenpaarbindung",
+          "question": "Erkläre, wie zwei Chlor-Atome durch eine Elektronenpaarbindung die Edelgaskonfiguration erreichen.",
+          "concept": "Jedes Atom steuert ein ungepaartes Elektron bei; das gemeinsame Paar zählt für beide, sodass jedes Atom acht Elektronen um sich hat.",
+          "materiality": "material",
+          "sample_solution": "Chlor hat sieben Valenzelektronen. Mit dem gemeinsamen Elektronenpaar und drei freien Paaren hat jedes Cl-Atom acht Elektronen wie Argon."
+        }
+      ]
+    },
+    {
+      "id": "01M969725VRTVV2Z5H7P834VEK",
+      "atom_uri": "urn:zam:atom:01M969725VRTVV2Z5H7P834VEK",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-valenzstrichformeln",
+      "title": "Valenzstrichformeln, Formalladung, Mesomerie",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=valenzstrichformeln",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725Q6XGQQZTX6PCDY31M",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969725W67RX2BA11CQ5ZCNA",
+          "slug": "c11f-vale-h3o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=valenzstrichformeln",
+          "question": "Wie viele Valenzelektronen hat das Oxonium-Ion H₃O⁺?",
+          "concept": "8",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "8",
+              "9"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725XMPZAWMAJXJ2FJJWA",
+          "slug": "c11f-formalladung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=valenzstrichformeln",
+          "question": "Wie berechnest du die Formalladung eines Atoms in einer Valenzstrichformel?",
+          "concept": "Valenzelektronen minus freie Elektronen minus Bindungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Valenzelektronen minus freie Elektronen minus Bindungen.",
+              "Valenzelektronen plus Bindungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969725Y4G1Q3YD8PNZYBQZR",
+          "slug": "c11f-co2-formel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=valenzstrichformeln",
+          "question": "Leite die Valenzstrichformel von CO₂ her.",
+          "concept": "O=C=O mit zwei freien Elektronenpaaren an jedem O-Atom.",
+          "materiality": "material",
+          "sample_solution": "4 + 2 · 6 = 16 Valenzelektronen, also 8 Paare. Mit Einfachbindungen hätte C nur 4 Elektronen; je ein freies Paar jedes O-Atoms wird zur Bindung, sodass alle Atome acht Elektronen haben."
+        }
+      ]
+    },
+    {
+      "id": "01M969725ZETJ9FV2GKVT7J0PM",
+      "atom_uri": "urn:zam:atom:01M969725ZETJ9FV2GKVT7J0PM",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-molekuele-benennen",
+      "title": "Anorganische Moleküle benennen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molekuele-benennen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725VRTVV2Z5H7P834VEK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697260FW4QCWYC09VWCZXF",
+          "slug": "c11f-n2o",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molekuele-benennen",
+          "question": "Wie heißt N₂O systematisch?",
+          "concept": "Distickstoffmonooxid",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Distickstoffmonooxid",
+              "Stickstoffdioxid"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697261ZVCG7Q0XMCAMZ90Y",
+          "slug": "c11f-tetra",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molekuele-benennen",
+          "question": "Welche Zahl bedeutet das Zahlwort tetra?",
+          "concept": "Vier.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier.",
+              "Drei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697262YDN0K2A2TE9VPK6G",
+          "slug": "c11f-pcl5",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molekuele-benennen",
+          "question": "Gib Formel und Bauprinzip des Namens Phosphorpentachlorid an.",
+          "concept": "PCl₅: ein Phosphor-Atom und fünf Chlor-Atome.",
+          "materiality": "material",
+          "sample_solution": "Das erste Element steht ohne Zahlwort (mono entfällt), das zweite erhält das Zahlwort penta und die Endung -id."
+        }
+      ]
+    },
+    {
+      "id": "01M9697263NXB7AJSAT73WT9FB",
+      "atom_uri": "urn:zam:atom:01M9697263NXB7AJSAT73WT9FB",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-kohlenwasserstoffe-iupac",
+      "title": "Alkane, Alkene und Alkine nach IUPAC",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenwasserstoffe-iupac",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725ZETJ9FV2GKVT7J0PM",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697264RWKDEK0AVW1R1Z0Z",
+          "slug": "c11f-alken-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Welche allgemeine Formel haben Alkene mit einer Doppelbindung?",
+          "concept": "CₙH₂ₙ",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "CₙH₂ₙ",
+              "CₙH₂ₙ₊₂"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697265YN4TN3PGXNS3F6CK",
+          "slug": "c11f-propin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Welche Summenformel hat Propin?",
+          "concept": "C₃H₄",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "C₃H₄",
+              "C₃H₆"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697266BKPG6CYHP117VEGB",
+          "slug": "c11f-lokant",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenwasserstoffe-iupac",
+          "question": "Benenne CH₃–CH=CH–CH₂–CH₃ und begründe den Lokanten.",
+          "concept": "Pent-2-en.",
+          "materiality": "material",
+          "sample_solution": "Die Kette hat fünf C-Atome; sie wird so nummeriert, dass die Doppelbindung den kleinsten Lokanten bekommt: von links beginnt sie an C 2."
+        }
+      ]
+    },
+    {
+      "id": "01M9697267CRCDS2K71766BSGA",
+      "atom_uri": "urn:zam:atom:01M9697267CRCDS2K71766BSGA",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-alkohole",
+      "title": "Alkohole und Hydroxygruppe",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=alkohole",
+      "prerequisites": [
+        {
+          "atom_id": "01M9697263NXB7AJSAT73WT9FB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726825S3FGGPF7JNPQXZ",
+          "slug": "c11f-funktionelle-gruppe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=alkohole",
+          "question": "Wie heißt die funktionelle Gruppe der Alkohole?",
+          "concept": "Hydroxygruppe –OH.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hydroxygruppe –OH.",
+              "Carboxygruppe –COOH."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697269KDJV33GGYA04D5KJ",
+          "slug": "c11f-propan2ol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=alkohole",
+          "question": "Wie heißt CH₃–CH(OH)–CH₃?",
+          "concept": "Propan-2-ol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Propan-2-ol",
+              "Propan-1-ol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726AD8PXDQTKVMNRKCGB",
+          "slug": "c11f-kein-hydroxid",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=alkohole",
+          "question": "Warum ist eine Ethanol-Lösung nicht basisch, obwohl Ethanol eine OH-Gruppe hat?",
+          "concept": "Die Hydroxygruppe ist kovalent gebunden und spaltet keine Hydroxid-Ionen ab.",
+          "materiality": "material",
+          "sample_solution": "Basische Lösungen enthalten OH⁻-Ionen, etwa aus Natriumhydroxid. Im Alkohol ist die OH-Gruppe Teil des Moleküls; Universalindikator bleibt grün."
+        }
+      ]
+    },
+    {
+      "id": "01M969726BYDEQ7SJE6N5V29RQ",
+      "atom_uri": "urn:zam:atom:01M969726BYDEQ7SJE6N5V29RQ",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-epa-raeumlicher-bau",
+      "title": "Räumlicher Bau nach dem EPA-Modell",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=epa-raeumlicher-bau",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725VRTVV2Z5H7P834VEK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726C6B0M6CQPBMDC14S6",
+          "slug": "c11f-methan-gestalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=epa-raeumlicher-bau",
+          "question": "Welche Gestalt hat das Methan-Molekül?",
+          "concept": "Tetraedrisch.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tetraedrisch.",
+              "Quadratisch-planar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726DNQ2K0JS1EW9XQBH8",
+          "slug": "c11f-co2-gestalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=epa-raeumlicher-bau",
+          "question": "Welche Gestalt hat das CO₂-Molekül?",
+          "concept": "Linear.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Linear.",
+              "Gewinkelt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726E1GK90XGKR3NYPHSP",
+          "slug": "c11f-wasser-gewinkelt",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=epa-raeumlicher-bau",
+          "question": "Erkläre mit dem EPA-Modell, warum das Wasser-Molekül gewinkelt ist.",
+          "concept": "Am O-Atom sitzen zwei Bindungen und zwei freie Elektronenpaare; die vier Paare stoßen sich ab und stehen ungefähr tetraedrisch, sichtbar sind nur die zwei Bindungen.",
+          "materiality": "material",
+          "sample_solution": "Die freien Elektronenpaare brauchen mehr Platz und drücken den H–O–H-Winkel auf etwa 104,5°."
+        }
+      ]
+    },
+    {
+      "id": "01M969726FWCJXG2CEEHC3VT9B",
+      "atom_uri": "urn:zam:atom:01M969726FWCJXG2CEEHC3VT9B",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-polaritaet-dipol",
+      "title": "Elektronegativität und Dipolmoleküle",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=polaritaet-dipol",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726BYDEQ7SJE6N5V29RQ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726GVDQ6S3DJ9S690BHH",
+          "slug": "c11f-delta-en-oh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=polaritaet-dipol",
+          "question": "Wie groß ist ΔEN für die O–H-Bindung (EN O 3,5, H 2,1)?",
+          "concept": "1,4",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "1,4",
+              "5,6"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726HT56MFNZB8EMZN29J",
+          "slug": "c11f-co2-dipol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=polaritaet-dipol",
+          "question": "Ist CO₂ ein Dipolmolekül?",
+          "concept": "Nein, die linearen polaren Bindungen heben sich auf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, die linearen polaren Bindungen heben sich auf.",
+              "Ja, weil die C=O-Bindungen polar sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726JFEKBP0BM1EH0TPV7",
+          "slug": "c11f-wasserstrahl",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=polaritaet-dipol",
+          "question": "Erkläre die Ablenkung eines Wasserstrahls durch einen geladenen Stab.",
+          "concept": "Wasser-Moleküle sind Dipole; sie richten sich im elektrischen Feld aus und werden zum Stab gezogen.",
+          "materiality": "material",
+          "sample_solution": "Die O–H-Bindungen sind polar und das Molekül ist gewinkelt, daher fallen die Ladungsschwerpunkte nicht zusammen. Heptan hat praktisch unpolare Bindungen und wird nicht abgelenkt."
+        }
+      ]
+    },
+    {
+      "id": "01M969726KWHYFXDTDHQA7XP4B",
+      "atom_uri": "urn:zam:atom:01M969726KWHYFXDTDHQA7XP4B",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-zwischenmolekulare-wechselwirkungen",
+      "title": "Zwischenmolekulare Wechselwirkungen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=zwischenmolekulare-wechselwirkungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726FWCJXG2CEEHC3VT9B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726M432RB470MDNRB320",
+          "slug": "c11f-london",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Zwischen welchen Molekülen wirken London-Wechselwirkungen?",
+          "concept": "Zwischen allen Molekülen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwischen allen Molekülen.",
+              "Nur zwischen Dipolmolekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726NVE01JKCNTVDNXD06",
+          "slug": "c11f-h-bruecke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Welche Voraussetzung braucht eine Wasserstoffbrücke?",
+          "concept": "Ein H-Atom an N, O oder F und ein freies Elektronenpaar am Nachbarmolekül.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein H-Atom an N, O oder F und ein freies Elektronenpaar am Nachbarmolekül.",
+              "Ein H-Atom an einem C-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726P8C1XT2NQBNXDSE1K",
+          "slug": "c11f-ethanol-propan",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=zwischenmolekulare-wechselwirkungen",
+          "question": "Warum siedet Ethanol (78 °C) viel höher als das ähnlich schwere Propan (−42 °C)?",
+          "concept": "Ethanol-Moleküle bilden Wasserstoffbrücken; Propan-Moleküle wechselwirken nur über schwache London-Kräfte.",
+          "materiality": "material",
+          "sample_solution": "Die OH-Gruppe macht den Unterschied: Wasserstoffbrücken sind deutlich stärker als London-Wechselwirkungen, zum Trennen der Moleküle braucht es mehr Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M969726QF63WAMRMDMZ2QB9R",
+      "atom_uri": "urn:zam:atom:01M969726QF63WAMRMDMZ2QB9R",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-loeslichkeit",
+      "title": "Löslichkeit nach der Polarität",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=loeslichkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726KWHYFXDTDHQA7XP4B",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726RXV389BYR7835G924",
+          "slug": "c11f-aehnliches",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=loeslichkeit",
+          "question": "Nach welcher Faustregel löst sich ein Stoff in einem anderen?",
+          "concept": "Gleiches löst sich in Gleichem.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleiches löst sich in Gleichem.",
+              "Gegensätze ziehen sich an."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726ST1EZ1RXKFMFGKCFQ",
+          "slug": "c11f-butanol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=loeslichkeit",
+          "question": "Welcher Alkohol mischt sich als erster nicht mehr in jedem Verhältnis mit Wasser?",
+          "concept": "Butan-1-ol.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Butan-1-ol.",
+              "Ethanol."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726THFKARRJ4PX294D99",
+          "slug": "c11f-kettenlaenge",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=loeslichkeit",
+          "question": "Erkläre, warum die Wasserlöslichkeit der Alkohole mit der Kettenlänge sinkt.",
+          "concept": "Der lipophile Alkylrest wächst, die eine hydrophile OH-Gruppe bleibt; ab einer gewissen Länge überwiegt der lipophile Teil.",
+          "materiality": "material",
+          "sample_solution": "Die OH-Gruppe bildet Wasserstoffbrücken zum Wasser, die Kette nur London-Wechselwirkungen. Langkettige Alkohole lösen sich deshalb gut in Heptan, kaum in Wasser."
+        }
+      ]
+    },
+    {
+      "id": "01M969726VY236FE94G14VVA99",
+      "atom_uri": "urn:zam:atom:01M969726VY236FE94G14VVA99",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-destillation",
+      "title": "Destillation eines Ethanol-Wasser-Gemischs",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=destillation",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726QF63WAMRMDMZ2QB9R",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969726WR2WZXVYNVWA049AA",
+          "slug": "c11f-siedetemperaturen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=destillation",
+          "question": "Bei welcher Temperatur siedet reines Ethanol?",
+          "concept": "78 °C",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "78 °C",
+              "100 °C"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726XRYJ2J1DG12J2XPG6",
+          "slug": "c11f-destillat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=destillation",
+          "question": "Wie ist das Destillat einer Maische zusammengesetzt?",
+          "concept": "Ethanolreicher als die Maische.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ethanolreicher als die Maische.",
+              "Genauso wie die Maische."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969726YYA8X279R2A9Y2TZD",
+          "slug": "c11f-grund",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=destillation",
+          "question": "Warum verdampft Ethanol leichter als Wasser?",
+          "concept": "Ethanol-Moleküle bilden weniger Wasserstoffbrücken als Wasser-Moleküle und halten schwächer zusammen.",
+          "materiality": "material",
+          "sample_solution": "Ein Wasser-Molekül hat zwei H-Atome und zwei freie Elektronenpaare für Wasserstoffbrücken, ein Ethanol-Molekül nur eine OH-Gruppe. Deshalb siedet Ethanol schon bei 78 °C."
+        }
+      ]
+    },
+    {
+      "id": "01M969726ZJ03A77BGVK77WEAS",
+      "atom_uri": "urn:zam:atom:01M969726ZJ03A77BGVK77WEAS",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-schmier-loesemittel",
+      "title": "Schmiermittel und Lösungsmittel auswählen",
+      "domain": "chemie/molekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=schmier-loesemittel",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726QF63WAMRMDMZ2QB9R",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "molekuele",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb4",
+          "topic_title": "Molekulare Stoffe und Elektronenpaarbindung",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697270BCTC8YVWP67ECY77",
+          "slug": "c11f-grafit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=schmier-loesemittel",
+          "question": "Warum eignet sich Grafit als Schmiermittel?",
+          "concept": "Seine Kohlenstoffschichten gleiten aufeinander.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Seine Kohlenstoffschichten gleiten aufeinander.",
+              "Es schmilzt bei Reibung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697271878BYC55E9EAS5K0",
+          "slug": "c11f-lsm-salz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=schmier-loesemittel",
+          "question": "Welches Lösungsmittel eignet sich für ein Düngersalz?",
+          "concept": "Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasser.",
+              "Waschbenzin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697272MAP6GNS94M8KZF5D",
+          "slug": "c11f-paraffinoel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=schmier-loesemittel",
+          "question": "Begründe, warum langkettige Alkane als Schmiermittel für eine Fahrradkette taugen.",
+          "concept": "Lange unpolare Ketten haben starke London-Wechselwirkungen: Das Öl ist zähflüssig, schwer flüchtig und wird von Wasser nicht abgewaschen.",
+          "materiality": "material",
+          "sample_solution": "Kurzkettige Alkane wären dünnflüssig und verdunsteten, Wasser würde verdunsten und Rost fördern."
+        }
+      ]
+    },
+    {
+      "id": "01M96972738D38CWHZGJG8ZRMT",
+      "atom_uri": "urn:zam:atom:01M96972738D38CWHZGJG8ZRMT",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-stoffmenge-molare-masse",
+      "title": "Stoffmenge und molare Masse",
+      "domain": "chemie/stoechiometrie",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmenge-molare-masse",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724VTZZAQY86WCZ8M7C6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "stoechiometrie",
+          "topic_title": "Stöchiometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697274E1CJ8ZYET0Z59VGB",
+          "slug": "c11f-avogadro",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmenge-molare-masse",
+          "question": "Wie viele Teilchen enthält ein Mol?",
+          "concept": "6,022 · 10²³",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "6,022 · 10²³",
+              "1000"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697275MVTFPGXA1R38V0ZY",
+          "slug": "c11f-n-formel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmenge-molare-masse",
+          "question": "Wie berechnest du die Stoffmenge aus Masse und molarer Masse?",
+          "concept": "n = m / M",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "n = m / M",
+              "n = m · M"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697276HTASW82YM9G5S3GH",
+          "slug": "c11f-wasser-36g",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmenge-molare-masse",
+          "question": "Wie viel mol und wie viele Moleküle sind 36 g Wasser (M = 18,02 g/mol)?",
+          "concept": "Etwa 2,0 mol, also etwa 1,2 · 10²⁴ Moleküle.",
+          "materiality": "material",
+          "sample_solution": "n = 36 g ÷ 18,02 g/mol ≈ 2,0 mol; N = n · Nₐ = 2,0 mol · 6,022 · 10²³ /mol."
+        }
+      ]
+    },
+    {
+      "id": "01M9697277YPPXW3M77CNABSDK",
+      "atom_uri": "urn:zam:atom:01M9697277YPPXW3M77CNABSDK",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-molares-volumen",
+      "title": "Molares Volumen und Satz von Avogadro",
+      "domain": "chemie/stoechiometrie",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molares-volumen",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972738D38CWHZGJG8ZRMT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "stoechiometrie",
+          "topic_title": "Stöchiometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697278TJD6CP2A6C2V96WR",
+          "slug": "c11f-vm-0",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molares-volumen",
+          "question": "Welches molare Volumen hat ein Gas bei 0 °C und 1013 hPa?",
+          "concept": "22,4 L/mol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "22,4 L/mol",
+              "24,0 L/mol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697279GZJNFHDFSTK1HNVS",
+          "slug": "c11f-avogadro-satz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molares-volumen",
+          "question": "Was sagt der Satz von Avogadro?",
+          "concept": "Gleiche Gasvolumina enthalten bei gleichem Druck und gleicher Temperatur gleich viele Teilchen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleiche Gasvolumina enthalten bei gleichem Druck und gleicher Temperatur gleich viele Teilchen.",
+              "Gleiche Gasvolumina haben immer die gleiche Masse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727ABJDV13CTK75ACY4E",
+          "slug": "c11f-methan-48l",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=molares-volumen",
+          "question": "Wie viel mol und welche Masse sind 48 L Methan bei 20 °C und 1013 hPa?",
+          "concept": "2,0 mol und etwa 32 g.",
+          "materiality": "material",
+          "sample_solution": "n = V / Vₘ = 48 L ÷ 24,0 L/mol = 2,0 mol; m = n · M = 2,0 mol · 16,04 g/mol."
+        }
+      ]
+    },
+    {
+      "id": "01M969727B4JR6VXMVA2J584Z2",
+      "atom_uri": "urn:zam:atom:01M969727B4JR6VXMVA2J584Z2",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-stoffmengenverhaeltnis",
+      "title": "Stoffmengenverhältnis und Rechenschema",
+      "domain": "chemie/stoechiometrie",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmengenverhaeltnis",
+      "prerequisites": [
+        {
+          "atom_id": "01M9697277YPPXW3M77CNABSDK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "stoechiometrie",
+          "topic_title": "Stöchiometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969727CMSFJB4QFCKM8BKDG",
+          "slug": "c11f-verhaeltnis-nh3",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmengenverhaeltnis",
+          "question": "Wie viel mol NH₃ entstehen nach N₂ + 3 H₂ → 2 NH₃ aus 1 mol N₂?",
+          "concept": "2 mol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2 mol",
+              "3 mol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727DB4GJNNS65ASHMQNK",
+          "slug": "c11f-koeffizienten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmengenverhaeltnis",
+          "question": "Wofür gelten die Koeffizienten einer Reaktionsgleichung?",
+          "concept": "Für Teilchenzahlen und Stoffmengen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für Teilchenzahlen und Stoffmengen.",
+              "Für Massen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727ETCFBHCXTG3K8YM9Y",
+          "slug": "c11f-schema",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoffmengenverhaeltnis",
+          "question": "Nenne die vier Schritte des stöchiometrischen Rechenschemas.",
+          "concept": "m(A) → n(A) = m/M → n(B) = n(A) · ν(B)/ν(A) → m(B) = n(B) · M(B)",
+          "materiality": "material",
+          "sample_solution": "Zuerst die Reaktionsgleichung aufstellen und das Verhältnis ablesen. Im technischen Maßstab rechnest du mit kg und kmol."
+        }
+      ]
+    },
+    {
+      "id": "01M969727FBYWTZPY4YYDA0SHH",
+      "atom_uri": "urn:zam:atom:01M969727FBYWTZPY4YYDA0SHH",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-stoechiometrie-nachhaltig",
+      "title": "Quantitative Aspekte in Technik und Umwelt",
+      "domain": "chemie/stoechiometrie",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoechiometrie-nachhaltig",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727B4JR6VXMVA2J584Z2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "stoechiometrie",
+          "topic_title": "Stöchiometrie"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb5",
+          "topic_title": "Stöchiometrie",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969727G4T9ADH66XDNXQKRV",
+          "slug": "c11f-co2-liter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoechiometrie-nachhaltig",
+          "question": "Wie viel CO₂ entsteht etwa aus 1 L Benzin (Octan-Modell)?",
+          "concept": "Etwa 2,3 kg.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa 2,3 kg.",
+              "Etwa 0,7 kg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727HPKNQW0J5ZD9J83YN",
+          "slug": "c11f-n-duenger",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoechiometrie-nachhaltig",
+          "question": "Welchen Massenanteil Stickstoff hat Ammoniumnitrat?",
+          "concept": "Etwa 35 %.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa 35 %.",
+              "Etwa 70 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727J62PNEBVPF7HGR158",
+          "slug": "c11f-co2-schwerer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=stoechiometrie-nachhaltig",
+          "question": "Warum ist die Masse des CO₂ aus einer Verbrennung größer als die Masse des verbrannten Benzins?",
+          "concept": "Sauerstoff aus der Luft wird eingebaut; die Masse aller Ausgangsstoffe bleibt erhalten.",
+          "materiality": "material",
+          "sample_solution": "Aus 2 C₈H₁₈ + 25 O₂ entstehen 16 CO₂ + 18 H₂O. Je Octan-Molekül entstehen acht CO₂-Moleküle mit Sauerstoff aus der Luft."
+        }
+      ]
+    },
+    {
+      "id": "01M969727K90SG28304FB5E9S2",
+      "atom_uri": "urn:zam:atom:01M969727K90SG28304FB5E9S2",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-saure-basische-loesungen",
+      "title": "Saure und basische Lösungen",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saure-basische-loesungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969724VTZZAQY86WCZ8M7C6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969727M1B6288HRRSJFVR2Y",
+          "slug": "c11f-metall-saure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saure-basische-loesungen",
+          "question": "Welches Gas entsteht, wenn ein unedles Metall mit einer sauren Lösung reagiert?",
+          "concept": "Wasserstoff.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasserstoff.",
+              "Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727NNP62C2EH9A76T795",
+          "slug": "c11f-teilchen-saure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saure-basische-loesungen",
+          "question": "Welche Ionen enthalten alle sauren Lösungen?",
+          "concept": "Oxonium-Ionen H₃O⁺.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Oxonium-Ionen H₃O⁺.",
+              "Hydroxid-Ionen OH⁻."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727PVJNJF3V0581278W3",
+          "slug": "c11f-eigenschaften",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saure-basische-loesungen",
+          "question": "Nenne drei Eigenschaften, die saure und basische Lösungen gemeinsam haben.",
+          "concept": "Sie leiten den elektrischen Strom, wirken ätzend und verändern die Farbe von Indikatoren.",
+          "materiality": "material",
+          "sample_solution": "Beide enthalten bewegliche Ionen. Saure Lösungen reagieren zusätzlich mit unedlen Metallen und Kalk, basische fühlen sich seifig an und lösen Fett."
+        }
+      ]
+    },
+    {
+      "id": "01M969727QFT0TYXF4GV4VMPP8",
+      "atom_uri": "urn:zam:atom:01M969727QFT0TYXF4GV4VMPP8",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-indikatoren-ph",
+      "title": "Indikatoren und pH-Skala",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=indikatoren-ph",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727K90SG28304FB5E9S2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969727R2GS84F4V34GJP5DT",
+          "slug": "c11f-ph-neutral",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=indikatoren-ph",
+          "question": "Welchen pH-Wert hat eine neutrale Lösung bei Raumtemperatur?",
+          "concept": "7",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "7",
+              "0"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727SHEW8RAKR3FRFWNJN",
+          "slug": "c11f-rotkohl-basisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=indikatoren-ph",
+          "question": "Welche Farbe zeigt Rotkohlsaft in einer stark basischen Lösung?",
+          "concept": "Gelb.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelb.",
+              "Rot."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727TB5NSJ3ACSJN8ZECY",
+          "slug": "c11f-ph-einordnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=indikatoren-ph",
+          "question": "Ordne pH 2, pH 6 und pH 13 ein.",
+          "concept": "pH 2: stark sauer; pH 6: schwach sauer; pH 13: stark basisch.",
+          "materiality": "material",
+          "sample_solution": "Unter 7 sauer, über 7 basisch; je weiter vom Wert 7 entfernt, desto stärker sauer bzw. basisch."
+        }
+      ]
+    },
+    {
+      "id": "01M969727VY63J5RZ33SHQNHED",
+      "atom_uri": "urn:zam:atom:01M969727VY63J5RZ33SHQNHED",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-broensted-saeuren-basen",
+      "title": "Säuren und Basen nach Brönsted",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=broensted-saeuren-basen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727K90SG28304FB5E9S2",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969727WQHPF4FNH1JJP6F8S",
+          "slug": "c11f-saeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=broensted-saeuren-basen",
+          "question": "Was ist eine Säure nach Brönsted?",
+          "concept": "Ein Protonendonator.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Protonendonator.",
+              "Ein Elektronendonator."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727XM39J6KZ6PS5SFCVQ",
+          "slug": "c11f-base-voraussetzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=broensted-saeuren-basen",
+          "question": "Welche Voraussetzung braucht ein Teilchen, um als Base zu wirken?",
+          "concept": "Ein freies Elektronenpaar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein freies Elektronenpaar.",
+              "Ein acides H-Atom."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969727Y09ZM34B3SRRBKC28",
+          "slug": "c11f-methan-weder",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=broensted-saeuren-basen",
+          "question": "Begründe, warum Methan weder Säure noch Base ist.",
+          "concept": "Seine C–H-Bindungen sind kaum polar und es hat kein freies Elektronenpaar.",
+          "materiality": "material",
+          "sample_solution": "Eine Säure braucht ein polar gebundenes, acides H-Atom, eine Base ein freies Elektronenpaar. Beides fehlt beim CH₄."
+        }
+      ]
+    },
+    {
+      "id": "01M969727ZK58HAMBZCVVAGNZB",
+      "atom_uri": "urn:zam:atom:01M969727ZK58HAMBZCVVAGNZB",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-saeure-saure-loesung",
+      "title": "Säure und saure Lösung",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saeure-saure-loesung",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727VY63J5RZ33SHQNHED",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96972802S98C8F357QMTG99",
+          "slug": "c11f-hcl-wasser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saeure-saure-loesung",
+          "question": "Was entsteht, wenn Chlorwasserstoff mit Wasser reagiert?",
+          "concept": "H₃O⁺ und Cl⁻",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "H₃O⁺ und Cl⁻",
+              "H₂ und Cl₂"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697281WZZ1VPEDEWSVGPT5",
+          "slug": "c11f-ampholyt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saeure-saure-loesung",
+          "question": "Warum ist Wasser ein Ampholyt?",
+          "concept": "Es kann Protonen aufnehmen und abgeben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kann Protonen aufnehmen und abgeben.",
+              "Es kann nur Protonen aufnehmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96972825JYAVJDNWBW2FXGA",
+          "slug": "c11f-saeure-loesung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=saeure-saure-loesung",
+          "question": "Unterscheide die Begriffe Säure und saure Lösung.",
+          "concept": "Eine Säure ist ein Teilchen, das Protonen abgibt; eine saure Lösung entsteht erst durch Reaktion mit Wasser und enthält Oxonium-Ionen.",
+          "materiality": "material",
+          "sample_solution": "Beispiel: Das Gas Chlorwasserstoff ist die Säure; Salzsäure ist die saure Lösung mit H₃O⁺ und Cl⁻."
+        }
+      ]
+    },
+    {
+      "id": "01M9697283GWNTWKQ16KEY02XZ",
+      "atom_uri": "urn:zam:atom:01M9697283GWNTWKQ16KEY02XZ",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-korrespondierende-paare",
+      "title": "Korrespondierende Säure-Base-Paare",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=korrespondierende-paare",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727ZK58HAMBZCVVAGNZB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96972840DCX1RPDDZFQPB26",
+          "slug": "c11f-paar",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=korrespondierende-paare",
+          "question": "Welches ist ein korrespondierendes Säure-Base-Paar?",
+          "concept": "NH₄⁺/NH₃",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "NH₄⁺/NH₃",
+              "NH₄⁺/OH⁻"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697285C9WAAT48X848EA9M",
+          "slug": "c11f-thermolyse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=korrespondierende-paare",
+          "question": "Was zeigt die Thermolyse von Ammoniumchlorid?",
+          "concept": "Der Protonenübergang ist umkehrbar.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Protonenübergang ist umkehrbar.",
+              "Ammoniumchlorid verdampft unverändert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728606N27RVTMRECP3Q1",
+          "slug": "c11f-zwei-paare",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=korrespondierende-paare",
+          "question": "Kennzeichne die korrespondierenden Paare in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.",
+          "concept": "NH₄⁺/NH₃ und H₂O/OH⁻.",
+          "materiality": "material",
+          "sample_solution": "Die Partner eines Paares unterscheiden sich um genau ein Proton; Wasser gibt in der Hinreaktion ein Proton ab, Ammonium in der Rückreaktion."
+        }
+      ]
+    },
+    {
+      "id": "01M9697287E58QZ0Y0846VWYJE",
+      "atom_uri": "urn:zam:atom:01M9697287E58QZ0Y0846VWYJE",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-neutralisation",
+      "title": "Neutralisation",
+      "domain": "chemie/saeure-base",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=neutralisation",
+      "prerequisites": [
+        {
+          "atom_id": "01M969727ZK58HAMBZCVVAGNZB",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "saeure-base",
+          "topic_title": "Säure-Base-Reaktionen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb6",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb5",
+          "topic_title": "Säure-Base-Reaktionen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697288QNH8WQ7BZWWYEQ20",
+          "slug": "c11f-gleichung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=neutralisation",
+          "question": "Welche Teilchen reagieren bei der Neutralisation?",
+          "concept": "H₃O⁺ + OH⁻ → 2 H₂O",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "H₃O⁺ + OH⁻ → 2 H₂O",
+              "Na⁺ + Cl⁻ → NaCl"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697289THYVHC7SJ75D56P2",
+          "slug": "c11f-schwefelsaeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=neutralisation",
+          "question": "Wie viel mol NaOH neutralisieren 1 mol H₂SO₄?",
+          "concept": "2 mol",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "2 mol",
+              "1 mol"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728A109CQEQRB4DWY1YP",
+          "slug": "c11f-entsorgung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=neutralisation",
+          "question": "Wie entsorgst du einen sauren Laborrest umweltgerecht?",
+          "concept": "Unter Indikatorkontrolle mit Lauge neutralisieren und nach Anweisung entsorgen.",
+          "materiality": "material",
+          "sample_solution": "Bei der Neutralisation reagieren Oxonium- und Hydroxid-Ionen zu Wasser; es bleibt eine Salzlösung. Schwermetallhaltige Reste kommen trotzdem in den Sammelbehälter."
+        }
+      ]
+    },
+    {
+      "id": "01M969728BAA0KMB717V0A1TQX",
+      "atom_uri": "urn:zam:atom:01M969728BAA0KMB717V0A1TQX",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-kondensation-biomolekuele",
+      "title": "Kondensation und Biomoleküle",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kondensation-biomolekuele",
+      "prerequisites": [
+        {
+          "atom_id": "01M9697287E58QZ0Y0846VWYJE",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969728CDZR71SAQJ7662HC2",
+          "slug": "c11f-kondensation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kondensation-biomolekuele",
+          "question": "Welches kleine Molekül wird bei einer Kondensation meist abgespalten?",
+          "concept": "Wasser.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasser.",
+              "Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728D59XFFXJV8MVV691V",
+          "slug": "c11f-peptidbindung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kondensation-biomolekuele",
+          "question": "Welches Strukturmerkmal kennzeichnet Proteine?",
+          "concept": "Die Peptidbindung –CO–NH–.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Peptidbindung –CO–NH–.",
+              "Die glykosidische Bindung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728E7MXEDT9NYBZGY0TN",
+          "slug": "c11f-strukturmerkmale",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kondensation-biomolekuele",
+          "question": "Ordne den Biomolekülen Fett, Protein und Disaccharid ihr Strukturmerkmal zu.",
+          "concept": "Fett: Estergruppe; Protein: Peptidbindung; Disaccharid: glykosidische Bindung.",
+          "materiality": "material",
+          "sample_solution": "Alle drei Bindungen entstehen durch Kondensation unter Abspaltung von Wasser; die Hydrolyse spaltet sie wieder."
+        }
+      ]
+    },
+    {
+      "id": "01M969728F2HNQ0KQ1CEC38MX6",
+      "atom_uri": "urn:zam:atom:01M969728F2HNQ0KQ1CEC38MX6",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-fette-oele",
+      "title": "Fette und fette Öle",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=fette-oele",
+      "prerequisites": [
+        {
+          "atom_id": "01M969728BAA0KMB717V0A1TQX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969728GV78FNK3N51QY828S",
+          "slug": "c11f-fettmolekuel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=fette-oele",
+          "question": "Woraus ist ein Fettmolekül aufgebaut?",
+          "concept": "Aus Glycerin und drei Fettsäuren (Ester).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Glycerin und drei Fettsäuren (Ester).",
+              "Aus Glucose und Fettsäuren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728H7ARQM135JEG8NNVV",
+          "slug": "c11f-schmelzbereich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=fette-oele",
+          "question": "Warum haben natürliche Fette einen Schmelzbereich?",
+          "concept": "Sie sind Gemische verschiedener Fettmoleküle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sind Gemische verschiedener Fettmoleküle.",
+              "Sie enthalten Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728JPZKECCZWBSJMAPAX",
+          "slug": "c11f-oel-fluessig",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=fette-oele",
+          "question": "Erkläre, warum Öle mit vielen ungesättigten Fettsäuren bei Raumtemperatur flüssig sind.",
+          "concept": "Die Z-Doppelbindungen knicken die Ketten; diese packen sich schlecht, die London-Wechselwirkungen sind schwächer.",
+          "materiality": "material",
+          "sample_solution": "Gesättigte, gestreckte Ketten lagern sich dicht und das Fett ist fest. Je mehr Knicke, desto niedriger die Schmelztemperatur."
+        }
+      ]
+    },
+    {
+      "id": "01M969728KKJSG10WZCXWS39T5",
+      "atom_uri": "urn:zam:atom:01M969728KKJSG10WZCXWS39T5",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-seifen",
+      "title": "Seifen herstellen und verstehen",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=seifen",
+      "prerequisites": [
+        {
+          "atom_id": "01M969728F2HNQ0KQ1CEC38MX6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969728MWP527EZ7MDT59TX1",
+          "slug": "c11f-kernseife",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=seifen",
+          "question": "Mit welcher Lauge entsteht feste Kernseife?",
+          "concept": "Mit Natronlauge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Natronlauge.",
+              "Mit Kalilauge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728N23C7VHJCRG1152Z8",
+          "slug": "c11f-amphiphil",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=seifen",
+          "question": "Was bedeutet amphiphil bei einem Seifen-Anion?",
+          "concept": "Es hat einen hydrophilen Kopf und einen lipophilen Schwanz.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es hat einen hydrophilen Kopf und einen lipophilen Schwanz.",
+              "Es ist vollständig wasserlöslich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728PQEFNCQAM0G0GNVAF",
+          "slug": "c11f-micelle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=seifen",
+          "question": "Erkläre, wie Seife ein Fetttröpfchen vom Stoff löst.",
+          "concept": "Die lipophilen Ketten dringen ins Fett ein, die hydrophilen Köpfe zeigen ins Wasser; es entstehen Micellen, die weggespült werden.",
+          "materiality": "material",
+          "sample_solution": "Seifen sind grenzflächenaktiv, sie senken die Oberflächenspannung. Die Micellen bleiben als Emulsion im Wasser verteilt."
+        }
+      ]
+    },
+    {
+      "id": "01M969728QGF01TTM3ZWPNEMQ4",
+      "atom_uri": "urn:zam:atom:01M969728QGF01TTM3ZWPNEMQ4",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-proteine-denaturierung",
+      "title": "Proteine und Denaturierung",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=proteine-denaturierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M969728BAA0KMB717V0A1TQX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969728R866SNKFD2FYRJYGB",
+          "slug": "c11f-denaturierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=proteine-denaturierung",
+          "question": "Was geht bei der Denaturierung eines Proteins verloren?",
+          "concept": "Die Raumstruktur.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Raumstruktur.",
+              "Die Peptidbindungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728SEMKD1AKA45K2FWPB",
+          "slug": "c11f-ausloeser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=proteine-denaturierung",
+          "question": "Welcher Einfluss denaturiert Proteine?",
+          "concept": "Schwermetall-Ionen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schwermetall-Ionen.",
+              "Kälte im Kühlschrank."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728TY0K4DEK9WYXJ91TZ",
+          "slug": "c11f-bedeutung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=proteine-denaturierung",
+          "question": "Nenne eine Bedeutung und ein Risiko der Denaturierung für Lebewesen.",
+          "concept": "Garen macht Proteine verdaulicher; sehr hohes Fieber oder Schwermetalle zerstören körpereigene Proteine.",
+          "materiality": "material",
+          "sample_solution": "Denaturierte Proteine sind für Verdauungsenzyme leichter angreifbar. Denaturieren Enzyme im Körper, verlieren sie ihre Funktion; der Vorgang ist meist nicht umkehrbar."
+        }
+      ]
+    },
+    {
+      "id": "01M969728VB7T6MT8DV29T1DYT",
+      "atom_uri": "urn:zam:atom:01M969728VB7T6MT8DV29T1DYT",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-kohlenhydrate",
+      "title": "Mono-, Di- und Polysaccharide",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenhydrate",
+      "prerequisites": [
+        {
+          "atom_id": "01M969728BAA0KMB717V0A1TQX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969728WBS17Z0KSZNSRB1YH",
+          "slug": "c11f-saccharose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenhydrate",
+          "question": "Zu welcher Gruppe gehört Haushaltszucker (Saccharose)?",
+          "concept": "Disaccharide.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Disaccharide.",
+              "Polysaccharide."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728XZFN5KYHFVN1BCCDH",
+          "slug": "c11f-staerke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenhydrate",
+          "question": "Welches Polysaccharid ist der Speicherstoff der Pflanzen?",
+          "concept": "Stärke.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stärke.",
+              "Glykogen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969728Y1Y4PBKNTYNYDHPQ3",
+          "slug": "c11f-maltose",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=kohlenhydrate",
+          "question": "Wie entsteht Maltose aus Glucose?",
+          "concept": "Zwei Glucose-Moleküle verbinden sich durch Kondensation über eine glykosidische Bindung; Wasser wird abgespalten.",
+          "materiality": "material",
+          "sample_solution": "C₆H₁₂O₆ + C₆H₁₂O₆ → C₁₂H₂₂O₁₁ + H₂O. Viele so verknüpfte Glucose-Bausteine ergeben Stärke."
+        }
+      ]
+    },
+    {
+      "id": "01M969728ZFP5CDCRY500JHJ7D",
+      "atom_uri": "urn:zam:atom:01M969728ZFP5CDCRY500JHJ7D",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-naehrstoffe-bewerten",
+      "title": "Nährstoffe ernährungsphysiologisch bewerten",
+      "domain": "chemie/biomolekuele",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=naehrstoffe-bewerten",
+      "prerequisites": [
+        {
+          "atom_id": "01M969728F2HNQ0KQ1CEC38MX6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "biomolekuele",
+          "topic_title": "Biomoleküle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "S",
+          "topic_code": "lb6",
+          "topic_title": "Biomoleküle",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697290K859MY6B44QPEPVG",
+          "slug": "c11f-energie-fett",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=naehrstoffe-bewerten",
+          "question": "Wie viel Energie liefert 1 g Fett?",
+          "concept": "37 kJ",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "37 kJ",
+              "17 kJ"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697291XWTQH6ZGMF1SXDY3",
+          "slug": "c11f-proteine-funktion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=naehrstoffe-bewerten",
+          "question": "Wofür braucht der Körper Proteine vor allem?",
+          "concept": "Als Baustoffe für Muskeln und Enzyme.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Baustoffe für Muskeln und Enzyme.",
+              "Nur als Energiespeicher."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96972924T9MQV88AB9H0KP4",
+          "slug": "c11f-energie-rechnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=naehrstoffe-bewerten",
+          "question": "Berechne den Energiegehalt von 20 g Kohlenhydraten, 5 g Fett und 3 g Eiweiß.",
+          "concept": "Etwa 576 kJ.",
+          "materiality": "material",
+          "sample_solution": "E = 17 kJ/g · 20 g + 37 kJ/g · 5 g + 17 kJ/g · 3 g = 340 kJ + 185 kJ + 51 kJ = 576 kJ."
+        }
+      ]
+    },
+    {
+      "id": "01M9697293C95SNVTBNDKTZBJ6",
+      "atom_uri": "urn:zam:atom:01M9697293C95SNVTBNDKTZBJ6",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-laborgeraete",
+      "title": "Laborgeräte und Apparaturen",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=laborgeraete",
+      "prerequisites": [
+        {
+          "atom_id": "01M969723V86JV2HPQFSP2FWAX",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729411FPGGKVAS8KE4M7",
+          "slug": "c11f-messkolben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=laborgeraete",
+          "question": "Mit welchem Gerät stellst du eine Lösung mit genauem Volumen her?",
+          "concept": "Mit einem Messkolben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit einem Messkolben.",
+              "Mit einem Becherglas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96972959119P0B1C43AF68M",
+          "slug": "c11f-ablesen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=laborgeraete",
+          "question": "Wie liest du eine Bürette richtig ab?",
+          "concept": "Auf Augenhöhe am tiefsten Punkt des Meniskus.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf Augenhöhe am tiefsten Punkt des Meniskus.",
+              "Schräg von oben am Rand."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697296V19N4T6W8ZYR9D1B",
+          "slug": "c11f-kuehler",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=laborgeraete",
+          "question": "Warum fließt das Kühlwasser im Liebigkühler von unten nach oben?",
+          "concept": "So füllt sich der Kühlmantel vollständig und kühlt im Gegenstrom am besten.",
+          "materiality": "material",
+          "sample_solution": "Von oben eingeleitetes Wasser liefe ab, ohne den Mantel zu füllen; der Dampf würde schlechter kondensieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9697297XFRZVZC4R1J35N5G",
+      "atom_uri": "urn:zam:atom:01M9697297XFRZVZC4R1J35N5G",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-oelfleckversuch",
+      "title": "Ölfleckversuch",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=oelfleckversuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972738D38CWHZGJG8ZRMT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9697298T89VHRMFEP2S8Y5Z",
+          "slug": "c11f-schichtdicke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=oelfleckversuch",
+          "question": "Wie berechnest du die Dicke der Ölschicht?",
+          "concept": "d = V / A",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "d = V / A",
+              "d = V · A"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9697299JCDZ9YPN6KH4YY17",
+          "slug": "c11f-groessenordnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=oelfleckversuch",
+          "question": "Welche Größenordnung hat ein Ölsäure-Molekül?",
+          "concept": "Etwa 1 nm.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwa 1 nm.",
+              "Etwa 1 mm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729AETXNPER2N3K588XG",
+          "slug": "c11f-prinzip",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=oelfleckversuch",
+          "question": "Beschreibe das Prinzip des Ölfleckversuchs.",
+          "concept": "Ein Tropfen verdünnter Ölsäure bildet auf Wasser eine Schicht, die ein Molekül dick ist; aus Volumen und Fleckfläche folgt die Moleküllänge.",
+          "materiality": "material",
+          "sample_solution": "Mit dem Würfelmodell Nₐ ≈ Vₘ / d³ ergibt sich die Größenordnung von 10²³ Teilchen pro Mol und damit eine Vorstellung von der Stoffmenge."
+        }
+      ]
+    },
+    {
+      "id": "01M969729BSWJMVPNRF3HMRWXM",
+      "atom_uri": "urn:zam:atom:01M969729BSWJMVPNRF3HMRWXM",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-ionennachweise",
+      "title": "Ionennachweise",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionennachweise",
+      "prerequisites": [
+        {
+          "atom_id": "01M969725BM2RCWTT2QQBXQCGP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729CD16WVT7M3RFXPWJC",
+          "slug": "c11f-chlorid",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionennachweise",
+          "question": "Womit weist du Chlorid-Ionen nach?",
+          "concept": "Mit Silbernitrat-Lösung: weißer Niederschlag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit Silbernitrat-Lösung: weißer Niederschlag.",
+              "Mit Bariumchlorid-Lösung: blaue Färbung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729DHRCEMJ2XG89EXW53",
+          "slug": "c11f-natrium-flamme",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionennachweise",
+          "question": "Welche Flammenfärbung zeigen Natrium-Ionen?",
+          "concept": "Gelb.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelb.",
+              "Violett."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729EEDR20M816D66E5GN",
+          "slug": "c11f-sulfat-nachweis",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=ionennachweise",
+          "question": "Beschreibe den Nachweis von Sulfat-Ionen in einer Wasserprobe.",
+          "concept": "Mit Bariumchlorid-Lösung fällt weißes Bariumsulfat aus, das sich auch in Salzsäure nicht löst.",
+          "materiality": "material",
+          "sample_solution": "Ba²⁺ + SO₄²⁻ → BaSO₄. Die Säureprobe grenzt gegen Carbonat ab; Blind- und Vergleichsprobe sichern das Ergebnis."
+        }
+      ]
+    },
+    {
+      "id": "01M969729F4XQD36D3ARWQ8V11",
+      "atom_uri": "urn:zam:atom:01M969729F4XQD36D3ARWQ8V11",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-blattfarbstoffe",
+      "title": "Blattfarbstoffe chromatografisch trennen",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=blattfarbstoffe",
+      "prerequisites": [
+        {
+          "atom_id": "01M969726QF63WAMRMDMZ2QB9R",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729G1MTCV8FR5WMNYRCR",
+          "slug": "c11f-rf-wert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=blattfarbstoffe",
+          "question": "Wie berechnest du den Rf-Wert?",
+          "concept": "Laufstrecke des Flecks geteilt durch Laufstrecke der Front.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Laufstrecke des Flecks geteilt durch Laufstrecke der Front.",
+              "Laufstrecke der Front geteilt durch Laufstrecke des Flecks."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729H8GN1GGHPTN2DM40E",
+          "slug": "c11f-carotin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=blattfarbstoffe",
+          "question": "Welcher Blattfarbstoff wandert auf Kieselgel am weitesten?",
+          "concept": "Die Carotine.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Carotine.",
+              "Die Xanthophylle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729JBKF2Y7G1933EFR2B",
+          "slug": "c11f-trennprinzip",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=blattfarbstoffe",
+          "question": "Erkläre, warum sich Blattfarbstoffe auf einer Kieselgelplatte trennen.",
+          "concept": "Kieselgel ist polar; polare Farbstoffe haften stärker und bleiben zurück, unpolare wandern mit dem Fließmittel weiter.",
+          "materiality": "material",
+          "sample_solution": "Die Reihenfolge von oben: Carotine, Chlorophyll a, Chlorophyll b, Xanthophylle. Ein zu polares Fließmittel nimmt alle mit zur Front."
+        }
+      ]
+    },
+    {
+      "id": "01M969729K4PFHAB8YVTM3S5TP",
+      "atom_uri": "urn:zam:atom:01M969729K4PFHAB8YVTM3S5TP",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-massloesungen",
+      "title": "Maßlösungen herstellen",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=massloesungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M96972738D38CWHZGJG8ZRMT",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729M0MC030R8BWYM7CMK",
+          "slug": "c11f-konzentration",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=massloesungen",
+          "question": "Wie ist die Stoffmengenkonzentration definiert?",
+          "concept": "c = n / V",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "c = n / V",
+              "c = m / n"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729N3F8KJJ6DM5B1FBVE",
+          "slug": "c11f-verduennen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=massloesungen",
+          "question": "Wie ändert sich c, wenn du eine Lösung auf das Zehnfache verdünnst?",
+          "concept": "Sie sinkt auf ein Zehntel.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sinkt auf ein Zehntel.",
+              "Sie steigt auf das Zehnfache."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729P6E54FH9QSSH858KY",
+          "slug": "c11f-naoh-einwaage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=massloesungen",
+          "question": "Wie viel Natriumhydroxid (M = 40,00 g/mol) brauchst du für 250 mL Natronlauge mit c = 0,10 mol/L?",
+          "concept": "1,00 g",
+          "materiality": "material",
+          "sample_solution": "n = c · V = 0,10 mol/L · 0,250 L = 0,025 mol; m = n · M = 0,025 mol · 40,00 g/mol = 1,00 g. Im Messkolben bis zur Eichmarke auffüllen."
+        }
+      ]
+    },
+    {
+      "id": "01M969729QHA450DWTJ0FQKSVN",
+      "atom_uri": "urn:zam:atom:01M969729QHA450DWTJ0FQKSVN",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-titration-entsorgung",
+      "title": "Neutralisationstitration",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=titration-entsorgung",
+      "prerequisites": [
+        {
+          "atom_id": "01M969729K4PFHAB8YVTM3S5TP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "ABU",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729R1EJS7KQ66XE0N5BH",
+          "slug": "c11f-aequivalenzpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=titration-entsorgung",
+          "question": "Was gilt am Äquivalenzpunkt einer Neutralisationstitration?",
+          "concept": "n(OH⁻) = n(abgebbare H⁺ der Säure)",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "n(OH⁻) = n(abgebbare H⁺ der Säure)",
+              "c(Säure) = c(Lauge)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729SDBPK0C3FW16KQ12N",
+          "slug": "c11f-indikator-pp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=titration-entsorgung",
+          "question": "Welche Farbe zeigt Phenolphthalein nach dem Äquivalenzpunkt mit Natronlauge?",
+          "concept": "Rosa.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rosa.",
+              "Farblos."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729TFHMFKZ1EJYHRA8QN",
+          "slug": "c11f-h2so4-rechnen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=titration-entsorgung",
+          "question": "10,0 mL Schwefelsäure verbrauchen 9,6 mL Natronlauge mit c = 0,10 mol/L. Berechne c(H₂SO₄).",
+          "concept": "0,048 mol/L",
+          "materiality": "material",
+          "sample_solution": "n(OH⁻) = 0,10 mol/L · 9,6 mL = 0,96 mmol; n(H₂SO₄) = 0,96 mmol ÷ 2 = 0,48 mmol; c = 0,48 mmol ÷ 10,0 mL = 0,048 mol/L."
+        }
+      ]
+    },
+    {
+      "id": "01M969729V3DBZT95Z8Z558T0Q",
+      "atom_uri": "urn:zam:atom:01M969729V3DBZT95Z8Z558T0Q",
+      "namespace": "zam-academy-chemie-fos-11",
+      "slug": "c11f-aciditaet-alkohole-carbonsaeuren",
+      "title": "Acidität von Alkoholen und Carbonsäuren",
+      "domain": "chemie/praktikum",
+      "reduction": "classical",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=aciditaet-alkohole-carbonsaeuren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9697267CRCDS2K71766BSGA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "chemie-fos-11",
+          "topic_code": "praktikum",
+          "topic_title": "Chemisches Praktikum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 11,
+          "subject": "chemie",
+          "track": "T",
+          "topic_code": "lb7",
+          "topic_title": "Chemisches Praktikum",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M969729WFGYA7RF7H94BQ6CC",
+          "slug": "c11f-ethansaeure",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Wie reagiert eine Ethansäure-Lösung mit Universalindikator?",
+          "concept": "Sauer: orange bis rot.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sauer: orange bis rot.",
+              "Neutral: grün."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729XYGSD1V6SJCPN388J",
+          "slug": "c11f-ethanol-neutral",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Warum ist eine Ethanol-Lösung neutral?",
+          "concept": "Die alkoholische OH-Gruppe gibt in Wasser praktisch keine Protonen ab.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die alkoholische OH-Gruppe gibt in Wasser praktisch keine Protonen ab.",
+              "Ethanol gibt Hydroxid-Ionen ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M969729YY2NFTNDNZRGG2ZS4",
+          "slug": "c11f-carboxygruppe",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/chemie-fos-11/#lesson=aciditaet-alkohole-carbonsaeuren",
+          "question": "Warum gibt Ethansäure ihr Proton leichter ab als Ethanol?",
+          "concept": "Die O–H-Bindung der Carboxygruppe ist stärker polarisiert, und im Acetat-Ion verteilt sich die negative Ladung über zwei O-Atome.",
+          "materiality": "material",
+          "sample_solution": "Das stabilere Anion begünstigt die Protonenabgabe: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Beim Ethanolat sitzt die Ladung an einem einzigen O-Atom."
+        }
+      ]
+    }
+  ]
+}
