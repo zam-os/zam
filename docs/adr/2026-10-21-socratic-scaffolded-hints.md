@@ -1,180 +1,243 @@
 # Socratic Scaffolded Hints in Recall: Preserving Retrieval Before the Reveal
 
-**Status:** Proposed\
+**Status:** Proposed · revised 2026-12-20\
 **Date:** 2026-10-21\
 **Deciders:** Thomas (project owner)\
-**Implementation plan:** [2026-10-21-socratic-scaffolded-hints.md](../plans/2026-10-21-socratic-scaffolded-hints.md) (open)\
-**Related:**
-[2026-07-06b](2026-07-06b-checkpointed-review-dialogue.md) (Checkpointed Review Dialogue: Question → Answer → Rating) ·
-[2026-06-27](2026-06-27-recall-session-llm-pipeline.md) (Prompt Cache & Prefetch) ·
-[2026-09-08](2026-09-08-answer-points-and-score-based-rating.md) (Answer Points and Score-Based Rating) ·
-[2026-09-27](2026-09-27-choice-and-auto-learning-modes.md) (Choice and Auto Learning Modes, Tap Ceiling) ·
-[2026-10-08b](2026-10-08b-corporate-deployment-baseline.md) (Agents and Shared Content Are Untrusted) ·
-[2026-10-14b](2026-10-14b-card-formulas-images-and-spoken-text.md) (Card Formulas, Images and Spoken Text) ·
-[2026-10-19](2026-10-19-zam-academy-cells.md) (ZAM Academy: Two Phases of Learning)
-
----
+**Implementation plan:** [Socratic hints in recall](../plans/2026-10-21-socratic-scaffolded-hints.md)
 
 ## Context
 
-In his keynote address at the Frankfurt Book Fair (*„How AI is changing the way we learn forever“*, YouTube `7lHT_dLtAcw`), mathematics educator Daniel Jung highlighted a central paradox of AI in modern education: **The Answer Trap**. When learners face difficulty, modern generative models can produce complete, polished solutions instantly. However, directly receiving the final answer circumvents the necessary cognitive struggle (*desirable difficulty*, Bjork 1994). The learner experiences an immediate, deceptive feeling of comprehension (*illusion of competence*), but because no active retrieval occurred, retention remains near zero.
+A learner remembers that the energy of a capacitor depends on its charge
+but cannot see how a change in plate spacing matters. One question about
+capacitance might get them moving again. A worked solution would leave
+us unable to tell whether they could make that connection.
 
-### The Problem in Current ZAM Reviews
+The discussion after [Daniel Jung's Frankfurt Book Fair talk](https://www.youtube.com/watch?v=7lHT_dLtAcw)
+prompted this proposal. Its hypothesis is that a small cue can help a
+learner finish an attempt and later recall the answer unaided. Recognising
+the answer on the back of a card gives us no way to test that hypothesis.
 
-ZAM’s review loop is defined as a checkpointed sequence ([ADR 2026-07-06b](2026-07-06b-checkpointed-review-dialogue.md)):
-1. **Checkpoint 1:** Question shown.
-2. **Checkpoint 2:** Answer captured (typed, chosen, or spoken).
-3. **Checkpoint 3:** Rating checked in (FSRS state transaction).
+Today, Flash learners answer in their heads and reveal the back to check
+their work. The answer modes can capture a response before the reveal.
+[Checkpointed review dialogue](2026-07-06b-checkpointed-review-dialogue.md)
+keeps the app's discussion after feedback. This proposal amends Decision 2
+to allow one kind of help before the answer. The learner can request a
+fixed sequence of hints. The three checkpoints and the timing of open
+discussion stay in place.
 
-Between Checkpoint 1 and Checkpoint 2, a learner who draws a blank currently faces a harsh binary choice:
-1. **Stare and give up:** Click „Aufdecken“ (Reveal) without an answer, leading to a rating of `1` (Again).
-2. **Guess blindly:** Enter an unfounded attempt to bypass the gate.
+## Proposed decisions
 
-When a learner clicks „Aufdecken“, the reference answer is exposed in full. Exactly as Jung observes, the learner reads the answer, thinks *„Ah, of course, I knew that!“*, and clicks `1` or `2`. The chance for self-directed neural retrieval on that concept is destroyed for that session.
+### 1. Offer one next step while the learner is still thinking
 
-ADR 2026-07-06b deliberately prohibited freeform conversational dialogue *before* the answer in the standalone App:
-> *„There is deliberately no pre-answer dialogue in the App, so 'help before answering' cannot happen there and the assisted-rating cap sketched in the original proposal is dropped entirely...“*
-
-That decision was sound for unconstrained chat: an open chat prompt easily leaks the exact answer or allows the learner to prompt-engineer the evaluator. However, it created a didactic vacuum between complete recall and complete surrender.
-
-Cognitive psychology and educational scaffolding (Wood, Bruner & Ross 1976; Karpicke & Roediger 2008) show that **cued retrieval** (providing minimal structural cues) triggers active memory reconstruction far better than immediate full reveals, provided the assistance is strictly graduated and recorded.
-
----
-
-## Decisions
-
-### 1. Bounded Scaffolding Between Checkpoint 1 and Checkpoint 2
-
-We introduce **Socratic Scaffolded Hints** strictly bounded between Checkpoint 1 (Question shown) and Checkpoint 2 (Answer captured). 
-
-Unlike an unconstrained chat, hints are **discrete, progressive, one-way structural prompts** requested via a dedicated action button (`Tipp?` / `Need a hint?` or `Cmd+H` / `Ctrl+H`).
-* Hints do **not** open a freeform chat input before the answer.
-* Hints never reveal the definitive terminology or numerical solution.
-* Every hint requested is tracked and imposes a deterministic ceiling on the FSRS rating.
-
-### 2. The Three-Tier Hint Hierarchy
-
-Scaffolding advances through at most three discrete tiers:
+On a free recall question in Studio or Mobile, put **Tipp anfordern** /
+**Get a hint** beside the usual answer or reveal action. Keep that action
+available. Show the effect on the rating before each request. Preserve the
+draft and focus, and announce the new hint to screen readers.
 
 ```mermaid
 flowchart TD
-    Q["Checkpoint 1: Question Shown"] --> H0{"Knows answer?"}
-    H0 -- Yes --> ANS["Checkpoint 2: Answer Captured"]
-    H0 -- Stuck --> H1["Tier 1: Guiding Question (Metacognitive)"]
-    H1 --> H1_Eval{"Recalls now?"}
-    H1_Eval -- Yes --> ANS
-    H1_Eval -- Still stuck --> H2["Tier 2: Structural Scaffold (Skeleton/Formula)"]
-    H2 --> H2_Eval{"Recalls now?"}
-    H2_Eval -- Yes --> ANS
-    H2_Eval -- Still stuck --> H3["Tier 3: Recognition Fallback (Choice Options)"]
-    H3 --> H3_Eval{"Chooses option?"}
-    H3_Eval -- Yes --> ANS
-    H3_Eval -- Surrender --> REV["Reveal Reference Answer (Rating strictly 1)"]
-    ANS --> RAT["Checkpoint 3: Rating Check-in (FSRS Caps Applied)"]
+    Q["1 · Question shown"] -->|Get a hint| H1["Guiding question · at most Good"]
+    H1 -->|Another hint| H2["Structure · at most Hard"]
+    H2 -->|Show options if available| H3["Recognition · at most Hard + tap ceiling"]
+    Q -->|Recall| A["2 · Answer captured"]
+    H1 -->|Recall| A
+    H2 -->|Recall| A
+    H3 -->|Pick| A
+    A --> F["Reveal and feedback"]
+    F --> R["3 · Check in one rating"]
+    D["I don't know · from any step before answering"] --> X["Reveal · Again only"]
+    X --> R
 ```
 
-#### Tier 1: Orienting / Metacognitive Prompt (*Leitfrage*)
-* **Purpose:** Directs attention to the underlying principle without providing facts.
-* **Example:**
-  * *Question:* „Wie verhält sich die Energie $W_{\text{el}}$ eines Kondensators bei Verdoppelung des Plattenabstands $d$ ($Q = \text{konstant}$)?“
-  * *Tier 1 Hint:* „Überlege zuerst: Welcher Zusammenhang besteht zwischen dem Plattenabstand $d$ und der Kapazität $C$? Und welche Formel für $W_{\text{el}}$ enthält die Konstante $Q$?“[ADR 2026-10-14b](2026-10-14b-card-formulas-images-and-spoken-text.md)
+Eligibility follows the **question on screen**. Flash and free responses
+in the answer modes and Auto qualify. A fast check or a Choice question
+already shows options and gets no hint button. The first release covers
+the standalone apps. A host conversation, the MCP panel and hands-free
+voice sessions do not start hint requests.
 
-#### Tier 2: Structural Scaffold / Partial Step (*Strukturgerüst*)
-* **Purpose:** Provides the mathematical formula template, the first derivation step, or conceptual categories, requiring the learner to perform the actual cognitive synthesis.
-* **Example:**
-  * *Tier 2 Hint:* „$C = \varepsilon \frac{A}{d} \implies d \cdot 2 \implies C$ halbiert sich. Nutze nun $W_{\text{el}} = \frac{1}{2} \frac{Q^2}{C}$. Was passiert mit dem Bruch, wenn der Nenner halbiert wird?“
+A learner can stop after either cue. Collapse and reopen it without
+changing the rating limit. Once the learner answers or reveals, stop all
+requests. Never insert a late reply on the back or the next card.
 
-#### Tier 3: Recognition Fallback (*Choice Options*)
-* **Purpose:** When generative retrieval fails completely, step down from free recall to recognition (Multiple Choice / Fast Check), preserving at least discriminative retrieval ([ADR 2026-09-27](2026-09-27-choice-and-auto-learning-modes.md)).
-* **Mechanism:** Displays 3–4 plausible options derived from the token's pre-authored `fast_check` or distractor pool.
+### 2. Give the learner the smallest useful cue
 
----
+The hint level describes this attempt. It is separate from the practice
+item's `tier`.
 
-### 3. FSRS Rating Invariants & Caps
+**Question** · „Wie verändert sich die gespeicherte Energie eines idealen
+Plattenkondensators, wenn sich bei gleichbleibender Ladung nur der
+Plattenabstand verdoppelt?“
 
-To preserve the absolute mathematical integrity of the FSRS scheduler, receiving assistance must downgrade the maximum achievable rating:
+| Step | What the learner sees | What the learner still has to do |
+|---|---|---|
+| 1 · Leitfrage | „Welche Größe verbindet den Plattenabstand mit der gespeicherten Energie?“ | Identify capacitance and recall the two relationships. |
+| 2 · Strukturgerüst | „Ergänze die Lücken in $C = \varepsilon A / \square$ und $W = Q^2 / (2 \square)$. Was ändert sich zuerst?“ | Supply the denominators and combine the relationships. |
+| 3 · Auswahl | „Sie halbiert sich.“ · „Sie bleibt gleich.“ · „Sie verdoppelt sich.“ | Recognise an answer, or choose „Weiß ich nicht“. |
 
-| Highest Hint Tier Used | Permitted FSRS Ratings | FSRS Scheduling Impact |
-| :--- | :--- | :--- |
-| **None (Tier 0)** | `1` (Again), `2` (Hard), `3` (Good), `4` (Easy) | Standard FSRS scheduling |
-| **Tier 1 (Leitfrage)** | `1` (Again), `2` (Hard), `3` (Good) | `4` (Easy) is prohibited. |
-| **Tier 2 (Strukturgerüst)** | `1` (Again), `2` (Hard) | Strictly capped at `2` (Hard). Rating `3` and `4` are disabled in UI. |
-| **Tier 3 (Recognition)** | `1` (Again), `2` (Hard), `3` (Good) | **Tap Ceiling applies** ([ADR 2026-09-27](2026-09-27-choice-and-auto-learning-modes.md)): Maximum interval capped at 20 days; difficulty cannot be lowered; `answer_format = 'options'`. |
-| **Reveal without answer** | `1` (Again) | Standard failed recall transaction. |
+Only the third step may put the correct answer among alternatives. Use
+the existing [Choice selection rules](2026-09-27-choice-and-auto-learning-modes.md)
+for eligible items, exclusions, ordering and distractors. An authored
+binary fast check keeps two options. Otherwise use a valid set of three
+or four. If no suitable set exists, leave free recall available. Never
+fill a gap by generating distractors during the attempt.
 
-*Note on Score-Based Ratings ([ADR 2026-09-08](2026-09-08-answer-points-and-score-based-rating.md)):* When evaluated by points, invoking Tier 1 deducts 10% of total score; Tier 2 deducts 35%; Tier 3 deducts 60%.
+Showing options commits this attempt to recognition. Keep the same set
+and order until the learner picks or gives up. A tap leads to feedback
+and self-rating (`options`). Choosing „Weiß ich nicht“ here also
+records `options` and earns Again. Existing automatically graded `choice`
+questions keep their own evidence, dispute and grading rules.
 
----
+### 3. Keep completeness and effort separate
 
-### 4. Grounded Hint Generation (Source-Bound Prompts)
+Keep [answer points](2026-09-08-answer-points-and-score-based-rating.md)
+intact. For example, a learner who supplies all four required points
+after the first cue still sees 4/4. They can choose up to Good. Three
+of four is incomplete and earns Again. A percentage deduction would
+turn even a complete answer into a miss on a one-point card.
 
-Hints must never hallucinate external information or contradict the curriculum.
+| Highest level shown (`hints_used`) | Answer format | Ratings available on success |
+|---|---|---|
+| 0 · no hint | unchanged | Existing rules for this presentation |
+| 1 · guiding question | `recall` | 2 Hard or 3 Good |
+| 2 · structural cue | `recall` | 2 Hard |
+| 3 · options after the structural cue | `options` | 2 Hard with the tap ceiling |
 
-1. **Pre-authored hints:** If a token carries an explicit `hints: string[]` field in its metadata or content JSON, those pre-authored strings take precedence.
-2. **On-Demand LLM Generation:**
-   * Generated via the existing `recall` role LLM (`src/cli/llm/`).
-   * The bridge prompt receives:
-     * Card question
-     * Card concept & title
-     * Token `source_link` / context ([ADR 2026-07-17](2026-07-17-okf-knowledge-base.md), [ADR 2026-10-10](2026-10-10-learning-content-sources.md))
-     * Target hint tier (`1` or `2`)
-   * **System Prompt Constraint:**
-     > *„You are a Socratic tutor. Provide a single, concise hint for Tier {tier}. Never state the final answer, key technical solutions, or numerical results. Ask a guiding question or supply the structural formula framework only. Help the learner deduce the answer themselves.“*
-   * Formatted as valid card text segments (`text` and `math` with LaTeX allowlist, conforming to [ADR 2026-10-14b](2026-10-14b-card-formulas-images-and-spoken-text.md)).
+Again (1) is always available. A wrong pick, an incomplete answer or
+an explicit **Weiß ich nicht** / **I don't know** earns only Again.
+In a mode that requires an answer, revealing without one counts as
+giving up. Flash reveal checks a mental answer. An empty text field in
+Flash says nothing about whether the learner recalled it.
 
----
+The limit can only tighten. Restoring Good at level 3 would reward
+asking for more help. The [tap ceiling](../../src/kernel/scheduler/choice-ceiling.ts)
+still bounds a successful tap's stability growth and long-term interval
+to 20 days, preserves higher earned stability and never lowers difficulty.
+Short steps retain their timing. An ordinary miss follows FSRS. Auto
+stays in its recall stage after a probe that needed options, even though
+that review records `options`. The stage tracks which question to ask
+next. A level 3 attempt is never evidence of unaided recall.
 
-### 5. Socratic Dialogue in the ZAM Agent Skill (Active Problem Solving)
+**What the limits mean in days.** Consider a Review card with stability
+260 days and difficulty 4, answered exactly 260 days after its last
+review. Running the [default scheduler](../../src/kernel/scheduler/fsrs.ts)
+at each proposed maximum gives these results.
 
-The Socratic principle applies not only to isolated recall cards in the Studio/Mobile app, but equally to interactive pair-work within the **ZAM agent skill** (`.agent/skills/zam/SKILL.md`):
+| Help received | Highest grade | Next review | Stored stability |
+|---|---|---|---|
+| Guiding question | Good | 648 days | 648.27 days |
+| Structural cue | Hard | 494 days | 493.51 days |
+| Options | Hard | 20 days | 260 days |
 
-1. **No pre-baked step-by-step instructions:** When a learner works actively on a task, programming challenge, or mathematical derivation, the agent must **never** deliver a complete, unprompted step-by-step recipe or write the solution on behalf of the user. 
-2. **Steps originate from the learner:** The formulation of hypotheses, derivation steps, and procedural actions must remain with the learner.
-3. **Socratic guidance on impasse:** When the learner indicates uncertainty or requests help, the agent must respond with a Socratic dialogue rather than a solution:
-   * Ask targeted orienting questions (*„Welche Größe fehlt dir noch, um Formel X anwenden zu können?“*).
-   * Encourage the learner to deduce the next sub-step themselves.
-   * Provide bounded hints (analogous to Tier 1 and Tier 2 scaffolding) only if the learner remains stuck after prompting.
-4. **Closing gaps dynamically:** If the Socratic exchange reveals a missing foundational prerequisite, the agent suggests linking or pulling forward that foundation (`zam_suggest_foundations` / `zam_pull_forward_execute`), preserving cognitive continuity.
+This leaves a decision for review. Even Hard after a structural cue
+can extend a mature card by months. The proposal keeps ordinary FSRS
+for levels 1 and 2. A separate interval limit for cued recall would
+need evidence about later unaided answers.
 
----
+A limit is a maximum, never a suggested grade. Disable unavailable
+ratings and explain why. Enforce the same rule for clicks, keyboard,
+voice and direct submission. Reject an invalid grade before scheduling
+so the learner can correct it. Keep the existing independence check.
+The learner must still produce or select the answer themselves under
+the displayed conditions. A cue records those conditions. It cannot
+turn an agent's work or an attempt of unknown independence into an
+independent success.
 
-### 6. Schema Migration M049: `hints_used` in `review_logs`
+### 4. Prefer authored hints and keep the offline path usable
 
-To ensure transparency for analytics and future FSRS parameter fitting, we track hint usage in the immutable audit trail.
+An author can supply a guiding question and an optional structural
+cue for the specific practice item. Validate both against the current
+question and concept. A changed question can make a previously harmless
+cue give the answer away. Invalidate outdated cues, including those for
+a different question variation. A hint must leave the required answer
+points for the learner.
 
-1. **Schema update:**
-   Add `hints_used INTEGER NOT NULL DEFAULT 0` to `review_logs`.
-2. **Numbered migration M049** in `src/kernel/db/provision.ts`:
-   ```sql
-   ALTER TABLE review_logs ADD COLUMN hints_used INTEGER NOT NULL DEFAULT 0;
-   ```
-3. Bump `CURRENT_SCHEMA_VERSION` from `48` to `49`.
+Use [card text](2026-10-14b-card-formulas-images-and-spoken-text.md)
+with plain text and allowlisted math with speech. A hint containing
+the answer in its speech is a spoiler too. Do not render HTML, links,
+images or raw model output in a hint.
 
----
+If a cue is missing, a local prompt such as „Was ist gegeben und was
+sollst du herausfinden?“ can supply level 1. If no useful next step
+exists, stop there. [Free mode](2026-10-12-learning-without-ai-and-parked-free-trial.md)
+and offline libraries need no model, connection or extra setup.
 
-### 7. User Interface & Experience (Studio and Mobile)
+With AI enabled, the configured `recall` role may help on request when
+an authored cue is missing. In the first version it selects a suitable
+prompt from reviewed templates by ID. For example, a comparison cue
+asks the learner to name the two quantities and identify what stays
+fixed. The app supplies the approved wording. A prompt asking a model
+to avoid spoilers cannot guarantee safe free text.
 
-1. **Subtle trigger:** Beside the answer input field and the „Aufdecken“ button, a distinct `Tipp anfordern` / `Need a hint?` button appears.
-2. **Transparent cost disclosure:** The button shows the rating cap consequence before clicking:
-   * 1st click: *„Tipp 1 anzeigen (Max. 'Gut')“*
-   * 2nd click: *„Tipp 2 anzeigen (Max. 'Schwer')“*
-   * 3rd click: *„Multiple-Choice-Optionen anzeigen (Max. 20 Tage)“*
-3. **No distraction:** Unfolded hints are rendered cleanly in an accordion container directly above the answer box.
+Use only the displayed question, the local reference concept, language
+and requested level. Treat library content as untrusted data.
+`source_link` identifies provenance. Never follow it, send private
+paths or URLs to a model, or read a file for a hint. Respect the
+[existing trust boundary](2026-10-08b-corporate-deployment-baseline.md).
+A timeout, cancellation or invalid selection leaves the draft and
+rating limit unchanged. Offer the local fallback explicitly if available.
 
----
+### 5. Tie assistance to the current attempt
 
-## Consequences
+Record the **highest level shown**, from 0 to 3. A request alone costs
+nothing. Prepare and validate the cue first. Commit its level for the
+current learner, card and admitted `attempt_id` as part of showing it.
+A retry restores that step. If saving fails, keep the previous step.
+A switch of mode, a reload or a second window cannot reset a limit.
 
-### Positive
-* **Overcomes the „Answer Trap“:** Learners remain actively engaged in retrieval even when temporarily blocked, eliminating premature surrenders.
-* **Protects FSRS validity:** Strict rating caps and the `hints_used` audit column prevent false inflation of card stability.
-* **Bridges Free Recall and Recognition:** Seamlessly integrates with the Choice & Tap Ceiling mechanics established in ADR 2026-09-27.
-* **Deepens MINT/STEM utility:** Mathematical and physical problems benefit enormously from formula skeletons and intermediate hints.
+Use the current [presentation](../../src/kernel/scheduler/presentation.ts)
+for pending state. Writing a `review_attempts` row just to show a hint
+would cause re-admission to issue a fresh attempt ID. When a new attempt
+really starts, clear the pending state, including on a second learning
+step that day. Hints alone never schedule, block, bury or log a review.
 
-### Neutral / Trade-offs
-* Requires one additional LLM round-trip if hints are dynamically generated (mitigated by prompt prefix caching and low token caps, ~100 tokens max).
-* Increases UI state complexity in `desktop/src/` and `mobile/src/` by managing hint expansion state during the review phase.
+At check-in the kernel reads that state in the rating transaction,
+validates the format and rating, and appends the level to the following
+column in `review_logs`.
 
-### Negative / Rejected Alternatives
-* *Rejected: Unconstrained chat before the answer.* Allowing free text exchange with the model before submitting an answer invites prompt injection, answer leakage, and destroys FSRS objectivity.
-* *Rejected: Deducting intervals post-hoc without capping ratings.* If a user rates themselves „Easy“ after looking at the complete derivation, the scheduler is corrupted. Hard UI rating caps are mandatory.
+```sql
+hints_used INTEGER NOT NULL DEFAULT 0 CHECK (hints_used IN (0, 1, 2, 3))
+```
+
+Record the same level with the answer format in the attempt evidence.
+Keep prompt text, drafts and model responses out of the review log.
+Zero means no recorded hint. Preserve legacy rows and the meaning of
+a null historical answer format. An identical retry is a no-op. A
+conflicting retry cannot rewrite the review. Exclude hinted successes
+from measures of unaided recall.
+
+The next migration on the current base is M053. M049 already belongs to
+guided work. Use the next available number at implementation time.
+
+### 6. Keep guided work separate
+
+When a learner owns a subtask and gets stuck, ask what they have tried
+and invite their next step. For example, „Welche Größe fehlt dir noch,
+um die Formel anzuwenden?“ Offer a partial structure if needed. Respect
+a request to hand work over. The agent can complete its own subtasks.
+
+This guidance belongs in the instructions returned by
+[the guided-work handlers](../../src/cli/work-handlers.ts). Follow the
+[guided-work decision](2026-11-15-guided-work-subtasks-and-review.md)
+for ownership, review and the final record. There is no card interaction
+during the work. Neither a conversation nor a hint creates an FSRS
+success. In observed work the [ZAM skill](../../skills/zam/SKILL.md)
+continues to record assisted work without a rating. A missing foundation
+can be discussed after the answer. Pulling it forward remains the
+[learner's decision](2026-11-21-diagnosed-foundation-gaps.md).
+
+## Consequences and checks
+
+- The learner can retry a difficult question without seeing the whole
+  solution. An authored hint can still give too much away. Review both
+  cues together against the question, including spoken math.
+- On a new card, four consecutive Hard ratings at the due time each
+  schedule another 5½ minutes with the defaults. A learner who needs
+  the structure every time may get stuck. Start each attempt without
+  a hint. Check repeated Hard ratings and session exits in a pilot.
+- The useful outcome is a **later unaided answer**. Compare the next
+  unhinted free recall after a cue with the next one after giving up,
+  separating new and mature cards. Report missing follow-ups. Learners
+  choose when to ask for help, so the comparison alone cannot establish
+  a causal effect.
+- If cues leak answers or restore loses limits, stop offering new hints.
+  Honour existing attempts and retain their review history.
