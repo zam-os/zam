@@ -265,6 +265,20 @@ async function cacheEntryCell(
   writeCachedCell(entry, bytes);
 }
 
+/** Read the saved count after each pass. The sibling budget may leave
+ * items for another explicit action, even after a first enrolment. */
+async function savedAcademyStatus(
+  db: Database,
+  userId: string,
+  cellId: string,
+) {
+  const local = (await installedAcademyCells(db, userId, cellId)).get(cellId);
+  return {
+    version: local?.version ?? (await installedTileVersion(db, cellId)),
+    newItems: local?.newItems ?? 0,
+  };
+}
+
 /** „Aufnehmen“: enrols in the newest version known of an academy cell. */
 export async function academyEnrolHandler(
   db: Database,
@@ -290,7 +304,7 @@ export async function academyEnrolHandler(
     resolveTile: resolveCachedTile,
     onProgress: params.onProgress,
   });
-  return { ...result, version: await installedTileVersion(db, cellId) };
+  return { ...result, ...(await savedAcademyStatus(db, userId, cellId)) };
 }
 
 /** „Aktualisieren“: installs a newer catalog version of one held cell. */
@@ -317,7 +331,7 @@ export async function academyUpdateHandler(
       success: true as const,
       cellId,
       updated: false,
-      version: from,
+      ...(await savedAcademyStatus(db, userId, cellId)),
       cardsCreated: result.cardsCreated,
     };
   }
@@ -333,7 +347,7 @@ export async function academyUpdateHandler(
     cellId,
     updated: true,
     from,
-    version: await installedTileVersion(db, cellId),
+    ...(await savedAcademyStatus(db, userId, cellId)),
     cardsCreated: result.cardsCreated,
   };
 }

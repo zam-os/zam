@@ -26,15 +26,21 @@ import {
 } from "../../src/cli/bridge-handlers.js";
 import type { SafeTransport } from "../../src/cli/net/safe-fetch.js";
 import {
+  BUNDLED_CELLS,
+  BUNDLED_TILES,
   type BundledTile,
+  bundledCellInfoForTile,
   type Database,
   type EnrolBundledCellProgress,
   enrolBundledCell,
   evaluateRating,
+  getBundledCellEnrolment,
   getBundledCellTile,
   installKvtTile,
   installedTileVersion,
+  materialiseKvtCards,
   openDatabase,
+  reconcileInstalledBundledTiles,
 } from "../../src/kernel/index.js";
 
 const UML = getBundledCellTile("zam-academy:uml") as BundledTile;
@@ -1264,6 +1270,85 @@ describe("the learner's academy actions (ADR 2026-10-19 D4, D5)", () => {
     expect(await db.prepare("SELECT COUNT(*) AS n FROM cards").get()).toEqual({
       n: 29,
     });
+  });
+
+  it("keeps a full course held when a release bundles extra atoms", async () => {
+    const tile = extendedUml();
+    const cellId = tile.tile_id;
+    const index = BUNDLED_CELLS.findIndex((cell) => cell.id === cellId);
+    const original = BUNDLED_CELLS[index];
+    await enrolBundledCell(db, "learner", cellId);
+    await materialiseKvtCards(db, "topic-only", [UML.atoms[0].id]);
+    // Keep distinct install times even on a clock with coarse resolution.
+    await db
+      .prepare("UPDATE learning_atoms SET created_at = ?")
+      .run("2026-01-01T00:00:00.000Z");
+    try {
+      BUNDLED_TILES[cellId] = tile;
+      BUNDLED_CELLS[index] = bundledCellInfoForTile(tile);
+      for (const version of ["2099.1.1", "2099.2.1"]) {
+        tile.version = version;
+        tile.description = `Release ${version}`;
+        expect(
+          (await reconcileInstalledBundledTiles(db)).reinstalled,
+        ).toContain(cellId);
+        const row = async (user: string) =>
+          (await academyListHandler(db, { user, fetch: offline })).cells.find(
+            (c) => c.id === cellId,
+          );
+        expect(await row("learner")).toMatchObject({
+          held: true,
+          newer: false,
+          newItems: 3,
+          version,
+        });
+        const status = await getBundledCellEnrolment(db, "learner", cellId);
+        expect(status).toEqual({
+          installed: true,
+          enrolled: true,
+          cardCount: 26,
+        });
+        const list = await listBundledCellsHandler(db, { user: "learner" });
+        expect(list.cells.find((c) => c.id === cellId)).toMatchObject(status);
+        for (const user of ["topic-only", "other"]) {
+          expect(await row(user)).toMatchObject({ held: false, newItems: 0 });
+        }
+      }
+      expect(
+        await academyUpdateHandler(db, {
+          user: "learner",
+          cellId,
+          collect: true,
+          fetch: offline,
+        }),
+      ).toMatchObject({ cardsCreated: 3, newItems: 0 });
+    } finally {
+      BUNDLED_CELLS[index] = original;
+      BUNDLED_TILES[cellId] = UML;
+    }
+  });
+
+  it("reports the remaining items after each budgeted pass on one active atom", async () => {
+    const tile = structuredClone(UML);
+    tile.version = "2099.1.1";
+    tile.atoms[0].practice_items.push(
+      ...extendedUml().atoms.at(-1)!.practice_items,
+    );
+    const user = "learner";
+    const cellId = tile.tile_id;
+    await enrolBundledCell(db, user, cellId);
+    await installKvtTile(db, tile);
+    const params = { user, cellId, fetch: offline, collect: true };
+    for (const remaining of [3, 2, 1, 0]) {
+      const listing = await academyListHandler(db, params);
+      expect(listing.cells.find((c) => c.id === cellId)?.newItems).toBe(
+        remaining,
+      );
+      expect(await academyUpdateHandler(db, params)).toMatchObject({
+        cardsCreated: remaining ? 1 : 0,
+        newItems: Math.max(0, remaining - 1),
+      });
+    }
   });
 
   it("repairs a matching catalog version without downloading or reviving retired items", async () => {

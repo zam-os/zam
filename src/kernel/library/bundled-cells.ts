@@ -1883,28 +1883,11 @@ export async function getBundledCellEnrolment(
   if (!cell) {
     return { installed: false, enrolled: false, cardCount: 0 };
   }
-  const installed = await isBundledCellInstalled(db, cellId);
-  if (cell.inScopeAtomIds.length === 0) {
-    return { installed, enrolled: false, cardCount: 0 };
-  }
-
-  const placeholders = cell.inScopeAtomIds.map(() => "?").join(",");
-  const row = (await db
-    .prepare(
-      `SELECT COUNT(DISTINCT c.id) AS n,
-              COUNT(DISTINCT t.atom_id) AS covered
-         FROM cards c
-         JOIN tokens t ON t.id = c.token_id
-        WHERE c.user_id = ?
-          AND t.atom_id IN (${placeholders})
-          AND c.detached_at IS NULL`,
-    )
-    .get(userId, ...cell.inScopeAtomIds)) as { n: number; covered: number };
-
+  const [status] = await getBundledCellsWithStatus(db, userId, [cell]);
   return {
-    installed,
-    enrolled: row.covered === cell.inScopeAtomIds.length,
-    cardCount: row.n,
+    installed: status.installed,
+    enrolled: status.enrolled,
+    cardCount: status.cardCount,
   };
 }
 
@@ -2001,16 +1984,49 @@ export async function getBundledCellsWithStatus(
     }
   }
 
+  const covered = (id: string) => cardIdsByAtom.has(id);
+  // A public Academy release may add atoms. One install timestamps all
+  // its new atoms together and later updates preserve created_at. Only
+  // check partially covered public cells, in batches, and require active
+  // coverage of the entire original group. This is a display hint, never
+  // evidence for recording a learner's explicit package choice.
+  const partial = requestedCells.filter(
+    (cell) =>
+      cell.id.startsWith("zam-academy:") &&
+      cell.inScopeAtomIds.some(covered) &&
+      !cell.inScopeAtomIds.every(covered),
+  );
+  const createdAt = new Map<string, string>();
+  for (const batch of chunks(partial.flatMap((cell) => cell.inScopeAtomIds))) {
+    const rows = (await db
+      .prepare(
+        `SELECT id, created_at FROM learning_atoms WHERE id IN (${batch.map(() => "?").join(",")})`,
+      )
+      .all(...batch)) as Array<{ id: string; created_at: string }>;
+    for (const row of rows) createdAt.set(row.id, row.created_at);
+  }
+  const heldBeforeGrowth = new Set<string>();
+  for (const cell of partial) {
+    const dates = cell.inScopeAtomIds.map((id) => createdAt.get(id));
+    if (dates.some((date) => !date)) continue;
+    const first = dates.sort()[0];
+    if (
+      cell.inScopeAtomIds.every(
+        (id) => covered(id) || createdAt.get(id) !== first,
+      )
+    ) {
+      heldBeforeGrowth.add(cell.id);
+    }
+  }
+
   return requestedCells.map((cell) => {
     const installed =
       (tileAtoms.get(cell.id)?.every((id) => installedAtoms.has(id)) ??
         false) &&
       (tileItems.get(cell.id) ?? []).every((id) => installedItems.has(id));
     const enrolled =
-      cell.inScopeAtomIds.length > 0 &&
-      cell.inScopeAtomIds.every(
-        (atomId) => (cardIdsByAtom.get(atomId)?.size ?? 0) > 0,
-      );
+      (cell.inScopeAtomIds.length > 0 && cell.inScopeAtomIds.every(covered)) ||
+      (installed && heldBeforeGrowth.has(cell.id));
     const cardCount = cell.inScopeAtomIds.reduce(
       (count, atomId) => count + (cardIdsByAtom.get(atomId)?.size ?? 0),
       0,

@@ -71,7 +71,6 @@ import {
   enrolBundledCell,
   getBundledCellsWithStatus,
   installedAcademyCells,
-  installedTileVersion,
 } from "../../src/kernel/library/bundled-cells.js";
 import {
   ACADEMY_GRADE_CROSS,
@@ -4758,7 +4757,7 @@ function renderMobileAcademyCard(item: MobileAcademyItem): HTMLElement {
       action,
       meta,
       held: item.held,
-      collect: kind === "collect",
+      collect: academyImportAction(item).kind === "collect",
       items: item.items,
     });
   });
@@ -5086,12 +5085,15 @@ async function takeAcademyCell(
           resolveTile: (id) => academyTiles.get(id),
           onProgress: progress.update,
         });
-    const version = (await installedTileVersion(db, id)) ?? "";
+    const saved = (await installedAcademyCells(db, userId, id)).get(id);
+    const version = saved?.version ?? "";
+    const newItems = saved?.newItems ?? 0;
     progress.finish();
     academyImports.delete(id);
     setCurriculumStatus(
       completeAcademyImportRow(importing.row, {
         version,
+        newItems,
         name: entry?.title ?? tileTitle(id),
         cardsCreated: result.cardsCreated,
       }),
@@ -5101,7 +5103,7 @@ async function takeAcademyCell(
     if (item) {
       item.held = true;
       item.newer = false;
-      item.newItems = 0;
+      item.newItems = newItems;
       if (version) item.version = version;
     }
     // The saved version is known already; do not fetch the whole Academy

@@ -19,7 +19,7 @@ export function academyImportAction(item: {
     return { kind: "update", label: tf("academy_update_to", { version: item.version }) };
   }
   if (item.newItems > 0) {
-    return { kind: "collect", label: t("academy_library_new_cards") };
+    return { kind: "collect", label: tf("academy_collect_remaining", { count: item.newItems }) };
   }
   return { kind: "taken", label: t("academy_taken") };
 }
@@ -35,24 +35,27 @@ export function academyPreviewLabel(): HTMLElement {
 /** Update the existing row from the saved version, without refetching the catalog. */
 export function completeAcademyImportRow(
   row: AcademyImportRow,
-  result: { version: string; name: string; cardsCreated: number },
+  result: { version: string; name: string; cardsCreated: number; newItems?: number },
 ): string {
   row.meta.textContent = tf("academy_row_meta", {
     items: row.items,
     version: result.version,
   });
-  row.action.disabled = true;
+  const remaining = result.newItems ?? 0;
+  row.action.disabled = remaining === 0;
   const updated = row.held && !row.collect;
-  row.action.textContent = updated
-    ? tf("academy_updated", { version: result.version })
-    : t("academy_taken");
+  row.action.textContent = remaining > 0
+    ? tf("academy_collect_remaining", { count: remaining })
+    : updated
+      ? tf("academy_updated", { version: result.version })
+      : t("academy_taken");
   return updated
-    ? tf("academy_updated_result", {
+    ? tf(result.cardsCreated === 1 ? "academy_updated_result_one" : "academy_updated_result", {
         name: result.name,
         version: result.version,
         count: result.cardsCreated,
       })
-    : tf("academy_taken_result", {
+    : tf(result.cardsCreated === 1 ? "academy_taken_result_one" : "academy_taken_result", {
         name: result.name,
         count: result.cardsCreated,
       });

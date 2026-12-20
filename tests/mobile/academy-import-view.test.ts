@@ -46,19 +46,33 @@ describe("Mobile Academy completion", () => {
     };
     expect(academyImportAction(item)).toEqual({
       kind: "collect",
-      label: "Neue Karten holen",
+      label: "Neue Karten holen · 3 offen",
     });
     expect(academyImportAction({ ...item, newer: true }).kind).toBe("update");
     expect(academyImportAction({ ...item, held: false }).kind).toBe("take");
     expect(academyImportAction({ ...item, newItems: 0 }).kind).toBe("taken");
     const view = { ...row(true), collect: true };
+    for (const remaining of [2, 1]) {
+      completeAcademyImportRow(view, {
+        version: item.version,
+        name: "UML",
+        cardsCreated: 1,
+        newItems: remaining,
+      });
+      expect(view.action.textContent).toBe(
+        `Neue Karten holen · ${remaining} offen`,
+      );
+      expect(view.action.disabled).toBe(false);
+    }
     const message = completeAcademyImportRow(view, {
       version: item.version,
       name: "UML",
-      cardsCreated: 3,
+      cardsCreated: 1,
+      newItems: 0,
     });
     expect(view.action.textContent).toBe("Aufgenommen");
-    expect(message).toBe("UML: 3 Karten hinzugefügt.");
+    expect(view.action.disabled).toBe(true);
+    expect(message).toBe("UML · 1 Karte hinzugefügt.");
   });
 
   it.each(["de", "en"] as const)(

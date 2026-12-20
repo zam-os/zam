@@ -7,7 +7,7 @@ tags:
   - bridge
   - agents
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/bridge-protocol.md"
-timestamp: 2026-12-19T21:17:22.623Z
+timestamp: 2026-12-20T07:39:01.977Z
 ---
 
 `zam bridge <command>` is ZAM's machine-facing CLI transport: an agent
@@ -563,7 +563,9 @@ The learner's academy actions (ADR 2026-10-19, amended by ADR 2026-11-22), calle
   the cache or bundled tiles, with `offline: true`. It writes nothing to the
   library. For a held public cell, `newItems` counts published items in the
   installed version that have no card for this learner. A detached card
-  still counts as owned. `newer` indicates a version change.
+  still counts as owned. `newer` indicates a version change. A fully
+  installed public package stays held when a release adds atoms if the
+  learner still covers every atom from its first installation.
 - `academy-enrol <cellId>` lazily fetches only that single cell's `cell.json`
   when the bundled copy is older, caches it, and enrols in the newest version
   known.
@@ -575,6 +577,9 @@ The learner's academy actions (ADR 2026-10-19, amended by ADR 2026-11-22), calle
 - `academy-update <cellId> --collect` only collects missing cards from a
   held public Academy cell in the library. It skips network and installation,
   returns `updated: false` and reports the number added in `cardsCreated`.
+  Public Academy enrolment, update and collection each return a fresh
+  `newItems` count. An atom with an active card can contribute at most one
+  new card per action, so this count can stay positive after success.
 
 `academy-enrol` and `academy-update` also emit NDJSON progress on stderr:
 `type: "academy-progress"`, `cellId`, `phase` (`installing` or `enrolling`),

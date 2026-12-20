@@ -337,12 +337,13 @@ export async function enrolAcademyCell(
   provider?: string | null,
   /** A package the team library holds enrols from there, with no download. */
   fromLibrary = false,
-): Promise<{ cardsCreated: number; version: string | null }> {
+): Promise<{ cardsCreated: number; version: string | null; newItems?: number }> {
   const result = await withAcademyProgress(id, onProgress, () =>
     runBridge<{
       success: boolean;
       cardsCreated: number;
       version: string | null;
+      newItems?: number;
     }>(
       fromLibrary ? "academy-enrol-installed" : "academy-enrol",
       fromLibrary ? [id] : [id, ...providerArgs(provider)],
@@ -357,13 +358,14 @@ export async function updateAcademyCell(
   onProgress?: (progress: EnrolBundledCellProgress) => void,
   provider?: string | null,
   collect = false,
-): Promise<{ updated: boolean; version: string | null; cardsCreated?: number }> {
+): Promise<{ updated: boolean; version: string | null; cardsCreated?: number; newItems?: number }> {
   const result = await withAcademyProgress(id, onProgress, () =>
     runBridge<{
       success: boolean;
       updated: boolean;
       version: string | null;
       cardsCreated?: number;
+      newItems?: number;
     }>("academy-update", [
       id,
       ...providerArgs(provider),
@@ -955,73 +957,92 @@ export function academyRow(
 
   const inFlight = activeCellImports.get(cell.id);
 
-  const collect = !cell.newer && !cell.provider && (cell.newItems ?? 0) > 0;
-  if (cell.held && (cell.newer || collect)) {
+  const canCollect = () =>
+    cell.held && !cell.newer && !cell.provider && (cell.newItems ?? 0) > 0;
+  const showUpdate = (button: HTMLButtonElement) => {
+    const label = canCollect()
+      ? tf("academy_collect_remaining", { count: cell.newItems ?? 0 })
+      : cell.installed
+        ? t("academy_library_new_cards")
+        : tf("academy_update_to", { version: cell.version });
+    button.dataset.action = "update";
+    button.className = "btn primary-btn btn-sm";
+    button.textContent = label;
+    button.setAttribute("aria-label", `${label}: ${cell.title}`);
+    button.disabled = false;
+  };
+  // The next click can be a local collection after either taking or
+  // updating. Re-evaluate the action after each budgeted pass.
+  const runUpdate = (update: HTMLButtonElement) => {
+    if (activeCellImports.has(cell.id)) return;
+    const collect = canCollect();
+    const label = update.textContent ?? "";
+    update.disabled = true;
+    update.textContent = t("academy_updating");
+    const progress = createCellImportProgress((key, counts) =>
+      tf(key, counts),
+    );
+    const entry: ActiveCellImport = {
+      kind: "update",
+      progress,
+      button: update,
+      row,
+      idleLabel: label,
+    };
+    activeCellImports.set(cell.id, entry);
+    row.append(progress.element);
+    status.textContent = t("academy_updating");
+    (cell.installed
+      ? enrolAcademyCell(cell.id, progress.update, cell.provider, true)
+      : updateAcademyCell(cell.id, progress.update, cell.provider, collect)
+    )
+      .then((result) => {
+        progress.finish();
+        progress.remove();
+        cell.heldVersion = result.version ?? cell.version;
+        cell.newer = false;
+        cell.newItems = result.newItems ?? 0;
+        const updated = tf("academy_updated", { version: cell.heldVersion });
+        if (canCollect()) {
+          showUpdate(entry.button);
+        } else {
+          setTaken(entry.button);
+          if (!collect) entry.button.textContent = updated;
+          entry.button.setAttribute("aria-label", `${entry.button.textContent}: ${cell.title}`);
+        }
+        updateSummaryPill();
+        status.textContent = collect
+          ? tf(result.cardsCreated === 1 ? "academy_taken_result_one" : "academy_taken_result", {
+              name: cell.title,
+              count: result.cardsCreated ?? 0,
+            })
+          : `${cell.title}: ${updated}`;
+        void Promise.resolve(options.onEnrolled?.()).catch((err) =>
+          console.error("academy: refresh after update failed", err),
+        );
+      })
+      .catch((err) => {
+        progress.remove();
+        entry.button.textContent = entry.idleLabel;
+        entry.button.disabled = false;
+        status.textContent = academyErrorText(err);
+      })
+      .finally(() => {
+        activeCellImports.delete(cell.id);
+      });
+  };
+
+  if (cell.held && (cell.newer || canCollect())) {
     const update = document.createElement("button");
     update.type = "button";
-    update.className = "btn primary-btn btn-sm";
-    update.dataset.action = "update";
-    const label = cell.installed || collect
-      ? t("academy_library_new_cards")
-      : tf("academy_update_to", { version: cell.version });
-    update.textContent = label;
-    update.setAttribute("aria-label", `${label}: ${cell.title}`);
+    showUpdate(update);
     if (inFlight?.kind === "update") {
       update.disabled = true;
       update.textContent = t("academy_updating");
       inFlight.button = update;
       inFlight.row = row;
     }
-    update.addEventListener("click", () => {
-      if (activeCellImports.has(cell.id)) return;
-      update.disabled = true;
-      update.textContent = t("academy_updating");
-      const progress = createCellImportProgress((key, counts) =>
-        tf(key, counts),
-      );
-      const entry: ActiveCellImport = {
-        kind: "update",
-        progress,
-        button: update,
-        row,
-        idleLabel: label,
-      };
-      activeCellImports.set(cell.id, entry);
-      row.append(progress.element);
-      status.textContent = t("academy_updating");
-      (cell.installed
-        ? enrolAcademyCell(cell.id, progress.update, cell.provider, true)
-        : updateAcademyCell(cell.id, progress.update, cell.provider, collect)
-      )
-        .then((result) => {
-          progress.finish();
-          progress.remove();
-          cell.heldVersion = result.version ?? cell.version;
-          cell.newer = false;
-          cell.newItems = 0;
-          entry.button.className = "btn secondary-btn btn-sm";
-          entry.button.textContent = collect
-            ? t("academy_taken")
-            : tf("academy_updated", { version: cell.heldVersion });
-          entry.button.disabled = true;
-          updateSummaryPill();
-          status.textContent = collect
-            ? tf("academy_taken_result", { name: cell.title, count: result.cardsCreated ?? 0 })
-            : `${cell.title}: ${entry.button.textContent}`;
-          void Promise.resolve(options.onEnrolled?.()).catch((err) =>
-            console.error("academy: refresh after update failed", err),
-          );
-        })
-        .catch((err) => {
-          progress.remove();
-          entry.button.textContent = entry.idleLabel;
-          entry.button.disabled = false;
-          status.textContent = academyErrorText(err);
-        })
-        .finally(() => {
-          activeCellImports.delete(cell.id);
-        });
-    });
+    update.addEventListener("click", () => runUpdate(update));
     buttons.append(update);
   } else if (cell.libraryAction) {
     buttons.append(libraryActionButton(cell, row, status, options));
@@ -1046,6 +1067,10 @@ export function academyRow(
     if (!cell.held) {
       take.addEventListener("click", () => {
         if (activeCellImports.has(cell.id)) return;
+        if (canCollect()) {
+          runUpdate(take);
+          return;
+        }
         take.disabled = true;
         take.textContent = t("academy_taking");
         const progress = createCellImportProgress((key, counts) =>
@@ -1081,10 +1106,12 @@ export function academyRow(
               cell.held = true;
               cell.heldVersion = result.version ?? cell.version;
               cell.newer = false;
+              cell.newItems = result.newItems ?? 0;
               entry.button.setAttribute(
                 "aria-label",
                 `${t("academy_taken")}: ${cell.title}`,
               );
+              if (canCollect()) showUpdate(entry.button);
               updateSummaryPill();
             }
             status.textContent = other
@@ -1093,7 +1120,7 @@ export function academyRow(
                   saved: result.version ?? "",
                   version: cell.version,
                 })
-              : tf("academy_taken_result", {
+              : tf(result.cardsCreated === 1 ? "academy_taken_result_one" : "academy_taken_result", {
                   name: cell.title,
                   count: result.cardsCreated,
                 });
@@ -2186,7 +2213,7 @@ export function academyUpdateButton(
             button.disabled = false;
           } else if (!provider && cell?.held && (cell.newItems ?? 0) > 0) {
             collect = true;
-            button.textContent = t("academy_library_new_cards");
+            button.textContent = tf("academy_collect_remaining", { count: cell.newItems ?? 0 });
             button.disabled = false;
           } else if (listing.offline) {
             // Offline is not an answer: the same button checks again.
@@ -2202,6 +2229,7 @@ export function academyUpdateButton(
         });
       return;
     }
+    const idleLabel = button.textContent;
     button.textContent = t("academy_updating");
     const progress = createCellImportProgress((key, counts) => tf(key, counts));
     button.closest(".zam-card")?.append(progress.element);
@@ -2211,21 +2239,27 @@ export function academyUpdateButton(
     update
       .then((result) => {
         progress.finish();
+        progress.remove();
+        if (!provider && result.newItems) {
+          // Keep the live button until the last pass. Reloading Lern-Karten
+          // here would replace the remaining count with a catalog check.
+          collect = true;
+          button.textContent = tf("academy_collect_remaining", { count: result.newItems });
+          button.disabled = false;
+          return;
+        }
         button.textContent = collect
           ? t("academy_taken")
           : tf("academy_updated", {
               version: result.version ?? newerVersion ?? "",
             });
-        progress.remove();
         void Promise.resolve(onUpdated?.()).catch((err) =>
           console.error("academy: refresh after update failed", err),
         );
       })
       .catch(() => {
         progress.remove();
-        button.textContent = fromLibrary || collect
-          ? t("academy_library_new_cards")
-          : tf("academy_update_to", { version: newerVersion ?? "" });
+        button.textContent = idleLabel;
         button.disabled = false;
       });
   });

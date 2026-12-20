@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-20
+
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
 ## 2026-12-19
 
 - **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)

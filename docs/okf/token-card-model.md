@@ -8,7 +8,7 @@ tags:
   - tokens
   - cards
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/token-card-model.md"
-timestamp: 2026-12-19T21:17:22.610Z
+timestamp: 2026-12-20T07:39:01.966Z
 ---
 
 ZAM's published central-learning model separates five objects:
@@ -268,8 +268,11 @@ area.
 - **„Neue Karten holen“** collects missing published items from a held
   public Academy cell without a download or a reinstall. It also works
   when a previous update installed the items but left the learner without
-  their cards. The usual sibling budget applies. A detached card still
-  belongs to the learner and stays detached.
+  their cards. The action shows the outstanding count. An atom with an
+  active card gets at most one more card per pass. The count is read
+  again after each pass and the action remains available while items
+  are missing. Detached cards stay detached. Deleting a card removes
+  its row, so collecting missing items can create a new card for it.
 - **Local item addresses.** Two public Academy packages can publish the same
   readable item slug for different practice-item IDs. A new item whose slug
   is already taken receives its own ID as a suffix in the library. A later
@@ -797,10 +800,14 @@ from the bundle alone leaves its other cards active.
 
 Different cells may reuse the same atom and some of the same practice items.
 Installation status therefore checks every declared atom and item id, while
-enrolment status checks personal card coverage of every in-scope atom. Personal
-review evidence can later be rebound to a rebuilt central knowledge-base model;
-exact successor declarations may preserve it, while ambiguous or materially
-changed mappings require real re-retrieval.
+enrolment status usually checks active card coverage of every in-scope
+atom. A fully installed public Academy package can grow. Its original
+atoms share the earliest creation timestamp in that library. Active cards
+covering every atom in that group keep the package visible when a later
+release adds atoms. This display rule creates no enrolment history.
+Personal review evidence can later be rebound to a rebuilt central
+knowledge-base model. Exact successor declarations may preserve it.
+Ambiguous or materially changed mappings require real re-retrieval.
 
 # Citations
 - Tests: `tests/cli/academy.test.ts`
