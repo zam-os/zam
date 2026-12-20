@@ -1,6 +1,6 @@
 # Learning Paths from Onboarded Packages, Shared Knowledge Elements and Curriculum Versions
 
-**Status:** Proposed · revised 2026-12-19\
+**Status:** Proposed · revised 2026-12-20\
 **Date:** 2026-12-03\
 **Deciders:** Thomas (project owner)\
 **Academy side:** `docs/2026-12-03-shared-knowledge-learning-paths.md` in
@@ -136,6 +136,10 @@ The [December update](https://github.com/zam-os/zam-academy/pull/391)
 has 117. Using the compiled atom list after installing the downloaded
 tile makes the nine new items unreachable. A successful retry must
 also work after an earlier client already recorded the new version.
+When a release subsequently bundles the 117-item tile, show the held
+package with nine outstanding cards. Treat collecting them as a repair.
+Recount after each action because an already active atom admits only
+one new sibling per pass.
 
 ### 2. Record a learner's explicit choices alongside existing reads
 
@@ -146,6 +150,13 @@ by activation time, breaking ties by activation ID. Use the same ID for
 a retried request. A deliberate rejoin after leaving creates a new one.
 Do not use the installed version or last sync time to rank packages.
 
+- On Desktop and Mobile offer „Mit diesem Paket weiterlernen“ on a held
+  package. A deliberate switch back to an earlier package closes its
+  previous activation and opens a new one atomically. Other packages
+  remain active. Selecting the current package again does nothing.
+  Offer „Lernpfad verlassen“ to close just that activation. Neither
+  action installs content, adds cards, pauses them or resets reviews.
+  Both actions must be available before the viewer uses the ranking.
 - Write in the same learner transaction as a successful explicit full
   enrolment, even if it adds zero cards. Cover Academy, an explicit whole
   territory on the atlas, mobile, cached agent actions and team members.
@@ -156,6 +167,14 @@ Do not use the installed version or last sync time to rank packages.
   snapshot and restore support. Persist just the verified package facts
   and lesson mappings needed offline in each library. Respect provider
   access on every read. Agents only see available, authorised data.
+- Before the resolver reads ownership, repair missing `tile_atoms`
+  rows for public Academy installations predating M050. Match the
+  installed ID and exact version against a trusted bundle or verified
+  cached tile. Check that the atoms and items exist locally and insert
+  only missing associations, idempotently and with curator privileges
+  in teams. Do not reinstall, replay replacements or create activations.
+  If the version cannot be verified, keep the original item link and
+  report the missing metadata. A newer bundle alone is insufficient.
 - Keep existing reads during the trial. Offer confirmation of legacy
   candidates without inventing timestamps or inferring enrolment from
   cards. Compare results with today's UI before switching any consumer.
@@ -204,6 +223,10 @@ peer's atlas. A package can cover several scopes. Key a scope by
 provider, school type, grade, subject and canonical track. Use the
 [Academy proposal](https://github.com/zam-os/zam-academy/pull/258)
 for inclusive validity ranges, track expansion and evidence.
+Keep combined subject IDs such as `nt` and `gpg` intact. Scope track
+codes by school and subject. Read current ranges from `academy.json`
+and check results from a separate file for the selected year, such as
+`curriculum/2027-28.json`. Cache it by origin and year.
 
 For each selected scope distinguish verified coverage, an older or
 future version, a verified change without an adapted package, and an
@@ -219,8 +242,15 @@ Keep the predecessor available. No implicit switch or new cards.
 
 ### 5. Restrict whole-atom reuse to a compatible, installed owner
 
-A future `uses_atoms` entry identifies an owner tile, pinned version and
-digest, atom, local lesson and the consuming tile's curriculum contributions.
+A future `uses_atoms` entry identifies `owner_tile_id`, `min_owner_version`,
+`atom_id`, `atom_sha256`, a local lesson and the consumer's curriculum
+contributions. Verify the owner file against its catalog digest when
+installing it. Store the SHA-256 of each complete published atom in
+canonical JSON (RFC 8785), including its items and prerequisites, with
+that installed version. An owner at or above the minimum is compatible
+only while the referenced digest matches. An edit elsewhere in the owner
+can pass. A changed item, missing digest or incomparable version blocks
+use until verified. Never downgrade an owner to satisfy a consumer.
 All practice items must fit. Require the same trusted Academy origin.
 Reject missing, stale, cyclic or inaccessible dependencies before mutation.
 The pilot never fetches or installs the owner as a side effect. A team
@@ -291,3 +321,4 @@ Automatic pausing and cross-academy references are outside the pilot.
   [PR 258](https://github.com/zam-os/zam-academy/pull/258).
 - 2026-12-19 — Separated reliable enrolment, explicit choices, lesson
   links and curriculum display from whole-atom reuse and card pausing.
+- 2026-12-20 — Thomas confirmed that pausing cards on package removal stays deferred, departing from the direction of 2026-12-03.
