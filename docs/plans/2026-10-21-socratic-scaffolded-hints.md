@@ -1,163 +1,105 @@
 # Socratic hints in recall
 
 [Proposed decision](../adr/2026-10-21-socratic-scaffolded-hints.md) ·
-[Review of PR #435](https://github.com/zam-os/zam/pull/435#issuecomment-7889459750)
+[First review](https://github.com/zam-os/zam/pull/435#issuecomment-7889459750) ·
+[Second review](https://github.com/zam-os/zam/pull/435#issuecomment-7889805870)
 
-The first displayed hint ends unaided recall. The learner can finish
-the exercise and receive full feedback. Check in **Again** once, at
-the usual rating step. Keep the implementation on one feature branch
-and PR, with one commit per phase.
+Start with one updated Academy package. If a checked cue fits the
+stored question, the learner can ask for it and still finish the
+exercise. With no cue, everything works as before.
 
 ## Status
 
-- [ ] 1. Enforce Again and record completed attempts in the kernel.
-- [ ] 2. Resolve how pending hints survive retries and resume.
-- [ ] 3. Prepare and validate the two optional cues.
-- [ ] 4. Connect the bridge and Studio answer modes.
-- [ ] 5. Support Mobile and offline resume.
-- [ ] 6. Check the learner experience and later unaided recall.
+- [ ] 1. Read optional hints from Academy practice items.
+- [ ] 2. Show hints and submit the result in Studio.
+- [ ] 3. Use the same flow on Mobile.
+- [ ] 4. Try one reviewed Academy package with learners.
 
-Run the checks in [AGENTS.md](../../AGENTS.md) before each commit.
-Update covering OKF articles through `zam_okf_upsert` as behaviour
-ships. Keep the knowledge map in sync with changed claims. Leave
-bundled Academy cells, guided work, agent skills and the FSRS
-algorithm unchanged.
+Keep the ZAM implementation on one branch and PR with one commit per
+phase. Run the checks in [AGENTS.md](../../AGENTS.md) before each
+commit. Update covering OKF articles through `zam_okf_upsert` as
+behaviour ships and keep the knowledge map in sync with changed claims.
 
-## 1. Completed attempts
+## 1. Optional Academy content
 
-Start with tests against [review actions](../../src/kernel/recall/actions.ts),
-[attempt recording](../../src/kernel/observation/attempts.ts) and the
-[rating transaction](../../src/kernel/recall/evaluator.ts). Use fixtures
-for the highest displayed level until phase 2 supplies it. Keep this
-phase kernel-only and use the existing schema.
+Use a small test fixture in ZAM. Extend the
+[practice item](../../src/kernel/library/kvt-attach.ts) with an optional
+`hints` list of one or two [card texts](../adr/2026-10-14b-card-formulas-images-and-spoken-text.md).
+The first is a guiding question. The second, if present, supplies
+structure. Use plain text and approved math with speech. Expose only
+the usable sequence. An unusable first cue leaves the card unchanged.
+An unusable second cue leaves the first available.
 
-- Represent a guiding question as `hint:1` and a structural cue as
-  `hint:2` in `review_attempts.assistance`. Persist only the highest
-  level. Preserve unrelated assistance descriptions and historical rows.
-- Derive `independent: false` for a hinted recall before the normal
-  independence check. Today an absent attempt and an omitted flag
-  default to independent even when an assistance string is present.
-  Reject a contradictory `independent: true`, a grade above 1 or a
-  tap format. Do not weaken `assertAttemptAllowsRating`.
-- Use `executeReviewAction` with `action: "rate"`, `rating: 1` and
-  `answerFormat: "recall"`. Preserve the existing review log, attempt
-  link, optional session step, sibling burial and prerequisite cascade
-  in one transaction. Keep assisted work's `recordOnly` path separate.
-  Export new public kernel APIs through [index.ts](../../src/kernel/index.ts).
+Install cues as presentation data alongside the item. Use the existing
+card text path and return ready cues with the stored question. Drop
+stale cues when the wording, language or answer changes. If storing
+the optional content needs a schema change, follow the normal schema
+and migration rules. No schema work is needed for the learner's use
+of a hint.
 
-| Case | Required result |
+In [the install tests](../../tests/kernel/kvt-attach.test.ts), enrol
+from a package without hints. Update the same item to add, edit and
+remove cues. Verify unchanged item and card IDs, `content_version`,
+schedule and review history. Test the capacitor formulas and an item
+without a useful cue. Leave bundled Academy files untouched.
+
+## 2. Studio
+
+In [the study window](../../desktop/src/main.ts), show the action only
+for a free response in `answer_feedback` with the stored question and
+a ready first cue. Keep the draft and keyboard focus. Announce each
+hint to screen readers. Explain the consequence before the first
+click in German and English. Offer the second cue only after the first.
+
+Keep the highest level shown beside `activeAttemptId` in memory.
+Reopening a cue or redrawing the same attempt preserves the level.
+A new attempt starts without help. Displaying a cue makes no database
+write and calls no model.
+
+After a hint, keep full feedback and offer one action to confirm
+**Again**. Extend [the submit command](../../desktop/src/study-card-actions.ts)
+and [bridge](../../src/cli/commands/bridge.ts) to pass
+`--assistance hint:1` or `--assistance hint:2` and an explicit
+`--no-independent`. The bridge currently only has a positive flag.
+Forward false on a rated submit. Omitting the flag keeps the existing
+default. Use the current attempt ID, `rating: 1` and
+`answerFormat: "recall"`. Leave the ordinary submission unchanged.
+
+Verify one linked review and attempt with the highest level and
+`independent: false`. Use the existing
+[independence check](../../src/kernel/observation/attempts.ts) and
+[rating transaction](../../src/kernel/recall/actions.ts). A hinted
+review skips the automatic Academy lesson offer. An ordinary Again
+still offers the lesson when available.
+
+## 3. Mobile
+
+Keep the optional level beside the attempt ID in the existing
+[review session snapshot](../../mobile/src/review-session.ts).
+Pass the same fields as Studio to `executeReviewAction`. In
+[the review screen](../../mobile/src/main.ts), use the completed
+attempt's level to skip the automatic lesson offer before moving on.
+No separate recovery or cross-device tracking is needed.
+
+Check these cases on both surfaces with the same starting card.
+
+| Case | Expected behaviour |
 |---|---|
-| Either level, complete or partial answer, or giving up | One Again, correct assistance marker, independent false |
-| Hinted success with the independence flag absent, false or true | Reject before any write |
-| Identical retry after a lost reply | Same attempt and log, no second schedule |
-| Retry with conflicting grade, format or hint evidence | Reject without rewriting the attempt |
-| Failure late in the transaction | No partial card, review, attempt, blocking or session changes |
-| No hint, ordinary Flash, fast check, Choice and Auto | Existing grading and scheduling stay intact |
+| No ready cue, or learner ignores it | Usual answer, feedback, rating and lesson offer |
+| First cue, then a complete answer | Full feedback, 4/4 where scored, Again and `hint:1` |
+| Second cue, then a partial answer or giving up | Again and `hint:2` |
+| Next attempt without help | Normal grades available |
+| Flash, Choice, Auto, `answer_variation` or fast check | No hint action, unchanged review |
 
-Reproduce the example in ADR Decision 3 using a fixed clock, the
-default scheduler, stability 60 days and difficulty 5. Expect a
-10-minute relearning step and stability near 3.09 days after Again.
-Test the blocked case separately. Confirm a later independent attempt
-can earn Good. Run the existing FSRS, blocker and session synthesis
-tests alongside the new cases.
+## 4. One package in use
 
-## 2. Pending attempts and recovery
+Prepare the next version of one cell in
+[zam-os/zam-academy](https://github.com/zam-os/zam-academy). Choose
+a few free-response questions where a learner can still reason out
+the answer. Review both hints together, including spoken math. Leave
+other items alone. Deliver the cues through the normal Academy update.
 
-First reproduce the [admission behaviour](../../src/kernel/scheduler/presentation.ts)
-that issues a fresh ID when it finds a `review_attempts` row. Compare
-reuse of existing state with a minimal pending marker on the current
-presentation. Document the choice and its failure cases in the ADR.
-Completed reviews already have the required fields.
-
-Bind display to a confirmed, open attempt for this learner and card.
-Distinguish preparing a cue from showing it. Advance once per displayed
-level, in order, and freeze the evidence at answer capture or surrender.
-Serialize display with rating under the learner lock. Reconcile a lost
-display acknowledgement on resume before allowing a success. If the
-state cannot be saved, keep the draft and the previous level.
-
-Read pending evidence inside the rating transaction. A client cannot
-erase it by omitting the level, changing format, claiming independence
-or dropping the active attempt ID. Reject a mismatched learner, card
-or stale ID. Preserve unrelated attempts. A failed check-in keeps the
-pending level. A new attempt after a completed review starts clean,
-including on the same day.
-
-Test two windows, rapid repeated requests, re-admission, a crash around
-display, a late reply after reveal, concurrent submit, failed save and
-snapshot restore. Verify that displaying a hint alone creates no
-rating, log, session step or change to the card schedule.
-
-If those tests require a schema change, limit it to pending state.
-Update [schema.ts](../../src/kernel/db/schema.ts) and add the next free
-idempotent migration in [runMigrations](../../src/kernel/db/provision.ts).
-Increment `CURRENT_SCHEMA_VERSION`. Verify fresh and twice-upgraded
-SQLite and PostgreSQL libraries, older snapshots and learner isolation.
-Do not backfill historical reviews with an assumed absence of help.
-
-## 3. Prepared content
-
-Support an authored guiding question and an optional structural cue.
-Bind their approval to the exact wording, language and reference content.
-Validate [card text](../adr/2026-10-14b-card-formulas-images-and-spoken-text.md)
-and speech, and review both cues together for answer leakage. Store
-approved wording separately from learner evidence. Apply the repository
-schema and migration rules if content storage needs them.
-
-Use the capacitor example from Decision 2 as a positive fixture. Test
-a single fact with no useful cue, a missing first cue, an invalid
-second cue, a result disclosed in speech, invalid math, changed content
-and a question variation without matching approval. Offer only the
-validated prefix of the sequence. No generic fallback, option set or
-model generation during review. A card without a ready first cue
-has no hint action and never waits.
-
-## 4. Bridge and Studio
-
-Connect [the study window](../../desktop/src/main.ts) to the kernel
-through the JSON bridge. Extend [the protocol](../../src/bridge/protocol.ts)
-additively. A preview or queue read never records assistance. Use the
-existing `submit` path with the admitted attempt ID. Test the bridge
-and MCP submission paths against a pending hinted attempt, including
-omitted or conflicting flags. Neither transport can bypass phase 1.
-
-Offer the action only for free responses in `answer_feedback` and
-`answer_variation`. In the card editor allow optional cue entry and
-review before use. Localise the action and its consequence in German
-and English. Preserve the draft, focus and screen reader announcement.
-Keep system shortcuts available. After a hint, show full feedback and
-a single action to confirm Again. Where scores exist, verify a complete
-answer still shows 4/4. Never infer a score from prose.
-
-Test both levels, finishing after the first, revealing after a hint,
-double clicks, changing mode, keyboard and voice rating shortcuts,
-a second window and a failed submit. Check that Flash, Choice, Auto,
-fast checks, hands-free sessions and the MCP panel offer no hint.
-Verify no model call or source fetch for hint retrieval.
-
-## 5. Mobile
-
-Use the same kernel operations in
-[MobileReviewSession](../../mobile/src/review-session.ts). Restore the
-draft, current cue and highest level after suspension. Reconcile the
-snapshot with the active admission. A missing or stale snapshot cannot
-clear evidence. Keep pre-feature sessions readable.
-
-Repeat the eligible and excluded Studio cases on a phone and tablet.
-Close the app after each cue, after reveal and during submission.
-Test offline with locally available cues and with none. Retry check-in
-and compare the single saved review with Studio for the same card and
-time. Verify later unaided recall on a fresh attempt.
-
-## 6. Pilot and rollback
-
-Use a small voluntary pilot. Check that learners understand the
-consequence before requesting a hint. Compare later unaided answers
-after help and after giving up without help. Separate new and mature
-cards, blocked cards, repeated lapses and missing follow-ups. Record
-how often a learner completes an answer after each cue.
-
-Verify that disabling new requests preserves pending evidence, all
-completed reviews and normal unaided practice. Record results and
-limitations in the ADR. Any proposal to award success after help
-requires a separate decision about independence and scheduling.
+Try the updated package in Studio and Mobile. Ask learners whether they
+understood the effect of the first hint and which cue helped them take
+the next step. Check later unaided recall using existing review evidence.
+Revise or remove unhelpful cues in the next package version.

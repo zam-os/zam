@@ -1,6 +1,6 @@
 # Socratic Scaffolded Hints in Recall: Preserving Retrieval Before the Reveal
 
-**Status:** Proposed · revised 2026-12-20 after [review of PR #435](https://github.com/zam-os/zam/pull/435#issuecomment-7889459750)\
+**Status:** Proposed · revised 2026-12-20 after [review](https://github.com/zam-os/zam/pull/435#issuecomment-7889459750) and [second review](https://github.com/zam-os/zam/pull/435#issuecomment-7889805870)\
 **Date:** 2026-10-21\
 **Deciders:** Thomas (project owner)\
 **Implementation plan:** [Socratic hints in recall](../plans/2026-10-21-socratic-scaffolded-hints.md)
@@ -18,7 +18,11 @@ question with a cue can help the learner recall the answer unaided on
 a later attempt. **The first hint ends the test of unaided recall. The
 learner can still finish the exercise and get full feedback.**
 
-This proposal amends Decision 2 of
+Like Flash, this feature assumes that learners report their own recall
+honestly. ZAM helps them make an informed choice. A card without a
+useful hint works exactly as it does today.
+
+This proposal would amend Decision 2 of
 [Checkpointed review dialogue](2026-07-06b-checkpointed-review-dialogue.md)
 only to allow prepared, one-way hints between showing a question and
 capturing an answer. Open discussion still follows feedback. The rating
@@ -26,11 +30,13 @@ transaction stays at the third checkpoint.
 
 ## Proposed decisions
 
-### 1. Offer hints only where the learner enters an answer
+### 1. Start with the stored question in answer feedback
 
-Start with the standalone Studio and Mobile answer modes
-(`answer_feedback` and `answer_variation`). A free response qualifies
-only if a checked hint is ready for the exact question on screen.
+In Studio and Mobile, offer a hint only for a free response in
+`answer_feedback` when the stored question is on screen and a reviewed
+cue is available for it. Otherwise leave the screen and grading alone.
+In particular, `answer_variation` can generate fresh wording for each
+review and stays outside the pilot.
 
 Flash learners answer mentally and rate themselves after revealing the
 back. That flow stays intact. [Choice and Auto](2026-09-27-choice-and-auto-learning-modes.md)
@@ -64,7 +70,14 @@ either cue the learner can submit an answer or choose „Weiß ich nicht“
 to reveal the reference. Stop offering hints when the learner submits
 or reveals. A hint alone never checks in a rating.
 
-### 2. Prepare at most two cues before review
+### 2. Ship reviewed cues with a new version of one Academy package
+
+Start with a few suitable practice items in one
+[ZAM Academy](2026-10-19-zam-academy-cells.md) cell. The authors in
+[zam-os/zam-academy](https://github.com/zam-os/zam-academy) supply a
+guiding question and, where useful, a structural cue. The learner gets
+them with the usual package install or update. Existing packages need
+no backfill. Further versions can add cues wherever they help.
 
 **Question** · „Wie verändert sich die gespeicherte Energie eines idealen
 Plattenkondensators, wenn sich bei gleichbleibender Ladung nur der
@@ -79,7 +92,7 @@ A guiding question can stand alone. The optional second cue follows
 the first. There is no switch to recognition during this attempt.
 The hint level is independent of the practice item's `tier`.
 
-Prefer authored cues. Check them together against the question,
+Check both cues together against the question,
 reference concept and required answer points before making them
 available. The learner must still supply the answer. Reject cues that
 state the result, give away the tested term or leave only a mechanical
@@ -89,16 +102,19 @@ keep the first.
 
 Use [card text](2026-10-14b-card-formulas-images-and-spoken-text.md)
 with plain text and allowlisted math with speech. Review the spoken
-version for spoilers too. Bind approval to the item, language, question
-wording and reference content. A change invalidates that approval.
-A question variation needs its own matching cues.
+version for spoilers too. Review cues again when the item's language,
+question or reference answer changes. Omit them until they fit.
 
-The learner never waits for hint generation. The first release uses
-locally available, reviewed content. A future model-assisted authoring
-path would need the same checks before review. No live prompt, source
-fetch or file read is triggered by asking for help. Treat `source_link`
-as provenance under the [existing trust rules](2026-10-08b-corporate-deployment-baseline.md).
-A missing cue leaves the normal review fully usable.
+Like [curated distractors](../../src/kernel/library/kvt-attach.ts),
+cues are **presentation data**. Adding, revising or removing only a
+cue leaves `content_version`, due dates, FSRS state and review history
+unchanged. A substantive edit to the question or answer still follows
+the normal revision rules.
+
+The app uses locally available cues. Showing one needs no model call,
+source fetch or learner setup. A package without cues, a single fact
+without a useful prompt and a card whose wording has changed all
+continue through the usual review.
 
 ### 3. Score the finished answer and schedule the unaided attempt
 
@@ -116,12 +132,15 @@ partial answer. Never deduct points for help.
 | Structural cue shown | Evaluate the submitted answer in full | 1 · Again |
 | Learner gives up after either cue | Reveal the reference answer | 1 · Again |
 
+After a hinted attempt, skip the automatic Academy lesson offer
+„Noch nicht gewusst?“. It can contradict the feedback on a complete
+answer. The ordinary lesson link stays available. An unhinted Again
+keeps today's offer.
+
 Use the ordinary [rating transaction](../../src/kernel/recall/actions.ts).
-The kernel must enforce the rating even if a keyboard shortcut, a
-second window or an older client submits something else. Keep
-[the independence check](../../src/kernel/observation/attempts.ts)
-unchanged. Reject a conflicting submission before FSRS runs. Do not
-silently convert a success into a lapse.
+For a submission marked `independent: false`, the existing
+[independence check](../../src/kernel/observation/attempts.ts)
+already rejects ratings 2–4.
 
 **Why a rating cap is insufficient.** For a Review card with stability
 60 days and difficulty 5, answered exactly when due after 60 days, the
@@ -142,7 +161,15 @@ returns. Its next independent attempt can earn the usual grades.
 Any softer scheduling rule would need evidence from subsequent unaided
 recall and an explicit decision about the independence guard.
 
-### 4. Keep evidence with the attempt
+### 4. Let the app report the highest hint shown
+
+Follow the existing pattern for `answerFormat`. Keep one optional
+level beside the current attempt ID in
+[Studio's in-memory state](../../desktop/src/main.ts) and
+[Mobile's session snapshot](../../mobile/src/review-session.ts).
+Set it when the cue is displayed. Collapsing or reopening a cue and
+redrawing the same attempt leave the highest level intact. Clear it
+when the app moves to a new attempt.
 
 For a completed hinted review, use the existing
 [attempt and log fields](../../src/kernel/db/schema.ts).
@@ -154,24 +181,16 @@ For a completed hinted review, use the existing
 | `review_attempts.rating` and `review_logs.rating` | `1` |
 | `review_logs.answer_format` | `recall` for the free response |
 
-Use the admitted attempt ID and the existing link to the review log.
-Keep hint text and drafts out of the audit record. Earlier rows and
-clients without hint support carry no explicit hint evidence. Leave
-them unchanged. The completed record needs no new column or migration.
+Send the level and independence flag only at check-in, using the
+admitted attempt ID. Keep hint text and drafts out of the audit
+record. An unhinted attempt uses the existing submission unchanged.
+There is no new database write on display and no migration for
+attempt evidence.
 
-**While the question is open**, bind the highest displayed level to the
-learner, card and admitted attempt. Preparing a cue, a failed request
-or a stale reply cannot cost the learner a grade. Reopening the same
-cue is free. Re-admission, a mode change, another window and offline
-resume must preserve the evidence. A genuine new attempt starts unaided.
-
-There is a separate storage question here.
-[Presentation admission](../../src/kernel/scheduler/presentation.ts)
-currently treats an existing `review_attempts` row as a consumed ID.
-Writing that row on the first click could therefore lose the pending
-attempt on resume. Test recovery and concurrent submission before
-choosing how to persist a pending hint. The plan makes this decision
-explicit before enabling the UI.
+We accept that a crash, another window or a device switch can lose
+the level before submission. Each client reports what it showed.
+Older clients continue their usual reviews. There is no need to
+reconstruct, synchronise or police the learner's use of hints.
 
 ### 5. Keep the scope to recall
 
@@ -191,5 +210,5 @@ blocked cards and repeated lapses. Learners choose when to ask for help,
 so this comparison alone cannot establish a causal effect.
 
 Check whether learners understand the consequence before they click.
-If cues leak answers or a resumed attempt loses its evidence, disable
-new requests while preserving pending attempts and saved reviews.
+If a cue gives away the answer, revise or remove it in the next package
+version. The card and its history stay in place.
